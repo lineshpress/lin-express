@@ -1089,6 +1089,9 @@ navigator.serviceWorker.register('sw.js').then(function(reg){
   if(reg.waiting&&navigator.serviceWorker.controller)offer(reg.waiting);
   reg.addEventListener('updatefound',function(){var w=reg.installing;if(!w)return;
     w.addEventListener('statechange',function(){if(w.state==='installed'){if(navigator.serviceWorker.controller)offer(w);check()}})});
+  var last=Date.now(),poke=function(){if(Date.now()-last<60000)return;last=Date.now();try{reg.update()}catch(e){}};
+  document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')poke()});
+  window.addEventListener('online',poke);setInterval(poke,30*60000);
   return navigator.serviceWorker.ready;
 }).then(check).catch(function(){st('Offline saving is not available in this viewer. Open the hosted version of Lin Express to install it.',false)});
 })();
