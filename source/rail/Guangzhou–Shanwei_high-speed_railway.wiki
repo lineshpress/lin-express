@@ -1,0 +1,105 @@
+{{short description|High-speed rail line in China}}
+{{Infobox rail line
+| box_width                       = 
+| name                            = Guangzhou–Shanwei railway<br>广汕铁路
+| color                           = 
+| logo                            = 
+| logo_width                      = 180px
+| logo_alt                        = 
+| image                           = 
+| image_width                     = 
+| image_alt                       = 
+| caption                         = 
+| type                            = 
+| system                          = 
+| status                          = Operational
+| locale                          = Guangzhou, Huizhou & Shanwei, Guangdong
+| start                           = [[Guangzhou East railway station|Guangzhoudong]]
+| end                             = [[Shanwei railway station|Shanwei]]
+| stations                        = 8
+| routes                          = 
+| daily_ridership                 = 
+| ridership2                      = 
+| open                            = 26 September 2023<ref name=opengz />
+| close                           = 
+| owner                           = 
+| operator                        = [[China Railway Guangzhou Group]]
+| character                       = 
+| depot                           = 
+| stock                           = 
+| linelength                      = {{convert|206.2|km|mi||abbr=on}}
+| tracklength                     = 
+| tracks                          = 2
+| gauge                           = {{RailGauge|sg}}
+| old_gauge                       = 
+| load_gauge                      = 
+| minradius                       = 
+| maxincline                      = 
+| racksystem                      = 
+| routenumber                     = 
+| electrification                 = 25 kV 50 Hz AC
+| speed                           = {{convert|350|km/h|mph|0|abbr=on}}
+| elevation                       = 
+| website                         = 
+| map                             = {{Guangzhou–Shanwei high-speed railway RDT}}
+| map_state                       = collapsed
+}}
+'''Guangzhou–Shanwei railway''' ({{zh|s=广汕铁路|p=Guǎngshàn Tiělù|t=廣汕鐵路}}) is a [[high-speed railway]] line in [[Guangdong]] Province, China. Its design speed is {{convert|350|km/h}}.<ref name=opengz>{{Cite web|url=https://www.gz.gov.cn/zwfw/zxfw/jtfw/content/post_9229372.html|title=广汕高铁9月26日开通运营|date=2023-09-26|archive-url=https://web.archive.org/web/20230927025744/https://www.gz.gov.cn/zwfw/zxfw/jtfw/content/post_9229372.html|archive-date=2023-09-27|url-status=live}}</ref> The railway would shorten the journey time between [[Guangzhou]] and [[Shanwei]] to one hour by avoiding [[Shenzhen]].<ref name=xxsb>{{Cite web|title=广汕高铁年内动工1小时直达汕尾|url=http://epaper.xxsb.com/html/content/2017-03/12/content_628030.html|access-date=2021-01-23|website=epaper.xxsb.com|archive-date=2020-01-27|archive-url=https://web.archive.org/web/20200127160931/http://epaper.xxsb.com/html/content/2017-03/12/content_628030.html|url-status=dead}}</ref> It forms part of the [[Ningbo–Guangzhou high-speed railway]], itself part of the [[Coastal corridor]] of the eight north–south routes in China's [[List of high-speed railway lines in China#"Eight Vertical and Eight Horizontal" network|"Eight Vertical and Eight Horizontal" network]].
+
+==History==
+Construction of the line began on 5 July 2017.<ref>{{Cite web|title=广汕铁路今日开工 延伸段建成后广州90分钟到汕头 |url=http://news.southcn.com/gd/content/2017-07/05/content_173836744.htm|access-date=2020-12-21|website=news.southcn.com}}</ref> It opened on 26 September 2023.<ref name=opengz />
+
+==Services==
+The services uses the [[Guangzhou–Shenzhen railway]] between [[Guangzhou East railway station|Guangzhou East]] and [[Guangzhou Xintang railway station|Guangzhou Xintang]]. A new line was constructed with a design speed of {{Cvt|250|km/h|4=0}} between Guangzhou Xintang (then Xintang) and Zengcheng. The rest of the line between Zengcheng and Shanwei has a design speed of {{Cvt|350|km/h|4=0}}.<ref>{{Cite web|date=2020-01-27|title=广州至汕尾客运专线地质勘察监理招标公告|url=http://www.china-jt.com/zbgg/37758.jhtml|access-date=2021-01-23|archive-url=https://web.archive.org/web/20200127160931/http://www.china-jt.com/zbgg/37758.jhtml|archive-date=2020-01-27}}</ref>
+
+==Stations==
+{| class="wikitable"
+! Station Name<ref name=ce>{{cite web|url=https://www.cehome.com/news/20230215/285900.shtml |date=2023-02-15|title=时速350公里！沿海高铁通道甬广高铁来了|quote=汕尾、深汕、惠东、惠州南、博罗、罗浮山、增城、新塘站}}</ref>
+! Chinese
+! [[Rapid transit in the People's Republic of China|Metro]]<br>transfers/connections
+|- style = "background:#{{rcr|CR|passenger}}; height: 2pt"
+| colspan = "11" |
+|-
+|[[Guangzhou Xintang railway station|Guangzhou Xintang]]
+|广州新塘
+|{{rint|guangzhou|13}}
+|-
+|[[Zengcheng railway station|Zengcheng]]<ref name=dayoo202208>{{cite web|title=定位穗东综合枢纽门户，广汕高铁增城南站将建集约高效枢纽核心区|url=https://news.dayoo.com/guangzhou/202208/02/139995_54323308.htm |date=2022-08-02|quote=在增城方面，广汕高铁经过新塘、仙村、石滩等镇街，设立了增城南站（现增城火车站）、新塘站两个车站|website=dayoo (大洋网)}}</ref>
+|增城
+|
+|-
+|[[Luofushan railway station|Luofushan]]
+|罗浮山
+|
+|-
+|[[Boluo railway station|Boluo]]
+|博罗
+|
+|-
+|[[Huizhou South railway station (Guangzhou–Shanwei HSR)|Huizhou South]]
+|惠州南
+|
+|-
+|[[Huidong railway station (Guangzhou–Shanwei HSR)|Huidong]]
+|惠东
+|
+|-bgcolor="lightgrey"
+|''[[Shenshan railway station (Shanwei)|Shenshan]]'' (U/C)
+|深汕
+|
+|-
+|[[Shanwei railway station|Shanwei]]
+|汕尾
+|
+|}
+
+==References==
+{{reflist}}
+
+{{Coastal corridor}}
+{{High-speed rail in the People's Republic of China}}
+
+{{DEFAULTSORT:Guangzhou-Shanwei high-speed railway}}
+[[Category:High-speed railway lines in China]]
+[[Category:Railway lines opened in 2023]]
+{{PRChina-rail-transport-stub}}

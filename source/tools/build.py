@@ -1,6 +1,6 @@
 """Build Lin Express.
 
-Reads source/template.html, source/data.json and the map images, then writes:
+Reads source/template.html, source/data_region.json and source/maps/*.jpg, then writes:
   - the installable site into the repository root (index.html, sw.js, manifest, icons)
   - a single offline file, source/build/lin-express.html (not committed)
 Run from anywhere:  python3 source/tools/build.py
@@ -14,17 +14,22 @@ def src(p): return os.path.join(SRC, p)
 def root(p): return os.path.join(ROOT, p)
 def b64(p, mime): return 'data:%s;base64,%s' % (mime, base64.b64encode(open(src(p), 'rb').read()).decode())
 
-# 1. Single self-contained file
-data = open(src('data.json')).read().replace('</', '<\\/')
-t = open(src('template.html')).read()
-t = t.replace('/*DATA*/', data)
-t = t.replace('/*GZIMG*/', b64('gz_map.jpg', 'image/jpeg'))
-t = t.replace('/*SZIMG*/', b64('sz_map.jpg', 'image/jpeg'))
+# 1. Single self-contained file (maps inlined) and the installable page (maps as separate files)
+MAPS = ['gz', 'fs', 'sz', 'dg', 'hk', 'mo']
+data = open(src('data_region.json')).read().replace('</', '<\\/')
+tpl = open(src('template.html')).read().replace('/*DATA*/', data)
 icon_inline = b64('icon.png', 'image/png')
-t = t.replace('/*ICON*/', icon_inline)
-single = t.replace('<!--PWA-->', '')
+def page(inline):
+    t = tpl
+    for m in MAPS:
+        t = t.replace('/*MAP_%s*/' % m.upper(), b64('maps/%s.jpg' % m, 'image/jpeg') if inline else 'maps/%s.jpg' % m)
+    return t.replace('/*ICON*/', icon_inline)
+single = page(True).replace('<!--PWA-->', '')
 os.makedirs(src('build'), exist_ok=True)
 open(src('build/lin-express.html'), 'w').write(single)
+os.makedirs(root('maps'), exist_ok=True)
+for m in MAPS:
+    open(root('maps/%s.jpg' % m), 'wb').write(open(src('maps/%s.jpg' % m), 'rb').read())
 
 # 2. Icons, drawn at full size
 def icon(size, name):
@@ -35,14 +40,14 @@ def icon(size, name):
 icon(180, 'apple-touch-icon.png'); icon(192, 'icon-192.png'); icon(512, 'icon-512.png')
 
 # 3. Installable page: file icons + manifest link
-h = single.replace('<link rel="apple-touch-icon" href="%s">' % icon_inline,
+h = page(False).replace('<!--PWA-->', '').replace('<link rel="apple-touch-icon" href="%s">' % icon_inline,
                    '<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png">')
 h = h.replace('<link rel="icon" href="%s">' % icon_inline, '<link rel="icon" href="icon-192.png">')
 assert 'manifest.webmanifest' in h
 open(root('index.html'), 'w').write(h)
 
 man = {"name": "Lin Express", "short_name": "Lin Express",
-       "description": "Offline metro guide for Guangzhou and Shenzhen",
+       "description": "Offline metro and train guide for Guangdong, Hong Kong and Macau",
        "id": "./", "start_url": "./", "scope": "./", "display": "standalone",
        "background_color": "#16181d", "theme_color": "#16181d",
        "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
@@ -51,11 +56,11 @@ man = {"name": "Lin Express", "short_name": "Lin Express",
 open(root('manifest.webmanifest'), 'w').write(json.dumps(man, indent=2))
 
 # 4. Service worker; its version is a hash of the app files, so any change triggers an update on phones
-files = ['index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png']
+files = ['index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'] + ['maps/%s.jpg' % m for m in MAPS]
 ver = hashlib.sha256(b''.join(open(root(f), 'rb').read() for f in files)).hexdigest()[:10]
 sw = '''// Lin Express offline cache. The version changes whenever the app changes.
 const V='lin-express-%s';
-const FILES=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./apple-touch-icon.png'];
+const FILES=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./apple-touch-icon.png',%s];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(FILES.map(u=>new Request(u,{cache:'reload'})))))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith('lin-express-')&&k!==V).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
 self.addEventListener('message',e=>{if(e.data==='skip')self.skipWaiting()});
@@ -68,6 +73,6 @@ self.addEventListener('fetch',e=>{
     return fetch(r);
   })());
 });
-''' % ver
+''' % (ver, ','.join("'./maps/%s.jpg'" % m for m in MAPS))
 open(root('sw.js'), 'w').write(sw)
 print('built version', ver)

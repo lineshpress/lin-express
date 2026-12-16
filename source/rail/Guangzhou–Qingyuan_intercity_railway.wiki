@@ -1,0 +1,232 @@
+{{Short description|Railway line in Guangdong, China}}
+{{Infobox rail line
+| box_width       = 
+| name            = Guangzhou–Qingyuan<br>intercity railway<br><small>Guangqing Intercity</small>
+| native_name     = 广清城际铁路
+| native_name_lang = zh
+| color           = {{rcr|PRDIR}}
+| logo            = PRDIR logo without text.svg
+| logo_width      = 50px
+| logo_alt        = 
+| image           = CRH6A-0632 near Letong Railway Station, PRDIR 20211024.jpg
+| image_width     = 
+| caption         = A CRH6A train near [[Letong railway station]]
+| type            = [[Regional rail]]
+| system          = [[Pearl River Delta Metropolitan Region intercity railway]]
+| status          = Operating
+| locale          = [[Guangdong]], [[China]]
+| start           = [[Guangzhou Baiyun railway station|Guangzhou Baiyun]] 
+| end             = [[Feixia railway station |Feixia]]
+| stations        = 13
+| routes          = 1
+| open            =  
+| owner           = Guangdong Pearl River Delta Intercity Railway Transit Co., Ltd.
+| operator        = [[Guangdong Intercity Railway Operation Co., Ltd.]]{{efn|name=GI|Subsidiary of Guangzhou Metro Group.}}
+| character       = 
+| depot           = Longtang Depot
+| stock           = 
+| linelength      = {{convert|57.781|km|mi|0|abbr=on}}<ref>{{cite web|url=http://finance.eastmoney.com/a/202006191527998150.html|date=2020-06-19|title=运输经营合同签订 珠三角城际开通在即}}</ref>
+| tracklength     = 
+| tracks          = 
+| gauge           = {{RailGauge|sg|al=on}}
+| electrification = 50 Hz 25,000 V
+| speed           = {{convert|200|km/h|mph|0|abbr=on}}
+| map_state       = collapsed
+| map             = {{routemap|inline=1<!--
+|title=Guangzhou-Qingyuan ICR route map
+|title-color=white
+|title-bg=#{{rcr|PRDIR}}
+|width=370px-->
+|map=
+HST~~[[Feixia railway station|Feixia]]
+HST~~''[[Feixiashan railway station|Feixiashan]]''
+HST~~[[Zhouxin railway station|Zhouxin]]
+HST~~[[Yanhu railway station|Yanhu]]
+HST~~[[Qingcheng railway station (Guangdong)|Qingcheng]]
+HST~~[[Longtangzhen railway station|Longtangzhen]]
+HST~~[[Yinzhan railway station|Yinzhan]]
+HST~~[[Shiling railway station|Shiling]]
+HST~~[[Letong railway station|Letong]]
+HST~~[[Huadu railway station|Huadu]]
+HST~~[[Shenshan railway station|Shenshan]]
+HST~~[[Jianggao railway station|Jianggao]]
+HST~~[[Baiyunhu railway station|Baiyunhu]]
+HST~~[[Guangzhou Baiyun railway station|Guangzhou Baiyun]]
+|enclosed=no}}
+}}
+
+'''Guangzhou–Qingyuan intercity railway''', also known as the Guangqing intercity railway, is a [[regional rail]] within [[Guangdong]] province, [[China]]. It will connect the provincial capital [[Guangzhou]] with [[Qingyuan]]. It is a part of the [[Pearl River Delta Metropolitan Region intercity railway]] system, with an operating top speed of {{Cvt|200|km/h|4=0}}.
+
+== History ==
+The railway was opened on November 30, 2020.<ref>{{Cite web|last=sina_mobile|date=2020-07-02|title=广清城际预计今年10月底开通|url=https://k.sina.cn/article_1655444627_62ac149302001e1e0.html|access-date=2020-08-14|website=k.sina.cn}}</ref><ref>{{Cite web|date=2020-11-30|title=2 new intercity rail lines launched in Guangdong|url=http://www.newsgd.com/news/2020-11/30/content_191780590.htm|url-status=live|archive-url=https://web.archive.org/web/20201202031804/http://www.newsgd.com/news/2020-11/30/content_191780590.htm|archive-date=2020-12-02|access-date=2020-12-02|website=NewsGD}}</ref> 
+
+On December 28, 2024, its northern extension opened.<ref>{{Cite news |author=陈荣汉 |date=2024-12-28 |title=今天通车！广清城际北延线超全指南，收好不谢→ |url=https://static.qyrb.cn/content/202412/28/c13895.html |archiveurl=https://web.archive.org/web/20241228122445/https://static.qyrb.cn/content/202412/28/c13895.html |archivedate=2024-12-28 |accessdate=2024-12-28 |work=清远日报}}</ref>
+
+On January 28, 2026,  its southern extension opened.<ref>{{Cite news |author=陈荣汉 |date=2024-12-28 |title=今天通车！广清城际北延线超全指南，收好不谢→ |url=https://static.qyrb.cn/content/202412/28/c13895.html |archiveurl=https://web.archive.org/web/20241228122445/https://static.qyrb.cn/content/202412/28/c13895.html |archivedate=2024-12-28 |accessdate=2024-12-28 |work=清远日报}}</ref>
+
+==Route==
+Starting at [[Guangzhou railway station]], a high-speed railway will be built alongside the [[Beijing–Guangzhou railway]] within the city to [[Guangzhou North railway station]]. From there to [[Qingyuan railway station]], this railway will run alongside the [[Wuhan–Guangzhou high-speed railway]] with separate platforms for each railway and three new regional stations being built in between these stations. After crossing the [[Bei River]] this railway will branch off to the west, serving two new stations in Qingyuan.
+
+==Stations==
+{| class="wikitable"
+! colspan="2"|Route
+! Station Name
+! Chinese
+! colspan="2"| Distance<br>{{small|km}}
+! [[Pearl River Delta Metropolitan Region Intercity Railway|Pearl River Delta intercity railway]] transfers/connections
+! [[Urban rail transit in China|Metro]]<br>transfers/connections
+! Location
+|- style = "background:#{{rcr|PRDIR}}; height: 2pt"
+| colspan = "9" |
+|-
+|align="center" colspan="2"|●
+| {{stl|PRDIR|Feixia}}
+| {{large|{{lang|zh-cn|飞霞}}}}
+| 0
+| 0
+| 
+|
+|rowspan="7"|[[Qingcheng District]], [[Qingyuan]]
+|-
+|-bgcolor="lightgrey"
+|align="center" colspan="2"|<!--●-->
+| Feixiashan (reserved)
+| {{large|{{lang|zh-cn|飞霞山}}}}
+| 
+| 
+| 
+|
+|-
+|align="center" colspan="2"|●
+| {{stl|PRDIR|Zhouxin}}{{ref label||01|01}} <br /> 
+| {{large|{{lang|zh-cn|洲心}}}}
+| 11
+| 11
+| 
+| 
+
+|-
+|align="center" colspan="2"|●
+| {{stl|PRDIR|Yanhu}}
+| {{large|{{lang|zh-cn|燕湖}}}}
+| 6
+| 17
+| 
+| 
+
+|-
+|align="center" colspan="2"|●
+| [[Qingcheng railway station (Guangdong)|Qingcheng]]
+| {{large|{{lang|zh-cn|清城}}}}
+|3
+|20
+| 
+| 
+
+|-
+|align="center" colspan="2"|●
+| {{stl|CR|Longtangzhen}}
+| {{large|{{lang|zh-cn|龙塘镇}}}}
+| 7
+|27
+| 
+| 
+|-
+|align="center" colspan="2"|●
+| {{stl|CR|Yinzhan}}
+| {{large|{{lang|zh-cn|银盏}}}}
+| 8
+|35
+| 
+| {{RouteBox|Qingyuan Maglev Tourist Line|Qingyuan Maglev Tourist Line|#0072e6|white|}}
+|-
+|align="center" colspan="2"|●
+| {{stl|CR|Shiling}}
+| {{large|{{lang|zh-cn|狮岭}}}}
+|12
+|48
+| 
+| 
+| rowspan="3"|[[Huadu District]], [[Guangzhou]]
+|-
+|align="center" colspan="2"|●
+| {{stl|CR|Letong}}
+| {{large|{{lang|zh-cn|乐同}}}}
+|4
+|52
+| 
+| 
+|-
+|align="center" colspan="2"|●
+| {{stl|CR|Huadu}}{{ref label||02|02}}
+| {{large|{{lang|zh-cn|花都}}}}
+|6
+|58
+| {{rint|PRD|ER}} (through service)
+| {{rint|guangzhou|metro}} {{rint|guangzhou|9}} {{rint|guangzhou|24|na}} (via [[Guangzhou North Railway Station (Metro)|Guangzhou North]])
+
+|-
+|align="center" colspan="2"|●
+| [[Shenshan railway station (Guangzhou)|Shenshan]]<!--another Shenshan railway station with different Chinese (深汕, also pronounced Shenshan) on [[Shenzhen–Shanwei high-speed railway]] in [[Shanwei]]-->
+| {{large|{{lang|zh-cn|神山}}}}
+| 
+| 
+| 
+|
+|rowspan="4"|[[Baiyun District, Guangzhou|Baiyun District]], [[Guangzhou]]
+|-
+|align="center" colspan="2"|●
+| {{stl|CR|Jianggao}}
+| {{large|{{lang|zh-cn|江高}}}}
+| 
+| 
+| 
+| {{rint|guangzhou|metro}} {{rint|guangzhou|8|na}} 
+|-
+|align="center" colspan="2"|●
+| {{stl|CR|Baiyunhu}}
+| {{large|{{lang|zh-cn|白云湖}}}}
+| 
+| 
+| 
+| 
+|-
+|align="center" colspan="2"|●
+| {{stl|CR|Guangzhou Baiyun}}
+| {{large|{{lang|zh-cn|广州白云}}}}
+| 
+| 
+| 
+| {{rint|guangzhou|metro}} {{rint|guangzhou|12}} {{rint|guangzhou|22|na}} {{rint|guangzhou|24|na}}  ({{stl|GZM|Baiyun}}) {{rint|guangzhou|8}} (via [[Shitan station|Shitan]])
+|-bgcolor="lightgrey"
+|align="center" colspan="2"|<!--●-->
+| {{stl|CR|Guangzhou}}
+| {{large|{{lang|zh-cn|广州}}}}
+| 
+| 
+| 
+| {{rint|guangzhou|metro}} {{rint|guangzhou|2}} {{rint|guangzhou|5}} {{rint|guangzhou|11|na}} {{rint|guangzhou|14|na}} {{rint|guangzhou|22|na}}
+| [[Yuexiu District]], [[Guangzhou]]
+|- style = "background:#{{rcr|PRDIR}}; height: 2pt"
+| colspan = "9" |
+|}
+* {{Note label||01|01}} The station is located near [[Qingyuan Railway Station | Qingyuan]].
+* {{Note label||02|02}} The station is located near [[Guangzhou North Railway Station | Guangzhou North]].
+
+==Notes==
+{{Notelist}}
+
+==References==
+{{reflist}}
+
+{{High-speed rail in China |state=collapsed}}
+{{Northern Guangdong transit|state=collapsed}}
+{{PRDIR lines}}
+{{Regional and commuter rail transit in China|state=collapsed}}
+{{Rapid transit in the People's Republic of China|state=collapsed}}
+{{DEFAULTSORT:Guangzhou-Qingyuan Intercity Railway}}
+[[Category:Pearl River Delta]]
+[[Category:Railway lines in China]]
+[[Category:Rail transport in Guangdong]]
+[[Category:Railway lines opened in 2020]]
+[[Category:25 kV AC railway electrification]]

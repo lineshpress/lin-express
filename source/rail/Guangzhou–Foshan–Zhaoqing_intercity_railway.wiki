@@ -1,0 +1,282 @@
+{{Short description|Railway line in China}}
+{{Infobox rail line
+| box_width                       = 
+| name                            = Guangzhou–Zhaoqing intercity railway
+| native_name                     = {{lang|zh-hans|广肇城际铁路}}
+| native_name_lang                = zh-hans
+| color                           = {{rcr|PRDIR}}
+| logo                            = PRDIR logo without text.svg
+| logo_width                      = 50px
+| image                           = Guangzhou-Zhaoqing Intercity Rail CRH6 Train Arriving at Foshanxi Railway Station Platform 19.jpg
+| image_width                     = 300px
+| image_alt                       = 
+| caption                         = A CRH6A train entering [[Foshan West railway station]]
+| type                            = [[Higher-speed rail|Higher-speed]]/[[regional rail]]
+| system                          = {{rint|cn|prdir}} [[Pearl River Delta Metropolitan Region intercity railway]]
+| status                          = Operational
+| locale                          = {{plainlist|
+*'''[[Guangdong province]]''':
+*[[Guangzhou]]
+*[[Foshan]]
+*[[Zhaoqing]]
+}}
+| start                           = {{rws|Zhaoqing}}
+| end                             = {{rws|Panyu}}
+| stations                        = 16
+| routes                          = 1
+| open                            = {{start date and age|2016|03|30|df=y}}
+| owner                           = 
+| operator                        = {{rint|cn|rail}} [[China Railway Guangzhou Group|CR Guangzhou]] (until 23 January 2024)<br>
+[[Guangdong Intercity]] (since 23 January 2024<ref name="takeover">{{Cite news |url=https://pc.nfapp.southcn.com/41180/8536490.html |title=莞惠城际，由广州地铁集团接管运营！ |author=Ou Yaqin | language=zh |work=南方日报 |date=2024-01-24 |accessdate=2024-01-24 |archiveurl=https://web.archive.org/web/20240124035758/https://pc.nfapp.southcn.com/41180/8536490.html |archivedate=2024-01-24 |url-status=live}}</ref>)
+| character                       = 
+| depot                           = 
+| stock                           = [[China Railways CRH6|CRH6]]
+| linelength                      = {{convert|117.68|km|mi|0|abbr=on}}
+| tracklength                     = 
+| tracks                          = 
+| gauge                           = {{track gauge|sg|allk=on}}
+| old_gauge                       = 
+| load_gauge                      = 
+| minradius                       = 
+| maxincline                      = 
+| racksystem                      = 
+| routenumber                     = 
+| electrification                 = {{25 kV 50 Hz}} ([[Overhead line]])
+| speed                           = {{convert|200|km/h|mph|0|abbr=on}}
+| elevation                       = 
+| website                         = 
+| map                             = 
+| map_state                       = 
+}}
+{{routemap
+|title=Guangzhao ICR route map
+|title-color=white
+|title-bg=#2a59a7
+|width=370px
+|map=
+\\utCONTg ~~ ~~ ~~ ~~ {{rmr|L=U|[[Guangzhou–Foshan circular intercity railway|Guangzhou-Foshan East Ring ICR]] to {{stl|PRDIR|Huadu}}}}
+\\\utABZg+l\utCONTfq~~ ~~ ~~ ~~{{rmr|R=R|[[Guangzhou–Huizhou intercity railway|Guangzhou-Huizhou ICR]] to {{stl|PRDIR|Xiaojinkou}}}}
+\BLc2\KBL3!~utBHF~~0~~{{stl|PRDIR|Panyu}}
+\\KBL1!~hBHF+l\umtKRZh!~BLc4\hCONTfq~~ ~~ ~~[[Guangzhou South railway station|Guangzhou South]]
+\hSTR!~MFADEf\utSTR
+\\utpBHF~~5~~{{stl|PRDIR|Chencun}}
+\\uhtSTRe
+\\uhpBHF~~11~~{{stl|PRDIR|Beijiao West}}
+\\uhtSTRa
+\\utpBHF~~16~~{{stl|PRDIR|Shunde North}}
+\\uhtSTRe
+\\uhpBHF~~26~~{{stl|PRDIR|Zhangcha}}
+\STR!~MFADEg\uhtSTRa
+\STR2!~uhSTRc2\uhtSTR3e
+uKDSTa\uhSTR+1\hSTR+4a!~uhSTRc4~~ ~~ Foshan West ICR EMU Depot
+uhSTRa\uhKRWg+l\hKRWgr~~ ~~ ~~ ~~ Chord line with [[Nanning–Guangzhou high-speed railway|Nanning-Guangzhou HSR]]
+uhKRWl\uhKRWg+r\hSTR~~ ~~ ~~ ~~{{BSsplit|line=1|Shared with [[Guangzhou–Foshan circular intercity railway|Guangzhou-Foshan South Ring ICR]]|Guangzhou-Zhaoqing ICR}}
+\uhBHF!~HUBaq\hBHF!~HUBeq~~37~~{{stl|PRDIR|Foshan West}}
+\uexhCONTgq\uehABZgr\hKRWl\hKRW+r~~ ~~ ~~ ~~{{rmr|L=L|[[Guangzhou–Foshan circular intercity railway|Guangzhou-Foshan West Ring ICR]] to {{stl|PRDIR|Huadu}}}}
+\\uhpBHF\\hSTR!~MFADEf~~45~~{{stl|PRDIR|Shishan}}
+uhpBHF~~49~~{{stl|PRDIR|Shishan North}}
+uhBHF~~55~~{{stl|PRDIR|Sanshui North}}
+uhTUNNEL2~~ ~~Yunshan Tunnel
+uhpBHF~~66~~{{stl|PRDIR|Yundonghai}}
+uhBHF~~72~~{{stl|PRDIR|Dawang}}
+\\uhpBHF\\STR!~MFADEg~~78~~{{stl|PRDIR|Sihui}}
+\CONTgq\umhKRZ!~BLc2\KBL3!~BHFq\STRr~~ ~~ ~~ ~~{{rmr|L=L|{{BSsplit|split=1|[[Nanning–Guangzhou high-speed railway|Nanning-Guangzhou HSR]] to [[Nanning railway station|Nanning]]|[[Guiyang–Guangzhou high-speed railway|Guiyang-Guangzhou HSR]] to [[Guiyang East railway station|Guiyang East]]}}}}
+\KBL1!~uhBHF\BLc4~~91~~{{stl|PRDIR|Dinghu East}}~~[[Zhaoqing East railway station|Zhaoqing East]]
+uhSTR
+uhpBHF~~100~~{{stl|PRDIR|Dinghushan}}
+uhTUNNEL2~~ ~~ Lingshan Tunnel
+uhpBHF~~111~~{{stl|PRDIR|Duanzhou}}
+CONTg\uhSTRe\~~ ~~ ~~ ~~{{rmr|L=U|[[Guangzhou–Maoming railway]] to [[Jiebian railway station|Jiebian]]|[[Maoming West railway station|Maoming West]]|R=D}}
+BLaq!~BHF\BLeq!~uKBHFe\~~118~~{{stl|PRDIR|Zhaoqing}}
+CONTf\\
+}}
+'''Guangzhou–Zhaoqing intercity railway''', also known as '''Guangzhao intercity railway''' or '''Foshan–Zhaoqing intercity railway''', is a [[Regional rail|regional railway]] within [[Guangdong]] province, [[China]]. It connects between [[Foshan]] and [[Zhaoqing]], with through trains to [[Guangzhou]], the capital of Guangdong province. It is a part of the [[Pearl River Delta Metropolitan Region intercity railway]] network. It commenced operations on March 30, 2016.<ref name="open">{{cite news|url=http://news.sina.com.tw/article/20160329/16605813.html|title=廣佛肇城軌擬明日開通|publisher=Sina|date=2016-03-29|url-status=dead|archive-url=https://web.archive.org/web/20160412215220/http://news.sina.com.tw/article/20160329/16605813.html|archive-date=2016-04-12}}</ref>
+
+==Overview==
+From Guangzhou to Foshan, the line is {{Cvt|53|km}} long,<ref name=st3 /> and it continues for another {{Cvt|112.9|km}} to Zhaoqing. Between Guangzhou and Foshan, the line has a westerly heading.<ref name=st3 /> From [[Foshan West railway station]], the line continues west through Shishan Town in [[Nanhai District]], across Shishan Industrial Park, over the [[Guangzhou–Zhuhai railway]] and entering [[Sanshui District]]. The line then crosses the [[Bei River]] and passes through the Zhaoqing High-tech Industrial Development Zone. The line then turns southwest, crossing the Sui river, the [[Guangzhou–Maoming Railway]] and State Road 321, and passes through [[Dinghu District]] before reaching [[Zhaoqing]].<ref>{{cite news| url=http://news.dayoo.com/guangdong/200907/01/53873_9702584.htm| title=广佛肇城际或10月开工 全程拟设10个车站| date=July 1, 2009| url-status=dead| archive-url=https://web.archive.org/web/20140429185948/http://news.dayoo.com/guangdong/200907/01/53873_9702584.htm| archive-date=April 29, 2014}}</ref><ref>{{cite web| url=http://www.citygf.com/FSNews/FS_002008/201203/t20120321_3137188.html| title=广佛肇城轨力争明年建成通车| date=March 21, 2012| url-status=dead| archive-url=https://web.archive.org/web/20150923204244/http://www.citygf.com/FSNews/FS_002008/201203/t20120321_3137188.html| archive-date=September 23, 2015}}</ref> The line has 19 stations, 8 between Guangzhou and Foshan,<ref name=st3/> and 11 between Foshan and Zhaoqing. The line is connected to the [[Guiyang–Guangzhou high-speed railway]] and the [[Nanning–Guangzhou high-speed railway]]. The operational speed on the line is {{Cvt|200|km/h|4=0}}.<ref name=G1>{{cite news| url=http://news.dayoo.com/guangzhou/201210/12/73437_26687882.htm| title=记者深入18米地下探营广佛肇城轨施工现场| date=October 12, 2012| url-status=dead| archive-url=https://web.archive.org/web/20150405000606/http://news.dayoo.com/guangzhou/201210/12/73437_26687882.htm| archive-date=April 5, 2015}}</ref>
+
+==History==
+Construction of the Foshan and Sanshui segments of the line started on September 29, 2009<ref>{{citation| title=广佛肇轻轨佛山段今天动工_佛山电视台新闻中心| date=September 29, 2009}}</ref> and June 18, 2010 respectively.<ref>{{cite news| url=http://big5.xinhuanet.com/gate/big5/gd.xinhuanet.com/dishi/2010-06/18/content_20098164.htm| archive-url=https://web.archive.org/web/20151222212813/http://big5.xinhuanet.com/gate/big5/gd.xinhuanet.com/dishi/2010-06/18/content_20098164.htm|url-status=dead| archive-date=December 22, 2015| title=佛肇城際軌道三水段動 2013年建成通車| date=June 18, 2010| website=Xinhua}}</ref> As of April 20, 2011, the planned terminus was tentatively set at Dachong railway station.<ref>{{cite news| url=http://news.dayoo.com/zhaoqing/201104/20/73668_104106402.htm| title=广佛肇城际轨道终点暂定大冲| date=April 20, 2011| url-status=dead| archive-url=https://web.archive.org/web/20150604093342/http://news.dayoo.com/zhaoqing/201104/20/73668_104106402.htm| archive-date=June 4, 2015}}</ref>
+
+On March 8, 2012 the line was renamed from "Foshan–Zhaoqing intercity railway" to "Guangzhou–Zhaoqing intercity railway". Plans for the line were also revised to extend the line to Guangzhou South railway station.<ref>{{cite web| url=http://gcontent.oeeee.com/5/3c/53c04118df112c13/Blog/2f1/d46b60.html| title="佛肇城轨"更名"广佛肇城轨"| date=March 8, 2012| url-status=dead| archive-url=https://web.archive.org/web/20150604054202/http://gcontent.oeeee.com/5/3c/53c04118df112c13/Blog/2f1/d46b60.html| archive-date=June 4, 2015}}</ref>
+
+In July 2012, the plans were revised yet again, with the line being extended to [[Zhaoqing railway station]]. The route for this section was determined by September 2012.<ref>{{cite web| url=http://newhouse.fs.soufun.com/house/2012-07-31/8210411.htm| title=广佛肇城轨规划或有新变化 西部终点站延至肇庆火车站| date=July 31, 2012| url-status=dead| archive-url=https://archive.today/20130104175418/http://newhouse.fs.soufun.com/house/2012-07-31/8210411.htm| archive-date=January 4, 2013}}</ref><ref>{{cite web| url=http://www.gd-info.gov.cn/shtml/zhaoqing/zxgg/2012/09/04/65531.shtml| title=广佛肇城轨城区段设端州（大冲）及肇庆（火车站）两个站| date=September 4, 2012| access-date=January 14, 2015| archive-url=https://web.archive.org/web/20151223004435/http://www.gd-info.gov.cn/shtml/zhaoqing/zxgg/2012/09/04/65531.shtml| archive-date=December 23, 2015| url-status=dead}}</ref>
+
+Construction of the Dachong elevated viaduct started on December 18, 2012,<ref>{{cite web| url=http://www.xjrb.net/news_view.asp?id=133136| title=广佛肇城际轨道大冲特大桥动工| date=December 18, 2012| url-status=dead| archive-url=https://archive.today/20130502155151/http://www.xjrb.net/news_view.asp?id=133136| archive-date=May 2, 2013}}</ref> and construction of the Guangzhou-Foshan segment of the line started in 2013.<ref name="st3">{{cite web| url=http://news.dayoo.com/guangzhou/201303/16/73437_29533512.htm| title=广佛肇城轨站点确定 未来将连接广州南站| date=March 16, 2013| url-status=dead| archive-url=https://web.archive.org/web/20150604140533/http://news.dayoo.com/guangzhou/201303/16/73437_29533512.htm| archive-date=June 4, 2015}}</ref> The line commenced operations on March 30, 2016.<ref name="open" />
+
+On 10 April 2021, service patterns were changed and through running between Zhaoqing and [[Shenzhen Airport railway station|Shenzhen Airport]] was introduced.<ref>{{cite web|date=10 April 2021|title=穗深城际铁路沿线新增站点 直通深圳肇庆|trans-title=Guangzhou–Shenzhen intercity railway added a new station, leads directly to Shenzhen and Zhaoqing|url=http://news.southcn.com/gd/content/2021-04/10/content_192312771.htm|access-date=10 April 2021|publisher=南方网|language=zh}}</ref><ref>{{Cite web|date=8 April 2021|title=广深城际将开通一站直达快车|trans-title=Guangzhou-Shenzhen railway will open direct non-stop trains|url=http://www.gd.xinhuanet.com/newscenter/2021-04/08/c_1127304965.htm|archive-url=https://web.archive.org/web/20210408042253/http://www.gd.xinhuanet.com/newscenter/2021-04/08/c_1127304965.htm|archive-date=April 8, 2021|url-status=live|access-date=10 April 2021|website=Xinhua News|language=zh}}</ref>
+
+On 11 October 2023, due to construction of [[Guangzhou–Zhanjiang high-speed railway|Guangzhan HSR]], service pattern has been shorten back to serve between Zhaoqing and Foshan West.<ref>{{Cite news |author=刘倩 |date=2023-10-10 |title=广佛肇城际列车10月11日起将不进出广州站 |url=https://pc.nfapp.southcn.com/11389/8182071.html |archiveurl=https://web.archive.org/web/20231010140608/https://pc.nfapp.southcn.com/11389/8182071.html |archivedate=2023-10-10 |accessdate=2023-10-10 |work=南方日报 |url-status=live}}</ref>
+
+On 1 November 2023, [[Guangdong Intercity]] got operation license of Guangzhao intercity railway.<ref>{{Cite web |date=2023-11-01 |title=国家铁路局行政许可决定书（国铁许准字〔2023〕第373号) |url=https://www.nra.gov.cn/xxgk/gkml/ztjg/xzxk/xkgg/202312/t20231219_343986.shtml |url-status=live |archive-url=https://web.archive.org/web/20231221113041/https://www.nra.gov.cn/xxgk/gkml/ztjg/xzxk/xkgg/202312/t20231219_343986.shtml |archive-date=2023-12-21 |access-date=2023-12-21 |website=[[National Railway Administration]]}}</ref> Takeover of operations completed in 23 January 2024.<ref name=takeover />
+
+On 22 May 2024, Guangdong Intercity further got operation license of section between Foshan West and Panyu.<ref>{{Cite web |date=2024-05-22 |title=国家铁路局行政许可决定书（国铁许准字〔2024〕第147号) |url=https://www.nra.gov.cn/xxgk/gkml/ztjg/xzxk/xkgg/202405/t20240524_345267.shtml |url-status=live |archive-url=https://archive.today/20240524055012/https://www.nra.gov.cn/xxgk/gkml/ztjg/xzxk/xkgg/202405/t20240524_345267.shtml |archive-date=2024-05-24 |access-date=2024-05-24 |website=国家铁路局}}</ref> This section is opened for service on 26 May.<ref>{{Cite news |author=郑慧梓 |date=2024-05-24 |title=为大湾区一小时生活圈提速！广东城际"四线"将于5月26日贯通 |url=https://pc.nfnews.com/38/8902328.html |archiveurl=https://web.archive.org/web/20240524100550/https://pc.nfnews.com/38/8902328.html |archivedate=2024-05-24 |accessdate=2024-05-24 |work=南方日报 |url-status=live}}</ref>
+
+==Stations==
+* The line shares tracks with the [[Guangzhou–Foshan circular intercity railway|Guangfo Circular]] intercity railway between [[Panyu railway station|Panyu]] and [[Foshan West railway station|Foshan West]].
+{| class="wikitable"
+! rowspan="2" | Station<br>№
+! colspan="2" | Station Name
+! rowspan="2" colspan="2"| Distance<br>{{small|km}}
+! rowspan="2" | [[Pearl River Delta Metropolitan Region Intercity Railway|PRD MIR]] ([[China Railway|CR]] C-train)<br>transfers/connections
+! rowspan="2" | [[Rapid transit in the People's Republic of China|Metro]]<br>transfers/connections
+! rowspan="2" | Location
+|-
+! {{small|English}}
+! {{small|Chinese}}
+|- style = "background:#{{rcr|PRDIR}}; height: 2pt"
+| colspan = "9" |
+|-
+| colspan= "8" | {{center|''↑ through train to [[Guangzhou–Huizhou intercity railway]]'' {{rint|PRD|GH}} ''and [[Guangzhou East Ring intercity railway]]'' {{rint|PRD|ER}}}}
+|-
+| PYA
+| {{stl|CR|Panyu}}
+| {{large|{{lang|zh-cn|番禺}}}}
+| 0.00
+| 0.00
+| {{rint|PRD|ER}} (through service)<br>{{nowrap|{{rint|cn|rail|link=Guangzhou South railway station}} [[Guangzhou South railway station|IZQ]]}} {{rint|PRD|Guangzhu}}
+| {{rint|guangzhou|metro}} {{rint|guangzhou|2}} {{rint|guangzhou|7}} {{rint|guangzhou|22}}<br />{{rint|foshan|metro}} {{rint|foshan|2}}<br /> ({{stl|CR|Guangzhou South}})
+| [[Panyu, Guangzhou|Panyu]], [[Guangzhou]]
+|-
+| CVA
+| {{stl|CR|Chencun}}
+| {{large|{{lang|zh-cn|陈村}}}}
+| 3.92
+| 3.92
+| rowspan=5 | {{rint|PRD|GFC|na}}
+| {{rint|guangzhou|metro}} {{rint|guangzhou|7}}
+| rowspan=3 | [[Shunde, Foshan|Shunde]], [[Foshan]]
+|-
+| BJA
+| {{stl|CR|Beijiao West}} {{small|(Beijiaoxi)}}
+| {{large|{{lang|zh-cn|北滘西}}}}
+| 6.63
+| 10.55
+| {{rint|foshan|metro}} {{rint|foshan|3}}
+|-
+| SVA 
+| {{stl|CR|Shunde North}} {{small|(Shundebei)}}
+| {{large|{{lang|zh-cn|顺德北}}}}
+| 5.21
+| 15.76
+| {{rint|foshan|metro}} {{rint|guangzhou|gf}} {{rint|foshan|3}}<br />({{stl|FSM|Dongping}})
+|-
+| ZAA
+| {{stl|CR|Zhangcha}}
+| {{large|{{lang|zh-cn|张槎}}}}
+| 9.48
+| 25.24
+| {{rint|foshan|metro}} {{rint|foshan|2}}
+| [[Chancheng, Foshan|Chancheng]], [[Foshan]]
+|-
+|FOQ
+|{{stl|CR|Foshan West}} {{small|(Foshanxi)}}
+|{{large|{{lang|zh-cn|佛山西}}}}
+|11.18
+|36.42
+|{{rint|foshan|metro}} {{rint|foshan|3}} {{rint|foshan|4|na}}
+| rowspan=3 | [[Nanhai, Foshan|Nanhai]], [[Foshan]]
+|-
+| KSQ
+| {{stl|CR|Shishan}}
+| {{large|{{lang|zh-cn|狮山}}}}
+| 8.10
+| 44.52
+| 
+| 
+|-
+| NSQ
+| {{stl|CR|Shishan North}} {{small|(Shishanbei)}}
+| {{large|{{lang|zh-cn|狮山北}}}}
+| 3.75
+| 48.27
+| 
+| 
+|-
+| ARQ
+| {{stl|CR|Sanshui North}} {{small|(Sanshuibei)}}
+| {{large|{{lang|zh-cn|三水北}}}}
+| 6.37
+| 54.64
+| 
+| 
+| rowspan = "2" | [[Sanshui District|Sanshui]], [[Foshan]]
+|-
+| NAQ
+| {{stl|CR|Yundonghai}}
+| {{large|{{lang|zh-cn|云东海}}}}
+| 11.17
+| 65.81
+| 
+| 
+|-
+| WWQ
+| {{stl|CR|Dawang}}
+| {{large|{{lang|zh-cn|大旺}}}}
+| 5.93
+| 71.74
+| 
+| 
+| [[Gaoyao District|Gaoyao]], [[Zhaoqing]]
+|-
+| AHQ
+| {{stl|CR|Sihui}}
+| {{large|{{lang|zh-cn|四会}}}}
+| 6.33
+| 78.07
+| 
+| 
+| [[Sihui]], [[Zhaoqing]]
+|-
+| UWQ
+| {{stl|CR|Dinghu East}} {{small|(Dinghudong)}}
+| {{large|{{lang|zh-cn|鼎湖东}}}}
+| 12.28
+| 90.35
+| 
+| 
+| rowspan = "2" | [[Dinghu District|Dinghu]], [[Zhaoqing]]
+|-
+| NVQ
+| {{stl|CR|Dinghushan}}
+| {{large|{{lang|zh-cn|鼎湖山}}}}
+| 9.13
+| 99.48
+| 
+| 
+|-
+| WZQ
+| {{stl|CR|Duanzhou}}
+| {{large|{{lang|zh-cn|端州}}}}
+| 10.70
+| 110.18
+| 
+| 
+| rowspan = "2" | [[Duanzhou District|Duanzhou]], [[Zhaoqing]]
+|-
+| ZVQ
+| {{stl|CR|Zhaoqing}}
+| {{large|{{lang|zh-cn|肇庆}}}}
+| 7.50
+| 117.68
+| 
+| 
+|- style = "background:#{{rcr|PRDIR}}; height: 2pt"
+| colspan = "9" |
+|}
+
+==References==
+{{Reflist}}
+
+{{High-speed rail in China |state=collapsed}}
+{{Northern Guangdong transit}}
+{{PRDIR lines}}
+{{Regional and commuter rail transit in China|state=collapsed}}
+{{Rapid transit in the People's Republic of China|state=collapsed}}
+
+{{DEFAULTSORT:Guangzhou-Foshan-Zhaoqing intercity railway}}
+[[Category:Pearl River Delta]]
+[[Category:Rapid transit in China]]
+[[Category:High-speed railway lines in China]]
+[[Category:Rail transport in Guangdong]]
+[[Category:Railway lines opened in 2016]]

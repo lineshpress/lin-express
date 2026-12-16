@@ -1,0 +1,112 @@
+{{Infobox rail line
+| box_width       = 
+| name            = {{nowrap|Zhangzhou–Shantou high-speed railway}}<br>{{lang-zh|s=漳汕高速铁路|p=Zhāng shàn gāosù tiělù|t=漳汕高速鐵路}}
+| color           = 
+| logo            = 
+| logo_width      = 180px
+| logo_alt        = 
+| image           = 
+| image_width     = 
+| image_alt       = 
+| caption         = 
+| type            = 
+| system          = 
+| status          = Under construction
+| locale          = [[Zhangzhou]], [[Fujian]]; [[Chaozhou]], [[Shantou]], [[Guangdong]]
+| start           = {{rws|Zhangzhou}}
+| end             = {{rws|Shantou}}
+| stations        = 7
+| routes          = 
+| daily_ridership = 
+| ridership2      = 
+| open            = 
+| close           = 
+| owner           = [[China Railway]]
+| operator        = *[[China Railway Nanchang Group|CR Nanchang Group]]
+*[[China Railway Guangzhou Group|CR Guangzhou Group]]
+| character       = 
+| depot           = 
+| stock           = 
+| linelength      = {{cvt|176|km}}
+| tracklength     = 
+| tracks          = 2
+| gauge           = {{track gauge|sg}}
+ | speed         = {{convert|350|kph}} (design speed)
+ | minradius     = {{cvt|7000|m}} (normal)<br/>{{cvt|5500|m}} (difficult)
+ | maxincline    = 2.0% (normal)<br/>2.5% (difficult)
+ | electrification = {{25 kV 50 Hz}} ([[overhead line]])
+| elevation       = 
+| website         = 
+| map             = {{Zhangzhou–Shantou high-speed railway RDT}}
+| map_state       = collapsed
+}}
+The '''Zhangzhou–Shantou high-speed ​​railway''', abbreviated as '''Zhangshan high-speed ​​Railway''' ({{zh|s=漳汕高速铁路|p=Zhāng shàn gāosù tiělù|t=漳汕高速鐵路}}) or '''Yongguang high-speed ​​railway, Zhangshan Section''', is a high-speed railway being built in China that will connect [[Zhangzhou]] in [[Fujian]] province and [[Shantou]] in [[Guangdong]] province. It forms part of the [[Ningbo–Guangzhou high-speed railway]], itself part of the [[Coastal corridor]] of the eight north–south routes in China's [[List of high-speed railway lines in China#"Eight Vertical and Eight Horizontal" network|"Eight Vertical and Eight Horizontal" network]].<ref>{{cite news|title=漳汕高铁预计5月开工 建成后将与福厦高铁无缝连接 |trans-title=The Zhangshan high-speed railway is expected to start construction in May and will be seamlessly connected with the Fuzhou-Xiamen High-speed Railway upon completion |url=https://news.xmnn.cn/xmxw/202302/t20230217_64223.html|newspaper=Xiamen Evening News|date=17 February 2023|access-date=15 December 2026 |language=zh |archive-date=18 February 2023 |archive-url=https://web.archive.org/web/20230218060131/https://news.xmnn.cn/xmxw/202302/t20230217_64223.html}}</ref><ref>{{cite web |title=汕汕铁路开工建设，粤东铁路建设有序推进 |trans-title=Construction of the Zhangzhou–Shantou railway has commenced, and railway construction in eastern Guangdong is progressing in an orderly manner |url=http://drc.gd.gov.cn/gzyw5618/content/post_1998870.html |publisher=Guangdong Provincial Development and Reform Commission |access-date=15 December 2026 |language=zh  |archive-date=7 April 2022 |archive-url=https://web.archive.org/web/20220407110510/http://drc.gd.gov.cn/gzyw5618/content/post_1998870.html }}</ref> The line starts from [[Zhangzhou railway station|Zhangzhou station]] in the north, connecting to the [[Fuzhou–Xiamen high-speed railway]]. It passes through [[Raoping County]] in [[Chaozhou]] City, Guangdong Province, and ends at [[Shantou railway station|Shantou station]], connecting with the [[Shantou–Shanwei high-speed railway|Shantou–Shanwei HSR]]. The overall direction is from northeast to southwest. There are a total of 7 stations along the line. Among them, the existing Zhangzhou station and [[Zhangpu railway station|Zhangpu station]] are reconstructed stations. The Shantou station project is being undertaken by the Zhangzhou–Shantou railway company. The main line is {{cvt|176.007|km}}-long, with 88.31% of the line composed of bridges and tunnels and a design speed of {{cvt|350|km/h}}.<ref>{{cite book |title=新建漳州至汕头高速铁路（广东段）站前工程施工总价承包招标公告 |trans-title=Tender Announcement for the General Contract (Lump-Sum Price) for Pre-Station Construction Works of the Newly-Built Zhangzhou–Shantou high-speed railway (Guangdong Section)|publisher=Guangzhou Public Resource Trading Center|date=25 December 2023|language=zh }}</ref>
+
+The total estimated cost of the project is [[Renminbi|RMB]] 40.07 billion. The Fujian section is constructed and managed by the {{ill|Southeast Coastal Railway Fujian Company|zh|东南沿海铁路福建公司}}, while the Guangdong section is managed by the {{ill|Guangshan Railway Company|zh|广汕铁路公司}}. The project is funded by [[China Railway]] and local governments. After completion, the [[China Railway Nanchang Group]] and he [[China Railway Guangzhou Group]] will be entrusted with transportation management respectively. The project started on 4 February 2024<ref>{{cite news|title=漳汕高铁开工建设 黄坤明宣布开工 周祖翼推杆启动 王伟中赵龙出席活动 |trans-title=Construction of the Zhangzhou-Shantou high-speed railway commenced. Huang Kunming announced the start of construction, Zhou Zuyi initiated the project, and Wang Weizhong and Zhao Long attended the event|url=https://news.southcn.com/node_35b24e100d/076ec67ea2.shtml|newspaper=Guangnan Daily |date=4 February 2024 |access-date=15 December 2026 |language=zh }}</ref> and is scheduled to be completed on 31 July 2028.<ref>{{cite book |title=新建漳州至汕头高速铁路（广东段）站前工程施工总价承包招标补充公告 |trans-title=Supplementary Announcement for the Tender of the Lump-Sum Price Contract for Pre-Station Construction Works of the Newly Constructed Zhangzhou–Shantou high-speed railway (Guangdong Section) | publisher=Guangzhou Public Resource Trading Center |date=19 January 2024 |language=zh }}</ref>
+
+==History==
+On 31 August 2022, the environmental impact assessment information of the Zhangzhou–Shantou high-speed ​​railway was disclosed for the first time.<ref name="hp1">{{cite web |title=漳州至汕头铁路首次环境影响评价信息公开 |trans-title=Disclosure of Initial Environmental Impact Assessment Information for the Zhangzhou–Shantou Railway |url=https://www.shantou.gov.cn/stsjtysj/gkmlpt/content/2/2112/post_2112760.html#3476 |publisher=Shantou Municipal Transportation Bureau |access-date=16 December 2026 |language=zh  |date=31 August 2022}}</ref> In January 2023, the National Development and Reform Commission approved the feasibility study report for the construction of the line.<ref>{{Cite press release |publisher=Nanchang Public Resource Trading Center, Jiangxi Province |date=16 February 2023 |title=新建漳州至汕头高速铁路（福建段）施工图审核招标公告 |trans-title=Tender Announcement for the Review of Construction Drawings for the Newly Constructed Zhangzhou–Shantou high-speed railway (Fujian Section) |language=zh}} </ref> The preliminary design was jointly approved by the China State Railway Group, the Fujian Provincial People's Government and the Guangdong Provincial People's Government in December.<ref>{{cite press release |title=新建漳州至汕头高速铁路（福建段）站前工程ZSZQ-1~4及ZSZQSN标段施工总价承包招标公告 |trans-title=Announcement of Bidding for the Construction of the New Zhangzhou–Shantou high-speed railway (Fujian Section) — General Contract for Station-Front Works (Sections ZSZQ-1–4 and ZSZQSN) |publisher=Jiangxi Public Resource Trading Network |date=25 December 2023|language=zh }}</ref> The construction of the line began on 4 February 2024.<ref>{{cite news |title=漳汕高铁正式开工建设 |trans-title=Construction of the Zhangzhou-Shantou high-speed railway officially begins |url=http://www.news.cn/local/20240204/2e197b96c576471c9fa1b515cf283031/c.html |publisher=Xinhua News Agency |access-date=16 December 2026 |language=zh  |date=4 February 2024 |archive-date=4 February 2024 |archive-url=https://web.archive.org/web/20240204105356/http://www.news.cn/local/20240204/2e197b96c576471c9fa1b515cf283031/c.html }}</ref> On 18 July 2025, the main trestle of the Zhangjiang Bay Cross-Sea Bridge was completed.<ref>{{cite news|title=漳江湾跨海特大桥海上主栈桥完工|trans-title=Main Offshore Trestle Bridge for the Zhangjiang Bay Cross-Sea Mega-Bridge Completed |publisher=Zhangzhou Municipal People's Government|language=zh }}</ref> The Majinshan Tunnel was completed on 21 January 2026. This was the first tunnel to be completed on the entire line.<ref>{{cite press release |title=漳汕高铁全线首座隧道贯通 |trans-title=First tunnel on the entire Zhangzhou-Shantou high-speed railway line completed |date=22 January 2026|publisher=China Railway 12th Bureau Group |language=zh }}</ref>
+
+== Stations ==
+{{start box|style=text-align:center;}} 
+! Station name
+! colspan=3 | Location
+! Opening date
+! Connecting railways
+! Urban rail transit connections
+|-
+| colspan=7 align="center" style="background-color:blue;color:#FFFFFF;" |'''Zhangzhou–Shantou high-speed railway'''
+|- align="center"
+! {{rws|Zhangzhou}}
+| rowspan=4 | [[Fujian]]
+| rowspan=4 | [[Zhangzhou]]
+| [[Longhai, Zhangzhou|Longhai]]
+| 29 June 2012
+| align=left | {{rint|cn|rail}} [[Hangzhou–Fuzhou–Shenzhen railway]]<br />{{rint|cn|rail}} [[Longyan–Xiamen railway]]
+| align=left | 
+|- align="center"
+! {{rws|Zhangpu}}
+| [[Zhangzhou]]
+| 28 December 2013
+| align=left | {{rint|cn|rail}} [[Hangzhou–Fuzhou–Shenzhen railway]]
+| align=left | 
+|- align="center"
+! Dongshanxian
+| [[Dongshan County|Dongshan]]
+| rowspan=4 | under construction
+| align=left | 
+| align=left | 
+|- align="center"
+! Zhaoannan
+| [[Zhao'an County|Zhao'an]]
+| align=left | 
+| align=left | 
+|- align="center"
+! Raoping South
+| rowspan=3 | [[Guangdong]]
+| [[Chaozhou]]
+| [[Raoping County|Raoping]]
+| align=left | 
+| align=left | 
+|- align="center"
+! Shantou East
+| rowspan=4 | [[Shantou]]
+| [[Chenghai, Shantou|Chenghai]]
+| align=left | 
+| align=left | 
+|- align="center"
+! {{rws|Shantou}}
+| [[Longhu, Shantou|Longhu]]
+| 28 December 1995
+| align=left | {{rint|cn|rail}} [[Meizhou–Chaoshan high-speed railway|Meizhou–Chaoshan HSR]]<br />{{rint|cn|rail}} ''[[Eastern Guangdong intercity railway|Eastern Guangdong ICR]]''<br />{{rint|cn|rail}} ''Guang'ao Port Area Railway''
+| align=left | ''[[Shantou Metro]]'' (proposed): ''{{RouteBox|1|Line 1 (Shantou Metro)|#ea0907}}'' and ''{{RouteBox|2|Line 2 (Shantou Metro)|#031e5a}}'' 
+|}
+
+== References ==
+{{Reflist}}
+
+{{Coastal corridor}}
+{{High-speed rail in the People's Republic of China}}
+
+{{DEFAULTSORT:Zhangzhou-Shantou high-speed railway}}
+[[Category:High-speed railway lines in China]]

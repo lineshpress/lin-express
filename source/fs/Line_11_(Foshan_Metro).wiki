@@ -1,0 +1,180 @@
+{{Short description|Planned rapid transit line in China}}
+{{Infobox rail line
+| box_width        = 
+| name             = Line 11
+| color            = {{rcr|Foshan Metro|11}}
+| logo             = {{huge|{{rint|foshan|11}}}}
+| logo_width       = 
+| image            = 
+| image_width      = 280px
+| caption          = 
+| type             = [[Rapid transit]]
+| system           = [[Foshan Metro]] (FMetro)
+| status           = Under Planning
+| locale           = [[Guangzhou]] <small>([[Liwan District|Liwan]] district)</small> and [[Foshan]] <small>([[Nanhai District|Nanhai]] and [[Shunde District|Shunde]] districts)</small><br>[[Guangdong]]
+| start            = {{stl|Guangzhou Metro|Hedong East}}
+| end              = {{stl|Foshan Metro|Xijiao}}
+| stations         = 21
+| routes           = 1
+| open             = 
+| owner            = [[Foshan Metro Group]]
+| operator         = 
+| character        = Underground and elevated
+| depot            = 
+| stock            = 
+| linelength       = {{convert|39.6|km|mi||abbr=on}} (Phase 1)
+| tracklength      = 
+| tracks           = 2
+| gauge            = {{track gauge|sg}}
+| speed            = {{convert|100|km/h|mph|0|abbr=on}}
+| map              = 
+| map_state        = 
+}}
+'''Line 11 of [[Foshan Metro]] (FMetro)''' ({{zh|s=佛山地铁11号线|p=Fóshān Dìtiě Shíyīhàoxiàn}}) is a line under planning in [[Foshan]]. The line will run in a north–south direction, connecting Hedong East in [[Liwan District]] in [[Guangzhou]] with Xijiao in [[Shunde District]], with 21 stations and {{convert|39.6|km|mi||abbr=on}} kilometers of track.<ref>{{Cite web |url=http://www.fmetro.net/Item/1626.aspx|title=佛山市城市轨道交通建设规划（2017～2022年）环境影响评价公众意见征询公示|archive-date=2016-09-23|archive-url=https://web.archive.org/web/20160923051640/http://www.fmetro.net/Item/1626.aspx}}</ref><ref>{{cite web|url=https://www.ndrc.gov.cn/xxgk/zcfb/tz/202101/P020210126513043557768.pdf|title=佛山市城市轨道交通第二期建设规划（2021-2026年|date=2021-01-26|website=中华人民共和国国家发展和改革委员会|archive-date=2021-12-14|archive-url=https://web.archive.org/web/20211214100828/https://www.ndrc.gov.cn/xxgk/zcfb/tz/202101/P020210126513043557768.pdf}}</ref>
+
+The line is expected to operate 6 car type B trains with a maximum speed of 100&nbsp;km/h, and will be fully automated and driverless.<ref>{{cite web|author=周龙凤|title=权威访谈：佛山市轨道交通局党组书记、局长陈卫东：加快构建高质量多层次轨道交通网络体系|url=https://www.foshannews.net/h/191/20230121/573080_m.html|website=佛山日报 |access-date=2023-05-17|language=zh-Hans|date=2023-01-21}}</ref>
+
+==History==
+Line 11 was first planned around 2015 and is positioned to quickly connect downtown Guangzhou with Shunde.<ref>{{cite news|url=http://static.nfapp.southcn.com/content/201607/13/c106848.html|title=佛山广州地铁11号线拟对接，顺德与广州联系将更紧密|trans-title=Foshan-Guangzhou Metro Line 11 is planned to connect, Shunde and Guangzhou will have closer ties|author=罗湛贤|work=[[Nanfang Daily]]|date=2016-07-13|access-date=2024-08-18|archive-url=https://web.archive.org/web/20230624082526/http://static.nfapp.southcn.com/content/201607/13/c106848.html|archive-date=2023-06-24|language=zh-Hans}}</ref> Subsequently, the line was selected for the second phase of the Foshan Urban Rail Transit Construction Plan (2021-2026),<ref name="fmetro20161027">{{cite web|url=http://www.fmetro.net/Item/1626.aspx|title=佛山市城市轨道交通建设规划（2017～2022年）环境影响评价公众意见征询公示|trans-title=Public consultation on the environmental impact assessment of Foshan's urban rail transit construction plan (2017-2022)|access-date=2024-08-18|archive-date=2016-09-23|archive-url=https://web.archive.org/web/20160923051640/http://www.fmetro.net/Item/1626.aspx|url-status=dead|language=zh-Hans}}</ref> and a series of preliminary tenders were launched in Foshan and Shunde District.<ref>{{cite news|url=http://static.nfapp.southcn.com/content/201705/17/c428388.html|title=从顺德容桂到广州，佛山地铁11号线启动招标|trans-title=From Shunde Ronggui to Guangzhou, Foshan Metro Line 11 starts bidding|author=刘云胜|work=Zhujiang Times|date=2017-05-17|via=Southern Network|access-date=2024-08-18|archive-url=https://web.archive.org/web/20230624082724/http://static.nfapp.southcn.com/content/201705/17/c428388.html|archive-date=2023-06-24|language=zh-Hans}}</ref> Since then, the line has gradually stabilized, and several interchange stations under construction along the route have reserved part of the structure of the line, and implementation was launched at the end of October 2020.<ref>{{cite news|url=http://pc.nfapp.southcn.com/40/4269963.html|title=佛山地铁11号线启动勘探：拓展顺德格局，支撑广佛极点|trans-title=Foshan Metro Line 11 starts exploration: expanding Shunde's pattern and supporting the Guangzhou-Foshan pole|author=华声宇|work=[[Nanfang Daily]]|date=2020-11-10|access-date=2024-08-18|archive-url=https://web.archive.org/web/20230624081406/http://pc.nfapp.southcn.com/40/4269963.html|archive-date=2023-06-24|language=zh-Hans}}</ref><ref>{{cite news|url=https://pc.nfnews.com/40/4334776.html|title=佛山地铁新进展：4号线、11号线力争2026年完工|trans-title=New progress of Foshan Metro: Line 4 and Line 11 strive to be completed in 2026|author=尹辅华|work=[[Nanfang Daily]]|date=2020-11-23|access-date=2024-08-18|archive-url=https://web.archive.org/web/20240816075135/https://pc.nfnews.com/40/4334776.html|archive-date=2024-08-16|language=zh-Hans}}</ref><ref>{{cite web|title=佛山市城市轨道交通十一号线工程施工图审查招标公告|trans-title=Foshan Urban Rail Transit Line 11 Construction Drawing Review Tender Announcement|url=https://www.gdebidding.com/zbxxgg/83599.jhtml|website=Guangdong Mechanical and Electrical Equipment Tendering Center|date=2020-11-20|archive-url=https://web.archive.org/web/20240816075030/https://www.gdebidding.com/zbxxgg/83599.jhtml|archive-date=2024-08-16|access-date=2024-08-18|language=zh-Hans}}</ref>
+
+On 26 January 2021, the construction plan for the second phase of the Foshan Metro was approved, but it only included the Hedong East-Rongqi Ferry section, and could not continue to [[Ronggui Subdistrict|Ronggui]].<ref name="2nd">{{cite web|date=2021-01-26|title=佛山市城市轨道交通第二期建设规划（2021-2026年）|trans-title=Foshan Urban Rail Transit Phase II Construction Plan (2021-2026)|url=https://www.ndrc.gov.cn/xxgk/zcfb/tz/202101/P020210126513043557768.pdf|url-status=dead|archive-url=https://web.archive.org/web/20210320011019/https://www.ndrc.gov.cn/xxgk/zcfb/tz/202101/P020210126513043557768.pdf|archive-date=2021-03-20|access-date=2024-08-18|website=National Development and Reform Commission of the People's Republic of China|language=zh-Hans}}</ref> The construction of the approved section has also been delayed due to the controversy over the direction of the Guangzhou section.<ref name="p20230905">{{cite web|date=2023-09-05|title=佛山11号线|trans-title=Foshan Line 11|url=http://liuyan.people.com.cn/threads/content?tid=18784066|archive-url=https://archive.today/20230920154055/http://liuyan.people.com.cn/threads/content?tid=18784066|archive-date=2023-09-20|access-date=2024-08-18|website=People's Daily Leaders Message Board|language=zh-Hans}}</ref> In 2023, Shunde District proposed that the Desheng West Road Station, Rongqi Ferry Station, and the section tunnel between the two stations be constructed by the Jinsha Avenue South Extension Line (public rail joint construction) project.<ref>{{cite web|title=佛山市顺德区金沙大道南延线（公轨合建）工程项目建议书征求意见稿公开|trans-title=The draft proposal for the Jinsha Avenue South Extension (public-railway combined construction) project in Shunde District, Foshan City is open for comments|url=http://www.shunde.gov.cn/fssdgysy/gkmlpt/content/5/5682/post_5682987.html|date=2023-06-28|access-date=2024-08-18|archive-url=https://archive.today/20230630054553/http://www.shunde.gov.cn/fssdgysy/gkmlpt/content/5/5682/post_5682987.html|archive-date=2023-06-30|website=Foshan Shunde District Construction Project Center|language=zh-Hans}}</ref><ref>{{Cite news|url=https://oss.gzdaily.cn/site2/pad/content/2023-06/30/content_2034369.html|title=公轨合建！佛山地铁11号线大良容桂段拟新建过江通道|trans-title=Combined construction of road and rail! Foshan Metro Line 11 Daliang Ronggui section plans to build a new river crossing passage|author=王名润|work=[[Guangzhou Daily]]|date=2023-06-30|access-date=2024-08-18|archive-url=https://web.archive.org/web/20230630055847/https://oss.gzdaily.cn/site2/pad/content/2023-06/30/content_2034369.html|archive-date=2023-06-30|language=zh-Hans}}</ref>
+
+In 2024, [[Ronggui Subdistrict]] proposed that the previously unapproved southern extension be included in the construction scope of Line 11, which was supported by Shunde District.<ref>{{cite web|title=企业家站C位！容桂“新春第一会”奏响春之声|trans-title=Entrepreneurs take center stage! Ronggui's "First Spring Festival Meeting" heralds the arrival of spring|url=https://mp.weixin.qq.com/s/WVyBDcmz9ok8TMMf8ppXcQ|website=Ronggui Sub-district Office|date=2024-03-08|access-date=2024-08-18|archive-url=https://archive.today/20240329160630/https://mp.weixin.qq.com/s/WVyBDcmz9ok8TMMf8ppXcQ|archive-date=2024-03-29|via="Ronggui Release" WeChat Official Account}}</ref><ref>{{cite news|url=https://m.mp.oeeee.com/a/BAAFRD000020240331928701.html|title=与金凤凰隔河相望，约40分钟达深圳！顺德容桂推出江景地块|trans-title=Across the river from Jinfenghuang, it takes about 40 minutes to reach Shenzhen! Shunde Ronggui launches river view plot|author=路漫漫|work=[[Southern Metropolis Daily]]|date=2024-03-31|access-date=2024-08-18|archive-url=https://web.archive.org/web/20240402205301/https://m.mp.oeeee.com/a/BAAFRD000020240331928701.html|archive-date=2024-04-02|language=zh-Hans}}</ref> On 16 August, the first EIA announcement and public consultation were launched.<ref>{{cite web|title=佛山市城市轨道交通11号线工程首次环境影响评价信息公开|trans-title=The first environmental impact assessment information disclosure of Foshan Urban Rail Transit Line 11 Project|url=https://www.fmetro.net/xxgk/gggs/content_3754|website=Foshan Metro Group|date=2024-08-16|access-date=2024-08-18|archive-url=https://web.archive.org/web/20240816070419/https://www.fmetro.net/xxgk/gggs/content_3754|archive-date=2024-08-16|language=zh-Hans}}</ref> Compared with the previously approved construction plan, the Guangzhou section has added Guanggang Park station, and the Foshan section has added the previously planned Rongqi Ferry to Xijiao section, but reduced one station within that section.<ref>{{cite web|title=佛山市城市轨道交通11号线工程（广州段）公众意见征询公示|trans-title=Public Opinion Solicitation for Foshan Urban Rail Transit Line 11 Project (Guangzhou Section)|url=https://www.fmetro.net/xxgk/gggs/content_3756|website=Foshan Metro Group|date=2024-08-16|access-date=2024-08-18|archive-url=https://web.archive.org/web/20240816070507/https://www.fmetro.net/xxgk/gggs/content_3756|archive-date=2024-08-16|language=zh-Hans}}</ref>
+
+==Future Development==
+In 2022, the report of the [[Zhongshan]] Municipal Government mentioned that it plans to continue the south extension of Foshan Metro Line 11 to Zhongshan.<ref>{{cite web|title=2022年中山市政府工作报告|url=http://www.zs.gov.cn/zwgk/ghzj/zfgzbg/content/post_2066432.html|website=中山市人民政府|archive-url=https://web.archive.org/web/20220523073821/http://www.zs.gov.cn/zwgk/ghzj/zfgzbg/content/mpost_2066432.html|archive-date=2022-05-23|access-date=2023-05-17|language=zh-Hans|date=2022-01-12}}</ref>
+
+According to the feasibility study report on the western line of Nanzhuzhong Intercity (Southwest extension of [[Line 18 (Guangzhou Metro)|Guangzhou Metro Line 18]]) approved at the end of February 2023, Shiqi Station and Zhongshan Station will feature transfers to the Zhongshan section of Foshan Line 11.<ref>{{cite web|title=广东省发展改革委关于新建南沙至珠海（中山）城际万顷沙至兴中段项目可行性研究报告的批复|url=http://drc.gd.gov.cn/xmgg/content/post_4115185.html|website=广东省发改委|archive-url=https://archive.today/20230228104512/http://drc.gd.gov.cn/xmgg/content/post_4115185.html|archive-date=2023-02-28|access-date=2023-05-17|language=zh-Hans|date=2022-01-12}}</ref>
+
+==Stations==
+{| class="wikitable"
+! colspan="2"| Station name
+! rowspan="2"| Connections
+! rowspan="2" |Future Connections
+! rowspan="2" | Location
+|-
+! {{small|English}}
+! {{small|Chinese}}
+|- style="background:#{{rcr|Foshan Metro|11}}; height: 2pt"
+| colspan="5" |
+|- bgcolor="lightgrey"
+| {{stl|GZM|Hedong East}}
+| {{large|{{lang|zh-cn|鹤洞东}}}}
+| {{rint|guangzhou|metro}} {{rint|guangzhou|11}} {{Guangzhou Metro Station Numbering|11|23}}
+|
+| rowspan="3" | [[Liwan District|Liwan]]<br>{{small|([[Guangzhou]])}}
+|- bgcolor="lightgrey"
+| {{stl|FSM|Guanggang Park}}
+| {{large|{{lang|zh-cn|广钢公园}}}}
+|
+|
+|- bgcolor="lightgrey"
+| {{stl|GZM|Huawei}}
+| {{large|{{lang|zh-cn|花围}}}}
+| {{rint|guangzhou|metro}} {{rint|guangzhou|10}} {{Guangzhou Metro Station Numbering|10|02}}
+|
+|- bgcolor="lightgrey"
+| {{stl|FSM|Sanshanxincheng}}
+| {{large|{{lang|zh-cn|三山新城}}}}
+|
+|
+| rowspan="4" |[[Nanhai District|Nanhai]]<br>{{small|([[Foshan]])}}
+|- bgcolor="lightgrey"
+| {{stl|FSM|Enterprise City}}
+| {{large|{{lang|zh-cn|创智园}}}}
+|
+|
+|- bgcolor="lightgrey"
+| {{stl|FSM|Gangkou Lu}}
+| {{large|{{lang|zh-cn|港口路}}}}
+|
+|{{rint|foshan|4|na}}
+|- bgcolor="lightgrey"
+| {{stl|FSM|Linyue Dong}}
+| {{large|{{lang|zh-cn|林岳东}}}}
+| {{rint|foshan|2}} {{Foshan Metro Station Numbering|2|26}} {{RouteBox|TNH1|Nanhai Tram Line 1|#78C7EB}} {{Foshan Metro Station Numbering|TNH1|15}}
+|
+|- bgcolor="lightgrey"
+| {{stl|FSM|Chencunbei}}
+| {{large|{{lang|zh-cn|陈村北}}}}
+| {{rint|guangzhou|metro}} {{rint|guangzhou|7}} {{Guangzhou Metro Station Numbering|7|01-2}}
+|
+| rowspan="14" | [[Shunde District|Shunde]]<br>{{small|([[Foshan]])}}
+|- bgcolor="lightgrey"
+| {{stl|FSM|Chencundong}}
+| {{large|{{lang|zh-cn|陈村东}}}}
+|
+|
+|- bgcolor="lightgrey"
+| {{stl|FSM|Bijiang}}
+| {{large|{{lang|zh-cn|碧江}}}}
+|
+|
+|- bgcolor="lightgrey"
+| {{stl|FSM|Bijiangnan}} (reserved)
+| {{large|{{lang|zh-cn|碧江南}}}}
+|
+|
+|- bgcolor="lightgrey"
+| [[Shunde railway station|Shunde Railway Station]]
+| {{large|{{lang|zh-cn|顺德站}}}}
+| {{rint|cn|rail|link=Shunde railway station}} [[Shunde railway station|ORQ]]
+|
+|- bgcolor="lightgrey"
+| {{stl|FSM|Yongfeng Market}}
+| {{large|{{lang|zh-cn|永丰市场}}}}
+|
+|
+|- bgcolor="lightgrey"
+| {{stl|Foshan Metro|Yunlu Park}}
+| {{large|{{lang|zh-cn|云路公园}}}}
+|
+|
+|- bgcolor="lightgrey"
+| {{stl|FSM|Dongle Lu}}
+| {{large|{{lang|zh-cn|东乐路}}}}
+| {{rint|foshan|3}} {{Foshan Metro Station Numbering|3|06}}
+|
+|- bgcolor="lightgrey"
+| {{stl|FSM|Nanguo Lu}}
+| {{large|{{lang|zh-cn|南国路}}}}
+|
+|
+|- bgcolor="lightgrey"
+| {{stl|FSM|Baolin Temple}}
+| {{large|{{lang|zh-cn|宝林寺}}}}
+|
+|
+|- bgcolor="lightgrey"
+| {{stl|FSM|Desheng Xilu}}
+| {{large|{{lang|zh-cn|德胜西路}}}}
+|
+|
+|- bgcolor="lightgrey"
+| {{stl|FSM|Rongqi Ferry}}
+| {{large|{{lang|zh-cn|容奇渡口}}}}
+|
+|
+|- bgcolor="lightgrey"
+| {{stl|Foshan Metro|Guizhou Dadao}}
+| {{large|{{lang|zh-cn|桂洲大道}}}}
+|
+|
+|- bgcolor="lightgrey"
+| {{stl|Foshan Metro|Xijiao}}
+| {{large|{{lang|zh-cn|细滘}}}}
+|
+|
+|- style="background:#{{rcr|Foshan Metro|11}}; height: 2pt"
+| colspan="5" |
+|}
+
+==References==
+{{reflist}}
+{{reflist|group=lower-alpha}}
+
+{{Northern Guangdong transit}}
+{{Guangzhou and Foshan Metro lines}}
+{{Rapid transit in the People's Republic of China}}
+
+[[Category:Foshan Metro lines]]

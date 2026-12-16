@@ -1,0 +1,203 @@
+{{Short description|High-speed railway line in Guangdong, China}}
+{{Infobox rail line
+ | box_width   =
+ | name        = {{nowrap|Guangzhou–Zhanjiang High-speed Railway}}
+ |native_name  = {{nobold|{{lang|zh-hans|广湛高速铁路}}}}
+ | native_name_lang = zh-hans
+ | color       = {{rcr|CRH}}
+ | logo        = CRH-logo.svg
+ | logo_width  = 40px
+ | logo_alt    =
+ | image       = CR400AF-S-0226 and 0228 at Yangchundong Railway Station 20260101.jpg
+ | image_width =
+ | image_alt   =
+ | caption     = CR400AF-S "Fuxing" EMUs at Yangchun East railway station
+ | type        = [[High-speed rail]]
+ | system      = {{rint|cn|crh}} [[China Railway High-speed]]
+ | status      = In operation
+ | locale      = {{plainlist|
+* '''[[Guangdong province]]''':
+* [[Guangzhou]], [[Foshan]], [[Yunfu]], [[Yangjiang]], [[Maoming]], [[Zhanjiang]]
+}}
+ | start       = [[Guangzhou railway station|Guangzhou]]
+ | end         = [[Zhanjiang North railway station|Zhanjiang North]] ([[:zh:湛江北站|zh]])
+ | stations    = 10
+ | routes      =
+ | daily_ridership =
+ | ridership2  =
+ | open        =  {{Start date and age|df=yes|2025|12|22}}
+ | close       =
+ | owner       = {{rint|cn|rail}} [[China Railway Guangzhou Group|CR Guangzhou]]
+ | operator    = {{rint|cn|rail}} [[China Railway Guangzhou Group|CR Guangzhou]]
+ | character   =
+ | depot       =
+ | stock       =
+ | linelength  = {{convert|401|km|mi|0|abbr=on}}
+ | tracklength =
+ | tracks =
+ | gauge       = {{track gauge|sg|allk=on}}
+ | old_gauge =
+ | load_gauge =
+ | minradius   =
+ | maxincline  =
+ | racksystem  =
+ | routenumber =
+ | electrification = {{25 kV 50 Hz}} ([[Overhead line]])
+ | speed       = {{convert|350|km/h|mph|0|abbr=on}}
+ | elevation   =
+ | website     =
+ | map         = {{Guangzhou–Zhanjiang high-speed railway RDT}}
+ | map_state   = collapsed
+}}
+{{Infobox Chinese
+|title=Guangzhou–Zhanjiang railway
+|s=广湛高速铁路
+|t=廣湛高速鐵路
+|p=Guǎngzhàn Gāosù Tiělù |mi=
+|j=Gwong<sup>2</sup>Zaam<sup>3</sup>Gou<sup>1</sup>Cuk<sup>1</sup>Tit<sup>3</sup>Lou<sup>6</sup> |ci=
+|order=st
+}}
+The '''Guangzhou–Zhanjiang high-speed railway''' ({{zh|s=广湛高速铁路|p=Guǎngzhàn Gāosù Tiělù|t=廣湛高速鐵路}}) is a high-speed railway across the south of [[Guangdong]] province. Currently it runs from [[Guangzhou]] to Zhanjiang North. It links the cities of [[Guangzhou]] and [[Zhanjiang]]. Its design speed is {{convert|350|km/h}}. <ref>{{cite web|url=https://news.southcn.com/node_17a07e5926/b7ac717459.shtml|title=全国人大代表、湛江市市长姜建军：广湛高铁10月开工 未来两小时可达|date=10 March 2019|website=news.southcn.com}}</ref> It forms part of the [[Coastal corridor]] of the eight north–south routes in China's [[List of high-speed railway lines in China#"Eight Vertical and Eight Horizontal" network|"Eight Vertical and Eight Horizontal" network]]. 
+
+==History==
+Construction of the line began on 30 September 2019.<ref>{{cite web|url=https://www.chinanews.com/gn/2019/09-30/8969609.shtml|title=广（州）湛（江）铁路正式开工 时速350公里|date=30 September 2019|website=www.chinanews.com}}</ref> It opened on 22 December 2025.<ref>{{cite web|url=https://www.nfnews.com/content/Ko7DJN0Kye.html|title=首发列车开出！广湛高铁、汕汕高铁汕头南至汕头段正式开通运营|date=22 December 2025|publisher=Nanfang Daily}}</ref>
+
+==List of stations==
+{| class="wikitable"
+! scope="colgroup" colspan="2""| Station Name
+! style= "width:40px; text-align:center" scope="rowgroup" rowspan="2"| Opened
+! style= "width:250px; text-align:center" scope="rowgroup" rowspan="2" | Transfer / Interchange
+! style= "width:100px; text-align:center" scope="rowgroup" rowspan="2" | District
+! style= "width:80px; text-align:center" scope="rowgroup" rowspan="2" | City
+! style= "width:160px;text-align:center" scope="rowgroup" rowspan="2" | Pictures
+|-
+! style= "width:120px; text-align:center" | English
+! style= "width:130px; text-align:center" | [[Simplified Chinese]] <br><small>([[Traditional Chinese]])</small>
+|- style = "background:#0033c9; height: 2pt"
+| colspan = "7" |
+|-
+| [[Guangzhou railway station|Guangzhou]]
+| <span style="font-size:125%;">{{lang|zh-hans|广州}}<br>({{lang|zh-hant|廣州}})</span>
+| 12 April 1974
+| {{plainlist|
+*{{rint|cn|rail}} [[China Railway]]:
+*{{rcb|CRH|Beijing–Guangzhou|small}}
+*{{rcb|CRH|Guangzhou–Shenzhen|small}}
+*{{rcb|CRH|Guangzhou–Qingyuan intercity|small}}
+*<br>{{rint|guangzhou|metro}} [[Guangzhou Metro]]:
+*{{rint|guangzhou|2}} {{rint|guangzhou|5}} {{rint|guangzhou|11}} {{rint|guangzhou|14}} {{rint|guangzhou|22}}
+}}
+| [[Yuexiu District|Yuexiu]]
+| [[Guangzhou]]
+| [[File:Exterior, Guangzhou Railway Station 20260117.jpg|150px]]
+|-
+| [[Foshan railway station|Foshan]]
+| <span style="font-size:125%;">{{lang|zh-hans|佛山}}<br>({{lang|zh-hant|佛山}})</span>
+| 8 January 1993
+| {{plainlist|
+{{rint|foshan|metro}} [[Foshan Metro]]:
+*{{rint|foshan|3}}
+}}
+| [[Chancheng District|Chancheng]]
+| rowspan="2" |[[Foshan]]
+| [[File:Foshan Railway Station (3rd Gen) at South Square.jpg|150px]]
+|-
+| [[Fozhao railway station|Fozhao]]
+| <span style="font-size:125%;">{{lang|zh-hans|佛肇}}<br>({{lang|zh-hant|佛肇}})</span>
+| TBA
+| {{plainlist|
+*{{rint|cn|crh}} [[China Railway High-speed|CRH]]:
+*{{rcb|CRH|Nanning–Zhuhai high-speed|small}}
+}}
+| [[Gaoming District|Gaoming]]
+|
+|-
+| [[Xinxing South railway station|Xinxing South]] {{small|(Xinxingnan)}}
+| <span style="font-size:125%;">{{lang|zh-hans|新兴南}}<br>({{lang|zh-hant|新興南}})</span>
+| 22 December 2025
+|
+| [[Xinxing County|Xinxing]]
+| [[Yunfu]]
+| [[Image:Aerial View, Xinxingnan Railway Station 20260101.jpg|150px]]
+|-
+| [[Yangchun East railway station|Yangchun East]] {{small|(Yangchundong)}}
+| <span style="font-size:125%;">{{lang|zh-hans|阳春东}}<br>({{lang|zh-hant|陽春東}})</span>
+| 22 December 2025
+|
+| [[Yangchun]]
+| rowspan="3" |[[Yangjiang]]
+| [[Image:Aerial View, Yangchundong Railway Station 20260101.jpg|150px]]
+|-
+| [[Yangjiang North|Yangjiang North]] {{small|(Yangjiangbei)}}
+| <span style="font-size:125%;">{{lang|zh-hans|阳江北}}<br>({{lang|zh-hant|陽江北}})</span>
+| 22 December 2025
+|
+| [[Jiangcheng, Yangjiang|Jiangcheng]]
+| [[Image:Aerial View, Yangjiangbei Railway Station 20260101.jpg|150px]]
+|-
+| [[Yangxi railway station|Yangxi]]
+| <span style="font-size:125%;">{{lang|zh-hans|阳西}}<br>({{lang|zh-hant|陽西}})</span>
+| 1 July 2018
+| {{plainlist|
+*{{rint|cn|crh}} [[China Railway High-speed|CRH]]:
+*{{rcb|CRH|Shenzhen–Zhanjiang high-speed|small}}
+}}
+| [[Yangxi County|Yangxi]]
+|
+|-
+| [[Mata railway station|Mata]]
+| <span style="font-size:125%;">{{lang|zh-hans|马踏}}<br>({{lang|zh-hant|馬踏}})</span>
+| 1 July 2018
+| {{plainlist|
+*{{rint|cn|crh}} [[China Railway High-speed|CRH]]:
+*{{rcb|CRH|Shenzhen–Zhanjiang high-speed|small}}
+}}
+| rowspan="2" |[[Dianbai]]
+| rowspan="2" |[[Maoming]]
+| [[File:Exterior, Mata Railway Station 20260101.jpg|150px]]
+|-
+| [[Maoming South railway station|Maoming South]] {{small|(Maomingnan)}}
+| <span style="font-size:125%;">{{lang|zh-hans|茂名南}}<br>({{lang|zh-hant|茂名南}})</span>
+| 22 December 2025
+|
+| [[Image:Aerial View, Maomingnan Railway Station 20260101.jpg|150px]]
+|-
+| {{ill|Wuchuan railway station (Guangdong)|zh|吴川站|lt=Wuchuan}}
+| <span style="font-size:125%;">{{lang|zh-hans|吴川}}<br>({{lang|zh-hant|吳川}})</span>
+| 1 July 2018
+| {{plainlist|
+*{{rint|cn|crh}} [[China Railway High-speed|CRH]]:
+*{{rcb|CRH|Shenzhen–Zhanjiang high-speed|small}}
+}}
+| [[Wuchuan, Guangdong|Wuchuan]]
+| rowspan="3" |[[Zhanjiang]]
+|
+|-
+| [[Zhanjiang East railway station|Zhanjiang East]] {{small|(Zhanjiangdong)}}
+| <span style="font-size:125%;">{{lang|zh-hans|湛江东}}<br>({{lang|zh-hant|湛江東}})</span>
+| TBA
+|
+| [[Potou, Zhanjiang|Potou]]
+|
+|-
+| [[Zhanjiang North railway station|Zhanjiang North]] {{small|(Zhanjiangbei)}}
+| <span style="font-size:125%;">{{lang|zh-hans|湛江北}}<br>({{lang|zh-hant|湛江北}})</span>
+| 22 December 2025
+| {{plainlist|
+*{{rint|cn|crh}} [[China Railway High-speed|CRH]]:
+*{{rcb|CRH|Zhanjiang–Haikou high-speed|small}}
+}}
+| [[Xiashan, Zhanjiang|Xiashan]]
+|
+|}
+
+==References==
+{{Reflist}}
+
+{{Coastal corridor}}
+{{High-speed rail in the People's Republic of China}}
+
+{{DEFAULTSORT:Guangzhou-Zhanjiang High Speed Railway}}
+[[Category:High-speed railway lines in China]]
+[[Category:Rail transport in Guangdong]]
+[[Category:Standard-gauge railways in China]]

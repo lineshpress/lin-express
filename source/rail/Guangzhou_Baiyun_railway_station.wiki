@@ -1,0 +1,76 @@
+{{short description|Railway station in Guangzhou, Guangdong}}
+{{Infobox station
+| name               = Guangzhou Baiyun
+| native_name        = 广州白云
+| native_name_lang   = zh-Hans
+| symbol_location    = cn
+| symbol             = crh
+| symbol_location2   = cn
+| symbol2            = rail
+| symbol_location3   = cn
+| symbol3            = prdir
+| image              = Aerial View (W), Guangzhoubaiyun Railway Station 20241103-A.jpg
+| caption            = Station exterior
+| mlanguage          = <!-- Template:Infobox Chinese/Chinese -->
+| address            = [[Baiyun District, Guangzhou|Baiyun District]], [[Guangzhou]], [[Guangdong]]
+| country            = China
+| coordinates        = {{Coord|23|11|39|N|113|14|24|E|region:CN|display=inline,title}}
+| operator           = 
+| line               = {{rint|cn|rail}} [[Beijing–Guangzhou railway]]<br>{{rint|cn|crh}} [[Beijing–Guangzhou high-speed railway]] (with connection line to [[Guangzhou North railway station|Guangzhou North]])<br>{{rint|cn|prdir}} {{rcb|PRDIR|GQ|yes}}<br>{{rint|cn|crh}} [[Guangzhou–Zhanjiang high-speed railway]]
+| platforms          = 
+| connections        = {{rint|guangzhou|metro}} [[Shitan station|Shitan]] {{rint|guangzhou|8}} , [[Guangzhou Baiyun Railway Station (Guangzhou Metro)|Guangzhou Baiyun Railway Station]] {{rint|guangzhou|12}}
+| architect          = [[China Railway Siyuan Survey and Design Group]]<br />Architectural Design & Research Institute of SCUT<br />[[Nikken Sekkei]]<br />Guangzhou Urban Planning Survey & Design Institute<br />Guangzhou Metro Design & Research Institute
+| structure          = At-grade
+| accessible         = Yes
+| code               = {{plainlist|
+* '''China Railway''':
+* TMIS code: 23475
+* Telegraph code: GBA
+* Pinyin code: GZY
+}}
+| opened             = {{start date and age|2023|12|26|df=y|p=y|br=y}} ({{rint|cn|rail}} {{rint|cn|crh}} station)<br>{{start date and age|df=y|p=y|br=y|2026|1|28}} ({{rint|cn|prdir}} station)
+| services           = {{adjstn|system1=CR
+|line1=Beijing–Guangzhou|left1=Guangzhou North|right1=Guangzhou|to-left1=Beijing West
+|system2=PRDIR
+|line2=GQ|left2=Baiyunhu
+}}
+}}
+'''Guangzhou Baiyun railway station''' ({{zh|s=广州白云站|p=Guǎngzhōubáiyún zhàn}}) is a railway station in [[Baiyun District, Guangzhou|Baiyun District]], [[Guangzhou]], [[Guangdong]], China. It opened on 26 December 2023, and serves as a major transport hub in Guangzhou.<ref name="dayoo">{{Cite web|last=任志耀|title=广州白云站（棠溪站）拟9月1日动工_广州日报大洋网|url=https://news.dayoo.com/guangzhou/201907/10/139995_52689832.htm|access-date=2020-11-27|website=news.dayoo.com|language=zh-CN}}</ref>
+
+A spur from the [[Beijing–Guangzhou high-speed railway]] will connect to this station. It will also be the terminus of the planned [[Guangzhou–Zhanjiang high-speed railway]].<ref>{{Cite book|title=改建铁路广州铁路枢纽新建广州白云站（棠溪站）环境影响报告书|last=[[中铁第四勘察设计院集团]]|date=September 2018|last2=[[中国铁路广州局集团]]广州建设指挥部|url=http://www.crfsdi.com.cn/module/download/downfile.jsp?classid=0&filename=c50443ea63c44c60ab62b945db9a878d.pdf|archiveurl=https://web.archive.org/web/20220614045813/http://www.crfsdi.com.cn/module/download/downfile.jsp?classid=0&filename=c50443ea63c44c60ab62b945db9a878d.pdf|archivedate=2022-06-14}}</ref>{{Rp|12}} It intersects with the [[Beijing–Guangzhou railway|Beijing-Guangzhou railway]] and the [[Guangzhou–Qingyuan intercity railway]].
+
+==History==
+Guangzhou Baiyun railway station is located partially on the site of the defunct {{ill|Tangxi railway station (Guangzhou)|lt=Tangxi railway station|zh|棠溪站}}, which was originally constructed in 1916. Tangxi station's northern concourse was torn down to make way for Guangzhou Baiyun station's construction.<ref>{{cite news|url=http://gd.news.cn/newscenter/2022-08/05/c_1128891300.htm|title=广州白云火车站明年'木棉花开' |website=news.cn |date=5 August 2022 |access-date=7 March 2023}}</ref>
+
+In July 2019, it was announced that the station would start construction in September. At the time, it was expected to be complete by 2022.<ref name="dayoo"/>
+
+On 2 October 2020, [[China Railway Construction Corporation]] won the bid to construct the station.<ref>{{Cite web|date=4 October 2020|title=中铁建工集团中标广州铁路枢纽新建广州白云站工|url=https://www.seetao.com/details/41037/zh.html|access-date=27 November 2020|website=Seetao}}</ref>
+
+==Guangzhou Metro==
+{{see also|Guangzhou Baiyun Railway Station (Guangzhou Metro)}}
+The station is served by [[Line 12 (Guangzhou Metro)|Line 12]] of the [[Guangzhou Metro]], as well as a connection to [[Line 8 (Guangzhou Metro)|Line 8]] (via [[Shitan station]]), and will be served by lines [[Line 22 (Guangzhou Metro)|22]] and [[Line 24 (Guangzhou Metro)|24]].
+
+==Gallery==
+<gallery mode="packed">
+File:Platform 16-17, Guangzhoubaiyun Railway Station 20231226-A.jpg|Platform 16-17
+File:Guangzhoubaiyun Railway Station Arrival layer W 20231226.jpg|Arrival foyer
+File:Service Centre, Guangzhoubaiyun Railway Station 20240114.jpg|Service Centre
+File:Self service, Guangzhoubaiyun Railway Station 20240103.jpg|Self Service Ticket + Vending Machines
+File:Concourse, Guangzhoubaiyun Railway Station 20240103-A.jpg|Departure Level Waiting Lounge
+File:Entrance corridor, Guangzhoubaiyun Railway Station 20240103.jpg|Entrance platform corridor
+</gallery>
+
+==References==
+{{reflist}}
+
+{{Baiyun District, Guangzhou}}
+{{Beijing–Guangzhou Railway}}
+{{PRDIR|GQ=yes}}
+{{Northern Guangdong transit}}
+{{Major railway stations in China}}
+{{Major Railway Stations in Guangdong}}
+{{Guangzhou}}
+
+[[Category:Railway stations in Guangzhou]]
+[[Category:Railway stations in China opened in 2023]]
+{{Guangdong-railstation-stub}}

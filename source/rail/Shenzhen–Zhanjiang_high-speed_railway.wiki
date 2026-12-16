@@ -1,0 +1,166 @@
+{{Short description|Railway line in Guangdong, China}}
+{{Use dmy dates|date=December 2016}}
+
+{{Infobox rail line
+ | box_width   =
+ | name        = {{nowrap|Shenzhen–Zhanjiang railway}}
+ |native_name  = {{nobold|{{lang|zh-hans|深湛铁路}}}}
+ | native_name_lang = zh-hans
+ | color       = {{rcr|CRH}}
+ | logo        = CRH-logo.svg
+ | logo_width  = 40px
+ | logo_alt    =
+ | image       =停靠在湛江西站的CR400AF和CRH1A-A.jpeg
+ | image_width =
+ | image_alt   =
+ | caption     =Shenzhen–Zhanjiang railway
+ | type        = [[High-speed rail]]
+ | system      = {{rint|cn|crh}} [[China Railway High-speed]]
+ | status      = In operation
+ | locale      = {{plainlist|
+* '''[[Guangdong province]]''':
+* [[Shenzhen]], [[Dongguan]], [[Guangzhou]], [[Zhongshan]], [[Jiangmen]], [[Yangjiang]], [[Maoming]], [[Zhanjiang]]
+}}
+ | start       = [[Xili railway station|Xili]]
+ | end         = [[Zhanjiang West railway station|Zhanjiangxi]] ([[:zh:湛江西站|zh]])
+ | stations    = 23
+ | routes      =
+ | daily_ridership =
+ | ridership2  =
+ | open        =  {{Start date and age|df=yes|2013|12|28}} (Maoming–Zhanjiang section); {{Start date and age|df=yes|2018|7|1}} (Jiangmen–Maoming section)
+ | close       =
+ | owner       = {{rint|cn|rail}} [[China Railway Guangzhou Group|CR Guangzhou]]
+ | operator    = {{rint|cn|rail}} [[China Railway Guangzhou Group|CR Guangzhou]]
+ | character   =
+ | depot       =
+ | stock       =
+ | linelength  = {{convert|387|km|mi|0|abbr=on}}
+ | tracklength =
+ | tracks =
+ | gauge       = {{track gauge|sg|allk=on}}
+ | old_gauge =
+ | load_gauge =
+ | minradius   =
+ | maxincline  =
+ | racksystem  =
+ | routenumber =
+ | electrification = {{25 kV 50 Hz}} ([[Overhead line]])
+ | speed       = {{convert|250|km/h|mph|0|abbr=on}}
+ | elevation   =
+ | website     =
+ | map         = {{Shenzhen–Zhanjiang high-speed railway}}
+ | map_state   = collapsed
+}}
+{{Infobox Chinese
+|title=Shenzhen–Zhanjiang railway
+|s=深湛铁路
+|t=深湛鐵路
+|p=Shēnzhàn Tiělù |mi={{IPAc-cmn|sh|en|1|.|zh|an|4|-|t|ie|3|.|l|u|4}}
+|j=sam<sup>1</sup>zaam<sup>3</sup> tit<sup>3</sup>lou<sup>6</sup> |ci={{IPAc-yue|s|am|1|.|z|aam|3|-|t|it|3|.|l|ou|6}}
+|order=st
+}}
+The '''Shenzhen–Zhanjiang railway''' is a high-speed railway across the south of [[Guangdong]] province. Currently it runs from [[Shenzhen]] to Zhanjiang West. It links the cities of [[Shenzhen]] and [[Zhanjiang]]. It forms part of the [[Coastal corridor]] of the eight north–south routes in China's [[List of high-speed railway lines in China#"Eight Vertical and Eight Horizontal" network|"Eight Vertical and Eight Horizontal" network]]. 
+
+==History==
+Announced as part of the 12th Five Year Plan for 2011–2016,<ref>{{cite web|url=http://www.szdaily.com/content/2011-08/15/content_5945703.htm|title=Shenzhen–Maoming Railway announced in 12th 5 Year Plan|date=15 August 2011|publisher=Shenzhen Daily|access-date=2014-02-07|archive-date=4 January 2014|archive-url=https://web.archive.org/web/20140104204544/http://www.szdaily.com/content/2011-08/15/content_5945703.htm|url-status=live}}</ref> it was projected that construction of this railway would begin. Tenders were called for early in 2013<ref>{{cite web|url=http://szdaily.sznews.com/html/2013-07/31/content_2570838.htm|title=Shenzhen–Maoming Railway tenders called for|date=31 July 2013|publisher=Shenzhen Daily|access-date=2014-02-07|archive-date=4 January 2014|archive-url=https://web.archive.org/web/20140104204344/http://szdaily.sznews.com/html/2013-07/31/content_2570838.htm|url-status=live}}</ref> with construction to begin before the end of that year. Construction officially began on 28 June 2014.<ref name="news2016" /> The Jiangmen–Maoming section opened on 1 July 2018.<ref name=sc20180630>{{Cite web |url=http://news.southcn.com/gd/content/2018-06/30/content_182410113.htm |script-title=zh:江湛铁路7月1日正式开通 改写粤西群众出行版图 |access-date=2018-06-30 |work=南方网 |archive-date=22 May 2019 |archive-url=https://web.archive.org/web/20190522061449/http://news.southcn.com/gd/content/2018-06/30/content_182410113.htm |url-status=live }}</ref>
+
+Construction of Shenzhen to Jiangmen section started on 9 October 2022.<ref name=southcn202210>{{cite web|url=https://news.southcn.com/node_54a44f01a2/7678b4748f.shtml|quote=正线全长116公里，建设工期5.5年。全线共设深圳西丽、深圳机场东、东莞滨海湾、南沙、中山北、横栏、江门站等7座车站|date=2022-10-09|title=广东高铁线路+1！深江高铁开工建设 途径东莞、广州南沙}}</ref> On 4 December, a section of the railway under construction in [[Shenzhen]] collapsed following a cave-in, leaving 13 workers missing.<ref>{{cite news |title=Rescuers search for 13 workers missing after a railroad construction site collapses in south China |url=https://apnews.com/article/china-construction-site-collapse-people-missing-5eb4bbf5bcb68e10a58ec27c5e6e5189 |access-date=5 December 2024 |work=Associated Press |date=5 December 2024}}</ref>
+
+==Route==
+The railway follows a {{convert|387|km|abbr=on}} route from [[Xili railway station]] to [[Maoming East railway station]]. The existing Xinhui branch<ref>{{cite web|url=http://english.jiangmen.gov.cn/jmxw/201309/t20130911_392676.htm|title=There will be a new station in the Shenzhen–Maoming railway|date=2 September 2013|publisher=Jiangmen Municipal Government|access-date=2014-02-07|archive-date=8 January 2014|archive-url=https://web.archive.org/web/20140108234857/http://english.jiangmen.gov.cn/jmxw/201309/t20130911_392676.htm|url-status=live}}</ref> of the [[Guangzhou–Zhuhai intercity railway]] is included as a central link, with {{convert|265|km|abbr=on}} of new trackage extending west to Maoming and then a new tunnel across the Pearl River Delta from Shenzhen south of the [[Humen Pearl River Bridge]].
+
+Starting at [[Xili railway station]], the railway travels through a tunnel to [[Shenzhen Airport East railway station]] at [[Shenzhen Bao'an International Airport]].<ref>{{cite web|url=http://www.shenzhen-standard.com/2013/07/18/two-railway-stations-to-be-constructed-along-shenzhen-maoming-high-speed-line/|title=Two new stations to be constructed along Shenzhen-Maoming railway|date=18 July 2013|publisher=Shenzhen Standard|access-date=2014-02-07|archive-date=4 January 2014|archive-url=https://web.archive.org/web/20140104204404/http://www.shenzhen-standard.com/2013/07/18/two-railway-stations-to-be-constructed-along-shenzhen-maoming-high-speed-line/|url-status=live}}</ref> It then crosses through a [[undersea tunnel|tunnel]] underneath the Pearl River<ref name="szdaily2017">{{cite web|title=SZ-Jiangmen rail to adopt tunnel plan|url=http://www.szdaily.com/content/2017-09/19/content_17333716.htm|website=shenzhen daily|access-date=3 October 2017|date=19 September 2017|archive-date=4 October 2017|archive-url=https://web.archive.org/web/20171004035651/http://www.szdaily.com/content/2017-09/19/content_17333716.htm|url-status=live}}</ref> before reaching [[Xiaolan railway station|Xiaolan]], Guzhen, Waihai, [[Jiangmen South railway station|Jiangmen South]], Shuangshuizhen, Taishan, Kaiping, Enping, Dahuai, Heshan, Yangjiang, Yangxi, Mata, Guanzhu, Dianbai and Maoming East.
+
+{| class="wikitable"
+! Station Name
+! Chinese
+<!--! colspan="2"| Distance<br>{{small|km}}-->
+<!--! [[China Railway]]<br>transfers/connections-->
+! [[Rapid transit in the People's Republic of China|Metro]]<br>transfers/connections
+! Location
+|- style = "background:#{{rcr|CR|passenger}}; height: 2pt"
+| colspan = "7" |
+|-bgcolor="lightgrey"
+|[[Xili railway station|Xili]]<ref name=southcn202210 />
+|
+|{{rint|shenzhen|metro}} {{rint|shenzhen|13|na}} (U/C)
+|-bgcolor="lightgrey"
+|[[Shenzhen Airport East railway station|Shenzhen Airport East]]
+|
+|{{rint|shenzhen|metro}} {{rint|shenzhen|1}} (via [[Airport East station|Airport East]])
+|-bgcolor="lightgrey"
+|[[Dongguan Binhaiwan railway station|Dongguan Binhaiwan]]
+|
+|
+|-bgcolor="lightgrey"
+|[[Nansha railway station|Nansha]]
+|
+|{{rint|guangzhou|metro}}  {{rint|guangzhou|18}} (via [[Wanqingsha station|Wanqingsha]])<br><!--{{rint|guangzhou|15|na}} (Not approved by NDRC)-->
+<!--|-bgcolor="lightgrey"
+|[[Minzhong railway station|Minzhong]]
+|
+|-->
+|-bgcolor="lightgrey"
+|[[Zhongshan North railway station|Zhongshan North]]
+|
+|
+|-bgcolor="lightgrey"
+|[[Henglan railway station|Henglan]]
+|
+|
+|-
+|[[Jiangmen railway station|Jiangmen]]
+|-
+|[[Shuangshuizhen railway station|Shuangshuizhen]]
+|-
+|[[Taishan railway station (Guangdong)|Taishan]]
+|-
+|[[Kaiping South railway station|Kaiping South]]
+|-
+|[[Enping railway station|Enping]]
+|-
+|[[Yangdong railway station|Yangdong]]
+|-
+|[[Yangjiang railway station|Yangjiang]]
+|-
+|[[Yangxi railway station|Yangxi]]
+|-
+|[[Mata railway station|Mata]]
+|-
+|[[Dianbai railway station|Dianbai]]
+|-
+|[[Maoming East railway station|Maoming East]]
+|-
+|[[Maoming railway station|Maoming]]
+|-
+|[[Wuchuan railway station (Guangdong)|Wuchuan]]
+|-
+|[[Zhanjiang West railway station|Zhanjiang West]]
+|}
+
+==Construction==
+The Maoming–Zhanjiang section was constructed between 2009 and 2013. The project was funded jointly by the, now defunct, [[Ministry of Railways (China)|Ministry of Railways]] and the Guangdong Provincial Government. Construction commenced on 21 March 2009<ref>{{cite web| url=http://www.chinanews.com.cn/gn/news/2009/03-21/1611932.shtml| script-title=zh:赣韶与茂湛两铁路动工兴建| website=China News| date=March 21, 2009| trans-title=Shao and Gan Mao Zhan two railway under construction| language=zh| access-date=7 October 2022| archive-date=15 December 2009| archive-url=https://web.archive.org/web/20091215063319/http://www.chinanews.com.cn/gn/news/2009/03-21/1611932.shtml| url-status=live}}</ref> and was opened to traffic on 28 December 2013.<ref>{{cite web| url=http://www.mmstw.com/news/bencandy-htm-fid-49-id-29412.html| script-title=zh:茂名新闻联播：茂湛铁路今天正式通车| website=mmstw.com| trans-title=Maoming News Network: Mao Zhan Railway opened to traffic today| date=December 28, 2013| language=zh| access-date=7 October 2022| archive-date=12 August 2020| archive-url=https://web.archive.org/web/20200812033407/http://www.mmstw.com/news/bencandy-htm-fid-49-id-29412.html| url-status=live}}</ref> Although officially opened on 28 December 2013, no high-speed trains started using it at the time.
+
+Construction of the {{convert|387|km|adj=on}} Shenzhen–Maoming railway was carried out in two sections: the Jiangmen–Maoming section and the Shenzhen–Jiangmen section. Construction of the section from Jiangmen to Maoming started in June 2014<ref name="news2016">{{cite web|title=Shenzhen–Maoming high speed rail under construction|url=http://www.newsgd.com/specials/ladyxian/economy/content/2016-06/20/content_149802963.htm|website=gateway to guangdong news|access-date=3 October 2017|date=20 June 2016|quote=Maoming section was officially started in June 28, 2014.|archive-date=4 October 2017|archive-url=https://web.archive.org/web/20171004040010/http://www.newsgd.com/specials/ladyxian/economy/content/2016-06/20/content_149802963.htm|url-status=live}}</ref> and was opened on 1 July 2018.<ref name="irj">{{cite magazine |title=China |journal=International Railway Journal |page=11|issue=August|year=2018 }}</ref>
+<ref name=sc20180630/> From this point on, thru high-speed service started along the Guangzhou–Jiangmen–Maoming–Zhanjiang route.
+
+A special feature of the Jiangmen–Maoming section is a {{convert|2036|m|adj=on}} steel tunnel protecting the [[Birds' Paradise]] from the noise of the high-speed railway line. The noise barrier reduces the noise of the train to about 50 [[dB SPL]] at the bird park, which is only {{convert|800|m|round=5}} away from the high-speed railway line.<ref>{{cite web |url=http://www.chinadaily.com.cn/a/201712/26/WS5a41ab21a31008cf16da3758.html |title=Noise barrier protects birds from loud trains |last=Quanlin |first=Qiu |date=2017-12-26 |website=China Daily |access-date=2018-09-01 |archive-date=7 September 2022 |archive-url=https://web.archive.org/web/20220907032044/https://www.chinadaily.com.cn/a/201712/26/WS5a41ab21a31008cf16da3758.html |url-status=live }}</ref>
+The section from Shenzhen to Jiangmen was delayed due to the complicated geographic condition of the mouth of the Pearl River and the large budget, 65.2 billion yuan (US$9.88 billion).<ref name="eyeshenzhen2017">{{cite web|title=Work to start on high-speed rail to Jiangmen|url=http://www.eyeshenzhen.com/content/2017-08/31/content_17163339.htm|website=eyeshenzhen.com|access-date=3 October 2017|date=31 August 2017|archive-date=4 October 2017|archive-url=https://web.archive.org/web/20171004035619/http://www.eyeshenzhen.com/content/2017-08/31/content_17163339.htm|url-status=live}}</ref><ref name="szdaily2017" />
+
+The construction plan of [[Guangzhou Railway Group|China Railway Guangzhou Group]] Corp. shows the Shenzhen-Jiangmen section costs 51.3 billion yuan (US$7.27 billion); the project starts from Xili railway station in Nanshan District of Shenzhen, and passes through Bao'an District of Shenzhen and Dongguan, Zhongshan to end in Jiangmen. It has seven stations: Xili, Shenzhen Airport East, Dongguan Binhaiwan, Nansha, Zhongshan North, Henglan and Jiangmen. Simultaneously, a 20.4-kilometer rail line will be built to link Shenzhen Airport East railway station with Shenzhen North railway station, and a 12.6-kilometer connecting line will be built in Jiangmen and Zhongshan.<ref>{{Cite web |url=http://www.sz.gov.cn/en_szgov/news/latest/content/post_7841288.html |title=Construction on tunnel project of rail line starts |access-date=7 October 2022 |archive-date=13 July 2021 |archive-url=https://web.archive.org/web/20210713212540/http://www.sz.gov.cn/en_szgov/news/latest/content/post_7841288.html |url-status=live }}</ref>
+
+Upon completion of the Shenzhen-Jiangmen section in 2028, the trip from Qianhai to Nansha will be cut to 30 minutes and the trip between Shenzhen and Maoming will be cut to three hours. Once the Shenzhen-Jiangmen section is operational, passengers change to the Ganzhou-Shenzhen high-speed railway at Xili railway station and to the Hangzhou-Shenzhen high-speed railway and the Guangzhou-Shenzhen-Hong Kong high-speed railway at Shenzhen North railway station. At Shenzhen Airport East railway station, the railway will offer transfers to [[Second Guangzhou–Shenzhen high-speed railway]], which is currently under planning, and at Zhongshan railway station, it will be connected with Guangzhou-Zhuhai intercity railway.
+
+Construction of Shenzhen to Jiangmen section started on 9 October 2022. The section is 116&nbsp;km in length with 7 stations.<ref name=southcn202210 />
+
+==References==
+{{Reflist}}
+
+{{Coastal corridor}}
+{{High-speed rail in the People's Republic of China}}
+
+{{DEFAULTSORT:Shenzhen-Zhanjiang High Speed Railway}}
+[[Category:High-speed railway lines in China]]
+[[Category:Rail transport in Guangdong]]
+[[Category:Standard-gauge railways in China]]
+[[Category:Railway lines opened in 2018]]

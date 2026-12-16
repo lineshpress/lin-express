@@ -1,0 +1,90 @@
+<noinclude>{{Requested move notice|1=Seac Pai Van Line|2=Talk:Urban rail transit in China#Requested move 12 December 2026}}
+</noinclude>{{Expand Chinese|date=November 2022|topic=transp}}
+{{Use dmy dates|date=September 2020}}
+{{Infobox rail line
+| name                            = Seac Pai Van Line
+| logo                            = 石排灣線標識 Linha Seac Pai Van Logo.svg
+| logo_width                      = 100px
+| color                           = 8966c3
+| color2                          = 
+| image                           = 023A-023B Macau Light Rapid Transit Seac Pai Van Line 01-11-2024(2).jpg
+| image_width                     = 
+| image_alt                       = 
+| caption                         = 
+| type                            = [[Rapid transit]]
+| system                          = [[Macau Light Rapid Transit]]
+| status                          = In Operation
+| locale                          = [[Coloane|Freguesia de São Francisco Xavier]], <br>[[Macau]]
+| start                           = [[Union Hospital station|Union Hospital]]
+| end                             = [[Seac Pai Van station|Seac Pai Van]]
+| stations                        = 2
+| routes                          = 1
+| daily_ridership                 = 
+| open                            = 1 November 2024
+| close                           = 
+| owner                           = {{MAC}}
+| operator                        = [[Macau Light Rapid Transit]]
+| character                       = Elevated
+| depot                           = 
+| stock                           = 
+| linelength                      = {{convert|1.6|km|mi|2|abbr=on}}
+| tracklength                     = 
+| tracks                          = 2
+| gauge                           = 
+| electrification                 = 
+| speed                           = 
+| elevation                       = 
+| website                         = 
+| map                             = {{Seac Pai Van line route diagram}}
+| map_state                       = 
+}}
+
+The '''Seac Pai Van line''' ({{Lang-zh|t=石排灣線|j=sek6 paai4 waan1 sin3}}, {{langx|pt|Linha Seac Pai Van}}) is a line of the [[Macau Light Rapid Transit]]. The line operates as a shuttle between the [[Union Hospital station]] on the [[Taipa line]] and [[Seac Pai Van station]] on the reclaimed land of [[Seac Pai Van]]. The line is {{convert|1.6|km|mi|abbr=on}} long.<ref>{{Cite web|url=http://www.gdi.gov.mo/pt/construction_info.php?id=202&cate=1|title=Gabinete para o Desenvolvimento de Infra-estruturas|access-date=26 August 2021|archive-date=26 August 2021|archive-url=https://web.archive.org/web/20210826105018/http://www.gdi.gov.mo/pt/construction_info.php?id=202&cate=1|url-status=dead}}</ref><ref>{{cite web|url=https://ab-inbev.zoom.us/j/97155072185?pwd=i5M0XR9QsaT4c0gMaW4HLRLj6gjYPy.1|title=The LRT's Union Hospital station opens this weekend|publisher=The Macao News|date=29 August 2024}}</ref> Trains available from 1 November 2024 and the first train departs from Seac Pai Van station at 13:11 that day.<ref name="S24-1101">{{cite news |date=29 October 2024 |script-title=zh:輕軌石排灣線將於11月1日通車 |url=https://www.gov.mo/zh-hant/news/1101076/ |publisher=[[Macau Light Rapid Transit]] |agency=Government Information Bureau of Macau |archive-date=19 December 2024 |access-date=1 November 2024 |archive-url=https://web.archive.org/web/20241219101043/https://www.gov.mo/zh-hant/news/1101076/ |url-status=live }}</ref> Further proposals have been made to extend the line further to [[Coloane Village]].<ref>{{Cite web |title=Overview of Seac Pai Van Line |url=https://www.mlm.com.mo/en/SPV.html |website=Macao Light Rapid Transit Corporation |access-date=26 August 2021 |archive-date=26 August 2021 |archive-url=https://web.archive.org/web/20210826085856/https://www.mlm.com.mo/en/SPV.html |url-status=dead }}</ref>
+
+==Stations==
+{| class="wikitable"
+! colspan="2" |Station Info
+! colspan="3" | Station name
+! rowspan="2" | Connections
+! colspan="2" rowspan="2" | Distance<br>{{small|km}}
+! rowspan="2" | [[Freguesia (Macau)|Freguesia]]/Zone
+|-
+!Livery
+!Station No.
+! {{small|English}}
+! {{small|Chinese}}
+! {{small|Portuguese}}
+|- style = "background:#8966c3; height: 2pt"
+| colspan="9" |
+|-
+|style="background: #d0c6b6"|
+|18A
+|{{stl|Macau LRT|Union Hospital}}
+|{{large|{{lang|zh-hant|協和醫院}}}}
+|Hospital Union
+|{{rcb|MLRT|Taipa|croute}}
+|
+|
+|[[Zona do Aterro de Cotai]]
+|-
+|style="background: #d0c6b6"|
+|18B
+|{{stl|Macau LRT|Seac Pai Van}}
+|{{large|{{lang|zh-hant|石排灣}}}}
+|Seac Pai Van
+|
+|
+|
+| rowspan="4" |[[Freguesia de São Francisco Xavier]]
+|- style="background:#8966c3; height: 2pt"
+| colspan="9" |
+|}
+
+== References ==
+{{Reflist}}
+
+{{Macau LRT navbox}}
+{{DEFAULTSORT:Seac Pai Van line}}
+[[Category:Light rail in Macau]]
+
+{{Asia-metro-stub}}

@@ -1,0 +1,178 @@
+{{Short description|Railway line in Macau}}
+<noinclude>{{Requested move notice|1=Taipa Line|2=Talk:Urban rail transit in China#Requested move 12 December 2026}}
+</noinclude>{{Use dmy dates|date=September 2020}}
+{{Expand Chinese|date=November 2022|topic=transp}}
+{{Infobox rail line
+| name                            = Taipa Line
+| logo                            = 氹仔線標識 Linha da Taipa Logo.svg
+| logo_width                      =  100px
+| color                           = 96c93c
+| color2                          = 
+| image                           = Train Leaving Stadium Station.jpg
+| image_width                     = 
+| image_alt                       = 
+| caption                         = An operating train
+| type                            = [[Automated guideway transit]]/[[People mover]]
+| system                          = [[Macau Light Rapid Transit]]
+| status                          = In Operation
+| locale                          = [[São Lourenço, Macau|São Lourenço]], [[Freguesia de Nossa Senhora do Carmo]] and [[Zona do Aterro de Cotai]],<br>[[Macau]]
+| start                           = {{stl|Macau LRT|Barra}}
+| end                             = {{stl|Macau LRT|Taipa Ferry Terminal}}
+| stations                        = 13
+| routes                          = 1
+| daily_ridership                 = 
+| open                            = 10 December 2019<ref name="LRT opens Tuesday">{{Cite news |date=6 December 2019 |title=Macao LRT Opens Next Tuesday, Free Rides Until End of the Year |work=Macao Light Rapid Transit Corporation, Limited |url=https://www.mlm.com.mo/en/news_detail/article/kbk7s0ts.html}}</ref>
+| close                           = 
+| owner                           = [[Macau]]
+| operator                        = [[Macau Light Rapid Transit]]
+| character                       = Elevated, At-grade & Underground
+| depot                           = 
+| stock                           = 
+| linelength                      = {{convert|12.5|km|mi|2|abbr=on}}<ref name="Service extends to Barra station on 8 December 2023">{{Cite news |date=8 December 2023 |title=LRT Taipa Line train service officially extends to the Barra Station |work=Macao Light Rapid Transit Corporation, Limited |url=https://www.mlm.com.mo/en/news_detail/article/lpw0dsvl.html}}</ref>
+| tracklength                     = 
+| tracks                          = 2
+| gauge                           = 
+| electrification                 = 
+| speed                           = 
+| elevation                       = 
+| website                         = 
+| map                             = [[File:氹仔線路線圖 Linha da Taipa Route Map.jpg|400px|center]]<hr />{{Taipa line route diagram}}
+| map_state                       = collapsed
+}}
+
+The '''Taipa line''' ({{zh|t=氹仔線|j=tam5 zai2 sin3}}; {{langx|pt|Linha da Taipa}}) is the first line in [[Macau Light Rapid Transit]]. The line initially opened on 10 December 2019, providing service between {{stl|Macau LRT|Ocean}} and {{stl|Macau LRT|Taipa Ferry Terminal}} as the first phase of the Taipa line. The [[automated guideway transit]] line has a U-shaped route within the island of [[Taipa]] and currently connects 13 stations; a link to [[Macau Peninsula]] officially opened on 8 December 2023.
+
+== Timeline ==
+{{Main|Macau Light Rapid Transit}}
+After more than seven years of construction, the Taipa line between Ocean and Taipa Ferry Terminal, previously known as Macau-Taipa Line Phase I (Taipa section), began operations on 10 December 2019,<ref name="Taipa12">{{Cite news |last=Macao Light Rapid Transit Corporation |date=6 December 2019 |title=Macao LRT Opens Next Tuesday, Free Rides Until End of the Year |url=https://www.mlm.com.mo/en/news_detail/article/kbk7s0ts.html |access-date=2020-09-09 |language=en}}</ref><ref name="taipa_2h2019">{{Cite web |date=2019-04-03 |title=Light Rail Transit Firm to Be Set Up Before the Middle of the Year |url=https://macaunews.mo/light-rail-transit-firm-to-be-set-up-before-the-middle-of-the-year/ |url-status=dead |archive-url=https://web.archive.org/web/20190704171056/https://macaunews.mo/light-rail-transit-firm-to-be-set-up-before-the-middle-of-the-year/ |archive-date=4 July 2019 |access-date=2019-06-28 |website=Macau News}}</ref><ref name="Taipa1">{{Cite news |last=Macao Light Rapid Transit Corporation |date=6 December 2019 |title=Macao LRT Opens Next Tuesday, Free Rides Until End of the Year |url=https://www.mlm.com.mo/en/news_detail/article/kbk7s0ts.html |access-date=2020-09-09 |language=en}}</ref> serving a total of 11 stations with 9.3 km in length.
+
+The system closed on 19 October 2021 for six months to replace all {{Cvt|124|km}} of high voltage cables.<ref name=":0">{{Cite web |date=2021-10-15 |title=Macau authorities suspend services on MTR Corp's Taipa line for 180 days |url=https://www.scmp.com/news/hong-kong/transport/article/3152559/macau-authorities-suspend-services-mtr-corps-taipa-line |access-date=2022-02-17 |website=South China Morning Post |language=en}}</ref>
+
+The Taipa–Barra extension of 3.4 km opened on 8 December 2023, with service first covering Macau Peninsula.<ref name="barra_by2024">{{Cite web |date=2023-11-27 |title=LRT Barra Station Opens On 8 December And A New Fare Zone Add |url=https://www.mtr.com.mo/en/WhatsNew/LatestNews/Page-30327 |url-status=dead |archive-url=https://web.archive.org/web/20240316100256/https://www.mtr.com.mo/en/WhatsNew/LatestNews/Page-30327 |archive-date=16 March 2024 |access-date=2023-12-01 |website=MTR (Macau) }}</ref>
+
+[[Union Hospital station]] opened on 1 September 2024, providing a platform for interchange with the [[Seac Pai Van line]] opening on 1 November 2024.<ref name="unionhospital_2024">{{Cite web |date=2024-08-28 |title=LRT Union Hospital Station opens firstly on 1 Sep to facilitate public access to the Union Hospital |url=https://www.mlm.com.mo/en/news_detail/article/m0d4rpr0.html |url-status= |archive-url= |archive-date= |access-date=2024-09-01 |website=MLRT}}</ref>
+
+==Stations==
+[[File:氹仔線 Linha da Taipa.png|center|frameless|600x600px|alt=]]
+{| class="wikitable"
+! colspan="2" |Station Info
+! colspan="3" | Station Name
+! rowspan="2" | Connections
+! rowspan="2" | [[Freguesia (Macau)|Freguesia]]/Zone
+|-
+!Livery
+!Station No.
+! {{small|English}}<ref name="MTR about us">{{Cite web |title=About Macao Light Rapid Transit (Macao LRT) |url=https://www.mtr.com.mo/en/AboutUs/MLRT |access-date=22 December 2019 |website=MTR (Macau)}}</ref><ref name="MLM Taipa line map">{{Cite web |title=Taipa Line  |url=https://www.mlm.com.mo/en/taipa_line.html |access-date=9 September 2020 |website=Macao Light Rapid Transit Corporation, Limited}}</ref>
+! {{small|Chinese}}<ref name="MTR about us" />
+! {{small|Portuguese}}<ref name="MTR about us" /><ref name="MLM Taipa line map"/>
+|- style = "background:#{{rcr|Macau LRT|Taipa}}; height: 2pt"
+| colspan="8" |
+|-
+|style="background-color:#206a8a;"|
+|12
+|{{stl|Macau LRT|Barra}}{{refn|Service extends to Barra station on 8 December 2023.<ref name="Service extends to Barra station on 8 December 2023"></ref>}}
+|{{large|{{lang|zh-hant|媽閣}}}}
+|{{Lang|pt|italic=no|Barra}}
+|
+|[[São Lourenço, Macau|São Lourenço]]
+|-
+|style="background-color:#001555;"|
+|13
+|{{stl|Macau LRT|Ocean}}
+|{{large|{{lang|zh-hant|海洋}}}}
+|{{lang|pt|italic=no|Oceano}}
+|
+| rowspan="4" |[[Freguesia de Nossa Senhora do Carmo]]
+|-
+|style="background-color:#001555;"|
+|14
+|{{stl|Macau LRT|Jockey Club}}
+|{{large|{{lang|zh-hant|馬會}}}}
+|{{lang|pt|italic=no|Jockey Clube}}
+|
+|-
+|style="background-color:#001555;"|
+|15
+|{{stl|Macau LRT|Stadium}}
+|{{large|{{lang|zh-hant|運動場}}}}
+|{{lang|pt|italic=no|Estádio}}
+|
+|-
+|style="background-color:#001555;"|
+|16
+|{{stl|Macau LRT|Pai Kok}}
+|{{large|{{lang|zh-hant|排角}}}}
+|{{lang|pt|italic=no|Pai Kok}}
+|
+|-
+|style="background-color:#001555;"|
+|17
+|{{stl|Macau LRT|Cotai West}}
+|{{large|{{lang|zh-hant|路氹西}}}}
+|{{lang|pt|italic=no|Cotai Oeste}}
+|
+| rowspan="5" |[[Zona do Aterro de Cotai]]
+|-
+|style="background-color:#001555;"|
+|18
+|{{stl|Macau LRT|Lotus}}{{refn|Formerly named ''Lotus Checkpoint''.<ref>{{Cite web |url=https://www.mtr.com.mo/en/WhatsNew/LatestNews/Page-30278 |date=2023-08-07|publisher= [[MTR Corporation|MTR (Macau)]]|archive-url=https://web.archive.org/web/20230908135538/https://www.mtr.com.mo/en/WhatsNew/LatestNews/Page-30278 |title=LOTUS CHECKPOINT STATION RENAMES TO LOTUS STATION, SIGNAGES OF TAIPA LINE WILL BE REPLACED GRADUALLY|access-date=2023-09-08 |archive-date=2023-09-08}}</ref>}}
+|{{large|{{lang|zh-hant|蓮花}}}}
+|{{lang|pt|italic=no|Lótus}}
+|{{rcb|MLRT|Hengqin|croute}}
+|-
+|style="background-color:#d0c6b6;"|
+|18A
+|[[Union Hospital station|Union Hospital]]
+|{{large|{{lang|zh-hant|協和醫院}}}}
+|{{lang|pt|italic=no|Hospital Union}}
+|{{rcb|MLRT|Seac Pai Van|croute}}
+|-
+|style="background-color:#001555;"|
+|19
+|{{stl|Macau LRT|East Asian Games}}
+|{{large|{{lang|zh-hant|東亞運}}}}
+|{{lang|pt|italic=no|Jogos da Ásia Oriental}}
+|
+|-
+|style="background-color:#001555;"|
+|20
+|{{stl|Macau LRT|Cotai East}}
+|{{large|{{lang|zh-hant|路氹東}}}}
+|{{lang|pt|italic=no|Cotai Leste}}
+|
+|-
+|style="background-color:#001555;"|
+|21
+|{{stl|Macau LRT|MUST}}
+|{{large|{{lang|zh-hant|科大}}}}
+|{{lang|pt|italic=no|UCTM}}
+|
+| rowspan="3" |[[Freguesia de Nossa Senhora do Carmo]]
+|-
+|style="background-color:#001555;"|
+|22
+|{{stl|Macau LRT|Airport}}
+|{{large|{{lang|zh-hant|機場}}}}
+|{{lang|pt|italic=no|Aeroporto}}
+|
+|-
+|style="background-color:#001555;"|
+|23
+|{{stl|Macau LRT|Taipa Ferry Terminal}}
+|{{large|{{lang|zh-hant|氹仔碼頭}}}}
+|{{lang|pt|italic=no|Terminal Marítimo da Taipa}}
+|{{rint|macau|east|x}} {{small|(2029)}}
+|- style="background:#{{rcr|Macau LRT|Taipa}}; height: 2pt"
+| colspan="8" |
+|}
+
+==References==
+{{Reflist}}
+{{Macau LRT navbox}}
+
+{{DEFAULTSORT:Taipa Line}}
+[[Category:Light rail in Macau]]
+[[Category:2019 establishments in China]]
+[[Category:Railway lines opened in 2019]]
+
+{{Asia-metro-stub}}

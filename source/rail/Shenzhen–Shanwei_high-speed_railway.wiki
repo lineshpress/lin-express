@@ -1,0 +1,108 @@
+{{short description|High-speed rail line in China}}
+{{Infobox rail line
+| box_width                       = 
+| name                            = Shenzhen–Shanwei<br>high-speed railway<br>深汕高速铁路
+| color                           = 
+| logo                            = 
+| logo_width                      = 180px
+| logo_alt                        = 
+| image                           = 
+| image_width                     = 
+| image_alt                       = 
+| caption                         = 
+| type                            = 
+| system                          = 
+| status                          = Operating
+| locale                          = [[Shenzhen]]<br />[[Huizhou]]<br />[[Shanwei]]
+| start                           = [[Shenshan railway station (Shanwei)|Shenshan]]
+| end                             = {{rws|Xili}}
+| stations                        = 6
+| routes                          = 
+| daily_ridership                 = 
+| ridership2                      = 
+| open                            = 
+| close                           = 
+| owner                           = 
+| operator                        = [[China Railway Guangzhou Group]]
+| character                       = 
+| depot                           = 
+| stock                           = 
+| linelength                      = {{convert|129|km|mi|0|abbr=on}}
+| tracklength                     = 
+| tracks                          = 
+| gauge                           = {{RailGauge|sg}}
+| old_gauge                       = 
+| load_gauge                      = 
+| minradius                       = 
+| maxincline                      = 
+| racksystem                      = 
+| routenumber                     = 
+| electrification                 = 
+| speed                           = {{convert|350|km/h|mph|0|abbr=on}}
+| elevation                       = 
+| website                         = 
+| map                             = {{Shenzhen–Shanwei high-speed railway RDT}}
+| map_state                       = collapsed
+}}
+The '''Shenzhen–Shanwei high-speed railway''' is a [[high-speed railway]] currently under construction in [[Guangdong]], [[China]]. It is {{convert|129|km|mi}} long and has a design speed of {{convert|350|km/h|mph}}. It is expected to open in 2025.<ref name="construction begins">{{Cite web|title=深汕铁路昨日开工 预计2025年建成_南方网|url=http://economy.southcn.com/e/2021-01/05/content_191939515.htm|access-date=2021-01-05|website=economy.southcn.com}}</ref> It forms part of the [[Coastal corridor]] of the eight north–south routes in China's [[List of high-speed railway lines in China#"Eight Vertical and Eight Horizontal" network|"Eight Vertical and Eight Horizontal" network]]. 
+
+This railway, combined with the [[Guangzhou–Shanwei high-speed railway]] between Shenshan and Shanwei, will provide a faster route between [[Shanwei railway station|Shanwei]] and [[Shenzhen Pingshan railway station|Shenzhen Pingshan]] than the existing [[Xiamen–Shenzhen railway]]. West of Shenzhen Pingshan, it will take a new route into Shenzhen with a new intermediate station, [[Luohu North railway station|Luohu North]], before terminating at [[Xili railway station]].
+
+==History==
+Construction began on 4 January 2021.<ref name="construction begins" />
+==Stations==
+{| class="wikitable"
+<!--! colspan="2"|Route-->
+<!--! Station<br>№-->
+! Station Name
+! Chinese
+<!--! colspan="2"| Distance<br>{{small|km}}-->
+<!--! [[China Railway]]<br>transfers/connections-->
+! [[Rapid transit in the People's Republic of China|Metro]]<br>transfers/connections
+! colspan="2"| Location
+|- style = "background:#{{rcr|CR|passenger}}; height: 2pt"
+| colspan = "11" |
+|-
+|[[Xili railway station|Xili]]
+|{{large|{{lang|zh-cn|西丽}}}}
+|{{rint|shenzhen|metro}} {{rint|shenzhen|13}} (under construction) {{rint|shenzhen|15}} (planned)
+|[[Nanshan District, Shenzhen|Nanshan District]]
+|rowspan="3"|[[Shenzhen]]
+|-
+|[[Luohu North railway station|Luohubei]]
+|{{large|{{lang|zh-cn|罗湖北}}}}
+|{{rint|shenzhen|metro}} {{rint|shenzhen|14}}
+|[[Luohu District]]
+|-
+|[[Shenzhen Pingshan railway station|Shenzhen Pingshan]]
+|{{large|{{lang|zh-cn|深圳坪山}}}}
+|{{rint|shenzhen|metro}} {{rint|shenzhen|16}}
+|[[Pingshan District, Shenzhen|Pingshan District]]
+|-
+|[[Huiyang railway station|Huiyang]]
+|{{large|{{lang|zh-cn|惠阳}}}}
+|
+|[[Huiyang District]]
+|rowspan="2"|[[Huizhou]]
+|-
+|[[Huidong South railway station|Huidongnan]]
+|{{large|{{lang|zh-cn|惠东南}}}}
+|
+|[[Huidong County, Guangdong|Huidong County]]
+|-
+|[[Shenshan]]
+|{{large|{{lang|zh-cn|深汕}}}}
+|
+|[[Haifeng County]]
+|[[Shanwei]]
+|}
+
+==See also==
+* [[Shenshan]]
+
+==References==
+<references />{{High-speed rail in China}}
+{{Coastal corridor}}
+{{DEFAULTSORT:Shenzhen-Shanwei high-speed railway}}
+[[Category:High-speed railway lines in China]]
+[[Category:High-speed railway lines under construction]]

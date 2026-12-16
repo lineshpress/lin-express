@@ -1,0 +1,147 @@
+{{Short description|Hong Kong MTR railway line}}
+{{About|the MTR line serving the Hong Kong Disneyland Resort|the monorail lines at other Disney theme parks|Disney monorail (disambiguation){{!}}Disney monorail}}
+{{more citations needed|date=September 2017}}
+{{Use dmy dates|date=January 2025}}
+{{Use Hong Kong English|date=January 2025}}
+{{Infobox rail line
+| name                            = Disneyland Resort line
+| native_name                     = {{lang|zh-Hant-HK|迪士尼綫}}
+| status                          = Operational
+| color                           = {{rcr|MTR|drl}}
+| mapcolor                        = {{rcb|MTR|drl|box}} Pink (#{{rcr|MTR|drl}})
+| logo                            = MTR flag boxes-DRL.svg
+| logo_width                      = 100px
+| image                           = Sunny Bay Station (57).JPG
+| image_width                     = 300px
+| image_alt                       = 
+| caption                         = A Disneyland Resort line train at [[Sunny Bay station]]
+| type                            = [[Rapid transit]], [[Automatic train operation|driverless]]
+| owner                           = [[MTR Corporation]]
+| system                          = [[MTR]]
+| locale                          = [[Districts of Hong Kong|Districts]]: [[Tsuen Wan District|Tsuen Wan]]
+| start                           = {{STN|Disneyland Resort|x}}
+| end                             = {{STN|Sunny Bay|x}}
+| stations                        = 2
+| connectinglines                 = {{plainlist|
+* {{rcb|MTR|Tung Chung|croute}}
+}}
+| open                            = 1 August 2005
+| close                           = 
+| character                       = At-grade
+| depot                           = [[Siu Ho Wan]]
+| stock                           = [[MTR Metro Cammell EMU (DC)#Disneyland Resort line stock|3 refurbished Metro Cammell EMUs (DC)]]
+| linelength                      = {{cvt|3.8|km|mi|abbr=on}}
+| tracks                          = [[Single-track railway|1]] (with a single [[passing loop]])
+| gauge                           = {{RailGauge|1432mm|allk=on}}
+| electrification                 = {{1,500 V DC|conductor=overhead}}
+| signalling                      = {{plainlist|
+*[[SelTrac]] LS, GoA4: [[Automatic train operation#Grades of Automation|UTO]] <small>(since 2005)</small>
+*Traffic Control Technology [[Communications-based train control|CBTC]] <small>(future)</small>
+}}
+| speed                           = {{plainlist|
+*Average: {{cvt|55|km/h|mph|abbr=on}}
+*Maximum: {{cvt|80|km/h|mph|abbr=on}}<ref name="business report 2021">{{cite web|url=https://www.mtr.com.hk/archive/corporate/en/publications/images/business_overview_e.pdf|title=Business Overview|publisher=[[MTR]]|date=July 2021|access-date=2022-08-08|pages=6}}</ref>
+}}
+| map                             = [[File:Disneyland Resort Line.svg|200px|center]]<hr />{{Disneyland Resort line RDT}}
+| map_state                       = collapsed
+| ridership2                      = 11,000 daily average (2010)<ref name="passenger numbers">{{cite web|url=http://gia.info.gov.hk/general/201106/08/P201106080126_0126_79963.pdf|title = Daily average patronage and train loading on MTR Railway Lines in 2005 to 2010 |publisher=[[HKSAR Government]]|date=8 June 2011|access-date =10 February 2014}}</ref>
+}}
+{{Chinese
+| t = 迪士尼綫
+| s = 迪士尼线
+| p = Díshìní xiàn
+| j = dik6 si6 nei4 sin3
+| y = dihk sih nèih sin
+}}
+[[File:MTR Disneyland Resort Line Geograpical Map.png|thumb|Geographically accurate route map of the Disneyland Resort line]]
+
+The '''Disneyland Resort&nbsp;line''' ({{zh|t=迪士尼綫}}) is a [[rapid transit]] line connecting [[Sunny Bay]] to the [[Hong Kong Disneyland Resort]], coloured pink on the network diagram. It is the seventh line of the former MTR network before the [[MTR–KCR merger|merger of MTR and KCR]]. There are only two stations on this line, [[Sunny Bay station|Sunny Bay]] and [[Disneyland Resort station|Disneyland Resort]], and the line operates as a shuttle service between these two stations. Sunny Bay station is an interchange station with the [[Tung Chung line|Tung Chung&nbsp;line]] between [[Tsing Yi station|Tsing Yi]] and [[Tung Chung station|Tung Chung]] stations. Administratively, the entire line is in [[Tsuen Wan District]], despite being situated on Lantau Island, and is the only MTR line in Hong Kong to run within a single district.
+
+==Construction==
+The rail link was constructed by [[Gammon Construction]] and completed in April 2005.<ref>{{cite news|url=https://www.theengineer.co.uk/gammon-construction-awarded-238m/|title=Gammon Construction awarded £238m|work=The Engineer|date=19 August 2010|access-date=15 December 2019}}</ref>
+
+In preparation for the opening of [[Hong Kong Disneyland]] on 12 September, the line started operating on 1 August 2005. The rolling stock is distinctive on account of its Mickey Mouse windows, interior couch seating, and Disneyland figurines displayed in the carriages.
+
+On 4 September 2005, the Disneyland Resort line served nearly 40,000 passengers. Peak patronage occurs around 08:00–10:00 and 21:00–23:00 hours, at the parks' respective opening and closing times.
+
+==Train design==
+The Disneyland Resort line is {{Convert|3.5|km}} long,<ref>{{Cite news |date=2024-04-11 |title=Disneyland Resort Line train replacement to create a ‘brand new look’ |url=https://www.railwaygazette.com/urban/2024/04/11/disneyland-resort-line-train-replacement-to-create-a-brand-new-look/ |access-date=2026-09-29 |work=Railway Gazette International}}</ref> and has a travel time of around 6 minutes from [[Sunny Bay station]] to  [[Disneyland Resort station]].<ref name=":1">{{Cite news |last=Chan |first=Kenneth |date=2025-08-14 |title=New battery-electric trains coming to the world’s most magical subway |url=https://dailyhive.com/vancouver/hong-kong-disneyland-resort-line-mtr-subway-battery-electric-trains-mickey-mouse-hk |access-date=2026-09-29 |work=Daily Hive}}</ref> Its track gauge is {{RailGauge|1432mm|lk=on}}.<ref name=":2">{{Cite news |last=Smith |first=Kevin |date=2024-04-15 |title=MTR to upgrade Disneyland Resort Line |url=https://www.railjournal.com/regions/asia/mtr-to-upgrade-disneyland-resort-line/ |access-date=2026-09-29 |work=International Railway Journal}}</ref> The MTR designed a new driverless train<ref name=":2" /> and produced it by refitting existing [[MTR Metro Cammell EMU (DC)|M-Trains]] for the line which is designed with a [[The Walt Disney Company|Disney]] theme in mind.<ref>{{Cite news |last=Atack |first=Patrick Rhys |date=2024-04-15 |title=Disneyland Hong Kong to upgrade rolling stock and signals – MTR |url=https://www.railway-technology.com/news/disneyland-hong-kong-to-upgrade-rolling-stock-and-signals-mtr/ |access-date=2026-09-29 |work=Railway Technology}}</ref> Bronze statues of well-known Disney characters, such as [[Mickey Mouse]] and [[Donald Duck]], are included inside of the trains, and the windows are shaped like Mickey Mouse's head,<ref name=":1" /> instead of the rounded rectangles found on other [[MTR Metro Cammell EMU (DC) |M-Trains]]. The windows on the doors are also shaped like ovals instead of rounded rectangles.<ref name=":1" />
+
+All of the trains used on the Disneyland Resort line were originally ordered from 1994 to 1998<ref name=":2" /> as subtype H-Stock train (Phase 3 EMU, A/C 270–291, B/C 486–496). MTR contracted [[Alstom]] for these trains,<ref name=":2" /> but they were made in England, much like the Phase 1 and 2 trains ordered from 1979 to 1989 and made by [[Metro-Cammell]] (also in England), which was acquired by GEC-Alsthom (now Alstom) in 1989. Units A/C274 A/C281 A/C284 A/C289 A/C291 and B/C490 are now used on the Disneyland Resort line; they were refurbished in 2005 by [[UGL Rail|United Goninan]] (now UGL), the same company that modernized the Urban Line trains from 1998 to 2001.
+
+These trains are the first on the MTR to use [[automatic train operation]] during normal operation, followed by the [[MTR CNR Changchun EMU|CNR Changchun EMUs]] in service on the [[South Island line]]. However, unlike the South Island line, the operator's cab area has been retained, visible through glass windows at each end of the train.
+
+In 2028, the Disneyland Resort Line is expected to be retrofitted with [[MTR CRRC Qingdao Sifang EMU]] trains.<ref>{{Cite web |last=Wong |first=Marcus |date=2024-07-02 |title=New CRRC trains ordered for the MTR Disneyland Resort Line |url=https://www.checkerboardhill.com/2024/07/new-crrc-trains-ordered-mtr-disneyland-resort-line/ |access-date=2025-09-19 |website=Checkerboard Hill |language=en-AU}}</ref>
+
+<gallery>
+File:Disneyland Resort Station platforms 2023 11 part3.jpg|The platforms of the [[Disneyland Resort station]] show conspicuous Victorian features.
+File:DisneylandMTrain-InteriorCenter.JPG|Inside the Disneyland Resort line MTR M-trains. The grab handles resemble [[Mickey Mouse]].
+File:Disneyland MTR, Disneyland Station.JPG|M-Train at [[Disneyland Resort station]]
+</gallery>
+
+==Stations==
+This is a list of the [[List of MTR stations|stations]] on the Disneyland Resort line.
+
+'''List'''
+{| class="wikitable" style="color: black; border-collapse: collapse; font-size: 95%"
+! rowspan="2" | Livery
+! colspan="2" | Station Name
+! rowspan="2" | Images
+! rowspan="2" | Interchange;<br /><small>Adjacent transportation</small>
+! rowspan="2" | Opening
+! rowspan="2" | [[Districts of Hong Kong|District]]
+|-
+!English
+!Chinese
+|- bgcolor=#{{rcr|MTR|Disneyland Resort}}
+| colspan="7" style="text-align:center;" |'''<span style="color:white;">Disneyland Resort Line (DRL)</span>'''
+|-
+| style="background-color: #808080;" |
+| '''{{STN|Sunny Bay|x}}'''
+| {{lang|zh-Hant-HK|欣澳}}
+| [[File:Sunny Bay Station platforms 2023 11 part2.jpg|100px]]
+| {{rcb|MTR|Tung Chung|croute}}
+| 1 June 2005;<br />{{Years or months ago|2005|06}}
+| rowspan="2" | [[Tsuen Wan District|Tsuen Wan]]
+|-
+| style="background-color:#005533;" |
+| '''{{STN|Disneyland Resort|x}}'''
+| {{lang|zh-Hant-HK|迪士尼}}
+| [[File:Disneyland Resort Station Platform 20130726.jpg|100x100px]]
+| {{sdash}}
+| 1 August 2005;<br />{{Years or months ago|2005|08}}
+|-bgcolor = #{{rcr|MTR|drl}}
+|colspan = "7"|
+|}
+
+Disneyland Resort station was designed in [[Victorian architecture]], while Sunny Bay was designed to be modern. This contrast in design was done to make passengers feel like they are travelling through time between the fantasy world of the Disneyland Resort and the rest of the city.{{Citation needed|date=August 2013}}
+
+==See also==
+{{Portal|Disney|Trains|Hong Kong}}
+*[[Rail transport in Walt Disney Parks and Resorts]]
+
+{{Clear right}}
+
+==References==
+{{Reflist}}
+
+==External links==
+{{Commons category|Disneyland Resort line}}
+*[http://www.mtr.com.hk/eng/extensions/env_rep_penny.html Environmental reports of the Disneyland Resort Line (Penny's Bay Rail Link) Project] {{Webarchive|url=https://web.archive.org/web/20071102211212/http://www.mtr.com.hk/eng/extensions/env_rep_penny.html |date=2007-11-02 }}
+*[http://www.mtr.com.hk/eng/extensions/lar2_e.htm#1 Disneyland Resort Line project website] {{Webarchive|url=https://web.archive.org/web/20071111164549/http://www.mtr.com.hk/eng/extensions/lar2_e.htm#1 |date=2007-11-11 }}
+*[http://www.mtr.com.hk/eng/extensions/images/PBL_Brochure_E.pdf A brochure of the Penny's Bay Rail Link project] {{Webarchive|url=https://web.archive.org/web/20050413160334/http://www.mtr.com.hk/eng/extensions/images/PBL_Brochure_E.pdf |date=2005-04-13 }} ([[Adobe Systems]] [[Adobe Acrobat|Acrobat]] (''pdf'') format)
+*[https://web.archive.org/web/20070107223159/http://www.hkdlsource.com/resort/mtr HKDL Source - The Premiere Hong Kong Disneyland Fansite - MTR Page]
+
+{{MTR}}
+{{Disneyland Resort Line navbox}}
+{{Hong Kong Disneyland Resort}}
+{{Disney rail transport}}
+
+[[Category:Disneyland Resort line| ]]
+[[Category:1432 mm gauge railways in Hong Kong]]
+[[Category:Hong Kong Disneyland Resort]]
+[[Category:MTR lines]]
+[[Category:Rail transport in Walt Disney Parks and Resorts]]
+[[Category:Railway lines opened in 2005]]
+[[Category:Railways of amusement parks in Hong Kong]]
+[[Category:2005 establishments in Hong Kong]]

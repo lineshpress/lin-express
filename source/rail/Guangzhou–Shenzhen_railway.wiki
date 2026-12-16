@@ -1,0 +1,758 @@
+{{short description|Railway line in Guangdong province, China}}
+{{About|the Chinese Section of the Kowloon–Canton railway|the British Section of the Kowloon–Canton railway|East Rail line|the company that operates the railway|Guangshen Railway (company)}}
+{{Distinguish|text=[[Guangzhou–Shenzhen intercity railway]]}}
+{{Use dmy dates|date=December 2019}}
+{{Infobox rail line
+| box_width                       = 
+| name                            = Guangzhou–Shenzhen railway
+| native_name                     = {{lang|zh-hans|广深铁路<br>广深线}}
+| native_name_lang                = zh-hans
+| other_name                      = Guangshen railway<br>Kowloon–Canton railway (Chinese section)
+| color                           = 0000FF
+| logo                            = GuangshenRailway.svg
+| logo_width                      = 120px
+| logo_alt                        = 
+| image                           = CRH6A at Guangzhou-Shenzhen Rail Line 2018 03.jpg
+| image_width                     = 300px
+| image_alt                       = 
+| caption                         = CRH6A at Guangzhou-Shenzhen Railway in Guangzhou in March 2018
+| type                            = [[Higher-speed rail]]<br />[[Heavy rail]]
+| system                          = {{plainlist|
+*{{rint|cn|rail}} [[China Railway]]
+}}
+| status                          = Operational
+| locale                          = {{plainlist|
+*'''[[Guangdong|Guangdong Province]]:'''
+*[[Guangzhou]], [[Dongguan]], [[Shenzhen]]
+}}
+| start                           = {{Stnlnk|Guangzhou}}
+| end                             = {{Stnlnk|Shenzhen}}
+| stations                        = 22
+| routes                          = 
+| daily_ridership                 = 
+| ridership2                      = 
+| open                            = {{Start date and age|df=y|p=y|1911|10|8}}
+| close                           = 
+| owner                           = {{ric|CR}} [[China Railway Guangzhou Group]]
+| operator                        = {{ric|CR}} [[China Railway Guangzhou Group]]<br>[[File:GuangshenRailway.svg|x14px]] [[Guangshen Railway (company)|Guangshen Railway Company]]
+| character                       = 
+| depot                           = 
+| linelength                      = {{cvt|147|km|mi||abbr=on}}
+| tracklength                     = 
+| tracks                          = {{plainlist|
+*[[Quadruple-track railway|Quadruple-track]] ({{Stnlnk|Guangzhou East}} – {{Stnlnk|Shenzhen}})
+*[[Double-track railway|Double-track]] ({{Stnlnk|Guangzhou}} – {{Stnlnk|Guangzhou East}})
+}}
+| gauge                           = {{Gauge|sg|allk=on}}
+| old_gauge                       = 
+| load_gauge                      = 
+| minradius                       = 
+| maxincline                      = 
+| racksystem                      = 
+| routenumber                     = 
+| stock                           = [[China Railways CRH1|CRH1A EMU]], [[China Railways CRH6|CRH6A EMU]] (Regular service),
+
+[[China Railway CR200J|CR200J]] (Occasionally for "Demand-relief" between Guangzhou and Shenzhen station or Shenzhen East station)
+
+[[China Railways CRH1|CRH1A-A EMU]] (e.g. Guangzhou East to Xiamen EMU service),
+[[China Railways CRH1|CRH1E-250 EMU]] (e.g. Guangzhou East to Hangzhou East EMU train service),
+
+[[China Railways CRH2|CRH2A EMU]] (e.g. Nanchang West to Guangzhou East EMU train service via Shenzhen city and Dongguan),
+
+[[China Railways CRH380A|CRH380A EMU]] (e.g. Guangzhou East to Longyan EMU train service via Guangzhou Xintang)
+| linenumber                      = 4
+| electrification                 = {{25 kV 50 Hz}} ([[Overhead line]])
+| speed                           = {{cvt|200|km/h|mph|abbr=on}} (tracks 1 and 2)<br>{{cvt|160|km/h|mph|abbr=on}} (tracks 3 and 4)
+| elevation                       = 
+| signalling                      = Centralized [[CTCS]] Automatic closing block system (UM-70, ZPW-2000)
+| website                         = 
+| map                             = {{routemap|inline=1|map=
+\\LSTR\~~ ~~ ~~{{RoutemapRoute|Ricon=U||[[Jingguang railway]], [[Guangzhou–Maoming Railway|Guangmao railway]]|enclosed=no|}}
+\\BHF\~~ ~~'''[[Guangzhou railway station|Guangzhou]]'''~~0 km
+\\HST\~~ ~~[[Yunlu railway station|Yunlu]]~~4 km
+\\BHF\~~ ~~'''[[Guangzhou East railway station|Guangzhou East]]'''~~8 km
+\\HST\~~ ~~[[Shipai railway station|Shipai]]~~12 km
+\\HST\~~ ~~[[Jishan railway station|Jishan]]~~20 km
+\\HST\~~ ~~[[Xiayuan railway station|Xiayuan]]~~27 km
+\\HST\~~ ~~Nangang~~32 km
+\\HST\~~ ~~'''[[Guangzhou Xintang railway station|Guangzhou Xintang]]'''~~39 km
+\\HST\~~ ~~[[Shapu railway station|Shapu]]~~45 km
+\\HST\~~ ~~[[Xiancun railway station|Xiancun]]~~51 km
+\\HST\~~ ~~[[Shitan railway station|Shitan]]~~60 km
+\\HST\~~ ~~[[Honghai railway station|Honghai]]~~64 km
+\\HST\~~ ~~[[Shilong railway station|Shilong]]~~69 km
+\\BHF\~~ ~~'''[[Dongguan railway station (Guangdong)|Dongguan]]'''~~72 km
+\\HST\~~ ~~[[Chashan railway station|Chashan]]~~75 km
+\\HST\~~ ~~[[Nanshe railway station|Nanshe]]~~78 km
+\\HST\~~ ~~[[Hengli railway station|Hengli]]~~84 km
+\\BHF\LSTR~~ ~~'''[[Changping railway station (Guangdong)|Changping]]'''~~90 km
+\\STR\BHF~~ ~~ ~~[[Dongguan East railway station|Dongguan East]]
+\\ABZgl+l\STRr~~ ~~ ~~{{RoutemapRoute|Ricon=U||[[Jingjiu railway]]|enclosed=no|}}
+\\BHF\~~ ~~'''[[Zhangmutou railway station|Zhangmutou]]'''~~103 km
+\LSTRq\KRZur+l\LSTRq~~[[Ganzhou–Shenzhen high-speed railway]]
+\\HST\~~ ~~[[Tangtouxia railway station|Tangtouxia]]~~114 km
+\\HST\~~ ~~[[Shigu railway station|Shigu]]~~119 km
+\\HST\~~ ~~'''[[Pinghu railway station|Pinghu]]'''~~127 km
+\STR+l\ABZgr\
+\DST\STR\~~[[Pinghu South railway station|Pinghu South]]
+\ABZgl\KRZu\LSTRq~~ ~~ ~~{{RoutemapRoute|Ricon=R||[[Pingyan railway]] to [[Yantian District]] in Shenzhen|enclosed=no|}}
+LSTRq\ABZlr\ABZg+r\~~ ~~ ~~{{RoutemapRoute|Ricon=L||[[Pingnan railway]] to [[Shenzhen West railway station|Shenzhen West]]|enclosed=no|}}
+\\HST\~~ ~~[[Shenzhen East railway station|Shenzhen East]]~~139 km
+\\DST\~~ ~~[[Sungang railway station|Sungang]]~~144 km
+\\BHF\~~ ~~'''[[Shenzhen railway station|Shenzhen]]'''~~147 km
+WASSERq\WASSERq\TZOLLWo\WASSERq~~ ~~ ~~[[Lo Wu Bridge]], the border between [[Hong Kong|HKSAR]] & [[Shenzhen]]
+\\LSTR\~~ ~~ ~~{{RoutemapRoute|Ricon=D||[[East Rail line]] of [[MTR]]|enclosed=no|}}
+}}
+| map_state                       = collapsed
+}}
+{{Infobox Chinese
+| title = Guangshen Railway
+| t = 廣深鐵路
+| s = 广深铁路
+| p = Guǎngshēn Tiělù
+| mi = {{IPAc-cmn|g|uang|3|.|sh|en|1|-|t|ie|3|.|l|u|4}}
+| j = gwong<sup>2</sup>sam<sup>1</sup> tit<sup>3</sup>lou<sup>6</sup>
+| ci = {{IPAc-yue|gw|ong|2|.|s|am|1|-|t|it|3|.|l|ou|6}}
+| altname = Kowloon–Canton railway, Chinese section
+| t2 = 廣九鐵路華段
+| s2 = 广九铁路华段
+| p2 = Guǎngjiǔ Tiělù Huáduàn
+| mi2 = {{IPAc-cmn|g|uang|3|.|j|iu|3|-|t|ie|3|.|l|u|4|-|h|ua|2|.|d|uan|4}}
+| j2 = gwong<sup>2</sup>gau<sup>2</sup> tit<sup>3</sup>lou<sup>6</sup> waa<sup>4</sup>dyun<sup>6</sup>
+| ci2 = {{IPAc-yue|gw|ong|2|.|g|au|2|-|t|it|3|.|l|ou|6|-|w|aa|4|.|d|yun|6}}
+| pic = 
+| piccap = 
+| order = st
+}}
+'''Guangshen railway''' or '''Guangzhou–Shenzhen railway''' ({{lang-zh|s=广深铁路 or 广深线}}), historically known as the '''Chinese section of the Kowloon–Canton railway''' ({{lang-zh|s=广九铁路华段}}) in 1911–1949, is a railway in [[Guangdong]] province in the [[China|People's Republic of China]], between [[Guangzhou]] and [[Shenzhen]]. It is operated by [[Guangshen Railway (company)|Guangshen Railway Co., Ltd.]], a publicly traded company.
+
+With a length of {{Convert|147|km}}, it was the first railway in the People's Republic of China to reach the speed of {{Cvt|220|km/h|4=0}} in some sections, though it is limited to about {{Cvt|180|km/h|4=0}} during commercial operation. Now it has four tracks between [[Guangzhou East railway station|Guangzhou East]] and [[Shenzhen railway station]]. Line 1 and 2 are [[Railroad directions#China|up-direction]] and [[Railroad directions#China|down-direction]] {{Cvt|200|km/h|4=0}} (currently restricted to {{Cvt|180|km/h|4=0}} in operation) passenger lines for [[China Railway High-speed|CRH]] [[Electric multiple unit|EMU]] respectively, and Lines 3 and 4 are up-direction and down-direction {{Cvt|160|km/h}} (currently restricted to {{Cvt|140|km/h|4=0}} in operation) mixed passenger and freight line respectively. In order to reduce the interference to [[passenger trains]] in the daytime from lower-speed [[freight trains]], most freight trains will be scheduled to run at night.
+
+Guangshen railway connects with several other important railways to different directions. It links [[Jingguang railway]] and [[Guangmao railway]] in Guangzhou, [[Jingjiu railway]] in Dongguan (with which shares two regular speed track), and the [[East Rail line]] to Hong Kong at the southern end of the railway. Besides, there are some branch lines along Guangshen Railway, such as [[Pingyan railway]] to [[Yantian Port]], [[Pingnan railway]] to [[Shenzhen West railway station]] and also the line to [[Huangbu Port]].
+
+Before the manifestation of  COVID-19 pandemic in January 2020, traditional "Z-class" border-crossing services via the whole or part of the Guangshen Railway, serving Hong Kong and mainland destinations including [[Changping Town|Changping]], Guangzhou East, [[Foshan]] and [[Zhaoqing]], as well as to [[Beijing West railway station|Beijing West]] and Shanghai, were available. However, the above-mentioned cross-border services were suspended since the on set of COVID-19 pandemic.<ref name="SCMP01">{{cite news|date=2022-04-29|title='End of an era' for Hong Kong MTR's cross-border through-train services with Guangzhou, Beijing, Shanghai |publisher=South China Morning Post|url=https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3175918/end-era-hong-kong-mtrs-cross-border-through-train|accessdate=2024-10-09|archive-url=https://archive.today/20241009154544/https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3175918/end-era-hong-kong-mtrs-cross-border-through-train|archive-date=2024-10-09|url-status=live}}</ref>
+
+Starting 15 January 2023, train services between Hong Kong West Kowloon Railway Station and Guangzhou East Railway Station are available,<ref>{{cite news |date=2023-01-15|title=高鐵推出廣州東新綫．途經東莞|publisher=港鐵 |url=https://www.highspeed.mtr.com.hk/tc/latest-news/Guangzhoudong.html   |accessdate=2023-01-15}}</ref> at which Guangzhou-Shenzhen Railway is part of the route.
+
+==History==
+{{see also|East Rail line|Kowloon–Canton Railway}}
+
+The idea of constructing a railway linking [[Guangzhou|Canton]] (now [[Guangzhou]]) and [[Kowloon]] in [[Hong Kong]], a British [[crown colony]] germinated in the late [[Qing dynasty]]. In 1899, [[United Kingdom|Britain]] and the Qing government agreed to construct the [[East Rail line|KCR British Section]], but Britain postponed the construction as Britain was busy at the [[Second Boer War]] in Africa. In 1907, Qing government and [[United Kingdom|Britain]] formally signed an agreement in Peking on issuing a £100-million [[Government bond|bond]] as part of loan for the construction of the Chinese section of the Kowloon–Canton railway. In July 1907, construction of the British Section of the KCR began. The construction of Chinese section was delayed and only started in 1909. Under the loan contract, China needed to employ the British engineers for the construction of Chinese section, but China still employed famous Chinese railway engineer, [[Zhan Tianyou]], as a consultant. On 8 October 1911, the Chinese section of KCR with total length of {{convert|142.77|km|abbr=on}} was opened <ref>{{Cite web |url=http://www.scripophily.net/cachralo19.html|title=Canton-Kowloon Chinese Railway 5% Loan – 1938|access-date=23 June 2009|archive-url=https://web.archive.org/web/20081201045113/http://www.scripophily.net/cachralo19.html |archive-date=1 December 2008}}</ref> together with the commencement of [[Guangdong Through Train (MTR)|through train service]] between Kowloon and Guangzhou which was started to operate at the same time. The northern end of railway at that time was located in Dashatou ({{lang-zh|labels=no|t=大沙頭}}), Guangzhou, which was demolished in 1951{{Citation needed|reason=year "1951" need reference to support as there exist other references claim Dashatou station or named by local laymen as 廣九站 in Chinese was actually demolished in year 1985|date=August 2024}}.
+
+After the establishment of People's Republic of China in October 1949, the 'Chinese section of the Canton–Kowloon railway' was renamed 'Guangshen railway', and repairs were made to sections of the railroad damaged during the war. In 1967, railway department carried out a comprehensive maintenance on Guangshen railway to improve the transport capacity. Beginning in the 1980s economic reform policies of China, the establishment of Shenzhen [[Special Economic Zone]] and rapid economic development in the [[Pearl River Delta]] region has brought large volume of imported goods and increased passenger demand to the railway. Therefore, the second line of Guangshen Railway was constructed during 1984 to 1987 in order to meet the huge demand. Simultaneously Guangshen Railway Company (the predecessor of [[Guangshen Railway (company)|Guangshen Railway Company]]), which was directly subordinated to the Guangzhou Railway Bureau (now [[Guangzhou Railway Group]]), was established. This company was in charge of the construction projects and operational management of Guangshen Railway. In 1987, Guangshen railway became the first double-track railway in [[Guangdong]] province.
+[[File:Xinshisu.jpg|thumb|X2000 running on Guangshen railway]]
+Guangshen railway is the first place in China to carry out successfully speed-up on the existing railroad. At the beginning of the 1990s, Guangzhou Railway Bureau and the [[Ministry of Railways of the People's Republic of China|Ministry of Railways]] carried out the pre-feasibility research about raising the maximum speed of passenger trains to {{Cvt|160|km/h}}. At 28 December 1991, the construction of the third line of Guangshen railway, and the speed-up improvement works of original double tracks started. In October 1994, the maximum speed of a train reached {{Cvt|174|km/h}} during the test. The first sub-high speed ({{Cvt|160|km/h}})<ref name="1stsubHSR">{{Cite web|url=
+https://www.engineering.com/story/how-chinas-high-speed-rail-zooms-past-other-countries|title=How China's High-Speed Rail Zooms Past Other Countries|author=Michael Molitch-Hou|date=2019-06-14| accessdate=2024-08-15}}</ref> passenger train in China started commercial operation at 22 December 1994, operating between Guangzhou and Shenzhen.
+[[File:4th line of Guangshen Railway in construction.jpg|thumb|Fourth track of Guangshen railway under construction]]
+In 1998<ref name="1stsubHSR" /> the [[Railway electrification system|electrification]] of two sub-high speed lines of Guangshen railway was finished. After the improvement the {{Cvt|200|km/h|4=0}} high speed trains are allowed to run on the existing sub-high speed railroad. A Swedish-built [[X 2000]] [[tilting train]] called 'Xinshisu' began to serve intercity train service between Guangzhou and Shenzhen, as well as the [[Guangdong Through Train (MTR)|through train]] to Hong Kong. The train are 165m long, consisting of a [[power car]], five passenger cars, and a trailing car. The non-power cars can have a pitch of up to 8 degrees. They are noted for being very quiet (less than 65 [[decibel|dBA]]) even at {{Cvt|200|km/h|4=0}}. Such Swedish X 2000 trains allowed the line to reach 200&nbsp;km/h (124&nbsp;mph) and 220&nbsp;km/h (137&nbsp;mph)<ref name="1stsubHSR" /> in some sections<ref name="1stsubHSR" /> of the Guangshen line.
+
+Starting 21 October 2001, the "As-frequent-as-buses" Train Project was fully roll out <ref name="GSRC2001AR">{{Citation|author=Guangshen Railway Company Limited|title=Annual Report 2001.}}</ref>{{rp|p.5}} using 8 sets of domestic made [[China Railway DJJ1|"Blue Arrow"]] trains,<ref name="GSRC2001AR" />{{rp|p.2}} which were high-speed (capable to reach a speed of 210&nbsp;km/h)<ref name="GSRC2001AR" />{{rp|p.2}} electrical trains for express service between Guangzhou and Shenzhen.
+
+Construction of the fourth track was commenced at 31 December 2005, and was finished at 18 April 2007 in time for the [[Campaign to raise the speed of railway travel in China|Sixth Speed-Up Campaign]]. Since then Guangshen railway has been the first four-track railway in [[mainland China]] and it allows passenger trains and freight trains to run on separate lines.
+
+[[File:CRH1 at dawn.jpg|thumb|CRH1A running on Guangshen railway]]
+
+8-car [[CRH1]]A highspeed [[Electric multiple unit|EMU]]s have been introduced since year 2007 for the intercity train service between Guangzhou and Shenzhen, and there were 100 pairs of trains operated daily. The fastest journey time was 52 minutes between [[Guangzhou East railway station|Guangzhou East]] and [[Shenzhen railway station|Shenzhen]] with no stop in-between. Train numbers D7002 and D7008 (as at year 2007) had been used for such direct service.
+[[File:Gsrtickets.jpg|thumb|Tickets of intercity trains as of 2008]]
+
+Implementation of "stop-at-all-stations" operating model started since 1 May 2009 <ref name="GSRC2009IAR">{{Citation|author=Guangshen Railway Company Limited|date=2009|title=Interim Report 2009|url=https://www.hkexnews.hk/listedco/listconews/SEHK/2009/0826/LTN20090826344.pdf|access-date=2024-09-26}}</ref>{{rp|p.12}} at which intermediate stations includes [[Changping railway station (Guangdong)|Dongguan]] (located in [[Changping, Guangdong|Changping]] at that time), [[Shilong railway station|Shilong]] and {{stl|CR|Zhangmutou}}.<ref name="GSRC2009AR">{{Citation|author=Guangshen Railway Company Limited|title=Annual Report 2009.}}</ref>{{rp|p.38}}
+
+Non-stop trains serving between Guangzhou East and Shenzhen re-emerges since the early 2020s<ref name="nonstop2021">{{cite news|date=2021-04-09|url=https://www.newsgd.com/node_9c542424f8/7b3c2ba943.shtml|title=Non-stop trains from Guangzhou to Shenzhen from April 10th|work=Newsgd.com|author=Nancy|editor1=Monica Liu|editor2=Jerry|access-date=2024-09-26|archive-url=https://archive.today/20240926035548/https://www.newsgd.com/node_9c542424f8/7b3c2ba943.shtml|archive-date=2024-09-26|url-status=live}}</ref> at which "C8" prefix train numbers<ref name="nonstop2021" /> are introduced for such service.
+
+==Guangzhou-Shenzhen service==
+{{About|section=yes|services confined within Guangzhou-Dongguan-Shenzhen regardless of train types while for above-mentioned services serving Shenzhen city only those serving the station(s) in Shenzhen city that are located along the Guangshen railway are included|cross-line traffic serving between Guangzhou-[[Shenzhen North station|Shenzhen North]] or [[Futian railway station (Guangdong)|Futian]] railway station in Shenzhen via Guangzhou-Shenzhen Railway|#Service heading to Shenzhen North Railway Station direction|trains serving between [[Futian railway station (Guangdong)|Futian]]–[[Shenzhen North station|Shenzhen North]]–[[Guangzhou South railway station|Guangzhou South]] stations|Guangzhou–Shenzhen–Hong Kong Express Rail Link}}
+
+===Regularly operating "C-prefix" trains===
+[[File:Platform 6, Shenzhen Railway Station 20240217.jpg|thumb|A departure using CRH6A EMU is waiting at [[Shenzhen railway station]] and heading for Guangzhou direction]]
+
+Regularly operating service between Guangzhou and Shenzhen uses 8-car [[CRH1]]A [[Electric multiple unit|EMU]] or [[CRH6]]A [[Electric multiple unit|EMU]]. Currently train numbers with prefix "C" are in use.
+
+According to {{URL|https://www.12306.cn/en/index.html|Official customer portal of China Railway}} {{refn|group=Note|Chinese language version of official timetable<ref name="12306Chi">{{citation|url=https://www.12306.cn/index/|title=中國鐵路12306網站|publisher=China Railway|language=zh|access-date=2024-10-08}}</ref> has also been referred.}} as at October 2024<ref name="01OCT2024GZSZ" /><ref name="01OCT2024SZGZ" /> showing all train trips between Guangzhou city and Shenzhen city, train numbers (C800x-C801x) are assigned for non-stop express trips running between [[Guangzhou East railway station]] and [[Shenzhen railway station]].
+
+For "C" prefix trains numbered by 4 numerical digits (7xxx or 80xx) serving [[Shenzhen railway station]] and Guangzhou city, a majority of trains serve [[Guangzhou East railway station]] at Guangzhou side, and within the Guangshen line a few number of trains serve [[Guangzhou railway station]], mostly in a manner as an  intermediate stopping before terminating at [[Guangzhou Baiyun railway station]]<ref name="Baiyun" /> which is located at short distance beyond the Guangshen line.
+
+==="Demand-relief" trips===
+[[File:CR200J (D9795) at Guangzhoudong Railway Station 20240217.jpg|thumb| Information Display at platform of Guangzhou East railway station, showing the final destination "[[Shenzhen railway station]]" of D9795<ref name="D9795" /> service as at Spring 2024]]
+Along the Guangshen line, temporally added trips for the Guangzhou-Dongguan-[[Shenzhen]] service may be numbered with prefix "Z",{{refn|group=Note|1=It was reported that "Z-class" train services between Shenzhen East and Guangzhou East, numbered Z8351-Z8356, existed temporarily in December 2019.<ref name="govSZEast">{{Cite web|url=http://jtys.sz.gov.cn/jtzx/wycx/hccx/cxtx/content/post_6891667.html
+|archive-url=https://web.archive.org/web/20200927015621/http://jtys.sz.gov.cn/jtzx/wycx/hccx/cxtx/content/post_6891667.html
+|url-status=dead
+|archive-date=27 September 2020
+|title=深圳東至廣州東增3趟直達列車|publisher=深圳市交通運輸局（深圳市港務管理局）|work=深圳市交通運輸局|date=2019-12-04|access-date=2024-08-15|language=zh}}</ref><ref name="DEC2019SZDGZD" />}}<ref name="govSZEast" /><ref name="DEC2019SZDGZD">{{Cite web|url=https://www.timedg.com/p/20964268.shtml|title=买票请注意啦！12月起东莞站加开三对列车|website=www.timedg.com|author1=潘少婷|author2=冯欢|editor=符德明|date=2019-12-05|access-date=2024-09-04|language=zh|archive-url=https://archive.today/20240904091730/https://www.timedg.com/p/20964268.shtml|archive-date=2024-09-04|url-status=live}}</ref><ref>{{cite news|date=2019-12-03|url=https://m.shenchuang.com/show/1517403.shtml|title=深圳东站增开至广州东直达特快列车（附列车详情）|editor=纪晓欣|work=深圳之窗传媒有限公司|language=zh|access-date=2024-09-05|archive-url=https://archive.today/20240905081730/https://m.shenchuang.com/show/1517403.shtml|archive-date=2024-09-05|url-status=live}}</ref>  "C" or "D", using [[Shenzhen East railway station]]<ref name="DEC2019SZDGZD" /><ref name="3OCT2023" /><ref name="5OCT2023D7498" /><ref name="D9786" /><ref name="APR2024SZDGZD">{{Cite web|url=https://m.weibo.cn/status/O8rcklZWa|title=4月6日深圳地区火车站往这些方向仍有余票|publisher=广铁集团深圳火车站|date=2024-04-06|access-date=2024-09-04|language=zh|archive-url=https://archive.today/20240904081819/https://m.weibo.cn/status/O8rcklZWa|archive-date=2024-09-04|url-status=live}}</ref>
+or [[Shenzhen railway station]] as the terminal station.
+
+In addition to CRH EMUs running temporally added intercity trips typically numbered C9xxx, it is possible that [[CR200J]] "Fuxing" trains are deployed to the temporally added trips (with prefix "D" or "C") since the allocation of 4 sets<ref name="GSRC2019">{{cite web|url=https://www.gsrc.com/big5/doc/2020-03-30-12-24-38.pdf|title=廣深鐵路股份有限公司2019年度社會責任報告|author=廣深鐵路股份有限公司董事會|date=2020-03-30|access-date=2024-04-03|language=zh}}</ref>{{rp|p.14}} of such type of  "Fuxing" train to Guangshen Railway Company Limited (GSRC) at the time of year 2019<ref name="GSRC2019" />{{rp|p.14}} and thereafter.
+
+The emergence of "D-class" trip using CR200J trains in [[Shenzhen railway station]] begins in December 2019 serving regular long-distance D727, D728 trains<ref>{{Cite web|url=https://m.dutenews.com/n/article/218277|title=绿色"复兴号"首跑深圳-北京西！全程运行21小时37分钟 |website=m.dutenews.com|language=zh|access-date=2024-09-27|archive-url=
+https://archive.today/20240927040353/https://www.dutenews.com/n/article/218277|archive-date=2024-09-27|url-status=live}}</ref> for [[Beijing West railway station|Beijing West]]<ref name="GSRC2019" />{{rp|p.14}} while this service actually runs mainly along the Beijing-Kowloon railway{{refn|group=Note|Chinese-language wiki article of [[:zh:D27/28次列车|D727/728 trains]] refers.}} which starts its multiplexes with Guangshen line in Dongguan City, meaning that the initial manifestation of CR200J trains along Guangshen line was just confined within a limited distance.
+
+For the use of CR200J trains travelling longer distance of GuangShen line for demand-relief purpose, one noteworthy example is, to start with, an internet media reported that a temporally added service was available on 29 and 30 September and 2, 3, 5, and 6 October 2023,<ref name="D7496a">{{Cite web |url=https://view.inews.qq.com/k/20230928A040RF00|title=复兴号"绿巨人"助力株洲假期出行|work=红网时刻新闻|date=2023-09-28|accessdate=2024-09-04|via=腾讯新闻|language=zh|archive-url=https://archive.today/20240904093330/https://new.qq.com/rain/a/20230928A040RF00?suid=&media_id=|archive-date=2024-09-04|url-status=live}}</ref> mentioning a pair of train service numbered D7495, D7496 <ref name="D7496a" /> although that was a cross-line traffic between [[Changsha railway station]] and [[Shenzhen East railway station]] for demand relief.
+
+Shorter "intercity" service between [[Shenzhen East railway station]] and [[Guangzhou East railway station]] may occur in a rare, temporally{{refn|group=Note|The author(s) or editor of a media report website,<ref name="DEC2019SZDGZD" /> in Chinese, use the Chinese words「臨時」(at which the meaning equals to "temporal" in English) when reporting the Z8351-Z8354 service in December 2019.<ref name="DEC2019SZDGZD" /> For situation in year 2024, the service period of D9785-D9786 as reported by the China Railway's official website<ref name="D9786" /> only confined within [[Chunyun]] period.}} manner while not on a regular basis. For the example in relation to the above-mentioned D7496 <ref name="D7496a" /> service in year 2023, to start with, Guangzhou Railway Group maintains several Sina Weibo accounts officially where latest information about status of available tickets up-to-date, in particular for the days within peak demand period, may be posted. Previous posts in the Guangzhou Railway Group's official Weibo channels{{refn|group=Note|1=Other than the mentioned temporary added trips in October 2023, another example occurred that information was released to the internet in a similar way (in Chinese language), is on 6 April 2024<ref name="APR2024SZDGZD"/>}} show that service between [[Shenzhen East railway station]] and [[Guangzhou East railway station]] was provided<ref name="3OCT2023">{{Cite web|url= https://m.weibo.cn/status/Nm7DcsNqO?type=repost&jumpfrom=weibocom|title= #广铁资讯# 10月3日广铁集团管内主要车站余票信息 |website=m.weibo.cn |language=zh|author=广州铁路|access-date=2024-09-04|archive-url=https://archive.today/20240904081252/https://m.weibo.cn/status/Nm7DcsNqO?type=repost&jumpfrom=weibocom|archive-date=2024-09-04|url-status=live}}</ref><ref name="5OCT2023D7498">{{Cite web|url= https://m.weibo.cn/status/4953411370353806 | title=【10月5日深圳地区车站往这些方向仍有余票】|website=m.weibo.cn|author=广铁集团深圳火车站|access-date=2024-09-04|language=zh|archive-url=https://archive.today/20240904082520/https://m.weibo.cn/status/4953411370353806|archive-date=2024-09-04|url-status=live}}</ref> with available ticket on-sale among at least some, if not all, of the days that the above-mentioned D7495, D7496 trips were in service in year 2023.
+
+Examples of temporally added "D-class" service between Guangzhou city and Shenzhen city during peak-demand holidays, at which written notice has been announced via the Chinese language page<ref name="12306Chi" /> of {{URL|https://www.12306.cn/en/index.html|Official customer portal of China Railway}} beforehand, include the added service during "Spring Festival Travel Rush" (or named as "[[chunyun]]") in year 2024 numbered D9785-D9786<ref name="D9786">{{Cite web |url=https://www.12306.cn/mormhweb/zxdt_news/202401/t20240131_40933.html|archive-url=https://web.archive.org/web/20240206141444/https://www.12306.cn/mormhweb/zxdt_news/202401/t20240131_40933.html|url-status=dead|archive-date=6 February 2024|title=中国铁路广州局集团有限公司关于2024年2月1日至2月29日期间增开部分旅客列车的公告|access-date=2024-02-06|publisher=中国铁路12306|language=zh}}</ref> serving between [[Shenzhen East railway station]] and [[Guangzhou East railway station]], and D9791-D9796<ref name="D9795">{{Cite web|url=https://www.12306.cn/mormhweb/zxdt_news/202402/t20240216_41282.html|archive-url=https://web.archive.org/web/20240217140902/https://www.12306.cn/mormhweb/zxdt_news/202402/t20240216_41282.html|url-status=dead|archive-date=17 February 2024|title=中国铁路广州局集团有限公司关于2024年2月17日增开D9791次等旅客列车的公告|accessdate=2024-02-22|publisher=中国铁路12306|language=zh}}</ref> serving between [[Guangzhou East railway station]] and [[Shenzhen railway station]].
+
+During the holiday week of October 2024, there exists a pair of trains serving between [[Guangzhou East railway station]] and [[Shenzhen railway station]], using train set composed by both second class seat coaches and sleeper berth configuration coaches,<ref name="04OCT2024C99" /><ref name="02OCT2024C100" /> with train numbers C99 <ref name="04OCT2024C99">{{citation|url=https://kyfw.12306.cn/otn/leftTicket/init?linktypeid=dc&fs=%E5%B9%BF%E5%B7%9E%E4%B8%9C,GGQ&ts=%E6%B7%B1%E5%9C%B3,SZQ&date=2024-10-04&flag=N,Y,Y |title=广州东 --> 深圳 (10月4日 周五) |website=kyfw.12306.cn|access-date=2024-10-04|language=zh|archive-url=https://archive.today/20241004033830/https://kyfw.12306.cn/otn/leftTicket/init?linktypeid=dc&fs=%E5%B9%BF%E5%B7%9E%E4%B8%9C,GGQ&ts=%E6%B7%B1%E5%9C%B3,SZQ&date=2024-10-04&flag=N,Y,Y|archive-date=2024-10-04|url-status=dead}}</ref> for southbound and C100 <ref name="02OCT2024C100">{{cite web|url=https://kyfw.12306.cn/otn/leftTicket/init?linktypeid=dc&fs=%E6%B7%B1%E5%9C%B3,SZQ&ts=%E5%B9%BF%E5%B7%9E%E4%B8%9C,GGQ&date=2024-10-02&flag=N,Y,Y|title=深圳 --> 广州东 (10月2日 周三)|website=kyfw.12306.cn|access-date=2024-10-02|archive-url=https://archive.today/20241002100033/https://kyfw.12306.cn/otn/leftTicket/init?linktypeid=dc&fs=%E6%B7%B1%E5%9C%B3,SZQ&ts=%E5%B9%BF%E5%B7%9E%E4%B8%9C,GGQ&date=2024-10-02&flag=N,Y,Y|archive-date=2024-10-02|url-status=dead|language=zh}}</ref> for northbound services of peak demand days of October 2024 according to the timetable as shown at the China Railway's official 12306 website.<ref name="01OCT2024GZSZ">{{cite web|url=https://kyfw.12306.cn/otn/leftTicket/init?linktypeid=dc&fs=%E6%B7%B1%E5%9C%B3,SZQ&ts=%E5%B9%BF%E5%B7%9E,GZQ&date=2024-10-01&flag=N,N,Y |title=广州 --> 深圳 (10月1日 周二) 共计440个车次|website=kyfw.12306.cn|access-date=2024-09-30|archive-url=https://archive.today/20240930093020/https://kyfw.12306.cn/otn/leftTicket/init?linktypeid=dc&fs=%E5%B9%BF%E5%B7%9E,GZQ&ts=%E6%B7%B1%E5%9C%B3,SZQ&date=2024-10-01&flag=N,N,Y|archive-date=2024-09-30|url-status=dead|language=zh}}</ref><ref name="01OCT2024SZGZ">{{cite web|url=https://kyfw.12306.cn/otn/leftTicket/init?linktypeid=dc&fs=%E6%B7%B1%E5%9C%B3,SZQ&ts=%E5%B9%BF%E5%B7%9E,GZQ&date=2024-10-01&flag=N,N,Y |title=深圳 --> 广州 (10月1日 周二) 共计458个车次|website=kyfw.12306.cn|access-date=2024-09-30|archive-url=https://archive.today/20240930080412/https://kyfw.12306.cn/otn/leftTicket/init?linktypeid=dc&fs=%E6%B7%B1%E5%9C%B3,SZQ&ts=%E5%B9%BF%E5%B7%9E,GZQ&date=2024-10-01&flag=N,N,Y|archive-date=2024-09-30|url-status=dead|language=zh}}</ref>
+
+===Rolling stock===
+{| class="wikitable" style="text-align:center;"
+|-
+!Time||Rolling stocks using by Guangshen (intercity)  trains
+|-
+|Before 1966||[[China Railways SL6|SL6 steam locomotive]] hauling [[China railway carriages#21 Series|21 Series]] / [[China railway carriages#22 Series|22 Series railway carriages]]
+|-
+|1966–mid-1970s||[[China Railways SL6|SL6 steam locomotive]] / [[China Railways DFH1|Dongfanghong1]] / [[China Railways DF|DF diesel locomotive]] (from 1972) hauling [[China railway carriages#21 Series|21 Series]] / [[China railway carriages#22 Series|22 Series railway carriage]]<br>[[China Railways DFH1|Dongfanghong1]] / [[China Railways DF|DF diesel locomotive]](from 1972) hauling [[China railway carriages#24 Series|24 Series railway carriages with air-conditioning]] (91/92 Express)
+|-
+|1970s–late 1994||Locomotives: [[China Railways DF|DF3]] / [[China Railways ND2|ND2]] / [[China Railways DF4#DF4B|DF4B]] (from 1985) / [[China Railways DF9|DF9]] [[diesel locomotive]](from 1990s)<br />Passenger coaches: [[China railway carriages#24 Series|24 Series with air-conditioning]] / [[China railway carriages#25 Series|25 Series]] / [[China railway carriages#22 Series|22 Series]] / 22 Series railway carriages with air-conditioning
+|-
+|Late 1994–1998||Locomotives:[[China Railways DF4#DF4B|DF4B]] / [[China Railways DF9|DF9]] / [[China Railways DF11|DF11]] [[diesel locomotive]]<br />Passenger coaches:[[China railway carriages#22 Series|22 Series]] / [[China railway carriages#25B Series|Double-deck 25B Series with air-conditioning]] / [[China railway carriages#25Z Series|25Z Series]]
+|-
+|1998–2004||[[China Railways DF4#DF4B|DF4B diesel locomotive]] hauling [[China railway carriages#22 Series|22 Series]] / [[China railway carriages#25B Series|Double-deck 25B Series with air-conditioning]] / <br />[[China Railways SS8|SS8 electric locomotive]] / [[China Railways DF11|DF11 diesel locomotive]] hauling [[China railway carriages#25Z Series|25Z Series]] / [[China railway carriages#25C Series|25C Series railway carriage]]<br /> [[China Railway DDJ1|DDJ1 EMU]](1999–2000)<br />[[China Railway DJF2|Xianfenghao EMU]](2001)<br />[[X 2000|X2000 tilting train]]<br />[[China Railways DJJ1|DJJ1 EMU (Blue Arrow)]](from 2001)
+|-
+|2004–2006||[[China Railways DF4#DF4B|DF4B diesel locomotive]] hauling [[China railway carriages#25B Series|Double-deck 25B Series with air-conditioning]] / <br />[[China Railways SS8|SS8 electric locomotive]] / [[China Railways DF11|DF11 diesel locomotive]] hauling [[China railway carriages#25Z Series|25Z Series]] / [[China railway carriages#25C Series|25C Series railway carriage]]<br />[[X 2000|X2000 tilting train]] / [[China Railways DJJ1|DJJ1 EMU (Blue Arrow)]]
+|-
+|'''2007–''' ||[[China Railways DF11|DF11 diesel locomotive]] hauling [[China railway carriages#25Z Series|25Z Series railway carriage]] (Until 25 April 2007)<br />[[China Railways DF4#DF4B|DF4B diesel locomotive]] hauling [[China railway carriages#25B Series|Double-deck 25B Series with air-conditioning]] (Until 30 June 2007)<br />[[China Railways DJJ1|DJJ1 EMU (Blue Arrow)]] (Until 25 April 2007)<br />'''[[China Railways CRH1#CRH1A|CRH1A EMU]]''' (from 1 February 2007)<br /> '''[[China Railways CRH6#CRH6A|CRH6A EMU]]''' (from year 2018)<br />[[China Railway CR200J|CR200J]]
+|}
+
+==Stations==
+===Stations with services===
+Most of the existing stations on the line are abandoned for passenger service, while reopening of a previously abandoned station after reconstruction or refurbishment can occur. Examples include [[Pinghu railway station|Pinghu]] in year 2016<ref>{{Cite web|url=http://www.szpsq.gov.cn/english/Life/Transportation/content/post_7611211.html|title=Train stations in Shenzhen| website=www.szpsq.gov.cn|access-date=2024-09-27|archive-url=
+https://archive.today/20240927041121/https://www.szpsq.gov.cn/english/Life/Transportation/content/post_7611211.html|archive-date=2024-09-27|url-status=live}}</ref> and [[Xintang railway station|Xintang]] (later renamed to Guangzhou Xintang) in year 2023 {{refn|group=Note|Guangzhou-Shanwei High-speed Railway started operation since 26 September 2023 <ref name="GSHSR01Eng">{{cite web|title=Guangzhou-Shanwei High-speed Railway starts operation|url=https://www.gz.gov.cn/guangzhouinternational/home/citynews/content/post_9235031.html|work=GDToday|via=Guangzhou International (the official website of Guangzhou Municipality)|date=2023-09-27|access-date=2024-09-05|archive-url=https://archive.today/20240905090716/https://www.gz.gov.cn/guangzhouinternational/home/citynews/content/post_9235031.html|archive-date=2024-09-05|url-status=live}}</ref> at which trains running via III、IV line of Guangshen railway to serve between Xintang and Guangzhou East Station become available;<ref name="GSHSR02">{{cite web|title=广汕高铁9月26日开通运营|url=https://www.gz.gov.cn/zwfw/zxfw/jtfw/content/mpost_9229372.html|work=广州日报|via=广州市人民政府办公厅官方网站|date=2023-09-26|access-date=2024-09-27|archive-url=https://archive.today/20240927051947/https://www.gz.gov.cn/zwfw/zxfw/jtfw/content/mpost_9229372.html|archive-date=2024-09-27|url-status=live |language=zh}}</ref> for intercity service with Shenzhen via Dongguan,<ref name="Xintang">{{cite web|title=九市速遞：廣深線下周起可抵增城 停新塘站 全線車程長3分鐘|url=https://news.mingpao.com/pns/%E6%B8%AF%E8%81%9E/article/20240106/s00002/1704473946217|publisher=明報|access-date=2024-09-27|archive-url=https://archive.today/20240927053537/https://news.mingpao.com/pns/%E6%B8%AF%E8%81%9E/article/20240106/s00002/1704473946217/%E4%B9%9D%E5%B8%82%E9%80%9F%E9%81%9E-%E5%BB%A3%E6%B7%B1%E7%B7%9A%E4%B8%8B%E5%91%A8%E8%B5%B7%E5%8F%AF%E6%8A%B5%E5%A2%9E%E5%9F%8E-%E5%81%9C%E6%96%B0%E5%A1%98%E7%AB%99-%E5%85%A8%E7%B7%9A%E8%BB%8A%E7%A8%8B%E9%95%B73%E5%88%86%E9%90%98|archive-date=2024-09-27|url-status=live|language=zh}}</ref> service become available since year 2024}}.
+
+As at year 2024, major stations on the line offering passengers service are, in order:
+
+{| class="wikitable"
+! Station<br>No.
+! Station Name
+! Chinese
+! colspan="2"| Distance<br>{{small|km}}
+! [[Pearl River Delta Metropolitan Region Intercity Railway|PRD MIR]] ([[China Railway|CR]] C-train)<br>transfers/connections
+! [[Rapid transit in the People's Republic of China|Metro]]<br>transfers/connections
+! colspan="2"| Location
+|- style = "background:#{{rcr|CR|Guangzhou–Shenzhen}}; height: 2pt"
+| colspan = "11" |
+|-
+| GZQ
+| {{stl|CR|Guangzhou}}
+| {{large|{{lang|zh-cn|广州}}}}
+| 0
+| 0
+| 
+| {{rint|guangzhou|metro}} {{rint|guangzhou|2}} {{rint|guangzhou|5}}
+{{rint|guangzhou|11|na}}
+{{rint|guangzhou|14|na}}
+{{rint|guangzhou|22|na}}
+| [[Yuexiu District|Yuexiu]]
+| rowspan="3" | [[Guangzhou]]
+|-
+| GGQ
+| {{stl|CR|Guangzhou East}}<br>{{small|Guangzhoudong}}
+| {{large|{{lang|zh-cn|广州东}}}}
+| 8
+| 8
+| {{RouteBox|''SS''|Guangzhou–Shenzhen intercity railway|#{{rcr|CRH|Guangzhou–Shenzhen intercity}}}}*
+| {{rint|guangzhou|metro}} {{rint|guangzhou|1}} {{rint|guangzhou|3}}
+{{rint|guangzhou|11}}
+{{rint|guangzhou|18|na}}
+| [[Tianhe District|Tianhe]]
+|-
+| XWQ
+| {{stl|CR|Guangzhou Xintang}}
+| {{large|{{lang|zh-cn|广州新塘}}}}
+| 31
+| 39
+| 
+| {{rint|guangzhou|metro}} {{rint|guangzhou|13}}
+| [[Zengcheng District|Zengcheng]]
+|-
+| RTQ
+| {{stl|CR|Dongguan (Guangdong)}}
+| {{large|{{lang|zh-cn|东莞}}}}
+| 33
+| 72
+| 
+| {{rint|dongguan|rt}} {{rint|dongguan|2}}
+| [[Shilong, Guangdong|Shilong]]
+| rowspan="3" | [[Dongguan]]
+|-
+| DAQ
+| {{stl|CR|Changping|Guangzhou–Shenzhen}}
+| {{large|{{lang|zh-cn|常平}}}}
+| 18
+| 90
+| 
+| 
+| [[Changping, Guangdong|Changping]]
+|-
+| ZOQ
+| {{stl|CR|Zhangmutou}}
+| {{large|{{lang|zh-cn|樟木头}}}}
+| 13
+| 103
+| 
+| 
+| [[Zhangmutou]]
+|-
+| PHQ
+| {{stl|CR|Pinghu}}
+| {{large|{{lang|zh-cn|平湖}}}}
+| 24
+| 127
+| 
+| {{rint|shenzhen|metro}} {{rint|shenzhen|10}}
+| rowspan="2" | [[Longgang District, Shenzhen|Longgang]]
+| rowspan="3" | [[Shenzhen]]
+|-
+| BJQ
+| {{stl|CR|Shenzhen East}}<br>{{small|Shenzhendong}}
+| {{large|{{lang|zh-cn|深圳东}}}}
+| 12
+| 139
+| 
+| {{rint|shenzhen|metro}} {{rint|shenzhen|3}} {{rint|shenzhen|5}} {{rint|shenzhen|14}}
+|-
+| SZQ
+| {{stl|CR|Shenzhen}}
+| {{large|{{lang|zh-cn|深圳}}}}
+| 8
+| 147
+| 
+| {{plainlist|
+*{{rint|shenzhen|metro}} {{rint|shenzhen|1}} {{small|via {{stn|Luohu}}}}
+*{{rint|shenzhen|metro}} {{rint|shenzhen|9}} {{small|via {{stn|Renmin South}}}}
+*{{ric|MTR}} {{rcb|MTR|ea|croute}} {{small|via {{stn|Lo Wu}}}}
+}}
+| [[Luohu District|Luohu]]
+|- style = "background:#{{rcr|CR|Guangzhou–Shenzhen}}; height: 2pt"
+| colspan = "11" |
+|}
+
+===All existing stations===
+{| class="wikitable sortable collapsible collapsed" style="width:100%"
+! colspan="9" | Existing stations
+|-
+| {{rint|cn|crh}}
+| {{rint|cn|rail}}
+| width = "250pt" style="text-align: center;"|'''Station Name'''<br/><small>English</small>
+| width = "150pt" style="text-align: center;"|'''Station Name'''<br/><small>Chinese</small>
+| style="text-align:center" | '''Total<br/>Distance'''
+| style="text-align:center" | '''Transfer'''
+| width = "150pt" style="text-align: center;"|'''Location'''
+| width = "50pt" style="text-align: center;"|'''Grade'''
+| style="text-align:center" | '''Notes'''
+|- style = "background:#0033c9; height: 2pt"
+| colspan = "9" |
+|-
+| ●||●
+| [[Guangzhou railway station|Guangzhou]]
+| {{large|{{lang|zh-hans|广州}}}}
+| align=center | 0
+| align=center | {{rint|cn|metro}}{{rint|guangzhou|metro}}{{rint|guangzhou|2}}{{rint|guangzhou|5}}
+{{rint|guangzhou|11|na}}
+{{rint|guangzhou|14|na}}
+{{rint|guangzhou|22|na}}<br>{{rint|rail}}{{rint|cn|rail}}{{rint|cn|crh}}
+| rowspan="2"| [[Yuexiu District|Yuexiu]], [[Guangzhou]]
+| align=center| T<br>{{refn|group=Note|1=Top class; {{lang-zh|s=特等站}}}}
+| align=left | Stop station for a few number Guangzhou – Shenzhen trains ([[China Railway High-speed|CRH]])
+|-
+|｜||｜
+| bgcolor="lightgrey"| {{strike|[[Yunlu railway station|Yunlu]]}}
+| bgcolor="lightgrey"| {{large|{{lang|zh-hans|云麓}}}}
+| bgcolor="lightgrey" align=center | 4
+| bgcolor="lightgrey" align=center | 
+| bgcolor="lightgrey" align=center | 4
+| bgcolor="lightgrey" align=left | Not for passenger service. Decommissioned in 2009.
+|-{{rint|cn|crh}}
+| ●||●
+| [[Guangzhou East railway station|Guangzhou East]]
+| {{large|{{lang|zh-hans|广州东}}}}
+| align=center | 8
+| align=center |{{rint|cn|metro}}{{rint|guangzhou|metro}}{{rint|guangzhou|1}}{{rint|guangzhou|3}}
+{{rint|guangzhou|11}}
+{{rint|guangzhou|18|na}}<br>{{rint|rail}}{{rint|cn|rail}}{{rint|cn|crh}}
+| rowspan="5"| [[Tianhe District|Tianhe]], [[Guangzhou]]
+| align=center | 1
+| align=left | The major stop and departure station for Guangzhou–Shenzhen trains ([[China Railway High-speed|CRH]])
+|-
+|｜||●
+| [[Shipai railway station|Shipai]]
+| {{large|{{lang|zh-hans|石牌}}}}
+| align=center | 14
+| align=center | 
+| align=center | 4
+| align=left | Not for passenger service.
+|-
+|｜||｜
+| [[Huangpu railway station|Huangpu]]
+| {{large|{{lang|zh-hans|黄埔}}}}
+| align=center | 18
+| align=center | 
+| align=center | 2
+| align=left | Not for passenger service.
+|-
+|｜||｜
+| bgcolor="lightgrey"| {{strike|[[Jiuyunhui railway station|Jiuyunhui]]}}
+| bgcolor="lightgrey"| {{large|{{lang|zh-hans|九运会}}}}
+| bgcolor="lightgrey" align=center | 
+| bgcolor="lightgrey" align=center | 
+| bgcolor="lightgrey" align=center | 
+| bgcolor="lightgrey" align=left | Decommissioned in 2002.
+|-
+|｜||●
+| [[Jishan railway station|Jishan]]
+| {{large|{{lang|zh-hans|吉山}}}}
+| align=center | 20
+| align=center | 
+| align=center | 3
+| align=left | Not for passenger service.
+|-
+| ●||●
+| [[Xiayuan railway station|Xiayuan]]
+| {{large|{{lang|zh-hans|下元}}}}
+| align=center | 27
+| align=center | 
+| rowspan="2"| [[Huangpu District, Guangzhou|Huangpu]], [[Guangzhou]]
+| align=center | 3
+| align=left | Not for passenger service.
+|-
+|｜||｜
+| bgcolor="lightgrey"| {{strike|Nangang}}
+| bgcolor="lightgrey"| {{large|{{lang|zh-hans|南岗}}}}
+| bgcolor="lightgrey" align=center | 32
+| bgcolor="lightgrey" align=center | 
+| bgcolor="lightgrey" align=center | 4
+| bgcolor="lightgrey" align=left | Decommissioned in 2009.
+|-
+|●||●
+| [[Guangzhou Xintang railway station|Guangzhou Xintang]]
+| {{large|{{lang|zh-hans|广州新塘}}}}
+| align=center | 39
+| align=center | {{rint|cn|metro}}{{rint|guangzhou|metro}}{{rint|guangzhou|13}}<br>{{rint|rail}}{{rint|cn|rail}}{{rint|cn|crh}}
+| rowspan="6"| [[Zengcheng District|Zengcheng]], [[Guangzhou]]
+| align=center | 4
+| align=left | Reopened in 2023 <ref name="GSHSR02" /> with Guangzhou-Shenzhen passenger service commences since year 2024.<ref name="Xintang" />
+
+Stopping station for some Guangzhou–Shenzhen intercity trains ([[China Railway High-speed|CRH]])
+|-
+|｜||｜
+| bgcolor="lightgrey"| {{strike|[[Shapu railway station|Shapu]]}}
+| bgcolor="lightgrey"| {{large|{{lang|zh-hans|沙浦}}}}
+| bgcolor="lightgrey" align=center | 45
+| bgcolor="lightgrey" align=center | 
+| bgcolor="lightgrey" align=center | 5
+| bgcolor="lightgrey" align=left | Decommissioned in 2007.
+|-
+|｜||｜
+| bgcolor="lightgrey"| {{strike|[[Tangmei railway station|Tangmei]]}}
+| bgcolor="lightgrey"| {{large|{{lang|zh-hans|塘美}}}}
+| bgcolor="lightgrey" align=center | 
+| bgcolor="lightgrey" align=center | 
+| bgcolor="lightgrey" align=center | 4
+| bgcolor="lightgrey" align=left | Decommissioned in 2007.
+|-
+| ●||●
+| [[Xiancun railway station|Xiancun]]
+| {{large|{{lang|zh-hans|仙村}}}}
+| align=center | 51
+| align=center | 
+| align=center | 4
+| align=left | Not for passenger service.
+|-
+|｜||｜
+| bgcolor="lightgrey"| {{strike|[[Shitan railway station|Shitan]]}}
+| bgcolor="lightgrey"| {{large|{{lang|zh-hans|石滩}}}}
+| bgcolor="lightgrey" align=center | 60
+| bgcolor="lightgrey" align=center | 
+| bgcolor="lightgrey" align=center | 4
+| bgcolor="lightgrey" align=left | Decommissioned in 2009.
+|-
+|｜||｜
+| bgcolor="lightgrey"| {{strike|[[Honghai railway station|Honghai]]}}
+| bgcolor="lightgrey"| {{large|{{lang|zh-hans|红海}}}}
+| bgcolor="lightgrey" align=center | 64
+| bgcolor="lightgrey" align=center |
+| bgcolor="lightgrey" align=center | 4
+| bgcolor="lightgrey" align=left | Not for passenger service. Decommissioned in 2006.
+|-
+|｜||｜
+| bgcolor="lightgrey"| {{strike|[[Shilong railway station|Shilong]]}}
+| bgcolor="lightgrey"| {{large|{{lang|zh-hans|石龙}}}}
+| bgcolor="lightgrey" align=center | 69
+| bgcolor="lightgrey" align=center | 
+| rowspan="2"| [[Shilong, Guangdong|Shilong]], [[Dongguan]]
+| bgcolor="lightgrey" align=center | 3
+| bgcolor="lightgrey" align=left | Decommissioned in 2014.
+|-
+| ●||●
+| [[Dongguan railway station (Guangdong)|Dongguan]]
+| {{large|{{lang|zh-hans|东莞}}}}
+| align=center | 72
+| align=center | {{rint|cn|metro}}{{rint|dongguan|metro}}{{rint|dongguan|2}}<br>{{rint|rail}}{{rint|cn|rail}}{{rint|cn|crh}}
+| align=center | 2
+| align=left | Stopping station for Guangzhou–Shenzhen trains ([[China Railway High-speed|CRH]])
+|-
+|｜||●
+| [[Chashan railway station|Chashan]]
+| {{large|{{lang|zh-hans|茶山}}}}
+| align=center | 75
+| align=center | 
+| rowspan="2"| [[Chashan]], [[Dongguan]]
+| align=center | 4
+| align=left | Not for passenger service.
+|-
+|｜||｜
+| bgcolor="lightgrey"| {{strike|[[Nanshe railway station|Nanshe]]}}
+| bgcolor="lightgrey"| {{large|{{lang|zh-hans|南社}}}}
+| bgcolor="lightgrey" align=center | 78
+| bgcolor="lightgrey" align=center | 
+| bgcolor="lightgrey" align=center | 4
+| bgcolor="lightgrey" align=left | Decommissioned in 2007.
+|-
+|｜||｜
+| bgcolor="lightgrey"| {{strike|[[Hengli railway station|Hengli]]}}
+| bgcolor="lightgrey"| {{large|{{lang|zh-hans|横沥}}}}
+| bgcolor="lightgrey" align=center | 84
+| bgcolor="lightgrey" align=center | 
+| [[Hengli, Dongguan|Hengli]], [[Dongguan]]
+| bgcolor="lightgrey" align=center | 4
+| bgcolor="lightgrey" align=left | Decommissioned in 2009.
+|-
+| ●||●
+| [[Changping railway station (Guangdong)|Changping]]
+| {{large|{{lang|zh-hans|常平}}}}
+| align=center | 90
+| align=center | 
+| rowspan="2"| [[Changping, Guangdong|Changping]], [[Dongguan]]
+| align=center | 2
+| align=left | Stopping station for Guangzhou–Shenzhen trains ([[China Railway High-speed|CRH]])
+|-
+|｜||｜
+| bgcolor="lightgrey"| {{strike|[[Tutang railway station|Tutang]]}}
+| bgcolor="lightgrey"| {{large|{{lang|zh-hans|土塘}}}}
+| bgcolor="lightgrey" align=center | 94
+| bgcolor="lightgrey" align=center | 
+| bgcolor="lightgrey" align=center | 5
+| bgcolor="lightgrey" align=left | Decommissioned
+|-
+| ●||●
+| [[Zhangmutou railway station|Zhangmutou]]
+| {{large|{{lang|zh-hans|樟木头}}}}
+| align=center | 103
+| align=center | 
+| [[Zhangmutou]], [[Dongguan]]
+| align=center | 3
+| align=left | Stopping station for Guangzhou–Shenzhen trains ([[China Railway High-speed|CRH]])
+|-
+|｜||｜
+| bgcolor="lightgrey"| {{strike|[[Lincun railway station|Lincun]]}}
+| bgcolor="lightgrey"| {{large|{{lang|zh-hans|林村}}}}
+| bgcolor="lightgrey" align=center | 
+| bgcolor="lightgrey" align=center | 
+| rowspan="3"| [[Tangxia, Dongguan|Tangxia]], [[Dongguan]]
+| align=center | 4
+| bgcolor="lightgrey" bgcolor="lightgrey" align=left | Decommissioned in 2010.
+|-
+| ●||●
+| [[Tangtouxia railway station|Tangtouxia]]
+| {{large|{{lang|zh-hans|塘头厦}}}}
+| align=center | 114
+| align=center | 
+| align=center | 4
+| align=left | Not for passenger service.
+|-
+|｜||｜
+| bgcolor="lightgrey"| {{strike|[[Shigu railway station|Shigu]]}}
+| bgcolor="lightgrey"| {{large|{{lang|zh-hans|石鼓}}}}
+| bgcolor="lightgrey" align=center | 119
+| bgcolor="lightgrey" align=center | 
+| bgcolor="lightgrey" align=center | 4
+| bgcolor="lightgrey" align=left | Decommissioned in 2007.
+|-
+|｜||｜
+| bgcolor="lightgrey"| {{strike|[[Tiantangwei railway station|Tiantangwei]]}}
+| bgcolor="lightgrey"| {{large|{{lang|zh-hans|天堂围}}}}
+| bgcolor="lightgrey" align=center | 122
+| bgcolor="lightgrey" align=center | 
+| [[Fenggang, Dongguan|Fenggang]], [[Dongguan]]
+| bgcolor="lightgrey" align=center | 4
+| bgcolor="lightgrey" align=left | Decommissioned in 2007.
+|-
+| ●||●
+| [[Pinghu railway station|Pinghu]]
+| {{large|{{lang|zh-hans|平湖}}}}
+| align=center | 127
+| align=center | {{rint|cn|metro}}{{rint|shenzhen|metro}}{{rint|shenzhen|10}}<br>{{rint|rail}}{{rint|cn|rail}}{{rint|cn|crh}}
+| rowspan="4"| [[Longgang District, Shenzhen|Longgang]], [[Shenzhen]]
+| align=center | 4
+| align=left | Stopping station for some Guangzhou–Shenzhen intercity trains ([[China Railway High-speed|CRH]])
+|-
+|｜||●
+| [[Pinghu South railway station|Pinghu South]]
+| {{large|{{lang|zh-hans|平湖南}}}}
+| align=center | 131
+| align=center | 
+| align=center | 
+| align=left | Not for passenger service.
+|-
+|｜||｜
+| bgcolor="lightgrey"| {{strike|[[Lilang railway station|Lilang]]}}
+| bgcolor="lightgrey"| {{large|{{lang|zh-hans|李朗}}}}
+| bgcolor="lightgrey" align=center | 
+| bgcolor="lightgrey" align=center | 
+| bgcolor="lightgrey" align=center | 4
+| bgcolor="lightgrey" align=left | Decommissioned in 2007.
+|-
+| ●||●
+| [[Shenzhen East railway station|Shenzhen East]]
+| {{large|{{lang|zh-hans|深圳东}}}}
+| align=center | 139
+| align=center | {{rint|cn|metro}}{{rint|shenzhen|metro}}{{rint|shenzhen|3}}{{rint|shenzhen|5}}<br>{{rint|rail}}{{rint|cn|rail}}
+| align=center | 3
+| align=left |Departure station for some non-high-speed trains. Regular CRH trains normally DO NOT stop here. In very limited occasions,<ref name="D9786" /> or for demand-relief purpose, mostly at those "ultimately most busiest" dates during peak demand periods{{refn|group=Note|There exist examples<ref name="3OCT2023" /><ref name="5OCT2023D7498" /><ref name="APR2024SZDGZD" /> to support the description.}} some intercity trains<ref name="3OCT2023" /><ref name="5OCT2023D7498" />  (160&nbsp;km/hour speed maximum) may, although rarely, depart or terminate here.   
+|-
+| ●||●
+| [[Sungang railway station|Sungang]]
+| {{large|{{lang|zh-hans|笋岗}}}}
+| align=center | 144
+| align=center | 
+| rowspan="2"| [[Luohu District|Luohu]], [[Shenzhen]]
+| align=center | 1
+| align=left | Not for passenger service.
+|-
+| ●||●
+| [[Shenzhen railway station|Shenzhen]]
+| {{large|{{lang|zh-hans|深圳}}}}
+| align=center | 147
+| align=center | {{rint|cn|metro}}{{rint|shenzhen|metro}} {{rint|shenzhen|1}} {{rint|shenzhen|9}}<br>{{rint|rail}}{{rint|cn|rail}}{{rint|cn|crh}}
+| align=center | 1
+| align=left | The departure station for regular service trains ([[China Railway High-speed|CRH]])
+|- style = "background:#0033c9; height: 2pt"
+| colspan = "9" |
+|-
+| colspan = "9" |'''↓ [[Through train|Through-service]] to/from [[Hung Hom station|Hung Hom (Kowloon)]] via [[East Rail line]] ↓'''
+|- style = "background:#0033c9; height: 2pt"
+| colspan = "9" |
+|}
+
+== Cross-Line Traffic ==
+
+===Service connecting with [[Guangzhou Baiyun railway station|Guangzhou Baiyun Railway Station]]===
+
+[[File:C8070GZ_CRH6A_13_52_45_796000.jpeg|thumb|A regular departure stopping at Guangzhou Station, heading for [[Guangzhou Baiyun railway station|Guangzhou Baiyun Railway Station]]]]
+
+As mentioned in the Stations list in the "Stations" section in above, a few number of departures, using CRH trains, provide service to [[Guangzhou railway station]]. Starting year 2024,<ref name="Baiyun">{{Cite web|url=https://portal.sina.com.hk/news-china/sina/2023/12/31/690796/廣鐵將啟用新的列車運行圖-廣州白雲站運力大幅增/|title=廣鐵將啟用新的列車運行圖 廣州白雲站運力大幅增加|website=portal.sina.com.hk|date=31 December 2023|access-date=2024-09-05|language=zh|archive-url=https://archive.today/20240904173952/https://portal.sina.com.hk/news-china/sina/2023/12/31/690796/%E5%BB%A3%E9%90%B5%E5%B0%87%E5%95%9F%E7%94%A8%E6%96%B0%E7%9A%84%E5%88%97%E8%BB%8A%E9%81%8B%E8%A1%8C%E5%9C%96-%E5%BB%A3%E5%B7%9E%E7%99%BD%E9%9B%B2%E7%AB%99%E9%81%8B%E5%8A%9B%E5%A4%A7%E5%B9%85%E5%A2%9E/|archive-date=2024-09-04|url-status=live
+}}</ref> the coverage of above-mentioned service is further extended to [[Guangzhou Baiyun railway station|Guangzhou Baiyun Railway Station]] as the terminal station, located some 5  kilometres distance<ref name="Baiyun02">{{citation|date=2023-12-26|url=https://m.stnn.cc/c/2023-12-26/3864430.shtml|title=亚洲最大火车站——广州白云站、汕汕高铁开通！附搭乘攻略|work=星岛环球网|access-date=2024-09-26|archive-url=https://archive.today/20240926050917/https://m.stnn.cc/c/2023-12-26/3864430.shtml|archive-date=2024-09-26|url-status=live|language=zh}}</ref> beyond the Guang-shen line.
+
+===Service heading to Shenzhen North Railway Station direction===
+
+Starting 20 June 2022,<ref>{{Cite web|url=https://huacheng.gz-cmc.com/pages/2022/06/18/e88c75966f3d40e4b7da698412262aa9.html|title=6月20日起，广州东站新增深圳北方向动车组|work=广州日报·新花城|via=huacheng.gz-cmc.com|date=2022-06-18|access-date=2024-09-27|archive-url=https://archive.today/20240927064629/https://huacheng.gz-cmc.com/pages/2022/06/18/e88c75966f3d40e4b7da698412262aa9.html|archive-date=2024-09-27|url-status=live|language=zh}}</ref> service between Guangzhou East station and [[Shenzhen North station]] is available.
+
+Service extension 
+to cover [[Guangzhou Baiyun railway station]] and [[Futian railway station (Guangdong)|Futian]] railway station in Shenzhen starts from 15 June 2024,<ref name="GZtoFT1">{{Cite web|url=https://view.inews.qq.com/k/20240613A05SEZ00?web_channel=wap&openApp=false
+|title=本周六列车运行图上新！广州白云站重要变化|work=白云融媒|date=2024-06-13|accessdate=2024-09-27|via=腾讯新闻|archive-url=https://archive.today/20240927070035/https://new.qq.com/rain/a/20240613A05SEZ00?web_channel=wap&openApp=false&suid=&media_id=|archive-date=2024-09-27|url-status=live|
+language=zh}}</ref> 
+in addition to the existing trains serving between [[Guangzhou East railway station|Guangzhou East]] and [[Futian railway station (Guangdong)|Futian]] stations that already exist during June 2024.<ref name="GZtoFT1" />
+
+These services use Guangzhou–Shenzhen railway as part of the route.
+
+===Service heading to [[West Kowloon railway station|Hong Kong West Kowloon Railway Station]]===
+[[File:G6554 for CR300AF-1001.jpg|thumb|CR300AF train heading for Hong Kong West Kowloon railway station]]
+{{main|Guangzhou–Hong Kong high-speed train}}
+
+This service uses Guangzhou–Shenzhen railway and Ganzhou-Shenzhen High-speed railway to [[Shenzhen North railway station|Shenzhen North]] direction and provides service between [[Guangzhou East railway station]] and [[West Kowloon railway station|Hong Kong West Kowloon Railway Station]].
+
+===Service heading to other mainland cities===
+For traffic heading to other cities, there are services of EMUs using Guangzhou–Shenzhen railway as part of the route.
+
+[[File:CRH380B at Changping Railway Station 20240721.jpg|thumb|Cross-line traffic stopping at {{stl|CR|Changping|Guangzhou–Shenzhen}} (in Chinese:常平) Station after the CTCS upgrade<ref name="CTCS2" />]]
+
+The completion of upgrading work in year 2020 makes the whole Guangshen line to be compatible with [[Chinese Train Control System|CTCS]]-2,<ref name="CTCS2">{{cite news|title=广深铁路信号系统改造完成， 未来多条高铁可直达深圳站|url= http://duchuang.sznews.com/content/mb/2020-09/15/content_23557240.html|publisher=深圳商报|date=2020-09-15|access-date=2024-09-27|archive-url=https://archive.today/20240927050112/http://duchuang.sznews.com/content/mb/2020-09/15/content_23557240.html|archive-date=2024-09-27|url-status=live
+|language=zh}}</ref> as a result more EMUs from nationwide railway network can enter Guangshen line, and use [[Shenzhen railway station]],<ref name="CTCS2" /><ref>{{Cite web|url= https://m.thepaper.cn/baijiahao_9198594|title=在罗湖也能坐高铁！多趟高铁动车将直达深圳站！|website= m.thepaper.cn|access-date=2024-09-27|archive-url=https://archive.today/20240927050901/https://m.thepaper.cn/baijiahao_9198594|archive-date=2024-09-27|url-status=live|language=zh}}</ref> [[Guangzhou East railway station]] or [[Guangzhou railway station]] as terminal station.<ref name="CTCS2" /> Thus, more cross-line traffic and also more variety of types of EMUs becomes available along the Guangzhou–Shenzhen railway.
+
+On the otherhand, the construction of the Guangzhou-Zhanjiang High-speed Railway<ref name="Foshan">{{cite news|title= Attention! Guangzhou-Foshan-Zhaoqing Intercity Railway to start skip-stop train service|url=https://www.gz.gov.cn/guangzhouinternational/home/bulletin/content/post_9256564.html
+|work=GDToday|via=Guangzhou International (the official website of Guangzhou Municipality)|date=2023-10-12|access-date=2024-09-05|archive-url=https://archive.today/20240905100614/https://www.gz.gov.cn/guangzhouinternational/home/bulletin/content/post_9256564.html|archive-date=2024-09-05|url-status=live}}</ref> results in a disruption of some of the cross-line traffic, at which starting from 11 October 2023<ref name="Foshan" /> trains of China Railway running at or running for Foshan city will not enter to nor leave from the [[Guangzhou Railway Station]].
+
+====Service heading towards [[Chaoshan]] or [[Fujian]] direction====
+
+Cross-line traffic serving [[Chaoshan railway station]] is available daily, at both [[Guangzhou East railway station]], or [[Shenzhen railway station]] near the Luohu border with Hong Kong.<ref name="SZtoCS2023">{{cite news|date=2023-10-12|url=https://www.szgm.gov.cn/english/news/latestnews/content/post_10876699.html|title=Luohu station operates hi-speed trains to east GD|work=Shenzhen Daily|via=Guangming Government Online|access-date=2024-09-28|archive-url=https://archive.today/20240928071325/https://www.szgm.gov.cn/english/news/latestnews/content/post_10876699.html|archive-date=2024-09-28|url-status=live}}</ref> Some of those trains serve [[Shantou]] also.
+
+=====''Service between [[Shenzhen railway station|Shenzhen]] and [[Chaoshan railway station|Chaoshan]]  direction''=====
+Starting 11 October 2023, train service between [[Shenzhen railway station]] and [[Chaoshan railway station]] is introduced.<ref name="SZtoCS2023" /><ref name="SZtoCSzh">{{cite news|date=2023-10-10|url=https://m.gmw.cn/2023-10/10/content_1303536136.htm|title=加开、新开！从深圳出发，将有更多选择|work=大湾区之声|via=光明网(责任编辑：季爽)|access-date=2024-09-28|archive-url=https://archive.today/20240928070619/https://m.gmw.cn/2023-10/10/content_1303536136.htm|archive-date=2024-09-28|url-status=live|language=zh}}</ref>
+
+Since December 2023, service running by G-prefix train trips between [[Shenzhen railway station]] and [[Shantou South railway station]] become available.<ref name="SZtoST2023">{{cite news|date=2023-12-28|url=https://m.163.com/dy/article/IN0LCHFV0525CKB5.html?spss=adap_pc|title=开通！深圳⇋汕头只需109分钟！这些高铁预计通车时间也定了！|work=深圳本地寶|via=网易新闻|access-date=2024-09-28|archive-url=https://archive.today/20240928103804/https://m.163.com/dy/article/IN0LCHFV0525CKB5.html?spss=adap_pc|archive-date=2024-09-28|url-status=live|language=zh}}</ref>
+
+Starting 15 June 2024,<ref name="SZST062024">{{cite news|date=2024-06-06|url=https://m.163.com/local/article/J40D7S8F04179HUT.html|title=6月15日起铁路调图！汕头出行有变|work=网易新闻|editor=李嘉莹|access-date=2024-09-28|archive-url=https://archive.today/20240928153106/https://m.163.com/local/article/J40D7S8F04179HUT.html|archive-date=2024-09-28|url-status=live|language=zh}}</ref> service between [[Shantou railway station]] and [[Shenzhen railway station]], near the Luohu border with Hong Kong, become available; and these C-prefix train number trips<ref name="SZST062024" /> or D-prefix train number trips<ref name="SZST092024">{{cite news|date=2024-09-13|url=https://m.163.com/local/article/JBVA4GNF04179HUT.html|title=汕头火车站9月14日起实行新的列车运行图|work=汕头市委宣传部|via=网易新闻|access-date=2024-09-28|archive-url=https://archive.today/20240928145114/https://m.163.com/local/article/JBVA4GNF04179HUT.html?spss=adap_pc&referFrom=google%23adaptation=pc|archive-date=2024-09-28|url-status=live|language=zh}}</ref> are operating daily in a regular basis.
+
+=====''Service between Guangzhou and [[Chaoshan]] or [[Fujian]] direction''=====
+[[File:CRH2A-2252 (D7172) at Shenzhenbei Railway Station 20230629-A.jpg|thumb|Guangzhou East to Shantou service]]
+
+Daily trains are offered between [[Guangzhou East railway station|Guangzhou East Railway Station]] and [[Chaoshan railway station|Chaoshan Railway Station]], a few of them will continue to [[Shantou railway station|Shantou Railway Station]]; in addition, starting from 1 July 2018, one departure serving the Guangzhou East to Chaoshan service will continue to Xiamen.
+
+Since not later than 26 June 2021, more EMU trains are available for service between Xiamen (or Xiamen North Station) and Guangzhou city, at which two of them (using Xiamen North Station at the time of writing in June 2023) will continue to Nanning East Station.<ref>{{Cite web|url=http://www.gxnews.com.cn/staticpages/20210627/newgx60d7bfdc-20328011.shtml|title=实现高铁直连！南宁至厦门、福州高铁动车开跑！|website=www.gxnews.com.cn|language=zh|date=2021-06-27|access-date=2024-09-05|archive-url=https://archive.today/20240904173226/http://www.gxnews.com.cn/staticpages/20210627/newgx60d7bfdc-20328011.shtml|archive-date=2024-09-04|url-status=live}}</ref><ref name="XiaShen1">{{Cite web|url=http://gx.people.com.cn/BIG5/n2/2021/0622/c179464-34787717.html|title=6月25日起全國鐵路實施新列車運行圖 新增南寧至廈門直通動車|website=gx.people.com.cn|access-date=2024-09-05|language=zh|archive-url=https://archive.today/20240905102255/http://gx.people.com.cn/BIG5/n2/2021/0622/c179464-34787717.html|archive-date=2024-09-05|url-status=live}}</ref> CRH2A EMU trains are in use for service between Xiamen North and Nanning.<ref name="XiaShen1" /> However, with effective from 11 October 2023 the above-mentioned trains, in particular those formerly serving between Fujian and Guangxi province via Guangzhou, are shorten to serve only between Fujian province and Guangzhou city.
+
+Starting January 2024, service using CRH380A EMU running between [[Guangzhou East railway station]] and [[Longyan railway station]] becomes available.<ref>{{cite news|title=龙岩始发至广州高速动车组首发开行|url= http://fjnews.fjsen.com/wap/2024-01/12/content_31499145.htm?page=pad |publisher=福建日报报业集团|date=2024-01-12|access-date=2024-09-27|archive-url=https://archive.today/20240927034658/https://fjnews.fjsen.com/wap/2024-01/12/content_31499145.htm?page=pad|archive-date=2024-09-27|language=zh|url-status=live}}</ref>
+
+====Service heading towards [[Zhejiang]] or [[Jiangsu]] Province direction====
+
+Starting 11 October 2022, a pair of EMU train service between [[Guangzhou East railway station]] and [[Hangzhou East railway station]] numbered D3121/4 and D3122/3 with a stop at [[Shenzhen North railway station]]<ref name="GSRC2022">{{Cite web|url= https://www.gsrc.com/article/3337.html|title=深圳铁路部门10月11日起实施新的列车运行图|date=2022-10-12|access-date=2024-03-04|publisher= GUANGSHEN RAILWAY CO., LTD.|language=zh}}</ref> becomes available that CRH1E trains are in use.<ref>{{Cite web|url=https://m.sohu.com/a/705489168_121123809/?pvid=000115_3w_a|title=车迷好图 第510期|website=[[Sohu]]|date=2023-03-04|access-date=2024-09-27|publisher=搜狐|language=zh}}</ref><ref>{{Cite web|url= https://www.trainnets.com/archives/60229|title=CRH1E执行D3121次|website=www.trainnets.com|date=2023-07-23|access-date=2024-08-15|publisher=TrainNet＠126.com|archive-url=https://archive.today/20240927041739/https://www.trainnets.com/archives/60229|archive-date=2024-09-27|url-status=live|language=zh}}</ref>
+
+====Service heading towards Ganzhou direction====
+Train departures are available between Guangzhou East station and [[Ganzhou West railway station]].
+
+Between 15 January 2022<ref name="G2775a">{{Cite web|url=https://m.lwgcw.com/qiche/2022/0117/20135.html|title=高铁首次开进广州市中心车站 正式步入高铁时代|website=m.lwgcw.com|access-date=2024-09-27|archive-url=https://archive.today/20240927044716/https://m.lwgcw.com/qiche/2022/0117/20135.html|archive-date=2024-09-27|url-status=live|language=zh}}</ref> to 9 January 2024,<ref>{{Cite web|url=https://www.gz.gov.cn/zt/jrshts/2024n/2024npacy/zxxx/jt/content/post_9433809.html|title=1月10日起调整铁路运行图！广州车站有什么变化|website=www.gz.gov.cn|access-date=2024-09-27|archive-url=https://archive.today/20240927044158/https://www.gz.gov.cn/zt/jrshts/2024n/2024npacy/zxxx/jt/content/post_9433809.html|archive-date=2024-09-27|url-status=live|language=zh}}</ref> a pair of departures is available using CRH380A<ref name="G2775a" /> EMU trains, at which train G2775/G2778 departs from Guangzhou East station exists, and train G2777/G2776 departs from Ganzhou West station, as at June 2023 this service serves [[Dongguan railway station (Guangdong)|Dongguan railway station]] as well; in addition, another pair for the Guangzhou East to Ganzhou West service was added since 11 October 2022, with train number D1695/D1698 and D1697/D1696,<ref>{{Cite web|url=http://hn.people.com.cn/BIG5/n2/2022/1011/c195194-40156162.html|title=廣鐵集團實施新的列車運行圖|website=hn.people.com.cn|access-date=2024-09-27|archive-url=https://archive.today/20240927045408/http://hn.people.com.cn/BIG5/n2/2022/1011/c195194-40156162.html|archive-date=2024-09-27|url-status=live|
+language=zh}}</ref> at which CRH1E-250 train is in use as at June 2023.<!-- https://www.hkitalk.net/HKiTalk2/forum.php?mod=viewthread&tid=2172267&extra=page%3D1&mobile=2 CRH1E列車 在老廣深線  -->
+
+Starting from 10 January 2024, the above-mentioned service was suspended,<ref>{{Cite web|url=https://www.gzshlhzh.com/newsinfo/6744136.html|title=明日首发！2小时17分！赣州到广州！|publisher=赣州商会联合总会|access-date=2024-09-27|archive-url=https://archive.today/20240927061312/https://www.gzshlhzh.com/newsinfo/6744136.html|archive-date=2024-09-27|url-status=live|
+language=zh}}</ref> and the newly added service for cross-line traffic between Guangzhou East station and [[Ganzhou West railway station]] heading to [[JiangXi]] Province direction takes [[Guangzhou–Shanwei high-speed railway|Guangzhou–Shanwei HSR]] to [[Ganzhou–Shenzhen high-speed railway|Ganzhou–Shenzhen HSR]]<ref>{{Cite news|url= https://www.thepaper.cn/newsDetail_forward_25850471|title=2小时17分！赣州至广州！|publisher=上海东方报业有限公司|access-date=2024-09-27|archive-url=https://archive.today/20240927062705/https://www.thepaper.cn/newsDetail_forward_25850471|archive-date=2024-09-27|url-status=live|language=zh}}</ref> instead thus the new service no longer serves [[Dongguan railway station (Guangdong)|Dongguan railway station]].
+
+====Service heading west from Guangzhou====
+[[File:CRH2A-2306 at Shenzhen Railway Station 20230601.jpg|thumb|In year 2023, and before 11 October 2023,<ref name="D3665a" /> China Railway Nanning Group's <ref name="D3666" /> CRH2A EMU train served Shenzhen Station (by running the train number D3666 from Shenzhen to Liuzhou<ref name="D3666" /> at that moment)]]
+A disruption of this cross-line traffic, starting 11 October 2023, occurs because of the route adjustment of Guangzhou-Sanshui section of the [[Guangzhou-Maoming railway]] to facilitate the construction of the Guangzhou-Zhanjiang High-speed Railway.<ref name="Foshan"/>
+
+Starting 10 July 2019<ref name="govSZtoHuaiji">{{Cite web|url=http://jtys.sz.gov.cn/jtzx/wycx/hccx/cxtx/content/post_4306978.html|title=深圳站7月将開行第一對跨線動車組列車|publisher=深圳市交通運輸局（深圳市港務管理局）|author=深圳市交通運輸局|date=2019-06-19|access-date=2024-08-15|language=zh}}{{dead link|date=February 2025}}</ref> to 10 October 2023, there was a daily service between Shenzhen Railway Station and [[:zh:怀集站|Huaiji Railway Station]] on [[Guiyang–Guangzhou high-speed railway|Guiyang-Guangzhou HSR]], which is the first<ref name="govSZtoHuaiji" /> utilizing the whole Guangzhou-Shenzhen line in full as part of the route; starting 1 July 2020<ref name="govSZtoFSX">{{Cite web|url=http://jtys.sz.gov.cn/jtzx/wycx/hccx/cxtx/content/post_7830747.html|title=7月1日起鐵路部門實施新的運行圖 3對廣深動車延至佛山西站|publisher=深圳市交通運輸局（深圳市港務管理局）|author=深圳市交通運輸局|date=2020-06-30|access-date=2024-08-15|language=zh}}{{dead link|date=February 2025}}</ref><ref>{{cite news|date=2020-06-30|url=https://pc.nfnews.com/40/3708233.html|title=7月起全国铁路用新图！佛山西站、火车站车次有变化
+|editor1=尹辅华|editor2=孙景锋|work=南方日报|language=zh|access-date=2024-09-05|archive-url=https://archive.today/20240905093929/https://pc.nfnews.com/40/3708233.html|archive-date=2024-09-05|url-status=live}}</ref> to 10 October 2023, daily service between Shenzhen Railway Station and Foshan West Railway Station was available; however, according to the new railway timetable effective from 11 October 2023, these direct train services no longer exist.
+
+[[China Railway Nanning Group]]'s <ref name="D3666" /> EMU trains running on the whole Guangzhou-Shenzhen line used to be exist that, since not later than year 2023<ref name="D3666" /> such EMU train service was previously available between [[Shenzhen railway station]] (the one in Luohu district near the Hong Kong border) and Liuzhou<ref name="D3666">{{Cite web|url= https://www.12306.cn/mormhweb/zxdt_news/202304/t20230401_39144.html|title= 中国铁路南宁局集团有限公司加开列车公告 2023.04.01|access-date=2024-09-04|publisher=中国铁路12306|language=zh|archive-url=https://archive.today/20240904075543/https://www.12306.cn/mormhweb/zxdt_news/202304/t20230401_39144.html|archive-date=2024-09-04|url-status=live}}</ref> via Guangzhou, at which this pair of service was numbered D3665 (southbound) and D3666 (northbound); however, with effective from 11 October 2023, train number D3665/D3666 no longer serves Shenzhen and Dongguan, and this pair of train serves Zhuhai<ref name="D3665a">{{cite news|date=2023-10-11|url=https://m.thepaper.cn/newsDetail_forward_24893223|title=动车"公交化"！途经"海上高铁"！柳州人跨城逛街更方便了|work=南宁日报|via=澎湃新闻|access-date=2024-09-20|language=zh|archive-url=https://archive.today/20240920044047/https://m.thepaper.cn/newsDetail_forward_24893223|archive-date=2024-09-20|url-status=live}}</ref> and Zhongshan<ref>{{Cite web|url=http://www.zs.gov.cn/ywb/news/domesticnews/content/post_2329661.html|title=Zhongshan Station to implement new train schedule|date=2023-10-09|access-date=2024-09-04|archive-url=https://archive.today/20240904094304/http://www.zs.gov.cn/ywb/news/domesticnews/content/post_2329661.html|archive-date=2024-09-04|url-status=live}}</ref> instead.
+
+==Image gallery==
+<gallery widths=180>
+File:KCRC Chinese Bond.JPG|Bond agreement signed in 1907
+File:KCRC banquet 1909.jpg|Foundation ceremony of the Chinese Section of KCR in 1909. Group photo of both Chinese and British officials.
+</gallery>
+
+==See also==
+{{Portal|Trains}}
+*[[China Railway]]
+*[[List of railway lines in China]]
+*[[Rail transport in China]]
+*[[Kowloon–Canton Railway]]
+*[[Beijing-Kowloon Railway]]
+*[[Guangzhou–Shenzhen–Hong Kong Express Rail Link]]
+* [[Guangzhou–Shanwei high-speed railway]]
+
+==Note==
+{{reflist|group=Note}}
+
+==References==
+{{Reflist}}
+
+==External links==
+{{commons category}}
+*[http://www.gsrc.com/en/ Guangshen Railway Co., Ltd. (official site)]
+*[http://www.it3.mtr.com.hk/b2c/frmIndex.asp?strLang=Eng MTR Intercity Passenger Services]
+
+{{Regional and commuter rail transit in China}}
+{{Guangshen railway}}
+{{High-speed rail in the People's Republic of China}}
+{{Transport in China}}
+{{Northern Guangdong transit}}
+{{Eastern Guangdong & Hong Kong transit}}
+{{Portal bar|Trains|China}}
+
+{{DEFAULTSORT:Guangzhou-Shenzhen Railway}}
+[[Category:Rail transport in Guangdong]]
+[[Category:Railway lines in China]]
+[[Category:Railway lines opened in 1911]]
+[[Category:Standard-gauge railways in China]]
+[[Category:1911 establishments in China]]
+[[Category:1949 in Guangzhou]]
+[[Category:1911 in Guangzhou]]

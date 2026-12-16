@@ -1,0 +1,364 @@
+{{Short description|Railway line in China}}
+{{Distinguish|text=[[Guangzhou–Shenzhen railway]]}}
+{{Infobox rail line
+| box_width = 
+| name = Guangzhou–Shenzhen intercity railway<br>(Suishen intercity railway)
+| native_name = 穗深城际铁路
+| native_name_lang = zh
+| color = 
+| logo = 
+| logo_width = 180px
+| logo_alt = 
+| image = CRH6A-0630 entering Fuhaixi Railway Station, PRDIR 20260131.jpg
+| image_width = 
+| image_alt = 
+| caption = Train entering [[Fuhai West railway station]]
+| type = [[Higher-speed rail|Higher-speed]] [[regional rail]]
+| system = {{rail icon|PRDIR|name=y}}
+| status = 
+| locale = '''[[Guangdong province]]''':<br>[[Guangzhou]], [[Dongguan]], [[Shenzhen]]
+| start = {{stl|PRDIR|Zhuliao}}
+| end = {{stl|PRDIR|Shenzhen Airport}}
+| stations = 23 (in operation)
+| routes = 
+| daily_ridership = 
+| ridership2 = 
+| open = {{Start date and age|df=y|p=y|2019|12|15}}
+| close = 
+| owner = 
+| operator = [[Guangdong Intercity|Guangdong Intercity Railway Operation Co., Ltd.]]
+| character = 
+| depot = 
+| stock = [[China Railway CRH6|CRH6A]]
+| linelength = {{cvt|73|km|mi|0|abbr=on}} (Xintang South–Shenzhen Airport section) <br> {{cvt|48.2|km|mi|0|abbr=on}} (Zhongluotan East-Yongning South section)<ref name=prdir>{{cite web|url=https://news.qq.com/rain/a/20260731A06VVE00|title=刚刚，全线开通！80分钟直达深圳机场|date=31 July 2026}}</ref>.
+| tracklength = 
+| tracks = [[Double-track railway|Double-track]]
+| gauge = {{Gauge|sg|allk=on}}
+| minradius = {{cvt|1100|-|1500|m|mi ft}}
+| old_gauge = 
+| load_gauge = 
+| racksystem = 
+| routenumber = 
+| electrification = {{25 kV 50 Hz}} ([[Overhead lines]])
+| speed = {{cvt|140|km/h|mph|0|abbr=on}}<ref name=dute201912>{{cite web|url=http://www.dutenews.com/p/215364.html|title=穗深城际铁路即将开通！从广州市区到深圳宝安机场最快仅需53分钟|date=2019-12-13}}</ref>
+| maxincline = 3.0%
+| elevation = 
+| website = 
+| map = 
+| map_state = 
+}}
+{{routemap
+|title=Guangzhou–Shenzhen ICR route map
+|title-color=white
+|title-bg=#27404E
+|width=370px
+|map=
+CONTg\\~~'''↑'''{{BSto|[[Guangzhou–Shenzhen railway]]|to [[Guangzhou railway station]]}}
+BHF\SUBWAY-CHN\~~[[Guangzhou East railway station|Guangzhou East]]
+HST\\~~[[Shipai railway station|Shipai]]
+HST\\~~[[Tianhe East railway station|Tianhe East]]
+ABZgl+l!~lhSTRa@fq\hABZq+lr\CONT1+r!~lhSTRe@gq~~'''↑'''{{BSto|Northern extension (Xinbaiguang intercity railway)|to [[Guangzhou Baiyun Airport]] and [[Huadu railway station|Huadu]]}}
+STRl\hTBHF\v-STR+r~~[[Xintang South railway station|Xintang South]]
+SUBWAY-CHN\hSTR\v-CONTf~~{{BSto|[[Guangzhou–Shenzhen railway]]|to [[Shenzhen railway station|Shenzhen]]}}'''→'''
+hHST~~[[Zhongtang railway station|Zhongtang]]
+hHST~~[[Dongguan West railway station|Dongguan West]]
+hCONT4+f\hABZgl+l\hSTR+r~~'''←'''{{BSto|[[Foshan–Dongguan intercity railway|Foshan–Dongguang ICR]]|to [[Guangzhou South railway station|Guangzhou South]]}}
+hSTRl\hTBHFho\hABZgr+r~~[[Wanghong railway station|Wanghong]]
+SUBWAY-CHN\hSTR\CONTl+g!~lhSTRe@g~~{{BSto|[[Dongguan–Huizhou intercity railway|Dongguan–Huizhou ICR]]|to [[Huizhou railway station|Huizhou]]}}'''→'''
+hHST~~[[Hongmei railway station|Hongmei]]
+WASSERq\hKRZW\WASSERq~~[[Dong River (China)|Dong River]]
+hHST~~[[Dongguangang railway station|Dongguan Port]]
+hHST~~[[Houjie railway station|Houjie]]
+CONTg\htSTRa\SUBWAY-CHN~~'''←'''{{BSto|[[Guangzhou–Shenzhen–Hong Kong Express Rail Link|Guangzhou–Shenzhen–Hong Kong XRL]]|to [[Guangzhou South railway station|Guangzhou South]] and [[Hong Kong West Kowloon railway station|West Kowloon Terminus]]}}'''→'''
+STRl\tTBHF\CONTfq~~[[Humen North railway station|Humen North]]
+tHST~~[[Humen East railway station|Humen East]]
+htSTRe
+hHST~~[[Chang'an West railway station|Chang'an West]]
+hHST~~[[Chang'an railway station|Chang'an]]
+hHST~~[[Shajing West railway station|Shajing West]]
+hHST~~[[Fuhai West railway station|Fuhai West]]
+tCONTg\htSTRa\SUBWAY-CHN~~'''←'''{{BSto|[[Shenzhen–Zhanjiang high-speed railway|Shenzhen–Maoming HSR]]|to [[Maoming East railway station|Maoming East]] and [[Shenzhen North railway station|Shenzhen North]]}}'''→'''
+tSTRl\tTBHFt\tCONTfq~~[[Shenzhen Airport North railway station|Shenzhen Airport North (Shenzhen Jichang Bei)]]
+FLUG\tKBHFxe\SUBWAY-CHN~~[[Shenzhen Airport railway station|Shenzhen Airport (Shenzhen Jichang)]]
+extCONTf~~'''↓'''{{BSto|Planned extension to {{stl|CR|Xixiang}}, [[Bao'an railway station (Shenzhen)|Bao'an]], {{stl|CR|Qianhai}}<ref name="bgccn01">{{cite web|url=http://www.bgccn.com/index.php?c=content&a=show&id=1336|date=2019-11-27|access-date=2019-11-30|title=穗莞深城际轨道深圳机场至前海段工程项目社会稳定风险分析——公众参与公告|archive-date=2019-11-30|archive-url=https://web.archive.org/web/20191130082102/http://www.bgccn.com/index.php?c=content&a=show&id=1336|url-status=dead}}</ref>}}
+}}
+'''Guangzhou–Shenzhen intercity railway''' or '''Suishen intercity railway''' ({{zh|s=穗深城际铁路|p=Suì-Shēn Chéngjì Tiělù|j={{kCantonese|穗深城際鐵路|tone=sup}}|first=s,j}}){{notetag|''Sui'' (穗) is the Chinese abbreviation of Guangzhou.}}<ref name=dute201912 /> is a [[Commuter rail|commuter]] railway in the [[Pearl River Delta]] of [[Guangdong]], [[China]]. The construction route traces roughly along the east bank of the [[Pearl River (China)|Pearl River]],<ref name="ref1">{{cite web| quote=珠三角城際快速軌道RTS(廣州至深圳段)最高時速 Max. Speed 140&nbsp;km/h| url=http://www.legco.gov.hk/yr06-07/chinese/panels/tp/tp_rdp/papers/tp_rdp0105cb1-573-4-c.pdf| title=北環線和廣深港高速鐵路香港段資料文件]| author=附件F，香港立法會 交通事務委員會鐵路事宜小組委員會，二零零七年一月五日}}</ref> connecting [[Guangzhou]], [[Dongguan]] and [[Shenzhen Bao'an International Airport]]. It will feature a length of {{Cvt|73.996|km}}<ref name=dute201912 /> from Xintang South to Shenzhen Airport, operating at a top speed of {{Cvt|140|km/h}}<ref name=dute201912 /><ref name=D2>{{cite web| url=http://finance.qq.com/a/20120607/001688.htm| title=穗莞深城轨东莞境内设10站| date=June 7, 2012| access-date=January 9, 2015| archive-date=March 4, 2020| archive-url=https://web.archive.org/web/20200304091016/https://finance.qq.com/a/20120607/001688.htm| url-status=dead}}</ref> using [[China Railway CRH6|CRH6A]] trains.
+
+This is the third railway between Guangzhou and Shenzhen, after [[Guangzhou–Shenzhen railway]] and [[Guangzhou–Shenzhen–Hong Kong Express Rail Link]].
+
+==History==
+Route planning in 2009 within Guangzhou changed several times and then a big change, with Xintang in Guangzhou's [[Zengcheng District]] chosen as the originating point, straight into [[Hongmei, Guangdong|Hongmei]], Dongguan. This changed the access to the [[Guangzhou Metro]] to [[Line 13 (Guangzhou Metro)|Line 13]], with future access to the planned Line 16.<ref name="ref4">{{cite web|url=http://www.520zc.com/html/43/n-443.html |title=增城区新塘镇被改成穗莞深城轨地铁的起点 |archive-url=https://web.archive.org/web/20090715005114/http://www.520zc.com/html/43/n-443.html |archive-date=July 15, 2009 |url-status=dead }}</ref><ref name="ref5">{{cite web| url=http://www.stec.net/nationaltube/nationaltube_Detail.asp?id=15515| title=新塘将交汇三轨道线穗莞深城轨全程一个钟| date=May 7, 2009}}{{dead link|date=October 2017 |bot=InternetArchiveBot |fix-attempted=yes }}</ref> Guangzhou–Dongguan–Shenzhen intercity railway originally planned to [[Through train|through operate]] into [[Shenzhen Metro]]'s [[Line 11 (Shenzhen Metro)|Line 11]] to [[Futian railway station (Guangdong)|Futian station]] in central [[Shenzhen]].<ref name="ref3">{{cite web|url=http://www.szplan.gov.cn/main/zsgg/200707090211040.shtml |title=远期轨道交通线网方案 |website=深圳市規劃局 |archive-url=https://web.archive.org/web/20100528162323/http://www.szplan.gov.cn/main/zsgg/200707090211040.shtml |archive-date=May 28, 2010 |url-status=dead }}</ref> However, in September 2010, it was announced that this railway will no longer enter through operate via Line 11 into Shenzhen city center and designed as a separate railway service.<!--Despite this, reservations parallel to Line 11 for extending services into Shenzhen's Futian station at some point in the future still exist.--><ref name=S1>{{cite web| url=http://news.sz.soufun.com/2012-06-07/7839479.htm| title=穗莞深城轨2015年建成 共设15车站深圳占4个| date=June 7, 2012}}</ref><ref name=S2>{{cite web| url=http://gz.ihk.cn/news/c9f88.html| title=穗莞深城际2015年建成 全线设立15个站点| date=June 7, 2012| access-date=January 9, 2015| archive-url=https://web.archive.org/web/20150109080253/http://gz.ihk.cn/news/c9f88.html| archive-date=January 9, 2015| url-status=dead}}</ref>
+
+===Chronology===
+* 21 December 2008 – Construction started.<ref name="ref7">{{cite news| url=http://news.sznews.com/content/2008-12/22/content_3473218.htm| title=穗莞深城际轨道干线在深圳开工| date=December 22, 2008| access-date=January 9, 2015| archive-url=https://web.archive.org/web/20160304105629/http://news.sznews.com/content/2008-12/22/content_3473218.htm| archive-date=March 4, 2016| url-status=dead}}</ref>
+* 25 November 2009 – Dongguan–Changan segment started<ref name=D1>{{cite news| url=http://big5.chinanews.com.cn:89/gate/big5/www.gddj.chinanews.com.cn/fortune/dg/2009-11-25/4999.html| title=穗莞深城際軌道長安段動工 8社區設3個站| date=November 25, 2009| access-date=January 9, 2015| archive-url=https://web.archive.org/web/20150109092358/http://big5.chinanews.com.cn:89/gate/big5/www.gddj.chinanews.com.cn/fortune/dg/2009-11-25/4999.html| archive-date=January 9, 2015| url-status=dead}}</ref>
+* 6 June 2012 – Deletion of Mayong station from plans.<ref name=G1>{{cite web| url=http://jt.gz.bendibao.com/news/201266/99136.shtml| title=穗莞深城际轨道减了一个站| date=June 6, 2012}}</ref>
+* 21 September 2012 – Dongguan–Shenzhen section started.<ref name="ref8">{{cite web| url=http://gd.qq.com/a/20120921/000404.htm| title=穗莞深城轨莞深段已动工 广州到深圳只需20元| date=September 21, 2012| url-status=dead| archive-url=https://web.archive.org/web/20150109083339/http://gd.qq.com/a/20120921/000404.htm| archive-date=January 9, 2015}}</ref>
+* 17 October 2012 – Planning extends to Guangzhou East railway station, with renovating and running alongside the [[Guangzhou–Shenzhen railway|Guangzhou-Shenzhen Railway]] corridor<ref name=G2>{{cite web| url=http://www.visitgz.com/jtb/jt/jtdt/302950.html| title=穗莞深将连通到广州东站| date=October 17, 2012}}{{dead link|date=October 2017 |bot=InternetArchiveBot |fix-attempted=yes }}</ref> and the transformation of Jishan and Shipai stations will be upgraded for intercity use.
+* 6 December 2012 – Shenzhen route basically established, with two sites in Shenzhen: [[Airport East station]] and [[Qianhaiwan station]].<ref name=S3>{{cite news| url=http://www.sznews.com/news/content/2012-12/06/content_7469813_2.htm| title=福田至九龙乘高铁仅14分钟| date=December 6, 2012| access-date=January 9, 2015| archive-url=https://web.archive.org/web/20171230115455/http://www.sznews.com/news/content/2012-12/06/content_7469813_2.htm| archive-date=December 30, 2017| url-status=dead}}</ref>
+* 14 May 2013 – Shenzhen section of the railway adjusted again, terminating at Airport Station, cancelling this line running to Airport East and Qianhaiwan stations.<ref name=S4>{{cite news| title=穗莞深城轨莞深段再调：站点少两个投资多16.29亿元| url=http://epaper.oeeee.com/A/html/2013-04/18/content_1842679.htm| publisher=南方都市报| date=April 18, 2013| access-date=May 14, 2013| url-status=dead| archive-url=https://archive.today/20130630015010/http://epaper.oeeee.com/A/html/2013-04/18/content_1842679.htm| archive-date=June 30, 2013}}</ref>
+*31 July 2026: The section from {{stl|CR|Yongning South}} to {{stl|CR|Zhongluotan East}} officially commenced operation<ref name=prdir/>.
+
+==Station list==
+[[File:Canton Shamchun railway links map.png|left|thumb|450px|Guangzhou–Shenzhen intercity railway as indicated in blue]]
+{| class="wikitable"
+! Station Name<ref name=pdf1>{{cite web|url=http://td.gd.gov.cn/attachment/0/412/412307/3220064.pdf|title=广东省交通运输厅关于新白广城际铁路新塘至机场T2段项目车站站名命名方案的批复|accessdate=2021-02-03}}</ref>
+! Chinese
+! colspan="2"| Distance<br>{{small|km}}
+! [[Pearl River Delta Metropolitan Region Intercity Railway|Pearl River Delta intercity railway]] <br>transfers/connections & Airports
+! [[Rapid transit in the People's Republic of China|Metro]]<br>transfers/connections
+! Location
+|- style = "background:#{{rcr|PRDIR|SS}}; height: 2pt"
+| colspan = "7" |
+|-
+|colspan = "7" | {{center|''↑ through train to [[Guangzhou–Foshan circular intercity railway]]'' {{rint|PRD|GFC}}}}
+|-
+| {{stl|PRDIR|Zhuliao}}
+| {{large|{{lang|zh-cn|竹料}}}}
+| 
+| 
+| {{rint|PRD|ER}}
+| {{rint|guangzhou|metro}} {{rint|guangzhou|14}}
+|
+|-
+| {{stl|PRDIR|Zhongluotan East}} {{small|(Zhongluotandong)}}
+| {{large|{{lang|zh-cn|钟落潭东}}}}
+| 
+| 
+| 
+| 
+|
+|-
+| {{stl|PRDIR|Jiufo}}
+| {{large|{{lang|zh-cn|九佛}}}}
+| 
+| 
+| 
+| {{rint|guangzhou|metro}} {{rint|guangzhou|14}} {{small|via [[Xinnan station|Xinnan]]}}
+|
+|-
+| {{stl|PRDIR|Folang}}
+| {{large|{{lang|zh-cn|佛塱}}}}
+| 
+| 
+| 
+| 
+|
+|-
+| {{stl|PRDIR|Xinlong}}
+| {{large|{{lang|zh-cn|新龙}}}}
+| 
+| 
+| 
+| 
+| 
+|-
+| {{stl|PRDIR|Zhenlong}}
+| {{large|{{lang|zh-cn|镇龙}}}}
+| 
+| 
+| 
+| {{rint|guangzhou|metro}} {{rint|guangzhou|14}} {{rint|guangzhou|21}}
+| 
+|-
+| {{stl|PRDIR|Yongning North}} {{small|(Yongningbei)}}
+| {{large|{{lang|zh-cn|永宁北}}}}
+| 
+| 
+| 
+| 
+| 
+|-
+| {{stl|PRDIR|Yongning South}} {{small|(Yongningnan)}}
+| {{large|{{lang|zh-cn|永宁南}}}}
+| 
+| 
+| 
+| 
+| 
+|-
+| {{stl|PRDIR|Xintang South}} {{small|(Xintangnan)}}
+| {{large|{{lang|zh-cn|新塘南}}}}
+| 
+| 
+| 
+| {{rint|guangzhou|metro}} {{rint|guangzhou|13}} {{small|via [[Xintang station (Guangzhou Metro)|Xintang]]}}
+|-
+| {{stl|PRDIR|Zhongtang}}
+| {{large|{{lang|zh-cn|中堂}}}}
+| 5.54
+| 
+| 
+| 
+| 
+|-
+| {{stl|PRDIR|Wangniudun}}
+| {{large|{{lang|zh-cn|望牛墩}}}}
+| 5.37
+| 
+| 
+| 
+| 
+|-
+| {{stl|PRDIR|Dongguan West}} {{small|(Dongguanxi)}}
+| {{large|{{lang|zh-cn|东莞西}}}}
+| 3.49
+| 
+| {{RouteBox|GH|Guangzhou–Huizhou intercity railway|#{{rcr|PRDIR}}}}
+| 
+| 
+|-
+| {{stl|PRDIR|Hongmei}}
+| {{large|{{lang|zh-cn|洪梅}}}}
+| 3.25
+| 
+| 
+| 
+| 
+|-
+| {{stl|PRDIR|Dongguangang}}
+| {{large|{{lang|zh-cn|东莞港}}}}
+| 8.59
+| 
+| 
+| 
+| 
+|-
+| {{stl|PRDIR|Houjie}}
+| {{large|{{lang|zh-cn|厚街}}}}
+| 5.15
+| 
+| 
+| 
+| 
+|-
+| {{stl|PRDIR|Humen North}} {{small|(Humenbei)}}
+| {{large|{{lang|zh-cn|虎门北}}}}
+| 5.34
+| 
+| {{rint|cn|rail|link=Humen railway station}} [[Humen railway station|IUQ]] {{rint|cn|crh}} {{RouteBox|GSH|Guangzhou–Shenzhen–Hong Kong Express Rail Link|#{{rcr|CR|passenger}}}}
+| {{rint|dongguan|metro}} {{rint|dongguan|2}} {{small|via [[Humen railway station]]}}
+| 
+|-
+| {{stl|PRDIR|Humen East}} {{small|(Humendong)}}
+| {{large|{{lang|zh-cn|虎门东}}}}
+| 4.08
+| 
+| 
+| 
+| 
+|-
+| {{stl|PRDIR|Chang'an West}} {{small|(Chang'anxi)}}
+| {{large|{{lang|zh-cn|长安西}}}}
+| 6.75
+| 
+| 
+| 
+| 
+|-
+| {{stl|PRDIR|Chang'an}}
+| {{large|{{lang|zh-cn|长安}}}}
+| 3.75
+| 
+| 
+| 
+| 
+|-
+| {{stl|PRDIR|Shajing West}} {{small|(Shajingxi)}}
+| {{large|{{lang|zh-cn|沙井西}}}}
+| 8.28
+| 
+| 
+| 
+| 
+|-
+| {{stl|PRDIR|Fuhai West}} {{small|(Fuhaixi)}}
+| {{large|{{lang|zh-cn|福海西}}}}
+| 4.93
+| 
+| 
+| {{rint|shenzhen|metro}} {{rint|shenzhen|12}}
+| 
+|-
+| {{stl|PRDIR|Shenzhen Airport North}}
+| {{large|{{lang|zh-cn|深圳机场北}}}}
+| 4.43
+| 
+| 
+| {{rint|shenzhen|metro}} {{rint|shenzhen|11}} {{rint|shenzhen|20}}
+| 
+|-
+| {{stl|PRDIR|Shenzhen Airport}}
+| {{large|{{lang|zh-cn|深圳机场}}}}
+| 3.82
+| 
+| {{rint|air|link=Shenzhen Bao'an International Airport}} [[Shenzhen Bao'an International Airport|SZX]]
+| {{rint|shenzhen|metro}} {{rint|shenzhen|11}}
+| 
+|-bgcolor="lightgrey"
+| ''[[Xixiang railway station|Xixiang]]''<ref name=bgccn01 />
+| {{large|{{lang|zh-cn|西乡}}}}<ref name=bgccn01 />
+| 
+| 
+| 
+| 
+|
+|-bgcolor="lightgrey"
+| ''[[Bao'an railway station (Shenzhen)|Bao'an]]''<ref name=bgccn01 />
+| {{large|{{lang|zh-cn|宝安}}}}<ref name=bgccn01 />
+| 
+| 
+| 
+| {{rint|shenzhen|metro}} {{rint|shenzhen|5}} {{small|via [[Fanshen station|Fanshen]]}}
+|
+|-bgcolor="lightgrey"
+| ''[[Qianhai railway station|Qianhai]]''<ref name="bgccn01">{{cite web|url=http://www.bgccn.com/index.php?c=content&a=show&id=1336|date=2019-11-27|access-date=2019-11-30|title=穗莞深城际轨道深圳机场至前海段工程项目社会稳定风险分析——公众参与公告|archive-date=2019-11-30|archive-url=https://web.archive.org/web/20191130082102/http://www.bgccn.com/index.php?c=content&a=show&id=1336|url-status=dead}}</ref>
+| {{large|{{lang|zh-cn|前海}}}}<ref name=bgccn01 />
+| 
+| 
+| {{RouteBox|''SH''|Shenzhen–Huizhou intercity railway|#{{rcr|CR|passenger}}}} {{RouteBox|''SZ''|Shenzhen–Zhuhai intercity railway|#{{rcr|PRDIR|SS}}}}
+| {{rint|shenzhen|metro}} {{rint|shenzhen|1}} {{rint|shenzhen|5}} {{rint|shenzhen|11}} {{small|via [[Qianhaiwan station|Qianhaiwan]]}}
+|
+|-bgcolor="lightgrey"
+| ''{{stl|PRDIR|Chaojizongbu}}<ref name=":0">{{Cite web|title=头条文章|url=https://card.weibo.com/article/m/show/id/2309404503718895681543?_wb_client_=1&object_id=1022:2309404503718895681543&extparam=lmid--4503718894061550&luicode=10000011&lfid=231522type=1&t=10&q=#%E6%83%A0%E5%B7%9E%E6%88%BF%E4%BA%A7#&featurecode=newtitle@|access-date=2020-08-15|website=card.weibo.com}}</ref>''
+| {{large|{{lang|zh-cn|超级总部}}}}
+| 
+| 
+| 
+|
+| 
+|-bgcolor="lightgrey"
+| ''[[Huanggang Checkpoint railway station|Huanggang Checkpoint]]<ref name=":0" />''
+| {{large|{{lang|zh-cn|皇岗口岸}}}}
+| 
+| 
+| 
+| {{rint|shenzhen|metro}} {{rint|shenzhen|7}}
+| 
+|- style = "background:#{{rcr|PRDIR|SS}}; height: 2pt"
+| colspan = "7" |
+|}
+
+==Future development==
+===Southern extension===
+Originally, the Suishen ICR was planned to enter central Shenzhen. The line was cut back to Shenzhen Airport in 2010.<ref name="S2" /> The expansion of the line south of Shenzhen Airport was proposed again in 2019 but this time only up to [[Qianhai]]. In 2020 China Railway revealed that it might be extended to another Hong Kong border.<ref>{{Cite web|title=最新！穗莞深城际延长线曝光！东莞直达深圳前海…_虎门|url=http://www.sohu.com/a/336759690_356101|access-date=2020-08-15|website=[[Sohu]]|language=en|archive-date=2020-03-04|archive-url=https://web.archive.org/web/20200304091139/https://www.sohu.com/a/336759690_356101|url-status=dead}}</ref><ref name="bgccn01-1339">{{cite web|url=http://www.bgccn.com/index.php?c=content&a=show&id=1339|date=2019-11-27|access-date=2019-11-30|title=穗莞深城际轨道深圳机场至前海段工程项目社会稳定风险分析——公众参与公告}}</ref> The extension will be underground, {{Cvt|15.15|km}} long with three stations.<ref>{{Cite web|title=穗莞深城际轨道交通深圳机场至前海段工程环境影响评价第二次信息公告|url=http://www.rail-transit.com/shiping/show.php?itemid=733|access-date=2020-08-15|website=www.rail-transit.com}}</ref> In June 2020, NDRC approved a further extension beyond Qianhai deeper in to central Shenzhen. The extension will add about {{Cvt|10|km}} of line and additionally serve [[Baishizhou]] and [[Huanggang Port]].<ref name=":0" /> The southern extension is expected to be complete in 2026.<ref>{{Cite web|title=前海+超总+福田！穗莞深城际今日开工，深圳段逆天了.......|url=https://m.gelonghui.com/p/385420|access-date=2020-08-15|website=m.gelonghui.com}}</ref>
+
+==Notes==
+{{notefoot}}
+
+==References==
+{{Reflist}}
+
+==External links==
+* {{Commonscat-inline}}
+
+{{Guangdong-Hong Kong-Macau-transit}}
+{{PRDIR lines}}
+{{High-speed rail in China |state=collapsed}}
+
+{{DEFAULTSORT:Guangzhou-Shenzhen Intercity Railway}}
+[[Category:High-speed railway lines in China]]
+[[Category:Rail transport in Guangdong]]
+[[Category:Airport rail links in China]]
+[[Category:25 kV AC railway electrification]]
+[[Category:2019 in Shenzhen]]

@@ -17,22 +17,23 @@ def parse(path):
                 tables.append(cur); cur=None
             continue
         if cur is not None:
-            if line.startswith("|-"): cur["rows"].append([])
+            if line.startswith("|-"): cur["rows"].append([line] if re.search(r"lightgr[ae]y|#d3d3d3|#dcdcdc|silver", line.lower()) else [])
             else: cur["rows"][-1].append(line)
     out=[]
     for t in tables:
         segs=[[]]
         for r in t["rows"]:
             body="\n".join(r)
-            m=re.search(r"\{\{stl\|[^|}]+\|([^}|]+)",body)
+            m=re.search(r"\{\{stl\|[^|}]+\|([^}|]+)",body) or re.search(r"^\|\s*(style=[^|]*\|)?\s*'*\[\[[^\]]+\]\]",body,re.M)
             if not m:
                 if re.search(r"colspan", body) and segs[-1]: segs.append([])
                 continue
             # ensure the stl is a station-name cell (line start)
-            namecell = [l for l in r if re.match(r"^\|\s*(style=[^|]*\|)?\s*'*\{\{stl", l)]
+            namecell = [l for l in r if re.match(r"^\|\s*(style=[^|]*\|)?\s*'*(\{\{stl|\[\[(?!File:|Image:)[^\]]*(station|Station)[^\]]*\]\])", l)]
             if not namecell: 
                 continue
-            name=re.search(r"\{\{stl\|[^|]+\|([^}|]+)", namecell[0]).group(1)
+            mm=re.search(r"\{\{stl\|[^|]+\|([^}|]+)", namecell[0]) or re.search(r"\[\[(?:[^\]|]*\|)?([^\]|]+)\]\]", namecell[0])
+            name=mm.group(1).strip()
             zm=re.search(r"\{\{lang\|zh[^|]*\|(.+)", body)
             zh=clean_zh(zm.group(1).split("\n")[0]) if zm else ""
             flags=[]

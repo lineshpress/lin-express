@@ -1,0 +1,61 @@
+{{Short description|Tram system in Shenzhen, China}}
+{{Infobox Public transit
+|name = Shenzhen Tram
+|image = ShenzhenTrams.png
+|image_size = 100px
+|locale          = [[Shenzhen]], [[China]]
+|transit_type    = [[Tram]]
+|ended_operation = 
+|system_length   = {{convert|11.7|km|mi|abbr=on}}
+|lines           = 2
+|vehicles        = 
+|stations        = 21
+|daily_ridership = 
+|map = [[File:ShenzhenTramMap.pdf|250px]]
+|alt=Logo
+|caption=
+|owner=
+|area_served=
+|line_number=
+|annual_ridership=
+|chief_executive=
+|website=http://www.szlhtram.com
+|began_operation={{Start date and age|2017|10|28|df=yes}}
+|operator=[[Shenzhen Metro]]
+|character=
+|map_state=
+|image2= (CHN-Guangdong) SZTram No.LH113 Line 1 2026-12-10.jpg
+|image2_size=275px
+}}
+[[File:Qinglong Station.jpg|thumb|Qinglong tram stop]]
+'''Shenzhen Tram''' is a [[light rail]] system consisting of two (formerly three) tram routes in [[Longhua District, Shenzhen|Longhua District]], [[Shenzhen]], [[Guangdong]], [[China]]. Construction commenced on 27 December 2013<ref>{{cite web |url=http://szdaily.sznews.com/html/2013-12/30/content_2738108.htm |title=Tram work starts in Longhua New Area---szdaily多媒体数字报刊平台 |website=szdaily.sznews.com |url-status=dead |archive-url=https://web.archive.org/web/20131231225906/http://szdaily.sznews.com/html/2013-12/30/content_2738108.htm |archive-date=2013-12-31}} </ref><ref>{{Cite news|url=http://www.tautonline.com/new-tramways-2015/|title=New tramways for 2015 - The International Light Rail Magazine|date=2015-02-11|work=The International Light Rail Magazine|access-date=2018-05-05|language=en-US}}</ref> and public testing started on 30 June 2017,<ref>{{Cite web|url=http://sz.southcn.com/content/2017-06/30/content_173518953.htm|title=一路繁花似锦！深圳首条有轨电车示范线试运行_深圳新闻_南方网|last=李注|website=sz.southcn.com|access-date=2017-07-09}}</ref> with the system fully opening on 28 October 2017.<ref>{{Cite web|url=http://www.ditiezu.com/thread-536231-1-1.html|title=有轨电车将在28日开通迎客-深 圳 区-地铁族|website=www.ditiezu.com|access-date=2017-10-29}}</ref> The tram system integrates the north side of Longhua into the city's rail network and is expected to significantly ease commuting difficulties.
+
+== History ==
+The initial system consists of {{Cvt|11.7|km}} and three lines. The tram links [[Qinghu Station]] on [[Line 4, Shenzhen Metro|Line 4]] of the [[Shenzhen Metro]] with central Guanlan, with service to Longhua areas including Automobile Industry City, Guanlan Strategic New Industries Park and the Science and Technology Service Center. It will eventually connect with Shenzhen Metro Line 4 at Xinlan Station. There are 21 stations, constructed at a cost of about 1.38 billion yuan (US$226 million). It is expected to help residents commute and relieve [[traffic congestion]] in the local area.<ref>{{Cite web|url=http://www.cutv.com/v2/2016-3-18/G14efeeegfijmgnlnmnxwm.shtml|title=深圳龙华现代有轨电车年底示范线通车 - 深视新闻 - 城市联合网络电视台|website=www.cutv.com|access-date=2016-06-12}}</ref><ref>{{cite web|title=龙华有轨电车实行一票制 票价为2元一人|date=22 June 2017|url=http://sz.house.163.com/17/0622/08/CNH7FDPT000782B2.html}}</ref><ref>{{cite web|title=龙华有轨电车预计6月30日试运营 改善片区交通|date=11 June 2017|url=http://sz.house.163.com/17/0611/00/CMK0919J000786DO.html}}</ref> A {{Convert|3.8|km|adj=on}} spur links Guanlan New Industry Park with Dahe Road. The spur is expected to cost 218 million yuan.
+
+== Lines ==
+There are 2 lines in operation; line 1 (Qinghu – Xiawei) and Line 2 (Qinghu – Xinlan). Lines 1 and 2 share tracks between Qinghu and Dahe, where they branch off. Line 3 formerly connected Xiawei with Xinlan, passengers travelling between Xiawei and Xinlan are now required to transfer at Dahe for a connection.
+
+Services formerly ran at a 20-minute frequency on each of Line 1, Line 2 and Line 3 with the parallel section between Qinghu and Dahe receiving a 10-minute frequency. To meet demand, services on Line 3 were withdrawn on 27 December 2017, and a 12-minute frequency was provided on Line 1 and Line 2, with a 6-minute frequency on the parallel section as these flows accounted for 94% of the demand. This provided an 87% increase in transport capacity.<ref>{{Cite web|url=https://mp.weixin.qq.com/s/LQ7oXlg5oRTNLqa2n044dw|title=没错，就是明天！龙华有轨电车本周将压缩行车间隔|last=深圳地铁|access-date=2018-02-05}}</ref> From 28 June 2018, an 8-minute frequency is applied on Line 1 and Line 2, with a 4-minute interval on the parallel section to meet increasing demand during peak hours. To meet the desired density, all the trams are put into service, the first in railway transport industry.<ref>{{cite web|url=https://mp.weixin.qq.com/s?__biz=MzI0MTE5NzUwMA==&mid=2247484610&idx=1&sn=f84682a16708c08509ffeb528266c264&chksm=e90e0c11de798507718e83e8f2c39b495274a43319dae61975d0a40f60e8900745f14a7d9af0&scene=38#wechat_redirect|title=好消息！龙华有轨电车明日起第三次压缩行车间隔啦！|last=深圳地铁|access-date=2018-06-27}}
+</ref>
+* Line 1: [[Qinghu Station|Qinghu]] – [[Xiawei Stop|Xiawei]]. 8.6&nbsp;km.<ref>{{Cite web|url=https://www.sohu.com/a/128367809_355800|title=颜值超高！深圳的有轨电车长这样！真车到了……|website=[[Sohu]]|archive-date=September 20, 2017|archive-url=https://web.archive.org/web/20170920043947/http://www.sohu.com/a/128367809_355800|url-status=live|access-date=2017-07-12}}</ref>
+* Line 2: Qinghu – [[Xinlan Station|Xinlan]]. 6.8&nbsp;km.
+
+== Rolling stock == 
+Rolling stock consists of 4 section trams constructed by [[CRRC Zhuzhou Locomotive]], using technology from [[Siemens]].<ref>{{Cite web|url=https://www.siemens.com/content/dam/webassetpool/mam/tag-siemens-com/smdb/regions/china/ingenuity-for-life/smartcitycluster/documents/tram-english-v3.pdf|title=100% low-floor Tram|date=2017|website=Siemens AG|access-date=2018-05-06}}</ref> The system does not use overhead wires, with trams recharging an onboard capacitor from fixed power bars above the tracks at each stop.
+
+== Discussion ==
+Zhao Pinglin, deputy director of Shenzhen Rail Construction Headquarters, said tram systems have shorter, cheaper construction periods than metro and light rail. Modern tram systems also have lower energy consumption, more flexibility and quieter operations, Zhao said. Longhua is planning three tram lines totaling 51 kilometers. Construction of metro projects can take four to five years and cost 600–700 million yuan per kilometer, while tram lines can cost about 100 million yuan per kilometer and be used for 30 years. The tram has been criticized for roughly following the path of the north extension of [[Shenzhen Metro]] [[Line 4, Shenzhen Metro|Line 4]] rendering the project redundant.<ref>{{Cite web|url=http://news.ifeng.com/gundong/detail_2013_04/17/24304850_0.shtml|title=深圳首条"有轨电车"再起争议_资讯频道_凤凰网|website=news.ifeng.com|access-date=2017-07-09}}</ref> However, given that the goal of the tram project was to improve short distance transport and serve as a feeder line to the metro, the tram project will complement the Metro extension rather than compete with it.
+
+==References==
+{{reflist}}
+{{Longhua District, Shenzhen}}
+{{Urban rail transit in China}}
+{{Eastern Guangdong & Hong Kong transit}}
+{{Shenzhen}}
+
+[[Category:Transport in Shenzhen]]
+[[Category:Longhua, Shenzhen]]
+[[Category:Tram transport in China]]
+[[Category:Railway lines opened in 2017]]
+[[Category:2017 establishments in China]]

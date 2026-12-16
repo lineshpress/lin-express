@@ -1,0 +1,66 @@
+{{short description|Light rail rapid transit system in Zhuhai, China}}
+{{Use mdy dates|date=November 2014}}
+{{Infobox Public transit
+|name          =  Zhuhai Tram
+|image         = ZHtrams.png
+|image_size    = 80px
+|image2        = A tram arrived at Zhuhai No.1 High School Station..jpg
+|image2_size   = 275px
+|locale        = [[Zhuhai]], [[China]]
+|transit_type  = [[Light rail]]
+|lines         = 1 (service suspended)<br />2 (planned)
+|stations      = Line 1, Phase 1: 14<br />
+Line 2, Phase 2: 25
+|daily_ridership = N/A
+|website       = {{url|zhmrt.com.cn}}
+|began_operation =
+|operator      = Zhuhai Urban Transportation Co., Ltd.
+|vehicles      = 
+|system_length = Line 1, Phase 1: {{convert|8.98|km|mi||abbr=on}}<ref name=cnr>{{cite web|url=https://china.cnr.cn/yaowen/20210606/t20210606_525505765.shtml|date=2021-06-06|title=珠海有轨电车处置折射城市交通规划困境：大量新交通方式出现 增加规划复杂性}}</ref><br />
+Line 1, Phase 2: {{convert|19|km|mi|0|abbr=on}}
+|track_gauge   = 
+|electrification = 
+|map           = [[File:Zhuhai Tram cy map.png|250px]]
+|map_state     = 
+}}{{Infobox Chinese
+|title=Zhuhai Tram
+|s=珠海有轨电车
+|t=珠海有軌電車
+|p=Zhūhǎi Yǒuguǐ Diànchē
+|j=zyu1 hoi2 jau5 gwai2 din6 ce1
+|order=st
+}}
+
+The '''Zhuhai tram network''' was a [[light rail]] system serving the city of [[Zhuhai]], [[Guangdong]], China. The first section of Line 1 started trial operation on November 7, 2014 with the full line scheduled initially to open by August 2015<ref>{{cite web |url=http://www.railwaygazette.com/news/single-view/view/zhuhai-tramway-starts-trial-operation.html |title=Zhuhai tramway starts trial operation - Railway Gazette |website=www.railwaygazette.com |url-status=dead |archive-url=https://web.archive.org/web/20141120050022/http://www.railwaygazette.com/news/single-view/view/zhuhai-tramway-starts-trial-operation.html |archive-date=2014-11-20}} </ref> and finally opened on June 13, 2017 and runs from Haitian Gardens to Shangchong. However, after facing frequent breakdowns and low passenger flow,<ref name=":1">{{Cite web |last=陳進安 |date=2022-01-05 |title=故障頻發、客流量少 珠海有軌電車1號線料今年初拆除 |url=https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/720327/%E6%95%85%E9%9A%9C%E9%A0%BB%E7%99%BC-%E5%AE%A2%E6%B5%81%E9%87%8F%E5%B0%91-%E7%8F%A0%E6%B5%B7%E6%9C%89%E8%BB%8C%E9%9B%BB%E8%BB%8A1%E8%99%9F%E7%B7%9A%E6%96%99%E4%BB%8A%E5%B9%B4%E5%88%9D%E6%8B%86%E9%99%A4 |access-date=2024-05-08 |website=香港01 |language=zh-HK}}</ref> the operation of Zhuhai Tram Line 1 was never carried out smoothly and the Government decided to stop its operation in January 2021<ref name=":1" /> and then to dismantle it in May 2024.<ref>{{Cite web |title=官宣！珠海有轨电车1号线终止运营！梅华路将新增2条车道 |url=https://m.mp.oeeee.com/oe/BAAFRD000020240507950219.html |access-date=2024-05-08 |website=m.mp.oeeee.com}}</ref>
+
+A three-line network was planned.  Line 1 uses [[AnsaldoBreda]]'s [[Hitachi Sirio|Sirio]] trams,<ref>{{Cite web|url=https://www.globalrailnews.com/2014/10/10/ansaldobreda-delivers-first-sirio-tram-to-zhuhai/|title=AnsaldoBreda delivers first Sirio tram to Zhuhai|date=October 10, 2014}}</ref> license built at [[CRRC Dalian]] and was also the first Chinese tram system that uses Ansaldo's [[overhead lines|catenary]]-free [[TramWave]] electrification system.<ref name=":0">{{Cite web|title=珠海召开有轨电车听证会15:1支持拆除 供应商中车大连未参加-要闻-经济-中国经营网|trans-title=Zhuhai hold meeting over light rail; 15 to 1 support its destruction; supplier of the vehicles, CRRC Dalian did not partake in the discussion|url=http://www.cb.com.cn/index/show/jj_m/cv/cv135350562066|access-date=2021-07-04|website=www.cb.com.cn|language=zh}}</ref><ref name="tramwave">{{Cite web|url=http://www.railjournal.com/index.php/light-rail/catenary-free-technology-for-chinese-light-rail-project.html|title=Catenary-free technology for Chinese light rail project|date=November 6, 2013}}</ref> If completed, it would have connected central Zhuhai to [[Zhuhai Railway Station]] and the [[Gongbei Port of Entry]] to [[Macau]].<ref>{{cite web |url=http://www.zhnews.net/jryw/index/content/136393 |title=有轨电车1号线规划-珠海新闻网 |access-date=2014-11-01 |url-status=dead |archive-url=https://web.archive.org/web/20141101061139/http://www.zhnews.net/jryw/index/content/136393 |archive-date=November 1, 2014 |df=mdy-all }}</ref>
+
+Service on the line was suspended on January 22, 2021 due to low ridership and high operating costs. It is reported that the tram will be dismantled. On May 31, the tram committee voted 15 to 1 to demolish the tram line, due to low operational reliability, high operational cost, lack of services and low passenger levels.<ref name=cnr /><ref>{{Cite web|title=珠海有轨电车停运许久 话题仍不断 到底是否该拆除?_运营|url=https://www.sohu.com/a/471656470_124719|archive-url=https://web.archive.org/web/20210711081242/https://www.sohu.com/a/471656470_124719|url-status=dead|archive-date=July 11, 2021|access-date=2021-07-03|website=[[Sohu]]|language=zh}}</ref> The TramWave technology was especially problematic and despite the 11 different modifications to the power supply, it had remained problematic, with accidents related to the power supply system happening on average 0.13 times for every thousand kilometer travelled by all trams combined,<ref>{{Cite web|last=网易|date=2021-06-06|title=几十亿建设的有轨电车，为何仅3年就被提议拆除？故障频发花费大|url=https://www.163.com/dy/article/GBQUAVI905373J0O.html|access-date=2021-07-04|website=www.163.com|archive-date=July 9, 2021|archive-url=https://web.archive.org/web/20210709182758/https://www.163.com/dy/article/GBQUAVI905373J0O.html|url-status=dead}}</ref> and has risen higher every year, with a failure rate of 0.05 in 2017.<ref name=":0" /> The power supply was especially vulnerable to rainwater, causing short circuits and electricity leakage.<ref name=":0" />
+
+Despite the demolition being listed as a priority for the city in 2021, the tram line still remained in place. Related infrastructure, such as the signals, ticket machines and platforms all remained in original condition, albeit some had rusted in the three years after service was suspended. When asked by [[China Business Journal]] about the plans for the line, the transport department of Zhuhai replied that the question was sensitive and had no comment. CRRC Dalian opposed the closure and had entered talks with the city on restarting the tram network.<ref>{{Cite news |last=路 |first=炳阳 |last2=孙 |first2=丽朝 |date=2024-01-15 |title=珠海有轨电车：一道揭不掉的城市“伤疤” |work=[[China Business Journal]] |edition=A03}}</ref>
+
+On May 7, 2024, the government officially announced the dismantling of tram Line 1 and the restoration of normal road paving. Demolition work began on May 10 and is expected to be completed within one month.<ref>{{Cite news |url=https://m.mp.oeeee.com/oe/BAAFRD000020240507950219.html |title=官宣！珠海有轨电车1号线终止运营！梅华路将新增2条车道 |author=杨亮 |work=南方都市报 |date=2024-05-07 |accessdate=2024-05-07 |archiveurl=https://web.archive.org/web/20240507015406/https://m.mp.oeeee.com/oe/BAAFRD000020240507950219.html |archivedate=2024-05-07}}</ref><ref>{{cite web|url=https://www.ctdsb.net/c1476_202405/2133719.html|title=建成不到7年的珠海有轨电车被拆除，此前已停运3年|website=极目新闻|date=2024-05-11|access-date=2024-05-13}}</ref>
+
+{{Panorama
+|image = File:Zhuhai tram route map.png
+|fullwidth = 1000
+|fullheight = 525
+|height = 180
+}}
+
+{{clear|left}}
+== References ==
+{{reflist}}
+
+{{Western Guangdong & Macau transit}}
+{{Rapid transit in the People's Republic of China}}
+{{Zhuhai Topics}}
+
+[[Category:Tram transport in China|Zhuhai]]
+[[Category:Transport in Zhuhai]]
+[[Category:Rail transport in Guangdong]]
+[[Category:Railway lines closed in 2021]]
+
+
+{{tram-stub}}
+{{Zhuhai-geo-stub}}

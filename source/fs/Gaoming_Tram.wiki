@@ -1,0 +1,159 @@
+{{Short description|Suspended tram line in Foshan, China}}
+{{Infobox rail line
+| name             = Gaoming Tram
+| other_name       = Gaoming Modern Tram Demonstration Line
+| native_name      = 高明区现代有轨电车示范线
+| native_name_lang = zh-hans
+| logo             = {{huge|{{RouteBox|TGM1|Gaoming Tram|#4ca585}}}}
+| logo_width       = 250px
+| color            = 4ca585
+| image            = Foshan Gaoming Tram 104 20200104.jpg
+| image_width      = 
+| caption          =
+| type             = [[Tram]]
+| system           = [[Foshan Tram]]
+| status           = Suspended operation
+| locale           = [[Gaoming District]], [[Foshan]], [[Guangdong]], China
+| start            = [[Cangjiang Road station|Cangjiang Road]]
+| end              = [[Zhihu station|Zhihu]]
+| stations         = 10
+| routes           = 1
+| daily_ridership  = 578 (2021 average)<ref name= GMTram>{{Cite web|url= https://m.thepaper.cn/newsDetail_forward_16128193|title= 佛山回应投资8亿有轨电车遇冷：疫情防控下日均客流578人)|date= 3 January 2022}}</ref><ref name= Foshan>{{Cite web|url= https://www.yicaiglobal.com/news/worlds-first-hydrogen-tram-line-halts-operations-in-china-due-to-few-passengers|title= World's First Hydrogen Tram Line Halts Operations in China Due to Few Passengers)|date= 30 August 2024}}</ref> <br/> 1,101 (2020 average)<ref name= GMTram/>
+| open             = {{Start date|2019|12|30|df=y}} (Commenced operation) <br /> {{Start date|2020|05|28|df=y}} (Resume operation)<ref name= GMTram>{{Cite web|url= https://m.thepaper.cn/newsDetail_forward_16128193|title= 佛山回应投资8亿有轨电车遇冷：疫情防控下日均客流578人)|date= 3 January 2022}}</ref>
+| close            = {{End date|2020|02|01|df=y}} (Due to [[COVID-19 pandemic]])<ref name= GMTram/><ref name= Foshan2>{{Cite web|url= https://m.thepaper.cn/baijiahao_5627001|title= 今日起，高明有轨电车开启体温检测工作|date= 23 January 2020}}</ref> <br /> {{End date|2024|08|06|df=y}} (Maintenance)<ref name= GMTram2>{{Cite web|url=  https://mp.weixin.qq.com/s/gYBupNnRp5jDk38t2jd9rg|title= 检修暂停运营通告)|date= 5 August 2024}}</ref>
+| owner            = Foshan Gaoming Modern Rail Transit Construction Investment Co., Ltd
+| operator         = Foshan Gaoming Modern Rail Transit Construction Investment Co., Ltd
+| depot            = Zhihu Depot
+| stock            = 5 [[CRRC Qingdao Sifang]] 3-car hydrogen fuel cell trams under license from [[Škoda Transportation|Skoda]]<ref name=t1>{{Cite web|url= https://www.mainspring.co.uk/industry-news/chinese-hydrogen-tram-line-suspended/|title=Chinese hydrogen tram line suspended|date= 8 October 2024}}</ref>
+| linelength       = {{convert|6.5|km|mi|abbr=on}}
+| tracklength      = 
+| tracks           = 2
+| gauge            = {{track gauge|sg}}
+| electrification  = [[Hydrogen fuel cell]]
+| speed            = {{convert|70|km/h|mph|abbr=on}} (design max)
+| map = [[File:FMETROTGM1InScale.png|300px]]
+| map_state = 
+}}
+'''Gaoming Tram''' ({{zh|s=高明区现代有轨电车示范线}}) also known as Gaoming Modern Tram Demonstration Line, is a [[tram]] line serving the [[Gaoming District]] of [[Foshan]], operated by Foshan Gaoming Modern Rail Transit Construction Investment Co., Ltd. 
+
+==Overview==
+The project is planned to have a total length of 17.4 kilometers and 20 stations. The project operates a 100% low-floor, articulated modern tram powered by hydrogen energy, with a 3-car formation, a spacious interior, 60 seats, and a cab at both ends of the vehicle, which can drive in both directions and reach a maximum speed of 70 kilometers per hour. This is the first tram line in China and also in the world using [[Hydrogen fuel cell|hydrogen energy]].<ref name= GMTram/><ref name= Foshan/>
+
+The total investment of the first phase of the Gaoming tram project is 838 million [[RMB]] (118 million [[USD]]),<ref name= GMTram/><ref name= Foshan/> while operating costs are 143 million RMB per year.<ref name=t1/> Single journey tickets for the tram cost 2 [[RMB]], while daily passenger numbers fell to just 578 in 2021 from 1,101 the prior year, according to official figures. Based on this, the line's revenue can be estimated to be just 550,000 [[RMB]] (77,480 [[USD]]) in 2020 and if calculated according to the fare revenue in 2020, it will need to be operated continuously for 1,523 years to recover the investment.<ref name= Foshan/><ref>{{Cite web|url= https://www.thepaper.cn/newsDetail_forward_28576012|title= 佛山高明有轨电车“空车巡游”近5年：投资超8亿，1523年才能回本|date= 30 August 2024}}</ref> According to official data, the annual operating passenger flow of Gaoming trams in 2020 was 275,300, with an average daily passenger flow of 1,101, and in 2021, the average daily passenger flow was 578.<ref name= GMTram/><ref name= Foshan/>
+
+==History==
+On 12 November 2019, Gaoming Tram was officially put into trial operation. On 30 December 2019, it's officially opened for passenger service. Due to  [[COVID-19 pandemic]], the line temporarily closed from February 1 to May 27, 2020.<ref name= GMTram/><ref name= Foshan2/> The entire line resumed operation on 28 May 2020.<ref name= GMTram/> However, on 6 August 2024, it's suspended operation again due to maintenance.<ref name= GMTram2/>
+
+==Fares==
+Like any tram lines in China, the line uses fixed independent fare. Single journey costs 2 [[RMB]] regardless of the distance, effective from 1 December 2019.<ref name= Foshan3>{{Cite web|url= https://m.thepaper.cn/baijiahao_4508789|title= 高明有轨电车示范线首期票价定了：2元/人，65周岁以上老人免费|date= 14 September 2019}}</ref>
+
+The specific fare and preferential information are as follows:<ref name= Foshan3/><ref>{{Cite web|url= https://news.ycwb.com/2019-09/25/content_30345323.htm|title= 佛山高明现代有轨电车示范线首期列车进行动车调试 全程票价每人每次2元|date= 25 September 2019}}</ref>
+*The fare for the whole journey is 2 yuan per person each time, and you can enjoy a 9.5% discount on [[Lingnan Pass]], [[Guangfo Pass]] and [[Yangcheng Pass]] card.
+* Children over 1.2 meters tall (including 1.2 meters) must purchase a ticket. Each adult passenger can bring one child under 1.2 meters in height on the bus for free, and more than one person can purchase tickets according to the number of people.
+* Free for the elderly in Foshan City aged 65 and above
+* For the elderly in Foshan who are over 60 years old and under 65 years old, 50% off the basic fare is applied.
+* The first phase is also free of charge for severely disabled people, preferential care recipients enjoying pension subsidies, conscripts, revolutionary disabled soldiers, people's police disabled in the line of duty, and blind people.
+* 50% discount on basic fares for people with disabilities in the third and fourth grades.
+
+==Stations==
+All stations located in [[Gaoming District]], [[Foshan]].
+{| class="wikitable"
+! rowspan="2" |Station<br />No.
+! colspan="2" | Station name
+! rowspan="2" | Connections
+! colspan="2" rowspan="2" | Distance<br>{{small|km}}
+! rowspan="2" | Location
+|-
+! {{small|English}}
+! {{small|Chinese}}
+|- style = "background:#4ca585; height: 2pt"
+| colspan="7" |
+|- bgcolor="lightgrey"
+| {{Foshan Metro Station Numbering|TGM1|04}}
+| [[Cangjiang Road station|Cangjiang Road]]
+| {{large|{{lang|zh-cn|沧江路}}}}
+| 
+| 0.00
+| 0.00
+| rowspan="10" | [[Gaoming District|Gaoming]]
+|- bgcolor="lightgrey"
+| {{Foshan Metro Station Numbering|TGM1|05}}
+
+| [[Yuehua Road station|Yuehua Road]]
+| {{large|{{lang|zh-cn|跃华路}}}}
+| 
+| 
+| 
+|-
+|- bgcolor="lightgrey"
+| {{Foshan Metro Station Numbering|TGM1|06}}
+| [[Yimin Road station|Yile Road]]
+| {{large|{{lang|zh-cn|怡乐路}}}}
+| 
+| 
+| 
+|- bgcolor="lightgrey"
+| {{Foshan Metro Station Numbering|TGM1|07}}
+| [[Hecheng station|Hecheng]]
+| {{large|{{lang|zh-cn|荷城}}}}
+| {{rint|foshan|2}} (Planned)
+| 
+| 
+|- bgcolor="lightgrey"
+| {{Foshan Metro Station Numbering|TGM1|08}}
+| [[Cultural Center station (Foshan)|Cultural Center]]
+| {{large|{{lang|zh-cn|文化中心}}}}
+| 
+| 
+| 
+|- bgcolor="lightgrey"
+| {{Foshan Metro Station Numbering|TGM1|09}}
+| [[Minghu Park station|Minghu Park]]
+| {{large|{{lang|zh-cn|明湖公园}}}}
+| 
+| 
+| 
+|- bgcolor="lightgrey"
+| {{Foshan Metro Station Numbering|TGM1|10}}
+| [[Xinruihua station|Xinjiang Road]]
+| {{large|{{lang|zh-cn|新江路}}}}
+| 
+| 
+| 
+|- bgcolor="lightgrey"
+| {{Foshan Metro Station Numbering|TGM1|11}}
+| [[Sports Center station (Foshan)|Sports Center]]
+| {{large|{{lang|zh-cn|体育中心}}}}
+| 
+| 
+| 
+|- bgcolor="lightgrey"
+| {{Foshan Metro Station Numbering|TGM1|12}}
+| [[Ruanhong station|Ruanhong]]
+| {{large|{{lang|zh-cn|阮埇}}}}
+| 
+| 
+| 
+|- bgcolor="lightgrey"
+| {{Foshan Metro Station Numbering|TGM1|13}}
+| [[Zhihu station|Zhihu]]
+| {{large|{{lang|zh-cn|智湖}}}}
+| 
+| 6.50
+| 
+|}
+
+==References==
+{{Reflist}}
+
+==External links==
+* {{Commonscat-inline}}
+
+{{Northern Guangdong transit}}
+{{Guangzhou and Foshan trams}}
+{{Urban rail transit in China}}
+
+[[Category:Transport in Foshan]]
+[[Category:Tram transport in China]]
+[[Category:Railway lines opened in 2025]]
+[[Category:2025 establishments in China]]

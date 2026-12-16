@@ -1,0 +1,62 @@
+{{Short description|Railway line in Guangdong, China}}
+{{Infobox rail line
+| box_width                       = 
+| name                            = {{nowrap|Shenzhen–Huizhou intercity railway}}
+| color                           = 
+| logo                            = 
+| logo_width                      = 
+| logo_alt                        = 
+| image                           = 
+| image_width                     = 
+| image_alt                       = 
+| caption                         = 
+| native_name                     = 深惠城际铁路
+| type                            = [[Heavy rail]]
+| system                          = 
+| status                          = Under planning
+| locale                          = 
+| start                           = 
+| end                             = 
+| stations                        = 11 (initial Shenzhen section)
+| routes                          = 
+| daily_ridership                 = 
+| ridership2                      = 
+| website                         = 
+| open                            = 
+| close                           = 
+| owner                           = 
+| operator                        = 
+| character                       = 
+| depot                           = 
+| stock                           = 
+| linelength                      = <!--{{convert|142|km|mi|0|abbr=on}}-->
+| tracklength                     = 
+| tracks                          = 
+| gauge                           = {{RailGauge|sg|al=on}}
+| old_gauge                       = 
+| load_gauge                      = 
+| minradius                       = 
+| electrification                 = 50 Hz 25,000 V
+| speed                           = <!-- {{convert|160|km/h|mph|0|abbr=on}}-->
+| elevation                       = 
+| maxincline                      = 
+| racksystem                      = 
+| routenumber                     = 
+| map                             = 
+}}
+The '''Shenzhen–Huizhou intercity railway''', ({{zh|s=深惠城际铁路}}) or Shenhui ICR, is an intercity railway being planned by the [[Shenzhen Metro]]. It is part of the [[Pearl River Delta Metropolitan Region intercity railway]] network.<ref>{{Cite web|date=2020-08-04|title=大湾区城际|url=https://www.ndrc.gov.cn/xwdt/tzgg/202008/P020200804404522351720.pdf|publisher=国家发改委}}</ref> This is not to be confused with the [[Shenzhen–Dayawan intercity railway]] which is a parallel line that is also under planning but will connect Shenzhen to [[Huiyang District]] in southern Huizhou. The Huizhou section is being planned and owned by [[Huizhou]] as part of its own urban rail transit network.<ref name="shenhui">{{Cite web|title=深惠城际资讯|url=http://www.huizhou.gov.cn/viewletter.shtml?method=viewLetter&lid=808080807551108c017562a90e5a028e|archive-url=http://www.freezepage.com/1606459934HVBZCFDPFR|archive-date=2020-11-27|publisher=惠州市政府}}</ref> On November 30, 2020, [[Heyuan]]'s local government is proposing the line be further extended north east of Huizhou to Heyuan.<ref>{{Cite web|title=河源：在"融深""融湾"中绿色崛起|url=http://sztqb.sznews.com/MB/content/202011/30/content_955001.html|archive-url=http://www.freezepage.com/1606807019QGONLJFKAR|archive-date=2020-12-01|publisher=深圳特区报}}</ref>
+
+The mainline of the Shenzhen-Huizhou Intercity Railway is planned to go from Qianbao Station to Lilin North Station, passing through Bao'an District, Longhua District, Longgang District, Fenggang Town of Dongguan City and Huicheng District of Huizhou City. There are 11 stations, starting from Qianbao Station and ending at Pingdi Station. In addition, the Dapeng branch line starts from Longcheng Station and ends at Xinda Station with 6 stations.<ref name="szmc1">{{Cite web|date=2020-11-02|title=深惠城际大鹏支线铁路工程环境影响报告书征求意见稿信息公开|url=https://www.szmc.net/home/xinwenzhongxin/gongsigonggao/202011/85246.html|access-date=2020-11-06}}</ref> The feasibility study for the branch line has passed the expert evaluation meeting in 2020.<ref>[https://mp.weixin.qq.com/s/ugN5EevPUnUNpF5xtbpBgQ 深惠城际大鹏支线铁路可行性研究报告顺利通过专家评估会]-中铁二院土建一院-<span>的</span>[https://web.archive.org/web/20201206082248/https://mp.weixin.qq.com/s/ugN5EevPUnUNpF5xtbpBgQ 存檔]<span>，存档日期2020-12-06.</span></ref>
+
+The line will connect to the [[Dongguan–Huizhou intercity railway]] at Lilin North Station, with provisions to extend to Huidong County. The total length of the line is 141.927&nbsp;km. The Qianhaiwan-Pingde section in Shenzhen is the initial section of the route to be constructed. The initial section is 58.809&nbsp;km long and has 11 stations.<ref>{{Cite web|date=2020-06-10|title=关于深圳至大亚湾城际铁路工程可行性研究社会稳定分析专题研究的公示|url=http://www.sutpc.com/news/announcement/553.html|publisher=深圳市城市交通规划}}</ref> The project has an expected cost of 51.75 billion RMB.<ref>{{Cite web|title=广东省发展和改革委员会 - 深圳至惠州城际铁路前海保税区至坪地段项目可行性研究报告审批前公示|url=http://drc.gd.gov.cn/xmgs/content/post_3719459.html|access-date=2021-12-22|website=drc.gd.gov.cn}}</ref>
+
+In 2020, bidding for survey and initial design for the section from Qianbao to Lilin North between Shenzhen and Huizhou Intercity is announced.<ref>{{Cite web|date=2020-08-04|title=深惠城际前保（含）至沥林北（含）段定测勘探招标公告|url=http://www.crecgec.com/article-215630-1-1.html|publisher=中铁鲁班商务网}}</ref> On October 30, the Huizhou Municipal Government announced that because the project has a great impact on Huizhou's construction of a modern comprehensive transportation hub, it needs to conduct in-depth analysis on the lines impacts to the city. Therefore, the Shenzhen section of the Shenzhen-Huizhou Intercity Railway shall be implemented first with reservations for the Huizhou section to be implemented later.<ref name="shenhui"/>
+
+On June 8, 2021, the feasibility study report for the inner section of Shenzhen was approved by the Shenzhen Development and Reform Commission.<ref>{{Cite web|last=网易|date=2021-06-09|title=深圳三条城际铁路可研报告获批|url=https://www.163.com/dy/article/GC1QKG700538K5C1.html|access-date=2021-06-09|website=www.163.com}}</ref>
+
+== References ==
+{{reflist}}
+{{Eastern Guangdong & Hong Kong transit}}
+
+{{DEFAULTSORT:Shenzhen-Huizhou intercity railway}}
+[[Category:Rail transport in Guangdong]]

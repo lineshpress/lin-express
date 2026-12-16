@@ -1,0 +1,158 @@
+{{Short description|Tram system in Haizhu District, Guangzhou}}
+{{Infobox rail line
+| name             = Haizhu Island Circular New Tram
+| native_name_lang = zh-hans
+| native_name      = 海珠环岛新型有轨电车
+| logo             = {{huge|{{rint|guangzhou|THZ1}}}}
+| color            = {{rcr|GZM|THZ1}}
+| image            = THZ 004 Pass thru Whompoa Chung.jpg
+| image_width      = 300px
+| image_alt        = 
+| caption          = 
+| type             = [[Tram]]
+| system           = [[Guangzhou Trams]]
+| open             = {{Start date and age|2014|12|31|df=yes}}
+| locale           = [[Haizhu District]], [[Guangzhou]], [[Guangdong]]
+| start            = [[Canton Tower station (Tram)|Canton Tower]]
+| end              = {{stl|GZM|Wanshengwei}}
+| stations         = 9
+| routes           = 2
+| daily_ridership  = 
+| close            = 
+| owner            = [[Guangzhou|City of Guangzhou]]
+| operator         = [[Guangzhou Metro]]
+| character        = At-grade
+| depot            = [[Modiesha Stabling Yard]]
+| stock            = 
+| linelength       = {{convert|6.9|km|mi||abbr=on}}
+| tracklength      = 
+| tracks           = 2
+| gauge            = {{track gauge|sg}}
+| electrification  = 
+| speed            = {{convert|70|km/h|mph|abbr=on}}
+| elevation        = 
+| website          = 
+| map              = [[File:GZMTRHZTramInScale.png|265px]]
+| map_state        = expanded
+}}
+{{Infobox Chinese
+ |order=st
+ |s=海珠环岛新型有轨电车
+ |t=海珠環島新型有軌電車
+ |p=Hǎizhū Huándǎo Xīnxíng Yǒuguǐ Diànchē
+ |j=hoi<sup>2</sup>zyu1 waan<sup>4</sup>dou<sup>2</sup> san<sup>1</sup>jing<sup>4</sup> jau<sup>5</sup>gwai<sup>2</sup> din<sup>6</sup>ce<sup>1</sup>
+}}
+
+The '''Haizhu Island Circular New Tram''' ({{zh|s=海珠环岛新型有轨电车}}) Line, also known as '''Haizhu Tram''', '''THZ1''', or '''YoungTram''', is a [[tram]] system mainly serving the [[Haizhu District]] of [[Guangzhou]], between {{stl|GZM|Canton Tower East}} and {{stl|GZM|Wanshengwei}}. It is an at-grade tram system. The whole line (except [[Party Pier station]]) began operation on 31 December 2014.<ref name=tram>{{Cite web |url=http://www.gzmtr.com/ygwm/xwzx/gsxw/201412/t20141229_38039.html |title=海珠有轨电车试验段31日10时开通试乘 |access-date=2014-12-30 |archive-url=https://web.archive.org/web/20141230170435/http://www.gzmtr.com/ygwm/xwzx/gsxw/201412/t20141229_38039.html |archive-date=2014-12-30 |url-status=dead }}</ref> Party Pier station was added on 21 October 2015.<ref name=date>{{cite web|url=http://www.gz.gov.cn/zwfw/zxfw/jtfw/content/post_2860570.html|date=2015-10-20|title=有轨电车琶醍站明天开通|archive-url=https://archive.today/20210901003759/http://www.gz.gov.cn/zwfw/zxfw/jtfw/content/post_2860570.html|archive-date=2021-09-01}}</ref><ref>{{cite web| url=http://news.sina.com.cn/c/2015-10-22/doc-ifxizwti6859282.shtml |script-title=zh:有轨电车琶醍站开通| website=sina.com| date=22 October 2015}}</ref>
+
+The Haizhu Tram is the first of the planned lines operated by [[Guangzhou Trams]] to open.
+
+==Length and stations==
+The entire track of the first section of the Haizhu Tram, with a length of 6.9&nbsp;km and all stations are laid at-grade.
+
+{| class="wikitable"
+! rowspan="2" | Station<br>No.
+! colspan="2" | Station name
+! rowspan="2" | Connections
+! colspan="2" rowspan="2" | Distance<br>{{small|km}}
+! rowspan="2" | Location
+|-
+! {{small|English}}
+! {{small|Chinese}}
+|- style = "background:#{{rcr|GZM|THZ1}}; height: 2pt"
+| colspan = "7" |
+|-
+|-
+|{{Guangzhou Metro Station Numbering|THZ1|01}}
+|[[Canton Tower station (Tram)|Canton Tower]]
+|{{large|{{lang|zh-cn|广州塔}}}}
+|{{rint|guangzhou|metro}} {{rint|guangzhou|3}} {{Guangzhou Metro Station Numbering|3|09}} {{rint|guangzhou|APM}} {{Guangzhou Metro Station Numbering|APM|01}}
+|–
+|0.0
+|bgcolor="white" rowspan=10|[[Haizhu District|Haizhu]]
+|-
+|{{Guangzhou Metro Station Numbering|THZ1|02}}
+|{{stl|GZM|Liede Bridge South}}
+|{{large|{{lang|zh-cn|猎德大桥南}}}}
+|
+|0.90
+|0.90
+|-
+|{{Guangzhou Metro Station Numbering|THZ1|03}}
+|{{stl|GZM|Party Pier}}
+|{{large|{{lang|zh-cn|琶醍}}}}
+|
+|0.44
+|1.34
+|-
+|{{Guangzhou Metro Station Numbering|THZ1|04}}
+|{{stl|GZM|Nanfeng}}
+|{{large|{{lang|zh-cn|南风}}}}
+|
+|0.96
+|2.30
+|-bgcolor="lightgrey"
+|{{Guangzhou Metro Station Numbering|THZ1|05}}
+|{{stl|GZM|Canton Fair Complex West}} (Closed until July 2026)
+|{{large|{{lang|zh-cn|会展西}}}}
+|
+|0.78
+|3.08
+|-
+|{{Guangzhou Metro Station Numbering|THZ1|06}}
+|{{stl|GZM|Canton Fair Complex Middle}}
+|{{large|{{lang|zh-cn|会展中}}}}
+|
+|0.65
+|3.73
+|-
+|{{Guangzhou Metro Station Numbering|THZ1|07}}
+|{{stl|GZM|Canton Fair Complex East}}
+|{{large|{{lang|zh-cn|会展东}}}}
+|
+|0.64
+|4.47
+|-
+|{{Guangzhou Metro Station Numbering|THZ1|08}}
+|{{stl|GZM|Pazhou Bridge South}}
+|{{large|{{lang|zh-cn|琶洲大桥南}}}}
+|
+|0.68
+|5.05
+|-
+|{{Guangzhou Metro Station Numbering|THZ1|09}}
+|{{stl|GZM|Pazhou Pagoda}}
+|{{large|{{lang|zh-cn|琶洲塔}}}}
+|
+|0.70
+|5.75
+|-
+|{{Guangzhou Metro Station Numbering|THZ1|10}}
+|{{stl|GZM|Wanshengwei}}
+|{{large|{{lang|zh-cn|万胜围}}}}
+|{{rint|guangzhou|metro}} {{rint|guangzhou|4}} {{Guangzhou Metro Station Numbering|4|21}} {{rint|guangzhou|8}} {{Guangzhou Metro Station Numbering|8|28}}
+|1.19
+|6.94
+|- style = "background:#{{rcr|GZM|THZ1}}; height: 2pt"
+| colspan = "7" |
+|}
+
+=== Former station ===
+
+* THZ1-01 Canton Tower (old site), closed in 12 November 2024.<ref name="gzggzy20240924">{{Cite web |date=2024-09-24 |title=有轨电车终点站迁移至广州塔东站工程设计施工总承包项目 招标公告 |url=https://www.gzggzy.cn/jyywjsgcjtgczbgg/1013015.jhtml |url-status=live |archive-url=https://web.archive.org/web/20240924071019/https://gf.gzggzy.cn/gz2/M00/48/73/CsUnsmbxOiaAXLqAAA5RtMNvZbk088.pdf |archive-date=2024-09-24 |archive-format=PDF |access-date=2024-09-24 |website=广州公共资源交易中心}}<!-- https://web.archive.org/web/20240924070804/https://gf.gzggzy.cn/gz2/M00/48/74/CsUnsmbxPc6AWSLNBqtKnUNpR3A302.zip --></ref><ref>{{Cite news |author=李天研 |date=2024-11-08 |title=海珠有轨“缩线”工程下周启动，广州塔站将撤销 |url=https://huacheng.gz-cmc.com/pages/2024/11/08/SF12889869384ab233c4d14029b6c3fd.html |archiveurl=https://web.archive.org/web/20241108123504/https://huacheng.gz-cmc.com/pages/2024/11/08/SF12889869384ab233c4d14029b6c3fd.html |archivedate=2024-11-08 |accessdate=2024-11-08 |work=广州日报 |url-status=live}}</ref>
+
+==See also==
+*[[Guangzhou Tram]]
+
+==References==
+{{Reflist}}
+
+{{Northern Guangdong transit}}
+{{Guangzhou and Foshan trams}}
+{{Guangzhou Metro|THZ1=yes}}
+{{Urban rail transit in China}}
+
+[[Category:Transport in Guangzhou]]
+[[Category:Railway lines opened in 2014]]
+[[Category:2014 establishments in China]]
+[[Category:Tram transport in China]]

@@ -1,0 +1,70 @@
+local macau = "%1 station (Macau Light Rapid Transit)"
+
+local p = {
+	["system title"] = "[[Macau Light Rapid Transit]]",
+	["system icon"] = "[[File:Metro Ligeiro de Macau logo.svg|16px|link=Macau Light Rapid Transit|alt=Logo of Macau Light Rapid Transit]]",
+	["line icon format"] = "link",
+	["station format"] = {
+		"%1 station",
+		["Airport"] = macau,
+		["Hengqin"] = macau,
+		["Ocean"] = macau,
+		["Stadium"] = macau,
+	},
+	["lines"] = {
+		["_default"] = {
+			["title"] = "[[%1 line]]",
+		},
+		["Taipa"] = {
+			["color"] = "96c93c",
+			["left terminus"] = "Barra",
+			["right terminus"] = "Taipa Ferry Terminal"
+		},
+		["Seac Pai Van"] = {
+			["color"] = "8966c3",
+			["left terminus"] = "Union Hospital",
+			["right terminus"] = "Seac Pai Van"
+		},
+		["Hengqin"] = {
+			["color"] = "b82a3c",
+			["left terminus"] = "Lotus",
+			["right terminus"] = "Hengqin"
+		},
+		["West"] = {
+			["title"] = "[[West line (Macau Light Rapid Transit)|West line]]",
+			["color"] = "00bffe",
+			["left terminus"] = "Border Gate",
+			["right terminus"] = "Barra",
+		},
+		["South"] = {
+			["title"] = "[[South line (Macau Light Rapid Transit)|South line]]",
+			["color"] = "ab744b",
+			["left terminus"] = "Barra",
+			["right terminus"] = "Hong Kong-Zhuhai-Macau Bridge",
+		},
+		["East"] = {
+			["title"] = "[[East line (Macau Light Rapid Transit)|East line]]",
+			["color"] = "ffc933",
+			["left terminus"] = "Border Gate",
+			["right terminus"] = "Taipa Ferry Terminal",
+		},	
+		["Taipa Northern Link"] = {
+			["color"] = "58595b",
+			["left terminus"] = "?",
+			["right terminus"] = "?",
+		},
+	},
+	["aliases"] = {
+		["taipa"] = "Taipa",
+		["spv"] = "Seac Pai Van",
+		["hengqin"] = "Hengqin",
+		["seac pai van"] = "Seac Pai Van",
+		["east"] = "East",
+		["west"] = "West",
+		["south"] = "South",
+		["taipa northern link"] = "Taipa Northern Link",
+		["northern"] = "Taipa Northern Link"
+	}
+}
+
+return p

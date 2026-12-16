@@ -1,0 +1,67 @@
+local x = "%1 station (Dongguan Rail Transit)"
+local y = "%1 railway station"
+local d = "[[Dongguan railway station (Guangdong)|Dongguan Railway Station]]"
+local h = "[[Humen railway station|Humen Railway Station]]"
+local w = "[[Dongguan West railway station|Dongguanxi Railway Station]]"
+local dc = "[[Dongcheng South railway station|Dongchengnan Railway Station]]"
+
+local p = {
+	["system title"] = "[[Dongguan Rail Transit]]",
+	["system icon"] = "[[File:Dongguan Rail Transit logo.svg|28px|link=Dongguan Rail Transit|alt=Logo of Dongguan Rail Transit]]",
+	["station format"] = {
+		"%1 station",
+		["Exhibition Center"] = x,
+		["Tianbao"] = x,
+		["Changping"] = x,
+		["Dongchengnan Railway Station"] = dc,
+		["Dongchengnan"] = dc,
+		["Dongcheng South"] = dc,
+		["Dongguan"] = d,
+		["Dongguan Railway"] = d,
+		["Dongguan Railway Station"] = d,
+		["Humen"] = h,
+		["Humen Railway"] = h,
+		["Humen Railway Station"] = h,
+		["Guangmingcheng"] = y,
+		["Central Square"] = x,
+		["Lixin"] = x,
+		["Dongguan West"] = w,
+		["Dongguan West Railway"] = w,
+		["Dongguan West Railway Station"] = w,
+		["Civic Center"] = x,
+	},
+	["lines"] = {
+		["_default"] = {
+			["title"] = "[[Line %1 (Dongguan Rail Transit)|Line %1]]",
+			["color"] = "bbbbbb"
+		},
+		["1"] = {
+			["color"] = "034ea2",
+			["left terminus"] = "Dongguan West",
+			["right terminus"] = "Meitang"
+		},
+		["2"] = {
+			["color"] = "ed1C24",
+			["left terminus"] = "Humen",
+			["right terminus"] = "Dongguan"
+		},
+		["3"] = {
+			["color"] = "faa61a",
+			["left terminus"] = "",
+			["right terminus"] = ""
+		},
+		["4"] = {
+			["color"] = "00ab4e",
+			["left terminus"] = "",
+			["right terminus"] = ""
+		},
+	},
+	["aliases"] = {
+		["r1"] = "1",
+		["r2"] = "2",
+		["r3"] = "3",
+		["r4"] = "4",
+	}
+}
+
+return p

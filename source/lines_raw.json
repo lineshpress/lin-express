@@ -948,6 +948,10 @@
 "zh": "花都汽车城"
 },
 {
+"en": "Guangzhou North Railway Station",
+"zh": "广州北站"
+},
+{
 "en": "Huachenglu",
 "zh": "花城路"
 },
@@ -992,6 +996,10 @@
 "zh": "西塱"
 },
 {
+"en": "Huawei",
+"zh": "花围"
+},
+{
 "en": "Dongsha",
 "zh": "东沙"
 },
@@ -1014,6 +1022,10 @@
 {
 "en": "Sun Yat-sen University South Gate",
 "zh": "中大南门"
+},
+{
+"en": "Binjiang East Road",
+"zh": "滨江东路"
 },
 {
 "en": "Donghu",
@@ -1285,6 +1297,10 @@
 "zh": "南海神庙"
 },
 {
+"en": "Xiayuan",
+"zh": "夏园"
+},
+{
 "en": "Nangang",
 "zh": "南岗"
 },
@@ -1517,6 +1533,10 @@
 {
 "en": "Shenzhoulu",
 "zh": "神舟路"
+},
+{
+"en": "Science City",
+"zh": "科学城"
 },
 {
 "en": "Suyuan",
@@ -3356,6 +3376,10 @@
 {
 "en": "Jiangwei",
 "zh": "将围"
+},
+{
+"en": "Xinzhuang",
+"zh": "新庄"
 },
 {
 "en": "Gongming Square",

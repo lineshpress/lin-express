@@ -1,0 +1,457 @@
+{{Short description|Railway line in China}}
+{{Infobox rail line
+| box_width                       = 300px
+| name                            = Guangshengang XRL
+| other_name                      = 
+| native_name                     = {{lang|zh-hans|广深港高铁}}<br>{{lang|zh-hant|廣深港高鐵}}
+| native_name_lang                = 
+| color                           = {{rcr|CRH}}
+| color2                          = AC2E44
+| logo                            = 
+| logo_width                      = 
+| logo_alt                        = 
+| image                           = File:Guangzhou Shenzhen Hongkong Express Rail Link en.svg
+| image_width                     = 300px
+| image_alt                       = 
+| caption                         = 
+| type                            = [[High-speed rail]] line
+| system                          = {{rint|cn|crh}} [[China Railway High-speed]]
+| status                          = Operational
+| locale                          = [[South China]]
+| start                           = {{stnlnk|Guangzhou South}}
+| end                             = {{stnlnk|Hong Kong West Kowloon}}
+| stations                        = 7
+| routes                          = {{plainlist|
+*[[Guangzhou-Hong Kong high-speed train]]
+*[[Shenzhen–Hong Kong high-speed train]]
+}}
+| daily_ridership                 = 
+| ridership2                      = 
+| planopen                        = <!--{{Start date|YYYY|MM|DD|df=y}}-->
+| open                            = {{Start date and age|2018|09|23|df=y}}
+| yearcommenced                   = <!--{{Start date|YYYY|MM|DD|df=y}}-->
+| yearcompleted                   = <!--{{Start date|YYYY|MM|DD|df=y}}-->
+| close                           = 
+| reopen                          = 
+| event1label                     = 
+| event1                          = 
+| event2label                     = 
+| event2                          = 
+| event3label                     = 
+| event3                          = 
+| owner                           = {{plainlist|
+*{{ric|CR|name=y}} ([[Mainland China|mainland]] section)
+*{{ric|KCR|link=Kowloon-Canton Railway Corporation}} [[Kowloon-Canton Railway Corporation]] ([[Hong Kong]] section)
+}}
+| operator                        = {{plainlist|
+*{{ric|CR|link=CR Guangzhou}} [[CR Guangzhou]]
+*{{ric|MTR|name=y}}
+}}
+| character                       = {{plainlist|
+*Underground (Shenzhen North ↔ West Kowloon)
+*Elevated (Guangzhou South ↔ Shenzhen North)
+}}
+| depot                           = Guangzhou Panyu Depot
+Shenzhen North Depot
+Shek Kong Stabling Sidings and Emergency Rescue Siding
+| stock                           = 
+| linelength_km                   = 
+| linelength_mi                   = 
+| linelength                      = {{cvt|142|km|mi|2|abbr=on}}
+| tracks                          = [[Double-track railway|Double-track]]
+| tracklength_km                  = 
+| tracklength_mi                  = 
+| tracklength                     = 
+| gauge                           = {{Gauge|sg|allk=on}}
+| old_gauge                       = 
+| load_gauge                      = 
+| racksystem                      = 
+| routenumber                     = 
+| linenumber                      = 
+| electrification                 = {{25 kV 50 Hz}} ([[Overhead line]])
+| speed_km/h                      = 
+| speed_mph                       = 
+| speed                           = {{plainlist|
+*{{cvt|350|km/h|mph|0|abbr=on}} <small>(Guangzhou South ↔ Shenzhen North)</small><ref name="speed">{{cite report|url=http://www.chkri.hk/seminar/6%20Guangzhou-Shenzhen-Hong%20Kong%20High%20Speed%20Rail%20(Hong%20Kong%20Section)%20Planning%20and%20Design.pdf|title=广深港高速铁路深港跨境隧道之设计与施工管理|lang=zh-Hans|last=阮|first=文忠|trans-title=Guangzhou-Shenzhen-Hong Kong High Speed Rail Cross-border Tunnel Design and Construction Management|publisher=China Hong Kong Railway Institution|quote="深圳福田站至深圳河线路全长 11.4km，设计速度目标值 200km/h [...] 香港段全长约 26km，设计速度目标 200km/h|access-date=2022-08-15}}</ref>
+**{{cvt|250|km/h|mph|0|abbr=on}} <small>([[Shiziyang Tunnel]])</small>
+*{{cvt|200|km/h|mph|0|abbr=on}} <small>(Shenzhen North ↔ West Kowloon)</small><ref name="speed" />
+}}
+| signalling                      = [[Chinese Train Control System|CTCS]] Level 3 [[CBTC]]<ref name="LegCo Report">{{cite report|url=https://www.legco.gov.hk/yr15-16/english/panels/tp/tp_rdp/papers/tp_rdp20160627cb4-1167-1-e.pdf|publisher=[[Legislative Council of Hong Kong]]|title=Legislative Council Panel on Transport Subcommittee on Matters Relating to Railways. Latest update on issues relating to train of the Hong Kong Section of the Guangzhou-Shenzhen-Hong Kong Express Rail Link|date=June 2016|access-date=2022-08-15}}</ref>
+| elevation_m                     = 
+| elevation                       = 
+| minradius                       = {{cvt|5000|-|7000|m|mi ft}} (Guangzhou South - Shenzhen North)<br>{{cvt|2800|-|3500|m|mi ft}} (Shenzhen North - Hong Kong West Kowloon)
+| maxincline                      = 1.2% (Normal)<br>2.0% (Difficult terrain)
+| aveinterstation                 = {{cvt|20.2857142857|km|mi|sigfig=3|adj=ri1}}
+| website                         = {{Official website|1=https://www.mtr.com.hk/highspeed}}
+| map                             = [[File:XRL-route.svg|300px]]<br>[[File:Guangzhou Shenzhen Hongkong Express Rail Link en.svg|300px]]<br>Route of Guangzhou–Shenzhen–Hong Kong XRL<br>(Guangshen section in {{red|red}} and<br>[[Guangzhou–Shenzhen–Hong Kong Express Rail Link Hong Kong section|Hong Kong section]] in {{blue|blue}})<br>{{Guang-Shen-Kong XRL RDT}}
+| map_name                        = 
+| map_state                       = collapsed
+| embedded                        = {{Infobox Chinese|child=yes|t=廣深港高速鐵路|s=广深港高速铁路|order=st|j=Gwong2 Sam1 Gong2 Gou1 Cuk1 Tit3 Lou6|y=gwóng sām góng gōu chūk tit louh|p=Guǎng–Shēn–Gǎng Gāosù Tiělù|w=Kuang-Shen-Kang Kao-su Tʻieh-lu
+|t2=廣深港客運專線|s2=广深港客运专线|j2=Gwong<sup>2</sup>–Sam<sup>1</sup>–Gong<sup>2</sup> Haak<sup>3</sup>wan<sup>6</sup> Zyun<sup>1</sup> Sin<sup>3</sup>|p2=Guǎng–Shēn–Gǎng Kèyùn Zhuān Xiàn|w2=Kuang-Shen-Kang Kʻo-yün Chuan-hsien
+}}
+}}
+
+The '''Guangzhou–Shenzhen–Hong Kong Express Rail Link''' ('''XRL'''), also known as the '''Guangshengang XRL''', is a [[High-speed Railway|high-speed railway line]] that connects [[Guangzhou]] and Hong Kong ([[Kowloon]]) via [[Shenzhen]].
+
+Three types of rolling stock that operate along the XRL: [[Hexie (train)|Hexie]] (Harmony) and [[Fuxing (train)|Fuxing]] (Rejuvenation) operated by [[China Railway]], and [[Vibrant Express]] (a modified version of the [[CRH380A]]) by [[MTR Corporation]].
+
+The first phase, [[Shenzhen North station|Shenzhen North]]–[[Guangzhou South railway station|Guangzhou South]], commenced revenue operation in December 2011. Services were extended to the city centre of Shenzhen at [[Futian railway station (Guangdong)|Futian]] in December 2015. The final phase, which connects Shenzhen-Futian to Hong Kong (West Kowloon) was inaugurated on 22 September 2018.<ref>{{cite news |title=Hong Kong's first high-speed train makes maiden trip across border, as Carrie Lam says rail link will be 'bright light' on China's calling card |url=https://www.scmp.com/news/hong-kong/transport/article/2165304/hong-kongs-first-high-speed-train-makes-maiden-trip-across |access-date=22 September 2018 |agency=[[South China Morning Post|SCMP]]}}</ref><ref>{{cite news |title=Hong Kong Opens High-Speed Rail Link With Mainland China, Makes Maiden Trip Across Border |url=https://headlinestoday.org/international/3085/hong-kong-opens-high-speed-rail-link-with-mainland-china-makes-maiden-trip-across-border/ |access-date=22 September 2018 |agency=Headlines Today}}</ref> It opened for public on Sunday 23 September 2018.<ref>{{cite news |title=Guangzhou-Shenzhen-Hong Kong Express Rail Link Opens To Public |url=https://headlinestoday.org/international/3105/guangzhou-shenzhen-hong-kong-express-rail-link-opens-to-public/ |access-date=23 September 2018 |agency=Headlines Today}}</ref>
+
+==Journey times==
+
+* Hong Kong (West Kowloon) – [[Futian railway station (Guangdong)|Futian]]: 14 minutes (fastest)
+* Hong Kong (West Kowloon) – [[Shenzhen North station|Shenzhen North]]: 18 minutes (fastest)
+* Hong Kong (West Kowloon) – [[Guangzhou South railway station|Guangzhou South]]: 46 minutes (fastest)
+
+==History==
+
+===Background===
+The railway connecting the mainland China has been important for Hong Kong since the 20th century. After the establishment of the People's Republic of China, three railway lines from the mainland, also known as "santang kuaiche" (three cargo express trains), were arranged to transport fresh food every day to maintain the daily needs of the Hong Kong people.<ref>{{Cite journal |last=Chan |first=Fung |date=2020 |title=The Guangdong–Hong Kong–Macao Greater Bay Area: Enhancing collaborative governance of the CEPA implementation and regional integration |url= |journal=China: An International Journal |volume=18 |issue=1 |pages=171–191 |doi=10.1353/chn.2020.0011 |issn= |s2cid=}}</ref> A high-speed railway connecting Guangzhou, Shenzhen and Hong Kong, railway was brought up in the late 1990s by the [[Government of Hong Kong]]. This Regional Express Railway (RER) proposal was developed in the 1994 "Railway Development Study" (RDS); it foresaw a continual growth of Hong Kong's population over the next two decades and strong demand for cross-border passenger traffic. The Hong Kong (SAR) Government commissioned a second Railway Development Study in March 1998.<ref name=rds2000legco>{{Cite web |url=http://www.legco.gov.hk/yr99-00/chinese/panels/tp/papers/rds2000.pdf |title=立法会参考资料摘要：铁路发展策略 |access-date=2011-03-06 |publisher=Legislative Council of Hong Kong |date=2000-05-16 }}</ref> The Study went further on the British proposal of connecting Hong Kong and China from [[Kowloon]]. The RER could be further extended to [[Hong Kong Island]]. At the same time, the report recommended that [[Hung Hom station|Hung Hom]] station should continue to play a central role in Hong Kong's mass transit. Since the typical timeframe for rail projects, from conception to completion phase, would take eight or nine years, the Railway Development Study recommended that the Hong Kong (SAR) Government should commence as soon as possible, so that the new express railway could be constructed in time to meet capacity demands.
+
+===Maglev proposal===
+In September 1999, the then mayor of Guangzhou, [[Lin Shusen]], announced his "Suigang [[maglev]] rail project" at the "Fortune Global Forum" in Shanghai. Lin was already working with then-Chief Executive of Hong Kong, [[Tung Chee-hwa]], on the development of Hong Kong Disneyland. Lin proposed that a maglev railway between Guangzhou and Hong Kong would benefit visitor numbers. The cost of construction was to be borne in equal proportion by governments of both cities.<ref>{{Cite web |url=http://www.ycwb.com/gb/content/2002-09/22/content_425236.htm |title=广深港高速走东站还是番禺？ |access-date=2011-03-06 |publisher=金羊网 |date=2002-09-22 |archive-url=https://web.archive.org/web/20121207093950/http://www.ycwb.com/gb/content/2002-09/22/content_425236.htm |archive-date=2012-12-07 |url-status=dead }}</ref>
+
+===Railway Development Strategy 2000===
+The Hong Kong government, based on the results of the Second Railway Development Study by the Department of Transportation, issued a new plan, "Railway Development Strategy 2000 – new railway strategy". On 16 May's [[Legislative Council of Hong Kong|Legislative Council]] meeting, the Legco Panel on Transport Railway Development Strategy tabled the strategy for use by the Hong Kong (SAR) Government. The Executive Council (upper house) recommended that, under the Chief Executive's advice, Hong Kong should adopt the "Railway Development Strategy 2000" until a further review in 2016.
+
+[[File:Regional Express Line early planning zh-t.png|thumb|Proposed options for Regional Express Railway]]
+
+===Regional Express Railway===
+"Railway Development Strategy 2000” recommended six new rail corridors, through the New Territories, connecting the East Rail or the West Rail line to the border, operating between Hung Hom and the border in an express manner similar to [[Hong Kong International Airport|Hong Kong Airport]]'s [[Airport Express (MTR)|Airport Express]] line. " The decision to build a "Regional Express", depended on the Lok Ma Chau Spur provided additional transport capacity which would soon be saturated. According to the 1998 price estimates, construction of the RER needed a budget of about HK$130 to 170 billion.<ref name=rds2000>{{Cite web |url=http://www.hyd.gov.hk/chi/public/publications/rds/doc/rds_c.pdf |title=鐵路發展策略2000 |access-date=2011-03-06 |publisher=Transport and Housing Bureau, Government of Hong Kong |date=May 2000 |url-status=dead |archive-url=https://web.archive.org/web/20070317051758/http://www.hyd.gov.hk/chi/public/publications/rds/doc/rds_c.pdf |archive-date=2007-03-17 }}</ref>{{clarify|reason=HK$130 to 170 billion, or HK$13 to 17 billion?|date=September 2018}} It was intended that this railway would be operated by the [[Kowloon-Canton Railway Corporation]] or the [[MTR Corporation|Mass Transit Railway Corporation]], depending on the location of the downtown terminal.
+
+At that time about the "Regional Express" concept, was not a high-speed rail, but only a commuter line connecting the city and the border with "rapid rail" services, in addition to the idea of a small number of intermediate stations being set up alongside the route, but also allowing for Hong Kong and China Intercity trains to run, reducing the load on the existing East Rail line. At that time the initial alignment program has two starting points located around Hung Hom station. The first one was the Eastern scheme, a new line following the East Rail line of pink Lingnan station{{clarify|date=September 2018}}, connecting to Lo Wu station or a new rail crossings in the east of Luohu. However, this proposal needed to co-operation with the mainland. The second program for a new line from the West Rail line at [[Kam Sheung Road station]], northwards to Lo Wu or Lok Ma Chau station.
+
+Since 2001, the Hong Kong government began working on the "Regional Express" with mainland China, and discussing the feasibility of cooperation on "Suigang [[maglev]] rail project". In 2001, the Hong Kong DoT, with the Shenzhen Municipal Government and Chinese railway authorities to explore the use of "RER" and maglev technology, project feasibility and actively using magnetic levitation technology to build a line from Hong Kong to Canton/Guangzhou.<ref>{{Cite web |url=http://www.people.com.cn/GB/jinji/32/180/20010816/536844.html |title=香港研究在京港线、沪港线开通磁悬浮列车 |access-date=2011-03-06 |publisher=中新网 |date=2001-08-16 |archive-date=2020-05-10 |archive-url=https://web.archive.org/web/20200510230455/http://www.people.com.cn/GB/jinji/32/180/20010816/536844.html |url-status=dead }}</ref> The study pointed out that the use of a maglev train would reduce the Hong Kong to Shenzhen running time of 40 minutes to 15 minutes.<ref>{{Cite web |url=http://www.singtao.com/archive/fullstory.asp?andor=or&year1=2001&month1=9&day1=29&year2=2001&month2=9&day2=29&category=all&id=20010929a04&keyword1=&keyword2=. |archive-url=https://archive.today/20120917172357/http://www.singtao.com/archive/fullstory.asp?andor=or&year1=2001&month1=9&day1=29&year2=2001&month2=9&day2=29&category=all&id=20010929a04&keyword1=&keyword2=. |url-status=dead |archive-date=September 17, 2012 |title=磁 浮 列 車 一 小 時 內 抵 廣 州 |access-date=2011-03-06 |publisher=Sing Tao Daily |date=2001-09-29 }}</ref> September 2001, when he was the Hong Kong SAR Chief Secretary Donald Tsang, visited Canton/Guangzhou, where he met with the Governor of Guangdong Province, [[Lu Ruihua]], acting mayor of Guangzhou, Lin Shusen and Shenzhen Mayor Yu Youjun for talks about the "Regional Express line concept".<ref>{{Cite web |url=http://www.info.gov.hk/gia/general/200109/28/0928296.htm |title=新闻公报：政務司司長談話全文 |access-date=2011-03-06 |publisher=香港特别行政区新闻署 |date=2001-09-29 }}</ref> Tung attended the Shanghai APEC Summit in October 2001, formally proposing the construction of a maglev railway between Canton/Guangzhou and Hong Kong Express Line plans to the State Planning Commission. The Mayor of Shenzhen [[Yu Youjun]] said at a news conference at the APEC Senior Officials' Meeting, Shenzhen and Hong Kong is planning to build maglev railway and to continue to discuss the issue.<ref>{{Cite web |url=http://news.eastday.com/epublish/gb/paper148/20030103/class014800003/hwz858239.htm |title=穗深港间建磁浮列车? 铁道部称视沪样板表现 |access-date=2011-03-06 |publisher=东方网 |date=2003-01-03 |archive-date=2020-11-03 |archive-url=https://web.archive.org/web/20201103212616/http://news.eastday.com/epublish/gb/paper148/20030103/class014800003/hwz858239.htm |url-status=dead }}</ref> But also at this time, the Guangzhou-Shenzhen Railway Co. also made a Guangzhou–Kowloon Through Train speed plan.
+
+===Switch to high-speed rail===
+By the end of January 2002, the concept of "Regional Express" gained further development. Tsang was in Beijing to attend the "Mainland and Hong Kong SAR major infrastructure coordination meeting", and with the State Development Planning Commission and the relevant ministry officials, the talks were initially on Regional Express railway line connecting Guangzhou, Shenzhen and Hong Kong, focussing on the design and coordination of consensus between the parties. The central government officially approved research and co-ordination by the Ministry of Railways,<ref>{{cite news |author=孙静惟 |title=港深穗研建高速铁路 |publisher=大公报 |date=2002-01-01 }}</ref> and officially named this railway the "Guangzhou–Shenzhen–Hong Kong Express Rail Link". With a formal agreement with the Hong Kong SAR Government, decided by the Ministry of Railways, led the establishment of an expert group to study the construction of the Regional Express high-speed rail line.<ref>{{Cite web |url=http://news.xinhuanet.com/newscenter/2002-02/01/content_263244.htm |archive-url=https://web.archive.org/web/20021218190008/http://news.xinhuanet.com/newscenter/2002-02/01/content_263244.htm |url-status=dead |archive-date=December 18, 2002 |title=广深港间拟建区域快线 可能采用磁悬浮列车 |access-date=2011-03-06 |publisher=新华网 |date=2002-02-01 }}</ref>
+
+In February 2002, in the framework of "collaborative meetings" by the Hong Kong SAR Government Environment, Transport and Works Bureau and the Ministry of Railways, the Guangzhou–Shenzhen–Hong Kong Express Rail Link Planning Group was established, which meant the "Railway Development Strategy 2000” planned "Regional Express" was set aside for the "Guangzhou–Shenzhen–Hong Kong Express Rail Link - Hong Kong section". The planning Group conducted preliminary studies on the main railway necessity, function, alignment, location transit, rail technology and economic benefits.<ref>{{Cite web |url=http://www.legco.gov.hk/yr01-02/chinese/hc/minutes/hc020419.pdf |title=立法会内务委员会 特别会议纪要 |access-date=2011-03-06 |publisher=Legislative Council of Hong Kong |date=2002-04-19 }}</ref>
+
+The first phase of the study topics included the functional and strategic importance of the Guangzhou–Shenzhen–Hong Kong Express Rail Link project, the relevant regional passenger transport demand analysis and forecasting, as well as railway lines and public transit locations.<ref name=thb20041110>{{Cite web |url=http://www.thb.gov.hk/sc/legislative/transport/replies/land/2004/200411105.htm |title=立法会十题：广深港高速铁路规划中 |access-date=2011-03-06 |publisher=Transport and Housing Bureau, Government of Hong Kong |date=2004-11-10 }}</ref> The first phase of the study completed in September 2002<ref>{{Cite web |url=http://www.legco.gov.hk/yr03-04/chinese/fc/fc/w_q/etwb-et-c.pdf |title=财务委员会审核二ＯＯ四至Ｏ五年度开支预算 管制人员的答覆 |access-date=2011-03-25 |publisher=Legislative Council of Hong Kong |date=2004-05-23 }}</ref> and reported on the September 20th 2002 at the Second "Mainland and Hong Kong's major infrastructure cooperation held meeting". At the meeting, the high-speed rail planning team reported the first phase of on the planning for the GZ-SZ-HK XRL. Including the necessities of GZ-SZ-HK XRL construction, function and regional transportation needs, forecasting and route traffic in order to determine the strategic value of the railway.<ref>{{Cite web |url=http://www.info.gov.hk/gia/general/200209/20/0920159.htm |title=新闻公报：政务司司长促进内地与香港基建合作 |access-date=2011-03-06 |publisher=香港特别行政区政府新闻署 |date=2002-09-20 }}</ref> Experts in Hong Kong and mainland China reached a consensus after comparing different alignments, shortlisting two options, "Guangzhou East – Dongguan – Lin Tong – Hong Kong" and "Panyu – Nansha – Shekou – Hong Kong". A planning goal was to reduce Guangzhou to Hong Kong travel time from 100 minutes to less than 60 minutes. In addition, effective integration with the national high-speed rail network and the connections with the planned Pearl River Delta intercity rapid rail transit network.
+
+The second phase of the study, included rail alignments, station locations and the Hong Kong section of the Guangzhou–Shenzhen line connections, the main technical standards, passenger flow forecasting, financial benefits. During the study, in response to the latest developments of both the overall urban planning and transportation network planning, the Ministries of Railways, Environment, Transport and Works respectively needed to consider some new ideas and make adjustments for the Hong Kong section of GZ–SZ–HK XRL project. In mainland China, the Ministry of Railways had to consider the feasibility of the PRD Intercity Rapid Rail network together with the Guangzhou–Shenzhen section of GZ–SZ–HK XRL. In Hong Kong, the government began to consider the use of the proposed North West Rail Link, [[Northern Link (MTR)|Northern Link]] and the feasibility GZ–SZ–HK XRL Hong Kong section. Kowloon-Canton Railway Corporation and the Hong Kong Mass Transit Railway Corporation produced a consolidated joint report submitted to the Government, it was a preliminary assessment of their ideas, but also required further studies by the Environment, Transport and Works Bureau & KCRC of the [[Northern Link (MTR)|Northern Link]].
+
+In the first and second phases of the study, the planning team had to investigate and compare the traditional wheel-rail and maglev technologies. Operating and maintenance costs were greater with maglev than with wheel-rail technology, The construction period of the project was expected to be longer for maglev than the wheel-rail technology solutions. Maglev was not conducive to the existing rail network and compatibility. Also with current high-speed railway operating speeds of up to {{convert|350|km/h|mph|abbr=on}}, the less than an hour goal was able to be achieved. Thus to reach the GZ–SZ–HK XRL's three goals, there was no need to adopt a relatively high cost and the technical difficulty of maglev technology. Thus, despite the advantages that high-speed maglev technology has, until August 2003, both sides tended to choose more mature high-speed wheel-rail plans. In other words, the "Regional Express" that was originally intended to have been conceived as a maglev train was cancelled.
+
+In March 2003, the Guangzhou Railway Group Corporation general manager, Wú Jùnguāng, at the National People's Congress, submitted a bill that called for the construction of a Guangzhou–Shenzhen–Hong Kong Express Rail Link Passenger Line as soon as possible. The Guangzhou–Shenzhen Railway utilization has exceeded 90% and was saturated. According to the existing passenger growth rate, to 2005, the [[Guangzhou East railway station|Guangzhou East]] to [[Shenzhen railway station|Shenzhen]] route would require 96-151 train pairs daily, which will greatly exceed the capacity of the line. It is difficult to meet the transportation needs of the future with the new high-speed rail showing greater potential in the pipeline.<ref>{{Cite web |url=http://news.sina.com.cn/c/2003-08-07/1409523675s.shtml |script-title=zh:广深港高速铁路倾向于轮轨 40分钟广州到香港 |access-date=2011-03-06 |work=Guangzhou Daily |date=2003-08-07 }}</ref>
+
+On 7 January 2004, China's State Council considered the "long-term railway network plan", deciding to build more than 12,000 kilometers of "four vertical and four horizontal" Passenger Lines, including Hong Kong in the planning. The Guangzhou–Shenzhen section of the Guangzhou–Shenzhen–Hong Kong Express Rail Link correspondingly accelerated planning until July 2004, deciding to adopt the "Panyu – Nansha – Shekou – Hong Kong" route. The station located in Guangzhou's Panyu district would also connect with the Wuhan–Guangzhou Passenger Line.{{citation needed|date=July 2025}}
+
+== Route ==
+[[File:Guangzhou South Railway Station 3F East Concourse.jpg|thumbnail|Guangzhou South railway station east concourse]]
+The {{convert|143|km|abbr=on}} route starts with a connection to the [[Wuhan–Guangzhou high-speed railway|Wuguang High-Speed Railway]] at [[Guangzhou South railway station]] in [[Panyu District|Shibi]], southern Guangzhou (Canton). From there it travels south to the same district before tunnelling eastwards underneath the [[Pearl River (China)|Pearl River]] to [[Humen Town|Humen]] in [[Dongguan]]. It then moves south through three stations within [[Shenzhen]] and then across into [[Hong Kong]] where it arrives at [[Hong Kong West Kowloon railway station|West Kowloon Terminus]] in [[Kowloon]].
+[[File:Futian Railway Station rail tracks towards Hong Kong.jpg|thumb|Tracks towards Hong Kong at Futian railway station]]
+This project has been divided into two sections, the Guangshen section with six stations, and the Hong Kong section, with one station.
+
+===Mainland Section===
+Guangzhou–Shenzhen–Hong Kong Express Rail Link section of the Guangzhou–Shenzhen starts at [[Guangzhou South railway station]] and ends at Shenzhen [[Futian station]], it is {{convert|116|km|abbr=on}} line length,<ref>{{cite journal |script-title=zh:地下高铁站广深港客运专线深圳福田站设计 |author=Yang Fanglong (杨芳龙) |journal=《山西建筑》 |year=2010 |issue=9}}</ref> with a design speed of {{convert|350|km/h|abbr=on}}. From there it travels south to Qingsheng before tunnelling eastwards underneath the Pearl River to Humen in [[Dongguan]]. It then moves south to Guangmingcheng, Shenzhen North and Futian in Shenzhen.<ref>{{cite web |url=http://www.cns.hk:89/ga/gaynd/news/2008/04-23/1228640.shtml |script-title=zh:廣深港高速鐵路正式拍板 香港到深圳只需14分鐘 |access-date=2014-12-31 |archive-url=https://web.archive.org/web/20100312012617/http://www.cns.hk:89/ga/gaynd/news/2008/04-23/1228640.shtml |archive-date=2010-03-12 |url-status=dead }}</ref><ref>{{cite web |url=http://www.lg188.com/Article/200903/20090311094939.html |script-title=zh:广深港专线光明站施工 至中心区将仅10分钟 |access-date=2014-12-31 |archive-url=https://web.archive.org/web/20100606031139/http://www.lg188.com/Article/200903/20090311094939.html |archive-date=2010-06-06 |url-status=dead }}</ref><ref>{{cite web |url=http://sz.house.sina.com.cn/exhibit/2009-04-03/153036931.html |script-title=zh:广深港高铁全长142公里 龙华到达香港只需14分钟 |quote="{{lang|zh-hant|在广州南站候車廳展示的广州鐵路樞紐總平面布置示意圖，明確標出东涌站及光明站為廣深客運專線（即本線路）車站}}"}}</ref><ref>{{cite web | url=http://gcontent.oeeee.com/a/2c/a2cc63e065705fe9/Blog/875/b21a0b.html |script-title=zh:广深港高铁开通在即 "东涌站"更名"庆盛站" | access-date=2011-07-25 | author1=Xiong Wei (熊薇) |author2=Xu Xiaolei (许晓蕾) |author3=Ma Qiang (马强) | date=2011-07-25 | publisher=南方都市报 | url-status=dead | archive-url=https://web.archive.org/web/20120114035607/http://gcontent.oeeee.com/a/2c/a2cc63e065705fe9/Blog/875/b21a0b.html | archive-date=2012-01-14 }}</ref>
+
+Originally the station in Humen was to be named Dongguan but this was changed to [[Humen Town|Humen]] to avoid confusion with an existing [[Dongguan railway station (Guangdong)|Dongguan railway station]] on the [[Guangzhou–Shenzhen railway|Guangzhou–Shenzhen Railway]] in the town of Changping.
+
+===Hong Kong Section===
+{{main|Hong Kong Express Rail Link}}
+The Hong Kong section is in total {{convert|26|km|abbr=on}} of dedicated underground track, emergency rescue sidings and the stabling sidings in [[Shek Kong]], ventilation facilities at [[Mai Po]], [[Ngau Tam Mei]] and [[Pat Heung]], along with an emergency access point at [[Tai Kong Po]] and eventually terminating at [[Hong Kong West Kowloon railway station|Hong Kong West Kowloon station]].
+
+The Regional Express Line originally envisaged in the Railway Development Strategy 2000 proposed by the Hong Kong Special Administrative Region Government (HKSAR Government), has now become the Hong Kong section of the Guangzhou–Shenzhen–Hong Kong Express Rail Link (XRL). In April 2008, the HKSAR Government asked the MTR Corporation to carry out further planning and design of the Express Rail Link. Subsequently, the HKSAR Government gazetted the Scheme for the Express Rail Link under the Railways Ordinance to collect public views.
+
+In early 2009, the government of Hong Kong signed a memorandum of understanding with the Chinese Ministry of Railways that would permit the construction of the Shenzhen–Hong Kong section of the railway.<ref>{{Cite web |url=http://www.highbeam.com/doc/1G1-197853817.html |archive-url=https://web.archive.org/web/20160319035116/https://www.highbeam.com/doc/1G1-197853817.html |url-status=usurped |archive-date=19 March 2016 |title=Hong Kong Express Rail Link agreement signed |date=1 April 2009 |work=International Railway Journal |access-date=1 May 2015 |url-access=subscription |via= [[HighBeam Research]]}}</ref>
+
+On 20 October 2009, the Chief Executive in Council authorised the scheme and the Amendments of the Scheme of the Express Rail Link. On 16 January 2010, the Finance Committee of the Legislative Council approved the funding application for the construction of the Express Rail Link. The construction commenced in late January 2010<ref name="rthk20140416">{{cite web|url=http://rthk.hk/rthk/news/english/news/news.htm?main&20140416&56&999831|title=High speed rail link project delayed |publisher=[[RTHK]]|date=16 April 2014}}</ref> and was completed in September 2018.<ref name=SmartRail>{{cite web |url=http://www.smartrailworld.com/asias-largest-underground-railway-station-opens-for-business?_hsenc=p2ANqtz-_O7cjQkHArFiuG-jiOFBPFJinemkzDJtu8HrwBQC7iEXUEYsmyy5B1t7O94McX0hdpPM3YaUWRH5TSb120Y_mcxn8CKwzlyJam57AU6aGPhWIpYIc&_hsmi=24986994 |title=Asia's largest underground railway station opens for business |date=January 5, 2016 |publisher=Smart Rail World |access-date=January 6, 2016 |author=<!--Staff writer(s); no by-line.--> |location=London}}</ref> In October 2014, an MTR report warned that the revised budget of HK$71.5 billion might be at risk.<ref>[http://ssrn.com/abstract=2516300 "Report to the Independent Board Committee on the Hong Kong Express Rail Link Project"], MTR, Hong Kong, pp. A1–A122. Flyvbjerg, Bent and Kao, Tsung-Chung and Budzier, Alexander, October 28, 2014.</ref> This section had been expected to open in 2015, but severe storms flooded the tunnels and caused immense damage to the Tunnel Boring Machines in March 2014.<ref>{{Cite news | title = Damaged TBM Delays Hong Kong to Guangzhou Rail Link | url = http://www.breakbulk.com/breakbulk-news/cargo-by-region/asia/china/damaged-tbm-delays-hong-kong-to-guangzhou-rail-link/ | archive-url = https://web.archive.org/web/20141231054039/http://www.breakbulk.com/breakbulk-news/cargo-by-region/asia/china/damaged-tbm-delays-hong-kong-to-guangzhou-rail-link/ | url-status = dead | archive-date = December 31, 2014 | website = Break Bulk | date = 2014-04-17 | access-date = 2014-12-31 }}</ref> The railway has been expected to be completed in third quarter of 2018. According to the Rail Merger Bill, MTR Corporation will lease the rights to conduct operations on this line, until 1 December 2057.<ref>[http://www.legco.gov.hk/yr07-08/chinese/panels/tp/tp_rdp/papers/tp_rdp-thbtcr11658199-c.pdf 立法會參考資料摘要：廣深港高速鐵路香港段]（第11至16段）22 April 2008, Transport and Housing Bureau, Government of Hong Kong.</ref>
+
+With the completion of the section, the journey time through the Rail Link have been reduced to 14 minutes between WKT and Futian stations, 23 minutes between Hong Kong and Shenzhen North and 48 minutes between Hong Kong and Guangzhou South. As of 2015, the cost of the project has risen substantially to HK$85.3 billion.<ref>{{cite web|title=Key Information|url=http://www.expressraillink.hk/en/project-details/key-information.html|website=Express Rail Link|publisher=MTR Corporation|access-date=11 August 2015|archive-date=15 October 2010|archive-url=https://web.archive.org/web/20101015014004/http://www.expressraillink.hk/en/project-details/key-information.html|url-status=dead}}</ref>
+
+==Mainland Port Area==
+[[File:港府公佈高鐵一地兩檢方案5.jpg|thumb|The [[Government of the Hong Kong Special Administrative Region|Government]] announced the implementation of co-location arrangement on 25 July 2017]]
+[[File:HK West Kowloon Station Mainland Port Area B3 Entrance 201809.jpg|thumb|Entrance of the Mainland Port Area]]
+[[File:HK West Kowloon Station B3 Mainland Port Area Police Station 2018.jpg|thumb|[[Police station]] in the Mainland Port Area]]
+{{Undue weight section|date=June 2023}}
+The Mainland Port Area is an area inside [[West Kowloon station]] that serves as a [[juxtaposed controls|border control point]] between [[mainland China]] and [[Hong Kong]].<ref>{{Cite web |title=Specified Control Points |url=https://www.customs.gov.hk/en/passenger_clearance/instruments/locations/index.html |website=Hong Kong Customs and Excise Department |language=en}}</ref><ref>{{Cite press release |title=Guangzhou-Shenzhen-Hong Kong Express Rail Link (Co-location) Ordinance Comes Into Operation (With Photos) |publisher=www.info.gov.hk |url=https://www.info.gov.hk/gia/general/201809/04/P2018090300845.htm |language=en |last1=Government of the Hong Kong Special Administrative Region}}</ref><ref>{{Cite news |last=Cheung |first=Tony |date=2017-12-27 |title=Six Things to Know About Hong Kong's Controversial 'Co-location' Joint Checkpoint Scheme |language=en |work=South China Morning Post |url=https://www.scmp.com/news/hong-kong/politics/article/2125805/six-things-know-about-hong-kongs-controversial-co-location |access-date=2019-10-05}}</ref> The area has been effectively ceded to mainland China for a token [[Hong Kong dollar|HK]]$1,000 a year in rent.<ref>{{Cite news |last=Haas |first=Benjamin |date=2018-09-04 |title=Hong Kong Cedes Part of Rail Station to China in Secretive Ceremony |language=en-GB |work=The Guardian |url=https://www.theguardian.com/world/2018/sep/04/hong-kong-cedes-part-of-west-kowloon-rail-station-to-china-in-secretive-ceremony |access-date=2019-10-05}}</ref><ref>{{Cite news |last=Lo |first=Clifford |date=2018-09-03 |title=800 Mainland Officers to Enforce National Law at High-speed Rail Terminus |language=en |work=South China Morning Post |url=https://www.scmp.com/news/hong-kong/transport/article/2162573/national-law-be-enforced-hong-kongs-high-speed-rail |access-date=2019-10-05}}</ref> Since September 2018, mainland Chinese immigration and police personnel operate exclusively within the area, and the [[Laws of the People's Republic of China|laws of mainland China]], rather than Hong Kong, are enforced.<ref>{{Cite news |last1=Shepherd |first1=Christian |last2=Wu |first2=Venus |date=2017-12-27 |title=China Says Part of Hong Kong Rail Station to be Subject to Mainland Laws |language=en |work=Reuters |url=https://www.reuters.com/article/us-china-lawmaking-hongkong-idUSKBN1EL0GI |access-date=2019-10-05}}</ref><ref>{{Cite news |last=Pomfret |first=James |date=2018-09-04 |title=Unscheduled Departure: China's Legal Reach Extends to Hong Kong Rail Station |language=en |work=Reuters |url=https://www.reuters.com/article/us-hongkong-china-rail-idUSKCN1LK0J4 |access-date=2019-10-05}}</ref>
+
+This arrangement was controversial both before and after its implementation. Pro-democracy advocates were concerned about the erosion of Hong Kong's freedoms and autonomy under the "[[One country, two systems|One Country, Two Systems]]" framework, and the [[Hong Kong Bar Association]] stated that the arrangement caused "the integrity of the [[Hong Kong Basic Law|Basic Law]]" to be "irreparably breached" and would "severely undermine" confidence in the [[rule of law]] in Hong Kong.<ref>{{Cite news |date=2017-12-29 |title=Hong Kong Lawyers 'Appalled' by Move to Enforce China Law in Rail Station |language=en |work=Reuters |url=https://www.reuters.com/article/us-china-lawmaking-hongkong-idUSKBN1EN0HJ |access-date=2019-10-05}}</ref><ref>{{Cite news |last=Kuo |first=Lily |date=2018-10-04 |title='This is Part of the Plan': Nnew Train Blurs Line Between China and Hong Kong |language=en-GB |work=The Guardian |url=https://www.theguardian.com/cities/2018/oct/04/high-speed-train-brings-chinese-border-into-heart-of-hong-kong |access-date=2019-10-05}}</ref><ref>{{Citation |last=Hong Kong Bar Association |title=Statement of the Hong Kong Bar Association |date=December 28, 2017 |url=https://www.hkba.org/sites/default/files/20171228%20-%20Bar%20Co-Location%20Arrangement%20Statement%20%28English%29%20FINAL_0.pdf |via=www.hkba.org}}</ref> Notably, the [[International Covenant on Civil and Political Rights]], which applies in Hong Kong, does not apply in the Mainland Port Area, leading to [[human rights]] concerns.<ref>{{Cite web |last=Wang |first=Maya |date=2018-06-19 |title=China's Fast Train to Eroding Hong Kong's Autonomy |url=https://www.hongkongfp.com/2018/06/19/chinas-fast-train-eroding-hong-kongs-autonomy/ |access-date=2019-10-05 |website=Hong Kong Free Press |language=en-GB}}</ref><ref>{{Cite news |last=Lam |first=Kwok-lap |date=2018-06-22 |title=Hong Kong's Controversial Joint Checkpoint Plan Prompts Spate of Judicial Reviews |language=en |work=Radio Free Asia |url=https://www.rfa.org/english/news/china/hongkong-checkpoint-06222018150503.html |access-date=2019-10-05}}</ref>
+
+===Area definition===
+The area delineated and coloured [[Orange (colour)|orange]] on Plan No. 1 and Annex 1 to Plan No. 1 in Schedule 2 of the Guangzhou–Shenzhen–Hong Kong Express Rail Link (Co-location) Ordinance is declared as the Mainland Port Area. It comprises the [[China Customs]] and [[China Immigration Inspection]] checkpoints on B2 and B3 levels, the [[Railway platform|platform]] areas on B4 level, and the passageways connecting them.<ref>{{Cite web |date=4 September 2018 |title=Cap. 632 Guangzhou-Shenzhen-Hong Kong Express Rail Link (Co-location) Ordinance |url=https://www.elegislation.gov.hk/hk/cap632 |website=Hong Kong e-Legislation |language=en}}</ref><ref name="ca" /> A train compartment of a [[passenger train]] in operation on the [[Hong Kong Express Rail Link|Hong Kong Section of the Express Rail Link]] is to be regarded as part of the Mainland Port Area. This arrangement will facilitate mainland [[border control#Prescreening|border control preclearance]] in Hong Kong. Reports in the [[List of newspapers in the United Kingdom|British press]] suggested this area amounts to a [[cession]] of {{convert|1000000|sqft}} of the station for a token annual rent of HK$&thinsp;1,000 (reported as being equivalent to £99).<ref name="Guardian on Mainland Port Area">{{cite news |url=https://www.theguardian.com/world/2018/sep/04/hong-kong-cedes-part-of-west-kowloon-rail-station-to-china-in-secretive-ceremony |title=Hong Kong cedes part of rail station to China in secretive ceremony |author=Benjamin Haas (in Seoul) |work=[[The Guardian]] |date=4 September 2018 |access-date=4 September 2018 }}</ref>
+
+Except for reserved matters, the Mainland Port Area is to be regarded as an area lying outside [[Hong Kong]] but lying within [[mainland China]] for the purposes of the application of the [[Law of the People's Republic of China|laws of mainland China]], and of the [[law of Hong Kong|laws of Hong Kong]], in the Mainland Port Area; and the delineation of jurisdiction over the Mainland Port Area. It does not affect the [[border|boundary]] of the [[administrative division]] of the [[Hong Kong|Hong Kong Special Administrative Region]].<ref>{{cite web|title=Guangzhou-Shenzhen-Hong Kong Express Rail Link (Co-location) Bill |url=http://www.legco.gov.hk/yr17-18/english/bills/b201801261.pdf }}</ref>
+
+Although the West Kowloon HSR station is listed on a page titled <ref>{{cite web|url=http://www.sz.gov.cn/en_szgov/services/personal/checkpoints/content/post_2367014.html|title=Checkpoints in SZ|date=2021-05-06|publisher=Shenzhen Municipal People's Government}}</ref> by the Shenzhen municipal government online, it is unclear whether this qualifies as a Port of Exit for the [[Visa policy of China#Special Economic Zone visa on arrival|Shenzhen SEZ Visa on Arrival]].
+<gallery>
+File:Xijiulong rujing.jpg|[[Passport stamp|Entry stamp]] issued at juxtaposed controls at Hong Kong West Kowloon railway station
+File:201901 Xijiulong Mainland Port Exit Stamp.jpg|Exit stamp issued at juxtaposed controls at Hong Kong West Kowloon railway station on a [[Chinese passport]]
+</gallery>
+
+===Implementation process===
+The joint meeting on 8 August 2017 of the Panel on Transport, the Panel on Security and the Panel on Administration of Justice and Legal Services of the [[Legislative Council of Hong Kong|Legislative Council]] passed the motion supporting the implementation of the "co-location arrangement" at the West Kowloon station.<ref>[http://www.legco.gov.hk/yr16-17/chinese/panels/tp/papers/ajlssetp20170808cb4-1509-1-ec.pdf Motion on "Customs, Immigration and Quarantine Arrangements of the Hong Kong Section of the Guangzhou-Shenzhen-Hong Kong Express Rail Link" passed at the joint meeting on 8 August 2017]</ref>
+
+The meeting on 15 November 2017 of the Legislative Council passed the motion on taking forward the follow-up tasks of the co-location arrangement at the West Kowloon station.<ref>[https://www.legco.gov.hk/yr17-18/chinese/counmtg/voting/v2017111510.pdf Voting Results]</ref>
+
+The [[Government of Hong Kong|Government of the Hong Kong Special Administrative Region]] signed the Co-operation Arrangement between the Mainland and the Hong Kong Special Administrative Region on the Establishment of the Port at the West Kowloon Station of the Guangzhou–Shenzhen–Hong Kong Express Rail Link for Implementing Co-location Arrangement with the People's Government of [[Guangdong|Guangdong Province]] on 18 November 2017.<ref name="ca">{{cite web|url=http://www.info.gov.hk/gia/general/201711/18/P2017111800419.htm?fontSize=1|title=HKSAR and the Mainland signed the Co-operation Arrangement for the XRL co-location arrangement (with photos/video)|website=www.info.gov.hk}}</ref>
+
+On 27 December 2017, the [[Standing Committee of the National People's Congress]] approved the Co-operation Arrangement and stated that it is consistent with the [[Constitution of China]] and the [[Hong Kong Basic Law|Basic Law of the Hong Kong Special Administrative Region]].<ref>{{cite web |title=Decision of the Standing Committee of the National People's Congress on Approving the Co-operation Arrangement between the Mainland and the Hong Kong Special Administrative Region on the Establishment of the Port at the West Kowloon Station of the Guangzhou-Shenzhen-Hong Kong Express Rail Link for Implementing Co-location Arrangement |url=https://www.thb.gov.hk/eng/policy/transport/policy/colocation/EN%20Decision%20(2%20Jan).pdf |publisher=[[Transport and Housing Bureau]] }}</ref>
+
+{{Wikisource|Guangzhou-Shenzhen-Hong Kong Express Rail Link (Co-location) Ordinance}}
+
+The Guangzhou–Shenzhen–Hong Kong Express Rail Link (Co-location) Bill was passed by the [[Legislative Council of Hong Kong|Legislative Council]] at the meeting on 14 June 2018. The Ordinance [[gazetted]] on 22 June 2018 and come into operation on a day to be appointed by the [[Secretary for Transport and Housing]] by notice published in the ''[[Hong Kong Government Gazette]]''.<ref>{{Cite press release |title=CE Welcomes Passage of Guangzhou–Shenzhen–Hong Kong Express Rail Link (Co-location) Bill |date=14 June 2018 |publisher=www.info.gov.hk |url=http://www.info.gov.hk/gia/general/201806/14/P2018061401021.htm |last1=Government of the Hong Kong Special Administrative Region}}</ref>
+
+After a ceremony to "mark the commissioning of the Mainland Port Area" was held jointly by [[Frank Chan]], Secretary for Transport and Housing, and "a leading [[Chinese Communist Party|Communist party]] official from [[Guangdong|Guangdong province]]",<ref name="Guardian on Mainland Port Area"/> [[democratic development in Hong Kong|democracy activists]] noted that it constituted an erosion of the [[Special administrative regions of China|SAR]]'s autonomy, with [[Tanya Chan]] reported as telling local radio that "the unlawful and unconstitutional joint checkpoint has been implemented forcefully — it has caused an irreparable damage to our legal system and rule of law."<ref name="Guardian on Mainland Port Area"/> [[Chief Executive of Hong Kong|Chief Executive]] [[Carrie Lam]], however, denied that there was any attempt to cover up the event, despite the ceremony being closed to press and being held without advance notice to [[media of Hong Kong|news media]] or to members of the [[Legislative Council of Hong Kong|Legislative Council]].<ref name="Guardian on Mainland Port Area"/>
+
+In the Court of First Instance of the [[High Court (Hong Kong)|High Court]], [[Judge]] Anderson Chow refused the applications for leave to apply for [[judicial review]] by his decision dated 27 September 2017<ref>{{cite web|url=http://legalref.judiciary.hk/lrs/common/ju/ju_frame.jsp?DIS=111506&currpage=T|title=Judgment|website=legalref.judiciary.hk}}</ref> and 18 April 2018.<ref>{{cite web |title=Decision of HCAL 630/2018 ([2018] HKCFI 800) |url=http://legalref.judiciary.hk/lrs/common/search/search_result_detail_frame.jsp?DIS=114660&QS=%2B&TP=JU }}</ref> He refused the applications for interim relief by his decision dated 14 August 2018.<ref>{{cite web|title=Decision of HCAL 1160 & 1165/2018 ([2018] HKCFI 1869) |url=https://legalref.judiciary.hk/lrs/common/ju/ju_frame.jsp?DIS=116868&currpage=T }}</ref> He granted the applications for leave to apply for judicial review but dismissed the substantive applications for judicial review by his judgment dated 13 December 2018.<ref>{{cite web|title=Judgement of HCAL 1160, 1164, 1165, 1171 & 1178/2018 ([2018] HKCFI 2657)|url=https://legalref.judiciary.hk/lrs/common/ju/ju_frame.jsp?DIS=119030&currpage=T}}</ref>
+
+=== Mainland police operations ===
+Since the Mainland Port Area began operations, there have been several reported cases of travellers being detained or arrested by mainland officials in Hong Kong.<ref>{{Cite web|url=https://www.scmp.com/news/hong-kong/politics/article/2180781/mainland-chinese-law-enforcers-reportedly-took-away-two|title=Concern as mainland officials take away two at West Kowloon station|date=2019-01-04|website=South China Morning Post|language=en|access-date=2019-10-05}}</ref><ref>{{Cite web|url=https://www.hongkongfp.com/2019/01/04/first-reported-case-man-barred-entering-hong-kong-west-kowloon-high-speed-rail-terminus/|title=Man barred from entering Hong Kong at West Kowloon high-speed rail station|last=Cheng|first=Kris|date=2019-01-04|website=Hong Kong Free Press HKFP|language=en-GB|access-date=2019-10-05}}</ref><ref>{{Cite web|url=https://www.scmp.com/comment/insight-opinion/article/2181424/greater-transparency-needed-detentions-rail-joint-checkpoint|title=Greater transparency needed on detentions at rail joint checkpoint|date=2019-01-09|website=South China Morning Post|language=en|access-date=2019-10-05}}</ref> In one case, [[Simon Cheng]], a Hong Kong resident working for the [[British Consulate-General, Hong Kong|British consulate]] was detained upon returning to Hong Kong and sent back to mainland China by mainland police officers.<ref>{{Cite web|url=https://www.cnn.com/2019/08/22/asia/hong-kong-uk-arrest-intl-hnk/index.html|title=A shared train station symbolises Hong Kong's fears about China|first=James|last=Griffiths|website=CNN|date=2019-08-22|access-date=2019-10-05}}</ref><ref>{{cite news|url=https://www.bbc.com/news/world-asia-china-50457262|title=Former UK consulate worker says China tortured him|last=Sudworth|first=John|date=2019-11-20|access-date=2019-11-20|language=en-GB}}</ref> Amid the [[2019–20 Hong Kong protests]], Chinese border officers have also begun to routinely search the phones of travellers for evidence of involvement in the protests.<ref>{{Cite news|url=https://www.nytimes.com/2019/08/15/world/asia/hong-kong-protest-phone-checks.html|title=Going From Hong Kong to Mainland China? Your Phone Is Subject to Search|last=Zhong|first=Raymond|date=2019-08-15|work=The New York Times|access-date=2019-10-05|language=en-US|issn=0362-4331}}</ref>
+
+==Construction==
+[[File:West Kowloon Terminus Construction Site overview 201110.JPG|thumbnail|West Kowloon Terminus construction site]]
+* This commenced on 30 December 2004, in line with the overall commencement of the Wuhan-Guangzhou passenger line, building the new Guangzhou South station.
+* In September 2005, the National Development and Reform Commission officially approved the "Shenzhen-Hong Kong railway passenger line from Guangzhou to Shenzhen section Feasibility Study".
+* On 18 December 2005, Guangzhou–Shenzhen–Hong Kong Express Rail Link's Guangzhou–Shenzhen section began formal construction.
+* In January 2010, construction commenced on the Hong Kong section.
+* In March 2011, Completion of the 10.8-km-long [[Shiziyang Tunnel]] to allow the railway to cross the Shiziyang Channel ({{zh|s=狮子洋}}) of the [[Pearl River (China)|Pearl River]] between the Dongchong and Humen Stations.<ref>{{cite web|url=http://en.ce.cn/National/stech/200711/14/t20071114_13597252.shtml|title=China starts work on first underwater railway tunnel_Sci&Tech—China Economic Net|website=en.ce.cn|access-date=2014-03-11|archive-date=2012-02-12|archive-url=https://web.archive.org/web/20120212224214/http://en.ce.cn/National/stech/200711/14/t20071114_13597252.shtml|url-status=dead}}</ref><ref>[https://web.archive.org/web/20110316000432/http://news.xinhuanet.com/english2010/china/2011-03/12/c_13774762.htm China completes construction of world's fastest underwater railway tunnel], Xinhua News Agency, 2011-03-12</ref>
+* On 26 December 2011, the Guangzhou–Shenzhen–Hong Kong Express Rail Guangzhou–Shenzhen section opened to Shenzhen North.
+* On 30 March 2014, Severe storm hits Hong Kong, flooding the tunnels and damaged the Tunnel Boring Machines. This has caused a 3-month delay to construction.
+* On 31 December 2014, The tunnel linking Shenzhen North station and Futian station was reported completed.<ref>{{cite web|url=http://szdaily.sznews.com/html/2014-12/31/content_3111362.htm|title=Tunnel Completed|work=Shenzhen Daily|access-date=31 December 2014|archive-date=31 December 2014|archive-url=https://web.archive.org/web/20141231060900/http://szdaily.sznews.com/html/2014-12/31/content_3111362.htm|url-status=dead}}</ref> The construction of the tunnel, which runs about 10 kilometers, took about six years.
+* On 30 December 2015, [[Futian railway station (Guangdong)|Futian station]] commences intercity train operations.<ref name=SmartRail />
+
+==Operations==
+[[File:Shenzhen North Railway Station East Square View.JPG|thumbnail|Shenzhen North station east square]]
+At present, Guangzhou–Shenzhen–Hong Kong Express Rail operates around 104 northbound trains and 101 southbound trains a day, three pairs of separate lines on weekends, a separate peak line 20 pairs and 7 high-speed sleeper train pairs, including:
+
+* Guangzhou South ↔ Chaoshan - 8 pairs, plus additional pairs for peak service
+* Guangzhou South ↔ Shanghai Hongqiao - 3 high-speed sleeper train pairs
+* Guangzhou South → Shenzhen North - 17 trains, plus additional pairs for weekend and peak service; Shenzhen North → Guangzhou South - 20 trains, plus additional pairs for weekend and peak service
+* Guangzhou South ↔ Futian - 23 pairs, plus additional  pairs for peak service
+* Shenzhen North ↔ Guilin North - 3 pairs
+* Shenzhen North ↔ Guiyang North - 1 pair
+* Shenzhen North ↔ Nanning East - 3 pairs
+* Shenzhen North ↔ Yongzhou - 1 pair
+* Shenzhen North ↔ Changsha South - 12 pairs
+* Shenzhen North ↔ Shaoyang - 2 pairs
+* Shenzhen North ↔ Huaihua South - 4 pairs
+* Shenzhen North ↔ Nanchang West- 2 pairs
+* Shenzhen North ↔ Yueyang East - 1 pair
+* Wuhan ↔ Shenzhen North - 12 pairs
+* Yichang ↔ Shenzhen North - 1 pair
+* Shenzhen North ↔ Chongqing North - 1 pair
+* Shenzhen North ↔ Jinan West - 1 pair
+* Shenzhen North ↔ Luohe West - 1 pair
+* Shenzhen North ↔ Zhengzhou East - 2 pairs, an additional pair for peak service
+* Shenzhen North ↔ Xi'an North - 3 pairs, an additional pair for peak service
+* Shenzhen North ↔ Shijiazhuang - 1 pair
+* Shenzhen North ↔ Beijing West - 2 pairs plus 4 high-speed sleeper train pairs
+
+In December 2014, overnight high-speed sleeper trains were added to several long-distance destinations, such as Beijing.
+
+==List of stations==
+{| class="wikitable"
+! scope="colgroup" colspan="2""| Station Name
+! style= "width:40px; text-align:center" scope="rowgroup" rowspan="2"| Opened
+! style= "width:250px; text-align:center" scope="rowgroup" rowspan="2" | Transfer / Interchange
+! style= "width:100px; text-align:center" scope="rowgroup" rowspan="2" | District
+! style= "width:80px; text-align:center" scope="rowgroup" rowspan="2" | City
+! style= "width:160px;text-align:center" scope="rowgroup" rowspan="2" | Pictures
+|-
+! style= "width:120px; text-align:center" | English 
+! style= "width:130px; text-align:center" | [[Simplified Chinese]] <br><small>([[Traditional Chinese]])</small>
+|- style = "background:#0033c9; height: 2pt"
+| colspan = "7" |
+|-
+| [[Guangzhou South railway station|Guangzhou South]] {{small|(Guangzhounan)}}
+| <span style="font-size:125%;">{{lang|zh-hans|广州南}}<br>({{lang|zh-hant|廣州南}})</span>
+| 30 January 2010
+| {{plainlist|
+*{{rint|cn|crh}} [[China Railway High-speed|CRH]]:
+*{{rcb|CRH|Beijing–Guangzhou–Shenzhen–Hong Kong|small}}
+*{{rcb|CRH|Guiyang–Guangzhou|small}}
+*{{rcb|CRH|Nanning–Guangzhou|small}}
+*{{rcb|CRH|Guangzhou–Zhuhai intercity|small}}
+*{{rcb|CRH|Foshan–Dongguan intercity|small}}
+*{{rcb|CRH|Guangzhou–Foshan circular intercity|small}}
+*<br>{{rint|guangzhou|metro}} [[Guangzhou Metro]]:
+*{{rint|guangzhou|2}} {{rint|guangzhou|7}} {{rint|guangzhou|22}}
+*<br>{{rint|foshan|metro}} [[Foshan Metro]]:
+*{{rint|foshan|2}}
+}}
+| [[Panyu District|Panyu]]
+| rowspan="2" |[[Guangzhou]]
+| [[Image:Guangzhou South Railway Station 2014.01.18 07-50-36.jpg|150px]]
+|-
+| [[Nansha North railway station|Nansha North]]
+| <span style="font-size:125%;">{{lang|zh-hans|南沙北}}<br>({{lang|zh-hant|南沙北}})</span>
+| rowspan="4" | 26 December 2011
+| {{plainlist|
+*{{rint|guangzhou|metro}} [[Guangzhou Metro]]:
+*{{rint|guangzhou|4}}
+}}
+| [[Nansha, Guangzhou|Nansha]]
+| [[File:Aerial View, Nanshabei Railway Station 20251129.jpg|150px]]
+|-
+| [[Humen railway station|Humen]]
+| <span style="font-size:125%;">{{lang|zh-hans|虎门}}<br>({{lang|zh-hant|虎門}})</span>
+| {{plainlist|
+*{{rint|cn|crh}} [[China Railway High-speed|CRH]] (Transfer to [[Humen North railway station|Humen North]]):
+*{{rcb|CRH|Guangzhou–Shenzhen intercity|small}}
+*<br>{{rint|dongguan|metro}} [[Dongguan Rail Transit|Dongguan Metro]]:
+*{{rint|dongguan|2}}
+}}
+| [[Humen Town|Humen]]
+| [[Dongguan]]
+| [[Image:虎門站.JPG|150px]]
+|-
+| [[Guangmingcheng railway station|Guangmingcheng]]
+| <span style="font-size:125%;">{{lang|zh-hans|光明城}}<br>({{lang|zh-hant|光明城}})</span>
+|{{plainlist|
+*{{rint|cn|crh}} [[China Railway High-speed|CRH]]:
+*{{rcb|CRH|Beijing–Guangzhou–Shenzhen–Hong Kong|small}}
+*<br>{{rint|shenzhen|metro}} [[Shenzhen Metro]]:
+*{{rint|shenzhen|6B}}  {{rint|shenzhen|13}} 
+}}
+| [[Guangming, Shenzhen|Guangming]]
+| rowspan="3" |[[Shenzhen]]
+| [[Image:Guangmingcheng Railway Station.jpg|150px]]
+|-
+| [[Shenzhen North station|Shenzhen North]] {{small|(Shenzhenbei)}}
+| <span style="font-size:125%;">{{lang|zh-Hans|深圳北}}<br>({{lang|zh-Hant|深圳北}})</span>
+|{{plainlist|
+*{{rint|cn|crh}} [[China Railway High-speed|CRH]]:
+*{{rcb|CRH|Beijing–Guangzhou–Shenzhen–Hong Kong|small}}
+*{{rcb|CRH|Hangzhou–Fuzhou–Shenzhen|small}}
+*{{rcb|CRH|Shenzhen–Zhanjiang|small}} (partially open)
+*<br>{{rint|shenzhen|metro}} [[Shenzhen Metro]]:
+*{{rint|shenzhen|4}} {{rint|shenzhen|5}} {{rint|shenzhen|6}}
+}}
+|[[Longhua District, Shenzhen|Longhua]]
+| [[Image:Shenzhen North Railway Station West Square View.JPG|150px]]
+|-
+| [[Futian railway station (Guangdong)|Futian]]
+| <span style="font-size:125%;">{{lang|zh-Hans|福田}}<br>({{lang|zh-Hant|福田}})</span>
+| 30 December 2015
+| {{plainlist|
+*{{rint|shenzhen|metro}} [[Shenzhen Metro]]:
+*{{rint|shenzhen|2}} {{rint|shenzhen|3}} {{rint|shenzhen|11}}
+}}
+| [[Futian District|Futian]]
+| [[Image:Futian Railway Station.jpg|150px]]
+|-
+| [[Hong Kong West Kowloon railway station|Hong Kong<br>West Kowloon]]
+| <span style="font-size:125%;">{{lang|zh-hans|香港西九龙}}<br>({{lang|zh-hant|香港西九龍}})</span>
+| 23 September 2018
+|{{plainlist|
+*{{Rail icon|MTR}} [[Kowloon station (MTR)|MTR Kowloon station]]:
+*{{rcb|MTR|tc|croute}}
+*{{rcb|MTR|ae|croute}}
+*{{Rail icon|MTR}} [[Austin station (MTR)|MTR Austin station]]:
+*{{rcb|MTR|tm|croute}}
+}}
+| {{nowrap|[[Yau Tsim Mong District|Yau Tsim Mong]]}}
+|[[Hong Kong|Hong Kong SAR]]
+| [[Image:Hong Kong West Kowloon Station view 201810.jpg|150px]]
+|- style = "background:#0033c9; height: 2pt"
+| colspan = "7" |
+|}
+
+==Trains and equipment==
+[[File:CRH380A-6016 20130211.jpg|thumbnail|CRH380A EMU (CR version)]]
+[[File:CR400AF-A-2104@SZB (20190223195502).jpg|thumb|CR400AF-A EMU]]
+
+The following is a list of operators using the line and their respective rolling stock :
+
+{| class="wikitable" style="font-size: 90%"
+!Railway Group
+!Rolling Stock
+|-
+| align=center | [[China Railway Guangzhou Group|CR Guangzhou]]
+|[[China Railway CRH2|CRH2E]], [[China Railway CRH3|CRH3C]], [[China Railway CRH380A|CRH380A]]{{refn|group=Note|example includes irregularly added train pair G9697
+<ref name="SG03">{{cite news|date=2024-11-09|author=宋王群|url=https://view.inews.qq.com/k/20241111A05ECX00?web_channel=wap&openApp=false|title=西九龙边检站积极服务保障首趟往返香港西九龙至韶关旅游专列 |language=zh|work=羊城派|via=騰訊新聞|access-date=2024-11-12|archive-url=https://archive.today/20241112174614/https://news.qq.com/rain/a/20241111A05ECX00?web_channel=wap&openApp=false&suid=&media_id=|archive-date=2024-11-12|url-status=live}}</ref> / G9698 <ref name="SG04"> {{cite news|date=2024-11-07|editor=陳卓儀|url=https://www.hkcna.hk/h5/docDetail.jsp?id=100830188&channel=2813|title=高鐵香港段推“旅遊專列”提供包車點對點服務 |language=zh|work=香港中通社|access-date=2024-11-14|archive-url=https://archive.today/20241114090515/https://www.hkcna.hk/h5/docDetail.jsp?id=100830188&channel=2813|archive-date=2024-11-14|url-status=live}}</ref> at which a CRH380A business-class train car number contains “79603” was in use as observed from photograph in press<ref name="SG03" />.}}, [[China Railway CRH3#CRH380B|CRH380B]], [[Fuxing (train)|CR400AF, CR400AF-A]]
+|-
+| align=center | [[China Railway Shanghai Group|CR Shanghai]]
+|[[China Railway CRH1#CRH1E|CRH1E]], [[Fuxing (train)|CR400BF-A]]
+|-
+| align=center | [[China Railway Nanchang Group|CR Nanchang]]
+|[[China Railway CRH380A|CRH380A]]
+|-
+| align=center | [[China Railway Wuhan Group|CR Wuhan]]
+|[[China Railway CRH380A#CRH380AL|CRH380AL]], [[China Railway CRH380A|CRH380A]]
+|-
+| align=center | [[China Railway Zhengzhou Group|CR Zhengzhou]]
+|[[China Railway CRH380A#CRH380AL|CRH380AL]]
+|-
+| align=center | [[China Railway Xi'an Group|CR Xi'an]]
+|[[China Railway CRH380A#CRH380AL|CRH380AL]], [[China Railway CRH3#CRH380B|CRH380B]]
+|-
+| align=center | [[China Railway Beijing Group|CR Beijing]]
+|[[Fuxing (train)|CR400AF]], [[China Railway CRH380A#CRH380AL|CRH380AL]], [[China Railway CRH2#CRH2E|CRH2E]]
+|-
+| align=center | [[MTR]]
+|[[Vibrant Express|Vibrant Express (MTR CRH380A)]]
+|}
+
+In Hong Kong, MTR announced their intention to purchase several high-speed [[Electric multiple unit|EMUs]]. The tender (contract number: 840) was for 9 trainsets, each with 8 cars and a maximum operating speed of 350&nbsp;km/h. Chinese manufacturer [[CRRC Qingdao Sifang|CSR Qingdao Sifang]] emerged as the successful bidder, based on the [[China Railway CRH380A|CRH380A]] "Harmony" model. The purchase contract was signed on 16 April 2012 at the headquarters of MTR.<ref>{{cite press release|url=http://www.csrgc.com.cn/cns/xwzx/gsxw/2012-04-18/6187.shtml|title=中国南车获香港高铁13.6亿元订单|archive-url=https://web.archive.org/web/20121215171950/http://www.csrgc.com.cn/cns/xwzx/gsxw/2012-04-18/6187.shtml|archive-date=2012-12-15|date=2012-04-18|trans-title=CSR received 1.36 billion orders from Hong Kong high-speed rail|publisher=CSR|lang=zh-hans}}</ref><ref>{{cite press release|url=http://www.csrgc.com.cn/g725/s2485/t57716.aspx|title=中国南车中标香港高铁列车合约|trans-title=CSR wins the bid for the Hong Kong high-speed rail train contract|archive-url=https://web.archive.org/web/20141231094150/http://www.csrgc.com.cn/g725/s2485/t57716.aspx|date=2014-12-31|archive-date=2014-12-31|lang=zh-hans|publisher=CSR}}</ref>
+
+==Tickets==
+Train fare table '''G''' numbered trains (Business seat fare / VIP Class fare / First Class fare / Second Class fare; Unit: yuan; tickets for children, disabled veterans half price tickets, student tickets share a quarter discount of the fare for a Second Class ticket.)<ref>{{cite news |title=rmb-implemented-fare-chart |url=https://www.highspeed.mtr.com.hk/res/pdf/rmb-implemented-fare-chart.pdf/ |access-date=4 July 2024|agency=MTR}}</ref>
+{| align=center border=1 cellspacing=0 width=800px class="wikitable" style="margin-left:auto; margin-right:auto;"
+|-
+|Guangzhou South
+|-
+|64.5 / 44.5 / 34.5 / 24.5||Qingsheng
+|-
+|99.5 / 59.5 / 49.5 / 34.5||39.5 / 24.5 / 19.5 / 14.5||Humen
+|-
+|169.5 / 99.5 / 84.5 / 59.5||104.5 / 64.5 / 54.5 / 40||64.5 / 44.5 / 34.5 / 24.5||Guangmingcheng
+|-
+|199.5 / 119.5 / 99.5 / 74.5||139.5 / 84.5 / 69.5 / 49.5||104.5 / 64.5 / 54.5 / 39.5||39.5 / 24.5 / 19.5 / 14.5||Shenzhen North
+|-
+|215 / 130 / 108 / 82||{{n/a}}||120 / 70 / 60 / 45||30 / na / 24 / 18||40 / 25 / 20 / 15||Futian
+|-
+|645 / 387 / 344 / 215||555 / 333 / 296 / 185||533 / 320 / 285 / 178||284 / 171 / 152 / 95||226 / 136 / 120 / 75||204 / 122 / 109 / 68||West Kowloon
+|}
+
+==Accidents and incidents==
+* At 6:30 on 18 February 2012, power supply equipment failure, resulting in train delays.<ref>{{Cite web |url=http://gd.qq.com/a/20120219/000012.htm |title=广深港高铁供电设备故障 多趟车晚点 |access-date=2014-12-31 |archive-date=2020-08-07 |archive-url=https://web.archive.org/web/20200807124832/https://gd.qq.com/a/20120219/000012.htm |url-status=dead }}</ref>
+* On 26 September 2018, an inbound [[Fuxing (train)|CR400BF-A]] trainset was unable to completely open one of its doors at [[Hong Kong West Kowloon railway station|West Kowloon station]], as the platform edge exceeded the track's [[structure gauge]]. The train was redirected to platform 6. No casualties or injuries were reported. As a result, MTR stated that they were working with mainland authorities to investigate and address the issue and that all inbound CR400BF-A trains were to only use platform 6 until the problem was eliminated.<ref>{{Cite web|url=https://www.hk01.com/%E6%94%BF%E6%83%85/240684/%E9%AB%98%E9%90%B5%E5%8F%88%E7%94%A9%E8%BD%86-%E8%AD%9A%E6%96%87%E8%B1%AA-8%E8%99%9F%E6%9C%88%E5%8F%B0%E7%96%91%E8%A8%AD%E8%A8%88%E7%BC%BA%E9%99%B7-%E6%9C%89%E5%88%97%E8%BB%8A%E7%84%A1%E6%B3%95%E6%AD%A3%E5%B8%B8%E9%96%8B%E9%96%80|title=高鐵又甩轆？譚文豪：8號月台疑設計缺陷 有列車無法正常開門|last=Zhuang|first=Gongnan|date=2018-09-27|website=hk01.com|access-date=2018-09-30|language=zh-Hant}}</ref>
+
+== See also ==
+* [[Hong Kong Express Rail Link]]
+** [[Anti-Hong Kong Express Rail Link movement]]
+* [[Guangzhou–Kowloon through train]]
+* [[East Rail line]]
+* [[Kowloon–Canton Railway]]
+* [[China Railway High-speed]]
+* [[Guangzhou–Shenzhen railway]]
+* [[Pearl River Delta]] [[Pearl River Delta#Pearl River mega-city|mega-city project]]
+
+== Note ==
+{{reflist|group=Note}}
+
+== References ==
+{{Reflist|30em}}
+
+== External links ==
+* [https://web.archive.org/web/20171227045833/http://www.expressraillink.hk/en/home/index.html MTR-Express Rail Link(Hong Kong)]
+* [https://web.archive.org/web/20100128185832/http://www.mtr.com.hk/eng/projects/future_gz_sz_hk_xrl.html XRL Project], MTR official site
+* [https://web.archive.org/web/20100316054431/http://www.expressrailtruth.com/ expressrailtruth.com], Opposition site {{in lang|zh}}
+* [https://www.ft.com/content/cee57b52-01aa-11df-b8cb-00144feabdc0 Hong Kong anti-rail protest gathers steam - FT.com]
+* {{cite news |url=https://www.washingtonpost.com/wp-dyn/content/article/2010/01/15/AR2010011500892.html |title=Hong Kongers protest high-speed rail link to China
+|quote=<!-- Protesters set up tents outside Hong Kong's legislative chamber Thursday, Jan, 14, 2010, as protesters pressuring lawmakers to vote down an $8.6 billion rail link to mainland China they say hasn't been properly scrutinized. Political analysts say the unusually heated debate over a seemingly uncontroversial project reflects discontent over the semiautonomous Chinese territory's lack of democracy. (AP Photo/Vincent Yu)
+Protesters set up tents outside Hong Kong's legislative chamber Thursday, Jan, 14, 2010, as protesters pressuring lawmakers to vote down an $8.6 billion rail link to mainland China they say hasn't been properly scrutinized. Political analysts say the unusually heated debate over a seemingly uncontroversial project reflects discontent over the semiautonomous Chinese territory's lack of democracy. (AP Photo/Vincent Yu) (Vincent Yu - AP)
+Hong Kong's Chief Executive Donald Tsang gestures during a question and answer session on the high-speed rail issue at Hong Kong's legislative chamber on Thursday, Jan, 14, 2010, as protesters gathered outside to pressure lawmakers to vote against the $8.6 billion rail link to mainland China which they say hasn't been properly scrutinized. Political analysts say the unusually heated debate over a seemingly uncontroversial project reflects discontent over the semiautonomous Chinese territory's lack of democracy. (AP Photo/Vincent Yu)
+Hong Kong's Chief Executive Donald Tsang gestures during a question and answer session on the high-speed rail issue at Hong Kong's legislative chamber on Thursday, Jan, 14, 2010, as protesters gathered outside to pressure lawmakers to vote against the $8.6 billion rail link to mainland China which they say hasn't been properly scrutinized. Political analysts say the unusually heated debate over a seemingly uncontroversial project reflects discontent over the semiautonomous Chinese territory's lack of democracy. (AP Photo/Vincent Yu) (Vincent Yu - AP) -->
+|first=Min |last=Lee
+|agency= Associated Press
+|newspaper=The Washington Post
+|date= 15 January 2010}}{{dead link|date=January 2025|bot=medic}}{{cbignore|bot=medic}}
+
+{{Beijing–Harbin, Beijing–Hong Kong (Macau) corridor|state=collapsed}}
+{{Beijing–Hong Kong (Taipei) corridor|state=collapsed}}
+{{High-speed rail in the People's Republic of China|state=collapsed}}
+{{Regional and commuter rail transit in China|state=collapsed}}
+{{Northern Pearl River Delta transit|state=collapsed}}
+{{Eastern Pearl River Delta transit|state=collapsed}}
+{{High-speed railway lines}}
+
+{{DEFAULTSORT:High Speed Rail (Hong Kong Section)}}
+[[Category:Guangzhou–Shenzhen–Hong Kong Express Rail Link| ]]
+[[Category:High-speed railway lines in China]]
+[[Category:Transport in Guangdong]]
+[[Category:2011 in Guangzhou]]

@@ -1,0 +1,295 @@
+{{Short description|Hong Kong MTR railway line}}
+{{Use dmy dates|date=August 2017}}
+{{Use Hong Kong English|date=August 2017}}
+{{Infobox rail line
+| name                            = Tseung Kwan O line
+| native_name                     = {{lang|zh-Hant-HK|將軍澳綫}}
+| status                          = Operational
+| color                           = {{rcr|MTR|tko}}
+| mapcolor                        = {{rcb|MTR|tko|box}} [[Purple]] (#{{rcr|MTR|tko}})
+| logo                            = MTR flag boxes-TKL.svg
+| logo_width                      = 100px
+| image                           = LOHAS Park Station platforms 2025 09 part2.jpg
+| image_width                     = 300px
+| image_alt                       = 
+| caption                         = Platforms of [[LOHAS Park station]].
+| type                            = [[Rapid transit]]
+| owner                           = [[MTR Corporation]]
+| operator                        = MTR Corporation
+| system                          = [[MTR]]
+| locale                          = [[Districts of Hong Kong|Districts]]: [[Sai Kung District|Sai Kung]], [[Kwun Tong District|Kwun Tong]], [[Eastern District, Hong Kong|Eastern]]
+| start                           = {{stn|Po Lam}} / {{stn|LOHAS Park}}
+| end                             = {{stn|North Point}}
+| stations                        = 8
+| connectinglines                 = {{plainlist|
+* {{rcb|MTR|Island|croute}}<p>Via North Point, Quarry Bay</p>
+* {{rcb|MTR|Kwun Tong|croute}}<p>Via Yau Tong, Tiu Keng Leng</p>
+}}
+| open                            = 4 August 2002
+| lastextension                   = 26 July 2009 ({{stn|LOHAS Park}})
+| close                           = 
+| depot                           = [[Kowloon Bay]] (2002-2009)
+[[Tseung Kwan O]]
+| stock                           = {{plainlist|
+* [[MTR Rotem EMU|Rotem EMU (K-Stock)]]
+}}
+| linelength                      = {{cvt|12.3|km|mi|abbr=on}}
+| tracks                          = [[Double-track railway|Double-track]]
+| gauge                           = {{RailGauge|1432mm|lk=on}}
+| electrification                 = {{1,500 V DC}} ([[Overhead lines]])
+| map                             = [[File:Tseung Kwan O Line.svg|300px|center]]<hr />{{Tseung Kwan O line RDT}}
+| map_state                       = collapsed
+| signalling                      = ''Advanced [[SelTrac]] [[Communications-based train control|CBTC]] <small>(Future)</small>''
+| trainprotection                 = {{plainlist|
+*[[Système d'aide à la conduite, à l'exploitation et à la maintenance|SACEM]] <small>(currently being replaced)</small><ref name="2021report">{{cite web|url=https://www.mtr.com.hk/archive/corporate/en/investor/annual2021/EMTRAR21.pdf|title=Annual Report 2021|publisher=[[MTR Corporation]]|access-date=2022-08-06|date=2022-03-10|pages=22|quote=In 2021, we continued with the project to replace the existing signalling system ("SACEM System") on our four urban lines (Island, Tseung Kwan O, Kwun Tong and Tsuen Wan lines).|archive-date=10 October 2022|archive-url=https://web.archive.org/web/20221010235110/https://www.mtr.com.hk/archive/corporate/en/investor/annual2021/EMTRAR21.pdf|url-status=live}}</ref>
+}}
+| speed                           = {{plainlist|
+*Average: {{cvt|33|km/h|mph|abbr=on}}
+*Maximum: {{cvt|80|km/h|mph|abbr=on}}<ref name="business report 2021">{{cite web|url=https://www.mtr.com.hk/archive/corporate/en/publications/images/business_overview_e.pdf|title=Business Overview|publisher=[[MTR]]|date=July 2021|access-date=2022-08-08|pages=6|archive-date=30 December 2019|archive-url=https://web.archive.org/web/20191230162611/https://www.mtr.com.hk/archive/corporate/en/publications/images/business_overview_e.pdf|url-status=live}}</ref>
+}}
+| ridership2                      = 333,300 daily average <br>(weekdays, September 2014)<ref>{{cite web|title=Weekday patronage of MTR heavy rail network from September 1 to 27 and September 28 to October 25, 2014|url=http://gia.info.gov.hk/general/201410/29/P201410290671_0671_136426.pdf|publisher=Legislative Council|access-date=15 April 2015|date=29 October 2014|archive-date=15 May 2021|archive-url=https://web.archive.org/web/20210515100740/https://gia.info.gov.hk/general/201410/29/P201410290671_0671_136426.pdf|url-status=live}}</ref>
+}}
+{{Infobox Chinese
+| t = 將軍澳綫
+| s = 将军澳线
+| p = Jiāngjūn'ào xiàn
+| j = zoeng1 gwan1 ou3 sin3
+| y = jēung gwān ou sin
+}}
+The '''Tseung Kwan O&nbsp;line''' ({{zh|t=將軍澳綫}})  is one of the ten lines of the [[MTR]] system in [[Hong Kong]]. It is currently {{convert|12.3|km|mi}} long, taking 15 minutes to travel throughout the entire line (including the LOHAS Park Branch Line).
+
+The line runs from [[North Point station|North Point]] on [[Hong Kong Island]] to the [[New towns of Hong Kong|new town]] of [[Tseung Kwan O]]. It bifurcates east of [[Tseung Kwan O station]] into two branches, one northward to [[Po Lam station|Po Lam]] and one southward to [[LOHAS Park station|LOHAS Park]]. The Tseung Kwan O Depot at [[LOHAS Park]] is responsible for the maintenance of the line's [[Rolling stock|rolling stock]].
+
+During the morning peak period, the Tseung Kwan O line uses 15 trains to maintain a frequency of 2.5 minutes between Tseung Kwan O and North Point.
+
+==Route map==
+[[File:MTR Tseung Kwan O Line Geograpical Map.png|thumb|center|458x458px|Geographically accurate map of the Tseung Kwan O line]]
+
+== Route description ==
+The Tseung Kwan O line is the first MTR line with no tracks on [[viaduct]]s and is the only line without Automatic Platform Gates prior to the opening of the [[West Rail line]] (now the [[Tuen Ma line]]). It was the only line with tracks completely in tunnels until the completion of [[LOHAS Park]] station, which there are two short sections nearby that are not in tunnels. The stations of [[Yau Tong station|Yau Tong]], [[Po Lam station|Po Lam]] and [[LOHAS Park station|LOHAS Park]] are at ground level, but are completely shielded to minimise noise to the surrounding development. The rest of the line has its tracks located underground.
+
+The western terminus of the line is [[North Point station|North Point]], providing [[cross-platform interchange]] with the [[Island line (MTR)|Island line]]. However, the next station, [[Quarry Bay station|Quarry Bay]], still interchanges with the Island Line but does not provide such a cross-platform interchange. East of Quarry Bay, the line passes under [[Victoria Harbour]] to [[Yau Tong station]], a station serving [[Yau Tong|the East Kowloon neighbourhood of the same name]], using the rail tunnel of the [[Eastern Harbour Crossing]]. From Yau Tong, the line passes through the [[Black Hill, Hong Kong|Black Hill]] Tunnels to enter [[Tseung Kwan O New Town]] at [[Tiu Keng Leng station|Tiu Keng Leng]].
+
+Within Tseung Kwan O new town, the line splits into two branches east of [[Tseung Kwan O station]]. One branch reaches [[Hang Hau station|Hang Hau]] and [[Po Lam station|Po Lam]] stations in the northern part of the new town, whereas the southward branch connects [[LOHAS Park station]] in Area 86. [[LOHAS Park]] is a large residential development built above the [[Tseung Kwan O Depot]], where the trains of the line are maintained.
+
+=== Train operations ===
+[[File:031 MTR Tseung Kwan O Line 12-10-2022.jpg|thumb|Rotem K-Train traveling through the LOHAS Park portal]]
+
+Operation of the line is relatively complex because of the split into two branches at Tseung Kwan O.
+
+The majority of trains on the line run through from Po Lam to North Point and vice versa. Through service between LOHAS Park and North Point is only provided during [[rush hour]]; during non-peak periods, LOHAS Park is only served by "shuttle trains" that terminate at [[Tiu Keng Leng station|Tiu Keng Leng]], operating at 12-minute intervals. Passengers travelling to and from LOHAS Park during non-peak hours are required to change trains at [[Tiu Keng Leng station|Tiu Keng Leng]] or [[Tseung Kwan O station|Tseung Kwan O]] in order to continue their journey.
+
+Train headways are as follows:
+* Rush hour: One through train to/from LOHAS Park after two trains to/from Po Lam
+** North Point - Po Lam trains: every 2.5 or 4 minutes
+** North Point - LOHAS Park trains: every 7–8 minutes
+** combined headway between North Point and Tseung Kwan O is 2.5 minutes.
+* Non-peak period:
+** Mon-Fri, Sat (10:00-20:00) and Sun (09:00-20:00)
+*** North Point - Po Lam trains: every 4 minutes
+*** Tiu Keng Leng - LOHAS Park shuttle trains: every 12 minutes
+*** No through service from LOHAS Park to North Point, vice versa
+** Every day between 20:00 and 00:00
+*** North Point - Po Lam trains: every 5 minutes
+*** Tiu Keng Leng - LOHAS Park shuttle trains: every 12 minutes
+*** No through service from LOHAS Park to North Point, vice versa
+** Every day after 00:00
+*** North Point to Po Lam trains: every 6 minutes
+*** Po Lam to North Point trains: every 8–9 minutes
+*** Tiu Keng Leng - LOHAS Park shuttle trains: every 12 minutes
+
+== History ==
+The Tseung Kwan O line was planned to serve the new town of [[Tseung Kwan O]] and was first proposed in 1981 as part of the ''Junk Bay New Town Transport Study''.<ref>《Junk Bay New Town Transport Study·RAIL TRANSPORT - ALTERNATIVE ALIGNMENTS》</ref>{{Full citation needed|date=December 2025}} The report proposed four corridors, all of which called for the [[Kwun Tong line]] to be extended to [[Lam Tin station]] and placed the terminus of the Tseung Kwan O line at the vicinity of [[Tsui Ping Estate]].<ref>《Junk Bay New Town Transport Study· POSSIBLE MASS TRANSPORT ACCESS ROUTES》</ref>{{Full citation needed|date=December 2025}} The construction cost was estimated at HK$3 billion.<ref>{{cite news | title=支線全長約七公里 將有五至六個車站 經藍田調景嶺填海區直達將軍澳 近三十三萬人口保證乘客量足夠 |publisher=Page 5 of [[Ta Kung Pao]] |date=1987-12-25 }}{{in lang|zh-hant}}</ref> The construction of the Tseung Kwan O line was approved by the [[Hong Kong Government]] in 1985 and under the 1985 plan, a {{convert|7|km|mi|abbr=on}} branch line from Lam Tin station to [[Tseung Kwan O station]], consisting of 5 or 6 stations, was to be built beginning in 1992 and to open by the end of 1996.<ref name="Ta Kung Pao19871225">{{cite news | title=李敦接受記者訪問表示 地鐵建將軍澳支線 財政安排正待批准 如獲港府批准將於九二年動工 |publisher=Page 5 of [[Ta Kung Pao]] |date=1987-12-25 }}{{in lang|zh-hant}}</ref> This plan was cancelled by the MTR Corporation in August 1990.<ref>{{cite news | title=地鐵已明確表態不興建將軍澳支線 |publisher=Page 1 of [[Wah Kiu Yat Po]] (華僑日報) |date=1990-08-27 }}{{in lang|zh-hant}}</ref>
+
+MTR re-proposed the line in 1993, and had plans to further extend from the planned terminus of Lam Tin to Ma Tau Kok where it would have met the proposed [[East Kowloon line (1970 scheme)|East Kowloon Line]].<ref>{{Cite book |last= |url=http://archive.org/details/rds-1994-eng |title=Railway Development Strategy 1994 |publisher=Hong Kong Government Transport Branch |year=1994 |location=Hong Kong |language=English}}</ref> The plan was amended in 1996, where the Tseung Kwan O line would take over the existing cross-harbour segment via the [[Eastern Harbour Crossing]] to [[North Point station|North Point]] station from the [[Kwun Tong line]] and the Kwun Tong line would be extended to [[Yau Tong station|Yau Tong]] and [[Tiu Keng Leng station|Tiu Keng Leng]] stations to interchange with the Tseung Kwan O line.<ref>{{Cite web |title=立法局交通事務委員會(會議紀要) |url=https://www.legco.gov.hk/yr96-97/chinese/panels/tp/minutes/tp131296.htm |access-date=2026-02-17 |website=www.legco.gov.hk}}</ref> The amended plan was approved by the [[Executive Council of Hong Kong|Hong Kong Executive Council]] on 20 October 1998. Construction commenced on 24 April 1999 and the line opened on 18 August 2002, at a cost of HK$18 billion.<ref>{{cite news |title=地鐵支線通車 市民「趁熱鬧」 爭搭頭班車千人大混亂 |url=http://hk.apple.nextmedia.com/news/art/20020819/2780001 |publisher=[[Apple Daily]] |date=2002-08-19 |access-date=15 May 2014 |archive-date=1 May 2015 |archive-url=https://web.archive.org/web/20150501144911/http://hk.apple.nextmedia.com/news/art/20020819/2780001 |url-status=live }}{{in lang|zh-hant}}</ref> 
+
+{|border=0
+|[[File:Mtr eht en.png|thumb|400px|Realignment of [[Kwun Tong line]] upon the inauguration of Tseung Kwan O line]]
+|}
+
+==Rolling stock==
+=== Trains ===
+The line is served by the [[MTR Rotem EMU|K-Stock]] and [[MTR Metro Cammell EMU (DC)|M-Trains]]. The K-Stock trains were manufactured by a consortium of [[Hyundai Rotem]] and [[Mitsubishi Corporation]], and were expected to be quieter and to use energy generated from deceleration.
+
+Although tailor-made for the line, the K-Stock trains actually ran on the Kwun Tong line temporarily from launch through April 2010, and the original M-Trains ran on this line instead. The K-Stock trains were finally transferred to this line in April 2010.
+
+{|border=0 style="border:1px solid #999;background-color:white;text-align:left;font-size:90%"
+|-align=center bgcolor=#{{rcr|MTR|Tseung Kwan O}}
+!colspan="6"|MTR Tseung Kwan O Line Rolling stock
+|-align=center bgcolor=#cccccc
+!Model!!Manufactured!!Time of manufacturing!!Sets!!Assembly!!Notes
+|-
+|-bgcolor=#EFEFEF
+|[[MTR Metro Cammell EMU (DC)|M-Train]]||[[Metro-Cammell]]||1977-1986<br>1989-1995||7||A-C+D+B-C+D+C-A||To be replaced by the new [[MTR Urban Lines Vision Train|Q-Trains]]
+|-
+|[[MTR Rotem EMU|K-Train]]||[[Hyundai Rotem]] and [[Mitsubishi Heavy Industries]]||2001-2002||13||A-C-B+B-C+B-C-A|| 
+|-align=center bgcolor=#{{rcr|MTR|Tseung Kwan O}}
+!colspan="6"|MTR Tseung Kwan O Line Former rolling stock
+|-align=center bgcolor=#cccccc
+!Model!!Manufactured!!Time in manufacturing!!Sets!!Assembly!!Notes
+|-
+|[[MTR CNR Changchun EMU|C-Train]]||[[CRRC Changchun Railway Vehicles|CNR Changchun]]||2010-2013||N/A||A-C-B+B-C+B-C-A|| now used on Kwun Tong line
+|}
+
+==Stations==
+This is a list of the [[List of MTR stations|stations]] on the Tseung Kwan O line.
+
+'''List'''
+{| class="wikitable" style="color: black; border-collapse: collapse; font-size: 95%"
+! colspan="2" | Service
+! rowspan="2" | Livery
+! colspan="2" | Station Name
+! rowspan="2" |Length
+(km)
+! rowspan="2" | Images
+! rowspan="2" | Interchange;<br /><small>Adjacent transportation</small>
+! rowspan="2" | Opening
+! rowspan="2" | [[Districts of Hong Kong|District]]
+|-
+!Normal
+!To and from LOHAS Park
+!English
+!Chinese
+|- bgcolor=#{{rcr|MTR|Tseung Kwan O}}
+| colspan="10" style="text-align:center;" |'''{{white|Tseung Kwan O Line (TKL)}}'''
+<!--
+|-
+|●
+|●
+|
+| '''[[Tamar station|Tamar]]'''
+| {{lang|zh-HK|添馬}}
+| [[File:Proposed site of Tamar Station.JPG|100px]]
+| {{rcb|MTR|Tung Chung|croute}}
+| rowspan="1" {{TBA}}
+| [[Central and Western District|Central and Western]]
+-->
+|-
+|●
+|●
+| style="background: #DD6600" |
+| '''[[North Point station|North Point]]'''
+| {{lang|zh-HK|北角}}
+|0.0
+| [[File:North Point Station 2021 05 part3.jpg|100px]]
+|{{rcb|MTR|Island|croute}} towards [[Kennedy Town station|Kennedy Town]]
+| 27 September 2001;<br />{{Years or months ago|2001|09}}{{efn|name=KTL-opened|Originally opened as part of the [[Kwun Tong line]].}}
+| rowspan="2" |[[Eastern District, Hong Kong|Eastern]]
+|-
+|●
+|●
+| style="background: #006C6C" |
+| '''[[Quarry Bay station|Quarry Bay]]'''
+| {{lang|zh-HK|鰂魚涌}}
+|0.9
+| [[File:Quarry Bay Station 2021 06 part3.jpg|100px]]
+|{{rcb|MTR|Island|croute}} towards [[Chai Wan station|Chai Wan]]
+| 6 August 1989;<br />{{Years or months ago|1989|08}}{{efn|name=KTL-opened}}
+|-
+|●
+|●
+| style="background: #FFF000" |
+| '''[[Yau Tong station|Yau Tong]]'''
+| {{lang|zh-HK|油塘}}
+|4.3
+| [[File:Yau Tong Station platforms 2022 11 part3.jpg|100px]]
+| rowspan="2" | {{rcb|MTR|Kwun Tong|croute}}
+| 4 August 2002;<br />{{Years or months ago|2002|08}}
+| [[Kwun Tong District|Kwun Tong]]
+|-
+|●
+|●
+| style="background: #99CC00" |
+| '''[[Tiu Keng Leng station|Tiu Keng Leng]]'''
+| {{lang|zh-HK|調景嶺}}
+|6.4
+| [[File:Tiu Keng Leng Station platforms 2021 08 part4.jpg|100px]]
+| rowspan="4" |18 August 2002;<br />{{Years or months ago|2002|08}}
+| rowspan="4" |[[Sai Kung District|Sai Kung]]
+|-
+|●
+|●
+| style="background: #BB2200" |
+| '''[[Tseung Kwan O station|Tseung Kwan O]]'''
+| {{lang|zh-HK|將軍澳}}
+|7.3
+| [[File:Tseung Kwan O Station 2021 04 part2.jpg|100px]]
+| rowspan="3" {{sdash}}
+|-Interchange for LOHAS Park
+|●
+|{{pipe}}
+| style="background: #AACCDD" |
+| '''[[Hang Hau station|Hang Hau]]'''
+| {{lang|zh-HK|坑口}}
+|8.5
+| [[File:Hang Hau Station platforms 2021 08 part1.jpg|100px]]
+|-
+|●
+|{{pipe}}
+| style="background: #FF8800" |
+| '''[[Po Lam station|Po Lam]]'''
+| {{lang|zh-HK|寶琳}}
+|9.6
+| [[File:Po Lam Station platforms 2021 08 part2.jpg|100px]]
+|- bgcolor=#{{rcr|MTR|Tseung Kwan O}}
+| colspan="10" style="text-align:center;" |'''<span style="color:white;">LOHAS Park Branch Line</span>'''
+|-
+|-
+|
+|●
+| style="background: #B8A1CF" |
+| '''[[LOHAS Park station|LOHAS Park]]'''
+| {{lang|zh-HK|康城}}
+|10.5
+| [[File:LOHAS Park Station platforms 2021 07 part2.jpg|100px]]
+| {{sdash}}
+| 26 July 2009;<br />{{Years or months ago|2009|07}}
+| [[Sai Kung District|Sai Kung]]
+|-bgcolor = #{{rcr|MTR|tko}}
+|colspan = "10"|
+|}
+
+===Notes===
+
+{{Reflist|group=lower-alpha}}
+
+== Future development ==
+{{Main|North Island line}}
+As part of the shelved North Island line project, the Tseung Kwan O line was proposed to be extended to [[Tamar station]] and interchange with an extended [[Tung Chung line]] there. This is according to the "interchange scheme" devised for the [[North Island line]], which would also see the line serve stations at [[Causeway Bay North station|Causeway Bay North]] and [[Exhibition Centre station (MTR)|Exhibition Centre]], the latter of which would provide a connection with the [[Sha Tin to Central Link]] extension of the  [[East Rail line#Extension to Hong Kong Island|North South Corridor (East Rail Line to Admiralty)]]. The extension is not expected to open before 2046. 
+
+Under an earlier proposal, called the "swap scheme", the line would have taken over the section of the Island line from [[Fortress Hill station|Fortress Hill]] to [[Kennedy Town station|Kennedy Town]]; with the remaining section east of Tin Hau being transferred to the Tung Chung line. This was rejected as the existing Island line would be interrupted and require an interchange.
+
+In the Chief Executive's 2022 Policy Address, it was announced that the Tseung Kwan O line would be extended southwards to Tseung Kwan O Area 137, an 80 hectare plot of land the Development Bureau has identified suitable for the development of 50,000 new housing units. Area 137 is expected to take in new populations in 2030, but there has been no expected timeline for the completion of the extensions or the opening of the new station.<ref>{{cite news|url=https://www.scmp.com/news/hong-kong/transport/article/3197020/hong-kong-authorities-prioritise-tseung-kwan-o-rail-lines-extension-over-other-mega-projects-no|title=Hong Kong Authorities to prioritise Tseung Kwan O rail line's extension over other mega projects, but no timeline yet for new plans' completion|last=Liu|first=Oscar|date=2022-10-24|access-date=2022-11-07|work=South China Morning Post}}</ref><ref>{{cite news|url=https://hongkongfp.com/2022/10/19/hong-kong-policy-address-new-rail-link-among-6-major-infrastructure-projects-public-transport-subsidy-extended/|title=Hong Kong Policy Address: New rail link among 6 major infrastructure projects, public transport subsidy extended|last=Lee|first=Peter|date=2022-10-19|access-date=2022-11-07|website=Hong Kong Free Press}}</ref>
+
+== See also ==
+* [[Transport in Hong Kong]]
+* [[List of areas of Hong Kong]]
+
+== References ==
+{{Reflist}}
+
+== External links ==
+{{Commons category|Tseung Kwan O line}}
+*[http://www.mtr.com.hk/eng/extensions/success_tke_e.htm Success Story - Tseung Kwan O Extension Project, MTRCL, 2005] {{Webarchive|url=https://web.archive.org/web/20071113132218/http://www.mtr.com.hk/eng/extensions/success_tke_e.htm |date=13 November 2007 }}
+
+{{MTR}}
+{{Tseung Kwan O Line navbox}}
+{{North Island Line navbox}}
+{{Crossings navbox
+|structure=Tunnel crossings
+|place=[[Victoria Harbour]]
+|bridge=[[Eastern Harbour Crossing]]<br/>Tseung Kwan O line between [[Yau Tong station|Yau Tong]] and [[Quarry Bay station|Quarry Bay]]
+|upstream='''[[Sha Tin to Central Link#Route|Fourth Railway Harbour Crossing]]'''<br />[[MTR]] [[East Rail line]] between [[Exhibition Centre station (MTR)|Exhibition Centre]] and [[Hung Hom station|Hung Hom]] stations
+|upstream text=West
+|downstream=(none)
+|downstream text=East
+}}
+{{Authority control}}
+
+[[Category:Tseung Kwan O line| ]]
+[[Category:MTR lines]]
+[[Category:Tseung Kwan O]]
+[[Category:Railway lines opened in 2002]]
+[[Category:1432 mm gauge railways in Hong Kong]]
+[[Category:1500 V DC railway electrification]]
+[[Category:2002 establishments in Hong Kong]]

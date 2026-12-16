@@ -1,0 +1,222 @@
+{{Short description|Regional rail network in South China}}
+{{Infobox public transit
+| name = Pearl River Delta Metropolitan Region intercity railway
+| image = PRDIR logo.svg
+| image_size = 80px
+| alt = 
+| caption = 
+| owner = 
+| operator = {{plainlist|
+*[[China Railway Guangzhou Group]]
+*[[Guangdong Intercity]] Railway Operation Co., Ltd.
+}}
+| locale = [[Pearl River Delta]]
+| transit_type = [[Higher-speed rail]], [[Regional rail]]
+| area_served = 
+| line_number = 
+| began_operation = 2011
+| system_length = {{convert|763.8|km|mi|1|abbr=on}}
+| lines = 7
+| stations = 116
+| track_gauge = {{RailGauge|sg|allk=on}}
+| electrification = {{nowrap|AC 25 kV}} [[overhead lines]]
+| weekly_ridership = 
+| annual_ridership = 
+| chief_executive = 
+| website = 
+| character = 
+| vehicles = 
+| map = [[File:珠江三角洲地区城际轨道交通网示意图.png|270px]]
+| map_state = collapsed
+}}
+{{Infobox Chinese
+| s              = 珠江三角洲地区城际轨道交通
+| t              = 珠江三角洲地區城際軌道交通
+| p              = Zhūjiāng Sānjiǎozhōu Dìqū Chéngjì Guǐdào Jiāotōng
+| j              = zyu<sup>1</sup>gong<sup>1</sup>saam<sup>1</sup>gok<sup>3</sup>zau<sup>1</sup>dei<sup>6</sup>keoi<sup>1</sup>sing<sup>4</sup>zai<sup>3</sup>gwai<sup>2</sup>dou<sup>6</sup>gaau<sup>1</sup>tung<sup>1</sup>
+| title          = Pearl River Delta Metropolitan Area Intercity Railway
+}}
+
+The '''Pearl River Delta Metropolitan Region Intercity Railway System''' ({{lang-zh|s=珠江三角洲地区城际轨道交通|p=Zhūjiāng sānjiǎozhōu dìqū chéng jì guǐdào jiāotōng|j={{kCantonese|珠江三角洲地區城際軌道交通|tone=sup}}|first=s,j}}, abbreviated as '''PRDIR''') is a regional [[higher-speed rail]] and [[commuter rail|suburban rail]] network in the [[Pearl River Delta]] ([[Guangdong–Hong Kong–Macao Greater Bay Area]]) in [[South China]]. The project's goal is to have every major urban center in the Greater Bay Area to be within one-hour travel by rail to [[Guangzhou]].<ref name="fjhzz">{{cite web| url = http://jtyss.ndrc.gov.cn/gzdt/t20100813_366092.htm| title = 珠江三角洲地区城际轨道交通网规划(2009年修订)通过批准| publisher = 国家发改委基础产业司网站| date = 2010-08-13| access-date = 2013-02-01| url-status = dead| archive-url = https://archive.today/20120710125635/http://jtyss.ndrc.gov.cn/gzdt/t20100813_366092.htm| archive-date = 2012-07-10}}</ref> On March 16, 2005, the [[State Council of the People's Republic of China|State Council]] approved plans for a regional high-speed commuter rail network for the [[Jingjinji]], the [[Yangtze River Delta]] and the Pearl River Delta. According to the plan, by 2020, the network will have a total route mileage of about {{Convert|600|km|mi|sigfig=2}}.<ref>{{cite web| url = http://news.qq.com/a/20050316/000566.htm| title = 国务院原则通过京津冀等城际轨道交通网规划| publisher = 腾讯网| date = 2005-03-16| access-date = 2013-02-01}}</ref><ref>{{cite web| url = http://jtyss.ndrc.gov.cn/fzgh/t20050720_37527.htm| title = 《环渤海京津冀地区、长江三角洲地区、珠江三角洲地区城际轨道交通网规划》内容简介| publisher = 国家发改委基础产业司网站| date = 2005-07-20| access-date = 2013-02-01| url-status = dead| archive-url = https://web.archive.org/web/20120807021615/http://jtyss.ndrc.gov.cn/fzgh/t20050720_37527.htm| archive-date = 2012-08-07}}</ref> In September 2009, the plan was expanded to {{Convert|1478|km|mi|abbr=on}} of routes split up into 23 lines. In the long-term vision network length will reach {{Convert|1890|km|mi|abbr=on}} by 2030. By then the network will provide basic coverage to the Pearl River Delta region. The [[Guangzhou–Shenzhen intercity railway|Suishen ICR]], [[Dongguan–Huizhou intercity railway|Guanghui ICR]] and [[Guangzhou–Foshan–Zhaoqing intercity railway|Guangfozhao ICR]] accept [[Alipay]], avoiding the need to purchase tickets in advance.<ref>{{cite web|url=http://www.xxsb.com/content/2020-06/23/content_106735.html|archive-url=http://www.freezepage.com/1592895082SGKNPVUXBW?url=http://www.xxsb.com/content/2020-06/23/content_106735.html|publisher=信息时报|title=28日起，大湾区50余车站可刷支付宝乘火车|archive-date=2020-06-23|url-status=live}}</ref>
+
+== Operational lines ==
+[[File:PRDIR (GBA Intercity) Diagram (CHS&ENG, svg, by Sir1L0n).svg|840px]]
+
+The system currently has seven lines, as of July 2026. Note that [[Guangfo line]] is not included in the list.
+
+{| class="wikitable sortable" style="cell-padding:1.5; font-size:96%; text-align:center;"
+! data-sort-type="text" style="width:120px;"| Line
+! class="unsortable" colspan="2" style="width:450px; line-height:1.05;"| Terminals
+! Opened
+! style="line-height:1.05"| Length<br /><small>km</small>
+! style="line-height:1.05"| Active<br />Stations
+! style="line-height:1.05"| Operator
+!Owner
+|-
+| rowspan="2" style="text-align:center; line-height:1.05" | {{rint|PRD|Guangzhu}}
+| rowspan="2" style="text-align:center; width:225px; line-height:1.05" | '''{{stl|PRDIR|Guangzhou South}}'''
+| style="text-align:center; width:225px; line-height:1.05"| '''[[Zhuhai railway station|Zhuhai]]'''
+| rowspan="2" style="text-align:center; line-height:1.05" | 2011
+| rowspan="2" style="text-align:center; line-height:1.05" | 177.534
+| rowspan="2" style="text-align:center; line-height:1.05" | 23
+| rowspan="3" style="text-align:center; line-height:1.05" | {{rint|cn|rail|link=CR Guangzhou}} [[China Railway Guangzhou Group|CR Guangzhou Group]]
+| rowspan="3" |[[Guangdong Guangzhu Intercity Rail Transit]]
+|-
+| style="text-align: center;" |'''[[Jiangmen railway station|Jiangmen]]'''
+|-
+| {{rint|PRD|Zhuji}}
+| style="text-align:center; width:225px; line-height:1.05" | '''[[Zhuhai railway station|Zhuhai]]'''
+| style="text-align:center; width:225px; line-height:1.05" | '''[[Zhuhai Airport railway station|Zhuhai Airport]]'''
+| style="text-align:center; line-height:1.05" | 2020
+| style="text-align:center; line-height:1.05" | 39.24
+| style="text-align:center; line-height:1.05" | 6
+|-
+| style="text-align:center; line-height:1.05" | {{rint|PRD|Guanghui}}
+| style="text-align:center; width:225px; line-height:1.05" | '''{{stl|PRDIR|Panyu}}'''
+| style="text-align:center; width:225px; line-height:1.05" | '''{{stl|PRDIR|Huizhou North}}'''
+| style="text-align:center; line-height:1.05" | 2016
+| style="text-align:center; line-height:1.05" | 146.64
+| style="text-align:center; line-height:1.05" | 25
+| rowspan="6" |{{rint|guangzhou|metro|link=Guangdong Intercity}} [[Guangdong Intercity]]
+| rowspan="6" |[[PRDIR]]
+|-
+| style="text-align:center; line-height:1.05" | {{rint|PRD|Guangzhao}}
+| style="text-align:center; width:225px; line-height:1.05" | '''{{stl|PRDIR|Panyu}}'''
+| style="text-align:center; width:225px; line-height:1.05" | '''[[Zhaoqing railway station|Zhaoqing]]'''
+| style="text-align:center; line-height:1.05" | 2016
+| style="text-align:center; line-height:1.05" | 121.7
+| style="text-align:center; line-height:1.05" | 16
+|-
+| {{rint|PRD|Suishen}}
+| style="text-align:center; width:225px; line-height:1.05" | '''{{stl|PRDIR|Zhuliao}}'''
+| style="text-align:center; width:225px; line-height:1.05" | '''[[Shenzhen Airport railway station|Shenzhen Airport]]'''
+| style="text-align:center; line-height:1.05" | 2019
+| style="text-align:center; line-height:1.05" | 121.2
+| style="text-align:center; line-height:1.05" | 23
+|-
+| {{rint|PRD|Guangqing}}
+| style="text-align:center; width:225px; line-height:1.05" | '''{{stl|PRDIR|Guangzhou Baiyun}}'''
+| style="text-align:center; width:225px; line-height:1.05" | '''{{stl|PRDIR|Feixia}}'''
+| style="text-align:center; line-height:1.05" | 2020
+| style="text-align:center; line-height:1.05" | 79.9
+| style="text-align:center; line-height:1.05" | 13
+|-
+| {{rint|PRD|East Ring}}
+| style="text-align:center; width:225px; line-height:1.05" | '''{{stl|PRDIR|Huadu}}'''
+| style="text-align:center; width:225px; line-height:1.05" | '''{{stl|PRDIR|Panyu}}'''
+| style="text-align:center; line-height:1.05" | 2020
+| style="text-align:center; line-height:1.05" | 77.953
+| style="text-align:center; line-height:1.05" | 15
+|-
+|{{rint|PRD|PaLian}}
+|'''{{stl|PRDIR|Pazhou}}'''
+|'''{{stl|PRDIR|Guangzhou Lianhuashan}}'''
+| style="text-align: center;" |2025
+| style="text-align: center;" |18.2
+| style="text-align: center;" |4
+|}
+
+===Guangzhu ICR===
+{{Further information|Guangzhou–Zhuhai intercity railway}}
+The Guangzhou–Zhuhai Intercity Railway or Guangzhu Intercity Railway is a 116&nbsp;km dedicated, grade-separated passenger railway linking New Guangzhou Station in Panyu, Guangzhou, and Zhuhai Airport in Zhuhai, via Shunde, Zhongshan and Jiangmen. Operation began in 2011.
+
+===Suishen ICR===
+{{Further information|Guangzhou–Shenzhen intercity railway}}
+
+The Guangzhou–Shenzhen Intercity Railway, also known as the Suishen Intercity Railway ({{lang-zh|s=穗深城际铁路|p=Suì-Shēn Chéngjì Tiělù}})<ref name="dute201912">{{cite web |date=2019-12-13 |title=穗深城际铁路即将开通！从广州市区到深圳宝安机场最快仅需53分钟 |url=http://www.dutenews.com/p/215364.html}}</ref> is a {{Convert|97|km|mi|adj=on}} regional rapid railway line that runs roughly along the east bank of the Pearl River connecting the major cities of [[Guangzhou]], [[Dongguan]], and [[Shenzhen]]. It will use [[China Railways CRH6|CRH6]] EMUs<ref>[http://finance.qq.com/a/20120607/001688.htm 穗莞深城轨东莞境内设10站] {{Webarchive|url=https://web.archive.org/web/20200304091016/https://finance.qq.com/a/20120607/001688.htm |date=2020-03-04 }}. 2012年06月07日</ref> with a top speed of {{Convert|140|km/h|mph|abbr=on}}.<ref name="dute201912" /><ref>珠三角城際快速軌道RTS(廣州至深圳段)最高時速Max. Speed 140&nbsp;km/h，《[http://www.legco.gov.hk/yr06-07/chinese/panels/tp/tp_rdp/papers/tp_rdp0105cb1-573-4-c.pdf 北環線和廣深港高速鐵路香港段資料文件]》附件F，[[香港立法會]]交通事務委員會鐵路事宜小組委員會 2007-01-05</ref> Operation began on 15 December 2019.<ref name="dute201912" /><ref>{{Cite web |title=穗莞深城际铁路又有新进展！明年开通指日可待 |url=http://static.scms.sztv.com.cn/ysz/zx/zw/27978530.shtml |access-date=2018-09-08 |website=static.scms.sztv.com.cn |archive-date=2018-09-09 |archive-url=https://web.archive.org/web/20180909035426/http://static.scms.sztv.com.cn/ysz/zx/zw/27978530.shtml |url-status=dead }}</ref> In January 2026, Guangdong Intercity obtained operating rights and was incorporated into the network of  PRDIR.
+
+===Zhuji ICR===
+{{Further information|Zhuhai–Zhuhai Airport intercity railway}}
+
+The Zhuji Intercity Railway is a high-speed railway connecting [[Gongbei Subdistrict]] in Zhuhai with [[Zhuhai Jinwan Airport]] via [[Hengqin]]. Phase 1 started operation on 18 August 2020. Phase 2 from {{stl|CR|Zhuhai Changlong}} to Zhuhai Airport opened on 3 March 2024.<ref name="hizh20240202">{{Cite news |author=陈新年 |date=2024-02-02 |title=定了！珠机城际二期和金海公路大桥明天同步开通运营 |url=https://pub-zhtb.hizh.cn/a/202402/02/AP65bce739e4b0e11e828a9651.html |archiveurl=https://web.archive.org/web/20240202164458/https://pub-zhtb.hizh.cn/a/202402/02/AP65bce739e4b0e11e828a9651.html |archivedate=2024-02-02 |accessdate=2024-02-03 |work=珠海传媒集团 |url-status=live}}</ref>
+
+===Guanghui ICR===
+{{Further information|Guangzhou–Huizhou intercity railway}}
+The Guanghui Intercity Railway or Guanghui Urban Railway is a 25 station, 146.6&nbsp;km long, regional rapid railway line that connects [[Guangzhou]] to [[Huizhou]].<ref>[http://epaper.hznews.com/hzrb/20090509/ 莞惠城际轨道昨举行开工仪式]{{dead link|date=March 2018 |bot=InternetArchiveBot |fix-attempted=yes }}，惠州日报报道</ref> The line was originally planned to use subway type cars with Siemens technology.<ref>{{Cite web|url=http://www.railwaygazette.com/news/single-view/view/siemens-to-supply-desiro-technology-to-china.html|title=Siemens to supply Desiro technology to China|access-date=2013-02-02|archive-date=2012-11-02|archive-url=https://web.archive.org/web/20121102053238/http://www.railwaygazette.com/news/single-view/view/siemens-to-supply-desiro-technology-to-china.html|url-status=dead}}</ref> However it was plans changed partway through construction to use 8 car [[China Railways CRH6|CRH6]] EMUs capable of running up to {{Convert|200|km/h|mph|abbr=on}}.<ref name="postpone">{{Cite web|url=http://news.sina.com.cn/o/2011-05-11/081222442941.shtml|title=莞惠城轨车型有变 运力将增1/3_新闻中心_新浪网}}</ref> The line started construction in 2009<ref>{{Cite web |url=http://www.dongguantoday.com/subject/dgprd/newsc.asp?id=10 |title=The Outline of the Plan for the Reform and Development of the Pearl River Delta (2008-2020)--Dongguan: New Opportunities |access-date=2013-02-02 |archive-url=https://web.archive.org/web/20131110133901/http://www.dongguantoday.com/subject/dgprd/newsc.asp?id=10 |archive-date=2013-11-10 |url-status=dead }}</ref> and was expected to open in late 2013.<ref name="postpone" /> Construction was completed in June 2013 and test runs began in 2014, but the first segment of the line, from Xiaojinkou-Changping East did not open until 30 March 2016.<ref>{{Cite web|url=http://kb.southcn.com/content/2016-03/29/content_144978688.htm|title=莞惠城轨首通段即将运营 东莞常平东至惠州小金口票价35元}}</ref> On 23 January 2024, operation of Guanghui ICR has transferred from CR Guangzhou to Guangdong Intercity company.<ref name="IR">{{Cite news |author=欧雅琴 |date=2024-01-24 |title=莞惠城际，由广州地铁集团接管运营！ |url=https://pc.nfapp.southcn.com/41180/8536490.html |archiveurl=https://web.archive.org/web/20240124035758/https://pc.nfapp.southcn.com/41180/8536490.html |archivedate=2024-01-24 |accessdate=2024-01-24 |work=南方日报 |url-status=live}}</ref>
+
+===Guangzhao ICR===
+{{Further information|Guangzhou–Zhaoqing intercity railway}}
+The Guangzhao Intercity Railway or Fozhao Urban Railway is a 16 station long regional rapid railway line. It connects Guangzhou to [[Zhaoqing]], via [[Foshan]].<ref>[http://www.citygf.com/FSNews/FS_002008/201203/t20120321_3137188.html 广佛肇城轨力争明年建成通车] {{webarchive|url=https://web.archive.org/web/20150923204244/http://www.citygf.com/FSNews/FS_002008/201203/t20120321_3137188.html |date=2015-09-23 }}. 2012-03-21</ref> Operation began on 30 March 2016. On 23 January 2024, operation of Guangzhao ICR has transferred from CR Guangzhou to Guangdong Intercity company.<ref name="IR" />
+
+===Guangqing ICR===
+{{Main|Guangzhou-Qingyuan intercity railway}}
+
+===Guangzhou East Ring intercity railway===
+{{Main|Guangzhou East Ring intercity railway}}
+
+=== Palian ICR ===
+{{Main|Pazhou–Lianhuashan intercity railway}}
+The Pazhou-Lianhuashan Intercity Railway, as the project name is the "Pazhou Branch Line of the Guangzhou-Shenzhen Intercity Railway," branches off from [[Pazhou railway station|Pazhou Station]] on the Guangzhou East Ring intercity railway and connects to [[Guangzhou Lianhuashan railway station|Lianhuashan Station]] on the Guangzhou-Huizhou Intercity Railway. It opened on 29 September 2025.<ref>{{Cite news |author=李佳文 |date=2025-09-29 |title=广州地铁今日开通3条城际2段地铁，记者亲测→ |url=https://www.xkb.com.cn/articleDetail/439031 |url-status=live |archive-url=https://web.archive.org/web/20251008100104/https://www.xkb.com.cn/articleDetail/439031 |archive-date=2025-10-08 |access-date=2025-10-10 |work=新快报}}</ref>
+
+== Lines under construction ==
+{| class="wikitable" style="text-align:left; margin:0 auto;"
+| colspan="8" align="center" bgcolor="#fff" |
+|-
+! colspan="8" |Under construction
+|-
+! Project
+! Terminals/Stations
+! Length<br /><small>km (mi)</small>
+! Stations
+! Construction progress{{efn|As of September 2025.}}
+! Expected opening time
+!Owner
+!Operator
+|-
+| rowspan="2" | {{rint|PRD|SS}} Southern extension
+| {{stl|PRDIR|Shenzhen Airport}} – {{stl|PRDIR|Qianhai}}
+| {{convert|15.15|km|mi|abbr=on}}
+| 3
+| rowspan="2" | Under construction
+| Late-2026<ref>{{Cite news |title=穗莞深城际明年直达前海 |url=https://szsb.sznews.com/PC/layout/202504/24/node_A05.html?link=content_3332935.html |author=李秀瑜 |work=深圳商报 |date=2025-04-24 |language=zh}}</ref><ref>{{cite news|url=https://m.gmw.cn/baijia/2021-04/15/1302231913.html|title=穗莞深城际前海至皇岗口岸段预计本月动工|date=2021-04-15|publisher=光明网|accessdate=2023-01-10|archive-date=2023-01-10|archive-url=https://web.archive.org/web/20230110105816/https://m.gmw.cn/baijia/2021-04/15/1302231913.html|url-status=live}}</ref>
+| rowspan="2" |[[Guangzhou–Shenzhen intercity railway|Suishen intercity railway]]
+| rowspan="2" |Shenguanhui Intercity (subsidiary of [[Shenzhen Metro]])
+|-
+| {{stl|PRDIR|Qianhai}} – {{stl|PRDIR|Huanggang Checkpoint}}
+| {{convert|20.547|km|mi|abbr=on}}
+| 2
+| TBD
+|-
+| {{rint|PRD|GFC}} West Ring
+| {{stl|PRDIR|Foshan West}} – {{stl|PRDIR|Huadu}}
+| {{convert|47.01|km|mi|abbr=on}}
+| 9
+| Under construction
+| 2027
+| Guangfo West Ring Intercity
+|[[Guangdong Intercity]]<ref name="xinhua201909">{{Cite news|url=http://m.xinhuanet.com/gd/2019-09/07/c_1124970886.htm|title=广州地铁将运营三段城际轨道|author=李天研|date=2019-09-07|work=新华网转载自[[广州日报]]|publisher=|accessdate=2019-11-29|archive-date=2019-10-29|archive-url=https://web.archive.org/web/20191029045630/http://m.xinhuanet.com/gd/2019-09/07/c_1124970886.htm|url-status=live}}</ref><ref name=":0">{{Cite news |author=李天研 |date=2019-09-07 |title=广州地铁将运营三段城际轨道 |url=http://gzdaily.dayoo.com/pc/html/2019-09/07/content_116712_637730.htm |url-status=dead |archive-url=https://web.archive.org/web/20190907071109/http://gzdaily.dayoo.com/pc/html/2019-09/07/content_116712_637730.htm |archive-date=2019-09-07 |accessdate=2019-09-07 |work=[[广州日报]] |publisher= |language=zh-cn }}</ref>
+|}
+
+=== Guangfo Circular ICR ===
+{{Further information|Guangzhou–Foshan Circular intercity railway}}
+Ring service around [[Guangzhou]] and [[Foshan]], mostly making use of trackage from other Metropolitan Region Intercity Railway Lines and existing freight railways. A new section under construction, known as the Guangfo Link, is a 35&nbsp;km long railway line that connects [[Guangzhou South Railway Station]] to [[Foshan West Railway Station]]. It has a top speed of {{Convert|200|km/h|mph}} and will use 6 car [[China Railways CRH6|CRH6]] EMUs capable of running up to 2.5-minute frequencies.<ref>[http://travel.southcn.com/2011lyxb/rdzx/content/2012-10/12/content_56120647.htm 佛山西站到广州南站11分钟！]</ref> It is expected to start construction in late 2012 and completed in 2016 or 2017. This has now since been delayed to 2027.<ref>[http://news.dayoo.com/guangzhou/201210/13/73437_26706671.htm 城轨广佛环线今年开工 通车后可一小时穿梭广佛肇] {{webarchive|url=https://web.archive.org/web/20130331032355/http://news.dayoo.com/guangzhou/201210/13/73437_26706671.htm |date=2013-03-31 }}</ref><ref>[http://www.hinews.cn/news/system/2012/10/12/015042235.shtml 广佛环线获批 2016年有望坐城轨穿梭广佛肇]</ref>
+
+=== Shenzhen–Dayawan ICR ===
+{{Further information|Shenzhen–Dayawan intercity railway}}An underground [[regional rail]]way connecting [[Shenzhen]] and [[Huiyang District]] in southern [[Huizhou]] from [[Shenzhen Bao'an International Airport]] to [[Shenzhen Pingshan railway station]]. It started construction in 2022 and is expected to complete in late 2026.<ref>{{cite web |title=深圳都市圈城际铁路建设全面提速 2022年前拟开工10个项目 |url=http://sz.people.com.cn/n2/2021/0404/c202846-34658492.html |publisher=[[People's Daily]] |access-date=2025-01-25 |language=zh-Hans |date=2021-04-04|trans-title=The construction of the Shenzhen Metropolitan Intercity Railway will be fully accelerated and 10 projects are scheduled to start by 2022}}</ref><ref>{{cite web |title=关于深圳至大亚湾城际铁路工程可行性研究社会稳定分析专题研究的公示 |trans-title=Public notice on the special study on social stability analysis of the feasibility study of the Shenzhen-Daya Bay intercity railway project |url=http://www.sutpc.com/news/announcement/553.html |publisher=Shenzhen Urban Transport Planning Center Co., Ltd |access-date=2025-01-25 |language=zh-Hans |date=2020-06-10 |archive-date=2021-06-24 |archive-url=https://web.archive.org/web/20210624203658/http://www.sutpc.com/news/announcement/553.html |url-status=dead }}</ref><ref>{{Cite web|title=深圳地铁 |trans-title=Shenzhen Metro |url=https://www.szmc.net/home/xinwenzhongxin/gongsigonggao/202011/85372.html|access-date=2025-01-25|website=www.szmc.net}}</ref>
+
+=== Shenhui ICR ===
+{{Further information|Shenzhen–Huizhou intercity railway}}An underground [[regional rail]]way connecting [[Shenzhen]] and [[Huicheng District]] in northern [[Huizhou]]. It started construction in 2022 and is expected to complete in late 2026.<ref>{{Cite web|last=网易|date=2021-06-09|title=深圳三条城际铁路可研报告获批 |trans-title=Shenzhen's three intercity railway feasibility studies approved |url=https://www.163.com/dy/article/GC1QKG700538K5C1.html|access-date=2025-01-25|website=www.163.com}}</ref>
+
+== See also ==
+* [[Shenzhen Metro]]
+* [[Dongguan Rail Transit]]
+* [[Foshan Metro|Foshan Metro (FMetro)]] 
+* [[Guangzhou Metro]]
+* [[MTR|Hong Kong MTR]] 
+* [[Macau Light Rail Transit]]
+* [[List of suburban and commuter rail systems]]
+
+== Notes ==
+{{notelist}}
+
+== References ==
+{{reflist|2}}
+
+{{Guangdong-Hong Kong-Macau-transit}}
+{{PRDIR|Guangzhu ICR=yes|Zhuji ICR=yes|Guangzhao ICR=yes|Guanghui ICR=yes|Suishen ICR=yes|Guangqing ICR=yes|Guangzhou East Ring ICR=yes}}
+{{Regional and commuter rail transit in China}}
+{{Rapid transit in the People's Republic of China}}
+
+[[Category:Pearl River Delta]]
+[[Category:Rapid transit in China]]
+[[Category:Transport in Guangdong]]

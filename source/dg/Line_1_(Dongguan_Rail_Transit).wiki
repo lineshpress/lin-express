@@ -1,0 +1,296 @@
+{{Short description|Metro line in Dongguan, China}}
+
+{{Infobox rail line
+| name            = Line 1
+| other_name      = R1
+| logo            = {{huge|{{rint|dongguan|1}}}}
+| logo_width      = 
+| color           = {{rcr|DongguanRT|1}}
+| image           = L1 Train (PM246 01x005-006) entering Houde Station, Dongguan Rail Transit 20251228.jpg
+| image_width     = 300px
+| image_alt       = 
+| caption         = Line 1 train entering [[Houde station]]
+| type            = [[Rapid transit]]
+| system          = [[Dongguan Rail Transit]]
+| status          = In operation
+| locale          = [[Dongguan]], [[Guangdong]]
+| start           = {{stl|DongguanRT|Dongguan West Railway Station}}
+| end             = {{stl|DongguanRT|Meitang}}
+| stations        = 25 (Phase 1)
+| routes          = 
+| daily_ridership = 
+| open            = {{Start date and age|2025|11|28|df=yes}}
+| close           = 
+| owner           = 
+| operator        = Dongguan Rail Transit Corporation, Limited ({{lang|zh-hans|东莞市轨道交通有限公司}})
+| character       = Underground and elevated
+| depot           = 
+| stock           = 
+| linelength      = {{convert|57.46|km|mi||abbr=on}} (Phase 1)<ref name=dgm1a>{{cite web|url=https://pub.timedg.com/a/2025-09/04/AP68b93b5be4b0b83bb449dc02.html|title=事关东莞地铁1号线的开通时间、站点、票价……最详细解答来了→|quote=
+问：1号线都经过哪些地方？能到达哪些重要区域？答：1号线一期工程西北起于东莞西站，东南止于黄江镇的梅塘站，总长57.46公里，共设25个站点。}}</ref><ref name=dgm1>{{cite web|url=https://www.crecg.com/web/xwzx61/gsyw87/2025021110072015151/index.html|title=东莞地铁1号线轨道贯通|quote=东莞轨道交通1号线一期工程起于东莞西站，止于梅塘站，线路总长57.46公里。}}</ref>
+| tracklength     = 
+| tracks          = 2
+| gauge           = {{track gauge|sg}}
+| electrification = 
+| speed           = 
+| elevation       = 
+| website         = 
+| map             = 
+| map_state       = collapsed
+}}
+'''Line 1''' of the [[Dongguan Rail Transit]] ({{zh|s=东莞轨道交通1号线|p=Dōngguǎn Guǐdào Jiāotōng Yī Hào Xiàn}}), is a [[rapid transit]] line in operation in [[Dongguan]], [[Guangdong]]. Phase 1 of Line 1 connects {{stl|DongguanRT|Dongguanxi Railway Station}} in the North with {{stl|DongguanRT|Meitang}} in the south.<ref name=dgm1a /><ref name=dgm1 /> It is 57.46 km in length (including 49.44 km underground section).<ref>{{cite web|url=https://pub.timedg.com/a/2025-08/26/AP68ad7533e4b0d50889b9aed1.html|title=东莞轨道交通1号线又有新进展！|quote=东莞轨道交通1号线一期全长约57.46公里，含高架段7.71公里、地下段49.44公里及过渡段0.32公里，沿线设25座车站，高架站与地下站分别为3座和22座}}</ref>
+
+The Phase 1 of Line 1 in Dongguan started construction in September 2018.<ref>{{Cite web |date=2018-04-06 |title=Dìngle! Dōngguǎn zhè tiáo dìtiě xiàn, jīnnián 9 yuè zhèngshì dònggōng |script-title=zh:定了！东莞这条地铁线，今年9月正式动工 |url=http://news.timedg.com/2018-04/06/20652736.shtml |url-status=dead |archive-url=https://web.archive.org/web/20180716053757/http://news.timedg.com/2018-04/06/20652736.shtml |archive-date=2018-07-16 |access-date=2018-07-15 |website=news.timedg.com |language=zh}}</ref> The five-station extension to Huangpu New Port station has not yet been approved by [[National Development and Reform Commission]] and has no published timeline.
+
+== Stations ==
+{| class="wikitable"
+! rowspan="2" | Station<br>No.
+! colspan="2" | Station name
+! rowspan="2" | Connections
+! colspan="2" rowspan="2" | Distance<br>{{small|km}}
+! rowspan="2" | Location
+! rowspan="2" | Section
+|-
+! {{small|English}}
+! {{small|Chinese}}
+|- style = "background:#{{rcr|DongguanRT|1}}; height: 2pt"
+| colspan = "8" |
+|-bgcolor="lightgrey"
+| 
+|{{stl|DongguanRT|Huangpu New Port}}
+|{{large|{{lang|zh-cn|黄埔新港}}}}
+|{{rint|guangzhou|metro}} {{rint|guangzhou|5}}
+|
+|
+| [[Huangpu District, Guangzhou|Huangpu]] {{small|([[Guangzhou]])}}
+| rowspan="5" | {{rint|dongguan|rt}} Line 1 Extension<br />(long-term planning)
+|-bgcolor="lightgrey"
+|
+|{{stl|DongguanRT|Dashengcun}}
+|{{large|{{lang|zh-cn|大盛村}}}}
+|
+|
+| 
+| bgcolor="white" rowspan="30" | [[Dongguan]]
+|-bgcolor="lightgrey"
+|
+|{{stl|DongguanRT|Machong Avenue}}
+|{{large|{{lang|zh-cn|麻涌大道}}}}
+|
+|
+|
+|-bgcolor="lightgrey"
+|
+|{{stl|DongguanRT|Machongxi}}
+|{{large|{{lang|zh-cn|麻涌西}}}}
+|
+|
+|
+|-bgcolor="lightgrey"
+|
+|{{stl|DongguanRT|Machongdong}}
+|{{large|{{lang|zh-cn|麻涌东}}}}
+|
+|
+|
+|-
+|{{Dongguan Rail Transit Station Numbering|1|01}}
+|{{stl|DongguanRT|Dongguanxi Railway Station}}
+|{{large|{{lang|zh-cn|东莞西站}}}}
+|{{rint|cn|prdir}} {{RouteBox|GH|Guangzhou–Huizhou intercity railway|#{{rcr|PRDIR}}}} {{RouteBox|SS|Guangzhou–Shenzhen intercity railway|#{{rcr|CR|passenger}}}}<br>([[Dongguan West railway station|Dongguanxi (WGQ)]])
+|
+|
+| rowspan="25" | {{rint|dongguan|rt}} Phase 1 of Line 1<ref name=ndrc1>{{cite web|title= 
+国家发展改革委关于调整东莞市城市轨道交通第二期建设规划方案的批复 |url=https://www.ndrc.gov.cn/xxgk/zcfb/pifu/202204/t20220412_1321911_ext.html |date=2022-04-22|quote=1号线一期起于望洪站，终于黄江中心站，全长57.5公里}}</ref> 
+|-
+|{{Dongguan Rail Transit Station Numbering|1|02}}
+|{{stl|DongguanRT|Houde}}
+|{{large|{{lang|zh-cn|厚德}}}}
+|
+|
+|
+|-
+|{{Dongguan Rail Transit Station Numbering|1|03}}
+|{{stl|DongguanRT|Changping}}
+|{{large|{{lang|zh-cn|昌平}}}}
+|
+|
+|
+|-
+|{{Dongguan Rail Transit Station Numbering|1|04}}
+|[[People's Hospital station (Dongguan Rail Transit)|People's Hospital]]
+|{{large|{{lang|zh-cn|人民医院}}}}
+|
+|
+|
+|-
+|{{Dongguan Rail Transit Station Numbering|1|05}}
+|{{stl|DongguanRT|Quhai}}
+|{{large|{{lang|zh-cn|曲海}}}}
+|
+|
+|
+|-
+|{{Dongguan Rail Transit Station Numbering|1|06}}
+|{{stl|DongguanRT|Batou}}
+|{{large|{{lang|zh-cn|坝头}}}}
+|
+|
+|
+|-
+|{{Dongguan Rail Transit Station Numbering|1|07}}
+|{{stl|DongguanRT|Yuanmei}}
+|{{large|{{lang|zh-cn|元美}}}}
+|
+|
+|
+|-
+|{{Dongguan Rail Transit Station Numbering|1|08}}
+|[[Central Square Station (Dongguan Rail Transit)|Central Square]]
+|{{large|{{lang|zh-cn|中心广场}}}}
+|
+|
+|
+|-
+|{{Dongguan Rail Transit Station Numbering|1|09}}
+|[[Civic Center station (Dongguan Rail Transit)|Civic Center]]{{NoteTag|Was Hongfu Road (鸿福路) until 15 October 2025 <ref>{{cite web|url=https://mp.weixin.qq.com/s/7o2gZlxAExgLeG6BA2V3yQ|title=明确了！东莞地铁鸿福路站将更名！1号线全线站名→|date=2024-11-04}}</ref>}}
+|{{large|{{lang|zh-cn|市民中心}}}}
+|{{rint|dongguan|2}}
+|
+|
+|-
+|{{Dongguan Rail Transit Station Numbering|1|10}}
+|[[Lixin station (Dongguan Rail Transit)|Lixin]]
+|{{large|{{lang|zh-cn|立新}}}}
+|
+|
+|
+|-
+|{{Dongguan Rail Transit Station Numbering|1|11}}
+|{{stl|DongguanRT|Dongchengnan Railway Station}}
+|{{large|{{lang|zh-cn|东城南站}}}}
+|{{rint|cn|prdir}} [[Dongcheng South railway station|Dongchengnan (IYQ)]] {{RouteBox|GH|Dongguan–Huizhou intercity railway|#{{rcr|PRDIR}}}} 
+|
+|
+|-
+|{{Dongguan Rail Transit Station Numbering|1|12}}
+|{{stl|DongguanRT|Tongsha Park}}
+|{{large|{{lang|zh-cn|同沙公园}}}}
+|
+|
+|
+|-
+|{{Dongguan Rail Transit Station Numbering|1|13}}
+|{{stl|DongguanRT|Niushan}}
+|{{large|{{lang|zh-cn|牛山}}}}
+|
+|
+|-
+|{{Dongguan Rail Transit Station Numbering|1|14}}
+|{{stl|DongguanRT|Lianping}}
+|{{large|{{lang|zh-cn|连平}}}}
+|
+|
+|
+|-
+|{{Dongguan Rail Transit Station Numbering|1|15}}
+|{{stl|DongguanRT|Dalingshan}}
+|{{large|{{lang|zh-cn|大岭山}}}}
+|
+|
+|
+|-
+|{{Dongguan Rail Transit Station Numbering|1|16}}
+|[[Jinju station (Dongguan Rail Transit)|Jinju]]
+|{{large|{{lang|zh-cn|金桔}}}}
+|
+|
+|
+|-
+|{{Dongguan Rail Transit Station Numbering|1|17}}
+|{{stl|DongguanRT|Guangdong Medical University}}
+|{{large|{{lang|zh-cn|广东医大}}}}
+|
+|
+|-
+|{{Dongguan Rail Transit Station Numbering|1|18}}
+|{{stl|DongguanRT|Songshan Lake}}
+|{{large|{{lang|zh-cn|松山湖}}}}
+|{{rint|dongguan|3|na}}
+|
+|
+|-
+|{{Dongguan Rail Transit Station Numbering|1|19}}
+|{{stl|DongguanRT|Songfo}}
+|{{large|{{lang|zh-cn|松佛}}}}
+|
+|
+|
+|-
+|{{Dongguan Rail Transit Station Numbering|1|20}}
+|{{stl|DongguanRT|Dalang}}
+|{{large|{{lang|zh-cn|大朗}}}}
+|
+|
+|
+|-
+|{{Dongguan Rail Transit Station Numbering|1|21}}
+|{{stl|DongguanRT|Lixiang Park}}
+|{{large|{{lang|zh-cn|荔香公园}}}}
+|
+|
+|-
+|{{Dongguan Rail Transit Station Numbering|1|22}}
+|{{stl|DongguanRT|Fengshan}}
+|{{large|{{lang|zh-cn|凤山}}}}
+|
+|
+|
+|-
+|{{Dongguan Rail Transit Station Numbering|1|23}}
+|{{stl|DongguanRT|Huangjiang}}
+|{{large|{{lang|zh-cn|黄江}}}}
+|
+|
+|
+|-
+|{{Dongguan Rail Transit Station Numbering|1|24}}
+|{{stl|DongguanRT|Huangniupu}}
+|{{large|{{lang|zh-cn|黄牛埔}}}}
+|
+|
+|
+|-
+|{{Dongguan Rail Transit Station Numbering|1|25}}
+|{{stl|DongguanRT|Meitang}}
+|{{large|{{lang|zh-cn|梅塘}}}}
+|{{rint|dongguan|4|na}}
+|
+|
+|- style = "background:#{{rcr|DongguanRT|1}}; height: 2pt"
+| colspan = "7" |
+|}
+{{NoteFoot}}
+
+==See also==
+* [[Guangzhou Metro]]
+* [[FMetro]]
+* [[Shenzhen Metro]]
+* [[List of rapid transit systems]]
+* [[Metro systems by annual passenger rides]]
+
+==References==
+{{reflist}}
+
+==External links==
+* [http://www.dggdjt.com/ Dongguan Rail Transit – official website] {{Webarchive|url=https://web.archive.org/web/20210128171803/http://www.dggdjt.com/ |date=2021-01-28 }} {{in lang|zh}}
+
+{{Eastern Guangdong & Hong Kong transit}}
+{{Rapid transit in the People's Republic of China}}
+
+[[Category:Dongguan Rail Transit lines]]
+[[Category:Transport infrastructure under construction in China]]
+
+
+{{PRChina-rail-transport-stub}}
+{{PRChina-metro-stub}}

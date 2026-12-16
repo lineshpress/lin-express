@@ -1,0 +1,53 @@
+{{Short description|Railway line in Guangdong, China}}
+{{Infobox rail line
+ | name        = Meizhou–Chaoshan high-speed railway
+ | logo        = 
+ | logo_width  = 150px
+ | type        = Passenger dedicated railway
+ | status      = Operational
+ | locale      = [[Guangdong]] province, China
+ | start       = [[Meizhou West railway station|Meizhou West]] 
+ | end         = [[Chaoshan railway station|Chaoshan]]
+ | stations    = 7
+ | routes      = 1
+ | open        = 11 Oct 2019
+ | owner       = [[China Railway]]
+ | operator    = [[China Railway Guangzhou Group]]
+ | linelength  = {{convert|122.4|km|mi|0|abbr=on}}
+ | gauge       = {{track gauge|sg}}
+ | electrification = 50&nbsp;Hz 25 kV ([[Alternating current|AC]])
+ | speed       = {{convert|250|km/h|mph|0|abbr=on}}
+ | map         = {{Meizhou–Chaoshan high-speed railway}}
+}}
+
+'''Meizhou–Chaoshan high-speed railway''', a passenger-dedicated line (PDL), opened for revenue service on 11 October 2019, connecting two principal cities in [[Guangdong]] province, [[Meizhou]] and [[Chaoshan]].<ref name =chrlys>{{cite web |title=New Meizhou-Chaoshan Railway Opens to Traffic |url=http://www.china-railway.com.cn/english/news/201910/t20191017_96903.html |website=China Railway |accessdate=23 October 2019}}</ref><ref name=gaz>{{cite web |title=Meizhou – Chaoshan Passenger-Dedicated Line opens |url=https://www.railwaygazette.com/high-speed/meizhou-chaoshan-passenger-dedicated-line-opens/54825.article |website=Railway Gazette International |accessdate=22 October 2019 |date=14 Oct 2019}}</ref>
+
+The {{Cvt|122|km}} long railway has a design speed of {{Cvt|250|km/h}}. The line starts from a new [[Meizhou West railway station]] in the north, passes through Meizhou, [[Jieyang]] and [[Chaozhou]] connecting with [[Xiamen–Shenzhen railway]] and the [[Shantou line]] at Chaoshan.<ref name =chrlys /><ref name =gaz />
+
+Meizhou–Chaoshan high-speed rail is a joint initiative of the [[China Railway Corporation]] and Guangdong Provincial Government, its construction required an estimated investment of 14.5 billion yuan. Under construction since 2014, the line has intermediate stations at, Shejiang North, Jianqiao, Fengshun East, Jieyang and Jieyang Airport.<ref name=chrlys /><ref>{{cite web |last1=Longsheng |first1=Liu |title=Meizhou-Chaoshan High-speed Rail Will Start Construction before the End of the Year |url=http://en.meizhou.gov.cn/government/mznews/2014-06-17/1402973494d132521.html |website=Meizhou Government |archiveurl=https://web.archive.org/web/20140802225643/http://en.meizhou.gov.cn/government/mznews/2014-06-17/1402973494d132521.html |archivedate=2 August 2014}}</ref>
+
+In September 2019 there were 20 arrivals and departures from Meizhou West railway station, the departures were:<ref>{{cite web |title=Meizhou West Station Departure Info |url=http://cnrail.geogv.org/enus/departure-list/89610054|website=China Rail Map |accessdate=23 October 2019}}</ref>
+
+* 4 [[G-series trains]]:
+** 3 to {{rws|Guangzhou South}}, and
+** 1 to {{rws|Zhuhai}}. 
+* 16 D-series trains:
+** 4 to {{rws|Shenzhen North}},
+** 4 to {{rws|Shantou}},
+** 3 to {{rws|Chaoshan}},
+** 3 to {{rws|Guangzhou East}},
+** 1 to {{rws|Yichang East}}, and
+** 1 to {{rws|Xiamen}}.
+
+Chaoshan railway station has a wider variety of trains and destinations being both the terminus of this line and an intermediate station on the [[Xiamen–Shenzhen railway]].<ref>{{cite web |title=Chaoshan Station Departure Info |url=http://cnrail.geogv.org/enus/departure-list/4370298 |website=China Rail Map |accessdate=24 October 2019}}</ref> The intermediate stations have a lower level of service with some of the trains stopping at some of the stations, for example Shejiang North station has only three departures per day in each direction.<ref>{{cite web |title=Shejiang North Station Departure Info |url=http://cnrail.geogv.org/enus/departure-list/89620661 |website=China Rail Map|accessdate=24 October 2019}}</ref>
+
+==References==
+{{reflist}}
+{{High-speed rail in China |state=collapsed}}
+{{High-speed railway lines}}
+
+{{DEFAULTSORT:Meizhou-Chaoshan railway}}
+[[Category:High-speed railway lines in China]]
+[[Category:Rail transport in Guangdong]]
+[[Category:Railway lines opened in 2019]]
+[[Category:Airport rail links in China]]

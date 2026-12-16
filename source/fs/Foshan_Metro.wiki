@@ -1,0 +1,232 @@
+{{Short description|Metro system of the city of Foshan in Guangdong Province, China}}
+{{Use dmy dates|date=February 2021}}
+{{Infobox Public transit
+| box_width = 271px
+| name = Foshan Metro<br>(FMetro)
+| image = FMetro.svg
+| image_size = 100px
+| image2 = 广佛线地铁列车（DKZ29）.jpg
+| image2_size = 275px
+| caption2 = A [[Guangfo line]] trains at depot
+| owner = City of Foshan
+| locale = [[Foshan]] & [[Guangzhou]]
+| transit_type = [[Rapid transit]]
+| operator = [[Foshan Metro Group]]
+| began_operation = {{Start date and age|2010|11|03|df=yes}}
+| lines = 3
+| vehicles = 
+| stations = 76
+| daily_ridership = 
+| annual_ridership = 
+| system_length = {{convert|138.1|km|abbr=on}}
+| track_gauge = {{RailGauge|sg}}
+| electrification = Overhead lines
+| website = [http://www.fmetro.net/ www.fmetro.net]
+| map = 
+}}
+{{Chinese
+| s = 佛山地铁
+| t = 佛山地鐵
+| p = Fóshān Dìtiě
+| j = Fat<sup>6</sup>saan<sup>1</sup> Dei<sup>6</sup>tit<sup>3</sup>
+| y = Fahtsāan Deihtit
+}}
+[[File:佛山地铁 20240202.jpg|thumb|Foshan Metro Headquarters]]
+
+The '''Foshan Metro''' ({{zh|s=佛山地铁}}; branded as '''FMetro''') is the [[rapid transit]] system of the city of [[Foshan]] in [[Guangdong]], [[China]]. [[Guangfo Metro|Guangfo line]] is operated by [[Guangzhou Metro Corporation]], and all other lines are operated by the state-owned [[Foshan Metro Group]]. It is [[Urban rail transit in China|the tenth metro system]] to be built in [[mainland China]]. Construction began in 2002 and the [[Guangfo line|first line]] opened on 3 November 2010. The metro system has two new lines, and [[Line 4 (Foshan Metro)|Line 4]] is under construction. [[Line 11 (Foshan Metro)|Line 11]] and the western extension of [[Line 2 (Foshan Metro)|Line 2]] are under planning.<ref>{{cite web|url=http://www.fmetro.net/page.php?pageSortId=2&id=10|title=FMetro|publisher=[[Siemens]]|date=30 December 2008|access-date=2010-10-06|archive-url=https://web.archive.org/web/20110723130511/http://www.fmetro.net/page.php?pageSortId=2&id=10|archive-date=23 July 2011|url-status=dead}}</ref>
+
+==Lines in operation==
+{| class="wikitable" style="cell-padding:2.5; font-size:96%; text-align:center;;line-height:1.5"
+| colspan="8" |[[File:Guangzhou-Foshan Metro Diagram by Tim.svg|center|The current urban rail transit network map of Guangzhou and Foshan|680x680px]]
+|-
+! data-sort-type="text"style="width:120px;"|Line
+! class="unsortable" colspan="2" style="width:450px; line-height:1.05"|Terminals<br>(District)
+! Commencement
+! Newest<br>Extension
+! style="line-height:1.05"| Length<br><small>km</small>
+! style="line-height:1.05"| Stations
+! Depots/<br>Stabling Sidings
+|-
+|style="text-align:center; line-height:1.05" | {{rint|guangzhou|gf}} ({{rint|foshan|1}})
+|style="text-align:center; width:225px; line-height:1.05"| '''[[Xincheng Dong station|Xincheng Dong]]'''<br>([[Shunde District|Shunde]])
+|style="text-align:center; width:225px; line-height:1.05"| '''[[Lijiao station|Lijiao]]'''<br>([[Haizhu District|Haizhu]], [[Guangzhou]])
+|style="text-align:center; line-height:1.5" | November 3, 2010
+|style="text-align:center; line-height:1.5" | December 28, 2018
+|style="text-align:center; line-height:1.05" | 39.6
+|style="text-align:center; line-height:1.05" | 25
+|style="text-align:center; line-height:1.05" | Xianan
+|-
+|{{Rint|foshan|2}}
+|'''{{stl|Foshan Metro|Nanzhuang}}'''<br>([[Chancheng District|Chancheng]])
+|'''{{stl|Foshan Metro|Guangzhou South railway station}}'''<br>([[Panyu District|Panyu]], [[Guangzhou]])
+|December 28, 2021
+|—
+|32.4<ref name=Line2d>{{cite web|url=https://news.dayoo.com/guangdong/202112/24/139996_54148851.htm|title=定了！佛山地铁2号线12月28日开通运营！|access-date=24 December 2021|archive-date=24 December 2021|archive-url=https://web.archive.org/web/20211224092452/https://news.dayoo.com/guangdong/202112/24/139996_54148851.htm|url-status=live}}</ref>
+|17
+|Huchong<br />Linyue
+|-
+|{{Rint|foshan|3}}
+|'''{{stl|Foshan Metro|Shunde College Railway Station}}'''<br>([[Shunde District|Shunde]])
+|'''{{stl|Foshan Metro|Foshan University}}'''<br>([[Nanhai, Foshan|Nanhai]])
+|December 28, 2022
+|June 18, 2026
+|66.1
+|37
+|Fengsha<br>Beijiao
+|- class="sortbottom"
+| colspan="5" style="text-align:center; line-height:1.05" |'''Total'''
+| style="text-align:center; line-height:1.05" |'''138.1'''
+| style="text-align:center; line-height:1.05" |'''79'''
+| style="text-align:center; line-height:1.05" |
+{{sort under}}
+|}
+
+===Guangfo&nbsp;Line&nbsp;(Line&nbsp;1)===
+[[File:Platform 2, Lanshi Station, Foshan Metro 20170321.jpg|thumb|Platform 2 of [[Lanshi station]], for Guangfo Line.]]
+{{Main|Guangfo line}}
+
+Line 1, also known as the '''Guangfo line''', is a fully underground {{convert|39.6|km|mi|abbr=on}} long intercity [[rapid transit|metro]] line that connects Guangzhou and Foshan. The line is owned by Guangdong Guangfo Inter-City Co., Ltd., a subsidiary co-owned by Guangzhou Metro (51%) and FMetro (49%),<ref>{{cite web |url =http://cn.siemens.com/cms/cn/English/TS/Mobility/Press/presscontent1/Pages/Guang-fo_1.aspx |title = Siemens to supply advanced signalling systems, train control and propulsion system for Pearl River Delta Intercity Rapid Transit of Guangzhou to Foshan Section (Guangfo Metro) |publisher = [[Siemens]] |date = 30 December 2008 |access-date = 2010-10-06 |url-status = dead |archive-url = https://web.archive.org/web/20110716070955/http://cn.siemens.com/cms/cn/English/TS/Mobility/Press/presscontent1/Pages/Guang-fo_1.aspx |archive-date = 16 July 2011}}</ref><ref name="ccmetro">{{cite web |url = http://www.ccmetro.com/expert/person.aspx?id=59208 |script-title = zh:与亚运有约 促广佛同城————访广东广佛轨道交通有限公司总经理徐一平|trans-title=Interview with Xu Yiping, General Manager of Guangdong Guangfo Inter-City Co., Ltd.|author = Zhang Yuan|publisher= CCMetro.com|date = 1 June 2010|access-date = 2010-10-06|language = zh|url-status = dead|archive-url = https://web.archive.org/web/20101120201816/http://ccmetro.com/expert/person.aspx?id=59208 |archive-date = 20 November 2010}}</ref> and currently operated by [[Guangzhou Metro Corporation]]. The first section of the line, from [[Xilang station|Xilang]] to [[Kuiqi Lu station|Kuiqi Lu]] in [[Foshan]], opened for operation in November 2010. The most recent extension from Yangang to [[Lijiao station|Lijiao]] was opened on 28 December 2018. The Guangfo Line's color is <span style="color:#{{rcr|GZM|GF}};">'''yellowish green'''</span>.
+
+=== Line 2 ===
+[[File:Platform 2, Wanhua Station, Foshan Metro 20220204.jpg|thumb|Platform 2 of [[Wanhua station (Foshan Metro)|Wanhua station]], for Line 2.]]
+{{Main|Line 2 (Foshan Metro)}}
+
+Line 2 is a {{convert|32.4|km|mi|abbr=on}} long line that runs from [[Guangzhou South railway station]] to its current western terminus, [[Nanzhuang station|Nanzhuang]]. Line 2 was independently invested, constructed and operated by FMetro. The first and currently open phase of Line 2 began construction in 2014 and was opened on 28 December 2021.<ref name="Line2dayoo">{{cite web|title=定了！佛山地铁2号线12月28日开通运营！|url=https://news.dayoo.com/guangdong/202112/24/139996_54148851.htm|access-date=24 December 2021|archive-date=24 December 2021|archive-url=https://web.archive.org/web/20211224092452/https://news.dayoo.com/guangdong/202112/24/139996_54148851.htm|url-status=live}}</ref> The second phase, a {{convert|23.5|km|mi|abbr=on}} westerly extension into [[Gaoming District]] has been approved by the [[National Development and Reform Commission|NDRC]] for construction. Line 2's color is <span style="color:#{{rcr|FSM|2}};">'''red'''</span>.
+
+=== Line&nbsp;3 ===
+[[File:Dongping Platform 3 4.jpg|thumb|Platforms 3 and 4 of [[Dongping station]], for Line 3.]]
+{{Main|Line 3 (Foshan Metro)}}
+
+Line 3 currently runs {{convert|66.1|km|mi|abbr=on}} km from {{stl|FSM|Shunde College Railway Station}} in [[Shunde, Guangdong|Shunde District]] north to {{stl|FSM|Foshan University}} in [[Nanhai, Foshan|Nanhai District]]. Most of its 36 stations are underground, with 2 stations elevated. The initial section of Line 3's first phase opened on 28 December 2022. The rest of the first phase extending the line to [[Foshan University station]] opened on 23 August 2024 without a small section at [[Foshan railway station]] between {{stl|FSM|Zhongshan Park}} and {{stl|FSM|Lianhe}},<ref>{{Cite web |url=https://www.railwaygazette.com/metros/two-sections-of-foshan-line-3-open-on-the-same-day/67208.article |title=Two sections of Foshan Line 3 open on the same day |access-date=2024-08-27 |website=Railway Gazette-Metro Report International}}</ref> which opened later on 18 June 2026.<ref>{{cite web |url=https://news.southcn.com/node_54a44f01a2/3de0dd545b.shtml 
+|title=6月18日，佛山地铁3号线将全线通车 |trans-title=Foshan Metro Line 3 will be fully operational on June 18. |author=Qiu Rihua |work=[[Nanfang Daily]] |date=16 June 2026 |access-date=19 June 2026 |language=zh-Hans}}</ref> Line 3's color is <span style="color:#{{rcr|FSM|3}};">'''deep blue'''</span>.
+
+==Lines under construction and future expansions==
+===Expansion plans===
+{| class="wikitable"
+| colspan="9" |[[File:Guangzhou-Foshan Metro Diagram (Future) by Tim.svg|center|The planned urban rail transit network map of Guangzhou and Foshan in the future|680x680px]]
+|-
+! colspan="9"|Expansion plans
+|-
+! Opening
+! colspan="3" | Line
+! colspan="2" | Terminals
+! style="white-space: nowrap" | Length (km)
+! Stations
+! Status
+|-
+| style="text-align: center;" rowspan="2" |TBD
+| style="background-color: #{{rcr|Foshan Metro|3}}; width: 0.5em" |
+| style="text-align: center;" |[[Line 3 (Foshan Metro)|Line 3]]
+|Remaining section
+|{{Stl|FSM|Shunde College}}
+|{{Stl|FSM|Shunde Port}}
+|style="text-align: center;" |2.88
+| style="text-align: center;" |1
+| style="text-align: left;" |Pending
+|-
+| style="background-color: #{{rcr|Foshan Metro|4}}; width: 0.5em" |
+| style="text-align: center" | '''[[Line 4 (Foshan Metro)|Line 4]]'''
+| Phase 1
+| style="white-space: nowrap" | Beijiang Dadao
+| style="white-space: nowrap" | Gangkou Lu
+| style="text-align: center" | 55.2
+| style="text-align: center" | 33
+| style="text-align: left" |Under construction<ref>{{cite web|title=佛山地铁4号线一期工程开工建设|url=http://sino-german.foshan.gov.cn/xwzx/kx/content/post_5142767.html|access-date=2023-05-17|language=zh-Hans|publisher=中德工业服务区-佛山三龙湾科技城|date=2022-01-17}}</ref><ref>{{cite web|title=The first phase of Foshan Metro Line 4 starts construction|url=https://www.seetao.com/details/134276.html|website=Seetao|access-date=2023-05-17|date=2022-01-17}}</ref>
+|-
+| rowspan="2" style="text-align: center" |TBD<ref name=":0">{{cite web|url=https://www.ndrc.gov.cn/xxgk/zcfb/tz/202101/t20210126_1265793.html|title=国家发展改革委关于广东省佛山市城市轨道交通第二期建设规划（2021-2026年）的批复|access-date=11 September 2021|archive-date=14 December 2021|archive-url=https://web.archive.org/web/20211214100822/https://www.ndrc.gov.cn/xxgk/zcfb/tz/202101/t20210126_1265793.html|url-status=live}}</ref>
+| style="background-color: #{{rcr|Foshan Metro|11}}; width: 0.5em" |
+|style="text-align: center" |'''[[Line 11 (Foshan Metro)|Line 11]]'''
+|
+|style="white-space: nowrap" |Xijiao
+|style="white-space: nowrap" |{{stl|GZM|Hedong East}}
+|style="text-align: center" |36.3
+|style="text-align: center" |18
+| rowspan="2" style="text-align: center" | Approved by the [[National Development and Reform Commission|NDRC]]<ref name=":0" />
+|-
+| style="background-color: #{{rcr|Foshan Metro|2}}; width: 0.5em" |
+| style="text-align: center" | '''[[Line 2 (Foshan Metro)|Line 2]]'''
+| Phase II
+| style="white-space: nowrap" | Xi'an
+| style="white-space: nowrap" | {{stl|FSM|Nanzhuang}}
+| style="text-align: center" | 23.5
+| style="text-align: center" | 10
+|}
+
+==Finances==
+===Fares===
+There was a debate between Foshan and Guangzhou over fares of [[Guangfo Metro]]. The debate has since been settled as Foshan accepted Guangzhou's fare proposal.<ref>{{cite news
+|url=http://www.ycwb.com/epaper/ycwb/html/2010-08/28/content_911327.htm
+|script-title=zh:广佛地铁全程票价6元
+|newspaper=[[Yangcheng Evening News]]
+|date=28 August 2010
+|access-date=2010-10-07
+|language=zh
+|archive-date=31 August 2010
+|archive-url=https://web.archive.org/web/20100831052452/http://www.ycwb.com/ePaper/ycwb/html/2010-08/28/content_911327.htm
+|url-status=live
+}}</ref> FMetro gave out 16,000 tickets for free when it first began operating in November 2010.<ref>{{cite web
+|url=http://www.lifeofguangzhou.com/node_10/node_37/node_85/2010/07/28/128029365778783.shtml
+|title=Guangzhou-Foshan Metro Line Opens This November
+|publisher=Life of Guangzhou
+|date=27 July 2010
+|access-date=2010-10-07
+|archive-date=4 March 2012
+|archive-url=https://web.archive.org/web/20120304085902/http://www.lifeofguangzhou.com/node_10/node_37/node_85/2010/07/28/128029365778783.shtml
+|url-status=live
+}}</ref>
+
+{| class="wikitable sortable"
+! Distance (km) !! Fares (RMB)
+|-
+|0~4 ||2 [[RMB]] for first {{convert|4|km|mi|abbr=on}}
+|-
+|4~12 ||+1 [[RMB]] for each {{convert|4|km|mi|abbr=on}}
+|-
+|12~24 ||+1 [[RMB]] for each {{convert|8|km|mi|abbr=on}}
+|-
+|over 24 ||+1 [[RMB]] for each {{convert|8|km|mi|abbr=on}}
+|}
+Sources: <ref>{{Cite web |title=佛山地铁票务指引
+|url=https://www.fmetro.net/upload/main/contentmanage/article/image/2025/04/30/54e0f547a0f5477a8d52c0589f25dedd.png}}</ref>
+
+===Issues===
+Low ridership and a lack of alternative revenue (over 75% of 2024 income came from fares, while other cities in China have greater revenue shares from real estate and commercial operations around stations) have led to the system running continual losses despite government subsidies. This led to Foshan Metro group cutting operating hours and train frequencies on Line 2 in March 2025, which were later extended to all lines in May along with powering off some escalators and lights as well as setting air-conditioning to "energy-saving mode".<ref>{{cite web|first1=Yiru|last1=Chen|access-date=2025-05-22|title=Lights Out: Foshan’s Metro Cuts Power to Slash Operating Costs|url=https://www.sixthtone.com/news/1017121|date=21 May 2025|website=Sixth Tone}}</ref>
+
+==Supplementary tram lines==
+=== Gaoming Tram Line 1 ===
+{{Main|Gaoming Tram}}
+
+=== Nanhai Tram Line 1 ===
+{{Excerpt|Line 1 (Nanhai Tram)}}
+
+==See also==
+* [[Guangzhou Metro]]
+* [[Dongguan Rail Transit]]
+* [[Shenzhen Metro]]
+* [[MTR|Hong Kong MTR]]
+* [[List of rapid transit systems]]
+* [[List of metro systems]]
+* [[Urban rail transit in China]]
+* [[Metro systems by annual passenger rides]]
+
+==References==
+{{Reflist|30em}}
+
+==External links==
+{{commons category|Foshan Metro}}
+* [http://www.fmetro.net/ FMetro]
+* [http://www.urbanrail.net/as/cn/guan/guangzhou.htm Urbanrail Page on Guangzhou and Foshan Metro]
+
+{{Northern Guangdong transit}}
+{{Guangzhou and Foshan Metro lines}}
+{{FMetro|line1=yes|line2=yes|line3=yes}}
+{{Rapid transit in the People's Republic of China}}
+{{Rapid transit in Asia}}
+
+[[Category:Foshan Metro| ]]
+[[Category:Rapid transit in China]]
+[[Category:Rail transport in Guangdong]]
+[[Category:Underground rapid transit in China]]
+[[Category:2010 establishments in China]]
+[[Category:Railway lines opened in 2010]]
+[[Category:2010 in Foshan]]

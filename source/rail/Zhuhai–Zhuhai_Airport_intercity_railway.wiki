@@ -1,0 +1,167 @@
+{{Short description|Railway in China}}
+{{Infobox rail line
+| box_width                       = 
+| name                            = Zhuhai–Zhuhai Airport intercity railway
+| native_name                     = 珠机城际铁路
+| native_name_lang                = zh
+| color                           = 
+| logo                            = 
+| logo_width                      = 
+| logo_alt                        = 
+| image                           = CRH6A-A 0646 and 0652 at Jingwan Railway Station 20240225.jpg
+| image_width                     = 
+| image_alt                       = 
+| caption                         = [[China Railway CRH6|CRH6A-A]] trains at Jingwan station
+| type                            = [[Regional rail]]
+| system                          = [[Pearl River Delta Metropolitan Region intercity railway]]
+| status                          = Operational
+| locale                          = [[Zhuhai]], [[Guangdong]], China
+| start                           = {{stl|CR|Zhuhai}}
+| end                             = {{stl|CR|Zhuhai Airport}}
+| stations                        = 
+| routes                          = 
+| daily_ridership                 = 
+| ridership2                      = 
+| open                            = {{Start date and age|df=y|2020|8|18}} (Phase 1)<br>{{Start date and age|df=y|2024|2|3}} (Phase 2)
+| planopen                        = 
+| close                           = 
+| owner                           = 
+| operator                        = [[China Railway Guangzhou Group]]
+| character                       = 
+| depot                           = 
+| stock                           = 
+| linelength                      = 39.475 km (full line)
+| tracklength                     = 
+| tracks                          = 
+| gauge                           = {{track gauge|sg|al=on}}
+| load_gauge                      = 
+| minradius                       = 
+| maxincline                      = 
+| routenumber                     = 
+| electrification                 = 
+| speed                           = <!-- {{convert|160|km/h|mph|0|abbr=on}} -->
+| elevation                       = 
+| website                         = 
+| map                             = 
+| map_state                       = 
+}}
+
+[[File:Zhuhai Chimelong track.jpg|thumb|Zhuhai to Zhuhai Airport railway track under construction.]]
+'''Zhuhai–Zhuhai Airport intercity railway''', also known as the '''Zhuji intercity railway''', is a [[regional rail|regional railway]] in [[Zhuhai]]. The Phase 1 runs from [[Zhuhai railway station]] to [[Zhuhai Changlong railway station]], while Phase 2 terminates at [[Zhuhai Jinwan Airport]]. It is operated by [[China Railway Guangzhou Group]]. The railway is an extension of the [[Guangzhou–Zhuhai intercity railway]].
+
+The construction of the railway will be split into two stages: Phase 1 from {{stl|CR|Zhuhai}} to {{stl|CR|Zhuhai Changlong}}.<ref name=Changlong /> Phase 1 started operation on 18 August 2020 (except {{stl|CR|Wanzai}}).<ref name=z>{{cite web|title=粤港澳大湾区又有新线开通！珠机城际铁路开始售票|url=http://news.ycwb.com/2020-08/17/content_1072910.htm|work=羊城晚报|date=2020-08-17}}</ref><ref>{{Cite web|title=今日开通！可直达珠海横琴了_澳门|url=https://www.sohu.com/a/413718795_161795|access-date=2020-08-18|website=[[Sohu]]|archive-date=December 11, 2024|archive-url=https://web.archive.org/web/20241211135831/http://www.sohu.com/a/413718795_161795|url-status=live|language=en}}</ref> Phase 2 from {{stl|CR|Zhuhai Changlong}} to {{stl|CR|Zhuhai Airport}} started operation on 3 February 2024 (except {{stl|CR|Hezhou South}}).<ref>{{cite web|title=珠机城际二期隧道工程即将全面开建|url=http://kb.southcn.com/content/2018-07/16/content_182600520.htm|website=SouthCN|publisher=Nanfang|access-date=24 March 2019}}</ref>
+
+==Stations==
+{| class="wikitable"
+! Station Name
+! Chinese
+! colspan="2"| Distance<br>{{small|km}}
+! [[Pearl River Delta Metropolitan Region Intercity Railway|Pearl River Delta intercity railway]] transfers/connections
+! [[Urban rail transit in China|Metro]]<br>transfers/connections
+! Location
+|- style = "background:#{{rcr|PRDIR|Zhuji}}; height: 2pt"
+| colspan = "7" |
+|-
+| {{stl|CR|Zhuhai}}
+| {{large|{{lang|zh-cn|珠海}}}}
+| 0.00
+| 0.00
+| {{rint|PRD|GZ}}
+|
+| rowspan="4"|[[Xiangzhou District, Zhuhai|Xiangzhou]]
+|-
+| {{stl|CR|Wanzai North}} {{small|(''Wanzaibei'')}}
+| {{large|{{lang|zh-cn|湾仔北}}}}
+|
+| 
+| 
+|
+|-bgcolor="lightgrey"
+| ''{{stl|CR|Wanzai}}'' <sup>a</sup>
+| {{large|{{lang|zh-cn|湾仔}}}}
+|
+| 
+|
+|{{rint|macau|Taipa}} ''([[Barra station]], via undersea tunnel)''
+|-
+| {{stl|CR|Shizimen}}
+| {{large|{{lang|zh-cn|十字门}}}}
+|
+| 
+| 
+|
+|-bgcolor="lightgrey"
+| ''{{stl|CR|Hengqin North}}'' {{small|(''Hengqinbei'')}} <sup>b</sup>
+| {{large|{{lang|zh-cn|横琴北}}}}
+|
+| 
+| 
+|
+| bgcolor=#f8f9fa rowspan="4"|{{ill|Guangdong-Macao In-Depth Cooperation Zone in Hengqin|zh|橫琴粵澳深度合作區}}
+|-
+| {{stl|CR|Hengqin}}
+| {{large|{{lang|zh-cn|横琴}}}}
+|
+| 
+| 
+| {{rint|macau|Hengqin}}
+|-
+| {{stl|CR|Zhuhai Changlong}}
+| {{large|{{lang|zh-cn|珠海长隆}}}}<ref name=Changlong>{{cite web|title=开始试运行！珠机城际离开通不远啦|url=http://mp.weixin.qq.com/s?__biz=MzU1Njg0OTExOA==&mid=2247502931&idx=1&sn=a5f815c953d0b707af5a319b5242df73&chksm=fc3c4ee2cb4bc7f475ca4c5eecba3f1593790607d533cec3a3c91d57c59f8ac5d423ad8b1b96#rd|access-date=2020-08-16}}</ref>
+|
+| 16.86
+| 
+| 
+|-bgcolor="lightgrey"
+| ''{{stl|CR|Jingwan}}'' <sup>b</sup>
+| {{large|{{lang|zh-cn|井湾}}}}<ref>{{cite web|title=[广东]提前一年！珠机城际二期三灶隧道盾构区间实现双线贯通|url=http://www.mot.gov.cn/difangxinwen/xxlb_fabu/fbpd_guangdong/202007/t20200730_3443325.html|date=2020-07-30|access-date=2020-08-16|archive-date=2020-09-02|archive-url=https://web.archive.org/web/20200902141252/http://www.mot.gov.cn/difangxinwen/xxlb_fabu/fbpd_guangdong/202007/t20200730_3443325.html|url-status=dead}}</ref>
+|
+| 
+| 
+|
+|- bgcolor="lightgrey"
+| ''{{stl|CR|Hezhou South}}'' {{small|(''Hezhounan'')}} <sup>c</sup>
+| {{large|{{lang|zh-cn|鹤洲南}}}}
+|
+| 
+| 
+|
+| bgcolor=#f8f9fa rowspan="3"| [[Jinwan District|Jinwan]]
+|-
+| {{stl|CR|Sanzao East}} {{small|(''Sanzaodong'')}}
+| {{large|{{lang|zh-cn|三灶东}}}}
+|
+| 
+| 
+|
+|-
+| {{stl|CR|Zhuhai Airport}}
+| {{large|{{lang|zh-cn|珠海机场}}}}
+|
+| 
+| <!-- {{RouteBox|GFJZ|Guangzhou–Foshan–Jiangmen–Zhuhai intercity railway|#{{rcr|CRH|intercity}}}} -->
+| 
+|- style = "background:#{{rcr|PRDIR|Zhuji}}; height: 2pt"
+| colspan = "7" |
+|}
+
+<sup>a: Yet to be opened</sup>
+
+<sup>b: Suspended operation since 26 February 2024.</sup>
+	
+<sup>c: Reserved</sup>
+
+==References==
+{{Reflist}}
+{{Western Guangdong & Macau transit}}
+{{PRDIR lines}}
+
+{{DEFAULTSORT:Zhuhai-Zhuhai Airport intercity railway}}
+[[Category:Rail transport in Guangdong]]
+[[Category:Transport in Zhuhai]]
+[[Category:Railway lines opened in 2020]]
+[[Category:Railway lines in China]]
+
+
+{{PRChina-rail-transport-stub}}
+{{Zhuhai-geo-stub}}

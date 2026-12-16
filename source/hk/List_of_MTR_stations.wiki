@@ -1,0 +1,434 @@
+{{Short description|Hong Kong rapid transit system stations}}
+{{for|a list of MTR Light Rail stops|Light Rail (MTR)#Stops and routes}}
+{{Use Hong Kong English|date=July 2014}}
+{{Use dmy dates|date=July 2014}}
+[[File:Hong Kong Railway Route Map en.svg|thumb|400px|right|The MTR system map]]
+
+The [[MTR]], the [[rapid transit]] system of [[Hong Kong]], encompasses 10 [[passenger rail terminology#Heavy rail|heavy rail]] lines and 98 stations as of August 2022. The following list sorts the stations according to their service line. In addition to the 98 [[metro station|metro stations]] listed on this page, the MTR system also consists of 68 [[Light Rail (MTR)|light rail stops]] and one [[high-speed rail]] terminus in the city.<ref>{{cite web|url=http://www.starproperty.my/PropertyScene/TheStarOnlineHighlightBox/9847/0/0|title=Hong Kong Mass Transit Railway system poised for bigger growth|last=Low|first=Christina|date=27 January 2011|access-date=12 November 2011|url-status=dead|archive-url=https://web.archive.org/web/20120325075958/http://www.starproperty.my/PropertyScene/TheStarOnlineHighlightBox/9847/0/0|archive-date=25 March 2012|df=dmy-all}}</ref>
+
+The current system was formed after the merger with the [[Kowloon–Canton Railway]] on 2 December 2007, when the operations of the [[East Rail line]], the [[West Rail line]], the [[Ma On Shan line]] and the [[Light Rail (Hong Kong)|Light Rail system]] were transferred to the [[MTR Corporation]]. Serving exclusively the northwestern [[New Territories]], the light rail network comprises 12 routes, serving 68 stops. The network is being expanded and several new lines are being proposed.
+
+==East Rail line==
+{|class="wikitable sortable"
+|+ {{rcb|MTR|East Rail|yes}}
+! class="unsortable"|[[Livery]]
+! Name
+! class="unsortable"|Photo
+! Connections
+! [[Districts of Hong Kong|District]]
+! data-sort-type="date" | Opened
+! Code
+! class="unsortable"|Notes
+|-
+| style="background:#0060C0;" | || [[Admiralty station (MTR)|Admiralty]]<br>{{lang|zh-hk|金鐘}} || [[File:Admiralty Station platforms 2022 05 part17.jpg|100px]] || {{rcb|MTR|Island|yes}}<br />{{rcb|MTR|Tsuen Wan|yes}}<br />{{rcb|MTR|South Island|yes}} || [[Central and Western District|Central and Western]] || 12 February 1980 || ADM ||
+|-
+| style="background: #94A8B0;" | || [[Exhibition Centre station (MTR)|Exhibition Centre]]<br>{{lang|zh-hk|會展}} || [[File:Exhibition Centre Station platforms 2022 05 part1.jpg|100px]] || || [[Wan Chai District|Wan Chai]] || 15 May 2022 || EXC ||
+|-
+| style="background:#F08080;" | || [[Hung Hom station|Hung Hom]]<br>{{lang|zh-hk|紅磡}}<br /><small>''formerly Kowloon''</small> || [[File:Hung Hom Station East Rail Line platforms 2023 12 part1.jpg|100px]] || {{rcb|MTR|Tuen Ma|yes}}|| rowspan="2" | [[Yau Tsim Mong District|Yau Tsim Mong]]/[[Kowloon City District|Kowloon City]] || 30 November 1975 || HUH || {{efn|It was first called Kowloon station and the terminus of Kowloon–Canton Railway, replacing the old Kowloon station (terminus) at Tsim Sha Tsui. Kowloon station was formally renamed as Hung Hom station in February/March 1996.<ref>KCRC documents{{vague|date=July 2014}}; exact date of name change is subject to further research</ref>}}
+|-
+| bgcolor="#006400" | || [[Mong Kok East station|Mong Kok East]]<br>{{lang|zh-hk|旺角東}}<br /><small>''formerly Mong Kok, Yaumati''</small> || [[File:Mong Kok East Station platforms 2024 12 part3.jpg|100px]]|| || 1 October 1910|| MKK ||{{efn|Originally called Yau Ma Ti Station; first renamed as Mong Kok Station on 1 January 1969, redeveloped and partially re-opened on 3 May 1982, and further renamed as Mong Kok East Station on 2 December 2007.<ref>''Kung Sheung Daily News'', 1 January 1969</ref><ref>''Kung Sheung Daily News'', 30 April 1982</ref><ref>''Wah Kiu Yat Po'', 30 April 1982</ref>}}{{efn|name=MOK-MKK|[[Mong Kok East station]] of the [[East Rail line]] and [[Mong Kok station]] of the [[Tsuen Wan line]] and [[Kwun Tong line]] are not physically connected. There is pedestrian transfer via a footbridge; the journey time is approximately 10–15 minutes on foot.}}
+|-
+| style="background:#0088DD;" | || [[Kowloon Tong station|Kowloon Tong]]<br>{{lang|zh-hk|九龍塘}} || [[File:Kowloon Tong Station East Rail Line platforms 2024 12 part3.jpg|100px]] || {{rcb|MTR|Kwun Tong|yes}} || [[Sham Shui Po District|Sham Shui Po]]/[[Kowloon City District|Kowloon City]] || 4 May 1982 || KOT || <ref>''Tai Kung Po'', 5 May 1982</ref>
+|-
+| style="background:#05117E;" | || [[Tai Wai station|Tai Wai]]<br>{{lang|zh-hk|大圍}} || [[File:Tai Wai Station East Rail Line platforms 2024 05 part1.jpg|100px]] || {{rcb|MTR|Tuen Ma|yes}} || rowspan="5" | [[Sha Tin District|Sha Tin]] || 15 August 1983 || TAW ||
+|-
+| style="background:#C882B0;" | || [[Sha Tin station|Sha Tin]]<br>{{lang|zh-hk|沙田}} || [[File:Sha Tin Station platforms 2024 10 part2.jpg|100px]] || || 1 October 1910 || SHT ||
+|-
+| style="background:#FFA500;" | || [[Fo Tan station|Fo Tan]]<br>{{lang|zh-hk|火炭}} || [[File:Fo Tan Station platforms 2024 10 part1.jpg|100px]] || || 15 February 1985 || FOT || {{efn|name=Racecourse}}
+|-
+| style="background:#33AA99;" | || [[Racecourse station (MTR)|Racecourse]]<br>{{lang|zh-hk|馬場}} || [[File:Racecourse Station platforms 2023 10 part1.jpg|100px]] || || 7 October 1978 || RAC || {{efn|Racecourse station was opened to tie in with the opening of the new [[Shatin Racecourse]] on that date. The station was upgraded and reopened on 1 October 1985 to tie in with the opening of a new grandstand at the racecourse.<ref>''Kung Sheung Daily News'', 8 October 1978</ref><ref>''Tai Kung Po'', 8 October 1978</ref><ref>1985 KCRC Annual Report</ref>}}{{efn|name=Racecourse|[[Fo Tan station|Fo Tan]] and [[Racecourse station (MTR)|Racecourse]] are parallel stations. Racecourse station is only open when [[horseracing]] or a special event is held at [[Sha Tin Racecourse]].}}
+|-
+| style="background:#AACCDD;" | || [[University station (MTR)|University]]<br>{{lang|zh-hk|大學}}<br /><small>''formerly Ma Liu Shui''</small> || [[File:University Station platforms 2025 04 part2.jpg|100px]] || || 24 September 1956 || UNI || {{efn|Its forerunner was Ma Liu Shui station, which was renamed as University station on 1 January 1967. University station was rebuilt and moved slightly seawards to tie in with KCR electrification, and was opened on 26 April 1983.<ref>''Tai Kung Po'', 15 September 1956</ref><ref>''Tai Kung Po'', 11 December 1966</ref><ref>''Kung Sheung Daily News'', 27 April 1983</ref>}}
+|-
+| style="background:#9370DB;" | || [[Tai Po Market station|Tai Po Market]]<br>{{lang|zh-hk|大埔墟}} || [[File:Tai Po Market Station platforms 2024 07 part1.jpg|100px]] || || rowspan="2" | [[Tai Po District|Tai Po]] || 7 April 1983 || TAP || {{efn|The current station is a new station to reprovision an old one. The new one is about {{convert|0.8|km|mi}} south of the old one. The old Tai Po Market station started off as a temporary flag station at KCR's opening on 1 October 1910.<ref name="KCR1910rep">Kowloon-Canton Railway Annual Report for 1910</ref> On 11 November of the same year, it was turned into a passenger station.<ref>KCR timetable of 11 November 1910 (Gazette No. S 260) showing Tai Po Market Station for the first time, whereas the previous one did not show Tai Po Market Station</ref> Tai Po Market station was then built into a Chinese Style station in 1913, discontinued as a railway station on 6 April 1983,<ref>''Kung Sheung Daily News'', 31 March 1983</ref> and re-opened as the [[Hong Kong Railway Museum]] on 20 December 1985.<ref name="KCR1910rep" /><ref>KCR Annual Report for 1913</ref>}}
+|-
+| style="background:#E2C93A;" | || [[Tai Wo station|Tai Wo]]<br>{{lang|zh-hk|太和}} || [[File:Tai Wo Station platforms 2024 09 part1.jpg|100px]] || || 9 May 1989 || TWO ||
+|-
+| style="background:#9ACD32;" | || [[Fanling station|Fanling]]<br>{{lang|zh-hk|粉嶺}} || [[File:Fanling Station platforms 2024 05 part1.jpg|100px]] || || rowspan="3" | [[North District, Hong Kong|North]] || 1 October 1910 || FAN ||
+|-
+| style="background:#F6A600;" | || [[Sheung Shui station|Sheung Shui]]<br>{{lang|zh-hk|上水}} || [[File:Sheung Shui Station platforms 2024 11 part1.jpg|100px]] || || 16 May 1930 || SHS ||
+|-
+| style="background: #90EE90;"| || [[Lo Wu station|Lo Wu]]<br>{{lang|zh-hk|羅湖}} || [[File:Lo Wu Station platforms 2025 03 part1.jpg|100px]] || {{rail icon|SZM}} [[Shenzhen Metro]]<br/>{{rcb|SZM|1|yes}} || 14 October 1949 || LOW || {{efn|A temporary station was actually set up at Lo Wu from the first day of Kowloon Canton Railway operations of 1 October 1910.<ref>Kowloon-Canton Railway Annual Report for 1910, page R3: "At Lo Wu, a temporary station was built to serve until the Chinese Section is open for traffic, when all trains will run to the Junction Station at Sam Chun [Shenzhen] on the Frontier."</ref> 14 October 1949 was when through-train service to Mainland China was stopped after the Communist capture of Canton on the same day, and since then, passengers to the Mainland have had to get off the train at Lo Wu and cross the Lo Wu Bridge to take another (Chinese) train to Guangzhou from Shenzhen. Lo Wu Station has since gradually developed from a "border halt" (in the words of the 1949/50 KCR Annual Report) into a proper terminal station.}}
+|-
+| style="background:#A2D0B9;"| || [[Lok Ma Chau station|Lok Ma Chau]]<br>{{lang|zh-hk|落馬洲}} || [[File:Lok Ma Chau Station platforms 2023 11 part2.jpg|100px]] || {{rail icon|SZM}} Shenzhen Metro<br/>{{rcb|SZM|4|yes}}, {{rcb|SZM|10|yes}} ||[[Yuen Long District|Yuen Long]] || 15 August 2007 || LMC || {{efn|name=LMC spur|[[Kwu Tung station|Kwu Tung]] and [[Lok Ma Chau station|Lok Ma Chau]] are stations on the [[Lok Ma Chau Spur Line]], a branch from [[Sheung Shui station]] of the [[East Rail line]]. Kwu Tung is proposed.}}
+|}
+
+==Kwun Tong line==
+{|class="wikitable sortable"
+|+ {{rcb|MTR|Kwun Tong|yes}}
+! class="unsortable"|[[Livery]]
+! Name
+! class="unsortable"|Photo
+! Connections
+! [[Districts of Hong Kong|District]]
+! data-sort-type="date" | Opened
+! Code
+! class="unsortable"|Notes
+|-
+| style="background:#AECFF0;"| || [[Whampoa station|Whampoa]]<br>{{lang|zh-hk|黃埔}} || [[File:Whampoa Station platforms 2021 07 part1.jpg|100px]] [[File:Whampoa Station platforms 2023 01 part1.jpg|100px]] [[File:Whampoa Station platforms 2023 11 part1.jpg|100px]]|| || rowspan="2" | [[Kowloon City District|Kowloon City]] || rowspan="2" | 23 October 2016 || WHA ||
+|-
+| style="background:#A2CF5A;"| || [[Ho Man Tin station|Ho Man Tin]]<br>{{lang|zh-hk|何文田}} || [[File:Ho Man Tin Station 2021 06 part1.jpg|100px]] [[File:Ho Man Tin Station Kwun Tong Line platforms 2022 05 part1.jpg|100px]] [[File:Ho Man Tin Station Kwun Tong Line platforms 2024 10 part1.jpg|100px]] || {{rcb|MTR|Tuen Ma|yes}}|| HOM ||
+|-
+| style="background:#CCCCCC;"| || [[Yau Ma Tei station|Yau Ma Tei]]<br>{{lang|zh-hk|油麻地}}<br /><small>''formerly Waterloo''</small> || [[File:Yau Ma Tei Station Kwun Tong Line platforms 2022 05 part3.jpg|100px]] || rowspan="3" | {{rcb|MTR|Tsuen Wan|yes}} || rowspan="3" | [[Yau Tsim Mong District|Yau Tsim Mong]] || 22 December 1979 || YMT || 
+|-
+| style="background:#F3252E;"| || [[Mong Kok station|Mong Kok]]<br>{{lang|zh-hk|旺角}}<br /><small>''formerly Argyle''</small> || [[File:Mong Kok Station platforms 2022 05 part2.jpg|100px]] || 31 December 1979 || MOK || {{efn|name=MOK-MKK}}
+|-
+| style="background:#8B668B;"| || [[Prince Edward station|Prince Edward]]<br>{{lang|zh-hk|太子}} || [[File:Prince Edward Station platforms 2022 05 part2.jpg|100px]] || 10 May 1982 || PRE ||
+|-
+| style="background:#669933;"| || [[Shek Kip Mei station|Shek Kip Mei]]<br>{{lang|zh-hk|石硤尾}} || [[File:Shek Kip Mei Station Kwun Tong Line platforms 2021 08 part1.jpg|100px]] [[File:Shek Kip Mei Station platforms 2022 05 part1.jpg|100px]] || || [[Sham Shui Po District|Sham Shui Po]] || rowspan="9" | 1 October 1979 || SKM ||
+|-
+| style="background:#0088DD;"| || [[Kowloon Tong station|Kowloon Tong]]<br>{{lang|zh-hk|九龍塘}} || [[File:Kowloon Tong Station Kwun Tong Line platforms 2021 08 part1.jpg|100px]] [[File:Kowloon Tong Station Kwun Tong Line platforms 2022 05 part1.jpg|100px]] [[File:Kowloon Tong Station Kwun Tong Line platforms 2024 10 part2.jpg|100px]] || {{rcb|MTR|East Rail|yes}} || [[Sham Shui Po District|Sham Shui Po]]/[[Kowloon City District|Kowloon City]] || KOT ||
+|-
+| style="background:#669933;"| || [[Lok Fu station|Lok Fu]]<br>{{lang|zh-hk|樂富}} || [[File:Lok Fu Station platforms 2022 04 part1.jpg|100px]] || || rowspan="3" | [[Wong Tai Sin District|Wong Tai Sin]] || LOF ||
+|-
+| style="background:yellow;"| || [[Wong Tai Sin station|Wong Tai Sin]]<br>{{lang|zh-hk|黃大仙}} || [[File:Wong Tai Sin Station platforms 2022 04 part1.jpg|100px]] || || WTS ||
+|-
+| style="background:black;"| || [[Diamond Hill station|Diamond Hill]]<br>{{lang|zh-hk|鑽石山}} || [[File:Diamond Hill Station Kwun Tong Line platforms 2021 06 part1.jpg|100px]] [[File:Diamond Hill Station Kwun Tong Line platforms 2025 06 part2.jpg|100px]] || {{rcb|MTR|Tuen Ma|yes}} || DIH ||
+|-
+|style="background: #406080; background-image: linear-gradient(to bottom, #406080, #406080, #406080, #406080, #406080, #406080, #406080, #406080, #700000, #700000, #BC6020, #BC6020, #D8C860, #D8C860, #4C6C40, #4C6C40, #4060A0, #4060A0, #444054, #444054, #406080, #406080, #406080, #406080, #406080, #406080, #406080, #406080);;"| || [[Choi Hung station|Choi Hung]]<br>{{lang|zh-hk|彩虹}} || [[File:Choi Hung Station platforms 2021 07 part1.jpg|100px]] || || [[Wong Tai Sin District|Wong Tai Sin]]/[[Kwun Tong District|Kwun Tong]] || CHH ||
+|-
+| style="background:#DD0000;"| || [[Kowloon Bay station|Kowloon Bay]]<br>{{lang|zh-hk|九龍灣}} || [[File:Kowloon Bay Station 2021 03 part2.jpg|100px]] || || rowspan="5" | [[Kwun Tong District|Kwun Tong]] || KOB ||
+|-
+| style="background:#32CD32;"| || [[Ngau Tau Kok station|Ngau Tau Kok]]<br>{{lang|zh-hk|牛頭角}} || [[File:Ngau Tau Kok Station 2021 03 part1.jpg|100px]] || || NTK ||
+|-
+| style="background:white;"| || [[Kwun Tong station|Kwun Tong]]<br>{{lang|zh-hk|觀塘}} || [[File:Kwun Tong Station platforms 2022 05 part1.jpg|100px]] || || KWT ||
+|-
+| style="background:#0000AA;"| || [[Lam Tin station|Lam Tin]]<br>{{lang|zh-hk|藍田}} || [[File:Lam Tin Station platforms 2022 05 part1.jpg|100px]] || || 1 October 1989 || LAT ||
+|-
+| style="background:#FFF000;"| || [[Yau Tong station|Yau Tong]]<br>{{lang|zh-hk|油塘}} || [[File:Yau Tong Station platforms 2021 08 part2.jpg|100px]] || rowspan="2" | {{rcb|MTR|Tseung Kwan O|yes}} || 4 August 2002 || YAT ||
+|-
+| style="background:#F3F705;"| || [[Tiu Keng Leng station|Tiu Keng Leng]]<br>{{lang|zh-hk|調景嶺}} || [[File:Tiu Keng Leng Station platforms 2022 12 part2.jpg|100px]] || [[Sai Kung District|Sai Kung]] || 18 August 2002 || TIK ||
+|}
+
+==Tsuen Wan line==
+{|class="wikitable sortable"
+|+ {{rcb|MTR|Tsuen Wan|yes}}
+! class="unsortable"|[[Livery]]
+! Name
+! class="unsortable"|Photo
+! Connections
+! [[Districts of Hong Kong|District]]
+! data-sort-type="date" | Opened
+! Code
+! class="unsortable"|Notes
+|-
+| style="background:#BB2200;"| || [[Tsuen Wan station|Tsuen Wan]]<br>{{lang|zh-hk|荃灣}} || [[File:Tsuen Wan Station platforms 2021 08 part2.jpg|100px]]|| || [[Tsuen Wan District|Tsuen Wan]] || rowspan="5" | 10 May 1982 || TSW || {{efn|[[Tsuen Wan station]] of the [[Tsuen Wan line]] and [[Tsuen Wan West station]] of the [[Tuen Ma line]] are not physically linked, but [[Public light bus|green public light bus]] route 95K (free transfer with an immediate Tuen Ma line journey record on the [[Octopus card]]) connects the two stations. It normally takes 15-20 minutes to go to Tsuen Wan West station on foot.}}
+|-
+| style="background:#9ACD32;"| || [[Tai Wo Hau station|Tai Wo Hau]]<br>{{lang|zh-hk|大窩口}} || [[File:Tai Wo Hau Station platforms 2021 08 part2.jpg|100px]] [[File:Tai Wo Hau Station platforms 2023 05 part2.jpg|100px]]|| || [[Kwai Tsing District|Kwai Tsing]]/[[Tsuen Wan District|Tsuen Wan]] || TWH ||
+|-
+| style="background:#F1CC00;"| || [[Kwai Hing station|Kwai Hing]]<br>{{lang|zh-hk|葵興}} || [[File:Kwai Hing Station platforms  2021 08 part2.jpg|100px]] || || rowspan="3" | [[Kwai Tsing District|Kwai Tsing]] || KWH ||
+|-
+| style="background:#208020;"| || [[Kwai Fong station|Kwai Fong]]<br>{{lang|zh-hk|葵芳}} || [[File:Kwai Fong Station platforms 2021 08 part2.jpg|100px]] || || KWF ||
+|-
+| style="background:#BB2200;"| || [[Lai King station|Lai King]]<br>{{lang|zh-hk|荔景}} ||  [[File:Lai King Station platforms 2022 05 part1.jpg|100px]] [[File:Lai King Station upper layer platforms 2024 05 part5.jpg|100px]] || {{rcb|MTR|Tung Chung|yes}} || LAK ||
+|-
+| style="background:#0088DD;"| || [[Mei Foo station|Mei Foo]]<br>{{lang|zh-hk|美孚}}<br /><small>''formerly Lai Wan''</small> || [[File:Mei Foo Station Tsuen Wan Line platforms 2024 05 part2.jpg|100px]] || {{rcb|MTR|Tuen Ma|yes}}|| rowspan="4" | [[Sham Shui Po District|Sham Shui Po]] || rowspan="4" | 17 May 1982 || MEF ||
+|-
+| style="background:#E04400;"| || [[Lai Chi Kok station|Lai Chi Kok]]<br>{{lang|zh-hk|荔枝角}} || [[File:Lai Chi Kok Station platforms 2022 05 part2.jpg|100px]] || || LCK ||
+|-
+| style="background:#DAA520;"| || [[Cheung Sha Wan station|Cheung Sha Wan]]<br>{{lang|zh-hk|長沙灣}} || [[File:Cheung Sha Wan Station platforms 2022 05 part2.jpg|100px]] || || CSW ||
+|-
+| style="background:#005533;"| || [[Sham Shui Po station|Sham Shui Po]]<br>{{lang|zh-hk|深水埗}} || [[File:Sham Shui Po Station platforms 2022 05 part2.jpg|100px]] || || SSP ||
+|-
+| style="background:#8B668B;"| || [[Prince Edward station|Prince Edward]]<br>{{lang|zh-hk|太子}} || [[File:Prince Edward Station platforms 2022 05 part1.jpg|100px]] || rowspan="3" | {{rcb|MTR|Kwun Tong|yes}} || rowspan="5" | [[Yau Tsim Mong District|Yau Tsim Mong]] || 10 May 1982 || PRE ||
+|-
+| style="background:#F3252E;"| || [[Mong Kok station|Mong Kok]]<br>{{lang|zh-hk|旺角}}<br /><small>''formerly Argyle''</small> || [[File:Mong Kok Station platforms 2022 05 part1.jpg|100px]] || 31 December 1979 || MOK || {{efn|name=MOK-MKK}}
+|-
+| style="background:#CCCCCC;"| || [[Yau Ma Tei station|Yau Ma Tei]]<br>{{lang|zh-hk|油麻地}}<br /><small>''formerly Waterloo''</small> || [[File:Yau Ma Tei Station 2016 10 part2.jpg|100px]] || 22 December 1979 || YMT ||
+|-
+| style="background:#4CBB17;"| || [[Jordan station|Jordan]]<br>{{lang|zh-hk|佐敦}} || [[File:Jordan Station 2020 07 part2.jpg|100px]] || || rowspan="2" | 16 December 1979 || JOR ||
+|-
+| style="background:yellow;"| || [[Tsim Sha Tsui station|Tsim Sha Tsui]]<br>{{lang|zh-hk|尖沙咀}} || [[File:Tsim Sha Tsui Station 2021 05 part2.jpg|100px]] || <small>Transfer to {{rcb|MTR|Tuen Ma|yes}}<br />via [[East Tsim Sha Tsui station]]</small> || TST ||
+|-
+| style="background:#0060C0;"| || [[Admiralty station (MTR)|Admiralty]]<br>{{lang|zh-hk|金鐘}} || [[File:Admiralty Station 2018 01 part2.jpg|100px]] || {{rcb|MTR|Island|yes}}<br />{{rcb|MTR|South Island|yes}}<br />{{rcb|MTR|East Rail|yes}} || rowspan="2" | [[Central and Western District|Central and Western]] || rowspan="2" | 12 February 1980 || ADM ||
+|-
+| style="background:#663333;"| || [[Central station (MTR)|Central]]<br>{{lang|zh-hk|中環}}<br /><small>''formerly Chater''</small> || [[File:Central Station 2018 01 part3.jpg|100px]] || {{rcb|MTR|Island|yes}}<br /><small>Transfer to {{rcb|MTR|Tung Chung|yes}} and {{rcb|MTR|Airport Express|yes}}<br />via [[Hong Kong station]]</small>|| CEN ||
+|}
+
+==Island line==
+{|class="wikitable sortable"
+|+ {{rcb|MTR|Island|yes}}
+! class="unsortable"|[[Livery]]
+! Name
+! class="unsortable"|Photo
+! Connections
+! [[Districts of Hong Kong|District]]
+! data-sort-type="date" | Opened
+! Code
+|-
+| style="background:#95D0D0;"| || [[Kennedy Town station|Kennedy Town]]<br>{{lang|zh-hk|堅尼地城}} || [[File:Kennedy Town Station platforms 2022 05 part1.jpg|100px]] || || rowspan="6" | [[Central and Western District|Central and Western]] 
+district
+| rowspan="2" | 28 December 2014 || KET
+|-
+| style="background:#B1D188;"| || [[HKU station|HKU]]<br>{{lang|zh-hk|香港大學}} || [[File:HKU Station platforms 2022 05 part1.jpg|100px]] || || HKU
+|-
+| style="background:#D3A4FF;"| || [[Sai Ying Pun station|Sai Ying Pun]]<br>{{lang|zh-hk|西營盤}} || [[File:Sai Ying Pun Station 2021 04 part1.jpg|100px]] || || 29 March 2015 || SYP
+|-
+| style="background:#FFD280;"| || [[Sheung Wan station|Sheung Wan]]<br>{{lang|zh-hk|上環}} || [[File:Sheung Wan Station 2021 06 part4.jpg|100px]] || || rowspan="2" | 23 May 1986 || SHW
+|-
+| style="background:#AA0000;"| || [[Central station (MTR)|Central]]<br>{{lang|zh-hk|中環}} 
+''<small>formerly Pedder</small>''
+| [[File:Central Station Island Line platforms 2024 06 part3.jpg|100px]] || {{rcb|MTR|Tsuen Wan|yes}}<br /><small>Transfer to {{rcb|MTR|Tung Chung|yes}} and {{rcb|MTR|Airport Express|yes}}<br />via [[Hong Kong station]]</small>|| CEN
+|-
+| style="background:#0060C0;"| || [[Admiralty station (MTR)|Admiralty]]<br>{{lang|zh-hk|金鐘}} || [[File:Admiralty Station 2018 01 part3.jpg|100px]] || {{rcb|MTR|Tsuen Wan|yes}}<br />{{rcb|MTR|South Island|yes}}<br />{{rcb|MTR|East Rail|yes}} || rowspan="12" | 31 May 1985 || ADM
+|-
+| style="background:#A9BC3E;"| || [[Wan Chai station|Wan Chai]]<br>{{lang|zh-hk|灣仔}} || [[File:Wan Chai Station 2021 05 part1.jpg|100px]] || || rowspan="2" | [[Wan Chai District|Wan Chai]] || WAC
+|-
+| style="background:#D9C1D0;"| || [[Causeway Bay station|Causeway Bay]]<br>{{lang|zh-hk|銅鑼灣}} || [[File:Causeway Bay Station 2021 05 part2.jpg|100px]] || || CAB
+|-
+| style="background:#FF7D00;"| || [[Tin Hau station|Tin Hau]]<br>{{lang|zh-hk|天后}} || [[File:Tin Hau Station 2021 05 part1.jpg|100px]] || || rowspan="9" | [[Eastern District, Hong Kong|Eastern]] district || TIH
+|-
+| style="background:#368941;"| || [[Fortress Hill station|Fortress Hill]]<br>{{lang|zh-hk|炮台山}} || [[File:Fortress Hill Station 2021 05 part1.jpg|100px]] || || FOH
+|-
+| style="background:#DD6600;"| || [[North Point station|North Point]]<br>{{lang|zh-hk|北角}} || [[File:North Point Station 2021 05 part1.jpg|100px]] || rowspan="2" | {{rcb|MTR|Tseung Kwan O|yes}} || NOP
+|-
+| style="background:#00918C;"| || [[Quarry Bay station|Quarry Bay]]<br>{{lang|zh-hk|鰂魚涌}} || [[File:Quarry Bay Station 2021 06 part1.jpg|100px]] || QUB
+|-
+| style="background:#BB2200;"| || [[Tai Koo station|Tai Koo]]<br>{{lang|zh-hk|太古}} || [[File:Tai Koo Station platforms 2022 07 part1.jpg|100px]] || || TAK
+|-
+| style="background:#FFCC00;"| || [[Sai Wan Ho station|Sai Wan Ho]]<br>{{lang|zh-hk|西灣河}} || [[File:Sai Wan Ho Station platforms 2024 06 part2.jpg|100px]] || || SWH
+|-
+| style="background:#2C3D8D;"| || [[Shau Kei Wan station|Shau Kei Wan]]<br>{{lang|zh-hk|筲箕灣}} || [[File:Shau Kei Wan Station platforms 2024 06 part2.jpg|100px]] || || SKW
+|-
+| style="background:#BB2200;"| || [[Heng Fa Chuen station|Heng Fa Chuen]]<br>{{lang|zh-hk|杏花邨}} || [[File:Heng Fa Chuen Station platforms 2021 09 part2.jpg|100px]] || || HFC
+|-
+| style="background:#005533;"| || [[Chai Wan station|Chai Wan]]<br>{{lang|zh-hk|柴灣}} || [[File:Chai Wan Station platforms 2022 06 part2.jpg|100px]] || || CHW
+|}
+
+==Tung Chung line==
+{|class="wikitable sortable"
+|+ {{rcb|MTR|Tung Chung|yes}}
+! class="unsortable"|[[Livery]]
+! Name
+! class="unsortable"|Photo
+! Connections
+! [[Districts of Hong Kong|District]]
+! data-sort-type="date" | Opened
+! Code
+! class="unsortable"|Notes
+|-
+| style="background:#8040C0;"| || [[Tung Chung station|Tung Chung]]<br>{{lang|zh-hk|東涌}} || [[File:Tung Chung Station platforms 2022 05 part2.jpg|100px]] || '''{{rcb|MTR|Ngong Ping|yes}}''' || [[Islands District|Islands]] || 22 June 1998 || TUC || {{efn|name=ARopening|Ceremonial opening took place on 21 April 1997, while public opening occurred on 22 April 1997}}
+|-
+| style="background:#808080;"| || [[Sunny Bay station|Sunny Bay]]<br>{{lang|zh-hk|欣澳}} || [[File:Sunny Bay Station platforms 2022 05 part2.jpg|100px]] || {{rcb|MTR|Disneyland Resort|yes}} || [[Tsuen Wan District|Tsuen Wan]] || 1 June 2005 || SUN ||
+|-
+| style="background:#89B0B7;"| || [[Tsing Yi station|Tsing Yi]]<br>{{lang|zh-hk|青衣}} || [[File:Tsing Yi Station Tung Chung Line platforms 2022 05 part4.jpg|100px]]|| {{rcb|MTR|Airport Express|yes}} || rowspan="2" | [[Kwai Tsing District|Kwai Tsing]] || rowspan="2" | 22 June 1998 || TSY || rowspan="2" | {{efn|name=ARopening}}
+|-
+| style="background:#BB2200;"| || [[Lai King station|Lai King]]<br>{{lang|zh-hk|荔景}} ||  [[File:Lai King Station Tung Chung Line platforms 2024 05 part4.jpg|100px]] || {{rcb|MTR|Tsuen Wan|yes}} || LAK 
+|-
+| style="background:#FFFF80;"| || [[Nam Cheong station|Nam Cheong]]<br>{{lang|zh-hk|南昌}} || [[File:Nam Cheong Station Tung Chung Line platforms 2021 06 part4.jpg|100px]] || {{rcb|MTR|Tuen Ma|yes}}|| [[Sham Shui Po District|Sham Shui Po]] || 16 December 2003 || NAC ||
+|-
+| style="background:#4682B4;"| || [[Olympic station|Olympic]]<br>{{lang|zh-hk|奧運}} || [[File:Olympic Station platforms 2024 11 part2.jpg|100px]] || || rowspan="2" | [[Yau Tsim Mong District|Yau Tsim Mong]] || rowspan="3" | 22 June 1998 || OLY || {{efn|name=ARopening}}
+|-
+| style="background:#EEEDED;"| || [[Kowloon station (MTR)|Kowloon]]<br>{{lang|zh-hk|九龍}} || [[File:Kowloon Station Tung Chung Line platforms 2022 06 part4.jpg|100px]] || {{rcb|MTR|Airport Express|yes}} || KOW || {{efn|name=ARopening}}{{efn|name=KOW-AUS|[[Kowloon station (MTR)|Kowloon station]] of the [[Tung Chung line]] and [[Airport Express (MTR)|Airport Express]] and [[Austin station (MTR)|Austin station]] of the [[Tuen Ma line]] are not physically connected. There is pedestrian transfer via a footbridge; the journey time is approximately 10 minutes on foot.}}
+|-
+| style="background:#FFFFFF;"| || [[Hong Kong station|Hong Kong]]<br>{{lang|zh-hk|香港}} || [[File:Hong Kong Station Tung Chung Line platforms 2022 06 part3.jpg|100px]] || {{rcb|MTR|Airport Express|yes}}<br /><small>Transfer to {{rcb|MTR|Tsuen Wan|yes}} and {{rcb|MTR|Island|yes}}<br />via [[Central station (MTR)|Central station]]</small> || [[Central and Western District|Central and Western]] || HOK || {{efn|name=ARopening}}
+|}
+
+==Airport Express==
+{|class="wikitable sortable"
+|+ {{rcb|MTR|Airport Express|yes}}
+! class="unsortable"|[[Livery]]
+! Name
+! class="unsortable"|Photo
+! Connections
+! [[Districts of Hong Kong|District]]
+! data-sort-type="date" | Opened
+! Code
+! class="unsortable"|Notes
+|-
+| style="background:white;"| || [[AsiaWorld–Expo station|AsiaWorld–Expo]]<br>{{lang|zh-hk|博覽館}} || [[File:AsiaWorld-Expo Station platforms 2022 05 part1.jpg|100px]] || || rowspan="2" | [[Islands District|Islands]] || 20 December 2005 || AWE ||
+|-
+| style="background:gray;"| || [[Airport station (MTR)|Airport]]<br>{{lang|zh-hk|機場}} || [[File:Airport Station platforms 2022 05 part1.jpg|100px]] || || rowspan="4" | 6 July 1998 || AIR ||
+|-
+| style="background:white;"| || [[Tsing Yi station|Tsing Yi]]<br>{{lang|zh-hk|青衣}} || [[File:Tsing Yi Station Airport Express platforms 2022 05 part2.jpg|100px]] || rowspan="2" | {{rcb|MTR|Tung Chung|yes}} || [[Kwai Tsing District|Kwai Tsing]] || TSY || 
+|-
+| style="background:#EEEDED;"| || [[Kowloon station (MTR)|Kowloon]]<br>{{lang|zh-hk|九龍}} || [[File:Kowloon Station Airport Express platforms 2022 06 part2.jpg|100px]] || [[Yau Tsim Mong District|Yau Tsim Mong]] || KOW || {{efn|name=KOW-AUS}}
+|-
+| style="background:white;"| || [[Hong Kong station|Hong Kong]]<br>{{lang|zh-hk|香港}} || [[File:Hong Kong Station Airport Express platforms 2022 06 part1.jpg|100px]] || {{rcb|MTR|Tung Chung|yes}}<br /><small>Transfer to {{rcb|MTR|Tsuen Wan|yes}} and {{rcb|MTR|Island|yes}}<br />via [[Central station (MTR)|Central station]]</small> || [[Central and Western District|Central and Western]] || HOK || 
+|}
+
+==Tseung Kwan O line==
+{|class="wikitable sortable"
+|+ {{rcb|MTR|Tseung Kwan O|yes}}
+! class="unsortable"|[[Livery]]
+! Name
+! class="unsortable"|Photo
+! Connections
+! [[Districts of Hong Kong|District]]
+! Opened
+! Code
+|-
+| style="background:#FF8800;"| || [[Po Lam station|Po Lam]]<br>{{lang|zh-hk|寶琳}} || [[File:Po Lam Station platforms 2021 08 part1.jpg|100px]] || || rowspan="5" | [[Sai Kung District|Sai Kung]] || rowspan="2" | 18 August 2002 || POA
+|-
+| style="background:#0086D9;"| || [[Hang Hau station|Hang Hau]]<br>{{lang|zh-hk|坑口}} || [[File:Hang Hau Station platforms 2021 08 part2.jpg|100px]] || || HAH
+|-
+| style="background:#9468B2;"| || [[LOHAS Park station|LOHAS Park]]<br>{{lang|zh-hk|康城}} || [[File:LOHAS Park Station platforms 2024 10 part2.jpg|100px]] || || 26 July 2009 || LHP
+|-
+| style="background:#BB2200;"| || [[Tseung Kwan O station|Tseung Kwan O]]<br>{{lang|zh-hk|將軍澳}} || [[File:Tseung Kwan O Station platforms 2021 07 part2.jpg|100px]] [[File:Tseung Kwan O Station platforms 2023 05 part2.jpg|100px]] [[File:Tseung Kwan O Station platforms 2024 10 part2.jpg|100px]] || || rowspan="2" | 18 August 2002 || TKO
+|-
+| style="background:#F3F705;"| || [[Tiu Keng Leng station|Tiu Keng Leng]]<br>{{lang|zh-hk|調景嶺}} || [[File:Tiu Keng Leng Station platforms 2021 08 part4.jpg|100px]] || rowspan="2" | {{rcb|MTR|Kwun Tong|yes}} || TIK
+|-
+| style="background:yellow;"| || [[Yau Tong station|Yau Tong]]<br>{{lang|zh-hk|油塘}} || [[File:Yau Tong Station platforms 2022 12 part4.jpg|100px]] || [[Kwun Tong District|Kwun Tong]] || 4 August 2002 || YAT
+|-
+| style="background:#006C6C;"| || [[Quarry Bay station|Quarry Bay]]<br>{{lang|zh-hk|鰂魚涌}} || [[File:Quarry Bay Station 2021 06 part3.jpg|100px]] || rowspan="2" | {{rcb|MTR|Island|yes}} || rowspan="2" | [[Eastern District, Hong Kong|Eastern]] || 6 August 1989 || QUB
+|-
+| style="background:#DD6600;"| || [[North Point station|North Point]]<br>{{lang|zh-hk|北角}} || [[File:North Point Station 2021 05 part3.jpg|100px]] || 27 September 2001 || NOP
+|}
+
+==Tuen Ma line==
+{|class="wikitable sortable"
+|+ {{rcb|MTR|Tuen Ma|yes}}
+! class="unsortable"|[[Livery]]
+! Name
+! class="unsortable"|Photo
+! Connections
+! [[Districts of Hong Kong|District]]
+! data-sort-type="date" | Opened
+! Code
+! class="unsortable"|Notes
+|-
+|style="background:#954535;"| || [[Wu Kai Sha station|Wu Kai Sha]]<br>{{lang|zh-hk|烏溪沙}} || [[File:Wu Kai Sha Station platforms 2021 07 part1.jpg|100px]]|| || rowspan="10" | [[Sha Tin District|Sha Tin]] || rowspan="9" | 21 December 2004 || WKS
+|
+|-
+|style="background:#BAAADB;"| || [[Ma On Shan station|Ma On Shan]]<br>{{lang|zh-hk|馬鞍山}} || [[File:Ma On Shan Station platforms 2021 07 part1.jpg|100px]]|| || MOS
+|
+|-
+|style="background:#93BCE6;"| || [[Heng On station|Heng On]]<br>{{lang|zh-hk|恆安}} || [[File:Heng On Station platforms 2021 07 part1.jpg|100px]]|| || HEO
+|
+|-
+|style="background:#33CC99;"| || [[Tai Shui Hang station|Tai Shui Hang]]<br>{{lang|zh-hk|大水坑}} || [[File:Tai Shui Hang Station platforms 2021 07 part1.jpg|100px]] || || TSH
+|
+|-
+|style="background:#FBEC5D;"| || [[Shek Mun station|Shek Mun]]<br>{{lang|zh-hk|石門}} || [[File:Shek Mun Station platforms 2021 07 part1.jpg|100px]] || || SHM
+|
+|-
+|style="background:#FFA500;"| || [[City One station|City One]]<br>{{lang|zh-hk|第一城}} || [[File:City One Station 2012 part1.JPG|100px]] [[File:City One Station 2017 03 part1.jpg|100px]] [[File:City One Station 2020 02 part1.jpg|100px]] || || CIO
+|
+|-
+|style="background:#C882B0;"| || [[Sha Tin Wai station|Sha Tin Wai]]<br>{{lang|zh-hk|沙田圍}} || [[File:Sha Tin Wai Station 2012 part1.JPG|100px]] [[File:Sha Tin Wai Station 2017 03 part1.jpg|100px]] || || STW
+|
+|-
+|style="background:#FFD280;"| || [[Che Kung Temple station|Che Kung Temple]]<br>{{lang|zh-hk|車公廟}} || [[File:Che Kung Temple Station 2020 02 part1.jpg|100px]] || || CKT
+|
+|-
+|style="background:#05117E;"| || [[Tai Wai station|Tai Wai]]<br>{{lang|zh-hk|大圍}} || [[File:Tai Wai Station Tuen Ma Line platforms 2021 07 part4.jpg|100px]] || {{rcb|MTR|East Rail|yes}} || TAW
+|
+|-
+|style="background:#669933;"| || [[Hin Keng station|Hin Keng]]<br>{{lang|zh-hk|顯徑}} ||  [[File:Hin Keng Station platforms 2022 04 part1.jpg|100px]] || || rowspan="3" | 14 February 2020 || HIK
+|
+|-
+|style="background:black;"| || [[Diamond Hill station|Diamond Hill]]<br>{{lang|zh-hk|鑽石山}} || [[File:Diamond Hill Station Tuen Ma Line platforms 2021 06 part3.jpg|100px]] || {{rcb|MTR|Kwun Tong|yes}} || [[Wong Tai Sin District|Wong Tai Sin]] || DIH
+|
+|-
+|style="background:#ff8c00;"| || [[Kai Tak station|Kai Tak]]<br>{{lang|zh-hk|啟德}} || [[File:Kai Tak Station platforms 2021 06 part2.jpg|100px]] [[File:Kai Tak Station platforms 2022 05 part1.jpg|100px]] || || rowspan="4" | [[Kowloon City District|Kowloon City]] || KAT
+|
+|-
+|style="background:#d08a00;"| || [[Sung Wong Toi station|Sung Wong Toi]]<br>{{lang|zh-hk|宋皇臺}} || [[File:Sung Wong Toi Station platforms 2024 08 part1.jpg|100px]]|| || rowspan="3" | 27 June 2021 || SUW
+|
+|-
+|style="background:#A9E2F3;"| || [[To Kwa Wan station|To Kwa Wan]]<br>{{lang|zh-hk|土瓜灣}} || [[File:To Kwa Wan Station platforms 2024 08 part4.jpg|100px]] || || TKW
+|
+|-
+|style="background:#A2CF5A;"| || [[Ho Man Tin station|Ho Man Tin]]<br>{{lang|zh-hk|何文田}} || [[File:Ho Man Tin Station Tuen Ma Line platforms 2022 05 part3.jpg|100px]] [[File:Ho Man Tin Station Tuen Ma Line platforms 2024 10 part3.jpg|100px]] || {{rcb|MTR|Kwun Tong|yes}} || HOM
+|
+|-
+|style="background:#F08080;"| || [[Hung Hom station|Hung Hom]]<br>{{lang|zh-hk|紅磡}} 
+''<small>formerly Kowloon</small>''
+| [[File:Hung Hom Station Tuen Ma Line platforms 2023 12 part2.jpg|100px]] || {{rcb|MTR|East Rail|yes}} || [[Yau Tsim Mong District|Yau Tsim Mong]]/[[Kowloon City District|Kowloon City]] || 30 November 1975 || HUH
+|
+|-
+|style="background:yellow;"| || [[East Tsim Sha Tsui station|East Tsim Sha Tsui]]<br>{{lang|zh-hk|尖東}} || [[File:East Tsim Sha Tsui Station platforms 2021 06 part1.jpg|100px]] ||<small>Transfer to {{rcb|MTR|Tsuen Wan|yes}}<br />via [[Tsim Sha Tsui station]]</small> || rowspan="2" | [[Yau Tsim Mong District|Yau Tsim Mong]] || 24 October 2004 || ETS
+|
+|-
+|style="background:#D05A3A;"| || [[Austin station (MTR)|Austin]]<br>{{lang|zh-hk|柯士甸}} || [[File:Austin Station platforms 2021 06 part1.jpg|100px]] || || 16 August 2009 || AUS 
+|{{efn|name=KOW-AUS}}
+|-
+|style="background:#FFFF80;"| || [[Nam Cheong station|Nam Cheong]]<br>{{lang|zh-hk|南昌}} || [[File:Nam Cheong Station 2020 08 part1.jpg|100px]] || {{rcb|MTR|Tung Chung|yes}} || rowspan="2" | [[Sham Shui Po District|Sham Shui Po]] || rowspan="9" | 20 December 2003 || NAC
+|
+|-
+|style="background:#0088DD;"| || [[Mei Foo station|Mei Foo]]<br>{{lang|zh-hk|美孚}} || [[File:Mei Foo Station Tuen Ma Line platforms 2024 05 part1.jpg|100px]] || {{rcb|MTR|Tsuen Wan|yes}} || MEF
+|
+|-
+|style="background:#A81C07;"| || [[Tsuen Wan West station|Tsuen Wan West]]<br>{{lang|zh-hk|荃灣西}} || [[File:Tsuen Wan West Station platforms 2021 07 part1.jpg|100px]] || || [[Tsuen Wan District|Tsuen Wan]] || TWW
+|{{efn|[[Tsuen Wan West station]] of the [[Tuen Ma line]] and [[Tsuen Wan station]] of the [[Tsuen Wan line]] are not physically linked, but [[Public light bus|green public light bus]] route 95K (free transfer with an immediate Tuen Ma line journey record on the [[Octopus card]]) connects the two stations. It normally takes 15-20 minutes to go to Tsuen Wan station on foot.}}
+|-
+|style="background:#A11919;"| || [[Kam Sheung Road station|Kam Sheung Road]]<br>{{lang|zh-hk|錦上路}} || [[File:Kam Sheung Road Station platforms 2024 06 part1.jpg|100px]] || || rowspan="4" | [[Yuen Long District|Yuen Long]] || KSR
+|
+|-
+|style="background:#42D7DC;"| || [[Yuen Long station|Yuen Long]]<br>{{lang|zh-hk|元朗}} || [[File:Yuen Long Station platforms 2024 06 part2.jpg|100px]] ||<small>Transfer to {{rcb|MTR|Light Rail|yes}} {{rcb|MTR Light Rail|610|croute}} {{rcb|MTR Light Rail|614|croute}} {{rcb|MTR Light Rail|615|croute}} {{rcb|MTR Light Rail|761P|croute}}<br />at [[Yuen Long stop]]</small> || YUL
+|
+|-
+|style="background:#F697B4;"| || [[Long Ping station|Long Ping]]<br>{{lang|zh-hk|朗屏}} || [[File:Long Ping Station platforms 2021 07 part2.jpg|100px]] || || LOP
+|
+|-
+|style="background:#FFCF2A;"| || [[Tin Shui Wai station|Tin Shui Wai]]<br>{{lang|zh-hk|天水圍}} || [[File:Tin Shui Wai Station platforms 2021 11 part1.jpg|100px]] ||<small>Transfer to {{rcb|MTR|Light Rail|yes}} {{rcb|MTR Light Rail|705|croute}} {{rcb|MTR Light Rail|706|croute}} {{rcb|MTR Light Rail|751|croute}} {{rcb|MTR Light Rail|751P|croute}}<br />at [[Tin Shui Wai stop]]</small> || TIS
+|
+|-
+|style="background:#33CC99;"| || [[Siu Hong station|Siu Hong]]<br>{{lang|zh-hk|兆康}} ||[[File:Siu Hong Station platforms 2021 07 part1.jpg|100px]] ||<small>Transfer to {{rcb|MTR|Light Rail|yes}} {{rcb|MTR Light Rail|505|croute}} {{rcb|MTR Light Rail|610|croute}} {{rcb|MTR Light Rail|614|croute}} {{rcb|MTR Light Rail|614P|croute}} {{rcb|MTR Light Rail|615|croute}} {{rcb|MTR Light Rail|615P|croute}} {{rcb|MTR Light Rail|751|croute}}<br />at [[Siu Hong stop]]</small> || rowspan="2" |[[Tuen Mun District|Tuen Mun]] || SIH
+|
+|-
+|style="background:#035F94;"| || [[Tuen Mun station|Tuen Mun]]<br>{{lang|zh-hk|屯門}} || [[File:Tuen Mun Station platforms 2023 05 part2.jpg|100px]] ||<small>Transfer to {{rcb|MTR|Light Rail|yes}} {{rcb|MTR Light Rail|505|croute}} {{rcb|MTR Light Rail|507|croute}} {{rcb|MTR Light Rail|751|croute}}<br />at [[Tuen Mun stop]]</small> || TUM
+|
+|}
+
+==Disneyland Resort line==
+{|class="wikitable sortable"
+|+ {{rcb|MTR|Disneyland Resort|yes}}
+! class="unsortable"|[[Livery]]
+! Name
+! class="unsortable"|Photo
+! Connections
+! [[Districts of Hong Kong|District]]
+! data-sort-type="date" | Opened
+! Code
+|-
+| style="background:#005533;"| || [[Disneyland Resort station|Disneyland Resort]]<br>{{lang|zh-hk|迪士尼}} || [[File:Disneyland Resort Station platforms 2022 05 part1.jpg|100px]] || || rowspan="2" | [[Tsuen Wan District|Tsuen Wan]] || rowspan="2" | 1 August 2005 || DIS
+|-
+| style="background:#808080;"| || [[Sunny Bay station|Sunny Bay]]<br>{{lang|zh-hk|欣澳}} || [[File:Sunny Bay Station platforms 2022 05 part3.jpg|100px]] || {{rcb|MTR|Tung Chung|yes}} || SUN
+|}
+
+==South Island line==
+{|class="wikitable sortable"
+|+ {{rcb|MTR|South Island|yes}}
+! class="unsortable"|[[Livery]]
+! Name
+! class="unsortable"|Photo
+! Connections
+! [[Districts of Hong Kong|District]]
+! data-sort-type="date" | Opened
+! Code
+|-
+| style="background:#76EE00;"| || [[South Horizons station|South Horizons]]<br>{{lang|zh-hk|海怡半島}} || [[File:South Horizons Station platforms 2022 06 part2.jpg|100px]] || || rowspan="4" | [[Southern District, Hong Kong|Southern]] || rowspan="4" | 28 December 2016 || SOH
+|-
+| style="background:#FF7F00;"| || [[Lei Tung station|Lei Tung]]<br>{{lang|zh-hk|利東}} || [[File:Lei Tung Station platforms 2022 05 part2.jpg|100px]] || || LET
+|-
+| style="background:#FFFFFF;"| || [[Wong Chuk Hang station|Wong Chuk Hang]]<br>{{lang|zh-hk|黃竹坑}} || [[File:Wong Chuk Hang Station platforms 2022 05 part2.jpg|100px]] || || WCH
+|-
+| style="background:#00BFFF;"| || [[Ocean Park station|Ocean Park]]<br>{{lang|zh-hk|海洋公園}} || [[File:Ocean Park Station platforms 2022 05 part1.jpg|100px]] || || OCP
+|-
+| style="background:#0060C0;"| || [[Admiralty station (MTR)|Admiralty]]<br>{{lang|zh-hk|金鐘}} || [[File:Admiralty Station platforms 2022 05 part15.jpg|100px]] || {{rcb|MTR|Tsuen Wan|yes}}<br />{{rcb|MTR|Island|yes}}<br />{{rcb|MTR|East Rail|yes}} 
+|| [[Central and Western District|Central and Western]] || 12 February 1980 || ADM
+|}
+
+==Notes==
+{{notelist}}
+
+==See also==
+* {{portal-inline|Hong Kong}}
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* [http://www.mtr.com.hk/jplanner/images/maps/routemap.pdf MTR Route Map]
+* [https://web.archive.org/web/20071007153839/http://www.theskytrain.net/hkmtr/Past_History.htm MTR – The Past]
+
+{{MTRStations}}
+{{MTR}}
+
+{{DEFAULTSORT:MTR}}
+[[Category:Hong Kong transport-related lists]]
+[[Category:Lists of metro stations]]
+[[Category:MTR stations|*]]
+[[Category:Railway stations in Hong Kong]]
+[[Category:Lists of railway stations in China]]

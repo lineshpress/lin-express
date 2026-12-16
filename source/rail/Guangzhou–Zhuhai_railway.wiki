@@ -1,0 +1,121 @@
+{{Short description|Railway line in People's Republic of China}}
+{{Distinguish|Guangzhou–Zhuhai intercity railway}}
+{{Infobox rail line
+ | box_width   =
+ | name        = {{nowrap|Guangzhou–Zhuhai railway}}
+ | color       =
+ | logo        =
+ | logo_width  =
+ | logo_alt    =
+ | image       = 201609 Guangzhou–Zhuhai Railway near Jiangcun.jpg
+ | image_width =
+ | image_alt   =
+ | caption     =Guangzhou–Zhuhai railway
+ | type        =[[Heavy rail]]
+ | system      =
+ | status      = Operational
+ | locale      = 
+ | start       = {{stl|CR|Jiangcun}}
+ | end         = {{stl|CR|Gaolan Port}}
+ | stations    = 
+ | routes      =
+ | daily_ridership = 
+ | ridership2  =
+ | open        = 29 December 2012
+ | close       =
+ | owner       =
+ | operator    = 
+ | character   =
+ | depot       =
+ | stock       = 
+ | linelength  = {{convert|189|km|mi|0|abbr=on}}
+ | tracklength =
+ | tracks = 
+ | gauge       = {{RailGauge|sg|al=on}}
+ | old_gauge =
+ | load_gauge = 
+ | minradius   = 
+ | maxincline  = 
+ | racksystem  =
+ | routenumber =
+ | electrification = 50 Hz 25,000 V
+ | speed       = {{convert|120|km/h|mph|0|abbr=on}}
+ | elevation   =
+ | website     =
+ | map = 
+}}
+'''Guangzhou–Zhuhai railway''' ({{zh|s=广珠铁路}}) is a [[railway]] between {{stl|CR|Jiangcun}} ({{zh|s=江村}}) in [[Guangzhou]] and {{stl|CR|Gaolan Port}} ({{zh|s=高栏港}}) in [[Zhuhai]], via the cities of [[Foshan]] and [[Jiangmen]], in [[Guangdong]], [[China]]. Opened at the end of 2012, it is currently used for freight only.
+
+==Role==
+Until the 21st century, Zhuhai did not have any railway connections to the rest of the country. Now, however, there are two new railways there: besides the Guangzhou–Zhuhai railway for freight trains, the passenger-only [[Guangzhou–Zhuhai intercity railway]] started construction in 2005 and was to be completed in 2010.<ref>[http://www.newsgd.com/travel/transportations/200701170038.htm Guangzhou–Zhuhai railway to resume construction after decade suspension]</ref> Since the intercity rail will take up the role of the passenger service between Guangzhou and Zhuhai/Jiangmen, this can explain why Guangzhou–Zhuhai railway will not be routed via Guangzhou City Area.<ref>[http://www.ycwb.com/xkb/2007-01/16/content_1351461_2.htm 停工八年广珠铁路复建　在新轨运行不停广州 (Chinese Version)]</ref>
+
+==History==
+[[File:Guangzhou-Zhuhai_Railway.png|300px|center]]<br />Map of 2012 Guangzhou-Zhuhai railway route
+This railway project was approved by the State Development Planning Commission in 1993. The construction originally started in 1997, but it was stopped later due to lack of funds. Construction was resumed in 2007; at the time, it was expected to be completed in 2011.<ref name="Guangzhou-Zhuhai Rail Back on Track">[http://www.lifeofguangzhou.com/node_10/node_37/node_84/2007/09/27/119085558227688.shtml Guangzhou-Zhuhai Rail Back on Track]</ref><ref>{{Cite web |url=http://www.zhtv.com/Article/ShowArticle.asp?ArticleID=55812 |title=Guangzhou–Zhuhai Railway Co. Ltd |access-date=2009-04-05 |archive-url=https://web.archive.org/web/20110723131839/http://www.zhtv.com/Article/ShowArticle.asp?ArticleID=55812 |archive-date=2011-07-23 |url-status=dead }}</ref> However, work did not proceeded as fast as expected; as of December 2011, it was reported that although most of the critical components of the project was completed, about 100 meters still remained at the Jiangmen tunnel (see below), and the Jiangbei Bridge was still under construction.<ref name=focus>[http://house.focus.cn/news/2011-12-01/1628076.html 广珠铁路公司将开行多趟直达广珠间货运列车] (The Guangzhou–Zhuhai Railway Company will run numerous direct freight trains between Guangzhou and Zhuhai), 2011-12-01 {{in lang|zh}}</ref>
+
+In mid-October 2012, it was reported that construction work had been essentially completed.<ref>[http://news.huochepiao.com/2012-10/201210131417346.htm 广珠铁路主体工程完工 年内有望开通] (The main parts of the Guangzhou–Zhuhai railway construction project have been completed; looking forward to opening within this year), 2012年10月13 {{in lang|zh}}</ref> The railway opened for freight traffic on December 30, 2012.<ref>[https://news.sohu.com/20121229/n362014561.shtml 广珠铁路首趟货运列车从珠海高栏港站首发(图)] (The first freight trains runs on the Guangzhou–Zhuhai railway from Zhuhai to Guangzhou)</ref>
+
+==Infrastructure==
+The line has a total length of {{convert|189|km|mi}} and a maximum speed of {{convert|120|km/h|mph}}. Between {{stl|CR|Jiangcun}} and [[Jiangmen railway station|Jiangmen]], the line is double-track. From Jiangmen to {{stl|CR|Gaolan Port}}, the line is single-track. The entire line is electrified with provisions to allow for operating [[Double-stack rail transport|double-stack container trains]].<ref>{{Cite web|title=广珠铁路首趟货运列车从珠海高栏港站首发(图)-搜狐新闻|url=https://news.sohu.com/20121229/n362014561.shtml|access-date=2021-03-18|archive-date=June 10, 2015|archive-url=https://web.archive.org/web/20150610225229/http://news.sohu.com/20121229/n362014561.shtml|url-status=live|website=[[Sohu]]}}</ref>
+
+===Jiangmen tunnel===
+Constructing the railway involved digging a 9185-meter-long tunnel in Jiangmen. By May 2010, over half of the tunnel had been dug, and the entire tunnel was expected to be completed by the end of February 2011.<ref>[http://www.chnrailway.com/news/2010515/201051511124032844355.shtml 广珠铁路 穿山4685米 入地4500米 广珠铁路 穿山4685米 入地4500米] (2010-05-15)</ref> However, as of December 2011, it was reported that about 100 meters of the tunnel still remained to be completed.<ref name=focus/>
+
+===Stations===
+There are 13 stations on the route.<ref>{{cite journal |title=广珠铁路建成通车 全长189公里，时速120公里，年运量6000万吨 |journal=广东交通 |date=2013 |issue=1 |pages=24 |language=zh}}</ref>
+
+{| class=wikitable
+|+ Guangzhou–Zhuhai railway stations
+|-
+!rowspan=2| Station !!rowspan=2| Province !!colspan=3| Codes
+|-
+! TMIS !! Telegraph !! Pinyin
+|-
+| [[Jiangcun railway station|Jiangcun]] || Guangzhou || 23483 || JCQ || JCU
+|-
+| [[Datian railway station|Datian]] || Guangzhou || 23486 || RQQ || DTI
+|-
+| [[Guanyao railway station|Guanyao]] || Guangdong ||  ||  || 
+|-
+| [[Shatoudong railway station|Shatoudong]] || Guangdong || 23490 || SDA || 
+|-
+| [[Hengjiang Signal Box]] || Guangdong ||  || HFA || 
+|-
+| [[Danzao railway station|Danzao]] || Guangdong ||  ||  || 
+|-
+| [[Jiangmenbei railway station|Jiangmenbei]] || Guangdong || 23495 || HZQ || JMB
+|-
+| {{ill|Yayao Signal Box|zh|雅瑶线路所}} || Guangdong || 23497 || YYA || 
+|-
+| [[Jiangmen railway station|Jiangmen]] || Guangdong || 23498 || JOQ || JME
+|-
+| [[Gujing railway station|Gujing]] || Guangdong || 23501 || GWQ || GJI
+|-
+| [[Doumen railway station|Doumen]] || Guangdong ||  ||  || 
+|-
+| [[Zhuhaixi railway station|Zhuhaixi]] || Guangdong ||  ||  || 
+|-
+| [[Gaolan'gang railway station|Gaolan'gang]] || Guangdong ||  ||  || 
+|}
+
+==Future==
+The railway is expected to carry passenger services in the future.
+
+===Nansha Port railway===
+{{main|Nansha Port railway}}
+A branch from [[Yayao railway station]],<ref name=j2020>{{cite web|url=http://www.jiangmen.gov.cn/home/zwyw/content/post_2051383.html|title=广州南沙港铁路拟变更为客货共线 新增滨江新区站等4座车站}}</ref> the [[Nansha Port railway]], will link the line with Nansha port and will also carry passengers to [[Nansha railway station]].
+
+==References==
+{{Reflist}}
+
+{{Pearl River Delta transit}}
+
+{{DEFAULTSORT:Guangzhou-Zhuhai Railway}}
+[[Category:Railway lines in China]]
+[[Category:Rail transport in Guangdong]]
+[[Category:Transport in Guangzhou]]
+[[Category:Nanhai, Foshan]]
+[[Category:Jiangmen]]
+[[Category:Zhuhai]]
+[[Category:Railway lines opened in 2012]]
+[[Category:2012 in Guangzhou]]

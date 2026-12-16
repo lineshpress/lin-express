@@ -1,0 +1,171 @@
+{{short description|Metro system of Dongguan, Guangdong, China}}
+{{Infobox public transit
+| box_width        = 
+| name             = Dongguan Rail Transit
+| image            = Dongguan Rail Transit logo.svg
+| image_size       = 120px
+| image2           = Dongguan Rail Transit Line 2 CIVAS Train.jpg
+| image2_size      = 275px
+| caption2         = A [[Line 2 (Dongguan Rail Transit)|line 2]] train at [[Humen Railway Station]]
+| locale           = [[Dongguan]], [[China]]
+| transit_type     = [[Rapid transit]]
+| lines            = 2
+| stations         = 39
+| daily_ridership  = 
+| annual_ridership = 
+| website          = [http://www.dggdjt.com/ www.dggdjt.com]
+| operator         = Dongguan Rail Transit Corporation, Limited
+| began_operation  = {{Start date and age|2016|5|27|df=yes}}
+| rolling_stock    = 6-car Type B by CRRC Guangdong, [[CRRC Nanjing Puzhen]]<ref>{{Cite web|url=http://www.dggdjt.com/node/145.htmx|title=2号线_运营线路}}</ref> and [[Bombardier Transportation]]
+| system_length    = {{convert|95.2|km|abbr=on}}<br />(operating)
+| track_gauge      = {{track gauge|sg|allk=on}}
+| electrification  = {{1,500 V DC}} from [[overhead line|overhead catenary]]
+| map              = [[File:Dongguan Rail Transit System Map.svg|thumb|center|600px]]
+}}
+{{Infobox Chinese
+|s=东莞轨道交通
+|t=東莞軌道交通
+|p=Dōngguǎn Guǐdào Jiāotōng
+|j=Dung1gun1 Gwai2dou6 Gaau1tung1
+|y=Dūnggūn Gwáidouh Gāautūng
+}}
+
+'''Dongguan Rail Transit''' or '''Dongguan Metro''' is the [[rapid transit]] system of the city of [[Dongguan]] in [[Guangdong]] Province of [[China]]. It is operated by the state-owned Dongguan Rail Transit Corporation.
+
+== History ==
+The construction of the first section of Line 2 began on 26 March 2010,<ref>{{cite web|url=http://www.dggdjt.com/publicfiles/business/htmlfiles/gdjt/regcdt/201106/437.html|title=R2线2011年5月份工程进展|publisher=Dongguan Rail Transit|date=2011-06-01|access-date=2011-08-14|archive-url=https://web.archive.org/web/20120330182606/http://www.dggdjt.com/publicfiles/business/htmlfiles/gdjt/regcdt/201106/437.html|archive-date=2012-03-30|url-status=dead}}</ref><ref name="sun0769">{{cite news|title=东莞首条地铁试运行|url=http://news.sun0769.com/dg/headnews/201512/t20151230_6145993.shtml|publisher=东莞阳光网|date=2015-12-29|access-date=2015-12-30}}</ref> opening on 27 May 2016.<ref>{{Cite web|url=http://urbanrail.net/as/cn/dongguan/dongguan.htm|title=UrbanRail.Net > Asia > China > Dongguan Metro}}</ref> Current plans call for some lines of the Dongguan Rail Transit to connect with the neighbouring [[Shenzhen Metro]] and [[Guangzhou Metro]].<ref>{{Cite web|url=http://sz.winshang.com/news-522927.html|title=深圳东莞地铁实现无缝接驳 四条接驳线路初定_新闻中心_赢商网|website=sz.winshang.com|access-date=2017-04-27|archive-url=https://web.archive.org/web/20160422152213/http://sz.winshang.com/news-522927.html|archive-date=2016-04-22|url-status=dead}}</ref>
+
+[[File:Platform(Towards Dongguanxi Railway Station), Central Square Station, DGRT 20251127.jpg|thumb|[[Central Square station (Dongguan Rail Transit)|Central Square station]], Line 1]]
+[[File:DGRT Meitang Station Platform.jpg|thumb|[[Meitang station]], Line 1]]
+
+[[File:蛤地站月台.jpg|thumb|[[Gedi station]], Line 2]]
+[[File:Dongcheng Station entrance Apr 2016.jpg|thumb|[[Dongcheng station]], Line 2]]
+
+== Lines in operation ==
+[[File:Dongguan Rail Transit System Map.svg|thumb|center|System map of Dongguan Rail Transit|600px]]
+{|class="wikitable sortable" style="cell-padding:1.5; font-size:96%; text-align:center;"
+! data-sort-type="text"style="width:120px;"|Line
+! class="unsortable" colspan="2" style="width:450px; line-height:1.05"|Terminals<br />(Subdistrict/Town)
+! Commencement
+! Newest<br />Extension
+! style="line-height:1.05"| Length<br /><small>km</small>
+! style="line-height:1.05"| Stations
+|-
+|style="text-align:center; line-height:1.05" | {{nowrap|{{rint|dongguan|1}}}}
+|style="text-align:center; width:225px; line-height:1.05"| '''[[Dongguanxi Railway Station (Metro)|Dongguanxi Railway Station]]'''<br />([[Wangniudun]])
+|style="text-align:center; width:225px; line-height:1.05"| '''[[Meitang station|Meitang]]'''<br />([[Huangjiang, Guangdong|Huangjiang]])
+|style="text-align:center; line-height:1.05" | November 28, 2025
+|style="text-align:center; line-height:1.05" | —
+|style="text-align:center; line-height:1.05" | 57.5<ref name=M1DG>{{cite web|url=https://www.nfnews.com/content/46NdDDmOym.html|title=11月28日，东莞地铁1号线正式开通！}}</ref>
+|style="text-align:center; line-height:1.05" | 25
+|-
+|style="text-align:center; line-height:1.05" | {{nowrap|{{rint|dongguan|2}}}}
+|style="text-align:center; width:225px; line-height:1.05"| '''[[Humen railway station|Humen Railway Station]]'''<br />([[Humen Town|Humen]])
+|style="text-align:center; width:225px; line-height:1.05"| '''[[Dongguan railway station (Guangdong)|Dongguan Railway Station]]'''<br />([[Shilong, Guangdong|Shilong]])
+|style="text-align:center; line-height:1.05" | May 27, 2016
+|style="text-align:center; line-height:1.05" | —
+|style="text-align:center; line-height:1.05" | 37.7
+|style="text-align:center; line-height:1.05" | 15
+|-class="sortbottom"
+|style="text-align:center; line-height:1.05" colspan="5"|'''Total'''
+|style="text-align:center; line-height:1.05" |'''95.2'''
+|style="text-align:center; line-height:1.05" |'''40'''
+|}
+
+=== Line 1 ===
+{{Main|Line 1 (Dongguan Rail Transit)}}
+
+In 2015, the feasibility study, survey and design and other preliminary work of the Line 1 were being carried out. On February 19, 2019, [[Line 1 (Dongguan Rail Transit)|Line 1]] Phase 1 started construction.<ref>{{Cite web |date=2019-02-20 |title=东莞地铁1号线开工啦 |url=https://www.chnrails.com/news/201902/1023.html |archive-url=https://web.archive.org/web/20210501120511/https://www.chnrails.com/news/201902/1023.html |archive-date=2021-05-01 |access-date=2020-08-04 |publisher=广州日报 |url-status=live}}</ref><ref name=":0">{{Cite web |title=东莞地铁1号线最新消息！设21个站点，有望在春节前后开始动工！ |url=https://mp.weixin.qq.com/s/xsvLThcADqeNqluW-75FCA}}</ref> Line 1 has a total length of 57.478 kilometers and runs from northwest to southeast with 25 stations.<ref name=M1DG/> The line opened on 28 November 2025.<ref name=M1DG />
+
+=== Line 2 ===
+{{Main|Line 2 (Dongguan Rail Transit)}}
+The first section (15 stations and 37.743&nbsp;km long) of Line 2 from [[Dongguan railway station (Guangdong)|Dongguan railway station]] in [[Shilong, Guangdong|Shilong Town]] to [[Humen railway station]] in [[Humen Town]] opened on 27 May 2016.<ref name="sun0769"/>
+
+== History ==
+=== Preliminary planning ===
+In 2001, when he was with the party secretary of Dongguan, Tong Xing used the slogan "a big year for five years to see Metro". The vision to build the Dongguan Rail Transit system was first put on the agenda.
+
+From September 2003 to October 2004, China Academy of Urban Planning and Design Institute of Ministry of Railways,  "Dongguan Rail Transit Network Planning" project was launched.
+
+In November 2004, Dongguan City rail transit construction leading group was established, followed by the development of "Dongguan Rail Transit Network Plan" to be completed by 2020. Dongguan City plans to build a total length of 195&nbsp;km, with the total number of stations to 55 of the rail network.
+
+In September 2006, "Dongguan City Rapid Rail Transit Construction Plan" passed through the Provincial Development and Reform Commission.<ref>[http://www.ycwb.com/ycwb/2007-02/08/content_1380847.htm 东莞市域轻轨已获省府批准] {{Webarchive|url=https://web.archive.org/web/20071110003558/http://www.ycwb.com/ycwb/2007-02/08/content_1380847.htm |date=2007-11-10 }}，2007年2月8日，羊城晚报，於2007年9月15日存取。</ref>
+
+In December 2006, plan submitted to the [[National Development and Reform Commission]].<ref>[http://dggh.dg.gov.cn/view.asp?id=566&typeid=17 《东莞市轨道交通建设规划》上报国家发改委和建设部] {{Webarchive|url=https://web.archive.org/web/20070525194012/http://dggh.dg.gov.cn/view.asp?id=566&typeid=17 |date=2007-05-25 }}，2007年3月5日，東莞市城建規劃局，於2007年9月11日存取。</ref>
+
+In February 2007, the mayor of Dongguan, Li Yuquan announced provincial government approval;
+
+From September 25 to 26, 2006, "Dongguan city rapid rail transit construction plan" expert review meeting was held and the "Dongguan City Rapid Rail Transit Construction Plan" was approved. Experts recommended that the initial scale of the plan be brought down to about 60&nbsp;km and give priority to the development of Line 2. Experts also note that the, at the time planned, [[Guangzhou–Shenzhen intercity railway]] overlaps with the proposed Line 1 and suggested further research to  be made to allow for unified coordination and optimization of both lines. It was suggested that both lines should share tracks to  avoid duplication and reduce investment. However, the proposal was rejected with Line 1 and Guangzhou-Shenzhen intercity railway built as separate lines.<ref>[http://dggh.dg.gov.cn/view.asp?id=496&typeid=17 我市轨道交通立项报批工作再传喜讯]{{Dead link|date=August 2023|bot=InternetArchiveBot|fix-attempted=yes}}，2006年10月9日，東莞市城建規劃局，於2007年9月10日存取。</ref>
+
+In July 2009, "Dongguan city rapid rail transit construction plan (2009-2015)" was put to the NDRC and the Ministry of Construction for approval. Approval was granted to build Line 2 Phase I and II, totaling 37.8&nbsp;km.<ref>{{Cite web |date=2009-08-31 |title=东莞市城市轨道交通近期建设规划(2009-2015年)通过批准 |url=http://zfxxgk.ndrc.gov.cn/web/iteminfo.jsp?id=4676 |archive-url=https://web.archive.org/web/20210501120537/https://zfxxgk.ndrc.gov.cn/web/iteminfo.jsp?id=4676 |archive-date=2021-05-01 |access-date=2020-12-02 |publisher=国家发改委 |url-status=live}}</ref> City rail transit construction project formally entered operational phase.
+
+To cope with the Pearl River Delta region intercity rail transit construction plan, in 2010 the planning was further adjusted to increase planned line length to 218 kilometres and 76 stations. Network construction period was extended to 2025.
+
+In December 2013, with the consent of the State Council, the NDRC approved the short-term construction plan for urban rail transit in Dongguan (2013-2019). According to the approval, the newly-added construction lines approved by the state in Dongguan City are Line 1 Phase I, Line 2 Phase II and Line 3 Phase I, with a total length of 126.9 kilometers. The second phase of the project, a total of 164.6 kilometers of urban rail transit lines in Dongguan City, has been approved by the state.
+
+=== Construction of Line 2 Phase I and II ===
+On April 13, 2009, [[Dongguan railway station (Guangdong)|Dongguan railway station]] (formerly New Dasan Station) construction officially started, also the starting point of the Metro Line. The subway station hall project to be constructed simultaneously.
+
+On March 26, 2010, Dongguan Metro Line 1 Phase 1 officially started.
+
+On December 8, 2014, the two shield tunnel borers break through to Shanmei ~ Exhibition Centre, marking the second line main project completion. According to the plan, completion for trial operations is to be December 29, 2015. Line 2 opened on 27 May 2016.<ref name="试运行">{{Cite news |date=2015-12-29 |title=东莞首条地铁试运行 |publisher=东莞阳光网 |url=http://news.sun0769.com/dg/headnews/201512/t20151230_6145993.shtml |accessdate=2015-12-30 |archive-url=https://web.archive.org/web/20200607080441/http://news.sun0769.com/dg/headnews/201512/t20151230_6145993.shtml |archive-date=2020-06-07 |url-status=live}}</ref>
+
+=== Further planning ===
+In 2019, the Dongguan Municipal Development and Reform Bureau issued the "Adjustment of the Construction and Planning of the Second Phase of Dongguan Urban Rail Transit (2019-2024), that is, the Planning of the Line Network (Adjustment)", adding Line 1 Phase II and III as well as branches to Line 1 and 3.
+
+In March 2022, the National Development and Reform Commission approved the second phase construction planning adjustment plan, in which the first phase of Line 1 and Line 3 were optimized and adjusted, and the planning period was adjusted to 2022-2027.<ref>{{Cite web |date=2022-04-12 |title=国家发展改革委关于调整东莞市城市轨道交通第二期建设规划方案的批复 |url=https://www.ndrc.gov.cn/xxgk/zcfb/pifu/202204/t20220412_1321911.html |archive-url=https://web.archive.org/web/20220422214209/https://www.ndrc.gov.cn/xxgk/zcfb/pifu/202204/t20220412_1321911.html |archive-date=2022-04-22 |access-date=2022-04-16 |publisher=国家发展改革委}}</ref>
+
+== Future development ==
+[[File:DG 2030.PNG|thumb|Early planning of Lines 1–4]]
+
+=== Line 2 Phase III South Extension ===
+On August 26, 2022, the groundbreaking ceremony for the south extension of Dongguan Rail Transit Line 2 was held in [[Humen Town]]. The extension is 17.1&nbsp;km long with 9 station and will directly serve Humen Town Center after its opening planned for 2027.<ref>{{Cite web |title=东莞轨道交通2号线三期项目举行动工仪式 |url=http://mp.weixin.qq.com/s?__biz=MzAwODQ3MTYxMQ==&mid=2651409868&idx=1&sn=8cda8eb7dcfd11b5798f408f5e9dfb33&chksm=8093b898b7e4318e5cf764df259427c585c8d376096fab70ffd2006454bae36b77922fbee8f4#rd |access-date=2022-11-19 |website=微信公众平台}}</ref>
+
+=== Line 3 ===
+Line 3 feasibility study, survey, design and other preliminary work has begun.
+
+== Rolling stock ==
+[[File:Dongguan Rail Transit Line 2 (27402670284).jpg|thumb|CIVAS train]]
+CRRC Guangdong, [[CRRC Nanjing Puzhen]] and [[Bombardier Transportation]] is supplying 6-car CIVAS metro trains<ref>{{Cite web|url=http://www.railwaygazette.com/news/urban/single-view/view/dongguan-metro-train-order-signed.html|title=Dongguan metro train order signed|access-date=2015-10-14|archive-date=2015-09-26|archive-url=https://web.archive.org/web/20150926023736/http://www.railwaygazette.com/news/urban/single-view/view/dongguan-metro-train-order-signed.html|url-status=dead}}</ref> for Dongguan.<ref>{{Cite web|url=http://www.railjournal.com/index.php/metros/csr-nanjing-puzhen-wins-dongguan-metro-car-order.html|title = CSR Nanjing Puzhen wins Dongguan Metro car order|date=28 June 2012}}</ref> The first trains were built in [[Västerås]], [[Sweden]] with the final assembly in [[Changzhou]].
+
+[[File:Dongguan Rail Transit Ticket.png|thumb|Single journey ticket (token)]]
+
+== List of planned lines ==
+*[[Line 3 (Dongguan Rail Transit)|Line 3]]
+*[[Line 4 (Dongguan Rail Transit)|Line 4]]
+
+== Network map ==
+{{Rapid transit OSM map
+| system_qid   = Q1709132
+| frame-lat    = 22.98
+| frame-long   = 113.75
+| frame-width  = 750
+| frame-height = 470
+| zoom         = 11
+| length       = yes
+}}
+
+== See also ==
+* [[Guangzhou Metro]]
+* [[FMetro|Foshan Metro (FMetro)]]
+* [[Shenzhen Metro]]
+* [[List of metro systems]]
+* [[Urban rail transit in China]]
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* [http://www.dggdjt.com/ Dongguan Rail Transit – official website] {{Webarchive|url=https://web.archive.org/web/20210128171803/http://www.dggdjt.com/ |date=2021-01-28 }} {{in lang|zh}}
+
+{{Eastern Guangdong & Hong Kong transit}}
+{{Rapid transit in the People's Republic of China}}
+{{Rapid transit in Asia}}
+
+[[Category:Dongguan Rail Transit| ]]
+[[Category:Rail transport in Guangdong]]
+[[Category:Rapid transit in China]]
+[[Category:Transport in Dongguan]]
+[[Category:Underground rapid transit in China]]
+[[Category:2016 establishments in China]]
+[[Category:Railway lines opened in 2016]]

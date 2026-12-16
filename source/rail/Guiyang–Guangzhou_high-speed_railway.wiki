@@ -1,0 +1,197 @@
+{{Short description|Railway line in China}}
+{{Infobox rail line
+ | box_width   =
+ | name        = Guiyang–Guangzhou<br />high-speed railway<br />贵广高速铁路
+ | color       =
+ | logo        =
+ | logo_width  = 180px
+ | logo_alt    =
+ | image       =
+ | image_width =
+ | image_alt   =
+ | caption     =
+ | type        =
+ | system      =
+ | status      = Operational
+ | locale      = [[Guizhou]], [[Guangxi]] and [[Guangdong]]<br />China
+ | start       = [[Guiyang East railway station|Guiyang East]]
+ | end         = [[Guangzhou South railway station|Guangzhou South]]
+ | stations    =
+ | routes      = 1
+ | daily_ridership =
+ | ridership2  =
+ | open        = December 26, 2014
+ | close       =
+ | owner       =
+ | operator    = [[China Railway Chengdu Group|CR Chengdu]], [[China Railway Nanning Group|CR Nanning]], [[China Railway Guangzhou Group|CR Guangzhou]]
+ | character   =
+ | depot       =
+ | stock       =
+ | linelength  = {{convert|856|km|mi|0|abbr=on}}<ref name=SMD20141226/>
+ | tracklength =
+ | tracks =
+ | gauge       = {{RailGauge|sg}}
+ | old_gauge =
+ | load_gauge =
+ | minradius   =
+ | maxincline  =
+ | racksystem  =
+ | routenumber =
+ | electrification =
+ | speed       = {{convert|250|km/h|mph|0|abbr=on}}
+ | elevation   =
+ | website     =
+ | map         = {{Guiyang–Guangzhou high-speed railway RDT}}
+ | map_state   = collapsed
+}}
+'''Guiyang–Guangzhou high-speed railway''', also known as the '''Guiguang HSR''', is a [[High-speed rail in China|high-speed railway line]] in southern China between [[Guiyang]] in [[Guizhou|Guizhou Province]] and [[Guangzhou]] in [[Guangdong|Guangdong Province]]. The railway is dedicated to high speed passenger rail service.<ref name=SW20141226/> The line is {{convert|856|km|mi|abbr=on}} in length and can carry trains at speeds of up to {{convert|250|km/h|mph|0|abbr=on}}.<ref name=SMD20141226/> The line was built from 2008 to 2014 and opened on December 26, 2014.
+
+The line traverses rugged [[karst]] terrain in Guizhou and [[Guangxi]] and relies on extensive bridges and tunnels, which comprise 83% of the line's total length.<ref name=SW20141226/> The travel time by train between the two terminal cities was reduced from 20 hours to 4 hours.<ref name=SMD20141226>(Chinese) [http://news.southcn.com/g/2014-12/26/content_115108037.htm  陈清浩, "贵广高铁正式开通运营 从贵阳到广州4小时可达" 南方日报] 2014-12-26</ref>
+
+==History==
+[[File:Train line at Xingping Reservoir.JPG|thumb|left|Construction progress on the Guiyang–Guangzhou high-speed railway, bridge over the Xingping Reservoir in Xingping district of Yangshuo county, Guilin, August 2013]]
+The Guiguang HSR was a major trunk route planned in the 11th Five Year Plan by the Chinese government. It is designed to serve as a rapid rail link between the [[southwest China]] and the [[Pearl River Delta]]. Construction began in 2008 and was completed in 2014. The line was built to accommodate train speeds of up to {{convert|250|km/h|mph|0|abbr=on}}, with the capacity to be remodelled to allow train speeds of up to {{convert|300|km/h|mph|0|abbr=on}}.
+
+==Route==
+{{Rapid transit OSM map
+<!-- | system_qid   = Q7388350 --><!-- not needed as the template can determine this from the page it is being used on. -->
+| frame-lat    = 
+| frame-long   = 
+| frame-width  = 250
+| frame-height = 300
+| zoom         = 
+| stations     = y
+<!-- | stations_qid = Q7388350 --><!-- not needed as the template can determine this from the page it is being used on. -->
+| single_line  = y
+| text         = Route of the Guiyang–Guangzhou high-speed railway
+| plain        = no
+| frame-align  = right
+}}
+The Guiguang HSR takes a more direct route between its terminal cities, and crosses exceptionally difficult and mountainous terrain, which made construction very costly. The project cost an estimated 85.8 billion RMB (US$12.5 billion),<ref>{{cite web | url = http://en.chinagate.cn/news/2008-10/14/content_16606923.htm | title = Guizhou-Guangzhou Railway Starts Building | website = Chinagate.com.cn | date = 14 October 2008 | author = Xinhua News Agency | access-date = 19 March 2021}}</ref> although this figure was later revised to 94.6 billion RMB (US$13.8 billion).<ref>{{Cite journal|last1=Ollivier|first1=Gerald|last2=Sondhri|first2=Jitendra|last3=Zhou|first3=Nanyan|url=http://www.highbeam.com/doc/1G1-387650800.html|archive-url=https://web.archive.org/web/20150924155009/http://www.highbeam.com/doc/1G1-387650800.html|url-status=usurped|archive-date=24 September 2015|title=How China Builds High-Speed Rail for Less|date=1 October 2014|journal=[[International Railway Journal]]|publisher=Simmons-Boardman Publishing|access-date=28 May 2015 |url-access=subscription|via=[[HighBeam Research]]}}</ref>
+
+The line runs from [[Guangzhou]] through [[Foshan]], [[Sanshui]] and [[Zhaoqing]] in the densely populated Pearl River Delta and then crosses the [[Lingnan]] mountain range via [[Huaiji]] into [[Guangxi]]. It continues in a northwesterly direction through [[Hezhou]] and [[Zhongxiang]] to the famed scenic cities of [[Yangshuo]] and [[Guilin]] and then on to [[Sanjiang Dong Autonomous County|Sanjiang]]. The line enters Guizhou at [[Congjiang]] near the southeast tip of the province and passes [[Rongjiang]], [[Sandu Shui Autonomous County|Sandu]], [[Duyun]], and [[Longli]] on to [[Guiyang]] in the center of the province.
+
+This line traverses 270 tunnels and 510 valleys across the [[karst]] landscape.<ref name=SW20141226>(Chinese) [http://news.southcn.com/g/2014-12/26/content_115038590.htm "揭秘：贵广高铁如何穿越喀斯特" ''南方都市报''] 2014-12-26</ref> Bridges and tunnels account for 83% of the line's total length, including 92% in Guizhou.<ref name=SW20141226/> A total of 238 tunnels, totaling {{Cvt|464|km}}, were built along route including nine tunnels over {{Cvt|10|km}} in length.<ref name=SMD20141226/> The longest tunnel, through the Yan Mountain in Rongjiang, is {{Cvt|14.693|km}}.<ref name=SMD20141226/>
+
+==Stations==
+{| class="wikitable"
+<!-- colspan="2"|Route -->
+<!-- Station<br />№ -->
+! Station Name
+! Chinese
+<!-- colspan="2"| Distance<br />{{small|km}} -->
+<!-- [[Pearl River Delta Metropolitan Region Intercity Railway|PRD MIR]] ([[China Railway|CR]] C-train)<br />transfers/connections -->
+! [[Rapid transit in the People's Republic of China|Metro]]<br />transfers/connections
+! Location
+|- style = "background:#{{rcr|CR|passenger}}; height: 2pt"
+| colspan = "11" |
+|-
+|[[Guiyang North railway station|Guiyang North]]
+| {{large|{{lang|zh-cn|贵阳北}}}}
+|{{rint|guiyang|metro}} {{rint|guiyang|1}}
+|rowspan="9"|[[Guizhou]]
+|-
+|[[Guiyang East railway station|Guiyang East]]
+|{{large|{{lang|zh-cn|贵阳东}}}}
+|
+|-
+|[[Longdongbao railway station|Longdongbao]]
+|{{large|{{lang|zh-cn|龙洞堡}}}}
+|[[Guiyang Longdongbao International Airport]]<br />{{rint|guiyang|metro}} {{rint|guiyang|2}}
+|-
+|[[Longli North railway station|Longli North]]
+|{{large|{{lang|zh-cn|龙里北}}}}
+|
+|-
+|[[Guidingxian railway station|Guidingxian]]
+|{{large|{{lang|zh-cn|贵定县}}}}
+|
+|-
+|[[Duyun East railway station|Duyun East]]
+|{{large|{{lang|zh-cn|都匀东}}}}
+|
+|-
+|[[Sanduxian railway station|Sanduxian]]
+|{{large|{{lang|zh-cn|三都县}}}}
+|
+|-
+|[[Rongjiang railway station|Rongjiang]]
+|{{large|{{lang|zh-cn|榕江}}}}
+|
+|-
+|[[Congjiang railway station|Congjiang]]
+|{{large|{{lang|zh-cn|从江}}}}
+|
+|-
+|[[Sanjiang South railway station|Sanjiang South]]
+|{{large|{{lang|zh-cn|三江南}}}}
+|
+|rowspan="7"|[[Guangxi]]
+|-
+|[[Wutong railway station|Wutong]] (closed)<ref>{{cite web|url=https://www.toutiao.com/article/7178775730111726083/ |title=Guangxi's least "invisible" high-speed rail station has ceased passenger service four years after its opening and is gradually being forgotten.|website=Toutiao.com|access-date=September 20, 2026}}</ref>
+|{{large|{{lang|zh-cn|五通}}}}
+|
+|-
+|[[Guilin West railway station|Guilin West]]
+|{{large|{{lang|zh-cn|桂林西}}}}
+|
+|-
+|[[Yangshuo railway station|Yangshuo]]
+|{{large|{{lang|zh-cn|阳朔}}}}
+|
+|-
+|[[Gongcheng railway station|Gongcheng]]
+|{{large|{{lang|zh-cn|恭城}}}}
+|
+|-
+|[[Zhongshan West railway station|Zhongshan West]]
+|{{large|{{lang|zh-cn|钟山西}}}}
+|
+|-
+|[[Hezhou railway station|Hezhou]]
+|{{large|{{lang|zh-cn|贺州}}}}
+|
+|-
+|[[Huaiji railway station|Huaiji]]
+|{{large|{{lang|zh-cn|怀集}}}}
+|
+|rowspan="6"|[[Guangdong]]
+|-
+|[[Guangning railway station|Guangning]]
+|{{large|{{lang|zh-cn|广宁}}}}
+|
+|-
+|[[Zhaoqing East railway station|Zhaoqing East]]
+|{{large|{{lang|zh-cn|肇庆东}}}}
+|
+|-
+|[[Sanshui South railway station|Sanshui South]]
+|{{large|{{lang|zh-cn|三水南}}}}
+|
+|-
+|[[Foshan West railway station|Foshan West]]
+|{{large|{{lang|zh-cn|佛山西}}}}
+|
+|-
+|[[Guangzhou South railway station|Guangzhou South]]
+|{{large|{{lang|zh-cn|广州南}}}}
+|{{rint|guangzhou|metro}} {{rint|guangzhou|2}} {{rint|guangzhou|7}} {{rint|guangzhou|22}}<br />{{rint|foshan|metro}} {{rint|foshan|2}}
+|}
+
+==Accidents and incidents==
+4 June 2022 – around 10:30AM [[China Standard Time|CST]], train {{ill|D2809 Train Derailment|lt=D2809 derailed|zh|
+D2809次列车脱线事故}} at [[Rongjiang railway station]] following a collision with a landslide just after exiting the Yuezhai Tunnel entrance.<ref>{{Cite web |title=High-speed train derailment in China kills 1, injures 8 |url=https://www.cbsnews.com/news/high-speed-train-derailment-china/ |access-date=2022-06-12 |website=Cbsnews.com |date=4 June 2022 |language=en-US}}</ref><ref>{{Cite web |author=Yong Xiong |title=One dead, 8 injured after high-speed train derails in southern China |url=https://www.cnn.com/2022/06/04/china/china-train-derail-death-intl-hnk/index.html |access-date=2022-06-12 |website=CNN |date=4 June 2022 }}</ref> This led to the death of the driver, who noticed an "abnormality" on the track and engaged the emergency brakes, minimizing the disaster.<ref>{{Cite web |date=2022-06-04 |title=One dead in high-speed train crash in southwest China |url=https://www.scmp.com/news/china/politics/article/3180422/one-dead-high-speed-train-crash-southwest-china |access-date=2022-06-12 |website=South China Morning Post |language=en}}</ref> Upon derailing, the train slid by more than 900 meters.<ref>{{Cite web |title=D2809次列车司机在5秒内紧急制动 列车滑行900多米-中新网 |url=http://www.chinanews.com.cn/cj/2022/06-04/9771647.shtml |access-date=2022-06-12 |website=Chinanews.com.cn}}</ref> The front car of the train swept out to the opposing track and finally stopped wedged on to the platform of Rongjiang railway station. One crew member and seven passengers sustained injuries.<ref>{{Cite web|url=https://m.thepaper.cn/newsDetail_forward_18423810|title=D2809次旅客列车脱线，事故发生时列车曾紧急制动|date=2022-06-04|website=The Paper|access-date=2022-06-04}}</ref> Train G2929 passed through the tunnel normally and entered Rongjiang railway station 15 minutes earlier, which meant the landslide happened quite suddenly.<ref>{{Cite web |title=D2809次动车驶入榕江站15分钟前曾有动车正常通过-中新网 |url=https://www.chinanews.com.cn/cj/2022/06-04/9771721.shtml |access-date=2022-06-12 |website=Chinanews.com.cn}}</ref> Repair work of the line was completed and resumed normal operation the next day.<ref>{{Cite web |title=贵广线榕江站恢复通车-新华网 |url=http://www.news.cn/local/2022-06/05/c_1128714294.htm |access-date=2022-06-12 |website=News.cn}}</ref>
+
+==References==
+{{Reflist}}
+
+{{High-speed rail in China |state=collapsed}}
+{{High-speed railway lines}}
+
+{{DEFAULTSORT:Guiyang-Guangzhou High-Speed Railway}}
+[[Category:High-speed railway lines in China]]
+[[Category:Rail transport in Guangdong]]
+[[Category:Rail transport in Guangxi]]
+[[Category:Rail transport in Guizhou]]
+[[Category:Railway lines opened in 2014]]
+[[Category:Airport rail links in China]]

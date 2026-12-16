@@ -1,0 +1,87 @@
+{{short description|High-speed rail line in China}}
+{{Infobox rail line
+ | box_width   =
+ | name        = Shantou–Shanwei<br />high-speed railway<br>汕汕高速铁路
+ | color       =
+ | logo        = 
+ | logo_width  = 180px
+ | logo_alt    =
+ | image       = Leiling River Railway Bridge.jpg
+ | image_width =
+ | image_alt   =
+ | caption     = Leiling River Railway Bridge at Shantou–Shanwei high-speed railway
+ | type        = 
+ | system      =
+ | status      = Operational
+ | locale      = 
+ | start       = [[Shantou railway station|Shantou]]
+ | end         = [[Shanwei railway station|Shanwei]]
+ | stations    = 7
+ | routes      = 
+ | daily_ridership = 
+ | ridership2  = 
+ | open        = 
+ | close       =
+ | owner       =
+ | operator    = [[China Railway Guangzhou Group]]
+ | character   =
+ | depot       =
+ | stock       = 
+ | linelength  = {{convert|161|km|mi|0|abbr=on}}
+ | tracklength =
+ | tracks = 
+ | gauge       = {{RailGauge|sg}}
+ | old_gauge =
+ | load_gauge = 
+ | minradius   = 
+ | maxincline  = 
+ | racksystem  =
+ | routenumber =
+ | electrification =
+ | speed       = {{convert|350|km/h|mph|0|abbr=on}}
+ | elevation   =
+ | website     =
+ | map         = 
+ | map_state   = collapsed
+}}
+The '''Shantou–Shanwei high-speed railway''' is a [[high-speed railway]] currently under construction in China. The railway runs from [[Shantou railway station]] to [[Shanwei railway station]]. It serves as a faster parallel corridor to the existing mixed passenger freight [[Xiamen–Shenzhen railway]]. The line has a total length of 162 kilometers with 7 stations.<ref name="gdee">{{Cite web|title=新建汕头至汕尾铁路项目环境影响报告书受理公告 - 广东省生态环境厅公众网|url=http://gdee.gd.gov.cn/slgg3190/content/post_2344900.html|access-date=2021-01-23|website=gdee.gd.gov.cn}}</ref> It has a design speed of {{convert|350|km/h}}<ref name="sasac">{{cite web|date=20 March 2020|title=国内首座时速350公里海底高铁隧道开工建设－国务院国有资产监督管理委员会|url=http://www.sasac.gov.cn/n2588025/n2588124/c14098386/content.html|accessdate=16 October 2020|website=www.sasac.gov.cn}}</ref> and the section between [[Shanwei]] and [[Shantou South railway station]] was completed on 26 December 2023.<ref>{{cite news|title=汕头⇋深圳更快了！这段高铁今日通车！|url=https://mp.weixin.qq.com/s/sZxOmG43zqfizEsnC1n14w|newspaper=深圳特区报|via=微信公众平台|date=2023-12-26|author=吴绪山|editor=吴诗敏|accessdate=2023-12-26|archive-date=2023-12-26|archive-url=https://web.archive.org/web/20231226092819/https://mp.weixin.qq.com/s/sZxOmG43zqfizEsnC1n14w|lang=zh}}</ref> On 22 December 2025, the remaining section between [[Shantou South railway station]] and [[Shantou Railway Station]] was opened.<ref>{{cite web |last1=Fan |first1=Xi |last2=Mao |first2=Xin |title=汕汕高铁全线贯通运营 |url=http://www.news.cn/20251222/2ea1743bd5ea4f37a38c26fe15090e87/c.html |publisher=Xinhua News Agency |access-date=23 December 2025 |language=zh |date=22 December 2025 |trans-title=Shantou-Shanwei High-Speed Railway is Fully Operational}}</ref>
+
+==History==
+A feasibility study on the line was approved in September 2018.<ref>{{cite web|date=7 September 2018|title=新建汕头至汕尾铁路获批_重大项目_汕头市人民政府门户网站|url=https://www.shantou.gov.cn/cnst/zwgk/jcxxgk/zdxm/content/post_1347723.html|accessdate=16 October 2020|website=www.shantou.gov.cn}}</ref> On October 17, the Environmental Protection Department of Guangdong Province approved the "Report on Environmental Impact of the Shantou-Shanwei Railway".<ref name="gdee" /> On December 26, 2018 the groundbreaking ceremony of the railway line was held in Jieyang.<ref>{{Cite web|title=马兴瑞在揭阳出席汕头至汕尾铁路暨2018年全省重大项目集中开工活动加快重大项目建设 促进区域协调发展|url=http://www.gd.gov.cn/gkmlpt/content/0/382/post_382056.html#43|access-date=2021-01-23|website=www.gd.gov.cn}}</ref> Construction on the undersea tunnel crossing the Shantou Bay (汕头湾) started in March 2020.<ref name="sasac" /><ref>{{cite web|url=http://www.chinadaily.com.cn/a/202104/19/WS607d7932a31024ad0bab6885.html|date=2021-04-19|title=Giant tunnel borer set for Shantou Bay project}}</ref>
+
+==Stations==
+{| class="wikitable"
+<!--! colspan="2"|Route-->
+<!--! Station<br>№-->
+! Station Name
+! Chinese
+<!--! colspan="2"| Distance<br>{{small|km}}-->
+<!--! [[Rapid transit in the People's Republic of China|Metro]]<br>transfers/connections-->
+! [[China Railway]]<br>transfers/connections
+<!--! colspan="2"| Location-->
+|- style = "background:#{{rcr|CR|passenger}}; height: 2pt"
+| colspan = "11" |
+|-
+|[[Shantou railway station|Shantou]]
+|-
+|[[Shantou South railway station|Shantou South]]
+|-
+|[[Chaonan railway station|Chaonan]]
+|-
+|[[Huilai railway station|Huilai]]
+|-
+|[[Lufeng East railway station|Lufeng East]]
+|-
+|[[Lufeng South railway station|Lufeng South]]
+|-
+|[[Shanwei railway station|Shanwei]]
+|}
+
+==References==
+{{reflist}}
+
+{{High-speed rail in China}}
+{{DEFAULTSORT:Shantou-Shanwei high-speed railway}}
+[[Category:High-speed railway lines in China]]
+[[Category:Railway lines opened in 2023]]
+{{PRChina-rail-transport-stub}}

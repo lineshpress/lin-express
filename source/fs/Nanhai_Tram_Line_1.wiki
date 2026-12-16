@@ -1,0 +1,177 @@
+{{Expand Chinese|topic=transp|南海有轨电车1号线|date=October 2025}}
+{{Short description|Light metro in Guangdong Province, China}}
+{{Infobox rail line
+| box_width   = 
+| name        = Nanhai Tram Line 1
+| other_name  = Nanhai New Transit
+| logo        = 
+| logo_width  = 
+| color       = 78C7EB
+| image       = File:TNH1 108 at Kangyigongyuan Station.jpg
+| image_width = 300px
+| caption     = A tram at {{stl|FSM|Kangyi Park}} station
+| type        = [[Light metro]]
+| system      = 
+| status      = Operational
+| locale      = [[Nanhai District]], [[Foshan]]
+| start       = [[Leigang station|Leigang]]
+| end         = [[Linyuedong station|Linyuedong]]
+| stations    = 15
+| routes      = 
+| open        = {{Start date and age|2021|08|18|df=yes}}<ref name=dayoo>{{Cite news |url=https://news.dayoo.com/guangdong/202108/17/139996_54021449.htm |title=明日开通运营的南海有轨电车一号线，到底"新"在哪？|date=2021-08-17}}</ref>
+| owner       = 
+| operator    = 
+| character   = 
+| depot       = 
+| stock       = 
+| linelength  = {{convert|14.345|km|mi|1|abbr=on}}<ref name=dayoo202104>{{cite web|url=https://news.dayoo.com/guangdong/202104/20/139996_53882787.htm|date=2021-04-20|title=南海新交通将开票价听证会，首通段将开通这10个站}}</ref>
+| tracklength = 
+| tracks      = 
+| gauge       = {{track gauge|sg}}
+| speed       = 
+| elevation   = 
+| map         = 
+| map_state   = collapsed
+}}
+
+'''Nanhai Tram Line 1''' ({{zh|s=南海有轨电车1号线}}) or '''Nanhai New Transit''' ({{zh|s=南海新交通}}) is a [[light metro]] line in [[Nanhai District]], [[Foshan]]. The line uses light rail vehicles but has a completely [[grade-separated]] right-of-way and large, metro-style stations with platform screen doors when underground.<ref name="Sina">{{cite web |title=佛山南海新交通有轨电车预计明年底开通试运营 |url=http://gd.sina.com.cn/news/yangjiang/2018-12-14/detail-ihqackac8126258.shtml |website=gd.sina.com.cn |access-date=23 July 2024 |language=zh}}</ref> Construction started in January 2014.<ref name=s>{{cite web|url=https://finance.sina.com.cn/tech/2020-12-21/doc-iiznezxs7996029.shtml|date=2020-12-21|title=南海新交通力争明年年中试运营}}</ref> The section from {{stl|Foshan Metro|Leigang}} to {{stl|Foshan Metro|Sanshanxinchengbei}} opened on 18 August 2021,<ref name=foshan>{{cite web|url=http://www.foshannews.net/2020/wq/nh/tt/202108/t20210817_422457.html|date=2021-08-17|title=明天中午12点，南海有轨电车一号线首通段初期运营，未来可在这个点换乘地铁|access-date=2021-08-17|archive-date=2021-08-17|archive-url=https://web.archive.org/web/20210817143820/http://www.foshannews.net/2020/wq/nh/tt/202108/t20210817_422457.html|url-status=dead}}</ref> and the section from {{stl|Foshan Metro|Sanshanxinchengbei}} to {{stl|Foshan Metro|Linyuedong}} opened on 29 November 2022.<ref>{{cite news |url=https://news.dayoo.com/guangdong/202211/28/139996_54387737.htm |title=11月29日中午12时！南海有轨电车1号线后通段开通 |trans-title=At 12:00 noon on November 29, the rear section of Nanhai Tram Line 1 opened |author=李传智 |work=[[Guangzhou Daily]] |date=28 November 2022 |archive-url=https://archive.today/20221128100445/https://news.dayoo.com/guangdong/202211/28/139996_54387737.htm |archive-date=28 November 2022 |language=zh-Hans |url-status=dead}}</ref>
+
+==Opening timeline==
+{| class="wikitable" style="border-collapse: collapse; text-align: right;"
+!Segment!!Commencement!!Length!!Station(s)!!Name
+|-
+|style="text-align: left;"| Leigang — Sanshanxinchengbei
+| 18 August 2021
+| {{convert|9.5|km|mi|2|abbr=on}}
+| 10
+|style="text-align: left;"| Initial section
+|-
+|style="text-align: left;"| Sanshanxinchengbei — Linyuedong
+| 29 November 2022
+| {{convert|4.845|km|mi|2|abbr=on}}
+| 5
+|style="text-align: left;"| Remaining section
+|-
+|}
+
+== Stations ==
+[[File:FMETROTNH1InScale.png|300px|thumb|right|Map of Nanhai Tram Line 1]]
+
+{| class="wikitable"
+! rowspan="2" | Station<br>{{abbr|No.|Number}}
+! colspan="2" | Station name
+! rowspan="2" | Connections
+! rowspan="2" |Future Connections
+! rowspan="2" | Location
+|-
+! {{small|English}}
+! {{small|Chinese}}
+|- style = "background:#78C7EB; height: 2pt"
+| colspan="6" |
+|-
+|{{Foshan Metro Station Numbering|TNH1|01}}
+|[[Leigang station|Leigang]]
+|{{large|{{lang|zh-cn|𧒽岗}}}}
+|{{rint|foshan|gf}} {{Guangzhou Metro Station Numbering|GF|13}} (OSI)
+|
+| rowspan="15" |[[Nanhai District|Nanhai]]
+|-
+|{{Foshan Metro Station Numbering|TNH1|02}}
+|[[Huacuilu station|Huacuilu]]
+|{{large|{{lang|zh-cn|华翠路}}}}
+|
+|
+|-
+|{{Foshan Metro Station Numbering|TNH1|03}}
+|[[Xiaxi station|Xiaxi]]
+|{{large|{{lang|zh-cn|夏西}}}}
+|
+|
+|-
+|{{Foshan Metro Station Numbering|TNH1|04}}
+|[[Xiadong station|Xiadong]]
+|{{large|{{lang|zh-cn|夏东}}}}
+|
+|
+|-
+|{{Foshan Metro Station Numbering|TNH1|05}}
+|[[Kangyi Park station|Kangyi Park]]
+|{{large|{{lang|zh-cn|康怡公园}}}}
+|
+|
+|-
+|{{Foshan Metro Station Numbering|TNH1|06}}
+|[[Pingxi station (Nanhai Tram Line 1)|Pingxi]]
+|{{large|{{lang|zh-cn|平西}}}}
+|
+|
+|-
+|{{Foshan Metro Station Numbering|TNH1|07}}
+|[[Pingnan station|Pingnan]]
+|{{large|{{lang|zh-cn|平南}}}}
+|
+|
+|-
+|{{Foshan Metro Station Numbering|TNH1|08}}
+|[[Yuqijie station|Yuqijie]]
+|{{large|{{lang|zh-cn|玉器街}}}}
+|
+|
+|-
+|{{Foshan Metro Station Numbering|TNH1|09}}
+|[[Zhongqu station|Zhongqu]]
+|{{large|{{lang|zh-cn|中区}}}}
+|
+|
+|-
+|{{Foshan Metro Station Numbering|TNH1|10}}
+|[[Sanshanxinchengbei station|Sanshanxinchengbei]]
+|{{large|{{lang|zh-cn|三山新城北}}}}
+|
+|
+|-
+|{{Foshan Metro Station Numbering|TNH1|11}}
+|[[Wenhanhu Park (Ji Hua Laboratory) station|Wenhanhu Park (Ji Hua Laboratory)]]
+|{{large|{{lang|zh-cn|文翰湖公园（季华实验室）}}}}
+|
+|
+|-
+|{{Foshan Metro Station Numbering|TNH1|12}}
+|[[Sanshanxinchengnan station|Sanshanxinchengnan]]
+|{{large|{{lang|zh-cn|三山新城南}}}}
+|
+|{{rint|foshan|4|na}}
+|-
+|{{Foshan Metro Station Numbering|TNH1|13}}
+|[[Linyuebei station|Linyuebei]]
+|{{large|{{lang|zh-cn|林岳北}}}}
+|
+|
+|-
+|{{Foshan Metro Station Numbering|TNH1|14}}
+|[[Linyue Xi station|Linyue Xi]]
+|{{large|{{lang|zh-cn|林岳西}}}}
+|{{rint|foshan|2}} {{Foshan Metro Station Numbering|2|25}}
+|
+|-
+|{{Foshan Metro Station Numbering|TNH1|15}}
+|[[Linyuedong station|Linyuedong]]
+|{{large|{{lang|zh-cn|林岳东}}}}
+|{{rint|foshan|2}} {{Foshan Metro Station Numbering|2|26}} (OSI)
+|{{rint|foshan|11|na}}
+|- style = "background:#78C7EB; height: 2pt"
+| colspan="6" |
+|}
+
+==References==
+{{Reflist}}{{Guangzhou and Foshan trams}}
+{{FMetro|TNH1=yes}}
+
+[[Category:Foshan Metro lines]]
+[[Category:Transport infrastructure under construction in China]]
+[[Category:Nanhai, Foshan]]
+[[Category:Light rail in China]]
+[[Category:2021 in Foshan]]
+[[Category:Railway lines opened in 2021]]
+[[Category:2021 establishments in China]]
+{{tram-stub}}

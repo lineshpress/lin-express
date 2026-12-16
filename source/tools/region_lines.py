@@ -1,0 +1,206 @@
+"""Line and rail-service definitions for the Guangdong-wide network (everything beyond the
+original Guangzhou + Shenzhen metros, which come from build_lines.py / build_data.py).
+
+Metro, tram and light-rail lines are parsed from Wikipedia articles in fs/, dg/, hk/, mo/, tram/.
+Rail services are written by hand from the rail articles in rail/ (station order, open sections),
+as the trains actually run (through services), not as infrastructure.
+"""
+import os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import parse2, parse_hk
+B = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '')
+
+def P(path, start=None, end=None, drop=()):
+    return [x for x in parse2.rows(B + path, start, end) if x['zh'] not in drop]
+
+HKL = parse_hk.parse_hk()
+def hk(line, order=None, start=None, end=None, drop=()):
+    rows = HKL[line]
+    by = {r['zh']: r for r in rows}
+    if order: rows = [by[z] for z in order]
+    zs = [r['zh'] for r in rows]
+    if start: rows = rows[zs.index(start):]
+    zs = [r['zh'] for r in rows]
+    if end: rows = rows[:zs.index(end) + 1]
+    return [r for r in rows if r['zh'] not in drop]
+
+# (city, id, name, colour, stations, extra)
+METRO = []
+def add(city, id, name, color, st, **kw):
+    METRO.append(dict(city=city, id=id, name=name, color='#' + color.lower(), st=st, **kw))
+
+# ---------- Foshan ----------
+add('FS', 'FS2', 'Foshan Line 2', 'f5333f', P('fs/Line_2_(Foshan_Metro).wiki', '南庄', '广州南站'))
+add('FS', 'FS3', 'Foshan Line 3', '004db3', P('fs/Line_3_(Foshan_Metro).wiki', '顺德学院站', '佛山大学'))
+add('FS', 'FSTNH1', 'Nanhai Tram Line 1', '5eb3e4', P('fs/Nanhai_Tram_Line_1.wiki'), kind='tram')
+# ---------- Dongguan ----------
+add('DG', 'DG1', 'Dongguan Line 1', '034ea2', P('dg/Line_1_(Dongguan_Rail_Transit).wiki', '东莞西站', '梅塘'))
+add('DG', 'DG2', 'Dongguan Line 2', 'ed1c24', P('dg/Line_2_(Dongguan_Rail_Transit).wiki'))
+# ---------- Guangzhou trams ----------
+add('GZ', 'GZTHZ1', 'Haizhu Tram', '43b02a', P('tram/Haizhu_Tram.wiki'), kind='tram')
+add('GZ', 'GZTHP1', 'Huangpu Tram Line 1', 'bd0000', P('tram/Huangpu_Tram_Line_1.wiki', drop=('开萝大道',)), kind='tram')
+# ---------- Hong Kong (MTR) ----------
+add('HK', 'HKISL', 'Island line', '007dc5', hk('Island line'))
+add('HK', 'HKTWL', 'Tsuen Wan line', 'ed1d24', hk('Tsuen Wan line'))
+add('HK', 'HKKTL', 'Kwun Tong line', '00ab4e', hk('Kwun Tong line'))
+add('HK', 'HKTKL', 'Tseung Kwan O line', '7d499d', hk('Tseung Kwan O line', order=['北角', '鰂魚涌', '油塘', '調景嶺', '將軍澳', '坑口', '寶琳']))
+add('HK', 'HKTKLB', 'Tseung Kwan O line (LOHAS Park)', '7d499d', hk('Tseung Kwan O line', order=['北角', '鰂魚涌', '油塘', '調景嶺', '將軍澳', '康城']),
+    note='Trains to LOHAS Park (康城) and to Po Lam (寶琳) share the line as far as Tseung Kwan O. Check the 往 sign.')
+add('HK', 'HKTCL', 'Tung Chung line', 'f7943e', hk('Tung Chung line', order=['香港', '九龍', '奧運', '南昌', '荔景', '青衣', '欣澳', '東涌']))
+add('HK', 'HKAEL', 'Airport Express', '00888a', hk('Airport Express', order=['香港', '九龍', '青衣', '機場', '博覽館']),
+    note='Airport Express has its own higher fare. Trains run about every 10–12 minutes.')
+add('HK', 'HKDRL', 'Disneyland Resort line', 'f173ac', hk('Disneyland Resort line', order=['欣澳', '迪士尼']))
+add('HK', 'HKEAL', 'East Rail line', '53b7e8', hk('East Rail line', end='羅湖', drop=('馬場', '落馬洲')),
+    note='Trains go to Lo Wu (羅湖) or Lok Ma Chau (落馬洲): both are border crossings. First Class carriage costs extra.')
+add('HK', 'HKEALB', 'East Rail line (Lok Ma Chau)', '53b7e8', hk('East Rail line', drop=('馬場', '羅湖')),
+    note='Trains go to Lo Wu (羅湖) or Lok Ma Chau (落馬洲): both are border crossings. First Class carriage costs extra.')
+add('HK', 'HKTML', 'Tuen Ma line', '923011', hk('Tuen Ma line'))
+add('HK', 'HKSIL', 'South Island line', 'bac429', hk('South Island line', order=['金鐘', '海洋公園', '黃竹坑', '利東', '海怡半島']))
+# ---------- Macau (LRT) ----------
+add('MO', 'MOTPL', 'Taipa line', '96c93c', P('mo/Taipa_line.wiki'))
+add('MO', 'MOSPV', 'Seac Pai Van line', '8966c3', P('mo/Seac_Pai_Van_line.wiki'))
+add('MO', 'MOHQL', 'Hengqin line', 'b82a3c', P('mo/Hengqin_line.wiki'))
+
+SYSTEM = {'FS': 'Foshan Metro', 'DG': 'Dongguan Rail Transit', 'HK': 'MTR', 'MO': 'Macau LRT', 'GZ': 'Guangzhou'}
+
+# ---------- Rail stations: zh -> (en, city, wikipedia title or None) ----------
+R = {}
+def rs(zh, en, city, title=None, big=False):
+    R[zh] = dict(zh=zh, en=en, city=city, title=title or f'{en} railway station', big=big)
+for zh, en, c, t, big in [
+    ('广州南', 'Guangzhou South', 'GZ', None, True), ('广州东', 'Guangzhou East', 'GZ', None, True),
+    ('广州', 'Guangzhou', 'GZ', None, True), ('广州北', 'Guangzhou North', 'GZ', None, False),
+    ('广州白云', 'Guangzhou Baiyun', 'GZ', None, True), ('南沙北', 'Nansha North (Qingsheng)', 'GZ', 'Nansha North railway station', False),
+    ('番禺', 'Panyu', 'GZ', None, False), ('广州新塘', 'Guangzhou Xintang', 'GZ', None, False), ('增城', 'Zengcheng', 'GZ', None, False),
+    ('深圳北', 'Shenzhen North', 'SZ', 'Shenzhen North station', True), ('福田', 'Futian', 'SZ', 'Futian railway station (Guangdong)', True),
+    ('深圳', 'Shenzhen (Luohu)', 'SZ', 'Shenzhen railway station', True), ('光明城', 'Guangmingcheng', 'SZ', None, False),
+    ('深圳坪山', 'Shenzhen Pingshan', 'SZ', None, False), ('深圳机场', 'Shenzhen Airport', 'SZ', 'Shenzhen Airport railway station', False),
+    ('香港西九龍', 'Hong Kong West Kowloon', 'HK', 'Hong Kong West Kowloon railway station', True),
+    ('虎门', 'Humen', 'DG', None, False), ('东莞', 'Dongguan', 'DG', 'Dongguan railway station (Guangdong)', False),
+    ('东莞南', 'Dongguan South', 'DG', None, False), ('常平', 'Changping', 'DG', 'Changping railway station (Guangdong)', False),
+    ('樟木头', 'Zhangmutou', 'DG', None, False),
+    ('佛山西', 'Foshan West', 'FS', None, True), ('佛山', 'Foshan', 'FS', None, False), ('三水南', 'Sanshui South', 'FS', None, False),
+    ('顺德', 'Shunde', 'FS', None, False), ('顺德学院', 'Shunde College', 'FS', 'Shundexueyuan railway station', False),
+    ('珠海', 'Zhuhai', 'ZH', None, True), ('横琴', 'Hengqin', 'ZH', 'Hengqin railway station', False),
+    ('珠海机场', 'Zhuhai Airport', 'ZH', None, False), ('中山', 'Zhongshan', 'ZS', None, False), ('中山北', 'Zhongshan North', 'ZS', None, False),
+    ('江门', 'Jiangmen', 'JM', None, False), ('江门东', 'Jiangmen East', 'JM', None, False),
+    ('肇庆', 'Zhaoqing', 'ZQ', None, False), ('肇庆东', 'Zhaoqing East', 'ZQ', None, False),
+    ('清远', 'Qingyuan', 'QY', None, False), ('韶关', 'Shaoguan', 'SG', None, False),
+    ('惠州北', 'Huizhou North', 'HZ', None, False), ('惠州南', 'Huizhou South', 'HZ', None, False),
+    ('汕尾', 'Shanwei', 'SW', None, False), ('汕头', 'Shantou', 'ST', None, False), ('汕头南', 'Shantou South', 'ST', None, False),
+    ('潮汕', 'Chaoshan', 'CZ', None, True), ('揭阳', 'Jieyang', 'JY', None, False), ('梅州西', 'Meizhou West', 'MZ', None, False),
+    ('河源东', 'Heyuan East', 'HY', None, False), ('阳江', 'Yangjiang', 'YJ', None, False), ('阳江北', 'Yangjiang North', 'YJ', 'Yangjiang North', False),
+    ('茂名', 'Maoming', 'MM', None, False), ('茂名南', 'Maoming South', 'MM', None, False),
+    ('湛江西', 'Zhanjiang West', 'ZJ', None, False), ('湛江北', 'Zhanjiang North', 'ZJ', None, False),
+    ('云浮东', 'Yunfu East', 'YF', None, False)]:
+    rs(zh, en, c, t, big)
+
+# Rail services: id, name, train types, minutes between trains, effective speed km/h, fare per km (¥), stations
+RAIL = []
+def svc(id, name, trains, every, speed, rate, stations, **kw):
+    RAIL.append(dict(id=id, name=name, trains=trains, every=every, speed=speed, rate=rate, st=stations, **kw))
+
+def table(path, start=None, end=None, drop=()):
+    import parse
+    segs = parse.parse(B + path)
+    return segs
+
+svc('XRL', 'Guangzhou–Shenzhen high-speed rail', 'G/D', 6, 190, 0.73,
+    ['广州南', '南沙北', '虎门', '光明城', '深圳北'],
+    note='The busiest, fastest link: trains roughly every 5–10 minutes from early morning to late evening. Many continue to Futian or Hong Kong West Kowloon.')
+svc('XRLHK', 'High-speed rail to Futian and Hong Kong', 'G', 20, 170, 0.9,
+    ['深圳北', '福田', '香港西九龍'],
+    note='Cross-border trains: Hong Kong immigration and customs are both inside West Kowloon station (allow 30–45 minutes there). Passport or Home Return Permit needed.')
+svc('XRLGZHK', 'Guangzhou South – Hong Kong West Kowloon (direct)', 'G', 30, 195, 0.95,
+    ['广州南', '虎门', '深圳北', '福田', '香港西九龍'],
+    note='Direct trains between Guangzhou South and Hong Kong (about 50 minutes). Immigration and customs are inside West Kowloon station.')
+svc('GSR', 'Guangzhou–Shenzhen railway', 'C/D', 20, 120, 0.54,
+    ['广州东', '东莞', '常平', '樟木头', '深圳'],
+    note='City-centre to city-centre: Guangzhou East to Shenzhen station at Luohu (next to the Luohu border crossing).')
+svc('SUISHEN', 'Guangzhou–Shenzhen intercity railway (Suishen)', 'C', 30, 120, 0.5,
+    [x['zh'] for x in parse2.rows(B + 'rail/Guangzhou–Shenzhen_intercity_railway.wiki') if x['zh'] != '超级总部'],
+    note='Runs from north-east Guangzhou through Dongguan to Shenzhen Airport (T3).')
+svc('GZZH', 'Guangzhou–Zhuhai intercity railway', 'C', 15, 150, 0.45,
+    ['广州南', '碧江', '北滘', '顺德', '顺德学院', '容桂', '南头', '小榄', '东升', '中山北', '中山', '南朗', '翠亨', '珠海北', '唐家湾', '明珠', '前山', '珠海',
+     '湾仔北', '十字门', '横琴', '珠海长隆', '三灶东', '珠海机场'],
+    note='Many trains run on past Zhuhai station to Hengqin (for Macau) and Zhuhai Airport. Zhuhai station is next to the Gongbei border crossing to Macau.')
+svc('GZJM', 'Guangzhou–Zhuhai intercity railway (Jiangmen branch)', 'C', 30, 150, 0.45,
+    ['广州南', '顺德', '顺德学院', '容桂', '小榄', '古镇', '江海', '江门东', '礼乐', '新会', '江门'])
+svc('JZR', 'Guangzhou – Jiangmen – Zhanjiang railway', 'D', 60, 170, 0.4,
+    ['广州南', '顺德', '小榄', '江门', '台山', '开平南', '恩平', '阳江', '阳西', '马踏', '电白', '茂名', '吴川', '湛江西'],
+    note='West coast line via Jiangmen, Yangjiang and Maoming.')
+svc('GZHZ', 'Zhaoqing – Foshan – Dongguan – Huizhou intercity railway', 'C', 30, 120, 0.45,
+    ['肇庆', '端州', '鼎湖山', '鼎湖东', '四会', '大旺', '云东海', '三水北', '狮山北', '狮山', '佛山西', '张槎', '顺德北', '北滘西', '陈村', '番禺',
+     '广州长隆', '东环', '官桥北', '广州莲花山', '麻涌', '东莞西', '道滘', '西平西', '东城南', '寮步', '松山湖北', '大朗镇', '常平南', '常平东',
+     '樟木头东', '银瓶', '沥林北', '陈江南', '惠环', '龙丰', '西湖东', '云山', '小金口', '惠州北'],
+    note='One long intercity line across the Pearl River Delta. Not every train runs the whole way: check the destination on the board.')
+svc('GZQY', 'Guangzhou–Qingyuan intercity railway', 'C', 30, 120, 0.45,
+    ['广州', '广州白云', '白云湖', '江高', '花都', '乐同', '狮岭', '银盏', '龙塘镇', '燕湖', '洲心', '飞霞'])
+svc('WUGUANG', 'Wuhan–Guangzhou high-speed railway (north)', 'G', 15, 230, 0.47,
+    ['广州南', '广州北', '清远', '英德西', '韶关', '乐昌东'],
+    note='Northbound trains to Shaoguan continue to Changsha, Wuhan and Beijing.')
+svc('GUIGUANG', 'Guiyang–Guangzhou high-speed railway (west)', 'G/D', 30, 200, 0.4,
+    ['广州南', '佛山西', '三水南', '肇庆东', '广宁', '怀集'])
+svc('NANGUANG', 'Nanning–Guangzhou high-speed railway (west)', 'D', 30, 200, 0.4,
+    ['广州南', '佛山西', '三水南', '肇庆东', '云浮东', '南江口', '郁南'])
+svc('GUANGZHAN', 'Guangzhou–Zhanjiang high-speed railway', 'G', 45, 250, 0.47,
+    ['广州', '佛山', '佛肇', '新兴南', '阳春东', '阳江北', '阳西', '马踏', '茂名南', '湛江北'],
+    note='Opened December 2025. Trains leave from Guangzhou railway station (not Guangzhou South).')
+svc('GUANGSHAN', 'Guangzhou – Shanwei – Shantou high-speed railway', 'G', 60, 230, 0.47,
+    ['广州东', '广州新塘', '增城', '罗浮山', '博罗', '惠州南', '惠东', '深汕', '汕尾', '陆丰南', '陆丰东', '惠来', '潮南', '汕头南', '汕头'])
+svc('XIASHEN', 'Xiamen–Shenzhen railway (east coast)', 'G/D', 30, 210, 0.42,
+    ['深圳北', '深圳坪山', '惠州南', '汕尾', '陆丰', '普宁', '潮阳', '潮汕', '饶平'],
+    note='East coast line to Shanwei and the Chaoshan region (Shantou, Chaozhou, Jieyang). Trains continue to Xiamen.')
+svc('GZCS', 'Guangzhou South – Chaoshan (via Shenzhen North)', 'G', 60, 210, 0.45,
+    ['广州南', '虎门', '深圳北', '惠州南', '汕尾', '普宁', '潮汕'])
+svc('GANSHEN', 'Ganzhou–Shenzhen high-speed railway', 'G', 60, 250, 0.47,
+    ['深圳北', '东莞南', '惠州北', '博罗北', '河源东', '河源北', '龙川西'])
+svc('MEISHAN', 'Meizhou–Chaoshan high-speed railway', 'G/D', 90, 200, 0.42,
+    ['潮汕', '揭阳机场', '揭阳', '丰顺东', '建桥', '畲江北', '梅州西'])
+
+# names and cities for stations that appear in services but not in R above
+EXTRA = {
+ '碧江': ('Bijiang', 'FS'), '北滘': ('Beijiao', 'FS'), '容桂': ('Ronggui', 'FS'), '南头': ('Nantou', 'ZS'), '小榄': ('Xiaolan', 'ZS'),
+ '东升': ('Dongsheng', 'ZS'), '南朗': ('Nanlang', 'ZS'), '翠亨': ('Cuiheng', 'ZS'), '珠海北': ('Zhuhai North', 'ZH'), '唐家湾': ('Tangjiawan', 'ZH'),
+ '明珠': ('Mingzhu', 'ZH'), '前山': ('Qianshan', 'ZH'), '湾仔北': ('Wanzai North', 'ZH'), '十字门': ('Shizimen', 'ZH'), '珠海长隆': ('Zhuhai Changlong', 'ZH'),
+ '三灶东': ('Sanzao East', 'ZH'), '古镇': ('Guzhen', 'ZS'), '江海': ('Jianghai', 'JM'), '礼乐': ('Liyue', 'JM'), '新会': ('Xinhui', 'JM'),
+ '台山': ('Taishan', 'JM'), '开平南': ('Kaiping South', 'JM'), '恩平': ('Enping', 'JM'), '阳西': ('Yangxi', 'YJ'), '马踏': ('Mata', 'MM'),
+ '电白': ('Dianbai', 'MM'), '吴川': ('Wuchuan', 'ZJ'), '端州': ('Duanzhou', 'ZQ'), '鼎湖山': ('Dinghushan', 'ZQ'), '鼎湖东': ('Dinghu East', 'ZQ'),
+ '四会': ('Sihui', 'ZQ'), '大旺': ('Dawang', 'ZQ'), '云东海': ('Yundonghai', 'FS'), '三水北': ('Sanshui North', 'FS'), '狮山北': ('Shishan North', 'FS'),
+ '狮山': ('Shishan', 'FS'), '张槎': ('Zhangcha', 'FS'), '顺德北': ('Shunde North', 'FS'), '北滘西': ('Beijiao West', 'FS'), '陈村': ('Chencun', 'FS'),
+ '广州长隆': ('Guangzhou Changlong', 'GZ'), '东环': ('Donghuan', 'GZ'), '官桥北': ('Guanqiao North', 'GZ'), '广州莲花山': ('Guangzhou Lianhuashan', 'GZ'),
+ '麻涌': ('Machong', 'DG'), '东莞西': ('Dongguan West', 'DG'), '道滘': ('Daojiao', 'DG'), '西平西': ('Xiping West', 'DG'), '东城南': ('Dongcheng South', 'DG'),
+ '寮步': ('Liaobu', 'DG'), '松山湖北': ('Songshanhu North', 'DG'), '大朗镇': ('Dalang Town', 'DG'), '常平南': ('Changping South', 'DG'),
+ '常平东': ('Changping East', 'DG'), '樟木头东': ('Zhangmutou East', 'DG'), '银瓶': ('Yinping', 'DG'), '沥林北': ('Lilin North', 'HZ'),
+ '陈江南': ('Chenjiang South', 'HZ'), '惠环': ('Huihuan', 'HZ'), '龙丰': ('Longfeng', 'HZ'), '西湖东': ('Xihu East', 'HZ'), '云山': ('Yunshan', 'HZ'),
+ '小金口': ('Xiaojinkou', 'HZ'), '白云湖': ('Baiyunhu', 'GZ'), '江高': ('Jianggao', 'GZ'), '花都': ('Huadu', 'GZ'), '乐同': ('Letong', 'GZ'),
+ '狮岭': ('Shiling', 'GZ'), '银盏': ('Yinzhan', 'QY'), '龙塘镇': ('Longtangzhen', 'QY'), '燕湖': ('Yanhu', 'QY'), '洲心': ('Zhouxin', 'QY'),
+ '飞霞': ('Feixia', 'QY'), '英德西': ('Yingde West', 'QY'), '乐昌东': ('Lechang East', 'SG'), '广宁': ('Guangning', 'ZQ'), '怀集': ('Huaiji', 'ZQ'),
+ '南江口': ('Nanjiangkou', 'YF'), '郁南': ('Yunan', 'YF'), '佛肇': ('Fozhao', 'ZQ'), '新兴南': ('Xinxing South', 'YF'), '阳春东': ('Yangchun East', 'YJ'),
+ '罗浮山': ('Luofushan', 'HZ'), '博罗': ('Boluo', 'HZ'), '惠东': ('Huidong', 'HZ'), '深汕': ('Shenshan', 'SW'), '陆丰南': ('Lufeng South', 'SW'),
+ '陆丰东': ('Lufeng East', 'SW'), '惠来': ('Huilai', 'JY'), '潮南': ('Chaonan', 'ST'), '陆丰': ('Lufeng', 'SW'), '普宁': ('Puning', 'JY'),
+ '潮阳': ('Chaoyang', 'ST'), '饶平': ('Raoping', 'CZ'), '博罗北': ('Boluo North', 'HZ'), '河源北': ('Heyuan North', 'HY'), '龙川西': ('Longchuan West', 'HY'),
+ '揭阳机场': ('Jieyang Airport', 'JY'), '丰顺东': ('Fengshun East', 'MZ'), '建桥': ('Jianqiao', 'MZ'), '畲江北': ('Shejiang North', 'MZ'),
+}
+TITLES = {'惠州南': 'Huizhou South railway station (Guangzhou–Shanwei HSR)', '惠东': 'Huidong railway station (Guangzhou–Shanwei HSR)',
+          '深汕': 'Shenshan railway station (Shanwei)', '台山': 'Taishan railway station (Guangdong)', '吴川': 'Wuchuan railway station (Guangdong)',
+          '顺德': 'Shunde railway station', '中山': 'Zhongshan railway station'}
+for s in RAIL:
+    for z in s['st']:
+        if z not in R:
+            if z in EXTRA:
+                en, c = EXTRA[z]
+            else:
+                # Suishen stations come with English names from the article
+                en = next((x['en'] for x in parse2.rows(B + 'rail/Guangzhou–Shenzhen_intercity_railway.wiki') if x['zh'] == z), z)
+                c = 'GZ' if z in ('竹料', '钟落潭东', '九佛', '佛塱', '新龙', '镇龙', '永宁北', '永宁南', '新塘南') else ('SZ' if z in ('沙井西', '福海西', '深圳机场北') else 'DG')
+            rs(z, en, c, TITLES.get(z))
+
+# Cross-system walking links not found by name or distance: (station id A, station id B, minutes, kind, note)
+LINKS = [
+    ('HK:羅湖', 'SZ:罗湖', 30, 'border', 'Lo Wu / Luohu border crossing: Hong Kong and mainland immigration, about 20–40 minutes. Passport or permit needed.'),
+    ('HK:落馬洲', 'SZ:福田口岸', 30, 'border', 'Lok Ma Chau / Futian border crossing: Hong Kong and mainland immigration, about 20–40 minutes. Passport or permit needed.'),
+    ('R:香港西九龍', 'HK:柯士甸', 8, 'walk', 'West Kowloon station is connected to Austin station by an underground walkway.'),
+    ('R:香港西九龍', 'HK:九龍', 12, 'walk', 'Walk through Elements mall / the footbridges to Kowloon station.'),
+    ('R:横琴', 'MO:橫琴', 20, 'border', 'Hengqin port: one joint inspection for leaving the mainland and entering Macau, about 15–30 minutes. Passport or permit needed.'),
+]

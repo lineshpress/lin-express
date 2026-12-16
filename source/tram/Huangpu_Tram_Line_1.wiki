@@ -1,0 +1,215 @@
+{{Short description|Tram line in Huangpu District, Guangzhou}}
+{{Infobox rail line
+| name        = Guangzhou Huangpu Tram Line 1
+| native_name_lang = zh-hans
+| native_name = 广州黄埔有轨电车1号线
+| logo        = {{huge|{{rint|guangzhou|THP1}}}}
+| color       = {{rcr|GZM|THP1}}
+| image       = THP1 105 at Changping Subway Station.jpg
+| image_width = 300px
+| image_alt   =
+| caption     = 
+| type        = [[Tram]]
+| system      = [[Guangzhou Trams]]
+| open        = {{Start date and age|2020|07|01|df=yes}}<ref name=dayoo />
+| locale      = [[Huangpu District, Guangzhou|Huangpu District]], [[Guangzhou]], [[Guangdong]]
+| start       = [[Xiangxue station|Xiangxue Subway Station]]
+| end         = [[Xinfeng Lu station|Xinfeng Lu]]
+| stations    = 19 (in operation)<br>20 (future)
+| routes      = 1
+| daily_ridership = 
+| close       = 
+| owner       = Guangzhou Development Zone Transport Investment Group
+| operator    = Guangzhou Tram Co., Ltd.
+| character   = At-grade, elevated
+| depot       = Lingfu, Yuyan
+| stock       = 
+| linelength  = {{convert|14.3|km|mi|abbr=on}}<ref name=dayoo />
+| tracklength = 
+| tracks      = 2
+| gauge       = {{track gauge|sg}}
+| electrification = 
+| speed       = 
+| elevation   = 
+| website     =
+| map         =
+| map_state   = expanded
+}}
+[[File:GZMTRTHP1InScale.png|300px|thumb|right|Map of Guangzhou Huangpu Tram Line 1]]
+
+'''Guangzhou Huangpu Tram Line 1''' ({{zh|s=广州黄埔有轨电车1号线}}) is a [[tram]] line serving the [[Huangpu District, Guangzhou|Huangpu District]] of [[Guangzhou]], operated by [[Guangzhou Trams]]. The initial section opened on 1 July 2020.<ref name=dayoo>{{cite web|title=官宣：黄埔有轨电车1号线示范段明天开通|url=https://news.dayoo.com/guangzhou/202006/30/139995_53412722.htm|date=2020-06-30}}</ref> The remaining section opened on 28 December 2020. It is {{convert|14.3|km|abbr=on|adj=on}} in length with 20 stations, currently 19 stations are operational. It has connections with four [[Guangzhou Metro]] stations, [[Xiangxue station|Xiangxue]], [[Shuixi station|Shuixi]], [[Luogang station|Luogang]] and [[Changping station (Guangzhou Metro)|Changping]].
+
+==Stations==
+{| class="wikitable"
+! rowspan="2" |Station
+№
+! colspan="2" | Station name<ref name=station>{{cite web|url=https://news.dayoo.com/guangzhou/202006/19/139995_53397557.htm|date=2020-06-19|title=黄埔有轨电车1号线示范段中英文站名新鲜出炉}}</ref>
+! rowspan="2" | Connections
+! colspan="2" rowspan="2" | Distance<br>{{small|km}}
+! rowspan="2" | Location
+|-
+! {{small|English}}<ref name=station />
+! {{small|Chinese}}
+|- style = "background:#{{rcr|GZM|THP1}}; height: 2pt"
+| colspan="7" |
+|-
+|{{Guangzhou Metro Station Numbering|THP1|19}}
+|[[Xinfeng Lu station|Xinfeng Lu]]
+|{{large|{{lang|zh-cn|新丰路}}}}
+|
+|
+|
+|rowspan="20"|[[Huangpu District, Guangzhou|Huangpu]]
+|-
+|{{Guangzhou Metro Station Numbering|THP1|18}}
+|[[Xianjiang station|Xianjiang]]
+|{{large|{{lang|zh-cn|贤江}}}}
+|
+|
+|
+|-
+|{{Guangzhou Metro Station Numbering|THP1|17}}
+|[[Xianjiang Park station|Xianjiang Park]]
+|{{large|{{lang|zh-cn|贤江公园}}}}
+|
+|
+|
+|-
+|{{Guangzhou Metro Station Numbering|THP1|16}}
+|[[Xianjiang West station|Xianjiang West]]
+|{{large|{{lang|zh-cn|贤江西}}}}
+|
+|
+|
+|-
+|{{Guangzhou Metro Station Numbering|THP1|15}}
+|[[Lingtou East station|Lingtou East]]
+|{{large|{{lang|zh-cn|岭头东}}}}
+|
+|
+|
+|-
+|{{Guangzhou Metro Station Numbering|THP1|14}}
+|[[Guangzhou Cadre Health Management Center station|Guangzhou Cadre Health Management Center]]
+|{{large|{{lang|zh-cn|干部健康中心}}}}
+|
+|
+|
+|-
+|{{Guangzhou Metro Station Numbering|THP1|13}}
+|[[Lingtou station|Lingtou]]
+|{{large|{{lang|zh-cn|岭头}}}}
+|
+|
+|
+|-
+|{{Guangzhou Metro Station Numbering|THP1|12}}
+|[[Changlingju Primary School station|Changlingju Primary School]]
+|{{large|{{lang|zh-cn|长岭居小学}}}}
+|
+|
+|
+|-
+|{{Guangzhou Metro Station Numbering|THP1|11}}
+|[[Qiangdong station|Qiangdong]]
+|{{large|{{lang|zh-cn|羌洞}}}}
+|
+|
+|
+|-
+|{{Guangzhou Metro Station Numbering|THP1|10}}
+|[[Changping station (Guangzhou Metro)|Changping Subway Station]]
+|{{large|{{lang|zh-cn|地铁长平站}}}}
+|{{rint|guangzhou|21}} {{Guangzhou Metro Station Numbering|21|11}}
+|
+|
+|-
+|{{Guangzhou Metro Station Numbering|THP1|09}}
+|[[Guangzhou Experimental School Affiliated to BNU station|Guangzhou Experimental School Affiliated to BNU]]
+|{{large|{{lang|zh-cn|北师大实验学校}}}}
+|
+|
+|
+|-
+|{{Guangzhou Metro Station Numbering|THP1|08}}
+|[[Shuixi station (Huangpu Tram)|Shuixi]]
+|{{large|{{lang|zh-cn|水西}}}}
+|
+|
+|
+|-
+|{{Guangzhou Metro Station Numbering|THP1|07}}
+|[[Juntai Lu station|Juntai Lu]]
+|{{large|{{lang|zh-cn|峻泰路}}}}
+|
+|
+|
+|-
+|{{Guangzhou Metro Station Numbering|THP1|06}}
+|[[Shuixi station|Shuixi Subway Station]]
+|{{large|{{lang|zh-cn|地铁水西站}}}}
+|{{rint|guangzhou|7}} {{Guangzhou Metro Station Numbering|7|19}} {{rint|guangzhou|21}} {{Guangzhou Metro Station Numbering|21|10}}
+|
+|
+|-
+|{{Guangzhou Metro Station Numbering|THP1|05}}
+|[[Convention Center station (Huangpu Tram)|Convention Center]]
+|{{large|{{lang|zh-cn|会议中心}}}}
+|
+|
+|
+|-
+|{{Guangzhou Metro Station Numbering|THP1|04}}
+|[[Civic Square station|Civic Square]]
+|{{large|{{lang|zh-cn|市民广场}}}}
+|[[Luogang station|Luogang]]: {{rint|guangzhou|6}} {{Guangzhou Metro Station Numbering|6|31}} {{rint|guangzhou|7}} {{Guangzhou Metro Station Numbering|7|18}} 
+|
+|
+|-
+|{{Guangzhou Metro Station Numbering|THP1|03}}
+|[[Xiankeng station|Xiankeng]]
+|{{large|{{lang|zh-cn|线坑}}}}
+|
+|
+|
+|-
+|{{Guangzhou Metro Station Numbering|THP1|02}}
+|[[Luogang District Children's Palace station|Luogang District Children's Palace]]
+|{{large|{{lang|zh-cn|区少年宫（萝岗）}}}}
+|
+|
+|
+|-bgcolor="lightgrey"
+|
+|[[Kailuo Dadao station|Kailuo Dadao]] (reserved)
+|{{large|{{lang|zh-cn|开萝大道}}}}
+|
+|
+|
+|-
+|{{Guangzhou Metro Station Numbering|THP1|01}}
+|[[Xiangxue station|Xiangxue Subway Station]]
+|{{large|{{lang|zh-cn|地铁香雪站}}}}
+|{{rint|guangzhou|THP2}} {{Guangzhou Metro Station Numbering|THP2|01}}<br>{{rint|guangzhou|6}} {{Guangzhou Metro Station Numbering|6|32}}
+|
+|
+|- style = "background:#d42d1b; height: 2pt"
+| colspan="7" |
+|}
+
+==See also==
+*[[Guangzhou Tram]]
+
+==References==
+{{Reflist}}
+
+{{Northern Guangdong transit}}
+{{Guangzhou and Foshan trams}}
+{{Urban rail transit in China}}
+
+[[Category:Transport in Guangzhou]]
+[[Category:Tram transport in China]]
+[[Category:Railway lines opened in 2020]]
+[[Category:2020 establishments in China]]
+
+{{PRChina-rail-transport-stub}}

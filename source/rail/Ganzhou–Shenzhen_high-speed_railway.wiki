@@ -1,0 +1,141 @@
+{{Short description|Railway line in China}}
+{{use dmy dates|date=December 2021}}
+{{Infobox rail line
+ | box_width   =
+ | name        = Ganzhou–Shenzhen<br>high-speed railway
+ | color       =
+ | logo        = 
+ | logo_width  = 180px
+ | logo_alt    =
+ | image       = Construction site of Ganzhou-Shenzhen HSR at Shangtang, Longhua (20190909070119).jpg
+ | image_width =
+ | image_alt   =
+ | caption     = Construction site in [[Longhua District, Shenzhen]]
+ | type        = 
+ | system      =
+ | status      = Operational
+ | locale      = [[Jiangxi]] & [[Guangdong]]<br>China
+ | start       = {{stl|CR|Ganzhou}}
+ | end         = {{stl|CR|Shenzhen North}}
+ | stations    = 
+ | routes      = 1
+ | daily_ridership = 
+ | ridership2  = 
+ | open        = {{Start date|2021|12|10|df=yes}}
+ | close       =
+ | owner       =
+ | operator    = [[China Railway High-speed]]
+ | character   =
+ | depot       =
+ | stock       = 
+ | linelength  = {{convert|434|km|mi|0|abbr=on}}<ref name=open1 />
+ | tracklength =
+ | tracks = 
+ | gauge       = {{RailGauge|sg}}
+ | old_gauge =
+ | load_gauge = 
+ | minradius   = 
+ | maxincline  = 
+ | racksystem  =
+ | routenumber =
+ | electrification = [[25 kV AC railway electrification|50 Hz 25,000 V]]
+ | speed       = 350 km/h
+ | elevation   =
+ | website     =
+ | map         = {{Ganzhou–Shenzhen high-speed railway RDT}}
+ | map_state   = collapsed
+}}
+'''Ganzhou–Shenzhen high-speed railway''', or '''Ganzhou–Shenzhen section of [[Beijing–Hong Kong (Taipei) corridor|Beijing–Hong Kong corridor]]''',<ref name=open1 /> is a [[high-speed railway]]<ref>{{Cite news | title = Lawmakers: speed up Jiangxi rail connection | newspaper = Shenzhen Daily | date = 2014-01-20 | url = http://szdaily.sznews.com/html/2014-01/20/content_2760119.htm | access-date = 2014-01-20 | archive-url = https://web.archive.org/web/20140202092632/http://szdaily.sznews.com/html/2014-01/20/content_2760119.htm | archive-date = 2014-02-02 | url-status = dead }}</ref> from [[Shenzhen]] and the [[Pearl River Delta]] through northeast [[Guangdong]] province to [[Ganzhou]] in [[Jiangxi]] province, [[China]]. It will form part of [[Beijing–Hong Kong (Taipei) corridor|Beijing–Hong Kong corridor]].<ref name=open1 /> The railway opened on 10 December 2021.<ref name=open1>{{Cite web|url=http://news.china.com.cn/txt/2021-12/09/content_77920223.htm|title=京港高铁赣州至深圳段开通运营 南昌至深圳3小时30分可达|trans-title=Beijing-Hong Kong HSR corridor Ganzhou-Shenzhen section started operation, Nanchang to Shenzhen in 3 hours and 30 minutes}}</ref><ref>{{Cite web|date=2021-12-10|title=赣深高铁正式开通，广东实现"市市通高铁"！|url=http://news.gaotie.cn/yunying/2021-12-10/596098.html|access-date=2021-12-10|website=高铁网}}</ref>
+
+==History==
+Guangdong officials listed the Ganzhou–Shenzhen HSR as a major part of the province's 2011 agenda, and Shenzhen Mayor Xu Qin called for accelerated construction of the line at the provincial legislature's annual session in 2012. Peng Jianwen, mayor of the city of [[Heyuan]] in northwestern Guangdong, confirmed in January 2014<ref>{{Cite news | title = SZ-Jiangxi high-speed rail work to start | newspaper = Shenzhen Daily | date = 2014-12-25 | url = http://szdaily.sznews.com/html/2014-12/25/content_3104207.htm | access-date = 2014-12-27 | archive-date = 27 December 2014 | archive-url = https://web.archive.org/web/20141227101513/http://szdaily.sznews.com/html/2014-12/25/content_3104207.htm | url-status = dead }}</ref> that construction of the Ganzhou-Shenzhen HSR will start in 2015 and be completed in 2020.
+
+Construction on the {{convert|10.24|km|mi|adj=on}} long Longnan tunnel, the longest on the railway, began in April 2017.<ref>{{Cite web|title=赣深高铁全线第一长隧——龙南隧道开工建设-中新网|url=http://www.chinanews.com/cj/2017/04-22/8206566.shtml|access-date=2020-08-11|website=www.chinanews.com}}</ref>
+
+Tracklaying began on 1 February 2021.<ref>{{Cite web|last=|first=|date=1 February 2021|title=赣深高铁广东段开始铺轨 预计年底通车|trans-title=The Guangdong section of the Ganzhou-Shenzhen high-speed railway is expected to open by the end of the year|url=https://www.chinanews.com/cj/2021/02-01/9401568.shtml|archive-url=|archive-date=|access-date=1 February 2021|website=chinanews.com|lang=zh}}</ref>
+
+==Stations==
+{| class="wikitable"
+<!--! colspan="2"|Route-->
+<!--! Station<br>№-->
+! Station Name<ref name=open1 />
+! Chinese
+! Distance<br>{{small|km}}
+! [[Rapid transit in the People's Republic of China|Metro]]<br>transfers/connections
+! [[China Railway]]<br>transfers/connections
+<!--! colspan="2"| Location-->
+|- style = "background:#{{rcr|CR|passenger}}; height: 2pt"
+| colspan = "11" |
+|-
+|[[Ganzhou West railway station|Ganzhou West]]
+|赣州西
+|
+|
+|[[Nanchang–Ganzhou high-speed railway]]
+|-
+|[[Xinfeng West railway station|Xinfeng West]]
+|信丰西
+|-
+|[[Longnan East railway station|Longnan East]]
+|龙南东
+|-
+|[[Dingnan South railway station|Dingnan South]]
+|定南南
+|-
+|[[Heping North railway station|Heping North]]
+|和平北
+|-
+|[[Longchuan West railway station|Longchuan West]]
+|龙川西
+|
+|
+|[[Meizhou–Longchuan high-speed railway]]
+|-
+|[[Heyuan North railway station|Heyuan North]]
+|河源北
+|-
+|[[Heyuan East railway station|Heyuan East]]
+|河源东
+|-
+|[[Boluo North railway station|Boluo North]]
+|博罗北
+|-
+|[[Huizhou North railway station|Huizhou North]]
+|惠州北
+|-
+|[[Zhongkai railway station|Zhongkai]]
+|仲恺
+|-
+|[[Dongguan South railway station|Dongguan South]]
+|东莞南
+|-
+|[[Guangmingcheng railway station|Guangmingcheng]]
+|光明城
+|
+|{{rint|shenzhen|metro}} {{rint|shenzhen|6B}}
+|[[Guangzhou–Shenzhen–Hong Kong Express Rail Link]]
+|-
+|[[Shenzhen North railway station|Shenzhen North]]
+|深圳北
+|
+|{{rint|shenzhen|metro}} {{rint|shenzhen|4}} {{rint|shenzhen|5}} {{rint|shenzhen|6}}
+||[[Guangzhou–Shenzhen–Hong Kong Express Rail Link]]
+<!--|-
+|[[Xili railway station|Xili]]
+|西丽
+|{{rint|shenzhen|metro}} {{rint|shenzhen|13}} (planned)
+|[[Pinghu–Nanshan railway]]-->
+|}
+
+==References==
+{{reflist}}
+
+{{Beijing–Hong Kong (Taipei) corridor}}
+{{High-speed rail in the People's Republic of China}}
+
+{{DEFAULTSORT:Ganzhou-Shenzhen High-Speed Railway}}
+[[Category:High-speed rail in China]]
+[[Category:Railway lines opened in 2021]]
+
+
+{{PRChina-rail-transport-stub}}

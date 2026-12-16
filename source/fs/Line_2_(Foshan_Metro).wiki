@@ -1,0 +1,259 @@
+{{Short description|Metro line in Foshan, China}}
+{{Infobox rail line
+| box_width   = 
+| name        = Line 2
+| other_name  = M2 (FS 2011 plan name)<br>South-West line ({{zh|s=西南线}})
+| logo        = {{huge|{{rint|foshan|2}}}}
+| logo_width  = 
+| color       = {{rcr|Foshan Metro|2}}
+| image       = Train to Nanzhuang departure from Linyue Xi.jpg
+| image_width = 300px
+| caption     = Line 2 train near {{stl|FSM|Linyue Xi}}
+| type        = [[Rapid transit]]
+| system      = [[Foshan Metro]]
+| status      = In operation
+| locale      = [[Guangzhou]] <small>([[Panyu District|Panyu]] district)</small> and [[Foshan]] <small>([[Nanhai District|Nanhai]], [[Shunde District|Shunde]] and [[Chancheng District|Chancheng]] districts)</small><br>[[Guangdong]]
+| start       = {{stl|Foshan Metro|Nanzhuang}}
+| end         = {{stl|Guangzhou Metro|Guangzhou South Railway Station}}
+| stations    = 17
+| routes      = 1
+| open        = {{Start date and age|2021|12|28|df=yes}}<ref name=Line2dayoo>{{cite web|url=https://news.dayoo.com/guangdong/202112/24/139996_54148851.htm|title=定了！佛山地铁2号线12月28日开通运营！}}</ref>
+| owner       = [[China Communications Construction Company|CCCC]]-[[Foshan Metro Group|Foshan]] Investment Development Co., Ltd. 
+| operator    = [[Foshan Metro Group|Foshan Metro Operation Co., Ltd.]]
+| character   = Underground and elevated
+| depot       = 
+| stock       = 
+| linelength  = {{convert|32.4|km|mi||abbr=on}}<ref name=Line2dayoo />
+| tracklength = 
+| tracks      = 2
+| gauge       = {{track gauge|sg}}
+| electrification = {{1,500 V DC}} ([[Overhead lines]])
+| speed       = {{convert|90|km/h|mph|0|abbr=on}}
+| elevation   = 
+| map         = {{Line 2 (Foshan Metro) RDT}}
+| map_state   = collapsed
+}}
+
+'''Line 2 of [[Foshan Metro]] (FMetro)''' ({{zh|s=佛山地铁2号线|p=Fóshān Dìtiě Èr Hào Xiàn}}) is a [[rapid transit|metro]] line in [[Foshan]]. It runs in a south-west direction, connecting Guangzhou South Railway Station and Nanzhuang. It  opened on 28 December 2021.<ref name=Line2dayoo />
+
+[[File:FMETROLine2InScale.png|500px|thumb|center|Map of Line 2 drawn to scale.]]
+
+==Stations==
+{| class="wikitable"
+! rowspan="2" colspan="2" |Station<br>№{{efn|name=p2|Stations 1-10 are on Phase 2, which is currently under planning.}}
+! colspan="2" |Station name
+! rowspan="2" |Connections
+! rowspan="2" |Future Connections
+! colspan="2" rowspan="2" |Location
+|-
+!{{small|English}}
+!{{small|Chinese}}
+|- style="background:#{{rcr|Foshan Metro|2}}; height: 2pt"
+| colspan="8" |
+|-
+|{{Foshan Metro Station Numbering|2|11}}
+| rowspan="17" style="background:#FFFFFF"|
+|{{stl|Foshan Metro|Nanzhuang}}
+|{{large|{{lang|zh-cn|南庄}}}}
+|
+|
+| rowspan="10" |[[Chancheng District|Chancheng]]
+| rowspan=16 |[[Foshan]]
+|-
+|{{Foshan Metro Station Numbering|2|12}}
+|{{stl|Foshan Metro|Huchong}}
+|{{large|{{lang|zh-cn|湖涌}}}}
+|
+|
+|-
+|{{Foshan Metro Station Numbering|2|13}}
+|{{stl|Foshan Metro|Lvdao Lake}}
+|{{large|{{lang|zh-cn|绿岛湖}}}}
+|
+|
+|-
+|{{Foshan Metro Station Numbering|2|14}}
+|{{stl|Foshan Metro|Zhihui Xincheng}}
+|{{large|{{lang|zh-cn|智慧新城}}}}
+|
+|{{rint|foshan|4|na}}
+|-
+|{{Foshan Metro Station Numbering|2|15}}
+|{{stl|Foshan Metro|Zhangcha}}
+|{{large|{{lang|zh-cn|张槎}}}}
+|{{rint|cn|prdir}} [[Zhangcha railway station|ZAA]] {{RouteBox|GZ|Guangzhou–Zhaoqing intercity railway|#{{rcr|PRDIR}}}}
+|{{rint|foshan|4|na}}
+|-
+|{{Foshan Metro Station Numbering|2|16}}
+|{{stl|Foshan Metro|Shiwan}}
+|{{large|{{lang|zh-cn|石湾}}}}
+|
+|
+|-
+|{{Foshan Metro Station Numbering|2|17}}
+|{{stl|Foshan Metro|Shagang}}
+|{{large|{{lang|zh-cn|沙岗}}}}
+|
+|
+|-
+|{{Foshan Metro Station Numbering|2|18}}
+|{{stl|Foshan Metro|Kuiqi Lu}}
+|{{large|{{lang|zh-cn|魁奇路}}}}
+|{{rint|foshan|gf}} {{Guangzhou Metro Station Numbering|GF|05}}
+|
+|-
+|{{Foshan Metro Station Numbering|2|19}}
+|{{stl|Foshan Metro|Shiliang}}
+|{{large|{{lang|zh-cn|石梁}}}}
+|
+|
+|-
+|{{Foshan Metro Station Numbering|2|20}}
+|{{stl|Foshan Metro|Wanhua}}
+|{{large|{{lang|zh-cn|湾华}}}}
+|{{rint|foshan|3}} {{Foshan Metro Station Numbering|3|20}}
+|
+|-
+|{{Foshan Metro Station Numbering|2|21}}
+|{{stl|Foshan Metro|Dengzhou}}
+|{{large|{{lang|zh-cn|登洲}}}}
+|
+|
+| rowspan="4" |[[Shunde District|Shunde]]
+|-
+|{{Foshan Metro Station Numbering|2|22}}
+|{{stl|Foshan Metro|Flower World}}
+|{{large|{{lang|zh-cn|花卉世界}}}}
+|
+|
+|-
+|{{Foshan Metro Station Numbering|2|23}}
+|{{stl|Foshan Metro|Xianchong}}
+|{{large|{{lang|zh-cn|仙涌}}}}
+|
+|
+|-
+|{{Foshan Metro Station Numbering|2|24}}
+|{{stl|Foshan Metro|Shizhou}}
+|{{large|{{lang|zh-cn|石洲}}}}
+|
+|
+|-
+|{{Foshan Metro Station Numbering|2|25}}
+|{{stl|Foshan Metro|Linyue Xi}}
+|{{large|{{lang|zh-cn|林岳西}}}}
+|{{rint|foshan|TNH1}} {{Foshan Metro Station Numbering|TNH1|14}}
+|
+| rowspan="2" |[[Nanhai District|Nanhai]]
+|-
+|{{Foshan Metro Station Numbering|2|26}}
+|{{stl|Foshan Metro|Linyue Dong}}
+|{{large|{{lang|zh-cn|林岳东}}}}
+|{{rint|foshan|TNH1}} {{Foshan Metro Station Numbering|TNH1|15}} (OSI) 
+|{{rint|foshan|11|na}}
+|-
+|{{Foshan Metro Station Numbering|2|27}}
+|{{stl|Guangzhou Metro|Guangzhou South Railway Station}}
+|{{large|{{lang|zh-cn|广州南站}}}}
+|{{rint|guangzhou|metro}} {{rint|guangzhou|2}} {{Guangzhou Metro Station Numbering|2|01}} {{rint|guangzhou|7}} {{Guangzhou Metro Station Numbering|7|01}} {{rint|guangzhou|22}} {{Guangzhou Metro Station Numbering|22|03}}<br>{{rint|cn|crh|link=Guangzhou South railway station}} [[Guangzhou South railway station|IZQ]] {{RouteBox|Guangzhu|Guangzhou–Zhuhai intercity railway|#{{rcr|CRH|intercity}}}} {{RouteBox|GSH|Guangzhou–Shenzhen–Hong Kong Express Rail Link|#{{rcr|CRH|intercity}}}}<br>{{rint|cn|prdir}} [[Panyu railway station|PYA]] {{rint|PRD|Guangzhao}} {{rint|PRD|GH}} {{rint|PRD|ER}}
+|
+|[[Panyu District|Panyu]]
+|[[Guangzhou]]
+|- style="background:#{{rcr|Foshan Metro|2}}; height: 2pt"
+| colspan="8" |
+|}
+
+===Phase 2===
+{| class="wikitable"
+! rowspan=2 |Station
+! colspan=2 |Station name
+! rowspan=2 |Connections
+! rowspan="2" |Future Connections
+! colspan="2" rowspan="2" |Location
+|-
+!{{small|English}}
+!{{small|Chinese}}
+|- style="background:#{{rcr|Foshan Metro|2}}; height: 2pt"
+| colspan="7" |
+|-bgcolor=lightgrey
+|{{Foshan Metro Station Numbering|2|01|uc=1}}
+|{{stl|Foshan Metro|Xi'an}}
+|{{large|{{lang|zh-cn|西安}}}}
+|
+|
+| rowspan="3" |[[Gaoming, Foshan|Gaoming]]
+| rowspan=10 |[[Foshan]]
+|-bgcolor=lightgrey
+|{{Foshan Metro Station Numbering|2|02|uc=1}}
+|{{stl|Foshan Metro|Gaoming}}
+|{{large|{{lang|zh-cn|高明}}}}
+|
+|
+|-bgcolor=lightgrey
+|{{Foshan Metro Station Numbering|2|03|uc=1}}
+|{{stl|Foshan Metro|Hecheng}}
+|{{large|{{lang|zh-cn|荷城}}}}
+|
+|{{RouteBox|TGM1|Gaoming Tram|#{{rcr|Foshan Metro|TGM1}}|white|}}
+|-bgcolor=lightgrey
+|{{Foshan Metro Station Numbering|2|04|uc=1}}
+|{{stl|Foshan Metro|Pingsha Island}}
+|{{large|{{lang|zh-cn|平沙岛}}}}
+|
+|
+| rowspan="6" |[[Nanhai, Foshan|Nanhai]]
+|-bgcolor=lightgrey
+|{{Foshan Metro Station Numbering|2|05|uc=1}}
+|{{stl|Foshan Metro|Guantai Lu}}
+|{{large|{{lang|zh-cn|官太路}}}}
+|
+|
+|-bgcolor=lightgrey
+|{{Foshan Metro Station Numbering|2|06|uc=1}}
+|{{stl|Foshan Metro|Xiqiao}}
+|{{large|{{lang|zh-cn|西樵}}}}
+|
+|
+|-bgcolor=lightgrey
+|{{Foshan Metro Station Numbering|2|07|uc=1}}
+|{{stl|Foshan Metro|Xiqiao Mountain}}
+|{{large|{{lang|zh-cn|西樵山}}}}
+|
+|
+|-bgcolor=lightgrey
+|{{Foshan Metro Station Numbering|2|08|uc=1}}
+|{{stl|Foshan Metro|Qiaodan Lu}}
+|{{large|{{lang|zh-cn|樵丹路}}}}
+|
+|
+|-bgcolor=lightgrey
+|{{Foshan Metro Station Numbering|2|09|uc=1}}
+|{{stl|Foshan Metro|Xiqiao Coach Terminal}}
+|{{large|{{lang|zh-cn|西樵客运站}}}}
+|
+|
+|-bgcolor=lightgrey
+|{{Foshan Metro Station Numbering|2|10|uc=1}}
+|{{stl|Foshan Metro|Jili}}
+|{{large|{{lang|zh-cn|吉利}}}}
+|
+|
+|[[Chancheng District|Chancheng]]
+|- style="background:#{{rcr|Foshan Metro|2}}; height: 2pt"
+| colspan="7" |
+|}
+
+==Notes==
+{{notelist}}
+
+==References==
+{{Reflist}}
+
+{{Northern Guangdong transit}}
+{{Guangzhou and Foshan Metro lines}}
+{{FMetro|line2=yes}}
+{{Rapid transit in the People's Republic of China}}
+
+[[Category:Foshan Metro lines]]
+[[Category:2021 establishments in China]]
+[[Category:Railway lines opened in 2021]]

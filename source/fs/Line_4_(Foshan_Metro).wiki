@@ -1,0 +1,235 @@
+{{Short description|Rapid transit line under construction in China}}
+{{Infobox rail line
+| box_width        = 
+| name             = Line 4
+| color            = {{rcr|Foshan Metro|4}}
+| logo             = {{huge|{{rint|foshan|4}}}}
+| logo_width       = 
+| image            = 
+| image_width      = 280px
+| caption          = 
+| other_name       = 
+| type             = [[Rapid transit]]
+| system           = [[Foshan Metro]] (FMetro)
+| status           = Under Construction
+| locale           = [[Foshan]] (<small>[[Nanhai District|Nanhai]], [[Sanshui District|Sanshui]] and [[Chancheng District|Chancheng]] districts</small>)<br />[[Guangdong]]
+| start            = {{stl|Foshan Metro|Beijiang Dadao}} (Phase 1)
+| end              = {{stl|Foshan Metro|Gangkou Lu}} (Phase 1)
+| stations         = 33
+| routes           = 1
+| open             = 
+| owner            = [[Foshan Metro Group]]
+| operator         = 
+| character        = Underground and elevated
+| depot            = 
+| stock            = 
+| linelength       = {{convert|55.2|km|mi||abbr=on}} (Phase 1)
+| tracklength      = 
+| tracks           = 2
+| gauge            = {{track gauge|sg}}
+| speed            = {{convert|100|km/h|mph|0|abbr=on}}
+| elevation        = 
+| map              = 
+| map_state        = 
+}}
+[[File:FMETROLine4InScale.png|right|thumb|450x450px|Map of Line 4 drawn to scale.]] 
+'''Line 4 of [[Foshan Metro]] (FMetro)''' ({{zh|s=佛山地铁4号线|p=Fóshān Dìtiě Sì Hào Xiàn}}) is a line under construction in [[Foshan]]. The first phase of the line will run in an L-shaped northwest-east direction, connecting Beijiang Dadao in [[Sanshui District]] with Gangkou Lu in [[Nanhai District]], with 33 stations and {{convert|55.2|km|mi||abbr=on}} kilometers of track.<ref>{{cite web|title=佛山市城市轨道交通4号线一期线路概况|url=http://www.ditiezu.com/thread-584218-1-1.html|archive-date=2019-05-17|archive-url=https://web.archive.org/web/20190517005409/http://www.ditiezu.com/thread-584218-1-1.html|access-date=2022-12-28|url-status=dead}}</ref><ref name="Line 4 Phase 1">{{cite web|title=地铁四号线一期真定假|url=http://www.xinss.com/forum.php?mod=viewthread&tid=1193421|accessdate=2023-05-17|archive-date=2020-08-15|archive-url=https://web.archive.org/web/20200815134920/http://www.xinss.com/forum.php?mod=viewthread&tid=1193421|url-status=live}}</ref> Construction started on 15 January 2022.<ref>{{cite web|title=佛山地铁4号线一期工程开工建设|url=http://sino-german.foshan.gov.cn/xwzx/kx/content/post_5142767.html|access-date=2023-05-17|language=zh-Hans|work=|publisher=中德工业服务区-佛山三龙湾科技城|date=2022-01-17}}</ref><ref>{{cite web|title=The first phase of Foshan Metro Line 4 starts construction|url=https://www.seetao.com/details/134276.html|website=Seetao|access-date=2023-05-17|date=2022-01-17}}</ref><ref>{{cite web|title=Construction of Foshan Metro Line 4 in full swing|url=https://www.foshannews.net/h/3651/20230217/581730.html|website=Foshan News|access-date=2023-05-17|date=2023-02-17}}</ref>
+
+The line is expected to operate 6 car type B trains with a maximum speed of 100km/h, and will be fully automated and driverless.<ref>{{cite web|author=周龙凤|title=权威访谈：佛山市轨道交通局党组书记、局长陈卫东：加快构建高质量多层次轨道交通网络体系|url=https://www.foshannews.net/h/191/20230121/573080_m.html |website=佛山日报 |access-date=2023-05-17|language=zh-Hans|date=2023-01-21}}</ref>
+
+== Stations (Phase 1) ==
+{| class="wikitable"
+! colspan="2"| Station name
+! rowspan="2"| Connections
+! rowspan="2" |Future Connections
+! rowspan="2" | Location
+|-
+! {{small|English}}
+! {{small|Chinese}}
+|- style="background:#{{rcr|Foshan Metro|4}}; height: 2pt"
+| colspan="5" |
+|- bgcolor="lightgrey"
+| {{stl|Foshan Metro|Beijiang Dadao}}
+| {{large|{{lang|zh-cn|北江大道}}}}
+|
+|
+| rowspan="5" | [[Sanshui District|Sanshui]]
+|- bgcolor="lightgrey"
+| {{stl|Foshan Metro|Xiqing Dadao}}
+| {{large|{{lang|zh-cn|西青大道}}}}
+|
+|
+|- bgcolor="lightgrey"
+| {{stl|Foshan Metro|Sanshui Hospital}}
+| {{large|{{lang|zh-cn|三水医院}}}}
+|
+|
+|- bgcolor="lightgrey"
+| {{stl|Foshan Metro|Xinan Jiedao}}
+| {{large|{{lang|zh-cn|西南街道}}}}
+|
+|
+|- bgcolor="lightgrey"
+| {{stl|Foshan Metro|Dongjiao Park}}
+| {{large|{{lang|zh-cn|东交公园}}}}
+|
+|
+|- bgcolor="lightgrey"
+| {{stl|Foshan Metro|Lianzitang}}
+| {{large|{{lang|zh-cn|莲子塘}}}}
+|
+|
+| rowspan="11" | [[Nanhai District|Nanhai]]
+|- bgcolor="lightgrey"
+| {{stl|Foshan Metro|Xincheng Hospital}}
+| {{large|{{lang|zh-cn|新城医院}}}}
+|
+|
+|- bgcolor="lightgrey"
+| {{stl|Foshan Metro|Dajiangshe Village}}
+| {{large|{{lang|zh-cn|大江社村}}}}
+|
+|
+|- bgcolor="lightgrey"
+| {{stl|Foshan Metro|Shishan Bei}}
+| {{large|{{lang|zh-cn|狮山北}}}}
+|
+|
+|- bgcolor="lightgrey"
+| {{stl|Foshan Metro|Bo'ai Lu}}
+| {{large|{{lang|zh-cn|博爱路}}}}
+|
+|
+|- bgcolor="lightgrey"
+| {{stl|Foshan Metro|Keji Xilu}}
+| {{large|{{lang|zh-cn|科技西路}}}}
+|
+|
+|- bgcolor="lightgrey"
+| {{stl|Foshan Metro|Kepu Zhonglu}}
+| {{large|{{lang|zh-cn|科普中路}}}}
+|
+|
+|- bgcolor="lightgrey"
+| {{stl|Foshan Metro|Xiaokengwei}}
+| {{large|{{lang|zh-cn|小坑尾}}}}
+|
+|
+|- bgcolor="lightgrey"
+| {{stl|Foshan Metro|Foshan West Railway Station}}
+| {{large|{{lang|zh-cn|佛山西站}}}}
+| {{rint|foshan|3}} {{rint|cn|rail|link=Foshan West railway station}} {{rint|cn|prdir}} [[Foshan West railway station|FOQ]] {{RouteBox|GZ|Guangzhou–Zhaoqing intercity railway|#{{rcr|PRDIR}}}}
+|
+|- bgcolor="lightgrey"
+| {{stl|Foshan Metro|Xiabo}}
+| {{large|{{lang|zh-cn|下柏}}}}
+|
+|
+|- bgcolor="lightgrey"
+| {{stl|Foshan Metro|Luowu Lu}}
+| {{large|{{lang|zh-cn|罗务路}}}}
+|
+|
+|- bgcolor="lightgrey"
+| {{stl|Foshan Metro|Lvdao Lake North}}
+| {{large|{{lang|zh-cn|绿岛湖北}}}}
+|
+|
+| rowspan="11" | [[Chancheng District|Chancheng]]
+|- bgcolor="lightgrey"
+| {{stl|Foshan Metro|Lvdao Lake Central}}
+| {{large|{{lang|zh-cn|绿岛湖中}}}}
+|
+|
+|- bgcolor="lightgrey"
+| {{stl|Foshan Metro|Zhihui Xincheng}}
+| {{large|{{lang|zh-cn|智慧新城}}}}
+| {{rint|foshan|2}}
+|
+|- bgcolor="lightgrey"
+| {{stl|Foshan Metro|Zhangcha}}
+| {{Large|{{lang|zh-cn|张槎}}}}
+| {{rint|foshan|2}}
+|
+|- bgcolor="lightgrey"
+| {{stl|Foshan Metro|Jiangwan Lu}}
+| {{Large|{{lang|zh-cn|江湾路}}}}
+|
+|
+|- bgcolor="lightgrey"
+| {{stl|Foshan Metro|Foshan Dadao}}
+| {{Large|{{lang|zh-cn|佛山大道}}}}
+|
+|
+|- bgcolor="lightgrey"
+| {{stl|Foshan Metro|Jihua Park}}
+| {{Large|{{lang|zh-cn|季华园}}}}
+| {{rint|guangzhou|gf}}{{efn|name=OSI|Will require an out-of-system interchange.}}<ref>{{cite web|title=官方回复4号线季华园站换乘问题|url=http://www.ditiezu.com/thread-741279-1-1.html|accessdate=2022-12-28|archive-date=2022-03-21 |archive-url=https://web.archive.org/web/20220321180649/http://www.ditiezu.com/thread-741279-1-1.html}}</ref>
+|
+|- bgcolor="lightgrey"
+| {{stl|Foshan Metro|Wenhua Park}}
+| {{Large|{{lang|zh-cn|文华公园}}}}
+|
+|{{rint|guangzhou|metro}} {{rint|guangzhou|28|na}}
+|- bgcolor="lightgrey"
+| {{stl|Foshan Metro|Jihua Liulu}}
+| {{Large|{{lang|zh-cn|季华六路}}}}
+| {{rint|foshan|3}}
+|
+|- bgcolor="lightgrey"
+| {{stl|Foshan Metro|Shiken}}
+| {{Large|{{lang|zh-cn|石肯}}}}
+|
+|
+|- bgcolor="lightgrey"
+| {{stl|Foshan Metro|Jihua Donglu}}
+| {{Large|{{lang|zh-cn|季华东路}}}}
+|
+|
+|- bgcolor="lightgrey"
+| {{stl|Foshan Metro|Pingsheng}}
+| {{Large|{{lang|zh-cn|平胜}}}}
+|
+|
+| rowspan="6" | [[Nanhai District|Nanhai]]
+|- bgcolor="lightgrey"
+| {{stl|Foshan Metro|Guabu}}
+| {{Large|{{lang|zh-cn|瓜步}}}}
+|
+|
+|- bgcolor="lightgrey"
+| {{stl|Foshan Metro|Pingnan Industrial Area}}
+| {{Large|{{lang|zh-cn|平南工业区}}}}
+|
+|
+|- bgcolor="lightgrey"
+| {{stl|Foshan Metro|Pingsheng Donglu}}
+| {{Large|{{lang|zh-cn|平胜东路}}}}
+|
+|
+|- bgcolor="lightgrey"
+| {{stl|Foshan Metro|Sanshanxinchengnan}}
+| {{Large|{{lang|zh-cn|三山新城南}}}}
+| {{RouteBox|TNH1|Nanhai Tram Line 1|#78C7EB}}
+|
+|- bgcolor="lightgrey"
+| {{stl|Foshan Metro|Gangkou Lu}}
+| {{Large|{{lang|zh-cn|港口路}}}}
+|
+|{{rint|foshan|11|na}}
+|- style="background:#{{rcr|Foshan Metro|4}}; height: 2pt"
+| colspan="5" |
+|}
+
+==Notes==
+{{notelist}}
+
+==References==
+{{reflist}}
+{{reflist|group=lower-alpha}}
+
+{{Northern Guangdong transit}}
+{{Guangzhou and Foshan Metro lines}}
+{{Rapid transit in the People's Republic of China}}
+
+[[Category:Foshan Metro lines]]

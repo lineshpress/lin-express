@@ -1,0 +1,324 @@
+{{Short description|Railway line in Guangdong, China}}
+{{Infobox rail line
+| box_width       = 
+| name            = {{nowrap|Guangzhou-Huizhou intercity railway}}
+| native_name     = 广惠城际铁路
+| color           = {{rcr|PRDIR}}
+| logo            = PRDIR logo without text.svg
+| logo_width      = 50px 
+| image           = Guan-Hui Platform of Dongguanxi Railway Station(20200103).jpg
+| image_width     = 300px
+| caption         = {{stl|PRDIR|Dongguan West}} station platform
+| type            = [[Inter-city rail|Intercity]] [[Higher-speed rail]]
+| system          = {{rint|cn|prdir}} [[Pearl River Delta Metropolitan Region intercity railway]]
+| status          = Operational
+| locale          = [[Guangdong Province]], [[China]]
+| start           = {{stl|CR|Panyu}}
+| end             = {{stl|CR|Huizhou North}}
+| stations        = 24
+| routes          = 1
+| open            = {{start date|2016|03|30}} {{nowrap|(Xiaojinkou–Changping East)}}
+| lastextension   = {{ubl
+ | {{start date|2017|12|28}} {{nowrap|(Changping East–Daojiao)}}
+ | {{start date|2019|12|15}} {{nowrap|(Daojiao–Dongguan West)}}
+ | {{start date|2024|5|26}} {{nowrap|(Dongguan West–Panyu)}}
+ | {{start date|2025|9|29}} {{nowrap|(Xiaojinkou–Huizhou North)}}
+}}
+| close           = 
+| owner           = Guangdong Pearl River Delta Intercity Railway Co., Ltd.
+| operator        = {{ric|CR|link=CR Guangzhou}} [[CR Guangzhou]] (until 23 January 2024)<br>
+[[Guangdong Intercity]] (since 23 January 2024<ref name="takeover">{{Cite news |url=https://pc.nfapp.southcn.com/41180/8536490.html |title=莞惠城际，由广州地铁集团接管运营！ |author=Ou Yaqin | language=zh |work=南方日报 |date=2024-01-24 |accessdate=2024-01-24 |archiveurl=https://web.archive.org/web/20240124035758/https://pc.nfapp.southcn.com/41180/8536490.html |archivedate=2024-01-24 |url-status=live}}</ref>)
+| character       = 
+| depot           = 
+| stock           = [[China Railways CRH6|CRH6 EMU]]
+| linelength      = {{cvt|146.6|km}}<ref name=d201712 />
+| tracklength     = 
+| tracks          = 
+| gauge           = {{Gauge|sg|allk=on}}
+| old_gauge       = 
+| load_gauge      = 
+| racksystem      = 
+| routenumber     = 
+| electrification = {{25 kV 50 Hz}} ([[Overhead lines]])
+| speed           = {{cvt|200|km/h|round=5}}
+| maxincline      = 3.0%
+| minradius       = {{cvt|2200|m|mi ft}} (normal curves)<br>{{cvt|2000|m|mi ft}} (tight curves)
+| elevation       = 
+| website         = 
+| map             = {{Guangzhou–Huizhou intercity railway RDT}}
+| map_state       = collapsed
+}}
+'''Guangzhou–Huizhou intercity railway''', also known as the '''Guanghui intercity railway''', is a [[Regional rail|regional railway]] within [[Guangdong]] province, [[China]]. It runs between the cities of [[Guangzhou]] and [[Huizhou]] in the [[Pearl River Delta]] (PRD). It is part of a larger radiating intercity rail transit network, called [[Pearl River Delta Metropolitan Region intercity railway]], across the PRD region, directly connecting with the [[Guangzhou–Shenzhen intercity railway]]. Route length is {{Convert|139.8|km}},<ref name=d201712>{{cite web|url=http://news.dayoo.com/guangdong/201712/28/139996_52015776.htm|title=莞惠城轨今天全线开通 计划每天开动车31对|date=2017-12-28|access-date=2019-12-14}}</ref> with an estimated construction budget of 25.3 billion RMB. The construction period was planned to take three and a half years, actual construction started in May 2009 and was completed in June 2013, but the line wasn't opened until 2016. Three stations were renovated and 14 new stations were built along the route. It was built with a design speed of {{convert|200|km/h|round=5}}. The Xiaojinkou–Changping East section started operations on 30 March 2016.<ref name="STO">{{cite news|title=莞惠城轨首通段即将运营 东莞常平东至惠州小金口票价35元|url=http://kb.southcn.com/content/2016-03/29/content_144978688.htm|publisher=southcn.com|date=2016-03-29}}</ref> The Dongguan West–{{stl|PRDIR|Panyu}} section opened on 26 May 2024.<ref name="opendate">{{cite news|url=https://www.163.com/dy/article/J350L6LB0514A1CA.html|title=“四线贯通 真的好兴奋”！全国最长跨市“地铁”通车见闻|trans-title="Four lines connected, so exciting!" Insights on the opening of the country's longest cross-city "subway"|author=覃征鹏|work=Foshan Daily|date=2024-05-26|via=NetEase|access-date=2024-08-03|archive-url=https://web.archive.org/web/20240527013123/https://www.163.com/dy/article/J350L6LB0514A1CA.html|archive-date=2024-05-27|language=zh-Hans}}</ref><ref>{{cite news |url=https://pc.nfnews.com/38/8902328.html|title=为大湾区一小时生活圈提速！广东城际“四线”将于5月26日贯通 |trans-title=Speeding up the one-hour living circle in the Greater Bay Area! Guangdong's four intercity lines will be connected on May 26 |author=郑慧梓 |work=[[Nanfang Daily]] |date=2024-05-24 |access-date=2024-08-03 |archive-url=https://web.archive.org/web/20240524100550/https://pc.nfnews.com/38/8902328.html |archive-date=2024-05-24 |language=zh-Hans}}</ref>
+
+==History==
+{|
+|style="vertical-align:top"| 8 May 2009 || Construction in [[Changping, Guangdong|Changping]], [[Dongguan]] officially started, with an original expectation to be opened for traffic by 2013.<ref>[http://news.dayoo.com/guangdong/200905/09/53873_5901814.htm 汪洋宣布莞惠城际轨道项目开工 2012年底通车] {{Webarchive|url=https://web.archive.org/web/20141101091338/http://news.dayoo.com/guangdong/200905/09/53873_5901814.htm# |date=2014-11-01 }}，大洋网报道</ref>
+|-
+|style="vertical-align:top"| 7 June 2013 || Construction is completed and test runs are due to begin in 2014 with whole project opened by the end of 2015.<ref>{{Cite web |url=http://leaders.people.com.cn/n/2013/0607/c356819-21780005.html |title=莞惠城轨明年试运行2015年底正式通车 |access-date=2015-01-08 |archive-date=2013-10-18 |archive-url=https://web.archive.org/web/20131018060736/http://leaders.people.com.cn/n/2013/0607/c356819-21780005.html |url-status=dead }}</ref>
+|-
+|style="vertical-align:top"| 30 March 2016 || Xiaojinkou–Changping East section started operations.<ref name="STO"/>
+|-
+|style="vertical-align:top"| 28 December 2017 || Changping East–Daojiao started operations.<ref>{{Cite web|url=http://news.sina.com.cn/c/2017-12-21/doc-ifypwzxq4768821.shtml|title=莞惠城轨下周全线开通|website=news.sina.com.cn|date=21 December 2017|access-date=2018-01-01}}</ref>
+|-
+|style="vertical-align:top"| 15 December 2019 || Daojiao–Dongguan West started operations.<ref>{{Cite web|title=东莞西站正式投入使用_|url=http://www.timedg.com/2019-12/16/20974961.shtml|access-date=2024-08-09|website=www.timedg.com|archive-url=https://web.archive.org/web/20230406082818/https://news.timedg.com/2019-12/15/20974345.shtml|archive-date=2023-04-06|url-status=dead}}</ref>
+|-
+|style="vertical-align:top"| 1 November 2023 || [[Guangdong Intercity]] got operation license of Guanghui intercity railway.<ref>{{Cite web |date=2023-11-01 |title=国家铁路局行政许可决定书（国铁许准字〔2023〕第373号) |url=https://www.nra.gov.cn/xxgk/gkml/ztjg/xzxk/xkgg/202312/t20231219_343986.shtml |url-status=live |archive-url=https://web.archive.org/web/20231221113041/https://www.nra.gov.cn/xxgk/gkml/ztjg/xzxk/xkgg/202312/t20231219_343986.shtml |archive-date=2023-12-21 |access-date=2023-12-21 |website=[[National Railway Administration]]}}</ref>
+|-
+|style="vertical-align:top"| 23 January 2024 || Guangdong Intercity company has taken-over the operation from [[China Railway Guangzhou Group]].<ref name=takeover />
+|-
+|style="vertical-align:top"| 26 May 2024 || Dongguan West–Panyu started operations.<ref name=opendate/>
+|-
+|style="vertical-align:top"| 29 September 2025 || Xiaojinkou–Huizhou North started operations.
+|}
+
+==Route==
+Guanghui intercity railway is an East-West railway that starts at {{stl|PRDIR|Panyu}} railway station, next to [[Guangzhou South railway station]], in [[Guangzhou]]'s [[Panyu, Guangzhou|Panyu District]]. It then goes eastward under the [[Pearl River (China)|Pearl River]] through [[Machong, Guangdong|Machong]] and [[Hongmei, Guangdong|Hongmei]] to reach {{stl|CR|Dongguan West}} in the Hongmei area of [[Dongguan]]. This will be a major interchange with the [[Guangzhou–Shenzhen intercity railway]] and [[Dongguan Rail Transit|Dongguang Metro's]] [[Line 1, Dongguan Rail Transit|Line 1]], set to open in 2025. It then moves eastward through the Dongguan regions of [[Daojiao, Guangdong|Daojiao]], then [[Nancheng District|Nancheng]], [[Dongcheng District, Dongguan|Dongcheng]], [[Liaobu]], Songshan Lake, [[Dalang, Dongguan|Dalang]], [[Changping, Guangdong|Changping]] and [[Xiegang Town, Dongguan|Xiegang]]. Crossing into [[Huizhou]]'s [[Huicheng District]] it then passes through Lilin, Chenjiang and Huihuan before arriving at [[Huizhou railway station]]. It then veers north-west to terminate at [[Huizhou North railway station]]. Total length of the route is {{Cvt|146.6|km}}, {{Cvt|31.952|km}} in Guangzhou, {{Cvt|78.160|km}} in Dongguan and {{Cvt|38.808|km}} in Huizhou. Elevated sections of track total {{Cvt|79.563|km}}, with {{Cvt|6.586|km}} at ground level and {{Cvt|60.43|km}} being underground.
+
+==Stations==
+Originally approved to build 16 stations, the Huizhou Municipal Railway Construction Investment Group Co. Ltd and the Guangzhou Railway Company agreed to build an additional station at Huizhou's West Lake.<ref>[http://www.huizhou.cn/house/fc_hzls/200910/t20091020_273764.htm 惠莞城轨惠州段全面围蔽施工 站点增至7个加设西湖站] {{webarchive |url=https://web.archive.org/web/20160304042618/http://www.huizhou.cn/house/fc_hzls/200910/t20091020_273764.htm |date=March 4, 2016 }}，今日惠州网</ref>
+
+{| class="wikitable"
+!colspan=3| Station
+!colspan=2 rowspan=2| Distance<br>{{normal|km}}
+!colspan=2| Connections & transfers
+!rowspan=2| Location
+|-
+! Code !! Name !! Chinese !! [[Pearl River Delta Metropolitan Region intercity railway|Pearl River Delta ICR]] !! [[Rapid transit in the People's Republic of China|Metro]]
+|- style = "background:#{{rcr|PRDIR|GH}}; height: 2pt"
+|colspan = "8"|
+|-
+|colspan="8"| {{center|''↑ through train to [[Guangzhou–Zhaoqing intercity railway]]'' {{rint|PRD|Guangzhao}}}}
+|-
+| PYA
+| {{stl|PRDIR|Panyu}}
+| {{large|{{lang|zh-cn|番禺}}}}
+| {{0}}0.00
+| {{0|00}}0.00
+| {{rint|PRD|ER}}<br>{{nowrap|{{rint|cn|rail|link=Guangzhou South railway station}} [[Guangzhou South railway station|IZQ]]}} {{rint|PRD|Guangzhu}}
+| {{rint|guangzhou|metro}} {{rint|guangzhou|2}} {{rint|guangzhou|7}} {{rint|guangzhou|22}} {{rint|foshan|metro}} {{rint|foshan|2}} {{stl|CR|Guangzhou South}}
+| rowspan=5 | [[Panyu, Guangzhou|Panyu]], [[Guangzhou]]
+|-
+| GCA
+| {{stl|PRDIR|Guangzhou Changlong}}
+| {{large|{{lang|zh-cn|广州长隆}}}}
+| {{0}}6.56
+| {{0|00}}6.56
+| 
+| {{rint|guangzhou|metro}} {{rint|guangzhou|3}} {{rint|guangzhou|7}} {{stl|GZM|Hanxi Changlong}}
+|-
+| DHA
+| {{stl|PRDIR|Donghuan}}
+| {{large|{{lang|zh-cn|东环}}}}
+| {{0}}4.21
+| {{0}}10.77
+| 
+| 
+|-
+| GQA
+| {{stl|PRDIR|Guanqiao North}} {{small|(Guanqiaobei)}}
+| {{large|{{lang|zh-cn|官桥北}}}}
+| {{0}}8.35
+| {{0}}19.12
+| 
+| {{rint|guangzhou|metro}} {{rint|guangzhou|4|na}} ''{{stl|GZM|Guanqiao}}''
+|-
+| GLA
+| {{stl|PRDIR|Guangzhou Lianhuashan}}
+| {{large|{{lang|zh-cn|广州莲花山}}}}
+| {{0}}5.48
+| {{0}}24.60
+| {{rint|PRD|PL}} (through service to {{rint|PRD|ER}})
+| {{rint|guangzhou|metro}} {{rint|guangzhou|8|na}}
+|-
+| MIA
+| {{stl|PRDIR|Machong}}
+| {{large|{{lang|zh-cn|麻涌}}}}
+| {{0}}9.02
+| {{0}}33.62
+| 
+| 
+| [[Machong, Guangdong|Machong]], [[Dongguan]]
+|-
+| WGQ
+| {{stl|CR|Dongguan West}} {{small|(Dongguanxi)}}
+| {{large|{{lang|zh-cn|东莞西}}}}
+| {{0}}5.36
+| {{0}}38.98
+| {{RouteBox|SS|Guangzhou–Shenzhen intercity railway|#{{rcr|CR|passenger}}}}
+| <!--{{rint|dongguan|metro}} {{rint|dongguan|1}} [[Wanghong Station]]-->
+| [[Hongmei, Guangdong|Hongmei]], [[Dongguan]]
+|-
+| RRQ
+| {{stl|CR|Daojiao}}
+| {{large|{{lang|zh-cn|道滘}}}}
+| {{0}}3.97
+| {{0}}42.95
+| 
+| 
+| [[Daojiao, Guangdong|Daojiao]], [[Dongguan]]
+|-
+| EGQ
+| {{stl|CR|Xiping West}} {{small|(Xipingxi)}}
+| {{large|{{lang|zh-cn|西平西}}}}
+| {{0}}9.90
+| {{0}}52.85
+| 
+| {{rint|dongguan|metro}} {{rint|dongguan|2}} [[Xiping station|Xiping]]
+| [[Nancheng Subdistrict, Dongguan|Nancheng]], [[Dongguan]]
+|-
+| IYQ
+| {{stl|CR|Dongcheng South}} {{small|(Dongchengnan)}}
+| {{large|{{lang|zh-cn|东城南}}}}
+| {{0}}3.43
+| {{0}}56.28
+| 
+| 
+| [[Dongcheng Subdistrict, Dongguan|Dongcheng]], [[Dongguan]]
+|-
+| LTQ
+| {{stl|CR|Liaobu}}
+| {{large|{{lang|zh-cn|寮步}}}}
+| {{0}}8.63
+| {{0}}64.91
+| 
+| 
+| rowspan = "2" | [[Liaobu]], [[Dongguan]]
+|-
+| KUQ
+| {{stl|CR|Songshanhu North}} {{small|(Songshanhubei)}}
+| {{large|{{lang|zh-cn|松山湖北}}}}
+| {{0}}6.07
+| {{0}}70.98
+| 
+| 
+|-
+| KOQ
+| {{stl|CR|Dalang Town}} {{small|(Dalangzhen)}}
+| {{large|{{lang|zh-cn|大朗镇}}}}
+| {{0}}5.61
+| {{0}}76.59
+| 
+| 
+| [[Dalang, Dongguan|Dalang]], [[Dongguan]]
+|-
+| FPQ
+| {{stl|CR|Changping South}} {{small|(Changpingnan)}}
+| {{large|{{lang|zh-cn|常平南}}}}
+| {{0}}6.11
+| {{0}}82.7
+| 
+| 
+| rowspan = "2" | [[Changping, Guangdong|Changping]], [[Dongguan]]
+|-
+| FQQ
+| {{stl|CR|Changping East}} {{small|(Changpingdong)}}
+| {{large|{{lang|zh-cn|常平东}}}}
+| {{0}}4.27
+| {{0}}86.97
+| 
+| 
+|-
+| ZRQ
+| {{stl|CR|Zhangmutou East}} {{small|(Zhangmutoudong)}}
+| {{large|{{lang|zh-cn|樟木头东}}}}
+| {{0}}6.88
+| {{0}}93.85
+| 
+| 
+| {{nowrap|[[Zhangmutou]], [[Dongguan]]}}
+|-
+| KPQ
+| {{stl|CR|Yinping}}
+| {{large|{{lang|zh-cn|银瓶}}}}
+| {{0}}5.49
+| {{0}}99.34
+| 
+| 
+| [[Xiegang]], [[Dongguan]]
+|-
+| KBQ
+| {{stl|CR|Lilin North}} {{small|(Lilinbei)}}
+| {{large|{{lang|zh-cn|沥林北}}}}
+| {{0}}7.89
+| 107.23
+| 
+| 
+| rowspan = "8" | [[Huicheng District|Huicheng]], [[Huizhou]]
+|-
+| KKQ
+| {{stl|CR|Chenjiang South}} {{small|(Chenjiangnan)}}
+| {{large|{{lang|zh-cn|陈江南}}}}
+| 11.60
+| 118.83
+| 
+| 
+|-
+| KHQ
+| {{stl|CR|Huihuan}}
+| {{large|{{lang|zh-cn|惠环}}}}
+| {{0}}4.93
+| 123.76
+| 
+| 
+|-
+| KFQ
+| {{stl|CR|Longfeng}}
+| {{large|{{lang|zh-cn|龙丰}}}}
+| {{0}}5.09
+| 128.85
+| 
+| 
+|-
+| WDQ
+| {{stl|CR|Xihu East}} {{small|(Xihudong)}}
+| {{large|{{lang|zh-cn|西湖东}}}}
+| {{0}}2.88
+| 131.73
+| 
+| 
+|-
+| KZQ
+| {{stl|CR|Yunshan}}
+| {{large|{{lang|zh-cn|云山}}}}
+| {{0}}3.05
+| 134.78
+| 
+| 
+|-
+| NKQ
+| {{stl|CR|Xiaojinkou}}
+| {{large|{{lang|zh-cn|小金口}}}}
+| {{0}}5.04
+| 139.82
+| 
+| 
+|-
+| HUA
+| {{stl|CR|Huizhou North}}
+| {{large|{{lang|zh-cn|惠州北}}}}
+| {{0}}6.82
+| 146.64
+| 
+| 
+|- style = "background:#{{rcr|PRDIR}}; height: 2pt"
+| colspan = "8" |
+|}
+
+==Incidents==
+===Construction defects at Songshanhu North===
+In February 2010, a man, identifying himself as a construction worker on the project, contacted a local newspaper, alleging corners had been cut during construction of {{stl|PRDIR|Songshanhu North}}. He stated there were two to three concrete [[Piling|piles]] where only 10m of [[rebar]] had been installed instead of the 20m specified. When contacted, the construction firm claimed these were ficticious allegations made by a malicious party in an attempt to extort ¥150k from the company. Provincial authorities were called in to investigate, however the outcome of the investigation is unclear.<ref>{{URL|http://news.ifeng.com/society/2/201003/0315_344_1576030.shtml|莞惠轻轨松山湖站被举报偷工减料 钢筋只下一半}}，凤凰网</ref>
+
+==References==
+{{reflist}}
+
+{{High-speed rail in China |state=collapsed}}
+{{Eastern Guangdong & Hong Kong transit|state=collapsed}}
+{{PRDIR lines}}
+{{Regional and commuter rail transit in China|state=collapsed}}
+{{Rapid transit in the People's Republic of China|state=collapsed}}
+
+{{DEFAULTSORT:Dongguan-Huizhou Intercity Railway}}
+[[Category:High-speed railway lines in China]]
+[[Category:Rail transport in Guangdong]]
+[[Category:Railway lines opened in 2016]]
+[[Category:25 kV AC railway electrification]]

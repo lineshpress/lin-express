@@ -1,0 +1,18 @@
+{{Short description|Railway line in Guangdong, China}}
+The '''Guangzhou–Meizhou–Shantou railway''' ({{zh|s=广梅汕铁路|t=廣梅汕鐵路|p=guǎngméishàn tiělù}}) is a [[railway]] in [[Guangdong]] Province, [[China]]. The [[Railway electrification system|electrified]] railway, also known as the '''Guangmeishan railway''', is named after the three primary cities along route [[Guangzhou]], [[Meizhou]] and [[Shantou]], and has a total length of {{convert|480|km|mi|0|abbr=on}}.<ref name=STNN/>  The line was built from 1991 to 1995.<ref name=STNN>(Chinese) [http://history.stnn.cc/today/201112/t20111227_1684975.html 1995年 广梅汕铁路和海湾大桥通车] {{Webarchive|url=https://web.archive.org/web/20131230234804/http://history.stnn.cc/today/201112/t20111227_1684975.html |date=2013-12-30 }} 2011-12-28</ref> The [[Changping railway station (Guangdong)|Changping]] to Huizhou section was opened on 1 July 1992.<ref>{{Cite web |title=广梅汕铁路常惠段正式通车 |url=http://www.gd.gov.cn/zwgk/gongbao/1992/6/content/post_3356432.html |access-date=2022-03-05 |website=People's Government of Guangdong Province}}</ref> It extends across the eastern half of Guangdong Province from Guangzhou to Meizhou in the interior and then south to Shantou on the coast. Cities along the route include Guangzhou, [[Dongguan]], [[Huizhou]], [[Heyuan]], [[Longchuan County, Guangdong|Longchuan]], [[Xingning, Guangdong|Xingning]], Meizhou, [[Fengshun]], [[Jieyang]], [[Chaozhou]] and Shantou. In 1996, the Guangzhou-Longchuan section of the line became the southernmost section of the [[Beijing–Kowloon railway]].
+
+==Rail connections==
+* [[Guangzhou]]: [[Beijing–Guangzhou railway]], [[Guangzhou–Shenzhen railway]], [[Guangzhou–Maoming railway]]
+
+==See also==
+{{Portal|Railways}}
+*[[List of railways in China]]
+*[[Meizhou–Shantou railway]]
+
+==References==
+{{Reflist}}
+
+{{DEFAULTSORT:Guangzhou-Meizhou-Shantou Railway}}
+[[Category:Rail transport in Guangdong]]
+[[Category:Railway lines in China]]
+{{PRChina-rail-transport-stub}}

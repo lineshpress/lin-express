@@ -1,0 +1,216 @@
+{{Short description|Hong Kong MTR railway line}}
+{{About|the east section of the South Island line which opened in 2016|the proposed west section|South Island line (West)}}
+{{Use dmy dates|date=November 2018}}
+{{EngvarB|date=November 2018}}
+{{Infobox rail line
+| name                            = South Island line
+| native_name                     = {{lang|zh-Hant-HK|南港島綫}}
+| other_name                      = South Island Line (East) ({{lang|zh-Hant-HK|南港島綫（東段）}})
+| status                          = Operational
+| color                           = {{rcr|MTR|South Island}}
+| mapcolor                        = {{rcb|MTR|South Island|box}} Lime (#{{rcr|MTR|sil}})
+| logo                            = MTR flag boxes-SIL 01.svg
+| logo_width                      = 100px
+| image                           = MTR SouthIslandLine STrain A511-B906-A512 OCP.jpg
+| image_width                     = 300px
+| image_alt                       = 
+| caption                         = Southbound train of the South Island line approaching [[Ocean Park station|Ocean Park]]
+| type                            = [[Light metro]], [[Automatic train operation|driverless]]
+| owner                           = [[MTR Corporation]]
+| operator                        = MTR Corporation
+| system                          = [[MTR]]
+| locale                          = [[Districts of Hong Kong|Districts]]: [[Southern District, Hong Kong|Southern]], [[Central and Western District, Hong Kong|Central & Western]]
+| start                           = {{STN|South Horizons|x}}
+| end                             = {{STN|Admiralty|x|MTR}}
+| stations                        = 5
+| connectinglines                 = {{plainlist|
+*{{rcb|MTR|East Rail|croute}}<p>Via Admiralty</p>
+*{{rcb|MTR|Island|croute}}<p>Via Admiralty</p>
+*{{rcb|MTR|Tsuen Wan|croute}}<p>Via Admiralty</p>
+}}
+| speed                           = {{plainlist|
+*Average: {{cvt|38|km/h|mph|abbr=on}}
+*Maximum: {{cvt|80|km/h|mph|abbr=on}}<ref name="business report 2021">{{cite web|url=https://www.mtr.com.hk/archive/corporate/en/publications/images/business_overview_e.pdf|title=Business Overview|publisher=[[MTR]]|date=July 2021|access-date=2022-08-08|pages=6}}</ref>
+}}
+| open                            = 28 December 2016
+| planopen                        = 
+| close                           = 
+| depot                           = [[Wong Chuk Hang]]
+| stock                           = [[MTR CNR Changchun EMU|CNR Changchun EMU]] (S-Train variant)
+| linelength_km                   = 7.4
+| tracks                          = [[Double-track railway|Double-track]]
+| gauge                           = {{RailGauge|sg|allk=on}}
+| signalling                      = [[Alstom]] Urbalis 400 [[Communications-based train control|CBTC]] ([[Cab signalling]], GoA4: [[Automatic train operation#Grades of Automation|UTO]])
+| trainprotection                 = [[Automatic train protection|ATP]]
+| electrification                 = {{1,500 V DC}} ([[Overhead lines]])
+| map_state                       = collapsed
+| map                             = [[File:South Island Line Map.svg|299px|center]]
+----{{South Island line RDT}}
+}}
+{{Infobox Chinese
+| t = 南港島綫
+| s = 南港岛线
+| p = Nán Gǎngdǎo xiàn
+| h = Nan-Gong-Dou Sien
+| j = naam4 gong2 dou2 sin3
+| y = Nàahm Góngdóu sin
+}}
+
+The '''South Island&nbsp;line''' ({{zh|t=南港島綫|j={{kCantonese|南港島綫|tone=sup}}}}) is a rapid transit line of [[Hong Kong]]'s [[MTR]] [[rapid transit|metro system]]. This line connects the Hong Kong [[Central business district|business district]] from [[Admiralty station (MTR)|Admiralty station]] to the [[Southern District, Hong Kong|Southern District]] of [[Hong Kong Island]] and the island of [[Ap Lei Chau]], which was not served by any railway transport prior to the opening of the line.<ref>{{Cite news|url=http://www.breakingtravelnews.com/news/article/southern-district-of-hong-kong-to-be-linked-to-mtr-railway/|title=Southern District of Hong Kong to be linked to MTR railway|newspaper=Breaking Travel News|access-date=15 December 2016}}</ref> Approved by the [[Executive Council of Hong Kong|Executive Council]] in 2007,<ref>{{Cite web|url=http://www.legco.gov.hk/yr10-11/english/panels/tp/tp_rdp/papers/tp_rdp1206-thb20101130a-e.pdf|title=SOUTH ISLAND LINE (THE DIRECTION OF EAST) AUTHORIZATION OF SCHEME FOLLOWING RECEIPT OF OBJECTIONS|date=30 November 2010}}</ref> the line commenced service on 28 December 2016.<ref name="rthk20161205">{{cite web|url=http://news.rthk.hk/rthk/en/component/k2/1300460-20161205.htm|title=MTR's South Island Line to open on December 28|date=5 December 2016|publisher=[[RTHK]]}}</ref> The rolling stock of the South Island line is purpose-built for driverless operation, with trains being remotely controlled from the [[Control room|Operations Control Centre]] in [[Tsing Yi]].
+
+It is one of two lines to have 5 stations, the other one being [[Airport Express (MTR)|Airport Express]]. Additionally, it is one of the lines to have the fewest interchange stations, along with the [[Disneyland Resort line|Disneyland Resort Line]],  until the [[South Island Line (West)]] is approved to be built. 
+
+This line was known during planning and construction as the South Island line (East) to distinguish from [[South Island line (West)]], which is still being planned.
+
+==History==
+{{main|History of the South Island line and West Island line}}
+
+The initial proposal for the line was developed in 2002, and went through a number of changes, at times combined with the [[West Island line]] and [[South Island line (West)]]. The final alignment corresponds with "option B" of the [[History of the South Island line and West Island line#2005 proposal|2005 revised scheme]], with no intermediate station at [[Happy Valley, Hong Kong|Happy Valley]] included, in order to reduce the travel time to the central business district.
+
+==Rolling stock==
+{{Main|MTR CNR Changchun EMU}}
+
+MTR defines the railway as a [[Light metro|medium-capacity system]]. The final order for [[rolling stock]] for the new line consisted of 10 new three-car [[MTR CNR Changchun EMU]]s using steel wheels. These trains are externally similar to the new existing sets in service on the [[Kwun Tong line]], but are fully [[Automatic train operation|automatic and driverless]] – the second such line in the MTR system after the [[Disneyland Resort line]], and the third such line in Hong Kong.<ref>{{Cite news|url=https://www.scmp.com/news/hong-kong/article/1748024/fully-automatic-trains-start-running-south-island-line-next-year-mtr|title=Fully automatic trains to start running on South Island line next year, MTR confirms|newspaper=South China Morning Post|access-date=15 December 2016}}</ref> However, every train has at least one staff for patrol in the traffic hour who is qualified to control the train manually according to the requirements of the [[Hong Kong Fire Services Department|Fire Services Department]] since the commencement of the line.<ref>{{Cite news|url=https://hk.on.cc/hk/bkn/cnt/news/20161225/bkn-20161225000144265-1225_00822_001.html|title=南港島線無人駕駛列車 職員長駐隨時應急|newspaper=東方日報 Oriental Daily|access-date=25 December 2016}}</ref> Trains operate with a frequency of three minutes during rush hour.
+
+==Alignment==
+[[File:South Island Line viaduct near Holy Spirit Seminary (revised).jpg|300px|thumb|South Island line viaduct near [[Holy Spirit Seminary]]]]
+[[File:A506(002) South Island Line(Animal-Themed Train) 23-05-2017.jpg|300px|thumb|CNR Changchun EMU with cartoon animals in the windows]]
+South Island line begins in tunnel at [[Admiralty station (MTR)|Admiralty station]], an underground station connecting to the pre-existing [[Tsuen Wan line|Tsuen Wan]] and [[Island line (MTR)|Island]] lines. From Admiralty the line travels southeastwards beneath [[Mount Cameron (Hong Kong)|Mount Cameron]] through the {{cvt|3.2|km|mi|adj=on}} [[Nam Fung Tunnel]], emerging into a covered viaduct at a site between the portal of [[Aberdeen Tunnel]] and [[Gleneagles Hong Kong Hospital|Gleneagles Hospital]], just before [[Ocean Park station]].
+
+The line then continues west on a [[viaduct]] through [[Wong Chuk Hang]] and [[Staunton Creek]] over [[Staunton Creek Nullah|a nullah]], on which the [[Wong Chuk Hang (MTR)|Wong Chuk Hang station]] was built, and crosses [[Aberdeen Typhoon Shelters|the channel]] to the island of [[Ap Lei Chau]] on the [[Aberdeen Channel Bridge]]; after landing on Ap Lei Chau, the line enters a tunnel and continues to [[Lei Tung station|Lei Tung]] and South Horizons stations.
+
+[[File:MTR South Island Line Geograpical Map.png|center|thumb|420px|Geographically accurate map of the South Island line]]
+
+==Stations==
+This is a list of the [[List of MTR stations|stations]] on the South Island line.
+
+'''List'''
+{| class="wikitable" style="color: black; border-collapse: collapse; font-size: 95%"
+! rowspan="2" | Livery
+! colspan="2" | Station Name
+! rowspan="2" | Images
+! rowspan="2" | Interchange;<br /><small>Adjacent transportation</small>
+! rowspan="2" | Opening
+! rowspan="2" | [[Districts of Hong Kong|District]]
+|-
+!English
+!Chinese
+|- bgcolor=#{{rcr|MTR|South Island East}}
+| colspan="7" style="text-align:center;" |'''<span style="color:white;">South Island Line (East) (SEL)</span>'''
+|-
+| style="background-color: #FFFFFF;" |
+| '''[[Admiralty station (MTR)|Admiralty]]'''
+| {{lang|zh-Hant-HK|金鐘}}
+| [[File:MTR Admiralty Station South Island Line platform 19-09-2023.jpg|100x100px]]
+| {{plainlist|
+*{{rcb|MTR|Tsuen Wan|croute}}
+*{{rcb|MTR|Island|croute}}
+*{{rcb|MTR|North South|croute}}
+}}
+| rowspan="5" |28 December 2016;<br />{{Years or months ago|2016|12}}
+| [[Central and Western District|Central and Western]]
+|-
+| style="background-color: #40E0D0;" |
+| '''[[Ocean Park station|Ocean Park]]'''
+| {{lang|zh-Hant-HK|海洋公園}}
+| [[File:Ocean Park Station platforms 2022 05 part2.jpg|100px]]
+| {{sdash}}
+| rowspan="4" |[[Southern District (Hong Kong)|Southern]]
+|-
+| style="background-color: #FFF000;" |
+| '''[[Wong Chuk Hang station|Wong Chuk Hang]]'''
+| {{lang|zh-Hant-HK|黃竹坑}}
+| [[File:Wong Chuk Hang Station 2016 12 part9.jpg|100x100px]]
+| ''{{rcb|MTR|South Island West|croute}} <small>(proposed)</small>''
+|-
+| style="background-color: #FFA500;" |
+| '''[[Lei Tung station|Lei Tung]]'''
+| {{lang|zh-Hant-HK|利東}}
+| [[File:Lei Tung Station 2016 12 part2.jpg|100x100px]]
+| rowspan="2" {{sdash}}
+|-
+| style="background-color: #7CFC00;" |
+| '''[[South Horizons station|South Horizons]]'''
+| {{lang|zh-Hant-HK|海怡半島}}
+| [[File:South Horizons Station 2020 11 part2.jpg|100px]]
+|-bgcolor = #{{rcr|MTR|sil}}
+|colspan = "7"|
+|}
+
+{{notelist}}
+
+{{multiple image
+| align = center
+| direction = horizontal
+| width = 250
+|image1 = Lei Tung Station Self Service Point 201612.jpg
+| caption1 = Station concourses are staffless, except those of Admiralty and Ocean Park stations. Customers are required to solve ticket problems with this Self Service Point machine. To its left is the information counter, which provides travel and street information only.
+| image2 = MTR South Island Line C-Train front 201612.jpg
+| caption2 = The trains do not have driver cabs, allowing passengers to see through the windows in the ends of the trains.
+| image3 = Ocean Park Station Carpark 201612.jpg
+| caption3 = The public car park underneath Ocean Park station.
+}}
+
+==Construction==
+===Construction progress===
+[[File:Straintest.jpg|300px|thumb|A test train approaching Wong Chuk Hang station in December 2015]]
+Agreements for MTR South Island line and the Kwun Tong line extension were signed by the [[Government of Hong Kong|Hong Kong government]] and [[MTR Corporation]] on 18 May 2011.<ref>{{cite web|title=Project Agreements and Entrustment Agreement Signed for MTR South Island line and the Kwun Tong line extension|url=http://www.mtr-southislandline.hk/pdf/press_release/en/project-agreements-and-entrustment-agreement-signed.pdf|publisher=MTR|access-date=19 October 2016}}</ref> In August 2012, drilling and blasting work began for constructing the Nam Fung Tunnel, between Admiralty and Ocean Park stations.<ref name="mtr20141020" /> The line was built by a [[Leighton Asia]] – [[John Holland Group]] joint venture.<ref>{{cite web|url=https://tunnellingjournal.com/leighton-awarded-sil-e-contracts/|title=Leighton Awarded SIL (E) Contracts|date=19 May 2011|publisher=Tunneling Journal|access-date=4 January 2020}}</ref><ref>[https://web.archive.org/web/20210129000411/https://www.cimic.com.au/en/projects/leighton-asia/completed/south-island-line-east-project-contract-903-and-904 South Island Line East Project Contract 903 and 904] CIMIC Group</ref>
+
+On 9 December 2013, structural work for Ocean Park station was completed.<ref>[http://www.mtr-southislandline.hk/pdf/press_release/en/09122013_pr_e.pdf From City Centre to Ocean Park Station in Just Four Minutes]，MTR Press Release 9 December 2013</ref><ref>[http://hk.apple.nextmedia.com/news/art/20131210/18544347 港鐵海洋公園站平頂], Apple Daily,10 December 2013</ref> The first 3-car trainset arrived at MTR Siu Ho Wan Depot on 19 February 2014.<ref>{{Cite web|url=http://www.mtr-southislandline.hk/pdf/press-release/26022014_pr_e.pdf|title=First South Island Line (East) Train Arrives in Hong Kong|publisher=MTR|archive-url=https://web.archive.org/web/20140318191939/http://www.mtr-southislandline.hk/pdf/press-release/26022014_pr_e.pdf|archive-date=2014-03-18|access-date=16 December 2016}}</ref> The project was 78% complete by late September 2014, and Nam Fung Tunnel was broken through on 17 October.<ref name="mtr20141020">{{cite news | title=港鐵南港島綫（東段）南風隧道貫通 |url=http://mtr.com.hk/eng/corporate/file_rep/PR-14-092-C.pdf |publisher=[[港鐵]] |date=20 October 2014}}{{in lang|zh-hant}}</ref> In 2015, trial runs began between Wong Chuk Hang and South Horizons stations. 84% of construction work was completed by the end of February 2015. Work in Lei Tung station was prolonged by geological problems.<ref>[http://cablenews.i-cable.com/webapps/news_video/index.php?news_id=454782 港鐵有信心南港島線明年底通車] Cable TV 26 March 2015</ref>
+
+===Delayed opening===
+[[File:Admiralty Station under extend in November 2016.jpg|thumb|300px|Expansion works at Admiralty station in November 2016. Underground are a new concourse, and the platforms of the South Island line and the North South Corridor. Harcourt Garden will be restored as a podium garden after the completion of the work.]]
+The opening of the South Island line was originally planned for 2015. On 21 May 2014, an informant told Apple Daily that the commencement date of the line would be postponed by one and a half years. MTR Corporation asserted it would be opened as expected. Yet, the Transport and Housing Bureau revealed the delay of construction work and demanded MTR to review the commencement. Members of the Legislative Council and District Council criticised MTR for hiding the project's progress from the public and demanded a progress report at the Council's meeting.<ref>{{cite news|title=南港島綫 延誤年半 港鐵死撐2015可通車 運房局踢爆工程滯後|url=http://hk.apple.nextmedia.com/news/art/20140521/18727021|access-date=1 November 2016|issue=Apple Daily|date=21 May 2014|language=zh}}</ref> Eight days later at the South District Council meeting, MTRC announced the delay was caused by the expansion work of Admiralty station. High-density building, underground public facilities and the existing Admiralty station would prolong the work progress, as "safety comes first". However, the claimed 2015 opening date remained unchanged.<ref>{{cite news|title=港鐵以2015年南港島綫竣工及通車為目標|url=http://rthk.hk/rthk/news/expressnews/20140529/news_20140529_55_1009719.htm|access-date=1 November 2016|publisher=RTHK|date=29 May 2014|language=zh}}</ref> In November 2014, a revised opening date of December 2016 was announced.<ref>{{Cite news|url=https://www.scmp.com/news/hong-kong/article/1645861/south-island-line-faces-more-costly-delays|title=South Island line faces more costly delays|newspaper=South China Morning Post|access-date=15 December 2016}}</ref>
+
+In October 2016, MTRC chairman [[Frederick Ma]] warned that the opening of the South Island line could be delayed by three more months.<ref>{{cite news|title=South Island line may be delayed by three months|url=http://news.rthk.hk/rthk/en/component/k2/1290512-20161013.htm|access-date=1 November 2016|publisher=RTHK|date=13 October 2016}}</ref> However, on 10 November 2016, he announced the South Island line would open by the end of 2016, saying the engineering team overcame the many challenges in expanding Admiralty Station.<ref name="rthk20161110">{{cite web| title=MTR's South Island line to open by year's end |url=http://news.rthk.hk/rthk/en/component/k2/1295902-20161110.htm |publisher=[[RTHK]] |date=10 November 2016 }}</ref> Finally, MTRC chief executive Lincoln Leong officially declared the South Island line would begin operation on 28 December 2016.<ref name="rthk20161205"/>
+
+==Commencement==
+On 28 December, before South Horizons station opened, many residents and enthusiasts gathered outside the entrance. MTR managerial officials, including CEO Lincoln Leong, welcomed passengers and rode on the first departure. The first train departed from South Horizons station at 5:55&nbsp;am, five minutes earlier than usual. After 11 hours of operation, there had been over 92,000 passenger journeys.<ref>{{cite web|last1=Yeung|first1=Raymond|last2=Chiu|first2=Peace|last3=Ng|first3=Naomi|title=It's an early start as Hong Kong's HK$16.9&nbsp;billion South Island line opens smoothly|url=https://www.scmp.com/news/hong-kong/economy/article/2057589/mtrs-hk169-billion-south-island-line-finally-opens-bus-routes|website=South China Morning Post|date=28 December 2016 |access-date=3 January 2017}}</ref> However, the day after the line opened, an electrical fault triggered power outages at 2:15&nbsp;pm, causing lighting systems, escalators, elevators, and fare gates to stop working. The driverless trains were switched into manual mode in order to maintain service. Normal operation resumed after half an hour.<ref>{{cite web|title=MTR power glitch hits second day of Hong Kong South Island line|url=https://www.scmp.com/news/hong-kong/economy/article/2057851/first-day-job-150000-passenger-journeys-logged-mtr-south|work=South China Morning Post|date=29 December 2016 |access-date=3 January 2017}}</ref>
+{{multiple image
+| align = center
+| direction = horizontal
+| width = 220
+| image1 =
+| caption1 = Entrance B of South Horizons station opened early at 5:10&nbsp;am on the first day of service.
+| image2 =
+| caption2 = MTR CEO Lincoln Leong delivering welcoming speech
+}}
+
+===Interchange stations===
+At Admiralty, a new [[island platform]] was built under [[Harcourt Garden]].<ref>{{Cite web|url=http://www.mtr-southislandline.hk/en/information/ADM.html|title=MTR – South Island Line > Station Information > Admiralty Station|website=mtr-southislandline.hk|access-date=15 December 2016}}</ref> Transfer passages connect the new station area with the older [[Tsuen Wan line]] and [[Island line (MTR)|Island line]] platforms, as well as the [[East Rail line]] platforms.
+
+At Wong Chuk Hang, the platform structure was planned to be a double island platform with three tracks (like [[Choi Hung station]]). South Island line (West) trains would use the centre track while South Island line trains would use those on each side, allowing for convenient [[cross-platform interchange]]s. However, according to the final plan, any future South Island line (West) platforms were to be built above the existing platforms.
+
+==See also==
+*[[Future projects of the MTR]]
+
+==References==
+{{Reflist}}
+
+==Further reading==
+'''Papers from Government and Legislature'''
+* {{cite web |url= http://www.hyd.gov.hk/eng/public/publications/rds/doc/rds.pdf |title= Second Railway Development Study (RDS-2) |url-status= dead |archive-url= https://web.archive.org/web/20060207151338/http://www.hyd.gov.hk/eng/public/publications/rds/doc/rds.pdf |archive-date= 7 February 2006 |df= dmy-all| publisher=[[Highways Department]] Hong Kong| access-date=27 February 2005}}
+* {{cite web|url= http://www.legco.gov.hk/yr04-05/english/panels/tp/papers/tp0225cb1-951-3e.pdf |title=Information paper about the Feb 2005 scheme| publisher=[[Panel of Transport]], [[Legislative Council of Hong Kong|Legislative Council]]| date=21 February 2005| access-date=27 February 2005}}
+* {{cite web|url= http://www.legco.gov.hk/yr04-05/english/panels/tp/papers/tp0225cb1-952-e.pdf |title=Background brief on Route 4, South Hong Kong Island line and West Hong Kong Island line| publisher=Panel of Transport, Legislative Council| date=21 February 2005| access-date=27 February 2005}}
+* {{cite web|url= http://www.legco.gov.hk/yr04-05/chinese/panels/tp/papers/tp0225cb1-1011-1ce.pdf |title=Presentation of Feb 2005 scheme by MTR| publisher=Panel of Transport, Legislative Council| date=25 February 2005| access-date=5 March 2005}}
+
+'''Press releases'''
+* {{cite web|url= http://www.mtr.com.hk/eng/corporate/file_rep/Press%20statement%20WIL-SIL_eng.pdf |title=MTR Corporation welcomes Government's decision on West Island line and South Island line| date=30 June 2005| publisher=MTR Corporation}}
+
+==External links==
+{{commons category|South Island line}}
+* [http://www.mtr-southislandline.hk/en/home/ MTR South Island line Introduction]
+* [http://www.legco.gov.hk/yr04-05/english/panels/tp/papers/tp_rsi.htm Papers from Legislative Council concerning West Island line and South Island line]
+
+{{MTR}}
+{{South Island line navbox}}
+
+[[Category:South Island line| ]]
+[[Category:Standard-gauge railways in Hong Kong]]
+[[Category:1500 V DC railway electrification]]
+[[Category:MTR lines]]
+[[Category:Central and Western District]]
+[[Category:Southern District, Hong Kong]]
+[[Category:Ap Lei Chau]]
+[[Category:Railway lines opened in 2016]]
+[[Category:2016 establishments in Hong Kong]]

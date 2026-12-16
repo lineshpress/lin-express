@@ -1,0 +1,359 @@
+{{Short description|Metro line in Foshan, China}}
+{{Infobox rail line
+| box_width        = 
+| name             = Line 3
+| color            = {{rcr|Foshan Metro|3}}
+| logo             = {{huge|{{rint|foshan|3}}}}
+| logo_width       = 
+| image            = F3 03x087-088 at Foshan University Station, Foshan Metro 20240825.jpg
+| image_width      = 300px
+| caption          = Line 3 train near {{stl|FSM|Foshan University}}
+| other_name       = M3 (FS 2011 plan name)<br />East-West line ({{zh|s=东西贯穿线}})
+| type             = [[Rapid transit]]
+| system           = [[Foshan Metro]]
+| status           = In operation
+| locale           = [[Foshan]] (<small>[[Nanhai District|Nanhai]], [[Shunde District|Shunde]] and [[Chancheng District|Chancheng]] districts</small>)<br />[[Guangdong]]
+| start            = {{stl|Foshan Metro|Shunde College Railway Station}}<br><small>(Future: {{stl|Foshan Metro|Shunde Port}})</small>
+| end              = {{stl|Foshan Metro|Foshan University}} 
+| stations = {{Plainlist|
+* 37 (operational)
+* 1 (planned)
+* 38 (total)
+}}
+| routes           = 1
+| open             = {{Start date and age|2022|12|28|df=y}}
+| owner            = Foshan Urban Rail Transit Line 3 Development Co., Ltd.
+| operator         = [[Foshan Metro Group|Foshan Metro Operation Co., Ltd.]]
+| character        = Underground and elevated
+| depot            = 
+| stock            = 
+| linelength       = {{Plainlist|
+* {{convert|66.09|km|mi|abbr=on}} (in operation)
+* {{convert|2.88|km|mi|abbr=on}} (planned)
+* {{convert|69.5|km|mi|abbr=on}} (total)
+*
+}}
+| tracklength      = 
+| tracks           = 2
+| gauge            = {{track gauge|sg}}
+| electrification  = {{1,500 V DC}} ([[Overhead lines]])
+| speed            = {{convert|90|km/h|mph|0|abbr=on}}
+| map              = <!--{{佛山地铁RDT|3}} need to import from [[:zh:Template:佛山地铁RDT/3]]-->
+| map_state        = collapsed
+}}
+{{Infobox Chinese
+| s = 佛山地铁3号线
+| t = 佛山地鐵3號線
+| p = Fóshān Dìtiě Sān Hào Xiàn
+| j = fat6 saan1 dei6 tit3 saam1 hou6 sin3
+| showflag = y
+| order = st
+}}
+[[File:FMETROLine3InScale.png|right|thumb|500x450px|Map of Line 3 drawn to scale.]] 
+'''Line 3 of [[Foshan Metro]] (FMetro)''' ({{zh|s=佛山地铁3号线|p=Fóshān Dìtiě Sān Hào Xiàn}}) is a metro line in [[Foshan]] that runs {{convert|66.09|km|mi|abbr=on}} between {{stl|Foshan Metro|Shunde College Railway Station}} in [[Shunde, Guangdong|Shunde District]] and {{stl|FSM|Foshan University}} in [[Nanhai, Foshan|Nanhai District]]. The initial section between {{stl|FSM|Shunde College Railway Station}} and {{stl|FSM|Zhen'an}} opened on 28 December 2022, and the rear section between {{stl|FSM|Zhen'an}} and {{stl|FSM|Zhongshan Park}} (south section) and between {{stl|FSM|Lianhe}} and {{stl|FSM|Foshan University}} (north section) opened on 23 August 2024.<ref name=rear/><ref>{{Cite news |url=https://pc.nfnews.com/40/9679294.html |title=佛山3号线开通首日，人气如何？南方+记者带你现场直击 |trans-title=How popular is Foshan Line 3 on its first day of operation? Nanfang+ reporter takes you to the scene |author=刘佳伦 |work=[[Nanfang Daily]] |date=2024-08-23 |access-date=2024-08-24 |archive-url=https://web.archive.org/web/20240823053738/https://pc.nfnews.com/40/9679294.html |archive-date=2024-08-23 |language=zh-Hans}}</ref> The full line will run from {{stl|Foshan Metro|Shunde Port}} in [[Shunde District]] to {{stl|Foshan Metro|Foshan University}} in [[Nanhai District]].<ref name="opening">{{cite web |author1=北青网 |title=广东佛山地铁3号线首通段正式开通运营 |url=https://baijiahao.baidu.com/s?id=1753437869339371042&wfr=spider&for=pc |access-date=3 January 2023 |language=Chinese |date=28 December 2022}}</ref> The line was fully connected for full operation between the north and south sections with the opening of the remaining section between Zhongshan Park and Lianhe on 18 June 2026.<ref name=fsm>{{cite web |url=https://news.southcn.com/node_54a44f01a2/3de0dd545b.shtml 
+|title=6月18日，佛山地铁3号线将全线通车 |trans-title=Foshan Metro Line 3 will be fully operational on June 18. |author=Qiu Rihua |work=[[Nanfang Daily]] |date=16 June 2026 |access-date=17 June 2026 |language=zh-Hans}}</ref> Foshan Railway Station, which is located within this section, opened on 1 July 2026.<ref name="FRS">{{Cite news |title=广佛同城“加速度”：高铁驶入佛山市中心，广州枢纽西翼扩容 |trans-title=Guangzhou-Foshan integration is accelerating: high-speed rail enters downtown Foshan, expanding the western wing of the Guangzhou transportation hub. |url=https://m.mp.oeeee.com/a/BAAFRD0000202606291617511.html |author=Zhong Liting |work=[[Southern Metropolis Daily]] |date=30 June 2026 |access-date=1 July 2026 |language=zh-Hans |archive-url=https://megalodon.jp/2026-0630-2348-08/https://m.mp.oeeee.com:443/a/BAAFRD0000202606291617511.html |archive-date=30 June 2026}}</ref>
+
+==Opening timeline==
+{| class="wikitable" style="border-collapse: collapse; text-align: right;"
+!Segment!!Commencement!!Length!!Station(s)!!Name
+|-
+|style="text-align: left;"| Shunde College Railway Station — Zhen'an
+| 28 December 2022
+| {{convert|39.96|km|mi|2|abbr=on}}
+| 22
+|style="text-align: left;"| Initial section
+|-
+|style="text-align: left;"| Zhen'an — Zhongshan Park
+| rowspan=2 | 23 August 2024<ref name="rear">{{Cite news |author=李传智 |date=2024-08-20 |title=官宣！佛山地铁3号线在建段将于本周五开通 |trans-title=Official announcement! The under-construction section of Foshan Metro Line 3 will open this Friday |url=https://huacheng.gz-cmc.com/pages/2024/08/20/SF12485081a2f8aacba52847da986cca.html |archive-url=https://web.archive.org/web/20240820014948/https://huacheng.gz-cmc.com/pages/2024/08/20/SF12485081a2f8aacba52847da986cca.html |archive-date=2024-08-20 |access-date=2024-08-20 |work=[[Guangzhou Daily]] |url-status=live |language=zh-Hans}}</ref>
+| {{convert|5.78|km|mi|2|abbr=on}}
+| 4
+|style="text-align: left;"| Rear section (South section)
+|-
+|style="text-align: left;"| Lianhe — Foshan University
+| {{convert|16.38|km|mi|2|abbr=on}}
+| 9
+|style="text-align: left;"| Rear section (North section)
+|-
+|style="text-align: left;"| Zhongshan Park — Lianhe
+| 18 June 2026<ref name=fsm/>
+| {{convert|3.97|km|mi|2|abbr=on}}
+| 1
+|rowspan=2 style="text-align: left;"| Remaining section
+|-
+|style="text-align: left;"| Foshan Railway Station
+| 1 July 2026<ref name=FRS/>
+| Infill station
+| 1
+|}
+
+== Stations ==
+{| class="wikitable"
+! rowspan="2" colspan="2"| Station<br>№
+! colspan="2"| Station name
+! rowspan="2"| Connections
+! rowspan="2" |Future Connections
+! rowspan="2" | Location
+|-
+! {{small|English}}
+! {{small|Chinese}}
+|- style="background:#{{rcr|Foshan Metro|3}}; height: 2pt"
+| colspan="7" |
+|- bgcolor="lightgrey"
+| {{Foshan Metro Station Numbering|3|01|uc=1}}
+| rowspan="12" style="background:#FFFFFF"|
+| {{stl|Foshan Metro|Shunde Port}}{{efn|Planned station, construction not yet started}}
+| {{large|{{lang|zh-cn|顺德港}}}}
+|
+|
+| rowspan="19" bgcolor="#f8f9fa" | [[Shunde District|Shunde]]
+|-
+| {{Foshan Metro Station Numbering|3|02}}
+| {{stl|Foshan Metro|Shunde College Railway Station}}
+| {{large|{{lang|zh-cn|顺德学院站}}}}
+| {{rint|cn|rail|link=Shundexueyuan railway station}} {{rint|cn|prdir}} [[Shundexueyuan railway station|OJQ]] {{rint|PRD|Guangzhu}}
+|
+|-
+| {{Foshan Metro Station Numbering|3|03}}
+| {{stl|Foshan Metro|Shunde OCT Harbour PLUS}}
+| {{large|{{lang|zh-cn|顺德欢乐海岸}}}}
+|
+|
+|-
+| {{Foshan Metro Station Numbering|3|04}}
+| {{stl|Foshan Metro|Shunde No.1 High School}}
+| {{large|{{lang|zh-cn|顺德一中}}}}
+|
+|
+|-
+| {{Foshan Metro Station Numbering|3|05}}
+| {{stl|Foshan Metro|Jurong Beilu}}
+| {{large|{{lang|zh-cn|驹荣北路}}}}
+|
+|
+|-
+| {{Foshan Metro Station Numbering|3|06}}
+| {{stl|Foshan Metro|Dongle Lu}}
+| {{large|{{lang|zh-cn|东乐路}}}}
+|
+|{{rint|foshan|11|na}}
+|-
+| {{Foshan Metro Station Numbering|3|07}}
+| {{stl|Foshan Metro|Daliang Zhonglou}}
+| {{large|{{lang|zh-cn|大良钟楼}}}}
+|
+|
+|-
+| {{Foshan Metro Station Numbering|3|08}}
+| {{stl|Foshan Metro|Huanshi Bei}}
+| {{large|{{lang|zh-cn|环市北}}}}
+|
+|
+|-
+| {{Foshan Metro Station Numbering|3|09}}
+| {{stl|Foshan Metro|The First People's Hospital of Shunde}}
+| {{large|{{lang|zh-cn|顺德人民医院}}}}
+|
+|
+|-
+| {{Foshan Metro Station Numbering|3|10}}
+| {{stl|Foshan Metro|Licun}}
+| {{large|{{lang|zh-cn|荔村}}}}
+|
+|
+|-
+| {{Foshan Metro Station Numbering|3|11}}
+| {{stl|Foshan Metro|Lunjiao}}
+| {{large|{{lang|zh-cn|伦教}}}}
+|
+|
+|-
+| {{Foshan Metro Station Numbering|3|12}}
+| {{stl|Foshan Metro|Guangjiao}}
+| {{large|{{lang|zh-cn|广教}}}}
+|
+|
+|-
+| {{Foshan Metro Station Numbering|3|13}}
+| style="background:#006db1;"|
+| {{stl|Foshan Metro|Beijiao Park}}
+| {{large|{{lang|zh-cn|北滘公园}}}}
+| {{rint|guangzhou|metro}} {{rint|guangzhou|7}} {{Guangzhou Metro Station Numbering|7|01-7}}
+|
+|-
+| {{Foshan Metro Station Numbering|3|14}}
+| rowspan="5" style="background:#FFFFFF"|
+| {{stl|Foshan Metro|Gaocun}}
+| {{large|{{lang|zh-cn|高村}}}}
+|
+|
+|-
+| {{Foshan Metro Station Numbering|3|15}}
+| {{stl|Foshan Metro|Beijiao West Railway Station}}
+| {{large|{{lang|zh-cn|北滘西站}}}}
+| {{rint|cn|prdir}} [[Beijiao West railway station|BJA]] {{rint|PRD|Guangzhao}}
+|
+|-
+| {{Foshan Metro Station Numbering|3|16}}
+| {{stl|Foshan Metro|Tanzhou Convention & Exhibition Center}}
+| {{large|{{lang|zh-cn|潭洲会展}}}}
+|
+|
+|-
+| {{Foshan Metro Station Numbering|3|17}}
+| {{stl|Foshan Metro|Yuebu}}
+| {{large|{{lang|zh-cn|岳步}}}}
+|
+|
+|-
+| {{Foshan Metro Station Numbering|3|18}}
+| {{stl|Foshan Metro|Dadun}}
+| {{large|{{lang|zh-cn|大墩}}}}
+|
+|
+|-
+| {{Foshan Metro Station Numbering|3|19}}
+| style="background:#e2b98b;"|
+| {{stl|Foshan Metro|Dongping}}
+| {{large|{{lang|zh-cn|东平}}}}
+| {{rint|guangzhou|gf}} {{Guangzhou Metro Station Numbering|GF|02}}<br>{{rint|cn|prdir}} [[Shunde North railway station|SVA]] {{rint|PRD|Guangzhao}}
+|
+|-
+| {{Foshan Metro Station Numbering|3|20}}
+| rowspan="19" style="background:#FFFFFF"|
+| {{stl|Foshan Metro|Wanhua}}
+| {{Large|{{lang|zh-cn|湾华}}}}
+| {{rint|foshan|2}} {{Foshan Metro Station Numbering|2|20}}
+|
+| rowspan="4" | [[Chancheng District|Chancheng]]
+|-
+| {{Foshan Metro Station Numbering|3|21}}
+| {{stl|Foshan Metro|Yayi Park}}
+| {{Large|{{lang|zh-cn|亚艺公园}}}}
+|
+|
+|-
+| {{Foshan Metro Station Numbering|3|22}}
+| {{stl|Foshan Metro|Jihua Liulu}}
+| {{Large|{{lang|zh-cn|季华六路}}}}
+|
+|{{rint|foshan|4|na}}
+|-
+| {{Foshan Metro Station Numbering|3|23}}
+| {{stl|Foshan Metro|Zhen'an}}
+| {{Large|{{lang|zh-cn|镇安}}}}
+|
+|
+|-
+| {{Foshan Metro Station Numbering|3|24}}
+| {{stl|Foshan Metro|Guicheng}} 
+| {{Large|{{lang|zh-cn|桂城}}}}
+| {{rint|guangzhou|gf}} {{Guangzhou Metro Station Numbering|GF|11}}
+|
+| rowspan="3" | [[Nanhai District|Nanhai]]
+|-
+| {{Foshan Metro Station Numbering|3|25}}
+| {{stl|Foshan Metro|Xiyue}}
+| {{Large|{{lang|zh-cn|西约}}}}
+|
+|
+|-
+| {{Foshan Metro Station Numbering|3|26}}
+| {{stl|Foshan Metro|Diejiao}}
+| {{Large|{{lang|zh-cn|叠滘}}}}
+|
+|
+|-
+| {{Foshan Metro Station Numbering|3|27}}
+| {{stl|Foshan Metro|Zhongshan Park}}
+| {{Large|{{lang|zh-cn|中山公园}}}}
+|
+|
+| rowspan="3" | [[Chancheng District|Chancheng]]
+|-
+| {{Foshan Metro Station Numbering|3|28}}
+| {{stl|Foshan Metro|Dunhou}}
+| {{Large|{{lang|zh-cn|敦厚}}}}
+|
+|
+|-
+| {{Foshan Metro Station Numbering|3|29}}
+| {{stl|Foshan Metro|Foshan Railway Station}}
+| {{Large|{{lang|zh-cn|佛山站}}}}
+| {{rint|cn|crh|link=Foshan railway station}} [[Foshan railway station|FSQ]]
+|
+|-
+| {{Foshan Metro Station Numbering|3|30}}
+| {{stl|Foshan Metro|Lianhe}}
+| {{Large|{{lang|zh-cn|联和}}}}
+|
+|
+| rowspan="9" | [[Nanhai District|Nanhai]]
+|-
+| {{Foshan Metro Station Numbering|3|31}}
+| {{stl|Foshan Metro|Xiaode Dong}}
+| {{Large|{{lang|zh-cn|孝德东}}}}
+| [[File:BSicon FLUG.svg|20px]] [[Foshan_Shadi_Airport|FUO]]
+|
+|-
+| {{Foshan Metro Station Numbering|3|32}}
+| {{stl|Foshan Metro|Luocun}}
+| {{Large|{{lang|zh-cn|罗村}}}}
+|
+|
+|-
+| {{Foshan Metro Station Numbering|3|33}}
+| {{stl|Foshan Metro|Foshan West Railway Station}}
+| {{Large|{{lang|zh-cn|佛山西站}}}}
+| {{rint|cn|crh|link=Foshan West railway station}} {{rint|cn|prdir}} [[Foshan West railway station|FOQ]] {{rint|PRD|Guangzhao}}
+|{{rint|foshan|4|na}}
+|-
+| {{Foshan Metro Station Numbering|3|34}}
+| {{stl|Foshan Metro|Xingye Donglu}}
+| {{Large|{{lang|zh-cn|兴业东路}}}}
+|
+|
+|-
+| {{Foshan Metro Station Numbering|3|35}}
+| {{stl|Foshan Metro|Kesheng Lu}}
+| {{Large|{{lang|zh-cn|科盛路}}}}
+|
+|
+|-
+| {{Foshan Metro Station Numbering|3|36}}
+| {{stl|Foshan Metro|Bo'ai Zhonglu}}
+| {{Large|{{lang|zh-cn|博爱中路}}}}
+|
+|
+|-
+| {{Foshan Metro Station Numbering|3|37}}
+| {{stl|Foshan Metro|Nanhai University Town}}
+| {{Large|{{lang|zh-cn|南海大学城}}}}
+|
+|
+|-
+| {{Foshan Metro Station Numbering|3|38}}
+| {{stl|Foshan Metro|Foshan University}}
+| {{Large|{{lang|zh-cn|佛山大学}}}}
+|
+|
+|- style="background:#{{rcr|Foshan Metro|3}}; height: 2pt"
+| colspan="7" |
+|}
+
+== Notes ==
+{{notelist}}
+
+== References ==
+{{Reflist}}
+
+{{Northern Guangdong transit}}
+{{Guangzhou and Foshan Metro lines}}
+{{FMetro|line3=yes}}
+{{Rapid transit in the People's Republic of China}}
+
+[[Category:Foshan Metro lines]]
+[[Category:Railway lines opened in 2022]]
+[[Category:2022 establishments in China]]
+[[Category:Long stubs with short prose]]
+
+{{PRChina-metro-stub}}

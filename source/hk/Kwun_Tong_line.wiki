@@ -1,0 +1,307 @@
+{{Short description|Hong Kong MTR railway line}}
+{{more citations needed|date=April 2013}}
+{{Use dmy dates|date=December 2016}}
+{{Use Hong Kong English|date=December 2016}}
+{{Infobox rail line
+| name = Kwun Tong line
+| native_name = {{lang|zh-Hant-HK|觀塘綫}}
+| status = Operational
+| color = {{rcr|MTR|Kwun Tong}}
+| mapcolor = {{rcb|MTR|Kwun Tong|box}} Green (#{{rcr|MTR|ktl}})
+| logo = MTR flag boxes-KTL.svg
+| logo_width = 100px
+| image = A756-A755(003) MTR Kwun Tong Line 14-02-2023.jpg
+| image_width = 300px
+| image_alt = 
+| caption = A [[MTR Urban Lines Vision Train|CRRC Qingdao Sifang EMU (Q Train)]]  approaching {{STN|Kwun Tong|x}}
+| type = [[Rapid transit]]
+| owner = [[MTR Corporation]]
+| system = [[MTR]]
+| locale = [[Districts of Hong Kong|Districts]]: [[Kowloon City District|Kowloon City]], [[Yau Tsim Mong District|Yau Tsim Mong]], [[Sham Shui Po District|Sham Shui Po]], Kowloon City, [[Wong Tai Sin District|Wong Tai Sin]], [[Kwun Tong District|Kwun Tong]], [[Sai Kung District|Sai Kung]], [[Tseung Kwan O New Town|Tseung Kwan O]]
+| operator = MTR Corporation
+| start = {{STN|Tiu Keng Leng|x}}
+| end = {{STN|Whampoa|x}}
+| formerconnections = {{plainlist|
+* {{rcb|MTR|Island|croute}}
+}}
+| stations = 17
+| connectinglines = {{plainlist|
+* {{rcb|MTR|Tsuen Wan|croute}}<p>Via Prince Edward, Mong Kok, Yau Ma Tei</p>
+* {{rcb|MTR|East Rail|croute}}<p>Via Kowloon Tong</p>
+* {{rcb|MTR|Tuen Ma|croute}}<p>Via Diamond Hill, Ho Man Tin</p>
+* {{rcb|MTR|Tseung Kwan O|croute}}<p>Via Yau Tong, Tiu Keng Leng</p>
+}}
+| yearcommenced = {{start date and age|df=yes|1975|11|11}}
+| open = {{start date and age|df=yes|1979|10|1}}
+| lastextension = {{start date and age|df=yes|2016|10|23}} ([[Kwun Tong line extension]]) ([[Ho Man Tin station|Ho Man Tin]]-[[Whampoa station|Whampoa]])
+| close = 
+| depot = [[Kowloon Bay]]
+| stock = {{plainlist|
+* [[MTR Metro Cammell EMU (DC)|Metro Cammell EMU (DC)]] 
+* [[MTR CNR Changchun EMU|CNR Changchun EMU]]
+* [[MTR CRRC Qingdao Sifang EMU|CRRC Qingdao Sifang EMU]]
+}}
+| linelength = {{cvt|17321|m|mi|abbr=on}}<ref name="Highways-Dept">{{cite web|url=https://www.hyd.gov.hk/en/road_and_railway/railway_network/ktl/index.html|title=Kwun Tong Line|publisher=[[Highways Department]], The Government of the Hong Kong Special Administrative Region|access-date=2022-08-06|archive-date=5 August 2022|archive-url=https://web.archive.org/web/20220805193940/https://www.hyd.gov.hk/en/road_and_railway/railway_network/ktl/index.html|url-status=live}}</ref>
+| speed = {{plainlist|
+*{{cvt|33|km/h|mph|abbr=on}} (average)
+*{{cvt|80|km/h|mph|abbr=on}} (maximum)}}<ref name="2021business">{{cite web|url=https://www.mtr.com.hk/archive/corporate/en/publications/images/business_overview_e.pdf|title=Business Overview 2021|date=July 2021|access-date=2022-08-06|publisher=[[MTR Corporation]]|pages=6|archive-date=30 December 2019|archive-url=https://web.archive.org/web/20191230162611/https://www.mtr.com.hk/archive/corporate/en/publications/images/business_overview_e.pdf|url-status=live}}</ref>
+| tracklength = {{cvt|18.4|km|mi|abbr=on}}
+| gauge = {{RailGauge|1432mm|lk=on}}<ref>{{cite web|title=Annual Transport Digest 2025 - Secgtion 5 Public Transport - MTR Corporation Limited|url=https://www.td.gov.hk/mini_site/atd/2025/en/section5-11.html|author=Transport Department|date=13 March 2026|quote=Track gauge for Tsuen Wan Line, Kwun Tong Line, Island Line, Tseung Kwan O Line, South Island Line, Tung Chung Line, Disneyland Resort Line and Airport Express: 1,432 mm}}</ref>
+| electrification = {{1,500 V DC}} ([[overhead line]])
+| map = [[File:Kwun Tong Line.svg|300px|center]]<hr />{{Kwun Tong line RDT}}
+| map_state = collapsed
+| ridership2 = 604,600 daily average <br>(weekdays, September 2014)<ref>{{cite web|title=Weekday patronage of MTR heavy rail network from September 1 to 27 and September 28 to October 25, 2014|url=http://gia.info.gov.hk/general/201410/29/P201410290671_0671_136426.pdf|publisher=Legislative Council|access-date=15 April 2015|date=29 October 2014|archive-date=15 May 2021|archive-url=https://web.archive.org/web/20210515100740/https://gia.info.gov.hk/general/201410/29/P201410290671_0671_136426.pdf|url-status=live}}</ref>
+| signalling = Advanced [[SelTrac]] [[Communications-based train control|CBTC]] (future)<ref>{{cite news|url=https://www.railwaypro.com/wp/alstom-and-thales-to-supply-advanced-cbtc-signalling-system-to-hong-kongs-seven-metro-lines/|title=Alstom and Thales to supply advanced CBTC signalling system to Hong Kong's seven metro lines|date=2015-01-26|work=RailwayPRO|access-date=2022-08-17|archive-date=17 August 2022|archive-url=https://web.archive.org/web/20220817085857/https://www.railwaypro.com/wp/alstom-and-thales-to-supply-advanced-cbtc-signalling-system-to-hong-kongs-seven-metro-lines/|url-status=live}}</ref>
+| trainprotection = {{plainlist|
+*[[Système d'aide à la conduite, à l'exploitation et à la maintenance|SACEM]] (currently being replaced)<ref name="2021report">{{cite web|url=https://www.mtr.com.hk/archive/corporate/en/investor/annual2021/EMTRAR21.pdf|title=Annual Report 2021|publisher=[[MTR Corporation]]|access-date=2022-08-06|date=2022-03-10|pages=22|quote=In 2021, we continued with the project to replace the existing signalling system (“SACEM System”) on our four urban lines (Island, Tseung Kwan O, Kwun Tong and Tsuen Wan lines).|archive-date=10 October 2022|archive-url=https://web.archive.org/web/20221010235110/https://www.mtr.com.hk/archive/corporate/en/investor/annual2021/EMTRAR21.pdf|url-status=live}}</ref>
+}}
+}}
+{{Infobox Chinese
+| t = 觀塘綫
+| s = 观塘线
+| p = Guāntáng xiàn
+| j = gun1 tong4 sin3
+| y = gūn tòhng sin
+}}
+
+The '''Kwun Tong&nbsp;line''' ({{lang-zh|t=觀塘綫}}) is a [[rapid transit]] line of the [[MTR]] network in [[Hong Kong]]. Starting at [[Whampoa station|Whampoa]] in [[Hung Hom]] and ending at [[Tiu Keng Leng station|Tiu Keng Leng]] in [[Tseung Kwan O]], [[Sai Kung Town|Sai Kung]], the route has 17 stations and takes 35 minutes to complete.<ref name="2021business" /> The Kwun Tong line is one of the busiest railway lines on the network connecting the central and the eastern portions of [[Kowloon]] via [[Wong Tai Sin, Hong Kong|Wong Tai Sin]]. The line is mostly underground, but includes a lengthy elevated section, and runs generally in an east-west direction. During the morning rush hour, the Kwun Tong line utilises 33 trains running at 29tph (trains per hour) to achieve a [[route capacity]] of 85,000 pphpd (passengers per hour per direction).<ref name="2021business" /> 
+
+Opened on 1 October 1979 as the first urban railway line in Hong Kong and the first operated by the [[MTR Corporation|Mass Transit Railway Corporation]] (MTRC), the Kwun Tong line operates over much of the original section of the "[[MTR#Modified initial system|Modified Initial System]]", from [[Shek Kip Mei station|Shek Kip Mei]] to [[Kwun Tong station]], which it is named after. The line has seen the most changes in alignment of all the MTR lines, the most recent in 2016. It has crossed [[Victoria Harbour]] to serve [[Hong Kong Island]] using two separate routes in its history, though other lines have since taken over the harbour crossings. As such, the current route lies entirely within Kowloon except for Tiu Keng Leng in the [[New Territories]]. It has [[Interchange station|interchanges]] with four other lines: the [[Tsuen Wan line]] at [[Yau Ma Tei station|Yau Ma Tei]], [[Mong Kok station|Mong Kok]] and [[Prince Edward station| Prince Edward]] stations, the [[East Rail line]] at Kowloon Tong station, the [[Tuen Ma line]] at Ho Man Tin and Diamond Hill stations, and the [[Tseung Kwan O line]] at [[Yau Tong station|Yau Tong]] and [[Tiu Keng Leng station|Tiu Keng Leng]] stations.
+
+==Route map==
+[[File:MTR Kwun Tong Line Geograpical Map.png|center|thumb|800px|Geographically accurate map of the Kwun Tong line]]
+
+== History ==
+=== Initial section ===
+The Kwun Tong line operates over the majority of the track used by the "Modified Initial System", and can so be said to be the first MTR line to enter service. It was predated only by the suburban [[East Rail line]], which at the time was in the process of [[Railway electrification system|being electrified]] and upgraded to a commuter service as part of the [[Kowloon–Canton Railway]]. Construction was approved in November 1975 under the administration of Governor [[Murray MacLehose, Baron MacLehose of Beoch|Murray MacLehose]], and service commenced on 1 October 1979. The line initially ran between [[Shek Kip Mei station]] and [[Kwun Tong station]], and each train consisted of four cars. The trains were expanded to consist of 6 cars and 8 cars later respectively. It was extended to the south twice: firstly to [[Tsim Sha Tsui station|Tsim Sha Tsui]] on 31 December 1979, and secondly to [[Central station (MTR)|Central station]] on 12 February 1980 (named ''Chater'' at the time), crossing [[Victoria Harbour]] through the first underwater rail tunnel in Hong Kong and completing the original Modified Initial System plan.
+[[File:YMT-MOK-PRE platform layouts.svg|left|thumb|Three different [[Cross-platform interchange|cross-platform transfers]] are set up at the three common stations of the Kwun Tong and [[Tsuen Wan line|Tsuen Wan]] Lines.]]
+When the [[Tsuen Wan line|Tsuen Wan&nbsp;line]] started service in May 1982, it took over the section of the Modified Initial System south of [[Mong Kok station|Argyle]] (present-day [[Mong Kok station|Mong Kok]]). At that point, [[Yau Ma Tei station|Waterloo]] (present-day [[Yau Ma Tei station|Yau Ma Tei]]) station became the terminus of the newly christened Kwun Tong line (until then, the line had no official name), and both Argyle and [[Prince Edward station|Prince Edward]] stations became [[cross-platform interchange]] stations with the new line.
+
+=== Eastern extension ===
+When the [[British Hong Kong|Hong Kong government]] decided to build a second harbour crossing in 1984, it awarded a franchise for the construction of [[Eastern Harbour Crossing|a mixed rail and road tunnel]] under the harbour. Consequentially, the Kwun Tong line was extended through the new tunnel on 6 August 1989 to a new terminus at [[Quarry Bay station|Quarry Bay]], a transfer station with the newly built [[Island line (MTR)|Island&nbsp;line]]. An intermediate station, [[Lam Tin station|Lam Tin]], was opened on 1 October of the same year.
+
+The first [[derailment]] in MTR history (excluding ex-KCR lines) took place at [[Kowloon Bay station]] in 1994. The seventh carriage of a train pulling into the station at about {{Cvt|60|km/h}} jumped the tracks on 28 January 1994, on a section of track adjacent to the MTR headquarters building. Nobody was injured, though train services were disrupted. The incident was blamed on a [[Bolt (fastener)|bolt]] in the train's [[suspension system]] which had worked itself loose, causing the weight load to be concentrated on the rear wheels of the carriage.<ref>{{cite news|last1=Ball|first1=Steve|title=Bolt blamed for MTR derailment|work=South China Morning Post|date=1994-02-09|url=https://www.scmp.com/article/62595/bolt-blamed-mtr-derailment|url-access=limited|access-date=5 August 2022|archive-date=5 August 2022|archive-url=https://web.archive.org/web/20220805193939/https://www.scmp.com/article/62595/bolt-blamed-mtr-derailment|url-status=live}}</ref>
+
+As part of a project to reduce congestion at Quarry Bay, the Kwun Tong line was briefly extended to [[North Point station|North Point]] on 27 September 2001. This station did not last as the terminus for long, as the newly built [[Tseung Kwan O line]] would take over the cross-harbour portion of the route in 2002. On 18 August 2002, The Kwun Tong line was extended to [[Tiu Keng Leng station|Tiu Keng Leng]], its present eastern terminus, coinciding with the opening of the Tseung Kwan O line.
+
+Although not in regular service, the original tunnel linking the Kwun Tong line to the Eastern Harbour Crossing continues to be maintained and can be utilised in the event of a disruption on the Tseung Kwan O line. Such an incident occurred on 16 December 2013, when a train on the Tseung Kwan O line broke down, halting train services on the entire line for several hours. To prevent cross-harbour train service from being disrupted, all Kwun Tong line trains temporarily used the old tracks from Lam Tin to Quarry Bay and terminated at North Point, as they did before the opening of the Tseung Kwan O line.<ref name="tko-breakdown13" /> This was the first time since 2002 that the Lam Tin to Quarry Bay tracks were utilised for regular service.<ref name="tko-breakdown13">{{cite news|title=Thousands hit in five hours of travel chaos after MTR power blackout|url=https://www.scmp.com/news/hong-kong/article/1381867/power-failure-disrupts-mtr-train-services-tseung-kwan-o-line|access-date=2013-12-16|last1=Cheung|first1=Chi-fai|first2=Clifford|last2=Lo|first3=Stuart|last3=Lau|newspaper=[[South China Morning Post]]|date=2013-12-16|archive-date=16 December 2013|archive-url=https://web.archive.org/web/20131216180529/http://www.scmp.com/news/hong-kong/article/1381867/power-failure-disrupts-mtr-train-services-tseung-kwan-o-line|url-status=live}}</ref>
+
+{| border="0"
+|[[File:MIS route map en.svg|thumb|"Modified Initial System", an early form of Kwun Tong line between 1979–80|alt=|left]][[File:Mtr eht en.png|thumb|400px|Realignment of Kwun Tong line upon the inauguration of [[Tseung Kwan O line]].]]
+|}
+
+=== Western extension ===
+{{See also|Sha Tin to Central Link}}
+As part of its bid for [[Sha Tin to Central Link]] (SCL) in the early 2000s, the MTR Corporation proposed an extension of the Kwun Tong line to serve the [[Whampoa Garden]] area, with an interchange at [[Ho Man Tin station|Ho Man Tin]] to an extended [[Ma On Shan line]], which would provide an alternate route to the Tsuen Wan line across Victoria Harbour to [[Central South station]]. Its competitor, the [[Kowloon-Canton Railway Corporation]], suggested constructing an [[Automated people mover|Automated People Mover]] between [[Hung Hom station|Hung Hom]] and Whampoa instead.<ref>{{cite web|title=set of presentation materials on "Report on the scheme design of Shatin to Central Link:" provided by the Kowloon-Canton Railway Corporation (Chinese version only) [CB(1)1015/03-04(01)]|url=http://www.legco.gov.hk/yr03-04/chinese/panels/tp/tp_rdp/papers/tp_rdp0216cb1-1015-1c.pdf|website=Legislative Council|publisher=KCR|access-date=3 October 2016|archive-date=29 October 2020|archive-url=https://web.archive.org/web/20201029145331/http://www.legco.gov.hk/yr03-04/chinese/panels/tp/tp_rdp/papers/tp_rdp0216cb1-1015-1c.pdf|url-status=live}}</ref><ref>{{cite web|title=Legislative Council Panel on Transport Subcommittee on matters relating to railways|url=http://www.legco.gov.hk/yr03-04/english/panels/tp/tp_rdp/papers/tp_rdp0507cb1-1676-2e.pdf|publisher=Environment, Transport and Works Bureau|access-date=3 October 2016|archive-date=2 February 2017|archive-url=https://web.archive.org/web/20170202000848/http://www.legco.gov.hk/yr03-04/english/panels/tp/tp_rdp/papers/tp_rdp0507cb1-1676-2e.pdf|url-status=live}}</ref>
+
+After the [[MTR–KCR merger]] in 2007, the Hong Kong government appointed the MTRC to construct the SCL between Tai Wai and Hung Hom according to the KCRC's modified proposal, which would see the Ma On Shan and [[West Rail|West Rail lines]] merged to form the [[Tuen Ma line]], while also extending the Kwun Tong line to Whampoa as per the MTRC's own proposal. The benefits would be a better transfer arrangement at Ho Man Tin and other SCL interchange stations for services to the northeastern and northwestern New Territories. Passengers would be able to change to the [[East Rail line|North-South corridor]] at Hung Hom for cross-harbour services, which would terminate at [[Admiralty station (MTR)|Admiralty]] after Central South station was removed from the final plan.<ref>{{cite web|title=SHATIN TO CENTRAL LINK AND MTR KWUN TONG LINE EXTENSION|url=http://www.legco.gov.hk/yr07-08/english/panels/tp/tp_rdp/papers/tp_rdp-thbtcr10101699-e.pdf|publisher=Transport and Housing Bureau|access-date=3 October 2016|archive-date=26 December 2014|archive-url=https://web.archive.org/web/20141226043140/http://www.legco.gov.hk/yr07-08/english/panels/tp/tp_rdp/papers/tp_rdp-thbtcr10101699-e.pdf|url-status=live}}</ref>
+
+The {{Convert|2.6|km|mi|abbr=|adj=on}} [[Kwun Tong line extension]] (abbreviated '''KTE'''; {{lang-zh|t=觀塘綫延綫|j=Gun1 Tong4 Sin3 Jin4 Sin3}}) from [[Yau Ma Tei station|Yau Ma Tei]] to [[Whampoa station|Whampoa]] via [[Ho Man Tin station|Ho Man Tin]] began construction on 25 July 2011<ref name="mtr20110726">{{cite web|title=Construction of MTR Kwun Tong Line Extension Project Commences|url=http://www.mtr-kwuntonglineextension.hk/pdf/press_release/en/press_20110921_eng.pdf|date=26 July 2011|publisher=[[MTR]]|access-date=16 May 2020|archive-date=11 October 2016|archive-url=https://web.archive.org/web/20161011081540/http://www.mtr-kwuntonglineextension.hk/pdf/press_release/en/press_20110921_eng.pdf|url-status=live}}{{in lang|zh-hant}}</ref> and opened for service on 23 October 2016.<ref>{{cite web|title=港鐵觀塘延線下月廿三日通車|url=http://www.881903.com/Page/ZH-TW/newsdetail.aspx?ItemId=896434&csid=261_341|date=21 September 2016|publisher=[[Commercial Radio Hong Kong]]|access-date=16 May 2020|archive-date=26 July 2018|archive-url=https://web.archive.org/web/20180726103901/http://www.881903.com/Page/ZH-TW/newsdetail.aspx?ItemId=896434&csid=261_341|url-status=dead}}</ref><ref>{{Cite web |url=http://www.mtr-kwuntonglineextension.hk/en/home/ |title=MTR Kwun Tong line extension |access-date=7 March 2013 |archive-url=https://web.archive.org/web/20130223195828/http://www.mtr-kwuntonglineextension.hk/en/home/ |archive-date=23 February 2013 |url-status=dead }}</ref> Because of capacity limitations due to the single platform at Whampoa, half of all Whampoa-bound trains terminate at Ho Man Tin during peak hours; all trains terminate at Whampoa during off-peak hours.
+
+A further extension of the Kwun Tong line to Hong Kong Island was also proposed in RDS-2000 to constitute the fifth harbour crossing.
+
+==Rolling stock==
+{|border=0 style="border:1px solid #999;background-color:white;text-align:left;font-size:90%"
+|-align=center bgcolor=#{{rcr|MTR|Kwun Tong}}
+!colspan="6"|MTR Kwun Tong line Rolling stock
+|-align=center bgcolor=#cccccc
+!Model!!Manufactured!!Time of manufacturing!!Sets!!Assembly!!Notes
+|-
+|[[MTR Metro Cammell EMU (DC)|M-Train]]||[[Metro-Cammell]]||1977–1994||14||A-C+D+B-C+D+C-A|| Limited use only.<br/> 7 sets are used on the Tseung Kwan O Line while 13 were transferred to the Island Line.
+|-
+|-bgcolor=#EFEFEF
+|[[MTR CNR Changchun EMU|C-Train]]||[[CRRC Changchun Railway Vehicles|CNR Changchun]]||2010-2013||22||rowspan=2|A-C-B+B-C+B-C-A||
+|-
+|[[MTR Urban Lines Vision Train|Q-Train]]||[[CRRC Qingdao Sifang]]||2017–present||16||
+|-
+|-align=center bgcolor=#{{rcr|MTR|Kwun Tong}}
+!colspan="6"|MTR Kwun Tong line Former rolling stock
+|-align=center bgcolor=#cccccc
+!Model!!Manufactured!!Time in operation!!Sets!!Assembly!!Notes
+|-
+|[[MTR Rotem EMU|K-Train]]||[[Hyundai Rotem]] and [[Mitsubishi Heavy Industries]]||26/04/2002–04/2010||13||A-C-B+B-C+B-C-A|| Now used on Tseung Kwan O line
+|-
+|}
+
+== Route description ==
+The Kwun Tong line is mostly underground and runs generally east-west. It starts at [[Whampoa station]] and heads northwest, with an interchange to the [[Tuen Ma line]] at [[Ho Man Tin station|Ho Man Tin]]. It curves to the southwest and then north to meet the Tsuen Wan line at [[Yau Ma Tei station|Yau Ma Tei]], with the [[Tsuen Wan line]] platforms above the Kwun Tong Line platforms. At this point, the line runs underneath [[Nathan Road]] alongside the [[Tsuen Wan line]], with stations at [[Mong Kok station|Mong Kok]] and [[Prince Edward station|Prince Edward]] providing cross-platform interchanges.
+
+The Kwun Tong line then splits from the Tsuen Wan line and turns to the east after [[Shek Kip Mei station|Shek Kip Mei]]. At [[Kowloon Tong station|Kowloon Tong]], there is an important, widely used interchange with the suburban [[East Rail line]]. Continuing eastwards through [[Wong Tai Sin, Hong Kong|Wong Tai Sin]], the line interchanges with the Tuen Ma line again at [[Diamond Hill station|Diamond Hill]], after which it turns south and emerges above ground after [[Choi Hung station]]. It then runs southeast [[Elevated railway|on a viaduct]] above [[Kwun Tong Road]] between [[Kowloon Bay station|Kowloon Bay]] and [[Lam Tin station|Lam Tin]] stations.
+
+After Lam Tin station, the line travels through a tunnel in [[Lam Tin|a hill]] and emerges above ground level at [[Yau Tong station|Yau Tong]] (although the line is completely covered at this point), where it meets with the [[Tseung Kwan O line]]. Both the Kwun Tong and Tseung Kwan O lines pass beneath the [[Tseung Kwan O Chinese Permanent Cemetery|Tseung Kwan O cemetery]] in tunnel before entering [[Tseung Kwan O New Town|Tseung Kwan O]] in an northeasterly direction and eventually terminating at [[Tiu Keng Leng station]]. Yau Tong and Tiu Keng Leng stations provide cross-platform interchanges in the same manner as Mong Kok and Prince Edward. Expansions for the Kwun Tong line to the east have been made impossible due to the building structure of [[Tseung Kwan O station]], just mere meters ahead from the end of the Kwun Tong line tunnels.
+
+==Stations==
+This is a list of the [[List of MTR stations|stations]] on the Kwun Tong line.
+
+'''List'''
+{| class="wikitable" style="color: black; border-collapse: collapse; font-size: 95%"
+! rowspan="2" | Livery
+! colspan="2" | Station Name
+! rowspan="2" |Length
+(km)
+! rowspan="2" | Images
+! rowspan="2" | Interchange;<br /><small>Adjacent transportation</small>
+! rowspan="2" | Opening
+! rowspan="2" | [[Districts of Hong Kong|District]]
+|-
+!English
+!Chinese
+|- bgcolor=#{{rcr|MTR|Kwun Tong}}
+| colspan="9" style="text-align:center;" |'''{{white|Kwun Tong Line (KTL)}}'''
+|-
+| style="background-color: #AECFF0;" |
+| '''{{STN|Whampoa|x}}'''
+| {{lang|zh-HK|黃埔}}
+|0.0
+| [[File:Whampoa Station 2017 09 part1.jpg|100x100px]]
+| {{sdash}}
+| rowspan="2" |23 October 2016;<br />{{Years or months ago|2016|10}}
+| rowspan="2" |[[Kowloon City District|Kowloon City]]
+|-
+| style="background-color: #9ACD32;" |
+| '''{{STN|Ho Man Tin|x}}'''
+| {{lang|zh-HK|何文田}}
+|0.8
+| [[File:Ho Man Tin Station Platform 1 201612.jpg|100x100px]]
+| {{rcb|MTR|Tuen Ma|croute}}
+|-
+| style="background-color: #CCCCCC;" |
+| '''{{STN|Yau Ma Tei|x}}'''{{efn|This station was formerly known as Waterloo when opened}}
+| {{lang|zh-HK|油麻地}}
+|2.6
+| [[File:Yau Ma Tei Station 2020 07 part11.jpg|100px]]
+|{{rcb|MTR|Tsuen Wan|croute}} towards [[Central station (MTR)|Central]] (Tiu Keng Leng Direction)
+| 22 December 1979;<br />{{Years or months ago|1979|12}}
+| rowspan="3" |[[Yau Tsim Mong District|Yau Tsim Mong]]
+|-
+| style="background-color: #AA0000;" |
+| '''{{STN|Mong Kok|x}}'''{{efn|This station was formerly known as Argyle when opened}}
+| {{lang|zh-HK|旺角}}
+|3.4
+| [[File:Mong Kok Station 2014 02 part1.JPG|100px]]
+|{{rcb|MTR|Tsuen Wan|croute}} towards [[Central station (MTR)|Central]] (Whampoa Direction) and towards [[Tsuen Wan station|Tsuen Wan]] (Tiu Keng Leng direction)
+| 31 December 1979;<br />{{Years or months ago|1979|12}}
+|-
+| style="background-color: #8B668B;" |
+| '''{{STN|Prince Edward|x}}'''
+| {{lang|zh-HK|太子}}
+|4.0
+| [[File:Prince Edward Station platforms 2022 05 part2.jpg|100px]]
+|{{rcb|MTR|Tsuen Wan|croute}} towards [[Tsuen Wan station|Tsuen Wan]] (Whampoa direction) 
+| 10 May 1982;<br />{{Years or months ago|1982|05}}
+|-
+| style="background-color: #669933;" |
+| '''{{STN|Shek Kip Mei|x}}'''
+| {{lang|zh-HK|石硤尾}}
+|4.8
+| [[File:Shek Kip Mei Station Kwun Tong Line platforms 2021 08 part2.jpg|100px]]
+| {{sdash}}
+| rowspan="9" |1 October 1979;<br />{{Years or months ago|1979|10}}
+| [[Sham Shui Po District|Sham Shui Po]]
+|-
+| style="background-color: #0088DD;" |
+| '''{{STN|Kowloon Tong|x}}'''
+| {{lang|zh-HK|九龍塘}}
+|6.1
+| [[File:Kowloon Tong Station 2021 04 part1.jpg|100x100px]]
+| {{rcb|MTR|North South|croute}}
+| [[Kowloon City District|Kowloon City]]
+|-
+| style="background-color: #669933;" |
+| '''{{STN|Lok Fu|x}}'''
+| {{lang|zh-HK|樂富}}
+|7.0
+| [[File:Lok Fu Station 2014 02 part1.JPG|100px]]
+| rowspan="2" {{sdash}}
+| rowspan="4" |[[Wong Tai Sin District|Wong Tai Sin]]
+|-
+| style="background-color: #FFFF00;" |
+| '''{{STN|Wong Tai Sin|x}}'''
+| {{lang|zh-HK|黃大仙}}
+|8.0
+| [[File:Wong Tai Sin Station 2014 02 part1.JPG|100px]]
+|-
+| style="background-color: #000000;" |
+| '''{{STN|Diamond Hill|x}}'''
+| {{lang|zh-HK|鑽石山}}
+|8.8
+| [[File:Diamond Hill Station Kwun Tong Line platforms 2021 06 part2.jpg|100px]]
+| {{rcb|MTR|Tuen Ma|croute}}<br>''{{rcb|MTR|East Kowloon|croute}} <small>(proposed)</small>''
+|-
+| style="background-color: #406080; background-image: linear-gradient(to bottom, #406080, #406080, #406080, #406080, #406080, #406080, #406080, #406080, #700000, #700000, #BC6020, #BC6020, #D8C860, #D8C860, #4C6C40, #4C6C40, #4060A0, #4060A0, #444054, #444054, #406080, #406080, #406080, #406080, #406080, #406080, #406080, #406080 (though the main colour is #406080));" |
+| '''{{STN|Choi Hung|x}}'''
+| {{lang|zh-HK|彩虹}}
+|9.7
+| [[File:Choi Hung Station platforms 2021 07 part4.jpg|100px]]
+| rowspan="5" {{sdash}}
+|-
+| style="background-color: #DD2200;" |
+| '''{{STN|Kowloon Bay|x}}'''
+| {{lang|zh-HK|九龍灣}}
+|11.2
+| [[File:Kowloon Bay Station 2014 03 part3.JPG|100px]]
+| rowspan="5" |[[Kwun Tong District|Kwun Tong]]
+|-
+| style="background-color: #32CD32;" |
+| '''{{STN|Ngau Tau Kok|x}}'''
+| {{lang|zh-HK|牛頭角}}
+|12.3
+| [[File:Ngau Tau Kok Station 2014 03 part2.JPG|100px]]
+|-
+| style="background-color: #FFFFFF;" |
+| '''{{STN|Kwun Tong|x}}'''
+| {{lang|zh-HK|觀塘}}
+|13.2
+| [[File:Kwun Tong Station 2021 04 part1.jpg|100px]]
+|-
+| style="background-color: #0000AA;" |
+| '''{{STN|Lam Tin|x}}'''
+| {{lang|zh-HK|藍田}}
+|14.1
+| [[File:Lam Tin Station platforms 2021 07 part1.jpg|100px]]
+| 1 October 1989;<br />{{Years or months ago|1989|10}}
+|-
+| style="background-color: #FFF000;" |
+| '''{{STN|Yau Tong|x}}'''
+| {{lang|zh-HK|油塘}}
+|15.2
+| [[File:Yau Tong Station platforms 2021 08 part1.jpg|100px]]
+|{{rcb|MTR|Tseung Kwan O|croute}} towards [[North Point station|North Point]]
+| 4 August 2002;<br />{{Years or months ago|2002|08}}
+|-
+| style="background-color: #9ACD32;" |
+| '''{{STN|Tiu Keng Leng|x}}'''
+| {{lang|zh-HK|調景嶺}}
+|17.3
+| [[File:Tiu Keng Leng Station 2021 04 part1.jpg|100px]]
+|{{rcb|MTR|Tseung Kwan O|croute}} towards [[Po Lam station|Po Lam]] or [[LOHAS Park station|LOHAS Park]]
+| 18 August 2002;<br />{{Years or months ago|2002|08}}
+| [[Sai Kung Town|Sai Kung]]
+|-bgcolor = #{{rcr|MTR|ktl}}
+|colspan = "7"|
+|}
+
+=== Notes ===
+
+{{reflist|group=lower-alpha}}
+
+== See also ==
+* [[East Rail line]]
+* [[Tseung Kwan O line]]
+* [[Tsuen Wan line]]
+
+== References ==
+{{reflist}}
+
+== External links ==
+{{commons category|Kwun Tong line}}
+*[http://www.legco.gov.hk/yr03-04/chinese/panels/tp/tp_rdp/papers/tp_rdp0603cb1-2044-1ce.pdf Proposed extension to Ho Man Tin and Whampoa Garden] ([[Adobe Systems]] [[Adobe Acrobat|Acrobat]] ''pdf'' format)
+
+{{MTR}}
+{{Kwun Tong line navbox}}
+
+[[Category:Kwun Tong line| ]]
+[[Category:MTR lines]]
+[[Category:Railway lines opened in 1979]]
+[[Category:1432 mm gauge railways in Hong Kong]]
+[[Category:1500 V DC railway electrification]]

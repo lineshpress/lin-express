@@ -1,0 +1,235 @@
+{{Short description|Subway line in Dongguan, China}}
+{{Infobox rail line
+| name        = Line 2
+| other_name  = R2
+| logo        = {{huge|{{rint|dongguan|2}}}}
+| logo_width  = 
+| color       = {{rcr|DongguanRT|2}}
+| image       = Dongguan Rail Transit Line 2 (27402670284).jpg
+| image_width = 300px
+| image_alt   =
+| caption     = Line 2 train leaving [[Humen railway station]]
+| type        = [[Rapid transit]]
+| system      = [[Dongguan Rail Transit]]
+| status      = In operation
+| locale      = [[Dongguan]], China
+| start       = {{stl|DongguanRT|Humen}}
+| end         = {{stl|DongguanRT|Dongguan}}
+| stations    = 15 (in operation)
+| routes      = 
+| daily_ridership   = 
+| open        = {{Start date and age|2016|5|27|df=yes}}
+| close       = 
+| owner       = 
+| operator    = Dongguan Rail Transit Corporation, Limited
+| character   = Underground and elevated
+| depot       = 
+| stock       = 6-car Type B by [[CRRC Nanjing Puzhen]]<ref>{{Cite web|url=http://www.dggdjt.com/node/145.htmx|title=2号线_运营线路}}</ref> & [[Bombardier Transportation]]
+| linelength  = {{convert|37.7|km|mi|2|abbr=on}}
+| tracklength = 
+| tracks     = 2
+| gauge       = {{RailGauge|sg}}
+| electrification          = 
+| speed       = 120 km/h designed, operating maximum 110km/h
+| elevation   = 
+| website     =
+| map         = 
+| map_state   = collapsed
+}}
+'''Line 2''' of the [[Dongguan Rail Transit]] ({{zh|first=s,j,p|s=东莞轨道交通2号线|j={{kCantonese|东莞轨道交通2号线|tone=sup}}|p=Dōngguǎn Guǐdào Jiāotōng Èr Hào Xiàn}}) is a [[rapid transit]] line in [[Dongguan]]. The line currently has 15 stations, 14 underground and 1 elevated, and is {{convert|37.743|km|mi}} long, from [[Dongguan railway station (Guangdong)|Dongguan railway station]] to [[Humen railway station]]. It opened on 27 May 2016. Construction of Line 2 began on 26 March 2010.<ref>{{cite web|url=http://www.dggdjt.com/publicfiles/business/htmlfiles/gdjt/regcdt/201106/437.html|title=R2线2011年5月份工程进展|publisher=Dongguan Rail Transit|date=2011-06-01|accessdate=2011-08-14|archive-url=https://web.archive.org/web/20120330182606/http://www.dggdjt.com/publicfiles/business/htmlfiles/gdjt/regcdt/201106/437.html|archive-date=2012-03-30|url-status=dead}}</ref><ref name="sun0769">{{cite news|title=东莞首条地铁试运行 |url=http://news.sun0769.com/dg/headnews/201512/t20151230_6145993.shtml|publisher=东莞阳光网|date=2015-12-29|accessdate=2015-12-30}}</ref>
+
+==Opening timeline==
+{| class="wikitable" style="border-collapse: collapse; text-align: right;"
+!Segment!!Commencement!!Length!!Station(s)!!Name
+|-
+|style="text-align: left;"| Humen Railway Station — Dongguan Railway Station
+| 27 May 2016
+| {{convert|37.7|km|mi|2|abbr=on}}
+| 15
+|style="text-align: left;"| Phase 1 & 2
+|}
+
+==Stations==
+[[File:Dongguan_Metro_System_Map_2018.png|thumb|center|The map of Line 2 prior to 2025.|600px]]
+[[File:Dongguan Rail Transit Line 2.png|thumb|397x397px|Route map of Line 2, including Phase 3 under construction.]]
+{| class="wikitable"
+! rowspan="2" | Station<br>No.
+! colspan="2" | Station name
+! rowspan="2" | Connections
+! rowspan="2" | Nearby bus stops
+! colspan="2" rowspan="2" | Distance<br>{{small|km}}
+! rowspan="2" | Location
+|-
+! {{small|English}}
+! {{small|Chinese}}
+|- style = "background:#{{rcr|DongguanRT|2}}; height: 2pt"
+| colspan = "8" |
+|-
+|{{Dongguan Rail Transit Station Numbering|2|15}}
+|{{stl|DongguanRT|Humen}}
+|{{large|{{lang|zh-cn|虎门火车站}}}}
+|{{rint|cn|rail|link=Humen railway station}} [[Humen railway station|IUQ]] [[Humen North railway station|HMB]] {{RouteBox|GZ-SZ-HK|Guangzhou–Shenzhen–Hong Kong Express Rail Link|#{{rcr|CR|passenger}}}} {{RouteBox|GSICR|Guangzhou–Shenzhen intercity railway|#{{rcr|CR|passenger}}}}
+|{{hidden||{{smalldiv|{{ulist|L1 Shatian 4 ({{lang|zh-Hans|沙田4}})|Houjie 6 ({{lang|zh-Hans|厚街6}})|Houjie 7 ({{lang|zh-Hans|厚街7}})|Humen 8 ({{lang|zh-Hans|虎门8}})|Humen 10 ({{lang|zh-Hans|虎门10}})|Express 15 ({{lang|zh-Hans|公交快线15}})|Express 21 ({{lang|zh-Hans|公交快线21}})|801 802 808 841 846 855}}}}}}
+|0.00
+|0.00
+|[[Humen Town|Humen]]
+|-
+|{{Dongguan Rail Transit Station Numbering|2|14}}
+|{{stl|DongguanRT|Exhibition Center}}
+|{{large|{{lang|zh-cn|展览中心}}}}
+|
+|{{hidden||{{small|L1 Houjie 6 ({{lang|zh-Hans|厚街6}}) 801 802 806 808 841}}}}
+|1.94
+|1.94
+|rowspan="4"|[[Houjie]]
+|-
+|{{Dongguan Rail Transit Station Numbering|2|13}}
+|{{stl|DongguanRT|Shanmei}}
+|{{large|{{lang|zh-cn|珊美}}}}
+|
+|{{hidden||{{small|L1 Shatian 1 ({{lang|zh-Hans|沙田1}}) Houjie 3 ({{lang|zh-Hans|厚街3}}) Houjie 7 ({{lang|zh-Hans|厚街7}}) Houjie 21 ({{lang|zh-Hans|厚街21}}) 801 802 806 808 825 841}}}}
+|3.19
+|5.13
+|-
+|{{Dongguan Rail Transit Station Numbering|2|12}}
+|{{stl|DongguanRT|Liaoxia}}
+|{{large|{{lang|zh-cn|寮厦}}}}
+|
+|{{hidden||{{small|L1 Houjie 1 ({{lang|zh-Hans|厚街1}}) Houjie 17 ({{lang|zh-Hans|厚街17}}) Houjie 20 ({{lang|zh-Hans|厚街20}}) 802 808 831 841 856}}}}
+|3.26
+|8.39
+|-
+|{{Dongguan Rail Transit Station Numbering|2|11}}
+|{{stl|DongguanRT|Chenwu}}
+|{{large|{{lang|zh-cn|陈屋}}}}
+|
+|{{hidden||{{small|L1 Houjie 13 ({{lang|zh-Hans|厚街13}}) Houjie 15 ({{lang|zh-Hans|厚街15}}) Houjie 16 ({{lang|zh-Hans|厚街16}}) 802 831 841}}}}
+|2.22
+|10.61
+|-
+|{{Dongguan Rail Transit Station Numbering|2|10}}
+|{{stl|DongguanRT|Gedi}}
+|{{large|{{lang|zh-cn|蛤地}}}}
+|
+|{{hidden||{{small|Express 1 ({{lang|zh-Hans|公交快线1}}) 34 X12}}}}
+|1.61
+|12.22
+|rowspan="3"|[[Nancheng Subdistrict, Dongguan|Nancheng]]
+|-
+|{{Dongguan Rail Transit Station Numbering|2|09}}
+|{{stl|DongguanRT|Xiping}}
+|{{large|{{lang|zh-cn|西平}}}}
+|{{rint|cn|prdir}} [[Xiping West railway station|EGQ]] {{RouteBox|GH|Dongguan–Huizhou intercity railway|#{{rcr|PRDIR}}}} 
+|{{hidden||{{small|850}}}}
+|1.61
+|13.83
+|-
+|{{Dongguan Rail Transit Station Numbering|2|08}}
+|[[Civic Center station (Dongguan Rail Transit)|Civic Center]]
+|{{large|{{lang|zh-cn|市民中心}}}}
+|{{rint|dongguan|1|}}
+|{{hidden||{{small|C2 C4 X5 9 X11 X13 14 19 27 36 41 46 328 862}}}}
+|1.46
+|15.29
+|-
+|{{Dongguan Rail Transit Station Numbering|2|07}}
+|{{stl|DongguanRT|Qifeng Park}}
+|{{large|{{lang|zh-cn|旗峰公园}}}}
+|
+|{{hidden||{{small|1 K1 LG1 K4 X6 14 18 23 27 37 52 56 X11}}}}
+|2.35
+|17.64
+|rowspan="2"|[[Dongcheng Subdistrict, Dongguan|Dongcheng]]
+|-
+|{{Dongguan Rail Transit Station Numbering|2|06}}
+|{{stl|DongguanRT|Dongcheng}}
+|{{large|{{lang|zh-cn|东城}}}}
+|
+|{{hidden||{{small|4 K4 14 17 27 45 47 56}}}}
+|2.33
+|19.97
+|-
+|{{Dongguan Rail Transit Station Numbering|2|05}}
+|{{stl|DongguanRT|Tianbao}}
+|{{large|{{lang|zh-cn|天宝}}}}
+|
+|{{hidden||{{small|K4 5 K6 Gaoshe 9 ({{lang|zh-Hans|高涉9}}) 13 14 X16 X23 27 49 50 51}}}}
+|4.82
+|24.79
+|[[Guancheng Subdistrict|Guancheng]]
+|-
+|{{Dongguan Rail Transit Station Numbering|2|04}}
+|{{stl|DongguanRT|Xiaqiao}}
+|{{large|{{lang|zh-cn|下桥}}}}
+|
+|{{hidden||{{small|L2 C3 K3 K4 Gaoshe 9 ({{lang|zh-Hans|高涉9}}) X9 X18 19 24 25 32 33 858}}}}
+|1.93
+|26.72
+|rowspan="2"|[[Dongcheng Subdistrict, Dongguan|Dongcheng]]
+|-
+|{{Dongguan Rail Transit Station Numbering|2|03}}
+|{{stl|DongguanRT|Liuhua Park}}
+|{{large|{{lang|zh-cn|榴花公园}}}}
+|
+|{{hidden||{{small|K3 Gaoshe 9 ({{lang|zh-Hans|高涉9}}) 13 19 24 25 47 55 821 822 829 852}}}}
+|2.39
+|29.11
+|-
+|{{Dongguan Rail Transit Station Numbering|2|02}}
+|{{stl|DongguanRT|Chashan}}
+|{{large|{{lang|zh-cn|茶山}}}}
+|
+|{{hidden||{{small|Chashan 1 ({{lang|zh-Hans|茶山1}}) Chashan 3 ({{lang|zh-Hans|茶山3}}) A5 A9 859 861}}}}
+|2.73
+|31.84
+|[[Chashan]]
+|-
+|{{Dongguan Rail Transit Station Numbering|2|01}}
+|{{stl|DongguanRT|Dongguan}}
+|{{large|{{lang|zh-cn|东莞火车站}}}}
+|{{RouteBox|GS|Guangzhou–Shenzhen railway|#{{rcr|CR}}}} {{rint|cn|rail|link=Dongguan railway station (Guangdong)}} [[Dongguan railway station (Guangdong)|RTQ]]
+|{{hidden||{{small|Chashan 1 ({{lang|zh-Hans|茶山1}}) Shilong 1 ({{lang|zh-Hans|石龙1}}) Chashan 2 ({{lang|zh-Hans|茶山2}}) Shilong 2 ({{lang|zh-Hans|石龙2}}) Chashan 3 ({{lang|zh-Hans|茶山3}}) Shilong 3 ({{lang|zh-Hans|石龙3}}) Chashan 4 ({{lang|zh-Hans|茶山4}}) Shilong 4 ({{lang|zh-Hans|石龙4}}) A5 Shilong 5 ({{lang|zh-Hans|石龙5}}) Chashan 6 ({{lang|zh-Hans|茶山6}}) Shilong 7 ({{lang|zh-Hans|石龙7}}) Shilong 8 ({{lang|zh-Hans|石龙8}}) A9 X18 47 805 805A 807 809 813 821 826 828 829 852 859 861}}}}
+|5.21
+|37.05
+|[[Shilong, Guangdong|Shilong]]
+|- style = "background:#{{rcr|DongguanRT|2}}; height: 2pt"
+| colspan = "8" |
+|}
+
+==Future Development==
+===Phase 3===
+Phase 3 of Line 2 is 17.1&nbsp;km in length with 9 stations. Construction started in August 2022. It is expected to open in 2027.<ref name=Extension3>{{cite web|url=https://news.dayoo.com/guangdong/202208/26/139996_54342980.htm|title=东莞轨道交通2号线三期动工 全长约17.1公里}}</ref>
+
+'''Station list'''<ref name=Extension3/>
+# Humen North ({{lang|zh-Hans|虎门北}})
+# Humen Avenue ({{lang|zh-Hans|虎门大道}})
+# Humen Jinjie Road ({{lang|zh-Hans|虎门金捷路}})
+# Humen Guangming Road ({{lang|zh-Hans|虎门光明路}})
+# Binhaiwan ({{lang|zh-Hans|滨海湾}})
+# Qingchuangcheng ({{lang|zh-Hans|青创城}})
+# Hong Kong and Macau (Gang'ao) Ferry Terminal ({{lang|zh-Hans|港澳码头}})
+# Jiaoyiwan West ({{lang|zh-Hans|交椅湾西}})
+# Jiaoyiwan ({{lang|zh-Hans|交椅湾}}) (interchange with Line 3 and the Northern extension of Shenzhen Metro Line 20 in long-term planning)
+
+<!--(no longer planned, replaced by the Northern extension of Shenzhen Metro Line 20 in long-term planning)
+Phase 3 southern extension is 2.2 km in length, and will extend the line from Jiaoyiwan to the border of [[Shenzhen]] and [[Dongguan]].<ref name=Extension3 /> The extension will connect with [[Line 20 (Shenzhen Metro)]].<ref>{{cite web|url=http://www.dg.gov.cn/007330029/0801/201712/1c65b546f3554cc5a8a16dfc9aeb7882.shtml|title=东莞市城市轨道交通线网规划调整 (2017-2020年)公示|date=2017-12-25|access-date=2019-05-17|archive-date=2019-05-17|archive-url=https://web.archive.org/web/20190517204515/http://www.dg.gov.cn/007330029/0801/201712/1c65b546f3554cc5a8a16dfc9aeb7882.shtml|url-status=live}}</ref>(no longer planned, replaced by the Northern extension of Shenzhen Metro Line 20 in long-term planning)-->
+
+==See also==
+* [[Guangzhou Metro]]
+* [[FMetro]]
+* [[Shenzhen Metro]]
+* [[List of rapid transit systems]]
+* [[Metro systems by annual passenger rides]]
+
+==References==
+{{reflist}}
+
+==External links==
+* [http://www.dggdjt.com/ Dongguan Rail Transit – official website] {{Webarchive|url=https://web.archive.org/web/20210128171803/http://www.dggdjt.com/ |date=2021-01-28 }} {{in lang|zh}}
+
+{{Eastern Guangdong & Hong Kong transit}}
+{{Rapid transit in the People's Republic of China}}
+
+[[Category:Dongguan Rail Transit lines]]
+[[Category:2016 establishments in China]]
+[[Category:Railway lines opened in 2016]]

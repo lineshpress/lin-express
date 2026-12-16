@@ -1,0 +1,87 @@
+{{Short description|Rapid transit line in Macau}}
+<noinclude>{{Requested move notice|1=Hengqin Line|2=Talk:Urban rail transit in China#Requested move 12 December 2026}}
+</noinclude>{{Use dmy dates|date=September 2020}}
+{{Infobox rail line
+| name                            = Hengqin Line
+| logo                            = 橫琴線標識 Linha de Hengqin Logo.svg
+| logo_width                      = 100px
+| color                           = b82a3c
+| color2                          = 
+| image                           = File:031B-013A Macau Light Rapid Transit Hengqin Line 10-12-2024.jpg
+| image_width                     = 
+| image_alt                       = 
+| caption                         = 
+| type                            = [[Rapid transit]]
+| system                          = [[Macau Light Rapid Transit]]
+| status                          = In operation
+| locale                          = [[Macau]] and [[Hengqin]], [[China]]
+| start                           = [[Lotus station|Lotus]]
+| end                             = [[Hengqin station (Macau LRT)|Hengqin]]
+| stations                        = 2
+| routes                          = 1
+| daily_ridership                 = 
+| open                            = 2 December 2024<ref name="HengqinLineDec" />
+| close                           = 
+| owner                           = [[Macau]]
+| operator                        = [[Macau Light Rapid Transit]]
+| character                       = Elevated & Underground
+| depot                           = 
+| stock                           = 
+| linelength                      = {{convert|2.2|km|mi|2|abbr=on}}
+| tracklength                     = 
+| tracks                          = 1
+| gauge                           = 
+| electrification                 = 
+| speed                           = 
+| elevation                       = 
+| website                         = 
+| map                             = {{Hengqin extension line route diagram}}
+| map_state                       = 
+}}
+The '''Hengqin line''' ({{Lang-zh|c=橫琴線|j=waang4 kam4 sin3}}, {{langx|pt|Linha de Hengqin}}) is a cross-border line of the [[Macau Light Rapid Transit]] that opened on 2 December 2024.<ref name="HengqinLineDec">{{Cite web |date=2024-11-30 |title=LRT Hengqin Line Will Officially Open on December 2 |url=https://www.mlm.com.mo/en/news_detail/article/m43lfofp.html |website=Macao Light Rapid Transit Corporation}}</ref> The line operates as a shuttle between the existing [[Lotus station]] in [[Macau]] on the [[Taipa line]] and [[Hengqin station (Macau LRT)|Hengqin station]] on the island of [[Hengqin]] in the city of [[Zhuhai]], [[Guangdong]], [[China]].
+
+The line is {{Convert|2.2|km|abbr=on}} long, and {{Convert|0.9|km|abbr=on}} is underground,<ref>{{Cite news |last=Tsang |first=Honey |date=19 March 2021 |title=Construction of LRT Hengqin Extension Commences |language=en |work=Macau Daily Times |url=https://macaudailytimes.com.mo/construction-of-lrt-hengqin-extension-commences.html |archive-date=25 August 2021 |access-date=25 August 2021 |archive-url=https://web.archive.org/web/20210825230851/https://macaudailytimes.com.mo/construction-of-lrt-hengqin-extension-commences.html |url-status=live }}</ref> including Hengqin station.<ref>{{Cite web |title=Hengqin Line |url=https://www.mlm.com.mo/en/hengqin.html |url-status=dead |website=Macao Light Rapid Transit Corporation |language=en |access-date=26 August 2021 |archive-date=26 August 2021 |archive-url=https://web.archive.org/web/20210826083557/https://www.mlm.com.mo/en/hengqin.html }}</ref> Travel time on the line is about 2 minutes, with trains operating every 6 minutes.<ref>{{Cite news |last=Marques |first=Renato |date=2 December 2024 |title=Hengqin Line Opens Today |url=https://macaudailytimes.com.mo/hengqin-line-opens-today.html |url-status=live |archive-url=https://web.archive.org/web/20241203034245/https://macaudailytimes.com.mo/hengqin-line-opens-today.html |archive-date=3 December 2024 |access-date=3 December 2024 |work=Macau Daily Times |language=en}}</ref>
+
+==Stations==
+{| class="wikitable"
+! rowspan="2" |Station
+No.
+! colspan="3" | Station name
+! rowspan="2" | Connections
+! rowspan="2" | Distance<br>{{small|km}}
+! rowspan="2" | [[Freguesia (Macau)|Freguesia]]/Zone
+|-
+! {{small|English}}
+! {{small|Chinese}}
+! {{small|Portuguese}}
+|- style = "background:#b82a3c; height: 2pt"
+| colspan="7" |
+|-
+|{{MLRT Station Numbering|Hengqin|HE1}}
+|{{stl|Macau LRT|Lotus}}
+|{{large|{{lang|zh-hant|蓮花}}}}
+|Lótus
+|{{rcb|MLRT|Taipa|croute}}
+|0.0
+|[[Zona do Aterro de Cotai]]
+|-
+|{{MLRT Station Numbering|Hengqin|HQ}} (formerly {{MLRT Station Numbering|Hengqin|HE2}})
+|[[Hengqin station (Macau LRT)|Hengqin]]
+|{{large|{{lang|zh-hant|橫琴}}}}
+|Hengqin
+|{{rint|PRD|Zhuji}}
+|2.2
+| rowspan="4" |[[Zona do Posto Fronteiriço de Macau do Posto Fronteiriço Hengqin]]
+|- style="background:#b82a3c; height: 2pt"
+| colspan="7" |
+|}
+
+==References==
+{{Reflist|2}}
+
+{{Macau LRT navbox}}
+{{DEFAULTSORT:Hengqin extension line}}
+[[Category:Light rail in Macau]]
+
+{{Asia-metro-stub}}
+[[Category:Cross-border rapid transit]]

@@ -1,0 +1,365 @@
+local x = "%1 station (Guangzhou Metro)"
+local y = "%1 railway station"
+
+local p = {
+	["system title"] = "[[Guangzhou Metro]]",
+	["system icon"] = "[[File:Guangzhou Metro icon.svg|14px|link=Guangzhou Metro]]",
+	["station format"] = {
+		"%1 station",
+		["Banqiao"] = x,
+		["Botanical Garden"] = x,
+		["Changping"] = x,
+		["Changzhou"] = x,
+		["Chaoyang"] = x,
+		["Convention Center"] = "Convention Center (Guangzhou Metro)",
+		["Datang"] = x,
+		["Dazhou"] = x,
+		["Dongfeng"] = x,
+		["Donghu"] = x,
+		["Fengxia"] = x,
+		["Fengxiang Road"] = x,
+		["Guanzhou"] = x,
+		["Huachenglu"] = x,
+		["Huawei"] = x,
+		["Jiangcun"] = x,
+		["Jingtai"] = x,
+		["Jinlong"] = x,
+		["Jinzhou"] = x,
+		["Kengkou"] = x,
+		["Keyun Lu"] = x,
+		["Liantang"] = x,
+		["Longdong"] = x,
+		["Luhu Lake"] = x,
+		["Nanfeng"] = x,
+		["Nangang"] = x,
+		["Nanzhou"] = x,
+		["Pazhou"] = x,
+		["Renhe"] = x,
+        ["Science City"] =x,
+		["Shahe"] = x,
+		["Shenjing"] = x,
+		["Shijing"] = x,
+		["Shiqi"] = x,
+		["Shiqiao"] = x,
+		["Shuili"] = x,
+		["Shuanggang"] = x,
+		["Sun Yat-sen Memorial Hall"] = x,
+		["Sun Yat-sen University"] = x,
+		["Tangkeng"] = x,
+		["Tianhe Road"] = x,
+		["Xiao-gang"] = "Xiao-gang station (Guangzhou Metro line 2)",
+		["Xiaogang"] = "Xiaogang station (Guangzhou Metro line 8)",
+		["Xiayuan"] = x,
+		["Ximenkou"] = x,
+		["Xinhe"] = x,
+		["Xintang"] = x,
+		["Xizhou"] = x,
+		["Yanshan"] = x,
+		["Yuancun"] = x,
+		["Zhenlong"] = x,
+		["Zhongcun"] = x,
+		["Zhucun"] = x,
+		["Zhuliao"] = x,
+		["Zoo"] = x,
+
+        ["Daguan Nanlu"] = "[[Daguannanlu station|Daguannanlu]]",
+        ["Daguannan Lu"] = "[[Daguannanlu station|Daguannanlu]]",
+        ["Huacheng Lu"] = "[[Huachenglu station (Guangzhou Metro)|Huachenglu]]",
+        ["Shenzhou Lu"] = "[[Shenzhoulu station|Shenzhoulu]]",
+        ["Shiguang Lu"] = "[[Shiguanglu station|Shiguanglu]]",
+        ["Binjiang Donglu"] = "[[Binjiang East Road station|Binjiang East Road]]",
+        ["Binjiang Road East"] = "[[Binjiang East Road station|Binjiang East Road]]",
+        ["Jiangtai Lu"] = "[[Jiangtai Road station|Jiangtai Road]]",
+        ["Caihongqiao"] = "[[Caihong Bridge station|Caihong Bridge]]",
+        ["Canton Tower East"] = "[[Canton Tower station (Tram)|Canton Tower]]",
+
+		["Baiyun Railway Station"] = "[[Guangzhou Baiyun Railway Station (Guangzhou Metro)|Guangzhou Baiyun Railway Station]]",
+		["Baiyun"] = x,
+		["Huachengjie"] = y,
+		["Huachengjie Railway Station"] = "[[Huachengjie railway station|Huachengjie]]",
+		["Huadu"] = "[[Huadu railway station|Huadu Railway Station]]",
+		["Huadu Railway Station"] = "[[Huadu railway station|Huadu Railway Station]]",
+		["Guangzhou Baiyun Railway Station"] = "[[Guangzhou Baiyun Railway Station (Guangzhou Metro)|Guangzhou Baiyun Railway Station]]",
+		["Qingsheng"] = y,
+
+		["Airport North"] = "[[Airport North station (Guangzhou Metro)|Airport North]] (Terminal 2)",
+		["Airport South"] = "[[Airport South station (Guangzhou Metro)|Airport South]] (Terminal 1)",
+		["Airport East"] = "[[Airport East station (Guangzhou Metro)|Airport East]] (Terminal 3)",
+		["Chencun"] = "[[Chencun station (Guangzhou Metro)|Chencun]]",
+		["Chencun metro"] = "[[Chencun station (Guangzhou Metro)|Chencun]]",
+		["Dongping (Foshan)"] = "[[Dongping station (Guangfo line)|Dongping]]",
+		["Dongping Foshan"] = "[[Dongping station (Guangfo line)|Dongping]]",
+		["Dongping (Guangzhou)"] = "[[Baiyun Dongping station|Baiyun Dongping]]",
+		["Dongping Guangzhou"] = "[[Baiyun Dongping station|Baiyun Dongping]]",
+		["Guangzhoudong"] = "[[Guangzhou East railway station|Guangzhou East Railway Station]]",
+		["Guangzhou East"] = "[[Guangzhou East railway station|Guangzhou East Railway Station]]",
+		["Guangzhou East Railway Station"] = "[[Guangzhou East railway station|Guangzhou East Railway Station]]",
+		["Guangzhou East railway station"] = "[[Guangzhou East railway station|Guangzhou East Railway Station]]",
+		["Guangzhou East railway station (metro)"] = "[[Guangzhou East railway station|Guangzhou East Railway Station]]",
+		["Guangzhou East Railway Station (metro)"] = "[[Guangzhou East railway station|Guangzhou East Railway Station]]",
+		["Guangzhounan"] = "[[Guangzhou South railway station|Guangzhou South Railway Station]]",
+		["Guangzhou South"] = "[[Guangzhou South railway station|Guangzhou South Railway Station]]",
+		["Guangzhou South Railway Station"] = "[[Guangzhou South railway station|Guangzhou South Railway Station]]",
+		["Guangzhou South railway station"] = "[[Guangzhou South railway station|Guangzhou South Railway Station]]",
+		["Guangzhou South railway station (metro)"] = "[[Guangzhou South railway station|Guangzhou South Railway Station]]",
+		["Guangzhou South Railway Station (metro)"] = "[[Guangzhou South railway station|Guangzhou South Railway Station]]",
+		["Guangzhoubei"] = "[[Guangzhou North Railway Station (Metro)|Guangzhou North Railway Station]]",
+		["Guangzhou North"] = "[[Guangzhou North Railway Station (Metro)|Guangzhou North Railway Station]]",
+		["Guangzhou North Railway Station"] = "[[Guangzhou North Railway Station (Metro)|Guangzhou North Railway Station]]",
+		["Guangzhou North railway station"] = "[[Guangzhou North Railway Station (Metro)|Guangzhou North Railway Station]]",
+		["Guangzhou North railway station (metro)"] = "[[Guangzhou North Railway Station (Metro)|Guangzhou North Railway Station]]",
+		["Guangzhou North Railway Station (metro)"] = "[[Guangzhou North Railway Station (Metro)|Guangzhou North Railway Station]]",
+		["Guangzhou"] = "[[Guangzhou railway station|Guangzhou Railway Station]]",
+		["Guangzhou Railway Station"] = "[[Guangzhou railway station|Guangzhou Railway Station]]",
+		["Guangzhou railway station"] = "[[Guangzhou railway station|Guangzhou Railway Station]]",
+		["Guangzhou railway station (metro)"] = "[[Guangzhou railway station|Guangzhou Railway Station]]",
+		["Guangzhou Railway Station (metro)"] = "[[Guangzhou railway station|Guangzhou Railway Station]]"
+	},
+	["lines"] = {
+		["1"] = {
+			["title"] = "[[Line 1 (Guangzhou Metro)|Line 1]]",
+			["color"] = "f3d03e",
+			["left terminus"] = "Xilang",
+			["right terminus"] = "Guangzhou East Railway Station"
+		},
+		["2"] = {
+			["title"] = "[[Line 2 (Guangzhou Metro)|Line 2]]",
+			["color"] = "00629b",
+			["left terminus"] = "Guangzhou South Railway Station",
+			["right terminus"] = "Jiahewanggang"
+		},
+		["3"] = {
+			["title"] = "[[Line 3 (Guangzhou Metro)|Line 3]]",
+			["color"] = "eca154",
+			["left terminus"] = "Haibang",
+			["right terminus"] = {"Airport North", "Tianhe Coach Terminal"}
+		},
+		["4"] = {
+			["title"] = "[[Line 4 (Guangzhou Metro)|Line 4]]",
+			["color"] = "00843d",
+			["left terminus"] = "Huangcun",
+			["right terminus"] = "Nansha Passenger Port"
+		},
+		["5"] = {
+			["title"] = "[[Line 5 (Guangzhou Metro)|Line 5]]",
+			["color"] = "c5003e",
+			["left terminus"] = "Jiaokou",
+			["right terminus"] = "Huangpu New Port"
+		},
+		["6"] = {
+			["title"] = "[[Line 6 (Guangzhou Metro)|Line 6]]",
+			["color"] = "80225f",
+			["left terminus"] = "Xunfenggang",
+			["right terminus"] = "Xiangxue"
+		},
+		["7"] = {
+			["title"] = "[[Line 7 (Guangzhou Metro)|Line 7]]",
+			["color"] = "97d700",
+			["left terminus"] = "Meidi Dadao",
+			["right terminus"] = "Yanshan"
+		},
+		["8"] = {
+			["title"] = "[[Line 8 (Guangzhou Metro)|Line 8]]",
+			["color"] = "008c95",
+			["left terminus"] = "Jiaoxin",
+			["right terminus"] = "Wanshengwei"
+		},
+		["9"] = {
+			["title"] = "[[Line 9 (Guangzhou Metro)|Line 9]]",
+			["color"] = "71cc98",
+			["left terminus"] = "Fei'eling",
+			["right terminus"] = "Gaozeng"
+		},
+		["10"] = {
+			["title"] = "[[Line 10 (Guangzhou Metro)|Line 10]]",
+			["color"] = "7389B2",
+			["left terminus"] = "Xilang",
+			["right terminus"] = "Yangji East"
+		},
+		["10E"] = {
+			["title"] = "[[Line 10 (Guangzhou Metro)|Line 10]]",
+			["color"] = "7389B2",
+			["left terminus"] = "Xilang",
+			["right terminus"] = "Tianhe Coach Terminal"
+		},
+		["11"] = {
+			["title"] = "[[Line 11 (Guangzhou Metro)|Line 11]]",
+			["color"] = "ffb40c",
+			["circular"] = true,
+			["left terminus"] = "Outer Circle",
+			["right terminus"] = "Inner Circle"
+		},
+		["12"] = {
+			["title"] = "[[Line 12 (Guangzhou Metro)|Line 12]]",
+			["color"] = "505d12",
+			["left terminus"] = "Xunfenggang",
+			["right terminus"] = "Higher Education Mega Center South"
+		},
+		["12W"] = {
+			["title"] = "[[Line 12 (Guangzhou Metro)|Line 12]]",
+			["color"] = "505d12",
+			["note-mid"] = "West section",
+			["left terminus"] = "Xunfenggang",
+			["right terminus"] = "Guangzhou Gymnasium"
+		},
+		["12E"] = {
+			["title"] = "[[Line 12 (Guangzhou Metro)|Line 12]]",
+			["color"] = "505d12",
+			["note-mid"] = "East section",
+			["left terminus"] = "Ersha Island",
+			["right terminus"] = "Higher Education Mega Center South"
+		},
+		["13"] = {
+			["title"] = "[[Line 13 (Guangzhou Metro)|Line 13]]",
+			["color"] = "8e8c13",
+			["left terminus"] = "Tianhe Park",
+			["right terminus"] = "Xinsha"
+		},
+		["14"] = {
+			["title"] = "[[Line 14 (Guangzhou Metro)|Line 14]]",
+			["color"] = "81312f",
+			["left terminus"] = "Lejia Road",
+			["right terminus"] = {"Dongfeng", "Zhenlong"}
+		},
+		["15"] = {
+			["title"] = "[[Line 15 (Guangzhou Metro)|Line 15]]",
+			["color"] = "ae8a79",
+			["icon"] = ""
+		},
+		["16"] = {
+			["title"] = "[[Line 16 (Guangzhou Metro)|Line 16]]",
+			["color"] = "9e652e",
+			["icon"] = ""
+		},
+		["17"] = {
+			["title"] = "[[Line 17 (Guangzhou Metro)|Line 17]]",
+			["color"] = "8b84d7",
+			["icon"] = ""
+		},
+		["18"] = {
+			["title"] = "[[Line 18 (Guangzhou Metro)|Line 18]]",
+			["color"] = "0047ba",
+			["left terminus"] = "Xiancun",
+			["right terminus"] = "Wanqingsha"
+		},
+		["19"] = {
+			["title"] = "[[Line 19 (Guangzhou Metro)|Line 19]]",
+			["color"] = "bb29bb",
+			["icon"] = ""
+		},
+		["20"] = {
+			["title"] = "[[Line 20 (Guangzhou Metro)|Line 20]]",
+			["color"] = "d9017a",
+			["icon"] = ""
+		},
+		["21"] = {
+			["title"] = "[[Line 21 (Guangzhou Metro)|Line 21]]",
+			["color"] = "201747",
+			["left terminus"] = "Tianhe Park",
+			["right terminus"] = "Zengcheng Square"
+		},
+		["22"] = {
+			["title"] = "[[Line 22 (Guangzhou Metro)|Line 22]]",
+			["color"] = "cd5228",
+			["left terminus"] = "Fangcun",
+			["right terminus"] = "Panyu Square"
+		},
+		["23"] = {
+			["title"] = "[[Line 23 (Guangzhou Metro)|Line 23]]",
+			["color"] = "bbbbbb",
+			["icon"] = ""
+		},
+		["24"] = {
+			["title"] = "[[Line 24 (Guangzhou Metro)|Line 24]]",
+			["color"] = "20acac",
+			["icon"] = "",
+			["left terminus"] = "Guangzhou North Railway Station",
+			["right terminus"] = "Jiangfu"
+		},
+		["25"] = {
+			["title"] = "[[Line 25 (Guangzhou Metro)|Line 25]]",
+			["color"] = "bbbbbb",
+			["icon"] = ""
+		},	
+		["26"] = {
+			["title"] = "[[Line 26 (Guangzhou Metro)|Line 26]]",
+			["color"] = "bbbbbb",
+			["icon"] = ""
+		},	
+		["27"] = {
+			["title"] = "[[Line 14 (Guangzhou Metro)|Line 14]]<br/>Branch<br/>(Knowledge City Line)",
+			["color"] = "81312f",
+			["icon"] = "",
+			["left terminus"] = "Jiahewanggang",
+			["right terminus"] = "Zhenlong"
+		},	
+		["28"] = {
+			["title"] = "[[Line 28 (Guangzhou Metro)|Line 28]]",
+			["color"] = "d28bb7",
+			["icon"] = "",
+			["left terminus"] = "Luzhou",
+			["right terminus"] = "Xintang"
+		},	
+		["29"] = {
+			["title"] = "[[Line 29 (Guangzhou Metro)|Line 29]]",
+			["color"] = "bbbbbb",
+			["icon"] = ""
+		},	
+		["Guangfo"] = {
+			["title"] = "[[Guangfo Metro|Guangfo line]]",
+			["color"] = "c4d600",
+			["icon"] = "[[File:GZM Guangfo Line icon.svg|x24px|alt=]]",
+			["left terminus"] = "Xincheng Dong",
+			["right terminus"] = "Lijiao"
+		},
+		["APM"] = {
+			["title"] = "[[Zhujiang New Town Automated People Mover System|APM line]]",
+			["color"] = "00b5e2",
+			["icon"] = "[[File:GZM APM Line icon.svg|x24px|alt=]]",
+			["left terminus"] = "Canton Tower",
+			["right terminus"] = "Linhexi"
+		},
+		["THZ1"] = {
+			["title"] = "[[Haizhu Tram]]",
+			["color"] = "43b02a",
+			["icon"] = "",
+			["left terminus"] = "Canton Tower East",
+			["right terminus"] = "Wanshengwei"
+		},
+		["THP1"] = {
+			["title"] = "[[Huangpu Tram Line 1]]",
+			["color"] = "bd0000",
+			["icon"] = "",
+			["left terminus"] = "Xinfeng Lu",
+			["right terminus"] = "Xiangxue"
+		},
+		["THP2"] = {
+			["title"] = "[[Huangpu Tram Line 2]]",
+			["color"] = "e4007f",
+			["icon"] = "",
+			["left terminus"] = "Xiangxue",
+			["right terminus"] = "Kaiyuan Road East"
+		},
+		["_default"] = {
+			["title"] = "[[Line %1 (Guangzhou Metro)|Line %1]]",
+			["color"] = "bbbbbb",
+			["icon"] = "[[File:GZM Line %1 icon.svg|x24px|alt=]]",
+		}
+	},
+	["aliases"] = {
+		["g"] = "Guangfo",
+		["gf"] = "Guangfo",
+		["guangfo"] = "Guangfo",
+		["a"] = "APM",
+		["apm"] = "APM",
+		["k"] = "27",
+		["kc"] = "27",
+		["thz1"] = "THZ1",
+		["thp1"] = "THP1",
+		-- ["10E"] = "10",
+		-- ["12W"] = "12",
+		-- ["12E"] = "12",
+	}
+}
+
+return p
