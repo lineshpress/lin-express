@@ -752,14 +752,14 @@ function zoomAt(f,cx,cy){const [x,y,w,h]=vb;const nw=Math.min(Math.max(w*f,6),ex
 function toSvg(e){const r=svg.getBoundingClientRect();return [vb[0]+(e.clientX-r.left)/r.width*vb[2],vb[1]+(e.clientY-r.top)/r.height*vb[3]]}
 let wheelT=0;svg.addEventListener('wheel',e=>{e.preventDefault();const [cx,cy]=toSvg(e);zoomAt(Math.exp(e.deltaY*0.0015),cx,cy)},{passive:false});
 const ptrs=new Map();let drag=null,moved=0;
-svg.addEventListener('pointerdown',e=>{svg.setPointerCapture(e.pointerId);ptrs.set(e.pointerId,[e.clientX,e.clientY]);moved=0;drag={vb:vb.slice(),x:e.clientX,y:e.clientY,d:null,mid:null};
+svg.addEventListener('pointerdown',e=>{if(e.isPrimary||e.pointerType==='mouse')ptrs.clear();try{svg.setPointerCapture(e.pointerId)}catch(_){}ptrs.set(e.pointerId,[e.clientX,e.clientY]);moved=0;drag={vb:vb.slice(),x:e.clientX,y:e.clientY,d:null,mid:null};
   if(ptrs.size===2){const [p,q]=[...ptrs.values()];drag.d=Math.hypot(p[0]-q[0],p[1]-q[1]);drag.mid=toSvg({clientX:(p[0]+q[0])/2,clientY:(p[1]+q[1])/2})}});
 svg.addEventListener('pointermove',e=>{if(!drag||!ptrs.has(e.pointerId))return;ptrs.set(e.pointerId,[e.clientX,e.clientY]);const r=svg.getBoundingClientRect();
   if(ptrs.size===2&&drag.d){const [p,q]=[...ptrs.values()];const d=Math.hypot(p[0]-q[0],p[1]-q[1]);const k=drag.d/d;const [x,y,w,h]=drag.vb;const [cx,cy]=drag.mid;setVB([cx-(cx-x)*k,cy-(cy-y)*k,w*k,h*k]);moved=99;return}
   const dx=e.clientX-drag.x,dy=e.clientY-drag.y;moved=Math.max(moved,Math.abs(dx)+Math.abs(dy));
   setVB([drag.vb[0]-dx/r.width*drag.vb[2],drag.vb[1]-dy/r.height*drag.vb[3],drag.vb[2],drag.vb[3]])});
 const up=e=>{ptrs.delete(e.pointerId);if(ptrs.size===0){if(moved<6&&e.type==='pointerup')tap(e);drag=null}else{drag={vb:vb.slice(),x:[...ptrs.values()][0][0],y:[...ptrs.values()][0][1]}}};
-svg.addEventListener('pointerup',up);svg.addEventListener('pointercancel',up);
+svg.addEventListener('pointerup',up);svg.addEventListener('pointercancel',up);svg.addEventListener('lostpointercapture',e=>{if(ptrs.has(e.pointerId))up({pointerId:e.pointerId,type:'pointercancel'})});
 function tap(e){
   const [x,y]=toSvg(e),far=vb[2]>FAR;let best=null,bd=1e9;
   for(const s of D.stations){if(far&&s.kind!=='rail')continue;const [sx,sy]=P(s);const d=Math.hypot(sx-x,sy-y)*(s.kind==='rail'&&!far?1.6:1);if(d<bd){bd=d;best=s}}
@@ -866,14 +866,14 @@ document.getElementById('omsel').innerHTML=OM.map(m=>`<button type="button" data
 document.querySelectorAll('#omsel button').forEach(b=>b.onclick=()=>omShow(b.dataset.om));
 ov.addEventListener('wheel',e=>{e.preventDefault();const r=ov.getBoundingClientRect();oZoom(Math.exp(-e.deltaY*0.0015),e.clientX-r.left,e.clientY-r.top)},{passive:false});
 const optr=new Map();let od=null,olast=0;
-ov.addEventListener('pointerdown',e=>{if(e.target.closest('button'))return;ov.setPointerCapture(e.pointerId);optr.set(e.pointerId,[e.clientX,e.clientY]);od={t:{...ot},p:[e.clientX,e.clientY]};
+ov.addEventListener('pointerdown',e=>{if(e.target.closest('button'))return;if(e.isPrimary||e.pointerType==='mouse')optr.clear();try{ov.setPointerCapture(e.pointerId)}catch(_){}optr.set(e.pointerId,[e.clientX,e.clientY]);od={t:{...ot},p:[e.clientX,e.clientY]};
   if(optr.size===2){const [a,b]=[...optr.values()];od.d=Math.hypot(a[0]-b[0],a[1]-b[1]);const r=ov.getBoundingClientRect();od.m=[(a[0]+b[0])/2-r.left,(a[1]+b[1])/2-r.top]}
   const now=Date.now();if(optr.size===1&&now-olast<300){const r=ov.getBoundingClientRect();oZoom(2,e.clientX-r.left,e.clientY-r.top);od={t:{...ot},p:[e.clientX,e.clientY]}}olast=now});
 ov.addEventListener('pointermove',e=>{if(!od||!optr.has(e.pointerId))return;optr.set(e.pointerId,[e.clientX,e.clientY]);
   if(optr.size===2&&od.d){const [a,b]=[...optr.values()];const k=Math.hypot(a[0]-b[0],a[1]-b[1])/od.d;const s=Math.min(Math.max(od.t.s*k,omMin*0.8),Math.max(omMin*14,1.5));const kk=s/od.t.s;ot={s,x:od.m[0]-(od.m[0]-od.t.x)*kk,y:od.m[1]-(od.m[1]-od.t.y)*kk};oApply();return}
   ot={s:od.t.s,x:od.t.x+e.clientX-od.p[0],y:od.t.y+e.clientY-od.p[1]};oApply()});
 const oup=e=>{optr.delete(e.pointerId);if(optr.size===1){const v=[...optr.values()][0];od={t:{...ot},p:v}}else if(!optr.size)od=null};
-ov.addEventListener('pointerup',oup);ov.addEventListener('pointercancel',oup);
+ov.addEventListener('pointerup',oup);ov.addEventListener('pointercancel',oup);ov.addEventListener('lostpointercapture',e=>{if(optr.has(e.pointerId))oup(e)});
 const oc=()=>[ov.clientWidth/2,ov.clientHeight/2];
 document.getElementById('oin').onclick=()=>oZoom(1.6,...oc());document.getElementById('oout').onclick=()=>oZoom(1/1.6,...oc());document.getElementById('ofit').onclick=oFit;
 /* ---------- tabs ---------- */
