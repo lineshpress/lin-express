@@ -1,0 +1,340 @@
+{{Short description|Metro line in Guangzhou, China}}
+{{Infobox rail line
+| box_width                       = 
+| name                            = 
+| other_name                      = M11 (plan name)<br />Central District Loop Line ({{lang-zh|s=中心区环线}})
+| logo                            = GZM_Line_11_icon.svg
+| logo_width                      = 100px
+| color                           = {{rcr|GZM|11}}
+| image                           = A9 Train (11x063-064) leaving Chisha Station, Guangzhou Metro 20250112.jpg
+| image_width                     = 280px
+| caption                         = Line 11 train leaving [[Chisha station]]
+| type                            = [[Rapid transit]]
+| system                          = {{rint|guangzhou|metro}} [[Guangzhou Metro]]
+| status                          = Operational
+| locale                          = [[Haizhu, Guangzhou|Haizhu]], [[Tianhe, Guangzhou|Tianhe]], [[Yuexiu, Guangzhou|Yuexiu]], [[Baiyun, Guangzhou|Baiyun]] and [[Liwan, Guangzhou|Liwan]] districts<br />[[Guangzhou]], [[Guangdong]]
+| start                           = Loop line (Terminal station: {{stn|Chisha}} / {{stl|GZM|Longtan}})
+| end                             = 
+| stations                        = 30
+| routes                          = 1
+| daily_ridership                 = 549,000 (2025 daily average)<ref>{{cite news | url=https://huacheng.gz-cmc.com:443/pages/2026/06/08/3b8253162b0a46e1a10becbbb0d52298.html|title=Guangzhou Metro's passenger volume increased by 4.87% year-on-year last year, with three lines experiencing double-digit growth.|publisher = Guangzhou Daily New Flower City | date = 30 August 2026 }}</ref>
+| open                            = {{start date and age|2024|12|28|df=y}}
+| close                           = 
+| owner                           = [[Guangzhou|City of Guangzhou]]
+| operator                        = [[Guangzhou Metro Corporation]]
+| character                       = 
+| stock                           = 
+| linelength                      = {{convert|44.2|km|abbr=on}}<ref name=M11202411 />
+| tracklength                     = 
+| gauge                           = {{RailGauge|1435mm}}
+| speed                           = 80km/h (Maximum)
+| elevation                       = 
+| map                             = {{Line 11 (Guangzhou Metro) RDT}}
+| map_state                       = collapsed
+}}
+[[File:GZMTRLine11InScale.png|270px|thumb|right|Line 11 drawn to scale]]
+'''Line 11''' of the [[Guangzhou Metro]] ({{lang-zh|s=广州地铁11号线|p=Guǎngzhōu Dìtiě Shíyīhàoxiàn}}) is a fully automated [[rapid transit]] line in [[Guangzhou]]. It is a [[Circle route|loop line]] around the city center, connecting [[Guangzhou railway station]], [[Guangzhou East railway station]], {{stl|GZM|Pazhou}}, and {{stl|GZM|Fangcun}}.<ref name="ycdtb120712">{{cite news|url=http://ycdtb.dayoo.com/html/2012-07/12/content_1772996.htm |script-title=zh:广州规划7条新线地铁 里程超500公里 |trans-title=Guangzhou plans 7 new metro lines, total metro length to exceed 500&nbsp;km |publisher=Guangzhou Metro Daily |date=2012-07-12 |language=Chinese |access-date=2012-07-12 |archive-url=https://web.archive.org/web/20160303224906/http://ycdtb.dayoo.com/html/2012-07/12/content_1772996.htm |archive-date=2016-03-03 |url-status=dead}}</ref> It opened on 28 December 2024, minus Guangzhou Railway Station due to national rail station renovation requirements from [[China Railway]]s.
+
+== Route ==
+The line forms a {{convert|44.2|km|adj=on}} ring around the edge of the dense central areas of Guangzhou,<ref name=M11202411>{{cite web|url=https://www.ctdsb.net/c1716_202411/2307520.html|date=2024-11-19|title=99%！广州地铁"换乘之王"，有新进展|quote=线路全长44.2公里|archive-url=https://web.archive.org/web/20241124143535/https://www.ctdsb.net/c1716_202411/2307520.html|archive-date=2024-11-24|access-date=2024-11-24|url-status=live}}</ref> allowing circumferential and tangential traffic to avoid transferring at the congested city center stations. As such, 19 of the line's 31 stations plan to have transfers with other lines. In addition, the line will act as a distributor for the numerous [[Pearl River Delta Metropolitan Region intercity railway]]s, and the suburban [[Radial route|radial]] subway lines (Guangzhou Metro [[Line 14, Guangzhou Metro|Line 14]], [[Line 21, Guangzhou Metro|Line 21]], [[Line 22, Guangzhou Metro|Line 22]] and [[Foshan Metro|Foshan Metro Line 11]]) that are expected to terminate at stations on Line 11.
+
+== History ==
+
+=== Planning ===
+In 1997 the "Guangzhou City Rapid Rail Transit Network Planning Study (Final Report)" proposed ring line 5 as an alternative to the B program. It followed a closed loop roughly along Newport Road, Changgang Road, Fangcun Avenue, Huangsha Avenue, Huanshi Road and the current Guangzhou New Central Axis. However, the final recommendation was for the  A-ring program, so it was not adopted.{{Citation needed|date=May 2026}}
+
+In 2008, a new round of rail transit network planning again proposed a loop line. Again, there were two options, a smaller {{Convert|35.5|km|mi|abbr=on}} loop or a larger {{Convert|40|km|mi|abbr=on}}, which would cross the Pearl River once more to serve the Baietan area in [[Fangcun, Guangzhou|Fangcun]]. Both would serve the two railway stations ([[Guangzhou railway station|Guangzhou]] and [[Guangzhou East railway station|Guangzhou East]]) and were proposed to take over Line 8 as the southern part of the loop.<ref>{{Cite web |date=2008-10-31 |title=两大方案PK：轨道环线分“大小” |trans-title=Two competing masterplans: large or small rail loop |url=http://news.sina.com.cn/o/2008-10-31/023514656394s.shtml |archive-url=https://web.archive.org/web/20200405095427/http://news.sina.com.cn/o/2008-10-31/023514656394s.shtml |archive-date=2020-04-05 |access-date=2026-05-26 |website=news.sina.com.cn}}</ref>
+
+In 2009, plans had evolved to an "extra large" loop line. This largely followed the 2008 large loop plan, however the southern section was realigned further south, no longer taking over the tracks of Line 8.<ref>{{Cite web |date=2009-09-15 |title=广州地铁线网拟建“大内环” |trans-title=Guangzhou Metro plans "Great Inner Circle" |url=https://news.sina.com.cn/o/2009-09-15/040516296535s.shtml |access-date=2026-05-26 |website=news.sina.com.cn}}</ref> In 2010, this plan gained traction, being added to the ''2011-2015 Rail Transit Construction Plan'' as Line 11''.''<ref>{{Cite web |date=2010-03-04 |title=广州地铁十年织巨网 两年后新增五条新线路 |trans-title=Guangzhou Metro to have huge network in 10 years, five lines in 2 years |url=https://news.sina.com.cn/c/2010-03-04/014617161498s.shtml |access-date=2026-05-26 |website=news.sina.com.cn}}</ref>
+
+In 2013, as part of a feasibility study for the line, three more stations (Zhoumen, Shangchong and Huangpuchong) were proposed to be added to the 32 from previous plans.<ref>{{Cite news |last=杜娟 |last2=李天研 |date=2013-05-14 |title=广州地铁11号线拟增3站点 规划部门正在调研 |trans-title=Planning department to investigate 3 new stations for Guangzhou Metro Line 11 |url=https://www.chinanews.com.cn/house/2013/05-14/4816144.shtml |access-date=2026-05-27 |work=Guangzhou Daily |via=chinanews.com}}</ref> By the end of the year, it was committed to adding Shangchong only as well as removing the station at Ruibaoxiang, keeping the station count at 32. At the same time, the line was also realigned reduce environmental impact on [[Baiyun Mountain (Guangdong)|Baiyun Mountain]] and Haizhu Wetland.<ref>{{Cite web |last=杜娟 |date=2013-12-28 |title=11号线新增上涌公园站 |trans-title=Line 11 new station at Shangchong Park |url=http://gzdaily.dayoo.com/html/2013-12/28/content_2496915.htm |archive-url=https://web.archive.org/web/20131228004358/http://gzdaily.dayoo.com/html/2013-12/28/content_2496915.htm |archive-date=2013-12-28 |access-date=2026-05-27 |publisher=Guangzhou Daily}}</ref>
+
+In December 2015, it was revealed due to opposition by local residents and therefore difficulties in land acquisition, Yuexiu District had suggested that city authorities cancel the station at Tianxincun. However, in September 2016 it was announced the station would proceed as planned.<ref>{{Cite web |last=谢嘉玮 |date=2016-09-27 |title=地铁11号线田心村站保住了 |trans-title=Tianxincun station on metro line 11 to be kept |url=http://gz.southcn.com/content/2016-09/27/content_156579404.htm?COLLCC=2930742773 |archive-url=https://web.archive.org/web/20170202091302/http://gz.southcn.com/content/2016-09/27/content_156579404.htm?COLLCC=2930742773 |archive-date=2017-02-02 |access-date=2026-05-27 |publisher=Guangzhou Daily |via=gz.southcn.com}}</ref> In September 2024, with all efforts to acquire land for the station having failed, Guangzhou Metro announced the station had been cancelled.<ref>{{Cite web |last=李天研 |date=2024-10-29 |title=地铁11号线田心村站确定取消 |url=https://huacheng.gz-cmc.com/pages/2024/10/29/SF12837820f7622fcb048b4c539ab0af.html |access-date=2026-05-27 |website=huacheng.gz-cmc.com |language=zh}}</ref>
+
+In 2014, it was realised that as Line 21 was progressing much faster than Line 11, an important interchange between the two lines at Tianhe Park would be unavailable when Line 21 opened. To resolve this, it was decided to have the section of Line 11 between Tianhe Park and Yuancun be built as part of Line 21, and Line 21 would provide service on this section until Line 11 was ready.<ref name=":0">{{Cite news |author=李天研 |date=11 September 2024 |title=广州首条地铁环线11号线年底开通！10月2日起，21号线"天河公园-员村"段停运拆解 |url=https://huacheng.gz-cmc.com/pages/2024/09/11/SF1259837877823a17c36044da9d5952.html |archive-url=https://web.archive.org/web/20240911033455/https://huacheng.gz-cmc.com/pages/2024/09/11/SF1259837877823a17c36044da9d5952.html |archive-date=11 September 2024 |access-date=11 September 2024 |work=[[Guangzhou Daily]]}}</ref>
+
+=== Construction ===
+Line 11 received planning approval in July 2015, allowing construction to begin.<ref>{{Cite web |date=2015-07-07 |title=地铁十一号线工可报告获批 |trans-title=Metro Line 11 Feasibility Report Approved |url=http://www.gzmtr.com/ygwm/xwzx/gsxw/201507/t20150707_40172.html |archive-url=https://web.archive.org/web/20150924024705/http://www.gzmtr.com/ygwm/xwzx/gsxw/201507/t20150707_40172.html |archive-date=2015-09-24 |access-date=2026-05-27 |website=www.gzmtr.com}}</ref> Construction finally started on 28 September 2016 at Hedong East station, but it was reported further delays were expected at a number of other sites due to difficulties with land acquisition.<ref>{{Cite web |last=李靖 |title=地铁11号线动工啦 首站鹤洞东线路直通顺德 |trans-title=Work starts on metro line 11, first station Hedong East to have direct connection to Shunde |url=http://news.dayoo.com/guangzhou/201609/29/139995_50265663.htm |archive-url=https://web.archive.org/web/20161004173903/http://news.dayoo.com/guangzhou/201609/29/139995_50265663.htm |archive-date=2016-10-04 |access-date=2026-05-27 |website=news.dayoo.com |language=zh-CN}}</ref>
+
+The main structure of Yuntai Garden station was completed on 28 November 2019, the first on Line 11.<ref>{{Cite web |last=谭超 |date=2019-11-28 |title=广州“最难建”地铁十一号线首座车站封顶了 |trans-title=Guangzhou's "most difficult" Line 11's first station complete |url=https://pc.nfnews.com/13707/2847866.html |access-date=2026-05-27 |website=pc.nfnews.com |language=zh-CN}}</ref>
+
+With construction 98% complete, the aforementioned Tianhe Park - Yuancun section was closed on 2 October 2024 to be connected to Line 11.<ref name=":0" />
+
+The full circle line, excluding the national railway interchange stations at Guangzhou East Railway Station and Guangzhou Railway Station (for overhauls of these two railway stations), opened on 28 December 2024. Guangzhou East Railway Station opened on 29 September 2025.<ref name="phase2A">{{Cite news |author=李天研 |date=28 September 2025 |title=广州地铁官宣：3条（段）城际铁路2条（段）地铁9月29日开通 |trans-title=Guangzhou Metro officially announced: 3 intercity railway lines (sections) and 2 subway lines (sections) will open on 29 September |url=https://huacheng.gz-cmc.com/pages/2025/09/28/fc77b1e9a9a64973a5cb609eb8197e2d.html |archive-url=https://web.archive.org/web/20260105211945/https://huacheng.gz-cmc.com/pages/2025/09/28/fc77b1e9a9a64973a5cb609eb8197e2d.html|archive-date=5 January 2026|access-date=28 September 2025 |work=[[Guangzhou Daily]]}}</ref> The opening date of Guangzhou Railway Station has not yet been determined due to cooperation with railway station renovation requirements.
+
+===Opening timeline===
+{| class="wikitable" style="border-collapse: collapse; text-align: right;"
+!Segment!!Commencement!!Length!!Station(s)
+|-
+|style="text-align: left;"| Yuancun — Tianhe Park<br>(as part of [[Line 21 (Guangzhou Metro)|Line 21]])
+| 20 December 2019
+| {{convert|1.37|km|mi|2|abbr=on}}
+| 2
+|-
+|style="text-align: left;"| Yuancun — Tianhe Park<br>(temporary closure)
+| 2 October 2024
+| {{convert|-1.37|km|mi|2|abbr=on}}
+| -2
+|-
+|style="text-align: left;"| Chisha — Tianhe Park — Chisha<br>(''full circular line'')
+| 28 December 2024
+| {{convert|44.2|km|mi|2|abbr=on}}
+| 29
+|-
+|style="text-align: left;"| Guangzhou East Railway Station
+| 29 September 2025
+| Infill station
+| 1
+|-bgcolor="lightgrey"
+|style="text-align: left;"| Guangzhou Railway Station
+| To be determined
+| Infill station
+| 1
+|}
+
+== Stations ==
+{| class="wikitable"
+! rowspan=2 colspan=2 | Station<br />No.
+! colspan=2 | Station name
+! rowspan=2 | Connections
+<!--! colspan="2" rowspan="2" | Distance<br />{{small|km}}-->
+! rowspan="2" |Future Connections
+! rowspan="2" | Location<br>(District)
+|-
+! {{big|English}}
+! {{big|Chinese}}
+|- style = "background:#{{rcr|GZM|11}}; height: 10pt"
+| colspan = "7" |
+|-
+| colspan="8" style="font-size:85%; text-align:center;" | — ↑ Loop line towards {{stl|GZM|Longtan}} ↑ —
+|- style = "background:#{{rcr|GZM|11}}; height: 2pt"
+| colspan = "7" |
+|-
+|{{Guangzhou Metro Station Numbering|11|01}}
+|rowspan=2 style=background:#FFFFFF|
+|{{stl|GZM|Chisha}}
+|{{large|{{lang|zh-cn|赤沙}}}}
+|{{rint|guangzhou|12}} {{Guangzhou Metro Station Numbering|12|21}}
+|
+| rowspan="2" |[[Haizhu District|Haizhu]]
+|-
+|{{Guangzhou Metro Station Numbering|11|02}}
+|{{stl|GZM|Pazhou}}
+|{{large|{{lang|zh-cn|琶洲}}}}
+|{{rint|guangzhou|8}} {{Guangzhou Metro Station Numbering|8|27}} {{rint|cn|prdir}} {{rint|prd|ER}} {{rint|PRD|PL}}
+|{{rint|guangzhou|28|na}}<br>
+|-
+|{{Guangzhou Metro Station Numbering|11|03}}
+|style="background:#003595|
+|{{stl|GZM|Yuancun}}
+|{{large|{{lang|zh-cn|员村}}}}
+|{{rint|guangzhou|5}} {{Guangzhou Metro Station Numbering|5|16}}
+|
+| rowspan="7" |[[Tianhe District|Tianhe]]
+|-
+|{{Guangzhou Metro Station Numbering|11|04}}
+|rowspan=12 style=background:#FFFFFF|
+|{{stl|GZM|Tianhe Park}}
+|{{large|{{lang|zh-cn|天河公园}}}}
+|{{rint|guangzhou|13}} {{Guangzhou Metro Station Numbering|13|20}} {{rint|guangzhou|21}} {{Guangzhou Metro Station Numbering|21|02}} 
+|-
+|{{Guangzhou Metro Station Numbering|11|05}}
+|{{stl|GZM|Huajing Road}}
+|{{large|{{lang|zh-cn|华景路}}}}
+|
+|
+|-
+|{{Guangzhou Metro Station Numbering|11|06}}
+|{{stl|GZM|South China Normal University}}
+|{{large|{{lang|zh-cn|华师}}}}
+|{{rint|guangzhou|3}} {{Guangzhou Metro Station Numbering|3|14}}<br>(Operated by Line {{rint|guangzhou|10|na}} in the future)
+|{{Rint|guangzhou|10|na}}
+|-
+|{{Guangzhou Metro Station Numbering|11|07}}
+|{{stl|GZM|Longkou West}}
+|{{large|{{lang|zh-cn|龙口西}}}}
+|
+|
+|-
+|{{Guangzhou Metro Station Numbering|11|08}}
+|{{stl|GZM|Guangzhou East}}
+|{{large|{{lang|zh-cn|广州东站}}}}
+|{{rint|guangzhou|1}} {{Guangzhou Metro Station Numbering|1|16}} {{rint|guangzhou|3}} {{Guangzhou Metro Station Numbering|3|18}}<br>{{rint|cn|rail|link=Guangzhou East railway station}} [[Guangzhou East railway station|GGQ]]
+|{{rint|guangzhou|18|na}}
+|-
+|{{Guangzhou Metro Station Numbering|11|09}}
+|{{stl|GZM|Shahe}}
+|{{large|{{lang|zh-cn|沙河}}}}
+|{{rint|guangzhou|6}} {{Guangzhou Metro Station Numbering|6|18}}
+|
+|-
+|{{Guangzhou Metro Station Numbering|11|10}}
+|{{stl|GZM|Yuntai Garden}}
+|{{large|{{lang|zh-cn|云台花园}}}}
+|
+|
+|[[Yuexiu District|Yuexiu]]
+|-
+|{{Guangzhou Metro Station Numbering|11|11}}
+|{{stl|GZM|Dajinzhong Road}}
+|{{large|{{lang|zh-cn|大金钟路}}}}
+|
+|
+| rowspan="3" |[[Baiyun District, Guangzhou|Baiyun]]
+|-
+|{{Guangzhou Metro Station Numbering|11|12}}
+|{{stl|GZM|Guangzhou University of Chinese Medicine}}
+|{{large|{{lang|zh-cn|中医药大学}}}}
+|
+|{{rint|guangzhou|12|na}} {{Guangzhou Metro Station Numbering|12|12|uc=1}}
+|-
+|{{Guangzhou Metro Station Numbering|11|13}}
+|{{stl|GZM|Ziyuangang}}
+|{{large|{{lang|zh-cn|梓元岗}}}}
+|
+|{{rint|guangzhou|24|na}}
+|-style="background:#cccccc; color:#666666;"
+|{{Guangzhou Metro Station Numbering|11|14|uc=1}}
+|''{{stl|GZM|Guangzhou}}''{{efn|To cooperate with the planned renovation of the respective national railway station, trains will not stop at Guangzhou Railway Station.}}
+|{{large|{{lang|zh-cn|广州火车站}}}}
+|{{rint|guangzhou|2}} {{Guangzhou Metro Station Numbering|2|16}} {{rint|guangzhou|5}} {{Guangzhou Metro Station Numbering|5|06}} <br>{{rint|cn|rail|link=Guangzhou railway station}} [[Guangzhou railway station|GZQ]]
+|{{rint|guangzhou|14|na}} {{Guangzhou Metro Station Numbering|14|01|uc=1}} {{rint|guangzhou|22|na}}
+| rowspan="2" bgcolor="#F8F9FA" |[[Yuexiu District|Yuexiu]]
+|-
+|{{Guangzhou Metro Station Numbering|11|15}}
+|{{stl|GZM|Liuhua}}
+|{{large|{{lang|zh-cn|流花}}}}
+|
+|
+|-
+|{{Guangzhou Metro Station Numbering|11|16}}
+|style=background:#edce9c|
+|{{stl|GZM|Caihong Bridge}}
+|{{large|{{lang|zh-cn|彩虹桥}}}}
+|{{rint|guangzhou|8}} {{Guangzhou Metro Station Numbering|8|11}} 
+|{{rint|guangzhou|13|na}} {{Guangzhou Metro Station Numbering|13|09|uc=1}} {{rint|guangzhou|22|na}}
+| rowspan="8" |[[Liwan District|Liwan]]
+|-
+|{{Guangzhou Metro Station Numbering|11|17}}
+|rowspan=15 style=background:#FFFFFF|
+|{{stl|GZM|Zhongshanba}}
+|{{large|{{lang|zh-cn|中山八}}}}
+|{{rint|guangzhou|5}} {{Guangzhou Metro Station Numbering|5|03}}
+|
+|-
+|{{Guangzhou Metro Station Numbering|11|18}}
+|{{stl|GZM|Ruyifang}}
+|{{large|{{lang|zh-cn|如意坊}}}}
+|{{rint|guangzhou|6}} {{Guangzhou Metro Station Numbering|6|06}}
+|
+|-
+|{{Guangzhou Metro Station Numbering|11|19}}
+|{{stl|GZM|Shiweitang}}
+|{{large|{{lang|zh-cn|石围塘}}}}
+|
+|
+|-
+|{{Guangzhou Metro Station Numbering|11|20}}
+|{{stl|GZM|Fangcun}}
+|{{large|{{lang|zh-cn|芳村}}}}
+|{{rint|guangzhou|1}} {{Guangzhou Metro Station Numbering|1|04}} {{rint|guangzhou|22}} {{Guangzhou Metro Station Numbering|22|08}}
+|{{rint|guangzhou|28|na}}
+|-
+|{{Guangzhou Metro Station Numbering|11|21}}
+|{{stl|GZM|Dachongkou}}
+|{{large|{{lang|zh-cn|大冲口}}}}
+|
+|
+|-
+|{{Guangzhou Metro Station Numbering|11|22}}
+|{{stl|GZM|Shachong}}
+|{{large|{{lang|zh-cn|沙涌}}}}
+|{{rint|guangzhou|gf}} {{Guangzhou Metro Station Numbering|GF|20}}
+|
+|-
+|{{Guangzhou Metro Station Numbering|11|23}}
+|{{stl|GZM|Hedong East}}
+|{{large|{{lang|zh-cn|鹤洞东}}}}
+|
+|{{rint|foshan|metro}} {{rint|foshan|11|na}}
+|-
+|{{Guangzhou Metro Station Numbering|11|24}}
+|{{stl|GZM|Diyuan}}
+|{{large|{{lang|zh-cn|棣园}}}}
+|
+|
+| rowspan="8" |[[Haizhu District|Haizhu]]
+|-
+|{{Guangzhou Metro Station Numbering|11|25}}
+|{{stl|GZM|Yangang}}
+|{{large|{{lang|zh-cn|燕岗}}}}
+|{{rint|guangzhou|gf}} {{Guangzhou Metro Station Numbering|GF|22}}
+|
+|-
+|{{Guangzhou Metro Station Numbering|11|26}}
+|{{stl|GZM|Jiangtai Road}}
+|{{large|{{lang|zh-cn|江泰路}}}}
+|{{rint|guangzhou|2}} {{Guangzhou Metro Station Numbering|2|08}}
+|
+|-
+|{{Guangzhou Metro Station Numbering|11|27}}
+|{{stl|GZM|Wufeng}}
+|{{large|{{lang|zh-cn|五凤}}}}
+|{{rint|guangzhou|10}} {{Guangzhou Metro Station Numbering|10|07}}
+|
+|-
+|{{Guangzhou Metro Station Numbering|11|28}}
+|{{stl|GZM|Yijing Road}}
+|{{large|{{lang|zh-cn|逸景路}}}}
+|
+|
+|-
+|{{Guangzhou Metro Station Numbering|11|29}}
+|{{stl|GZM|Shangchong}}
+|{{large|{{lang|zh-cn|上涌}}}}
+|
+|
+|-
+|{{Guangzhou Metro Station Numbering|11|30}}
+|{{stl|GZM|Datang}}
+|{{large|{{lang|zh-cn|大塘}}}}
+|{{rint|guangzhou|3}} {{Guangzhou Metro Station Numbering|3|07}}
+|
+|-
+|{{Guangzhou Metro Station Numbering|11|31}}
+|{{stl|GZM|Longtan}}
+|{{large|{{lang|zh-cn|龙潭}}}}
+|{{rint|guangzhou|18}} {{Guangzhou Metro Station Numbering|18|06}}
+|
+|- style = "background:#{{rcr|GZM|11}}; height: 2pt"
+| colspan = "7" |
+|-
+| colspan="8" style="font-size:85%; text-align:center;" | — ↓ Loop line towards {{stl|GZM|Chisha}} ↓ —
+|- style = "background:#{{rcr|GZM|11}}; height: 2pt"
+| colspan = "7" |
+|}{{Notelist}}
+
+== Operations ==
+
+=== Timetable ===
+As Line 11 is a circular line, services are branded as "inner circle" (clockwise) or "outer circle" (anticlockwise). Station signage also shows a "midpoint station" for each direction, which is the last station where it is faster to use that direction.<ref name=":1">{{Cite web |last=郑慧梓 |last2=崔格僖 |date=2024-12-19 |title=开通在即！一文读懂广州地铁十一号线怎么坐 |trans-title=Opening soon! How to ride Guangzhou Metro Line 11 |url=https://pc.nfnews.com/38/10354770.html |access-date=2026-05-27 |website=pc.nfnews.com |language=zh-CN}}</ref>
+
+The full loop is timetabled for 75 minutes, with headways around 5m 22s (weekday peak), 7m 30s (weekday offpeak) and 6m 15s (weekend peak). Generally trains operate continuously around the loop, except for the start and end of peak periods, where trains may start or end at Chisha or Longtan stations.<ref name=":1" />
+
+=== Rollingstock ===
+Due to the large number of connections and destinations, the line is expected to have a ridership of over 1.2 million passengers per day.<ref>{{Cite web |title=广州地铁11号线预计2020年全线建成开通，共设换乘站19座 |url=https://static.nfapp.southcn.com/content/201701/07/c242467.html |access-date=2025-05-02 |website=static.nfapp.southcn.com |language=en}}</ref> To cope with the projected high demand, engineers designed the line to be the second in the system to use high-capacity 8-car wide-body type A trains.<ref>{{Cite web|url=http://gzmtr.com/ygwm/xwzx/gsxw/201507/t20150707_40172.html|title=广州地铁 全程为你--公司新闻|website=gzmtr.com|access-date=2016-12-21}}</ref>
+
+In 2020, all [[Line 8 (Guangzhou Metro)|Line 8]] trains were moved out of Chisha depot to a new depot at Baiyun Lake,<ref>{{Cite web |last=冯贵林 |last2=何淑勤 |date=2020-08-17 |title=八号线列车搬新家啦！ |trans-title=Line 8 trains moving to new home! |url=https://pc.nfnews.com/3392/3908388.html |access-date=2026-05-27 |publisher=Guangzhou Metro |language=zh-CN |via=southcn.com}}</ref> allowing construction to start on a link from the southern end of the depot to Line 11 between {{stl|GZM|Chisha}} and {{stl|GZM|Longtan}} stations.<ref>{{Cite news |last=董润康 |title=大干一百天  {{!}}  广州地铁11号线赤沙车辆段二期拆除搬迁工作正式启动 |url=https://mp.weixin.qq.com/s/9q5ahYIqWyb8nq-TsW6RXA |archive-url=https://web.archive.org/web/20250223125626/https://mp.weixin.qq.com/s/9q5ahYIqWyb8nq-TsW6RXA |archive-date=2025-02-23 |access-date=2026-05-27 |work= |publisher=China Railways Department 2 Shenzhen |via=WeChat}}</ref> The first train for Line 11 was delivered to the newly renovated depot on 2 January 2024.<ref>{{Cite web |date=2024-01-02 |title=中铁建工五公司广州市轨道交通十一号线赤沙车辆段顺利接车 |trans-title=Line 11 Chisha depot receives first train |url=https://mp.weixin.qq.com/s/w331f3vfVZu2h1ObOUAoYQ |access-date=2026-05-27 |publisher=China Railways Construction Company 5 |via=WeChat}}</ref>
+
+==References==
+{{Reflist}}
+
+{{Northern Guangdong transit}}
+{{Guangzhou and Foshan Metro lines}}
+{{Guangzhou Metro|line11=yes}}
+
+{{DEFAULTSORT:Guangzhou Metro, Line 11}}
+[[Category:Guangzhou Metro lines|11]]
+[[Category:Railway loop lines]]
+[[Category:Railway lines opened in 2024]]
+[[Category:2024 establishments in China]]

@@ -1,0 +1,95 @@
+{{Short description|Future Shenzhen Metro line}}
+{{Infobox rail line
+| name        =
+| other_name  = 
+| logo        = {{huge|{{rint|shenzhen|18}}}}
+| logo_width  = 
+| color       = {{rcr|SZM|18}}
+| image       = 
+| image_width = 
+| image_alt   =
+| caption     =
+| type        = [[Rapid transit]]
+| system      = [[Shenzhen Metro]]
+| status      = Under planning
+| locale      = [[Shenzhen]], [[Guangdong]]
+| start       = {{stl|SZM|Shajing}} (Phase 1)<br>Future: {{stl|SZM|Airport New City}}
+| end         = {{stl|SZM|Baihua}} (Phase 1)<br>Future: {{stl|SZM|Yantian Road}}
+| stations    = 8
+| routes      = 1
+| daily_ridership   = 
+| open        = 
+| close       = 
+| owner       = 
+| operator    = SZMC (Shenzhen Metro Group)
+| character   = Underground
+| depot       = 
+| stock       = 
+| linelength  = {{cvt|18.7|km}} (Phase 1)
+| tracklength = 
+| tracks     = 
+| gauge       = 
+| electrification          = 
+| elevation   = 
+| speed       = {{cvt|120|km/h}}
+| website     =
+| map         = 
+| map_state   = 
+}}
+
+'''Line 18''' of the [[Shenzhen Metro]] is an express line under planning, which will connect across [[Shenzhen]] for 69.1 kilometers and 29 stations through the districts of [[Bao'an District|Bao'an]], [[Guangming District|Guangming]], Guanlan, Pinghu, [[Longgang District, Shenzhen|Longgang]] and [[Yantian District|Yantian]].<ref>[http://jb.sznews.com/html/2012-11/20/content_2283077.htm 《深圳市轨道交通规划（修编）》公示，新增4条地铁线] {{Webarchive|url=https://web.archive.org/web/20140222041843/http://jb.sznews.com/html/2012-11/20/content_2283077.htm|date=2014-02-22}}，深圳新闻网，2012-11-20</ref> The first phase of Line 18 originally entered Phase V planning in September 2022, and will run from [[Shajing station|Shajing]] in [[Bao'an District]] to Baihua in [[Guangming District]], with 8 stations and 18.7 kilometers of track,<ref>{{cite web |script-title=zh:新增13条地铁！深圳轨道交通第五期规划环评首次公示，速看 |url=http://view.inews.qq.com/a/20220827A031WT00|website=mp.weixin.qq.com|date=2022-08-28}}</ref><ref>{{cite web |script-title=zh:深圳地铁五期规划建设13条线路 年底运营里程将破500公里|url=https://new.qq.com/rain/a/20220907A09SOY00.html|website=new.qq.com|date=2022-09-07}}</ref> however planning has been put on hold since 31 March 2023. The line is proposed to use 6 car type A trains.
+
+==Stations (Phase 1)==
+{| class="wikitable"
+! colspan="2" | Station name
+! rowspan="2" | Connections
+! rowspan="2" | Location
+|-
+! {{small|English}}
+! {{small|Chinese}}
+|- style = "background:#{{rcr|SZM|18}}; height: 2pt"
+| colspan = "7" |
+|-bgcolor="lightgrey"
+|{{stl|SZM|Shajing}}
+|{{large|{{lang|zh-cn|沙井}}}}
+|{{rint|shenzhen|11}}
+|rowspan=3|[[Bao'an District|Bao'an]]
+|-bgcolor="lightgrey"
+|{{stl|SZM|Shangliao}}
+|{{large|{{lang|zh-cn|上寮}}}}
+|
+|-bgcolor="lightgrey"
+|[[Xinqiao station (Shenzhen Metro)|Xinqiao]]
+|{{large|{{lang|zh-cn|新桥}}}}
+|
+|-bgcolor="lightgrey"
+|{{stl|SZM|Genyu Road}}
+|{{large|{{lang|zh-cn|根玉路}}}}
+|
+|rowspan=5|[[Guangming District|Guangming]]
+|-bgcolor="lightgrey"
+|{{stl|SZM|Tianliao}}
+|{{large|{{lang|zh-cn|田寮}}}}
+|
+|-bgcolor="lightgrey"
+|{{stl|SZM|Changzhen}}
+|{{large|{{lang|zh-cn|长圳}}}}
+|{{rint|shenzhen|6}}
+|-bgcolor="lightgrey"
+|[[Guangmingcheng railway station|Guangmingcheng]]
+|{{large|{{lang|zh-cn|光明城}}}}
+|{{RouteBox|6B|Line 6 Branch (Shenzhen Metro)|#bbbbbb<!--{{rcr|Shenzhen Metro|6B}}-->|white}} {{rint|shenzhen|13|na}}
+|-bgcolor="lightgrey"
+|{{stl|SZM|Baihua}}
+|{{large|{{lang|zh-cn|白花}}}}
+|
+|- style = "background:#{{rcr|SZM|18}}; height: 2pt"
+| colspan = "7" |
+|}
+
+==References==
+{{Reflist}}
+{{Shenzhen Metro}}
+
+[[Category:Shenzhen Metro lines]]
+[[Category:Transport infrastructure under construction in China]]

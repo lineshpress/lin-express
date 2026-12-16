@@ -1,0 +1,370 @@
+{{short description|Metro line in Shenzhen, China}}
+{{Infobox rail line
+| name                            = 
+| native_name                     = {{lang-zh|s=九号线|t=九號線|p=Jǐu hào xiàn|j=gau2 hou6 sin3|labels=no}}
+| logo                            = ShenzhenMetroLine9.svg
+| logo_width                      = 100px
+| color                           = {{rcr|SZM|9}}
+| mapcolor                        = {{rcb|SZM|9|box}} Gray (#{{rcr|SZM|9}})
+| image                           = 09A02车驶入下梅林站.jpg
+| image_width                     = 300px
+| image_alt                       = 
+| caption                         = [[CRRC Changchun Railway Vehicles|CRRC Changchun]] train arriving at [[Xiameilin station]]
+| type                            = [[Rapid transit]]
+| system                          = [[Shenzhen Metro]]
+| status                          = Operational
+| locale                          = [[Shenzhen]], [[China]]
+| start                           = {{stl|SZM|Qianwan}}
+| end                             = {{stl|SZM|Wenjin}}
+| stations                        = 32
+| routes                          = 
+| daily_ridership                 = 384,000 (2018 peak)<ref>{{cite news|url=http://news.stnn.cc/fzsjxw/2018/0923/578584.shtml|title=创历史新高！21日深圳地铁总客流量达646.9万人次|publisher=stnn.cc|date=2018-07-21|access-date=2018-10-14|archive-date=2018-10-15|archive-url=https://web.archive.org/web/20181015003025/http://news.stnn.cc/fzsjxw/2018/0923/578584.shtml|url-status=dead}}</ref>
+| close                           = 
+| owner                           = 
+| operator                        = SZMC (Shenzhen Metro Group)
+| character                       = Underground
+| depot                           = Qiaocheng East depot<br/>Bijia Hill stabling yard
+| stock                           = CRRC Changchun (901–951)(6A)
+| linelength                      = {{cvt|36.18|km|mi|2|abbr=on}}
+| tracklength                     = 
+| tracks                          = [[Double-track railway|Double-track]]
+| gauge                           = {{RailGauge|sg|allk=on}}
+| electrification                 = {{1,500 V DC}} ([[overhead lines]])
+| signalling                      = [[SelTrac]] [[CBTC]] [[Moving Block]]
+| speed                           = {{cvt|80|km/h|mph|0|abbr=on}}
+| elevation                       = 
+| website                         = 
+| map                             = {{Line 9 (Shenzhen Metro) RDT}}
+| map_state                       = collapsed
+| open                            = {{Start date and age|2016|10|28|df=y}}
+| lastextension                   = {{start date and age|2019|12|08|df=y}}
+}}
+
+'''Line 9''' of the [[Shenzhen Metro]] opened on 28 October 2016.<ref>{{cite web | url=http://www.sznews.com/news/content/2016-08/27/content_13784066.htm | script-title=zh:深圳地铁7号线和9号线10月底通车 比计划提前两个月 | access-date=27 August 2016 | archive-url=https://web.archive.org/web/20170514044425/http://www.sznews.com/news/content/2016-08/27/content_13784066.htm | archive-date=14 May 2017 | url-status=dead }}</ref> The line runs East–West from [[Qianwan station|Qianwan]] to [[Wenjin station|Wenjin]]. It has 32 stations, including 10 transfer stations and is {{convert|36.18|km|abbr=on}} long, running through the city's districts of Nanshan, Futian and Luohu.
+
+== Naming ==
+Line 9 was previously known as the Meilin line ({{lang-zh|s=梅林线|t=梅林線|p=Méilín Xiàn|j=mui4 lam4 sin3}}), and before that as the Neihuan line ({{lang-zh|s=内环线|t=內環線|p=Nèihuán xiàn|j=noi6 waan4 sin3}}), which means an inner ring line. In December 2011 the name was changed along with the planned alignment.<ref>[http://www.szpl.gov.cn/xxgk/tzgg/othersgg/201112/t20111208_69279.html About name of the station which will be built in Third Phase of Shenzhen Metro] {{Webarchive|url=https://web.archive.org/web/20120214024258/http://www.szpl.gov.cn/xxgk/tzgg/othersgg/201112/t20111208_69279.html |date=2012-02-14 }} (Chinese)</ref>
+
+==Construction==
+Construction of Line 9 started in 2012, with main stations completed in July 2014, other stations in March 2015 with tunnels planned for September 2016 and trial operation for October 2016. [[Shenzhen Metro Line 3 Operations]] was responsible for construction and planning of the line, until their merger with SZMC (Shenzhen Metro Group) in April 2011.
+
+{| class="wikitable" style="border-collapse: collapse; text-align: right;"
+!Segment!!Commencement!!Length!!Station(s)!!Name
+|-
+|style="text-align: left;"| Hongshuwan South — Wenjin
+| 28 October 2016
+| {{convert|25.39|km|mi|2|abbr=on}}<ref name=sz201610>{{cite web|url=http://sz.people.com.cn/n2/2016/1028/c202846-29217394.html|date=2016-10-28|title=深圳地铁7、9号线试运营 轨道网络规模居国内第三|access-date=2019-11-16|archive-date=2020-10-01|archive-url=https://web.archive.org/web/20201001115037/http://sz.people.com.cn/n2/2016/1028/c202846-29217394.html|url-status=dead}}</ref>
+| 22
+|style="text-align: left;"| Phase 1
+|-
+|style="text-align: left;"| Qianwan — Hongshuwan South
+| 8 December 2019<ref>{{cite web|url=http://www.sznews.com/news/content/2019-11/22/content_22650350.htm|date=2019-11-22|access-date=2019-11-22|title=9号线西延线计划12月8日开通，前海至罗湖文锦只需约44分钟|work=深圳新闻网 深圳商报}}</ref>
+| {{convert|10.79|km|mi|2|abbr=on}}<ref>{{cite web|url=https://www.sznews.com/news/content/2018-11/21/content_21227758.htm|date=2018-11-21|title=深圳地铁5号线南延线和9号线西延线具备通车条件啦！}}</ref>
+| 10
+|style="text-align: left;"| Phase 2 (Western extension)
+|}
+
+==Stations==
+{| class="wikitable"
+! colspan="3" | Station name
+! rowspan="2" | Connections
+! rowspan="2" | Nearby bus stops
+! colspan="2" rowspan="2" | Distance<br />{{small|km}}
+! rowspan="2" | Location
+|-
+! colspan="2" | {{small|English}}
+! {{small|Chinese}}
+|- style = "background:#{{rcr|SZM|9}}; height: 2pt"
+| colspan = "8" |
+|-
+| style="background:#87cefa;" |
+|{{stl|SZM|Qianwan}}
+|{{large|{{lang|zh-cn|前湾}}}}
+|{{rint|shenzhen|5}}
+|
+|
+|
+|rowspan=3|[[Nanshan District, Shenzhen|Nanshan]]<br>[[Qianhai]]
+|-
+| rowspan="2" style="background:#87ceeb;" |
+|{{stl|SZM|Menghai}}
+|{{large|{{lang|zh-cn|梦海}}}}
+|
+|
+|
+|
+|-
+|{{stl|SZM|Yihai}}
+|{{large|{{lang|zh-cn|怡海}}}}
+|
+|
+|
+|
+|-
+| style="background:#7fffd4;" |
+|{{stl|SZM|Litchi Orchards}}
+|{{large|{{lang|zh-cn|荔林}}}}
+|
+|
+|
+|
+|rowspan=10|[[Nanshan District, Shenzhen|Nanshan]]
+|-
+| style="background:#87ceeb;" |
+|{{stl|SZM|Nanyou West}}
+|{{large|{{lang|zh-cn|南油西}}}}
+|
+|
+|
+|
+|-
+| style="background:#40e0d0;" |
+|{{stl|SZM|Nanyou}}
+|{{large|{{lang|zh-cn|南油}}}}
+|{{rint|shenzhen|12}}
+|
+|
+|
+|-
+| style="background:#87ceeb;" |
+|{{stl|SZM|Nanshan Book Mall}}
+|{{large|{{lang|zh-cn|南山书城}}}}
+|
+|
+|
+|
+|-
+| style="background:#ffd700;" |
+|{{stl|SZM|Shenzhen University South}}
+|{{large|{{lang|zh-cn|深大南}}}}
+|{{rint|shenzhen|15|na}}
+|
+|
+|
+|-
+| style="background:#20b2aa;" |
+|{{stl|SZM|Yuehaimen}}
+|{{large|{{lang|zh-cn|粤海门}}}}
+|{{rint|shenzhen|13}}
+|
+|
+|
+|-
+| style="background:#87ceeb;" |
+|{{stl|SZM|Hi-Tech South}}
+|{{large|{{lang|zh-cn|高新南}}}}
+|
+|
+|
+|
+|-
+| style="background:#0000cd;" |
+|{{stl|SZM|Hongshuwan South}}
+|{{large|{{lang|zh-cn|红树湾南}}}}
+|{{rint|shenzhen|11}} {{rint|shenzhen|29|na}}
+|
+|0.00
+|0.00
+|-
+| style="background:#87ceeb;" |
+|{{stl|SZM|Shenwan}}
+|{{large|{{lang|zh-cn|深湾}}}}
+|
+|
+|0.85
+|0.85
+|-
+| style="background:#3cb371;" |
+|{{stl|SZM|Shenzhen Bay Park}}
+|{{large|{{lang|zh-cn|深圳湾公园}}}}
+|
+|{{small|80 339 B706 M347 M453 M463 M486 Seaside-leisure Line}}
+|1.50
+|2.35
+|-
+| style="background:#0000cd;" |
+|{{stl|SZM|Xiasha}}
+|{{large|{{lang|zh-cn|下沙}}}}
+|
+|{{small|26 34 63 64 80 103 229 236 337 369 382 E4 E6 E17 E26 E37 H92 M105 M106 M133 M194 M347 M453 M463 M519 N10 Peak-express 16（高快16）Peak-time 1（高峰1） Peak-time 19（高峰19） Peak-time 58（高峰58） Peak-time 70（高峰70） Airport 2（机场2）}}
+|3.45
+|5.80
+|rowspan=9 |[[Futian District|Futian]]
+|-
+| style="background:#c0c0c0;" |
+|{{stl|SZM|Chegongmiao}}
+|{{large|{{lang|zh-cn|车公庙}}}}
+|{{rint|shenzhen|1}} {{rint|shenzhen|7}} {{rint|shenzhen|11}}
+|{{small|21 26 71 79 101 113 202 204 213 222 223 234 303 324 326 338 365 M109 M123 M172 M372 M391 M392 M413 M414 M435 M447 M448 M500 M521 M559 N4 N6 Peak-time 18（高峰18） Peak-time 62（高峰62） Peak-time 119（高峰119）}}
+|1.10
+|6.90
+|-
+| style="background:#1e90ff;"|
+|{{stl|SZM|Xiangmei}}
+|{{large|{{lang|zh-cn|香梅}}}}
+|
+|{{small|21 65 79 107 108 213 215 222 237 325 365 B733 M109 M183 M372 M391 M441 N6}}
+|2.00
+|8.90
+|-
+| style="background:#7fffd4;" |
+|{{stl|SZM|Jingtian}}
+|{{large|{{lang|zh-cn|景田}}}}
+|{{rint|shenzhen|2}} {{rint|shenzhen|8|}}
+|{{small|11 21 38 41 45 73 79 104 213 222 316 323 328 365 B613 E12 M369 M391 M392 N6}}
+|1.35
+|10.25
+|-
+| style="background:#ff4500;" |
+|{{stl|SZM|Meijing}}
+|{{large|{{lang|zh-cn|梅景}}}}
+|
+|{{small|11 12 21 44 58 67 102 201 216 235 334 B613 B689 B912 E18 M203 M204 M222 M240 M312 M358 M364 M390 M398 M460 N12 Peak-time 11（高峰11） Peak-time 22（高峰22） Airport 6（机场6）}}
+|0.90
+|11.15
+|-
+| style="background:#b8da89;" |
+|{{stl|SZM|Xiameilin}}
+|{{large|{{lang|zh-cn|下梅林}}}}
+|
+|{{small|44 45 60 67 201 216 222 324 334 374 B821 B912 M204 M207 M312 M460 N9 Peak-time 19（高峰19）}}
+|0.75
+|11.90
+|-
+| style="background:#34cc99;" |
+|{{stl|SZM|Meicun}}
+|{{large|{{lang|zh-cn|梅村}}}}
+|
+|{{small|44 45 60 67 201 222 324 334 374 B821 M204 M207 M312 M460 N9 Peak-time 19（高峰19）}}
+|1.25
+|13.15
+|-
+| style="background:#f0e68c;" |
+|{{stl|SZM|Shangmeilin}}
+|{{large|{{lang|zh-cn|上梅林}}}}
+|{{rint|shenzhen|4}}
+|{{small|44 45 60 102 201 216 218 222 324 334 374 B821 M204 M312 M460 N9 N12 Peak-time 19（高峰19）}}
+|0.80
+|13.95
+|-
+| style="background:#ffd700;" |
+|{{stl|SZM|Maling}}
+|{{large|{{lang|zh-cn|孖岭}}}}
+|{{rint|shenzhen|10}}
+|{{small|B821}}
+|0.80
+|14.75
+|-
+| style="background:#ffd700;" |
+|{{stl|SZM|Yinhu}}
+|{{large|{{lang|zh-cn|银湖}}}}
+|{{rint|shenzhen|6}}
+|{{small|4 5 7 46 201 207 218 222 336 352 374 393 B614 E11 E24 M193 M203 M240 M358 M360 M364 M435 M437 M454 M460 Dameisha-holiday 2（大梅沙假日2） Peak-time 11（高峰11） Peak-time 13（高峰13） Peak-time 19（高峰19） Peak-time 24（高峰24） Airport 6（机场6）}}
+|2.25
+|17.00
+|rowspan=2 |[[Luohu District|Luohu]]
+|-
+| style="background:#ffe4b5;" |
+|{{stl|SZM|Nigang}}
+|{{large|{{lang|zh-cn|泥岗}}}}
+|
+|{{small|B614}}
+|0.90
+|17.90
+|-
+| style="background:#f4a460;" |
+|{{stl|SZM|Hongling North}}
+|{{large|{{lang|zh-cn|红岭北}}}}
+|{{rint|shenzhen|7}}
+|{{small|5 8 9 23 57 69 79 85 222 237 303 321 323 333 336 375 385 E8 E25 M105 M123 M360 M389 M463 N16 N17 N25 Peak-express 9（高快9） Peak-time 13（高峰13）}}
+|1.15
+|19.05
+|rowspan=4 | Boundary between [[Luohu District|Luohu]] and [[Futian District|Futian]]<ref group="note">Stations located on Hongling Road, which is the boundary of Luohu and Futian districts, with exits in both districts.</ref>
+|-
+| style="background:#ffa500;" |
+|{{stl|SZM|Yuanling}}
+|{{large|{{lang|zh-cn|园岭}}}}
+|
+|{{small|7 9 11 13 79 102 107 111 202 213 320 357 375 377 E12 M203 M329 M370 M401 M414 N25 U1 Peak-express 9（高快9） Peak-time 13（高峰13） Peak-time 25（高峰25）}}
+|0.70
+|19.75
+|-
+| style="background:#b22222;" |
+|{{stl|SZM|Hongling}}
+|{{large|{{lang|zh-cn|红岭}}}}
+|{{rint|shenzhen|3}}
+|{{small|7 10 23 63 64 80 85 108 207 225 393 E8 M152 M183 M360 M401 M463 N6 N10}}
+|0.80
+|20.55
+|-
+| style="background:#6495ed;" |
+|{{stl|SZM|Hongling South}}
+|{{large|{{lang|zh-cn|红岭南}}}}
+|{{rint|shenzhen|11}} (OSI)<br>({{rint|shenzhen|1}} {{rint|shenzhen|2}} {{rint|shenzhen|8|}} {{rint|shenzhen|5|na}} via {{stl|SZM|Grand Theater}})<ref group="note">Out-of-station virtual transfer to Lines 1 and 2 at {{stl|SZM|Grand Theater}}.</ref>
+|{{small|7 8 14 23 29 62 63 75 214 377 395 E25 M152 M360 M383 M401 M463 M482 N10 N14}}
+|1.00
+|21.55
+|-
+| style="background:#ffff80;" |
+|{{stl|SZM|Ludancun}}
+|{{large|{{lang|zh-cn|鹿丹村}}}}
+|
+|{{small|8 38 229 337 366 M401}}
+|0.80
+|22.35
+|rowspan=4|[[Luohu District|Luohu]]
+|-
+| style="background:#ffffff;" |
+|{{stl|SZM|Renmin South}}
+|{{large|{{lang|zh-cn|人民南}}}}
+|{{rint|shenzhen|1}} (via {{stl|SZM|Luohu}})<ref group="note">Out-of-station virtual transfer to Line 1 at {{stl|SZM|Luohu}}.</ref>
+|{{small|1 7 17 38 82 83 97 102 205 306 337 387 N2 N4 N7 N18 Peak-time 73（高峰73）}}
+|0.90
+|23.25
+|-
+| rowspan="2" style="background:#dda0dd;" |
+|{{stl|SZM|Xiangxicun}}
+|{{large|{{lang|zh-cn|向西村}}}}
+|
+|{{small|5 14 69 83 97 229 336 369 381 387 395 E26 M172 M182 M360 N2 N14 N18}}
+|1.00
+|24.25
+|-
+|{{stl|SZM|Wenjin}}
+|{{large|{{lang|zh-cn|文锦}}}}
+|'''Through border control to:''' {{ric|MTR}} {{rcb|MTR|nol|croute}} Man Kam To <small>(proposed)</small>
+|{{small|5 14 69 83 97 229 312 336 381 387 395 E26 M172 M182 M360 M445 N2 N14 N18 Peak-time 97（高峰97）}}
+|0.75
+|25.00
+|- style = "background:#{{rcr|SZM|9}}; height: 2pt"
+| colspan = "8" |
+|}
+
+== Rolling stock ==
+[[File:09A2206长型列车驶出下梅林站.jpg|thumb|Line 9 train leaving [[Xiameilin station]]]]
+In 2014, Shenzhen Metro Group purchased 70 trains (420 carriages) from CNR [[Changchun Railway Vehicles]] for the future [[Line 7, Shenzhen Metro|Line 7]] and Line 9, in which Line 7 will use 41 while Line 9 will use 29.<ref>{{Cite web|url=http://www.sznews.com/news/content/2014-05/13/content_9490804.htm|title=中国北车揽30亿元深圳地铁大单 将装备7号线和9号线_深圳新闻_最全最迅速的深圳资讯—深圳新闻网|website=sznews.com|access-date=2016-06-11|archive-url=https://web.archive.org/web/20150927213010/http://www.sznews.com/news/content/2014-05/13/content_9490804.htm|archive-date=2015-09-27|url-status=dead}}</ref> The first train arrived in mid-March 2016. 17 trains will assume operations when the line first opens to passengers, departing every 6–8 minutes.<ref>{{Cite web|url=http://www.sznews.com/news/content/2015-12/28/content_12663231.htm|title=深圳地铁9号线首列车运抵深圳明年年底通车_深圳新闻_深圳新闻网|website=sznews.com|access-date=2016-06-11|archive-url=https://web.archive.org/web/20160305004019/http://www.sznews.com/news/content/2015-12/28/content_12663231.htm|archive-date=2016-03-05|url-status=dead}}</ref>
+
+{| border=0 style="border: 1px solid #999; background-color:white; text-align:left;font-size:90%"
+|- style="text-align:center; background:#cccccc"
+!Type !!Date of manufacture !!Series !!Sets !!Serial number !!Assembly !!Notes
+|-
+|'''Type A''' ||2015–2016 ||Type A stock ||29||0901-0929||Tc+Mp+M+M+Mp+Tc ||Manufactured by [[CRRC Changchun Railway Vehicles]], CRRC Times traction system
+|-
+|'''Type A''' ||2018–2019 ||Type A stock ||22||0930-0951||Tc+Mp+M+M+Mp+Tc ||Manufactured by [[CRRC Changchun Railway Vehicles]], INVT traction system
+|-
+|}
+
+==Notes==
+{{reflist|group=note}}
+
+==References==
+<references/>
+
+{{Shenzhen Metro}}
+{{Shenzhen Metro stations
+|line9=yes
+}}
+
+[[Category:Shenzhen Metro lines]]
+[[Category:2016 establishments in China]]
+[[Category:Railway lines opened in 2016]]

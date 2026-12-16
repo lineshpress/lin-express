@@ -1,0 +1,256 @@
+{{Short description|Metro line in Shenzhen}}
+{{Infobox rail line
+| name = 
+| other_name = Longping Line (龙坪线)
+| logo = ShenzhenMetroLine16.svg
+| logo_width = 100px
+| color = {{rcr|SZM|16}}
+| mapcolor = {{rcb|SZM|16|box}} Ultramarine Violet (#{{rcr|SZM|16}})
+| image = 坪山围站16号线月台1.jpg
+| image_width = 300px
+| image_alt = 
+| caption = [[Pingshanwei station]]
+| type = [[Rapid transit]]
+| system = [[Shenzhen Metro]]
+| status = In operation
+| locale = [[Shenzhen]], [[China]]
+| start = {{stl|SZM|Yuanshan Xikeng}}
+| end = {{stl|SZM|Tianxin}}
+| stations = 32
+| routes = 1
+| open = {{Start date and age|2022|12|28|df=y}}
+| owner = 
+| operator = SZMC (Shenzhen Metro Group)
+| character = Underground
+| depot = 
+| stock = 
+| linelength = {{cvt|38.66|km|2|abbr=on}}
+| tracklength = 
+| tracks = 
+| gauge = {{Gauge|sg|allk=on}}
+| electrification = {{1,500 V DC}} ([[overhead lines]])
+| signalling = Urbalis 888 [[CBTC]] [[Moving block]]
+| elevation = 
+| speed = {{cvt|80|km/h|abbr=on}}
+| website = 
+| map = {{Line 16 (Shenzhen Metro) RDT}}
+| map_state = collapsed
+}}
+
+[[File:Shenzhen Metro Line 16 Set 1604.jpg|thumb|Line 16 train]]
+'''Line 16''' of the [[Shenzhen Metro]] is a metro line in north-eastern [[Shenzhen]].<ref>{{Cite web|url=http://news.sina.com.cn/o/2018-01-09/doc-ifyqinzt0992891.shtml|title=深圳地铁12、13、14、16等5条线明天开工，5年建成|website=news.sina.com.cn|date=9 January 2018 |access-date=2018-03-07}}</ref> It was opened on 28 December 2022.<ref>{{cite web |title=深圳地铁16号线28日开通运营 城市轨道交通线网规模达559公里|url=https://news.southcn.com/node_54a44f01a2/409f9fd919.shtml|website=news.southcn.com}}</ref><ref>{{cite web|title=深圳地铁16号线建设有新进展|url=http://www.sz.gov.cn/jw/zwgk/jtzx/gzdt/dtdt/201807/t20180704_13524165.htm |website=sz.gov.cn}}</ref><ref>{{cite web|title=Automated Line 16 serves Shenzhen's eastern suburbs|url=https://www.railwaygazette.com/metros/automated-line-16-serves-shenzhens-eastern-suburbs/63318.article|website=Metro Report International|date=2023-01-12|access-date=2023-05-04}}</ref> The initial section runs from [[Universiade station|Universiade]] in Longgang District to Tianxin in Pingshan District. The initial section has 24 stations and the line is 29.2 kilometers long. Phase 2 opened on 28 September 2025 and extended the line from Universiade to {{stl|GZM|Yuanshan Xikeng}}, adding 8 stations and extending the line to 38.66 kilometers.<ref>{{Cite web |date=2022-07-29 |title=深圳地铁16号线二期有新进展 |url=https://sz.citys114.com/jt/2022714/13537.htm |website=citys114 |access-date=2023-04-23}}</ref>
+
+==Stations==
+{| class="wikitable"
+! colspan="3" | Station name
+! rowspan="2" | Connections
+! rowspan="2" | Nearby bus stops
+! rowspan="2" | Location
+|-
+! colspan="2" | {{small|English}}
+! {{small|Chinese}}
+|- style = "background:#{{rcr|SZM|16}}; height: 2pt"
+| colspan = "7" |
+|-
+| style="background:#f2dca1;" |
+|{{stl|SZM|Yuanshan Xikeng}}
+|{{large|{{lang|zh-cn|园山西坑}}}}
+|
+|
+|rowspan="21"|[[Longgang District, Shenzhen|Longgang]]
+|-
+| style="background:#efc08a;" |
+|{{stl|SZM|Anliang}}
+|{{large|{{lang|zh-cn|安良}}}}
+|
+|
+|-
+| rowspan="2" style="background:#ffffff;" |
+|{{stl|SZM|Fukeng}}
+|{{large|{{lang|zh-cn|福坑}}}}
+|
+|
+|-
+|{{stl|SZM|Dakang}}
+|{{large|{{lang|zh-cn|大康}}}}
+|
+|
+|-
+| style="background:#c0e8a1;" |
+|{{stl|SZM|Yuanshan}}
+|{{large|{{lang|zh-cn|园山}}}}
+|
+|
+|-
+| style="background:#c4f5f8;" |
+|{{stl|SZM|Da'an}}
+|{{large|{{lang|zh-cn|大安}}}}
+|
+|
+|-
+| rowspan="2" style="background:#b0c0da;" |
+|{{stl|SZM|Jixi}}
+|{{large|{{lang|zh-cn|吉溪}}}}
+|
+|
+|-
+|{{stl|SZM|Jinyuan}}
+|{{large|{{lang|zh-cn|金源}}}}
+|
+|
+|-
+| rowspan="2" style="background:#ffffff;" |
+|{{stl|SZM|Universiade}}
+|{{large|{{lang|zh-cn|大运}}}}
+|{{rint|shenzhen|3}} {{rint|shenzhen|14}}
+|{{small|351 358 833 923 E23 E33 E34 M219 M229 M239 M266 M294 M303 M317 M318 M322 M357 M359 M360 M396 M446 M547 M593 358-express（358快）Peak-time 146（高峰146）Peak-time 957（高峰957）Dongguan 786（莞786）}}
+|-
+|{{stl|SZM|Universiade Center}}
+|{{large|{{lang|zh-cn|大运中心}}}}
+|
+|{{small|802 923 E5 E6 E27 M139 M229 M315 M317 M318 M360 M386 M446 M447 Peak-express 81（高快81）Dongguan 782（莞782）}}
+|-
+| style="background:#e0d6ca;" |
+|{{stl|SZM|Longcheng Park}}
+|{{large|{{lang|zh-cn|龙城公园}}}}
+|
+|{{small|E25 E27 M139 M229 M230 M318 M320 M360 M386 M446 M447 Peak-express 81（高快81）}}
+|-
+| style="background:#bcd0db;" |
+|{{stl|SZM|Huanggekeng}}
+|{{large|{{lang|zh-cn|黄阁坑}}}}
+|
+|{{small|810 818 833 862 E5 E25 E27 M139 M220 M229 M230 M276 M280 M317 M360 M386 M446 M447 M589 M593 Peak-express 81（高快81）Peak-time 185（高峰185）}}
+|-
+| style="background:#b0c0dA;" |
+|{{stl|SZM|Yuyuan}}
+|{{large|{{lang|zh-cn|愉园}}}}
+|
+|{{small|M230 M276 M317 M361 M446 M458 Peak-time 185（高峰185）}}
+|-
+| style="background:#c5cdb8;" |
+|{{stl|SZM|Huilongpu}}
+|{{large|{{lang|zh-cn|回龙埔}}}}
+|
+|{{small|818 923 B872 E5 M229 M275 M276 M303 M306 M317 M361 M446 M304-clockwise（304顺时针）Peak-express 56（高快56）Peak-time 123（高峰123）Huizhou 208（惠州208）}}
+|-
+| style="background:#e0d6cA;" |
+|{{stl|SZM|Shangjing}}
+|{{large|{{lang|zh-cn|尚景}}}}
+|
+|{{small|M303 M306 M317 M319 M501A M501B Peak-time 185（高峰185）}}
+|-
+| style="background:#b0c0dA;" |
+|{{stl|SZM|Shengping}}
+|{{large|{{lang|zh-cn|盛平}}}}
+|
+|{{small|802 B629 M276 M303 M317 M386 M556 M304-clockwise（304顺时针）}}
+|-
+| style="background:#c5cdb8;" |
+|{{stl|SZM|Longyuan}}
+|{{large|{{lang|zh-cn|龙园}}}}
+|
+|{{small|358 810 M276 M277 M308 M386 M556 358-Express（358快）M304-clockwise（304顺时针）M304-anticlockwise（304逆时针）}}
+|-
+| style="background:#ffffff;" |
+|{{stl|SZM|Shuanglong}}
+|{{large|{{lang|zh-cn|双龙}}}}
+|{{rint|shenzhen|3}}
+|{{small|351 810 811 818 862 E6 E7 E23 E25 E33 E34 M136 M139 M219 M230 M239 M266 M275 M276 M277 M280 M307 M308 M359 M361 M386 M396 M304-clockwise（304顺时针）M305-clockwise（305顺时针）Peak-time 17（高峰17）}}
+|-
+| style="background:#b0c0dA;" |
+|{{stl|SZM|Xintangwei}}
+|{{large|{{lang|zh-cn|新塘围}}}}
+|
+|{{small|802 818 E6 E33 E34 M136 M230 M266 M277 M279 M296 M359 M361 M304-clockwise（304顺时针）M305-clockwise（305顺时针）}}
+|-
+| style="background:#c5cdb8;" |
+|{{stl|SZM|Longdong}}
+|{{large|{{lang|zh-cn|龙东}}}}
+|
+|{{small|802 818 E34 M136 M230 M266 M277 M279 M296 M320 M359 M361 M304-clockwise（304顺时针）}}
+|-
+| style="background:#e0d6cA;" |
+|{{stl|SZM|Baolong Tongle}}
+|{{large|{{lang|zh-cn|宝龙同乐}}}}
+|
+|{{small|802 818 E34 M136 M266 M277 M279 M288 M296 M359 M361 M395}}
+|-
+| rowspan="2" style="background:#ffffff;" |
+|{{stl|SZM|Pingshan}}
+|{{large|{{lang|zh-cn|坪山}}}}
+|{{rint|cn|rail|link=Shenzhen East railway station}} [[Shenzhen Pingshan railway station|IFQ]]<br>{{RouteBox|Pingshan SkyShuttle Line 1|Line 1 (Pingshan SkyShuttle)|#888888}}
+|{{small|802 915 939A 939B 963 978 B760 B923 M288 M293 M308 M317 M325 M359 M426 M427 M440 M443 M478 M479 M480 M497 M546-clockwise（546顺时针）M546-anticlockwise（546逆时针）Pingmei-holiday-express（坪梅假日快线）}}
+|rowspan=11|[[Pingshan District, Shenzhen|Pingshan]]
+|-
+|{{stl|SZM|Xinhe}}
+|{{large|{{lang|zh-cn|新和}}}}
+|{{rint|shenzhen|19|na}}
+|{{small|B923}}
+|-
+| style="background:#c5cdb8;" |
+|{{stl|SZM|Liuhe}}
+|{{large|{{lang|zh-cn|六和}}}}
+|
+|{{small|818 939A 939B 941 963 964 978 B811 E34 M136 M277 M279 M296 M325 M357 M361 M368 M434 M443 M447 M480 M564}}
+|-
+| style="background:#ffffff;" |
+|{{stl|SZM|Pingshanwei}}
+|{{large|{{lang|zh-cn|坪山围}}}}
+|{{rint|shenzhen|14}}
+|{{small|366 833 915 941 963 964 978 B760 E22 M136 M277 M288 M295 M296 M325 M326 M361 M434 M439 M443 M479 M564 M575 M546-clockwise（546顺时针）M546-anticlockwise（546逆时针）}}
+|-
+| style="background:#b0c0dA;" |
+|{{stl|SZM|Pinghuan}}
+|{{large|{{lang|zh-cn|坪环}}}}
+|
+|{{small|818 915 939A 939B 964 B760 M143 M279 M357 M479 M480 M564 M575 M546-clockwise（546顺时针）M546-anticlockwise（546逆时针）}}
+|-
+| style="background:#c5cdb8;" |
+|{{stl|SZM|Dongjiang Column Memorial Hall}}
+|{{large|{{lang|zh-cn|东纵纪念馆}}}}
+|{{RouteBox|Pingshan SkyShuttle Line 1|Line 1 (Pingshan SkyShuttle)|#888888}}
+|{{small|818 939A 939B 964 M143 M279 M357 M479 M564 M571 M575 M546-clockwise（546顺时针）M546-anticlockwise（546逆时针）}}
+|-
+| style="background:#e0d6cA;" |
+|{{stl|SZM|Shabo}}
+|{{large|{{lang|zh-cn|沙壆}}}}
+|
+|{{small|818 939A 939B E17 M151 M279 M357 M426 M564 M546-clockwise（546顺时针）M546-anticlockwise（546逆时针）Peak-time 175（高峰175）}}
+|-
+| style="background:#c5cdb8;" |
+|{{stl|SZM|Yanzihu}}
+|{{large|{{lang|zh-cn|燕子湖}}}}
+|
+|{{small|818 939A 939B M151 M279 M294 M357 M426 M564 M576}}
+|-
+| style="background:#b0c0dA;" |
+|{{stl|SZM|Shijing}}
+|{{large|{{lang|zh-cn|石井}}}}
+|
+|{{small|939A 939B E17 M151 M294 M440 M576}}
+|-
+| style="background:#ffffff;" |
+|{{stl|SZM|Technology University}}
+|{{large|{{lang|zh-cn|技术大学}}}}
+|
+|{{small|939A 939B E17 M151 M189 M296}}
+|-
+| style="background:#e0d6cA;" |
+|{{stl|SZM|Tianxin}}
+|{{large|{{lang|zh-cn|田心}}}}
+|
+|{{small|939A 939B M189 M296 M440 Dayawan 138B（大亚湾138B）}}
+|- style = "background:#{{rcr|SZM|16}}; height: 2pt"
+| colspan = "7" |
+|}
+
+==References==
+{{Reflist}}
+{{Shenzhen Metro}}
+{{Shenzhen Metro stations|line16=yes}}
+
+[[Category:Shenzhen Metro lines]]
+[[Category:Transport infrastructure under construction in China]]
+[[Category:Railway lines opened in 2022]]
+[[Category:2022 establishments in China]]

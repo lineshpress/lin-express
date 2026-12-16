@@ -1,0 +1,346 @@
+{{Short description|Metro line in Shenzhen, China}}
+{{Infobox rail line
+| name        =
+| other_name  = Eastern Express Line<br />({{lang-zh|first=s|s=东部快线|t=東部快線|p=Dōngbù Kuàixiàn|j=Dung1 Bou6 Faai3 Sin3|labels=no}})
+| logo        = ShenzhenMetroLine14.svg
+| logo_width  = 100px
+| color       = {{rcr|SZM|14}}
+| mapcolor    = {{rcb|SZM|14|box}} [[Gold (color)|Gold]] (#{{Rcr|SZM|14}})
+| image       = 深圳沙田站_站台_14号线_(20221028).jpg
+| image_width = 300px
+| image_alt   =
+| caption     = [[Shatian station]]
+| type        = [[Rapid transit]]
+| system      = [[Shenzhen Metro]]
+| status      = In operation
+| locale      = [[Shenzhen]], [[Guangdong]], [[China]]
+| start       = {{stl|SZM|Gangxia North}}
+| end         = {{stl|SZM|Shatian}}
+| stations    = 18
+| routes      = 1
+| daily_ridership   = 
+| open        = {{Start date and age|2022|10|28|df=y}}
+| close       = 
+| owner       = 
+| operator    = SZMC (Shenzhen Metro Group)
+| character   = Underground
+| depot       = Ang'e Depot<br/>Fuxin Stabling Yard
+| stock       = CRRC Changchun (1401–1444)
+| linelength  = {{cvt|50.34|km||abbr=on}}<ref name=sz14-1>{{cite web|url=https://www.sznews.com/news/content/2022-06/02/content_25167696.htm|title=深圳14号线来啦！坪山加入地铁群聊}}</ref>
+| tracklength = 
+| signalling  = [[CBTC]]
+| tracks     = [[Double-track railway|Double-track]]
+| gauge       = {{Gauge|sg|allk=on}} 
+| electrification          = {{1,500 V DC}} ([[overhead lines]])
+| elevation   = 
+| speed       = {{cvt|120|km/h|abbr=on}}
+| website     =
+| map         = {{Line 14 (Shenzhen Metro) RDT}}
+| map_state   = collapsed
+}}
+
+'''Line 14''' of the [[Shenzhen Metro]] is a [[rapid transit]] line in [[Shenzhen]].<ref>{{cite web |script-title=zh:深圳地铁14号线最新规划（开工开通+站点+线路图+进展）|url=http://jt.sz.bendibao.com/news/2017113/798313.htm?cirsid=7b719a87dc52ed12d832116b09400908|publisher=Bendibao.com|language=Chinese|date=9 January 2018}}</ref><ref>{{Cite web|url=http://news.sina.com.cn/o/2018-01-09/doc-ifyqinzt0992891.shtml |script-title=zh:深圳地铁12、13、14、16等5条线明天开工，5年建成|website=news.sina.com.cn|access-date=2018-03-07}}</ref> It runs southwest–northeast from {{stl|SZM|Gangxia North}} in [[Futian District]] to {{stl|SZM|Shatian}} in [[Pingshan District, Shenzhen|Pingshan District]].<ref>{{cite news |script-title=zh:深圳地铁14号线惠州段取消?发改局:报批程序调整|url=http://news.163.com/17/0113/06/CAL0B6A800018AOP.html|publisher=NetEase News|date=13 January 2017|language=Chinese}}</ref><ref>{{Cite web|url=http://news.wenweipo.com/2016/04/07/IN1604070048.htm|title=深圳地鐵14號線延伸至惠州 - 快訊-文匯網|website=news.wenweipo.com|language=zh-HK|access-date=2018-08-13}}</ref> Line 14 is envisioned as an urban express line with higher operating top speeds and wider stop spacings, additionally Line 14 serves as the relief line to the congested [[Line 3 (Shenzhen Metro)|Line 3]]. The line is equipped with [[automatic train operation]] using high capacity 8 car type A trains.<ref>{{Cite web|url=http://ilonggang.sznews.com/lgnews/content/2018-08/07/content_21058089.htm|title=地铁14号线将采用无人驾驶 项目预计2022年竣工_龙岗新闻网|website=ilonggang.sznews.com|access-date=2018-08-13}}</ref> To improve journey times a number of express and direct express runs (which only run bound for Gangxia North in the AM peak) were introduced in December 2022.<ref>{{Cite web |title=单程39分钟！深圳地铁14号线推出"大站快车"_深圳24小时_深新闻_奥一网 |url=https://sz.oeeee.com/html/202212/15/1317008.html |access-date=2022-12-16 |website=sz.oeeee.com}}</ref>
+
+==Opening timeline==
+{| class="wikitable" style="border-collapse: collapse; text-align: right;"
+!Segment!!Commencement!!Length!!Station(s)!!Name
+|-
+|style="text-align: left;"| Gangxia North — Shatian
+| 28 October 2022
+| {{convert|50.34|km|mi|2|abbr=on}}<ref name=SZ14P1>{{cite web|url=http://www.yndtjj.com/yaowen/20221028/2830221.html|title="两线三枢纽"开通！深圳首条地铁14号线今日正式迎客|date=2022-10-28|quote=地铁14号线起于岗厦北枢纽，延伸至沙田站，线路全长50.34公里}}</ref>
+| 18
+|style="text-align: left;"| Initial phase
+|}
+
+==Stations==
+{| class="wikitable"
+! colspan="3" |'''Service Route'''
+! colspan="3" | Station name
+! rowspan="2" | Connections
+! rowspan="2" | Nearby bus stops
+! colspan="2" rowspan="2" | Distance<br />{{small|km}}
+! rowspan="2" | Location
+|-
+!L
+!D
+!E
+! colspan="2" | {{small|English}}
+! {{small|Chinese}}
+|- style="background:#{{rcr|SZM|14}}" |
+| colspan = "11" |
+|-
+| style="text-align:center;" |●
+| style="text-align:center;" |●
+| style="text-align:center;" |●
+| style="background:#ffffff;" |
+|{{stl|SZM|Gangxia North}}
+|{{large|{{lang|zh-cn|岗厦北}}}}
+|{{rint|shenzhen|2}} {{rint|shenzhen|8|}} {{rint|shenzhen|10}} {{rint|shenzhen|11}}
+|{{small|101 113 204 223 303 320 326 M102 M103 M106 M133 M190 M447 M448 Peak-express 47（高快47）Peak-express 60（高快60）Peak-time 3（高峰3）Peak-time 49（高峰49）Peak-time 119（高峰119）Peak-time 221（高峰221）}}
+|0.0
+|0.0
+| rowspan="2" |[[Futian District, Shenzhen|Futian]]
+|-
+| style="text-align:center;"|●
+| style="text-align:center;"|●
+| style="text-align:center;"|●
+| style="background:#f2c75c;" |
+|{{stl|SZM|Huangmugang}}
+|{{large|{{lang|zh-cn|黄木岗}}}}
+|{{rint|shenzhen|7}}
+|{{small|11 12 58 111 216 222 323 E5 E11 M194 M202 M203 M207 M213 M224 M329 M401 M417 M453 M454 M588}}
+|2.8
+|2.8
+|-
+| style="text-align:center;"|●
+| style="text-align:center;"|↑
+| style="text-align:center;"|▲
+| rowspan="3" style="background:#ffffff;" |
+|{{stl|SZM|Luohu North}}
+|{{large|{{lang|zh-cn|罗湖北}}}}
+|{{rint|shenzhen|17|na}}<br>''{{rint|cn|rail|link=Luohu North railway station}} [[Luohu North railway station|Luohu North]]'' (U/C)
+|{{small|M140 M482}}
+|4.0
+|6.8
+|rowspan=1|[[Luohu District, Shenzhen|Luohu]]
+|-
+| style="text-align:center;"|●
+| style="text-align:center;"|●
+| style="text-align:center;"|●
+|{{stl|SZM|Buji}}
+|{{large|{{lang|zh-cn|布吉}}}}
+|{{rint|shenzhen|3}} {{rint|shenzhen|5}}<br>{{rint|cn|rail|link=Shenzhen East railway station}} [[Shenzhen East railway station|BJQ]]
+|{{small|8 85 321 322 357 366 371 376 977 980 M139 M172 M183 M192 M194 M224 M239 M244 M265 M267 M271 M272 M273 M283 M295 M311 M329 M358 M403 M404 M406 M408 M414 M415 M485 M541 M588 M589 Wutong-Hill 2（梧桐山2）}}
+|2.8
+|9.6
+|rowspan=9|[[Longgang District, Shenzhen|Longgang]]
+|-
+| style="text-align:center;"|●
+| style="text-align:center;"|↑
+| style="text-align:center;"|●
+|{{stl|SZM|Shiyaling}}
+|{{large|{{lang|zh-cn|石芽岭}}}}
+|{{rint|shenzhen|17|na}}
+|{{small|322 977 B741 M150 M192 M203 M224 M227 M273 M281 M300 M301 M311 M324 M329 M363 M402 M403 M404 M491 M508 M547 M565 M589 Peak-time 183（高峰183）}}
+|3.6
+|13.2
+|-
+| style="text-align:center;"|●
+| style="text-align:center;"|↑
+| style="text-align:center;"|●
+| style="background:#DCD9B6;" |
+|{{stl|SZM|Liuyue North}}
+|{{large|{{lang|zh-cn|六约北}}}}
+|
+|{{small|8 61 979 M190 M229 M266 M324 Peak-time 29（高峰29）Dameisha-holiday 2（大梅沙假日2）}}
+|4.3
+|17.5
+|-
+| style="text-align:center;"|●
+| style="text-align:center;"|↑
+| style="text-align:center;"|●
+| style="background:#ffffff;" |
+|{{stl|SZM|Silian}}
+|{{large|{{lang|zh-cn|四联}}}}
+|
+|{{small|906 B916 M208 M229 M466 M563 M570 Dongguan 781（莞781）}}
+|2.2
+|19.7
+|-
+| style="text-align:center;"|●
+| style="text-align:center;"|↑
+| style="text-align:center;"|▲
+| style="background:#dcd9b6;" |
+|{{stl|SZM|Aobei}}
+|{{large|{{lang|zh-cn|坳背}}}}
+|
+|{{small|Anliang 930（930安良线）}}
+|3.2
+|22.9
+|-
+| style="text-align:center;"|●
+| style="text-align:center;"|●
+| style="text-align:center;"|●
+| style="background:#ffffff;" |
+|{{stl|SZM|Universiade}}
+|{{large|{{lang|zh-cn|大运}}}}
+|{{rint|shenzhen|3}} {{rint|shenzhen|16}}
+|{{small|351 358 Express-358 833 923 E23 E33 E34 M219 M229 M239 M266 M294 M303 M317 M318 M322 M357 M359 M360 M396 M446 M547 M593 Peak-time 146（高峰146）Peak-time 957（高峰957）Dongguan 786（莞786）}}
+|2.7
+|25.6
+|-
+| style="text-align:center;"|●
+| style="text-align:center;"|↑
+| style="text-align:center;"|<nowiki>|</nowiki>
+| style="background:#d4f457;" |
+|{{stl|SZM|Zhangbei}}
+|{{large|{{lang|zh-cn|嶂背}}}}
+|
+|{{small|B867}}
+|3.2
+|28.8
+|-
+| style="text-align:center;"|●
+| style="text-align:center;"|↑
+| style="text-align:center;"|●
+| rowspan="2" style="background:#dcd9b6;" |
+|{{stl|SZM|Nanyue}}
+|{{large|{{lang|zh-cn|南约}}}}
+|
+|{{small|B910 B912 B913 M220 M303 M308 M322 M357 M394 M447 M458 M466 M304-clockwise（304顺时针）M546-clockwise（546顺时针）}}
+|3.1
+|31.9
+|-
+| style="text-align:center;"|●
+| style="text-align:center;"|↑
+| style="text-align:center;"|<nowiki>|</nowiki>
+|{{stl|SZM|Baolong}}
+|{{large|{{lang|zh-cn|宝龙}}}}
+|
+|{{small|B922 M220 M308 M317 M322 M447 M458 M546-clockwise（546顺时针）}}
+|2.1
+|34.0
+|-
+| style="text-align:center;"|●
+| style="text-align:center;"|↑
+| style="text-align:center;"|●
+| style="background:#d6ffa3;" |
+|{{stl|SZM|Jinlong}}
+|{{large|{{lang|zh-cn|锦龙}}}}
+|{{rint|shenzhen|19|na}}
+|{{small|366 833 941 A5 B678 M143 M220 M288 M294 M295 M325 M326 M439 M447 M480 M546-clockwise（546顺时针）M546-anticlockwise（546逆时针）Pingmei-holiday-express（坪梅假日快线）}}
+|4.4
+|38.4
+|rowspan=6|[[Pingshan District, Shenzhen|Pingshan]]
+|-
+| style="text-align:center;"|●
+| style="text-align:center;"|↑
+| style="text-align:center;"|●
+| style="background:#ffffff;" |
+|{{stl|SZM|Pingshanwei}}
+|{{large|{{lang|zh-cn|坪山围}}}}
+|{{rint|shenzhen|16}}
+|{{small|366 833 915 941 963 964 978 B760 E22 M136 M277 M288 M295 M296 M325 M326 M361 M434 M439 M443 M479 M564 M575 M546-clockwise（546顺时针）M546-anticlockwise（546逆时针）}}
+|1.6
+|40.0
+|-
+| style="text-align:center;"|●
+| style="text-align:center;"|↑
+| style="text-align:center;"|<nowiki>|</nowiki>
+| rowspan="2" style="background:#d6ffa3;" |
+|{{stl|SZM|Pingshan Square}}
+|{{large|{{lang|zh-cn|坪山广场}}}}
+|
+|{{small|366 833 915 941 963 964 939A 939B 978 B760 B923 B935 E22 E34 M288 M295 M296 M325 M326 M361 M434 M439 M440 M443 M479 M497 M575 Pingmei-holiday-express（坪梅假日快线）}}
+|1.2
+|41.2
+|-
+| style="text-align:center;"|●
+| style="text-align:center;"|↑
+| style="text-align:center;"|<nowiki>|</nowiki>
+|{{stl|SZM|Pingshan Center}}
+|{{large|{{lang|zh-cn|坪山中心}}}}
+|{{rint|shenzhen|19|na}} {{RouteBox|Pingshan SkyShuttle Line 1|Line 1 (Pingshan SkyShuttle)|#888888}}
+|{{small|366 978 B935 E34 M136 M325 M326 M361 M422 M434 M478}}
+|1.1
+|42.3
+|-
+| style="text-align:center;"|●
+| style="text-align:center;"|↑
+| style="text-align:center;"|<nowiki>|</nowiki>
+| rowspan="2" style="background:#dcd9b6;" |
+|{{stl|SZM|Kengzi}}
+|{{large|{{lang|zh-cn|坑梓}}}}
+|
+|{{small|366 978 B675 B938 B950 E22 E34 M136 M293 M295 M297 M361 M384 M396 M427 M434 M478}}
+|4.6
+|46.9
+|-
+| style="text-align:center;"|●
+| style="text-align:center;"|●
+| style="text-align:center;"|●
+|{{stl|SZM|Shatian}}
+|{{large|{{lang|zh-cn|沙田}}}}
+|
+|{{small|B761 B961 E34 M136 M187 M361 M427 M434 M478 M571 Peak-time 151（高峰151）Dayawan 266（大亚湾266）Dayawan 268（大亚湾268）Huiyang 7（惠阳7）Huiyang 163（惠阳163）Huiyang 168B（惠阳168B）Shenhui 2（深惠7）Shenhui 2-branch（深惠2支）}}
+|3.4
+|50.3
+<!--|-bgcolor="lightgrey"
+|{{stl|SZM|Baiyun}}
+|{{large|{{lang|zh-cn|白云}}}}
+|
+|{{small|}}
+|
+|
+|rowspan=5|[[Huiyang District|Huiyang]]<br />{{small|([[Huizhou]])}}
+|-bgcolor="lightgrey"
+|{{stl|SZM|Caoyang}}
+|{{large|{{lang|zh-cn|草洋}}}}
+|
+|{{small|}}
+|
+|
+|-bgcolor="lightgrey"
+|{{stl|SZM|Kaicheng}}
+|{{large|{{lang|zh-cn|开城}}}}
+|
+|{{small|}}
+|
+|
+|-bgcolor="lightgrey"
+|{{stl|SZM|Huizhou South Railway Station}}
+|{{large|{{lang|zh-cn|惠州南}}}}
+|{{rint|cn|rail|link=Huizhou South railway station}} [[Huizhou South railway station|KNQ]]
+|{{small|}}
+|
+|
+|-bgcolor="lightgrey"
+|{{stl|SZM|Xinqiao}}
+|{{large|{{lang|zh-cn|新桥}}}}
+|
+|{{small|}}
+|
+|-->
+|- style = "background:#{{rcr|SZM|14}}; height: 2pt"
+| colspan = "11" |
+|}
+
+== Future extension ==
+A future extension to [[Xiangmihu West station|Xiangmihu West]] is still under planning. It will be located one stop beyond {{stl|Shenzhen Metro|Gangxia North}}.
+{| class="wikitable"
+! colspan="2" | Station name
+! rowspan="2" | Connections
+! rowspan="2" | Location
+|-
+! {{small|English}}
+! {{small|Chinese}}
+|- style="background:#{{rcr|SZM|14}}; height: 2pt"
+| colspan="4" |
+|-bgcolor="lightgrey"
+|{{stl|SZM|Xiangmihu West}}
+|{{large|{{lang|zh-cn|香蜜湖西}}}}
+|{{rint|shenzhen|20|na}} {{rint|shenzhen|22|na}}
+|[[Futian, Shenzhen|Futian]]
+|-bgcolor="lightgrey"
+|- style="background:#{{rcr|SZM|14}}; height: 2pt"
+| colspan="4" |
+|}
+
+==Rolling stock==
+[[File:Shenzhen Metro Line 14 Set 1430.jpg|thumb|Line 14 train]]
+Line 14 will use 44 sets of Size A subway trains in eight car sets (no. 1401–1444) with a maximum speed of {{convert|120|km/h|0|abbr=on}}. Line 14 use automatic train operation with GoA4 construction standard.
+{| border=0 style="border: 1px solid #999; background-color:white; text-align:left;font-size:90%"
+|- align="center" bgcolor=#cccccc
+!Type !!Date of manufacture !!Series !!Sets !!Serial number !!Assembly !!Notes
+|-
+|'''Type A''' ||2020 - 2021||A-size stock ||44||1401-1444||Tc+Mp+M+Mp+M+M+Mp+Tc||Manufactured by [[CRRC Changchun Railway Vehicles]]
+|}
+
+==References==
+{{Reflist}}
+{{Shenzhen Metro}}
+{{Shenzhen Metro stations|line14=yes}}
+
+[[Category:Shenzhen Metro lines]]
+[[Category:2022 establishments in China]]
+[[Category:Railway lines opened in 2022]]

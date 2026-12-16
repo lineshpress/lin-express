@@ -1,0 +1,356 @@
+{{Short description|Metro line in Shenzhen, China}}
+{{for|the branch of Line 6|Line 6 Branch (Shenzhen Metro)}}
+
+{{Infobox rail line
+| name                            = 
+| logo                            = ShenzhenMetroLine6.svg
+| logo_width                      = 100px
+| color                           = {{rcr|SZM|6}}
+| mapcolor                        = {{rcb|SZM|6|box}} [[Aquamarine (color)|Aquamarine]] (#{{rcr|SZM|6}})
+| image                           = CRRC Nanjing Puzhen 06A5106 EMU.jpg
+| image_width                     = 300px
+| image_alt                       = 
+| caption                         = [[Guangming station]]
+| type                            = [[Rapid transit]]
+| system                          = [[Shenzhen Metro]]
+| status                          = In operation
+| locale                          = [[Shenzhen]], [[China]]
+| start                           = {{stl|Shenzhen Metro|Science Museum}}
+| end                             = {{stl|Shenzhen Metro|Songgang}}
+| stations                        = 27
+| routes                          = 
+| daily_ridership                 = 
+| close                           = 
+| owner                           = 
+| operator                        = SZMC (Shenzhen Metro Group)
+| character                       = Underground and elevated
+| depot                           = Changzhen depot<br />Minle Stabling Yard
+| stock                           = CRRC Puzhen (601-651)(6 cars, type A)
+| linelength                      = {{cvt|49.4|km|mi|1|abbr=on}}<ref name=sznews201908>{{cite web|url=https://www.sznews.com/news/content/2019-08/30/content_22431788.htm|date=2019-08-30|title=地铁6号线全线贯通 明年年中光明通地铁}}</ref>
+| tracklength                     = 
+| tracks                          = [[Double-track railway|Double-track]]
+| gauge                           = {{RailGauge|sg|allk=on}}
+| electrification                 = {{1,500 V DC}} [[third rail]] ([[overhead line]]s with same voltage installed in depot)
+| speed                           = {{cvt|100|km/h|mph|0|abbr=on}}
+| signalling                      = Urbalis 888 [[CBTC]] [[Moving block]]
+| elevation                       = 
+| website                         = 
+| map                             = {{Line 6 (Shenzhen Metro) RDT}}
+| map_state                       = collapsed
+| open                            = {{Start date and age|2020|8|18|df=y}}<ref name=szmetro1>{{cite web|url=https://mp.weixin.qq.com/s/CaNWPObKXN-OrSdIVJ8o-A|work=Shenzhen Metro|date=2020-08-16|title=官宣！深圳地铁6、10号线8月18日开通初期运营}}</ref>
+}}
+
+'''Line 6''' ({{zh|s=六号线|t=六號線|p=Liùhào Xiàn}}), also known as the '''Guangming line''' ({{zh|s=光明线|t=光明線|p=Guāngmíng Xiàn}}) of the [[Shenzhen Metro]] is in operation. Line 6 is part of the Phase III expansion of the Shenzhen Metro with a construction time frame scheduled for 2015–2019.<ref name="地铁6号线主体工程开工---深圳特区报">{{Cite web|url=http://sztqb.sznews.com/html/2015-08/26/content_3320145.htm|script-title=zh:地铁6号线主体工程开工---深圳特区报|website=sztqb.sznews.com|access-date=2016-12-11|archive-url=https://web.archive.org/web/20161220232439/http://sztqb.sznews.com/html/2015-08/26/content_3320145.htm|archive-date=2016-12-20|url-status=dead}}</ref>
+
+The first phase of Line 6 has a length of {{convert|37.6|km|abbr=on}} and a total of 20 stations.<ref name=sznews201908 /> It connects [[Songgang station|Songgang]] to [[Shenzhen North station]]. The southern extension has a length of {{convert|11.8|km|abbr=on}} and 7 stations,<ref name=sznews201908 /> from [[Shenzhen North station]] to [[Science Museum station]]. Construction of the first phase started in 2012,<ref>{{cite web|url=http://www.shenzhen-standard.com/2011/05/11/new-metro-lines-to-start-construction-in-september/| title=New Metro Lines to Start Construction in September| last=Sasin| first=Jasmin| publisher=Shenzhen Standard| access-date=23 January 2014| date=11 May 2011}}</ref> with both the original line and south extension opened on 18 August 2020.<ref name=szmetro1 /><ref name="地铁6号线项目连续梁顶推成功 预计在2020年6月开通">{{cite web|url=http://www.sznews.com/news/content/2018-10/10/content_21129572.htm|title=地铁6号线项目连续梁顶推成功 预计在2020年6月开通|date=2018-10-10}}</ref><ref>{{Cite web| url=http://wb.sznews.com/html/2014-12/31/content_3110239.htm| script-title=zh:地铁6号线10号线预计2019年通车---深圳晚报| website=wb.sznews.com| access-date=11 June 2016| date=31 December 2014| language=zh-hans| archive-url=https://web.archive.org/web/20160303225348/http://wb.sznews.com/html/2014-12/31/content_3110239.htm| archive-date=3 March 2016| url-status=dead}}</ref> It is the second metro line in Shenzhen with an operating speed of over {{convert|100|km/h|abbr=on}}. [[Guangming station]] (formerly known as Cuihu) will have provision for interchange with [[Dongguan Rail Transit]] [[Line 1 (Dongguan Rail Transit)|Line 1]] which is also under construction.<ref name=":1">{{Cite web|url=http://shenzhen.sysu.edu.cn/content/304|script-title=zh:大手笔！明日深圳5条新地铁齐开工，6号线直通中大深圳校区|website=中山大学|access-date=2018-07-15|archive-url=https://web.archive.org/web/20180621170708/http://shenzhen.sysu.edu.cn/content/304|archive-date=2018-06-21|url-status=dead}}</ref><ref>{{Cite web|url=http://news.sznews.com/content/2012-05/26/content_6778686_2.htm|script-title=zh:深莞惠城际轨道联网指日可待_焦点新闻_深圳新闻网|last=黄淳|website=news.sznews.com|access-date=2016-12-11|archive-url=https://web.archive.org/web/20131213010756/http://news.sznews.com/content/2012-05/26/content_6778686_2.htm|archive-date=2013-12-13|url-status=dead}}</ref> It is envisioned to serve as an interchange with [[Line 1 (Dongguan Rail Transit)|Line 1]] and [[Line 4 (Dongguan Rail Transit)|Line 4]] of the [[Dongguan Rail Transit]] system.
+<!--As with [[Line 4 (Shenzhen Metro)|Line 4]], Line 6 may be operated by Hong Kong [[MTR Corporation (Shenzhen)]].<ref>{{Cite web|url=http://www.sznews.com/news/content/2015-05/27/content_11662300_2.htm |script-title=zh:地铁6号线全线长37.7公里 港铁参建获30年经营权_深圳新闻_深圳新闻网|website=www.sznews.com|access-date=2017-02-24}}</ref>-->
+
+== History ==
+Line 6 had a planning history of over 20 years with major design changes along the way. In the 1994 "Shenzhen Urban Passenger Transport Master Plan", Line 6 was a metro line proposed to start from [[Bao'an International Airport]] to Songgang, with a line length of about {{convert|15|km|abbr=on}}. It was envisioned as an extension of the still under planning [[Line 1, Shenzhen Metro|Line 1]] to connect the industrial and manufacturing centers of the then [[Bao'an District|Bao'an County]] with the Bao'an Airport and the [[Special economic zone|Special Economic Zones]] of Shenzhen. At the time Bao'an was not part of the Shenzhen [[Special economic zones of China|Special Economic Zone]], the purpose of Line 6 was to promote the development into Bao'an's western corridor and the northern industrial hinterland by extending the reach of the Shenzhen Metro.<ref>Liu Wen ({{lang|zh-hans|刘文)}}. {{lang|zh-hans|香港地铁建设和运营管理研究及对深圳地铁的借鉴. 国际性城市成功管理经验研究. 深圳市涉外培训领导小组}}. 2000: 97.</ref>
+
+In 2001, Line 6 was proposed to be extended south to [[Xixiang Subdistrict]] and east to [[Gongming Subdistrict]] creating a {{convert|37.5|km|abbr=on}} long line with 16 stations. At that point the alignment of Line 6 bears more resemblance to today's [[Line 11, Shenzhen Metro|Line 11]]. By 2003, Line 6 was again redesigned into a {{convert|51.8|km|abbr=on}}, 15 station, commuter railway in a "∩" shape connecting the Airport with [[Longhua District, Shenzhen|Longhua District]] via [[Songgang Subdistrict|Songgang]]. With the eastern leg of the "∩" replacing one of the then proposed [[Line 4, Shenzhen Metro|Line 4]] branches, the other which remained a section of Line 4 heading to [[Qinghu Station|Qinghu]].<ref>{{Cite book|url=http://www.docin.com/p-363241927.html |script-title=zh:深圳城市轨道交通近中期发展综合规划}}</ref> In 2003, The line was again redesigned back into a metro line from [[Shenzhen North Railway Station]] to Songgang with a length of {{convert|37.2|km|abbr=on}}, and 19 stations with a branch line north to Dongguan. This is the first incarnation of Line 6 that resembles its alignment today.<ref>{{Cite web |url=http://www.szpl.gov.cn/main/zsgg/200707090211042.shtml |script-title=zh:深圳市规划和国土资源委员会 |author=Zhu Qibiao (朱启标) |website=www.szpl.gov.cn |access-date=2016-12-11 |archive-url=https://web.archive.org/web/20150801051135/http://www.szpl.gov.cn/main/zsgg/200707090211042.shtml |archive-date=2015-08-01 |url-status=dead }}</ref>
+
+In 2011, an additional station, Cuihu (formerly called Lilin), was added between the Guangming Center station and Guangming North station. This was done in anticipation for interchange with [[Dongguan Rail Transit]] [[Line 1, Dongguan Rail Transit|Line 1]] which will now take over the branch line to Dongguan.<ref name=":0">{{Cite web|url=http://barb.sznews.com/html/2012-04/11/content_1997902.htm|script-title=zh:地铁6号线拟直通市中心---宝安日报多媒体数字报刊平台|website=barb.sznews.com|access-date=2016-12-11|archive-url=https://web.archive.org/web/20131220125315/http://barb.sznews.com/html/2012-04/11/content_1997902.htm|archive-date=2013-12-20|url-status=dead}}</ref> In order to promote better transport integration and economic development between Dongguan and Shenzhen with the relevant departments of the two cities working together in rail transit planning.<ref>{{Cite web|url=http://szsb.sznews.com/html/2013-08/08/content_2580496.htm|script-title=zh:规划建设区域轨道交通网络---深圳商报多媒体数字报刊平台|website=szsb.sznews.com|access-date=2016-12-11|archive-url=https://web.archive.org/web/20170810095014/http://szsb.sznews.com/html/2013-08/08/content_2580496.htm|archive-date=2017-08-10|url-status=dead}}</ref> During the construction of Line 4 in 2007 to 2011, [[Shangtang Station]] reserved space for extra platforms and tracks for [[cross-platform interchange]] with Line 6. The station was to be rearranged to accommodate Line 6 when it was being constructed. In addition, Line 4's Longhua depot had supports built with decks designed for Line 6 to run over it. In 2012, Line 6 north of Shenzhen North Station was realigned one block east, dropping the plan to use all these provisions.<ref>{{cite journal |author1=Liu Shixiong (刘世雄) |author2=Chen Fugui (陈福贵) |script-title=zh:深圳地铁6号线运营成本测算研究 |journal=现代城市轨道交通 [Modern Urban Rail Transit] |year=2013 |issue=1}}</ref>
+
+On April 10, 2012, [[Longhua District, Shenzhen|Longhua District]] government held a symposium rail transit construction and the Shenzhen Urban Planning and Land Resources Committee issued the "Shenzhen rail transit planning (revision)".<ref>{{Cite web|url=http://www.szpl.gov.cn/xxgk/tzgg/csghgg/201211/t20121119_77581.htm|script-title=zh:深圳市规划和国土资源委员会|website=www.szpl.gov.cn|access-date=2016-12-12|archive-url=https://web.archive.org/web/20121128001251/http://www.szpl.gov.cn/xxgk/tzgg/csghgg/201211/t20121119_77581.htm|archive-date=2012-11-28|url-status=dead}}</ref> This revised Phase III plan showed that Line 6 will extend further south into central Shenzhen with six new stations, and an additional length of 11.5 kilometers. The Shenzhen Metro Phase III approved by the National Development and Reform Commission does not include the south extension of Line 6. However, in order to reduce the need for passengers heading to the city center to transfer into the already overcrowded Line 4, approval for the southern extension of Line 6 parallel to Line 4 was fast tracked. This extension will improve connectivity, by providing a direct line between Guangming and the city center, and provide relief for the congested Line 4 heading to and from Shenzhen North Station.<ref name=":0" /> 
+
+A spur to [[Guangmingcheng railway station]] was considered during the planning stage. This spur would have split off from line 6 at a junction just south of [[Changzhen station]] and then extend 3km along Guangqiao road to Guangmingcheng railway station possibly with an intermediate station at Guangbu road. The spur was dropped during the planning stage and it was decided that Guangmingcheng railway station would be served instead by lines 13 and 6b but it was nevertheless decided to future proof line 6 to potentially allow the spur to be added at a later date. This future proofing included space reserved at Guangmingcheng station and the partial construction on line 6 of the junction just south of Changzhen station. 
+[[File:Line 6 spur junction.jpg|thumb|The unused spur line junction just south of Changzhen station.  ]]
+
+== Construction ==
+In 2010 the Shenzhen government and [[MTR Corporation]] signed a memorandum of cooperation on the construction operation of Line 6 for 30 years under the [[Build–operate–transfer|BOT]] procurement strategy, similar to Line 4.<ref>{{Cite web|url=http://szsb.sznews.com/html/2014-05/23/content_2883064.htm |script-title=zh:港铁参与建设地铁6号线---深圳商报多媒体数字报刊平台|website=szsb.sznews.com|access-date=2016-12-11}}</ref><ref>{{Cite web|url=http://www.mtrsz.com.cn/files/20110224/SZNL050.pdf |script-title=zh:港鐵簡訊|publisher=[[MTR Shenzhen]] }}</ref> Funding was approved in April 2013 and construction of the first phase from Shenzhen North Station to Songgang officially started on August 25, 2015, with completion by June 2020.<ref name="地铁6号线主体工程开工---深圳特区报"/> However, due to later negotiation failures between the two parties, Shenzhen Metro Corporation took over the project themselves without the BOT contract as planned.
+
+A notable feature of the project is the section of Line 6 that crosses over Line 4 between [[Hongshan station (Shenzhen Metro)|Hongshan]] and [[Shangtang Station|Shangtang]] stations. The angle between the alignments of the two lines is only 11.3°. This means there is significant overlap between the elevated structures of both lines and Line 6 will need to span 100 meters in length order to cross over Line 4. This will be done with a large [[cable-stayed bridge]] supported by a single 92 meter high main pier and a bridge length of 140 meters. Making it the first cable-stayed bridge for a metro line for the Shenzhen Metro.<ref>{{Cite web|url=http://www.cutv.com/v2/2015-8-26/G15fgfffhgjjfknijigt2h.shtml|script-title=zh:地铁6号线：打入第一根试桩 - 第一现场 - 城市联合网络电视台|website=www.cutv.com|access-date=2016-12-11|archive-url=https://web.archive.org/web/20150923212028/http://www.cutv.com/v2/2015-8-26/G15fgfffhgjjfknijigt2h.shtml|archive-date=2015-09-23|url-status=dead}}</ref>
+
+Construction of the Shenzhen section of [[Dongguan Rail Transit]] [[Line 1 (Dongguan Rail Transit)|Line 1]] started in 2018 as part of [[Shenzhen metro|Shenzhen Metro]]'s Phase IV expansion known as the "Line 6 branch line project".<ref name=":1" />
+
+==Service routes==
+* {{stl|SZM|Science Museum}} — {{stl|SZM|Songgang}} (Before 11:00 PM)
+* {{stl|SZM|Science Museum}} — {{stl|SZM|Yangtai Mountain East}} (Working days peak hours only)
+* {{stl|SZM|Science Museum}} — {{stl|SZM|Changzhen}} (From 11:00 PM to 11:30 PM)
+* {{stl|SZM|Songgang}} — {{stl|SZM|Meilinguan}} (From 11:00 PM to 11:30 PM)
+
+== Stations ==
+* '''M''' - main line services (Before 11:00 PM)
+* '''S1''' - Short line services 1 (From 11:00 PM to 11:30 PM)
+* '''S2''' - Short line services 2 (From 11:00 PM to 11:30 PM)
+{| class="wikitable"
+! rowspan="2" | M
+! rowspan="2" | S1
+! rowspan="2" | S2
+! colspan="3" | Station name
+! rowspan="2" | Connections
+! rowspan="2" | Nearby bus stops
+! colspan="2" rowspan="2" | Distance<br>{{small|km}}
+! rowspan="2" | Location
+|-
+! colspan="2" | {{small|English}}
+! {{small|Chinese}}
+|- style="background:#{{rcr|SZM|6}}; height: 2pt"
+| colspan = "11" |
+|-
+| align="center" |●|| align="center" |  || align="center" |●
+| style="background:#ffffff;" |
+|{{stl|SZM|Songgang}}
+|{{large|{{lang|zh-cn|松岗}}}}
+|{{rint|shenzhen|11|}} {{rint|shenzhen|12}}
+|{{small|B900 B933 B941 B980 M178 M255 M291 M490 M494 M512 M513}}
+|
+|
+| rowspan="3" |[[Bao'an District, Shenzhen|Bao'an]]
+|-
+| align="center" |●|| align="center" |  || align="center" |●
+| rowspan="2" style="background:#deb887;" |
+|{{stl|SZM|Xitou}}
+|{{large|{{lang|zh-cn|溪头}}}}
+|
+|{{small|B980 M494 M512 M513}}
+|
+|
+|-
+| align="center" |●|| align="center" |  || align="center" |●
+|{{stl|SZM|Songgang Park}}
+|{{large|{{lang|zh-cn|松岗公园}}}}
+|
+|{{small|Dongguan 241（莞241）}}
+|
+|
+|-
+| align="center" |●|| align="center" |  || align="center" |●
+| rowspan="3" style="background:#ffffff;" |
+|{{stl|SZM|Shutianpu}}
+|{{large|{{lang|zh-cn|薯田埔}}}}
+|
+|
+|
+|
+| rowspan="10" |[[Guangming District|Guangming]]
+|-
+| align="center" |●|| align="center" |  || align="center" |●
+|{{stl|SZM|Heshuikou}}
+|{{large|{{lang|zh-cn|合水口}}}}
+|
+|
+|
+|
+|-
+| align="center" |●|| align="center" |  || align="center" |●
+|{{stl|SZM|Gongming Square}}
+|{{large|{{lang|zh-cn|公明广场}}}}
+|{{rint|shenzhen|13}}
+|{{small|B978 E19 M218 M234 M256 M337 M490 M548 Peak-time 121（高峰121）}}
+|
+|
+|-
+| align="center" |●|| align="center" |  || align="center" |●
+| style="background:#008000;" |
+|{{stl|SZM|Honghuashan}}
+|{{large|{{lang|zh-cn|红花山}}}}
+|
+|
+|
+|
+|-
+| align="center" |●|| align="center" |  || align="center" |●
+| rowspan="5" style="background:#ffffff;" |
+|{{stl|SZM|Loucun}}
+|{{large|{{lang|zh-cn|楼村}}}}
+|
+|{{small|720 B975 E15}}
+|
+|
+|-
+| align="center" |●|| align="center" |  || align="center" |●
+|{{stl|SZM|Science Park}}
+|{{large|{{lang|zh-cn|科学公园}}}}
+|
+|
+|
+|
+|-
+| align="center" |●|| align="center" |  || align="center" |●
+|{{stl|SZM|Guangming}}
+|{{large|{{lang|zh-cn|光明}}}}
+|{{rint|Shenzhen|6B}}
+|
+|
+|
+|-
+| align="center" |●|| align="center" |  || align="center" |●
+|{{stl|SZM|Guangming Street}}
+|{{large|{{lang|zh-cn|光明大街}}}}
+|
+|{{small|720 B949 B963 E39 M166 M206 M356 M451 M525 M532 M596 Peak-express 33（高快33） Hongqiao Park-holiday 1（虹桥公园假日1） Hongqiao Park-holiday 2（虹桥公园假日2） Dongguan 747（莞747）}}
+|
+|
+|-
+| align="center" |●|| align="center" |●|| align="center" |●
+|{{stl|SZM|Fenghuang Town}}
+|{{large|{{lang|zh-cn|凤凰城}}}}
+|{{rint|shenzhen|13}}
+|{{small|B926 B967 B971 B977 E39 M337 M356 M387 M451 M462 M525 M529 NA6 Peak-express 33（高快33） Peak-time 167（高峰167） Hongqiao Park-holiday 1（虹桥公园假日1） Dongguan 747（莞747）}}
+|
+|
+|-
+| align="center" |●|| align="center" |●|| align="center" | 
+| style="background:#deb887;" |
+|{{stl|SZM|Changzhen}}
+|{{large|{{lang|zh-cn|长圳}}}}
+|
+|{{small|B926 B947 B959 B971 B979 M218 M356 M451}}
+|
+|
+|-
+| align="center" |●|| align="center" |●|| align="center" | 
+| rowspan="5" style="background:#ffffff;" |
+|{{stl|SZM|Shangwu}}
+|{{large|{{lang|zh-cn|上屋}}}}
+|{{rint|shenzhen|13}}
+|{{small|316 767 B934 B986 M379 M551 M582 Peak-express 49（高快49） Peak-express 51（高快51）}}
+|
+|
+| rowspan="2" |[[Bao'an District, Shenzhen|Bao'an]]
+|-
+| align="center" |●|| align="center" |●|| align="center" | 
+|{{stl|SZM|Guantian}}
+|{{large|{{lang|zh-cn|官田}}}}
+|
+|{{small|316 789 791 882 E18 M145 M193 M233 M257 M262 M310 M341 M378 M379 M395 M548 M551 M582 Peak-express 31（高快31） Peak-time 43（高峰43） Peak-time 45（高峰45）}}
+|
+|
+|-
+| align="center" |●|| align="center" |●|| align="center" | 
+|{{stl|SZM|Yangtai Mountain East}}
+|{{large|{{lang|zh-cn|阳台山东}}}}
+|
+|{{small|624 882 B606 B906 E12 E34 E36 E40 M193 M233 M244 M262 M301 M310 M352 M370 M378 M379 M415 M420 M462 M548 Peak-time 43（高峰43） Peak-time 45（高峰45）}}
+|
+|
+| rowspan="6" |[[Longhua District, Shenzhen|Longhua]]
+|-
+| align="center" |●|| align="center" |●|| align="center" | 
+|{{stl|SZM|Yuanfen}}
+|{{large|{{lang|zh-cn|元芬}}}}
+|
+|{{small|612 624 882 E36 E40 M193 M233 M244 M310 M340 M341 M352 M378 M379 M415 M462 M548}}
+|
+|
+|-
+| align="center" |●|| align="center" |●|| align="center" | 
+|{{stl|SZM|Shangfen}}
+|{{large|{{lang|zh-cn|上芬}}}}
+|
+|{{small|M156 M204 M301 M341 M415 M420 M462 Peak-time 92（高峰92）}}
+|
+|
+|-
+| align="center" |●|| align="center" |●|| align="center" | 
+| style="background:#d2691e;" |
+|{{stl|SZM|Hongshan}}
+|{{large|{{lang|zh-cn|红山}}}}
+|{{rint|shenzhen|4}}
+|{{small|43 B917A B917B M115 M130 M204 M352 M379 M381 M420 Peak-time 21（高峰21）}}
+|
+|
+|-
+| align="center" |●|| align="center" |●|| align="center" | 
+| style="background:#20b2aa;" |
+|{{stl|SZM|Shenzhen North}}
+|{{large|{{lang|zh-cn|深圳北站}}}}
+|{{rint|shenzhen|4}} {{rint|shenzhen|5}} {{rint|cn|rail|link=Shenzhen North railway station}} [[Shenzhen North railway station|IOQ]]
+|{{small|75 81 B917A E7 E11 E22 M130 M207 M217 M225 M299 M300 M339 M340 M341 M347 M352 M353 M354 M363 M365-anticlockwise（M365外环） M385 M393 M405 M459 M462 M477 M566 M567 M572 M579 M597 Peak-time 120（高峰120） Peak-time 137（高峰137）}}
+|
+|
+|-
+| align="center" |●|| align="center" |●|| align="center" | 
+| style="background:#008000;" |
+|{{stl|SZM|Meilinguan}}
+|{{large|{{lang|zh-cn|梅林关}}}}
+|{{rint|shenzhen|4}} (via [[Minle station (Shenzhen Metro)|Minle]])
+|{{small|7 34}}
+|
+|
+|-
+| align="center" |●|| align="center" |●|| align="center" | 
+| style="background:#005f94;" |
+|{{stl|SZM|Hanling}}
+|{{large|{{lang|zh-cn|翰岭}}}}
+|
+|
+|
+|
+|[[Futian District, Shenzhen|Futian]]
+|-
+| align="center" |●|| align="center" |●|| align="center" | 
+| style="background:#ffd700;" |
+|{{stl|SZM|Yinhu}}
+|{{large|{{lang|zh-cn|银湖}}}}
+|{{rint|shenzhen|9}}
+|{{small|4 5 218 236 B614 E11 M137 M152 M198 M203 M358 M364 M417 M437 M454 M476 M584 Peak-time 33（高峰33） Peak-time 221（高峰221）}}
+|
+|
+|[[Luohu District, Shenzhen|Luohu]]
+|-
+| align="center" |●|| align="center" |●|| align="center" | 
+| style="background:#daa520;" |
+|{{stl|SZM|Bagualing}}
+|{{large|{{lang|zh-cn|八卦岭}}}}
+|{{rint|shenzhen|7}}
+|{{small|4 323 E5 E10 M152 M198 M584 Peak-time 33（高峰33）}}
+|
+|
+| rowspan="4" |[[Futian District, Shenzhen|Futian]]
+|-
+| align="center" |●|| align="center" |●|| align="center" | 
+| style="background:#ffff80;" |
+|{{stl|SZM|Sports Center}}
+|{{large|{{lang|zh-cn|体育中心}}}}
+|
+|{{small|4 8 11 12 58 111 216 222 323 357 E5 E11 M138 M198 M203 M207 M213 M329 M401 M584 Peak-time 29（高峰29） Peak-time 33（高峰33）}}
+|
+|
+|-
+| align="center" |●|| align="center" |●|| align="center" | 
+| style="background:#ffc0cb;" |
+|{{stl|SZM|Tongxinling}}
+|{{large|{{lang|zh-cn|通新岭}}}}
+|{{rint|shenzhen|3}}
+|{{small|4 8 9 10 12 13 64 65 80 108 123 202 207 225 303 375 383 393 B622 K105 M370 M389 M476 M481 N6 N17}}
+|
+|
+|-
+| align="center" |●|| align="center" |●|| align="center" | 
+| style="background:#1e90ff;" |
+|{{stl|SZM|Science Museum}}
+|{{large|{{lang|zh-cn|科学馆}}}}
+|{{rint|shenzhen|1}}
+|{{small|3 4 14 23 29 62 75 104 111 113 204 215 223 357 377 B930 M102 M106 M112 M133 M190 M192 M202 M383 M584 NA1 Peak-express 60（高快60） Peak-time 29（高峰29）}}
+|
+|
+|- style="background:#{{rcr|SZM|6}}; height: 2pt"
+| colspan="11" |
+|}
+
+===Branch===
+{{main|Line 6 Branch (Shenzhen Metro)}}
+
+Despite being nominally the branch of Line 6, it is actually a separate line, whose color, train type and train numbers are all separated from those of the main line. The section from Shenzhen University of Advanced Technology to Guangming opened on 28 November 2022,<ref>{{Cite web|url=https://news.dayoo.com/gzrbrmt/202209/15/158545_54357143.htm|script-title=zh:深圳：下月起将陆续新开通5条地铁线|last=杨洪权|website=news.dayoo.com|access-date=2022-09-15}}</ref> and the section from Guangming to Guangmingcheng opened on 28 September 2025.<ref>{{cite news |title=深圳地铁6号线支线二期9月28日开通运营 |trans-title=The second phase of Shenzhen Metro Line 6 branch line will open on September 28 |url=http://iguangming.sznews.com/content/2025-09/25/content_31702023.htm |access-date=28 September 2025 |date=25 September 2025}}</ref>
+
+==Rolling stock==
+[[File:CRRC Nanjing Puzhen 06A5106 EMU.jpg|thumb|Line 6 train]]
+{| border=0 style="border: 1px solid #999; background-color:white; text-align:left;font-size:90%"
+|- align="center" bgcolor=#cccccc
+!Type !!Date of manufacture !!Series !!Sets !!Serial number !!Assembly !!Notes
+|-
+|'''Type A''' ||2019–2020 ||A-size stock ||51||0601-0651||Tc+Mp+M+M+Mp+Tc ||Manufactured by [[CRRC Nanjing Puzhen]]
+|-
+|}
+
+== References ==
+{{reflist}}
+{{Shenzhen Metro}}
+{{Shenzhen Metro stations|line6=yes}}
+
+[[Category:Shenzhen Metro lines]]
+[[Category:Railway lines opened in 2020]]
+[[Category:2020 establishments in China]]

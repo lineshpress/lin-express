@@ -1,0 +1,277 @@
+{{Short description|Metro line in Guangzhou, China}}
+{{Infobox rail line
+| box_width       = 
+| name            = Line 22
+| other_name      = South station express line ({{zh|s=南站快线}})
+| logo            = GZM_Line_22_icon.svg
+| logo_width      = 100px
+| color           = {{rcr|GZM|22}}
+| mapcolor        = {{rcb|GZM|22|box}} [[Orange-red]] (#{{rcr|GZM|22}})
+| image           = Platform 1, Shiguanglu Station, Guangzhou Metro 20220404.jpg
+| image_width     = 300px
+| caption         = Platform of [[Shiguanglu station|Shiguanglu Station]]
+| type            = [[Rapid transit]]
+| system          = {{rint|guangzhou|metro}} [[Guangzhou Metro]]
+| status          = Opened
+| locale          = [[Panyu, Guangzhou|Panyu]] and [[Liwan, Guangzhou|Liwan]] districts<br> [[Guangzhou]], [[Guangdong]]
+| start           = {{stl|GZM|Fangcun}}
+| end             = {{stl|GZM|Panyu Square}}
+| stations        = 8
+| routes          = 1
+| daily_ridership = 60,200 (2025 daily average)<ref>{{cite news | url=https://huacheng.gz-cmc.com:443/pages/2026/06/08/3b8253162b0a46e1a10becbbb0d52298.html|title=Guangzhou Metro's passenger volume increased by 4.87% year-on-year last year, with three lines experiencing double-digit growth.|publisher = Guangzhou Daily New Flower City | date = 30 August 2026 }}</ref>
+| open            = {{Start date and age|2022|3|31|df=yes}} (Panyu Square—Chentougang section)
+| close           = 
+| owner           = [[Guangzhou|City of Guangzhou]]
+| operator        = [[Guangdong Intercity]]<br />(Wholly-owned subsidiary of [[Guangzhou Metro Corporation]])
+| character       = Underground
+| stock           = 
+| linelength      = {{convert|18.2|km|mi||abbr=on}} (Panyu Square—Chentougang section)<ref name=yc /><br />{{convert|30.8|km|mi||abbr=on}}<ref name=gzmtr>{{cite web|url=https://www.gzmtr.com/ygwm/gsgk/jsgk/|date=2021-04-12|title=广州市轨道交通新线建设概况及进展|access-date=2021-04-28|archive-date=2022-06-15|archive-url=https://web.archive.org/web/20220615152313/https://www.gzmtr.com/ygwm/gsgk/jsgk/|url-status=dead}}</ref> (full Phase 1)
+| tracklength     = 
+| gauge           = {{RailGauge|sg}}
+| electrification = {{25 kV 50 Hz}} [[Overhead line|overhead catenary]]
+| speed           = {{convert|160|km/h|mph|0|abbr=on}}<ref>{{cite web|title=广州最高规格地铁——18号线、22号线计划2020年建成|url=http://jt.gz.bendibao.com/news/2017323/229083.shtml|publisher=bendibao.com|language=zh|date=25 July 2017}}</ref>
+| elevation       = 
+| map             = {{Line 22 (Guangzhou Metro) RDT}}
+| map_state       = collapsed
+}}
+[[File:Guangzhou Metro D train(Line22) at Dazhou Depot.jpg|240px|thumb|right|Line 22 train]]
+[[File:GZMTRLine22InScale.png|360px|thumb|right|Line 22 drawn to scale]]
+'''Line 22''' of the [[Guangzhou Metro]] ({{zh|first=j|s=广州地铁22号线|t=廣州地鐵22號線|j={{kCantonese|廣州地鐵二十二號線|tone=sup}}|p=Guǎngzhōu Dìtiě Èrshí'èr Hào Xiàn}}) is a partially open [[rapid transit]] express line in [[Guangzhou]] with trains operating up to {{convert|160|km/h|mph|0|abbr=on}}.<ref>{{Cite news|url =http://news.dayoo.com/guangzhou/201512/22/139995_45684383.htm|title =壕气！投三千来亿，广州未来15年新建15条地铁线|date =2015-12-22|newspaper =[[Guangzhou Daily]]|url-status =dead|archive-url =https://web.archive.org/web/20151223155548/http://news.dayoo.com/guangzhou/201512/22/139995_45684383.htm|archive-date =2015-12-23}}</ref><ref>{{Cite news|url = http://gz.southcn.com/content/2015-12/22/content_139383442.htm|title = 广州新一轮地铁规划将杀到 15条线路详解|date = 2015-12-22|newspaper = [[Southern Daily]]|archive-url = https://web.archive.org/web/20160304215726/http://gz.southcn.com/content/2015-12/22/content_139383442.htm|archive-date = 2016-03-04|url-status = dead}}</ref> The current Phase 1 runs between {{stl|GZM|Panyu Square}} and {{stl|GZM|Fangcun}}, passing {{stl|GZM|Guangzhou South}} in [[Panyu District]] and {{stl|GZM|Xilang}} and {{stl|GZM|Fangcun}} in [[Liwan District]] in a north-south direction. Currently, there are train attendants on board each train. In the future, trains will operate fully driverless [[GoA4]] mode when sufficient reliability from the signaling system has been confirmed.<ref>{{Cite web |title=大灣區GBA新聞：屏幕提示擁擠度 車廂分冷氣級數 - 20220413 - 港聞 |url=https://news.mingpao.com/pns/%e6%b8%af%e8%81%9e/article/20220413/s00002/1649786984242/%e5%a4%a7%e7%81%a3%e5%8d%80gba%e6%96%b0%e8%81%9e-%e5%b1%8f%e5%b9%95%e6%8f%90%e7%a4%ba%e6%93%81%e6%93%a0%e5%ba%a6-%e8%bb%8a%e5%bb%82%e5%88%86%e5%86%b7%e6%b0%a3%e7%b4%9a%e6%95%b8 |access-date=2022-04-13 |website=明報新聞網 - 每日明報 daily news |language=zh-hant}}</ref>
+
+==Service==
+===Route===
+The line currently runs from Panyu Square to Fangcun. It was originally planned to interline with Line 18 south of Panyu Square, and track connections remain at Panyu Square to allow this. 
+
+The line is an express subway line using 8 car Type D trains with an operating speed of {{convert|160|km/h|mph|0|abbr=on}}.<ref>{{Cite web |title=详细页 |url=http://www.gzggzy.cn/cms/wz/view/index/layout3/index.jsp?siteId=1&channelId=503&infoId=2018428 |access-date=2020-06-12 |website=www.gzggzy.cn |archive-date=2021-03-29 |archive-url=https://web.archive.org/web/20210329083919/http://www.gzggzy.cn/cms/wz/view/index/layout3/index.jsp?siteId=1&channelId=503&infoId=2018428 |url-status=dead}}</ref> There is provision for future express services, with passing loops at some stations.
+
+== History ==
+
+=== Phase 1 ===
+Phase 1 of Line 22 received planning approval in March 2017 as part of the ''Guangzhou Urban Rail Transit Phase III Construction Plan (2017-2023)'', running from Wanqingsha in [[Nansha, Guangzhou|Nansha District]] to Bai'etan (now renamed {{stl|GZM|Fangcun}} to match the Line 1 station<ref>{{Cite web |date=2020-07-06 |title=关于公开征求对市轨道交通十八、二十二号线工程车站名称意见的公告 |trans-title=Announcement on soliciting opinions on the names of the stations for the Metro Line 18 and Line 22 projects |url=http://mzj.gz.gov.cn/hdjlpt/yjzj/result/5104 |archive-url=https://web.archive.org/web/20230624065431/http://mzj.gz.gov.cn/hdjlpt/yjzj/result/5104 |archive-date=24 June 2023 |access-date=6 February 2025 |website=Guangzhou Civil Affairs Bureau |language=zh-Hans}}</ref>) in [[Liwan, Guangzhou|Liwan District]]. It was proposed the southern section between Wanqingsha and Panyu Square would interline with [[Line 18 (Guangzhou Metro)|Line 18]], however this did not eventuate and that section opened with Line 18 only.<ref>{{Cite web |last=广州地铁 |date=2018-07-02 |title=广州市城市轨道交通第三期建设规划（2017-2023年） |trans-title=Guangzhou Urban Rail Transit Phase III Construction Plan (2017-2023) |url=http://www.gzmtr.com/ygwm/gsgk/xxjs/201807/t20180702_57693.html |url-status=dead |archive-url=https://web.archive.org/web/20201110143712/http://www.gzmtr.com/ygwm/gsgk/xxjs/201807/t20180702_57693.html |archive-date=2020-11-10 |access-date=2025-12-27 |website=广州地铁官方网站}}</ref><ref>{{Cite web |date=2021-01-20 |title=定了！地铁18号线、22号线首通段计划明年6月通车_广州日报大洋网 |url=https://news.dayoo.com/guangzhou/202004/07/139995_53267894.htm |url-status=dead |archive-url=https://web.archive.org/web/20210120170016/https://news.dayoo.com/guangzhou/202004/07/139995_53267894.htm |archive-date=20 January 2021 |access-date=2022-01-05 |website=}}</ref>
+
+Phase 1 eventually was split into two stages:
+{| class="wikitable" style="border-collapse: collapse; text-align: right;"
+!Name
+!Segment!!Commencement!!Length!!Station(s)
+|-
+| rowspan="2" | Phase 1
+| style="text-align: left;" | Chentougang — Panyu Square
+| 31 March 2022<ref name="southcn20220330">{{Cite news |last=Jiang Chang |date=2022-03-31 |title=1st section of Guangzhou metro Line 22 opens on March 31 |url=https://www.newsgd.com/node_5c070fdd03/a8adc0d867.shtml |work=GDToday}}</ref>
+| {{convert|18.2|km|mi||abbr=on}}<ref name="yc">{{cite web |date=2021-02-20 |title=广州地铁18号线陇枕停车场首次迎接"活力橙" |url=https://news.ycwb.com/2021-02/20/content_1487877.htm |quote=广州市2021年十件民生实事显示，2021年广州将力争开通试运营地铁18号线先通段（万顷沙-冼村，58.3公里）、22号线先通段（番禺广场-陈头岗，18.2公里）}}</ref>
+| 4
+|-
+| style="text-align: left;" | Fangcun — Chentougang
+| 29 December 2025<ref name=":1">{{Cite web |last=Guangzhou Metro |title=定了！二十二号线后通段12月29日开通 |trans-title=It is set! Line 22 Later Stage opens December 29 |url=https://mp.weixin.qq.com/s/B7XQYKoB6HKuSyo8qFGXIg |access-date=26 December 2025 |website=Weixin Official Accounts Platform}}</ref>
+| {{convert|11.5|km|mi||abbr=on}}<ref name=":1" />
+| 4
+|}
+
+== Future ==
+According to the long-term plan (2029–2051), Line 22 will be expanded both to the north and south from its current termini. The north extension will head to {{stl|GZM|Airport North}} in [[Huadu District]] of [[Guangzhou]] while the southern extension will connect to [[Guangmingcheng railway station]] in [[Shenzhen]], becoming an express line "connecting sea, land and air" with a total length of {{convert|128.8|km|4=2|abbr=}}. The average passenger flow of the line when complete is predicted to exceed one million passengers per day.<ref name=":0">{{Cite web |title=大灣區GBA新聞：灣區最快地鐵 廣州南30分鐘到南沙 22號線首段通車 5分鐘抵港人聚居祈福新村 - 20220413 - 港聞 |url=https://news.mingpao.com/pns/%e6%b8%af%e8%81%9e/article/20220413/s00002/1649786982698/%e5%a4%a7%e7%81%a3%e5%8d%80gba%e6%96%b0%e8%81%9e-%e7%81%a3%e5%8d%80%e6%9c%80%e5%bf%ab%e5%9c%b0%e9%90%b5-%e5%bb%a3%e5%b7%9e%e5%8d%9730%e5%88%86%e9%90%98%e5%88%b0%e5%8d%97%e6%b2%99-22%e8%99%9f%e7%b7%9a%e9%a6%96%e6%ae%b5%e9%80%9a%e8%bb%8a-5%e5%88%86%e9%90%98%e6%8a%b5%e6%b8%af%e4%ba%ba%e8%81%9a%e5%b1%85%e7%a5%88%e7%a6%8f%e6%96%b0%e6%9d%91 |access-date=2022-04-13 |website=明報新聞網 - 每日明報 daily news |language=zh-hant}}</ref>
+
+===North extension===
+The North extension of Line 22 will be {{convert|41.1|km|4=2|abbr=on}} in length with 10 new stations and be fully underground.<ref name="1822N">{{cite web |date=2021-08-25 |title=广州地铁18、22号线北延段有新进展 |url=http://www.gz.gov.cn/zwfw/zxfw/jtfw/content/post_7735463.html |quote=广州地铁22号线北延段，线路起于芳村站（不含），止于机场北站，线路长约41.1公里，全地下敷设。新建10座车站}}</ref> The north extension will directly connect Guangzhou Baiyun Airport while passing through Guangzhou Railway Station and Guangzhou Baiyun Railway Station.<ref name=":0" /> On December 31, 2021, the North Extension started construction.<ref>{{Cite web|title=芳村至白云机场城际项目正式动工！未来广州市中心与机场30分钟互达_广州日报大洋网|url=https://news.dayoo.com/guangzhou/202112/31/139995_54155133.htm|access-date=2022-01-05|website=news.dayoo.com}}</ref> 
+
+=== South extension ===
+In 2019, [[Dongguan]] municipal government proposed Line 22 to be extended east beyond Panyu Square to [[Nansha Subdistrict]] and cross the [[Shiziyang|Shiziyang Channel]] into Dongguan and beyond to Shajing Town in northern [[Bao'an District]], [[Shenzhen]].<ref>{{Cite web|title=南沙未来已来!地铁22号线直通东莞,与深圳地铁18号线连接-广州搜狐焦点|url=https://gz.focus.cn/zixun/545f880247cd702e.html|access-date=2022-01-05|website=gz.focus.cn}}</ref><ref>{{Cite web |date=2020-08-08 |title=这条"地铁"，把穗佛莞连起来！_ |url=http://www.timedg.com/2020-08/06/21140542.shtml |access-date=2022-01-05 |website= |archive-url=https://web.archive.org/web/20200808094613/http://www.timedg.com/2020-08/06/21140542.shtml |archive-date=8 August 2020 |url-status=dead}}</ref> In 2020, Guangzhou Metro began soliciting bids to further investigate the extension of Line 22 into Dongguan and Shenzhen.<ref>{{Cite web|date=2020-10-13|title=粤港澳大湾区线网优化客流预测专题比选公告|url=https://gf.gzggzy.cn/gz1/M00/09/70/CsUnsV-BCDSAYlYPAAmn9woieiM052.pdf|website=广州公共资源交易中心}}</ref> The first section of this extension a {{convert|58.5|km|4=2|abbr=}} segment from Panyu Square to [[Chang'an, Dongguan]] were officially included in Guangdong's 14th Five Year Plan in 2021 with provisions for future extension and connection with the [[Shenzhen Metro]].<ref>{{Cite web|title=广州市交通运输"十四五"规划|url=http://jtj.gz.gov.cn/attachment/6/6981/6981953/7822200.pdf|website=广州市交通运输局}}</ref><ref>{{Cite web|title="十四五"时期广州拟建9条地铁_广州日报大洋网|url=https://news.dayoo.com/guangzhou/202110/10/139995_54075095.htm|access-date=2022-01-05|website=news.dayoo.com}}</ref> The extension to Shenzhen will connect Qingsheng, Jiaomen, Nansha Passenger Port, cross the Pearl River Estuary and extend to Dongguan and finally connect to Shenzhen Guangmingcheng High-speed Railway Station.<ref name=":0" />
+
+When complete a number of different services and express and local stopping patterns will be operated, including Shenzhen/Dongguan to Baiyun Station, Nansha Passenger Ferry Terminal to Baiyun Airport North, Nansha Passenger Port to {{stl|GZM|Huachengjie}}, etc.<ref>{{Cite web|title=白云机场45分钟到南沙！18号线北延段、22号线北延段最新曝光_广州日报大洋网|url=https://news.dayoo.com/guangzhou/202107/07/139995_53984045.htm|access-date=2022-01-05|website=news.dayoo.com}}</ref>
+
+==Stations==
+;Legend:
+{{Color box|#ffffff|border=darkgray}} - Opened<br />{{Color box|lightgray|border=darkgray}} - Under construction
+
+{| class="wikitable"
+! rowspan="2" | Section
+! rowspan="2" | Station<br />№
+! colspan="2" | Station name<ref>{{cite web|url=https://www.gz.gov.cn/hdjlpt/yjzj/answer/11882#/index|date=2021-05-10|title=关于再次公开征求地铁二十二号线车站名称意见的公告}}</ref><ref>{{cite web|url=http://www.gz.gov.cn/hdjlpt/yjzj/api/attachments/view/6cfce240ed0ae4774f057f1b8ce35da4|date=2021-05-10|title=地铁二十二号线工程车站名称.doc|archive-url=https://web.archive.org/web/20210510174005/http://www.gz.gov.cn/hdjlpt/yjzj/api/attachments/view/6cfce240ed0ae4774f057f1b8ce35da4|archive-date=2021-05-10|url-status=dead}}</ref>
+! rowspan="2" | Connections
+<!--! colspan="2" rowspan="2" | Distance<br />{{small|km}}-->
+! rowspan="2" |Future Connections
+! rowspan="2" | Location
+|-
+! {{small|English}}
+! {{small|Chinese}}
+|- style = "background:#{{rcr|GZM|22}}; height: 2pt"
+| colspan="10" |
+|-bgcolor="lightgrey"
+|rowspan="10"|North ext.
+|align="center"|{{Guangzhou Metro Station Numbering|22|18|uc=1}}
+<!--|-->
+|{{stl|GZM|Airport North}}
+|{{large|{{lang|zh-cn|机场北}}}}
+|{{rint|Guangzhou|3}} {{Guangzhou Metro Station Numbering|3|30}} {{rint|cn|prdir}} {{rint|PRD|ER}}
+<!--|-->
+<!--|-->
+|
+| rowspan="2" |[[Huadu District|Huadu]]
+|-bgcolor="lightgrey"
+|align="center"|{{Guangzhou Metro Station Numbering|22|17|uc=1}}
+<!--|-->
+|{{stl|GZM|Airport South}}
+|{{large|{{lang|zh-cn|机场南}}}}
+|{{rint|Guangzhou|3|na}} {{Guangzhou Metro Station Numbering|3|29|uc=1}} {{rint|cn|prdir}} {{rint|PRD|ER|na}}
+<!--|-->
+<!--|-->
+|
+|-bgcolor="lightgrey"
+|align="center"|{{Guangzhou Metro Station Numbering|22|16|uc=1}}
+<!--|-->
+|{{stl|GZM|Airport East}}
+|{{large|{{lang|zh-cn|机场东}}}}
+|{{rint|cn|prdir}} {{rint|PRD|ER}}
+<!--|-->
+<!--|-->
+|
+| rowspan="6" |[[Baiyun District, Guangzhou|Baiyun]]
+|-bgcolor="lightgrey"
+|align="center"|{{Guangzhou Metro Station Numbering|22|15|uc=1}}
+<!--|-->
+|{{stl|GZM|Renhe}}
+|{{large|{{lang|zh-cn|人和}}}}
+|{{rint|Guangzhou|3}} {{Guangzhou Metro Station Numbering|3|27}}
+<!--|-->
+<!--|-->
+|
+|-bgcolor="lightgrey"
+|align="center"|{{Guangzhou Metro Station Numbering|22|14|uc=1}}
+<!--|-->
+|{{stl|GZM|Fangshi}}
+|{{large|{{lang|zh-cn|方石}}}}
+<!--|-->
+<!--|-->
+|
+|{{rint|guangzhou|18|na}}
+|-bgcolor="lightgrey"
+|align="center"|{{Guangzhou Metro Station Numbering|22|13|uc=1}}
+<!--|-->
+|{{stl|GZM|Baiyun Urban Center}}
+|{{large|{{lang|zh-cn|白云城市中心}}}}
+|<!--|-->
+<!--|-->|{{rint|guangzhou|18|na}}
+|-bgcolor="lightgrey"
+|align="center"|{{Guangzhou Metro Station Numbering|22|12|uc=1}}
+<!--|-->
+|{{stl|GZM|Xiamao}}
+|{{large|{{lang|zh-cn|夏茅}}}}
+|<!--|-->
+<!--|-->|{{rint|guangzhou|24|na}}
+|-bgcolor="lightgrey"
+|align="center"|{{Guangzhou Metro Station Numbering|22|11|uc=1}}
+<!--|-->
+|{{stl|GZM|Guangzhou Baiyun Railway Station}}
+|{{large|{{lang|zh-cn|广州白云站}}}}
+|{{rint|guangzhou|12}} {{Guangzhou Metro Station Numbering|12|05}}  {{nowrap|{{rint|cn|rail|link=Guangzhou Baiyun railway station}} [[Guangzhou Baiyun railway station|GBA]]}}
+<!--|-->
+<!--|-->|{{rint|guangzhou|24|na}}
+|-bgcolor="lightgrey"
+|align="center"|{{Guangzhou Metro Station Numbering|22|10|uc=1}}
+<!--|-->
+|{{stl|GZM|Guangzhou Railway Station}}
+|{{large|{{lang|zh-cn|广州火车站}}}}
+|{{rint|Guangzhou|2}} {{Guangzhou Metro Station Numbering|2|16}}<br>{{rint|Guangzhou|5}} {{Guangzhou Metro Station Numbering|5|06}}<br> {{nowrap|{{rint|cn|rail|link=Guangzhou railway station}} [[Guangzhou railway station|GZQ]]}} 
+<!--|-->
+<!--|-->|{{rint|guangzhou|11|na}} {{Guangzhou Metro Station Numbering|11|14|uc=1}} {{rint|guangzhou|14|na}} {{Guangzhou Metro Station Numbering|14|01|uc=1}}
+|[[Yuexiu District|Yuexiu]]
+|-bgcolor="lightgrey"
+|align="center"|{{Guangzhou Metro Station Numbering|22|09|uc=1}}
+<!--|-->
+|{{stl|GZM|Caihong Bridge}}
+|{{large|{{lang|zh-cn|彩虹桥}}}}
+|{{rint|Guangzhou|8}} {{Guangzhou Metro Station Numbering|8|11}}<br>{{rint|guangzhou|11}} {{Guangzhou Metro Station Numbering|11|16}} 
+<!--|-->
+<!--|-->|{{rint|guangzhou|13|na}} {{Guangzhou Metro Station Numbering|13|09|uc=1}}
+| rowspan="4" |[[Liwan District|Liwan]]
+|-
+|bgcolor="F8F9FA" rowspan="8"|Phase 1
+|align="center"|{{Guangzhou Metro Station Numbering|22|08}}
+<!--|-->
+|{{stl|GZM|Fangcun}}
+|{{large|{{lang|zh-cn|芳村}}}}
+|{{rint|guangzhou|1}} {{Guangzhou Metro Station Numbering|1|04}}<br>{{rint|guangzhou|11}} {{Guangzhou Metro Station Numbering|11|20}}
+<!--|-->
+<!--|-->
+|
+|-
+|align="center"|{{Guangzhou Metro Station Numbering|22|07}}
+<!--|-->
+|{{stl|GZM|Xilang}}
+|{{large|{{lang|zh-cn|西塱}}}}
+|{{rint|guangzhou|1}} {{Guangzhou Metro Station Numbering|1|01}}<br>
+{{rint|guangzhou|10}} {{Guangzhou Metro Station Numbering|10|01}}<br>
+{{rint|guangzhou|gf}} {{Guangzhou Metro Station Numbering|GF|18}}
+<!--|-->
+<!--|-->
+|
+|-
+|align="center"|{{Guangzhou Metro Station Numbering|22|06}}
+<!--|-->
+|{{stl|GZM|Nanjiao}}
+|{{large|{{lang|zh-cn|南漖}}}}
+|
+<!--|-->
+<!--|-->
+|
+|-
+|align="center"|{{Guangzhou Metro Station Numbering|22|05}}
+<!--|-->
+|{{stl|GZM|Nanpu West}}
+|{{large|{{lang|zh-cn|南浦西}}}}
+|
+<!--|-->
+<!--|-->
+|
+| rowspan="5" bgcolor="F8F9FA" |[[Panyu District|Panyu]]
+|-
+|align="center"|{{Guangzhou Metro Station Numbering|22|04}}
+<!--|-->
+|{{stl|GZM|Chentougang}}
+|{{large|{{lang|zh-cn|陈头岗}}}}
+|
+<!--|-->
+<!--|-->
+|-
+|align="center"|{{Guangzhou Metro Station Numbering|22|03}}
+<!--|-->
+|{{stl|GZM|Guangzhou South}}
+|{{large|{{lang|zh-cn|广州南站}}}}
+|{{rint|guangzhou|2}} {{Guangzhou Metro Station Numbering|2|01}}<br>{{rint|guangzhou|7}} {{Guangzhou Metro Station Numbering|7|01}}<br>{{rint|foshan|metro}} {{rint|foshan|2}} {{Foshan Metro Station Numbering|2|27}}<br>{{nowrap|{{rint|cn|crh|link=Guangzhou South railway station}} [[Guangzhou South railway station|IZQ]]}} {{RouteBox|Guangzhu|Guangzhou–Zhuhai intercity railway|#{{rcr|CRH|intercity}}}} {{RouteBox|GSH|Guangzhou–Shenzhen–Hong Kong Express Rail Link|#{{rcr|CRH|intercity}}}}<br>{{rint|cn|prdir}} [[Panyu railway station|PYA]] {{RouteBox|Guangzhao|Guangzhou–Zhaoqing intercity railway|#{{rcr|PRDIR}}}} {{RouteBox|GH|Guangzhou–Huizhou intercity railway|#{{rcr|PRDIR}}}} {{rint|PRD|ER}}
+<!--|-->
+<!--|-->
+|
+|-
+|align="center"|{{Guangzhou Metro Station Numbering|22|02}}
+<!--|-->
+|{{stl|GZM|Shiguanglu}}
+|{{large|{{lang|zh-cn|市广路}}}}
+|
+<!--|-->
+<!--|-->
+|
+|-
+|align="center"|{{Guangzhou Metro Station Numbering|22|01}}
+<!--|-->
+|{{stl|GZM|Panyu Square}}
+|{{large|{{lang|zh-cn|番禺广场}}}}
+|{{rint|guangzhou|3}} {{Guangzhou Metro Station Numbering|3|01}}<br>{{rint|guangzhou|18}} {{Guangzhou Metro Station Numbering|18|03}}<!--{{rint|guangzhou|17|na}}-->
+<!--|-->
+<!--|-->
+|
+|- style = "background:#{{rcr|GZM|22}}; height: 2pt"
+| colspan="10" |
+|}
+
+==References==
+{{Reflist}}
+
+{{Northern Guangdong transit}}
+{{Guangzhou and Foshan Metro lines}}
+{{Guangzhou Metro|line22=yes}}
+
+{{DEFAULTSORT:Guangzhou Metro, Line 22}}
+[[Category:Guangzhou Metro lines|22]]
+[[Category:Automated guideway transit]]
+[[Category:25 kV AC railway electrification]]
+[[Category:Railway lines opened in 2022]]
+[[Category:2022 establishments in China]]
+[[Category:Guangzhou Metro Line 22| ]]

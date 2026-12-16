@@ -1,0 +1,237 @@
+{{Short description|Metro line of Guangzhou Metro}}
+{{Expand Chinese|topic=transp|廣州地鐵10號線|date=August 2026}}
+{{Infobox rail line
+| box_width   = 
+| name        = 
+| other_name  = M10 (plan name)<br>Wushan line ({{lang-zh|s=五山线|labels=no}})
+| logo        = GZM_Line_10_icon.svg
+| logo_width  = 100px
+| color       = {{rcr|GZM|10}}
+| image       = B13 Train (10x031-032) at Xilang Station, Guangzhou Metro 20250706.jpg
+| image_width = 280px
+| caption     = Line 10 train at [[Xilang station]]
+| type        = [[Rapid transit]]
+| system      = {{rint|guangzhou|metro}} [[Guangzhou Metro]]
+| status      = In operation
+| locale      = [[Liwan, Guangzhou|Liwan]], [[Haizhu, Guangzhou|Haizhu]], [[Yuexiu, Guangzhou|Yuexiu]] and [[Tianhe, Guangzhou|Tianhe]] districts<br />[[Guangzhou]], [[Guangdong]]
+| start       = {{stl|GZM|Xilang}}
+| end         = {{stl|GZM|Tianhe Coach Terminal}}
+| stations    = 12 as of 29 December 2025; 1 under construction, 5 pending renovation
+| routes      = 1
+| open        = {{Start date and age|2025|6|29|df=y}}
+| close       = 
+| owner       = [[Guangzhou|City of Guangzhou]]
+| operator    = [[Guangzhou Metro Corporation]]
+| daily_ridership = 139,200 (2025 average)<ref>{{cite news | url=https://huacheng.gz-cmc.com:443/pages/2026/06/08/3b8253162b0a46e1a10becbbb0d52298.html|title=Guangzhou Metro's passenger volume increased by 4.87% year-on-year last year, with three lines experiencing double-digit growth.|publisher = Guangzhou Daily New Flower City | date = 30 August 2026 }}</ref>
+| character   = 
+| stock       = 
+| linelength  = {{convert|17.2|km|abbr=on}} (initial section)<br>{{convert|25.35|km|abbr=on}}<br>(including the Line 3 branch dismantling section)
+| tracklength = 
+| gauge       = {{RailGauge|1435mm}}
+| speed       = 80 km/h
+| elevation   = 
+| map         = {{Line 10 (Guangzhou Metro) RDT}}
+| map_state   = collapsed
+}}
+{{Infobox Chinese
+|s=广州地铁10号线
+|t=廣州地鐵10號線
+|p=Guǎngzhōu Dìtiě Shí Hào Xiàn
+|bpmf=ㄍㄨㄤˇ ㄓㄡ ㄉㄧˋ ㄊㄧㄝˇ ㄕˊ ㄏㄠˋ ㄒㄧㄢˋ
+|j=gwong2 zau1 dei6 tit3 sap6 hou6 sin3
+|order=st}}
+[[File:GZMTRLine10InScale.png|400px|thumb|right|Line 10 drawn to scale.]]
+'''Line 10''' of the [[Guangzhou Metro]] is a {{convert|17.2|km|abbr=on}} [[rapid transit]] rail line in operation in [[Guangzhou]]. It runs from [[Tianhe District|Tianhe]] district in the northeast to [[Liwan District|Liwan]] district in the southwest,<ref>{{Cite web |title=地铁十号线年底计划开工 天河客运站19个站到西塱 |trans-title=Metro line 10 construction to start at end of year, 19 stations from Tianhe Coach Station to Xilang |url=http://www.gz.gov.cn/zwfw/zxfw/jtfw/content/post_2859965.html |archive-url=https://web.archive.org/web/20220530210240/http://www.gz.gov.cn/zwfw/zxfw/jtfw/content/post_2859965.html |archive-date=2022-05-30 |access-date=2026-05-23 |website=The People's Government of Guangzhou Municipality |language=zh-CN}}</ref> forming an X shape together with Line 12.<ref>{{Cite web |date=2017-05-31 |title=广州市轨道交通十二号线工程（浔峰岗～大学城南）环境影响评价第二次公示 |trans-title=Guangzhou Rail Transit Line 12 construction (Xunfenggang - HEMC South) environmental impact report on exhibition for second time |url=http://www.cqmsy.com/news_detail/newsId=1258.html |archive-url=https://web.archive.org/web/20180202012705/http://www.cqmsy.com/news_detail/newsId=1258.html |archive-date=2018-02-02 |access-date=2026-05-23 |website=CCTEG Chongqing Engeering Co. Ltd}}</ref> The line opened on 29 June 2025.<ref name=":0">{{Cite web |date=27 June 2025 |title=6月29日14时，广州地铁十号线和十二号线东、西段开通 |url=https://weibo.com/ttarticle/p/show?id=2309405182241398718637|archive-url=https://web.archive.org/web/20251112194254/https://weibo.com/ttarticle/p/show?id=2309405182241398718637|archive-date=2025-11-12|url-status=dead}}</ref>
+
+==History==
+In 2007, the chief engineer of Guangzhou Metro, Shaozhang Chen, proposed removing a branch of the severely overcrowded Line 3 and integrating it into a new northeast to southwest diagonal line to increase efficiency of the network.<ref>{{Cite web |date=2007-11-10 |title=陈韶章：广州地铁技术创新回顾与思考 |trans-title=Chen Shaozhang: Review and Reflections on Guangzhou Metro Technology Innovation |url=https://www.chinametro.net/index.php?m=newscon&id=539&aid=8339 |access-date=2026-05-23 |website=www.chinametro.net}}</ref> Soon after, two versions of a long-term network map were released for public consultation, with both proposing a Line 10 as such a diagonal line.<ref>{{Cite web |title=规划在线 |trans-title=Planned lines |url=http://www.upo.gov.cn/pages/zt/ghl/gdjtxw/default2.shtml |archive-url=https://web.archive.org/web/20110723204151/http://www.upo.gov.cn/pages/zt/ghl/gdjtxw/default2.shtml |archive-date=2011-07-23 |access-date=2026-05-23 |website=www.upo.gov.cn}}</ref> It again appeared on long-term plans in 2010, running from Tianhe Coach Station to Dongsha with a total of 15 stations, including those taken over from Line 3.<ref>{{Cite web |title=广州2015年前将投千亿新建9条地铁(图) |trans-title=Guangzhou will invest in 9 new metro lines by 2015 |url=https://news.sina.com.cn/c/2010-04-27/170920164119.shtml |access-date=2026-05-23 |website=news.sina.com.cn}}</ref>
+
+By 2015, Xilang had replaced Dongsha as the western terminus.<ref>{{Cite web |last=郑佳欣 |date=2015-12-22 |title=广州新一轮地铁规划将杀到 15条线路详解 |trans-title=A new round of metro plans for Guangzhou, 15 lines explained |url=http://gd.qq.com/a/20151222/029996.htm |archive-url=https://web.archive.org/web/20151225165419/http://gd.qq.com/a/20151222/029996.htm |archive-date=2015-12-25 |access-date=2026-05-23 |website=gd.qq.com |language=zh-CN}}</ref> With this, detailed plans were released, which showed the line passing straight through the south campus of [[Sun Yat-sen University|Sun Yat-Sen University]]. This prompted severe backlash from the university community, over concerns of damage to historical structures and disturbing sensitive research.<ref>{{Cite web |date=2016-01-13 |title=地铁10号线规划穿中大南校区 中大呼吁将线路调到校外 |trans-title=Metro Line 10 planned to pass through Sun Yat-sen University South Campus, university calls for route to be moved outside campus |url=http://gd.sina.com.cn/news/b/2016-01-13/detail-ifxnkkuy7991735.shtml |access-date=2026-05-23 |website=gd.sina.com.cn}}</ref>
+
+In 2017, Line 10 received planning approval from the [[National Development and Reform Commission]] as part of the ''Guangzhou Urban Rail Transit Phase 3 Construction Plan (2017-2025)'', with work planned to start the same year and be completed in 2022.<ref>{{Cite web |date=2017-03-15 |title=广州市城市轨道交通第三期建设规划 |url=https://www.ndrc.gov.cn/xxgk/zcfb/ghwb/201703/W020190905497922198784.pdf |archive-url=https://web.archive.org/web/20240129145605/https://www.ndrc.gov.cn/xxgk/zcfb/ghwb/201703/W020190905497922198784.pdf |archive-date=2024-01-29 |access-date=2026-05-23 |website=National Development and Reform Commission}}</ref> Similar approval from Guangzhou authorities was obtained in January 2018, allowing work to start.<ref name="construction">{{cite web |title=广州地铁10号线、3号线东延段工程可行性研究报告获批复 |url=http://www.camet.org.cn/index.php?m=content&c=index&a=show&catid=15&id=5055 |website=CaMet |publisher=Guangzhou Daily |access-date=4 September 2018|date=2018-01-22|archive-url=https://web.archive.org/web/20180905023230/http://www.camet.org.cn/index.php?m=content&c=index&a=show&catid=15&id=5055|archive-date=2018-09-05|url-status=dead}}</ref> Work officially started on 19 November 2018 with a ceremony at Dongsha.<ref>{{Cite web |date=2018-11-28 |title=广州轨道交通10号线正式动工 |url=https://www.bucg.com/xwxx/qyyw/20181128/13395.shtml |access-date=2026-05-23 |website=www.bucg.com}}</ref>
+
+The 12-station section from {{stl|GZM|Xilang}} to {{stl|GZM|Yangji East}} was opened on 29 June 2025. The entire line, including the branch line of Line 3, was originally meant to become operational at the same, however due to various delays, Sun Yat-sen University South Gate, Tianhe Road and the connection to Line 3 could not be completed in time.<ref name=":0" />
+
+{{stl|GZM|Sun Yat-sen University South Gate}} opened on 29 December 2025.<ref>{{Cite news |title=广州地铁10号线中大南门站12月29日开通 |trans-title=The Sun Yat-sen University South Gate Station on Guangzhou Metro Line 10 will open on 29 December. |url=https://news.ycwb.com/ikinvjitil/content_53876999.htm |author=严艺文 (Yiwen Yan) |work=Yangcheng Evening News |date=27 December 2025 |access-date=28 December 2025 |language=zh-Hans |archive-url=https://web.archive.org/web/20251227100826/https://news.ycwb.com/ikinvjitil/content_53876999.htm |archive-date=27 December 2025}}</ref> As of January 2026, the remaining section is 69% complete, with work continuing at the main structure of Tianhe Road station and the tunnel between Tianhe Rd and Shipaiqiao.<ref>{{Cite web |date=2026-01-20 |title=广州地铁在建线路刷新进度条，十号线后通段首次公开进度 |url=https://huacheng.gz-cmc.com/pages/2026/01/20/125ac48656124ef8a34cbb83e1792cf2.html |access-date=2026-05-23 |website=huacheng.gz-cmc.com |language=en}}</ref>
+
+===Opening timeline===
+{| class="wikitable" style="border-collapse: collapse; text-align: right;"
+!Segment!!Commencement!!Length!!Station(s)!!Name
+|-
+|style="text-align: left;"| Xilang — Yangji East
+| 29 June 2025
+| {{convert|17.2|km|mi|2|abbr=on}}
+| 11
+|style="text-align: left;" rowspan="2" | Initial section
+|-
+|style="text-align: left;"| Sun Yat-Sen University South Gate
+| 29 December 2025
+| Infill station
+| 1
+|}
+
+==Stations==
+{| class="wikitable"
+! rowspan="2" colspan="2" | Station<br>No.
+! colspan="2" | Station name<ref name="广州市民政局地名公告（20250516）">{{cite web|url=http://mzj.gz.gov.cn/gk/dmgg/content/post_10267270.html|title=广州市民政局地名公告（20250516）|date=2025-05-16}}</ref>
+! rowspan="2" | Connections
+! rowspan="2" |Future Connections
+! rowspan="2" | Location
+|-
+! {{small|English}}
+! {{small|Chinese}}
+|- style = "background:#{{rcr|GZM|10}}; height: 2pt"
+| colspan = "9" |
+|-
+|{{Guangzhou Metro Station Numbering|10|01}}
+|style=background:#FFFFFF|
+|{{stl|GZM|Xilang}}
+|{{large|{{lang|zh-cn|西塱}}}}
+|{{rint|guangzhou|1}} {{Guangzhou Metro Station Numbering|1|01}} {{rint|guangzhou|gf}} {{Guangzhou Metro Station Numbering|GF|18}} {{rint|guangzhou|22}} {{Guangzhou Metro Station Numbering|22|07}}
+|
+| rowspan="3" |[[Liwan District|Liwan]]
+|-
+|{{Guangzhou Metro Station Numbering|10|02}}
+|style=background:#F8F8FF|
+|[[Huawei station (Guangzhou Metro)|Huawei]]
+|{{large|{{lang|zh-cn|花围}}}}
+|
+|{{Rint|foshan|metro}} {{rint|foshan|11|na}}
+|-
+|{{Guangzhou Metro Station Numbering|10|03}}
+|style=background:#3bd42e|
+|{{stl|GZM|Dongsha}}
+|{{large|{{lang|zh-cn|东沙}}}}
+|
+|
+|-
+|{{Guangzhou Metro Station Numbering|10|04}}
+|rowspan="6" style=background:#407cc9|
+|{{stl|GZM|Daganwei}}
+|{{large|{{lang|zh-cn|大干围}}}}
+|
+|
+| rowspan="6" |[[Haizhu District|Haizhu]]
+|-
+|{{Guangzhou Metro Station Numbering|10|05}}
+|{{stl|GZM|Gongye Avenue South}}
+|{{large|{{lang|zh-cn|工业大道南}}}}
+|
+|
+|-
+|{{Guangzhou Metro Station Numbering|10|06}}
+|{{stl|GZM|Dongxiao South}}
+|{{large|{{lang|zh-cn|东晓南}}}}
+|{{rint|guangzhou|2}} {{Guangzhou Metro Station Numbering|2|07}}
+|
+|-
+|{{Guangzhou Metro Station Numbering|10|07}}
+|{{stl|GZM|Wufeng}}
+|{{large|{{lang|zh-cn|五凤}}}}
+|{{rint|guangzhou|11}} {{Guangzhou Metro Station Numbering|11|27}}
+|
+|-
+|{{Guangzhou Metro Station Numbering|10|08}}
+|{{stl|GZM|Sun Yat-sen University South Gate}}
+|{{large|{{lang|zh-cn|中大南门}}}}
+|
+|
+|-
+|{{Guangzhou Metro Station Numbering|10|09}}
+|[[Binjiang East Road station|Binjiang East Road]]
+|{{large|{{lang|zh-cn|滨江东路}}}}
+|
+|
+|-
+|{{Guangzhou Metro Station Numbering|10|10}}
+|style=background:#FFFFFF|
+|{{stl|GZM|Donghu}}
+|{{large|{{lang|zh-cn|东湖}}}}
+|{{rint|guangzhou|6}} {{Guangzhou Metro Station Numbering|6|13}} 
+|{{rint|guangzhou|12|na}} {{Guangzhou Metro Station Numbering|12|16|uc=1}}
+| rowspan="2" |[[Yuexiu District|Yuexiu]]
+|-
+|{{Guangzhou Metro Station Numbering|10|11}}
+|style=background:#ffd700|
+|{{stl|GZM|Wuyangcun}}
+|{{large|{{lang|zh-cn|五羊邨}}}}
+|{{rint|guangzhou|5}} {{Guangzhou Metro Station Numbering|5|12}} (OSI)
+|
+|-
+|{{Guangzhou Metro Station Numbering|10|12}}
+|style=background:#f98d29|
+|{{stl|GZM|Yangji East}}
+|{{large|{{lang|zh-cn|杨箕东}}}}
+|
+|
+|[[Tianhe District|Tianhe]]
+|- style = "background:#{{rcr|GZM|10}}; height: 2pt"
+| colspan = "9" |
+|}
+
+===Rear section (under construction) and existing Line 3 branch section===
+;Legend:
+{{Color box|lightgray|border=darkgray}} - Stations under construction
+{| class="wikitable"
+! colspan="2" | Station name<ref name="广州市民政局地名公告（20250516）"/>
+! rowspan="2" | Connections
+! rowspan="2" |Future Connections
+! rowspan="2" | Location
+|-
+! {{small|English}}
+! {{small|Chinese}}
+|- style = "background:#{{rcr|GZM|10}}; height: 2pt"
+| colspan = "9" |
+|-bgcolor="lightgrey"
+|{{stl|GZM|Tianhe Road}}<ref>{{Cite web |date=2023-08-23 |title=我司代建的广州轨道交通十号线天河路站东侧换乘通道与APM线天河南站连接通道工程正式开通 |url=https://mp.weixin.qq.com/s/3J4NYaRw4l9plMQ4MbFSIw |url-status=live |archive-url=https://archive.today/20240108014848/https://mp.weixin.qq.com/s/3J4NYaRw4l9plMQ4MbFSIw |archive-date=2024-01-08 |access-date=2024-01-08 |website=广州轨道交通建设监理 |via=官方微信公众号}}</ref><ref>{{Cite news |author=李天研 |date=2025-03-26 |title=地铁十号线车站首度“曝光”！西塱至广州大道中段年内开通 |url=http://huacheng.gz-cmc.com/pages/2025/03/26/SF1358110411d5e99694fa442987f1ee.html |archive-url=https://web.archive.org/web/20250326094906/https://huacheng.gz-cmc.com/pages/2025/03/26/SF1358110411d5e99694fa442987f1ee.html |archive-date=2025-03-26 |access-date=2025-03-26 |work=广州日报 |url-status=live}}</ref>
+|{{large|{{lang|zh-cn|天河路}}}}
+|Via {{stl|GZM|Tiyu Xilu}}: {{rint|guangzhou|1}} {{Guangzhou Metro Station Numbering|1|14}} {{rint|guangzhou|3}} {{Guangzhou Metro Station Numbering|3|11}}<br>OSI via {{stl|GZM|Tianhenan}}: {{rint|guangzhou|APM}} {{Guangzhou Metro Station Numbering|APM|07}}
+|OSI via {{stl|GZM|Huacheng Square North}}: {{rint|guangzhou|13}}
+| rowspan="6" bgcolor="#f8f9fa" |[[Tianhe District|Tianhe]]
+|-
+|{{stl|GZM|Shipaiqiao}}
+|{{large|{{lang|zh-cn|石牌桥}}}}
+|
+|
+|-
+|{{stl|GZM|Gangding}}
+|{{large|{{lang|zh-cn|岗顶}}}}
+|
+|
+|-
+|{{stl|GZM|South China Normal University}}
+|{{large|{{lang|zh-cn|华师}}}}
+|{{rint|guangzhou|11}} {{Guangzhou Metro Station Numbering|11|06}}
+|
+|-
+|{{stl|GZM|Wushan}}
+|{{large|{{lang|zh-cn|五山}}}}
+|
+|
+|-
+|{{stl|GZM|Tianhe Coach Terminal}}
+|{{large|{{lang|zh-cn|天河客运站}}}}
+|{{rint|guangzhou|6}} {{Guangzhou Metro Station Numbering|6|21}}
+|
+|- style = "background:#{{rcr|GZM|10}}; height: 2pt"
+| colspan = "9" |
+|}
+
+{{notelist}}
+
+== Operations ==
+
+=== Rollingstock ===
+Line 10 uses 6 car (4 motor, 2 trailer) Type B [[permanent magnet motor]] trains with a top speed of {{Convert|80|km/h|mph|abbr=on}}. This is the first line on Guangzhou Metro to use [[Grade of Automation|GoA]] 4 trains.<ref>{{Cite web |title=广州地铁十号线年内开通，五羊邨站采取临时站外换乘 |url=https://www.xkb.com.cn/articleDetail/404942 |access-date=2026-05-23 |website=www.xkb.com.cn}}</ref>
+
+==References==
+{{Reflist}}
+
+{{Northern Guangdong transit}}
+{{Guangzhou and Foshan Metro lines}}
+{{Guangzhou Metro|line10=yes}}
+
+{{DEFAULTSORT:Guangzhou Metro, Line 10}}
+[[Category:Guangzhou Metro lines|10]]
+[[Category:Railway lines opened in 2025]]
+[[Category:2025 establishments in China]]

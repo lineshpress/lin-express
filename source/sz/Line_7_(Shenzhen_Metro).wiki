@@ -1,0 +1,384 @@
+{{short description|Metro line in Shenzhen, China}}
+{{Infobox rail line
+| name                            = 
+| native_name                     = {{lang-zh|s=七号线|t=七號線|p=Qī hào xiàn|labels=no|j={{kCantonese|七號線|tone=sup}}|first=j}}
+| logo                            = ShenzhenMetroLine7.svg
+| logo_width                      = 100px
+| color                           = {{rcr|SZM|7}}
+| mapcolor                        = {{rcb|SZM|7|box}} Blue (#{{rcr|SZM|7}})
+| image                           = Shenzhen Metro Line 9 Antuo Hill Sta Platform 4.jpg
+| image_width                     = 300px
+| image_alt                       = 
+| caption                         = [[CRRC Changchun Railway Vehicles|CRRC Changchun]] train at [[Antuo Hill station]]
+| type                            = [[Rapid transit]]
+| system                          = [[Shenzhen Metro]]
+| status                          = Operational
+| locale                          = [[Shenzhen]], [[China]]
+| start                           = {{stl|SZM|SZU Lihu Campus}}
+| end                             = {{stl|SZM|Tai'an}}
+| stations                        = 29
+| routes                          = 
+| daily_ridership                 = 723,000 (Highest single day recorded on 31 December 2024)<ref>{{cite news|url=https://news.qq.com/rain/a/20260611A0230O00|title=被称为隐身线的深圳地铁7号线，正成为城市更新的最强劲引擎|date= 11 June 2026}}</ref>
+| close                           = 
+| owner                           = 
+| operator                        = SZMC (Shenzhen Metro Group)
+| character                       = Underground
+| depot                           = Shenyun depot<br/>Antuo Hill stabling yard
+| stock                           = CRRC Changchun (701-741/742)(6A/3A+3A)
+| linelength                      = {{cvt|32.84|km|mi|2|abbr=on}}<ref name=sz201610 />
+| tracklength                     = 
+| tracks                          = [[Double-track railway|Double-track]]
+| gauge                           = {{RailGauge|sg|allk=on}}
+| electrification                 = {{1,500 V DC}} ([[overhead line]])
+| speed                           = {{cvt|80|km/h|mph|0|abbr=on}}
+| signalling                      = [[CBTC]] [[Moving block]]
+| elevation                       = 
+| website                         = 
+| map                             = {{Line 7 (Shenzhen Metro) RDT}}
+| map_state                       = collapsed
+| open                            = {{Start date and age|2016|10|28|df=y}}
+}}
+
+'''Line 7''' of the [[Shenzhen Metro]] has a length of {{convert|32.84|km|abbr=on}}<ref name=sz201610>{{cite web|url=http://sz.people.com.cn/n2/2016/1028/c202846-29217394.html|date=2016-10-28|title=深圳地铁7、9号线试运营 轨道网络规模居国内第三|access-date=2019-11-16|archive-date=2019-11-16|archive-url=https://web.archive.org/web/20191116150206/http://sz.people.com.cn/n2/2016/1028/c202846-29217394.html|url-status=dead}}</ref> and a total of 29 stations. It connects SZU Lihu Campus to Tai'an, travelling East–West across Shenzhen in a "V" shape. Construction started on 23 October 2012, with track laying complete in April 2016.<ref>{{cite news |url=http://www.sznews.com/photo/content/2012-11/12/content_7384766.htm |script-title=zh:记录施工中的深圳地铁7号线 |publisher=Shenzhen News |date=2012-11-12 |language=zh |access-date=2014-01-21 |archive-url=https://web.archive.org/web/20131214135936/http://www.sznews.com/photo/content/2012-11/12/content_7384766.htm |archive-date=2013-12-14 |url-status=dead }}</ref> The line started service on 28 October 2016.<ref>{{cite web|url=http://www.sznews.com/news/content/2016-08/27/content_13784066.htm|script-title=zh:深圳地铁7号线和9号线10月底通车 比计划提前两个月|access-date=27 August 2016|archive-url=https://web.archive.org/web/20170514044425/http://www.sznews.com/news/content/2016-08/27/content_13784066.htm|archive-date=14 May 2017|url-status=dead}}</ref>
+
+==History==
+{| class="wikitable" style="border-collapse: collapse; text-align: right;"
+!Segment!!Commencement!!Length!!Station(s)!!Name
+|-
+|style="text-align: left;"| Xili Lake — Tai'an
+| 28 October 2016
+| {{convert|30.173|km|mi|2|abbr=on}}<ref name=sz201610 />
+| 27
+|style="text-align: left;"| (initial phase)
+|-
+|style="text-align: left;"| Xili Lake — SZU Lihu Campus
+| 28 December 2024
+| {{convert|2.36|km|mi|2|abbr=on}}
+| 2
+|style="text-align: left;"| Phase 2 (east extension)
+|}
+
+==Stations==
+{| class="wikitable"
+! rowspan="2" colspan="2" | Service<br />routes
+! colspan="3" | Station name
+! rowspan="2" | Connections
+! rowspan="2" | Nearby bus stops
+! colspan="2" rowspan="2" | Distance<br />{{small|km}}
+! rowspan="2" | Location
+|-
+! colspan="2" | {{small|English}}
+! {{small|Chinese}}
+|- style="background:#{{rcr|SZM|7}}; height: 2pt"
+| colspan="10" |
+|-
+|align="center"|●||align="center"|
+| rowspan="2" style="background:#e0d6ca;" |
+|{{stl|SZM|SZU Lihu Campus}}
+|{{large|{{lang|zh-cn|深大丽湖}}}}
+|{{rint|shenzhen|27|na}}
+|{{small|43 74 81 122 B617 B818 M176 M459 Express 23（高快23）}}
+|0.00
+|0.00
+| bgcolor=#F8F9FA rowspan="9" |[[Nanshan District, Shenzhen|Nanshan]]
+|-
+|align="center"|●||align="center"|
+|{{stl|SZM|Peking University}}
+|{{large|{{lang|zh-cn|北大}}}}
+|
+|{{small|M176}}
+|1.03
+|1.03
+|-
+|align="center"|●||align="center"|
+| style="background:#3cb371;" |
+|{{stl|SZM|Xili Lake}}
+|{{large|{{lang|zh-cn|西丽湖}}}}
+|
+|{{small|10 36 49 66 101 104 226 M118 M176 M369 M492}}
+|1.33
+|2.36
+|-
+|align="center"|●||align="center"|
+| style="background:#6495ed;" |
+|{{stl|SZM|Xili}}
+|{{large|{{lang|zh-cn|西丽}}}}
+|{{rint|shenzhen|5}} {{rint|shenzhen|27|na}}
+|{{small|19 36 54 66 67 74 81 101 104 122 226 233 235 237 316 325 325B 326 332 382 392 392区间 797 B604 B708 B796 B797 E19 M203 M243 M299 M343 M345 M369 M385 M393 M429 M459 M492 N8 Peak-time 75（高峰75） Peak-time 93（高峰93） Peak-time 94（高峰94） Peak-time 104（高峰104）}}
+|2.03
+|4.39
+|-
+|align="center"|●||align="center"|
+| style="background:#ffd700;" |
+|{{stl|SZM|Chaguang}}
+|{{large|{{lang|zh-cn|茶光}}}}
+|
+|{{small|19 36 54 66 67 74 81 101 226 233 237 316 325 332 392 392区间 B604 B708 M203 M243 M299 M343 M345 M429 M492 N8 Peak-time 69（高峰69） Peak-time 93（高峰93） Peak-time 94（高峰94） Peak-time 104（高峰104）}}
+|0.73
+|5.12
+|-
+|align="center"|●||align="center"|
+| style="background:#3cb371;" |
+|{{stl|SZM|Zhuguang}}
+|{{large|{{lang|zh-cn|珠光}}}}
+|{{rint|shenzhen|29|na}}
+|{{small|19 72 104 201 235 316 325 326 334 B707 M203 M369 M474 N8 Peak-time 26（高峰26） Peak-time 69（高峰69）}}
+|1.13
+|6.25
+|-
+|align="center"|●||align="center"|
+| style="background:#87ceeb;" |
+|{{stl|SZM|Longjing}}
+|{{large|{{lang|zh-cn|龙井}}}}
+|
+|{{small|19 26 58 67 72 201 235 316 325 326 334 B707 M203 M369 M474 N8 Peak-time 62（高峰62） Peak-time 69（高峰69）}}
+|1.55
+|7.80
+|-
+|align="center"|●||align="center"|
+| style="background:#fa8072;" |
+|{{stl|SZM|Taoyuancun}}
+|{{large|{{lang|zh-cn|桃源村}}}}
+|
+|{{small|19 26 41 58 67 72 104 201 235 316 325 326 334 B706 B707 M203 M369 M474 N8 Peak-time 49（高峰49） Peak-time 62（高峰62） Peak-time 69（高峰69）}}
+|0.88
+|8.68
+|-
+|align="center"|●||align="center"|●
+| style="background:#daa520;" |
+|{{stl|SZM|Shenyun}}
+|{{large|{{lang|zh-cn|深云}}}}
+|
+|{{small|41 201 235 B729 M240 M358 M364}}
+|1.28
+|9.96
+|-
+|align="center"|●||align="center"|{{pipe}}
+| style="background:#87ceeb;" |
+|{{stl|SZM|Antuo Hill}}
+|{{large|{{lang|zh-cn|安托山}}}}
+|{{rint|shenzhen|2}} {{rint|shenzhen|8|}}
+|{{small|374 B733}}
+|1.83
+|11.79
+|rowspan="16"|[[Futian District|Futian]]
+|-
+|align="center"|●||align="center"|{{pipe}}
+| style="background:#3cb371;" |
+|{{stl|SZM|Nonglin}}
+|{{large|{{lang|zh-cn|农林}}}}
+|
+|{{small|70 73 107 108 326 328 374 B611 B697 M312 M500}}
+|1.97
+|13.76
+|-
+|align="center"|●||align="center"|{{pipe}}
+| style="background:#c0c0c0;" |
+|{{stl|SZM|Chegongmiao}}
+|{{large|{{lang|zh-cn|车公庙}}}}
+|{{rint|shenzhen|1}} {{rint|shenzhen|9}} {{rint|shenzhen|11}}
+|{{small|21 26 28 79 101 113 121 123 202 204 209 213 222 223 234 303 324 326 338 365 372 M372 M391 M392 M413 M414 M435 M447 M448 M500 N4 N6 Peak-time 18（高峰18） Peak-time 62（高峰62） Peak-time 119（高峰119）}}
+|1.58
+|15.34
+|-
+|align="center"|●||align="center"|{{pipe}}
+| style="background:#daa520;" |
+|{{stl|SZM|Shangsha}}
+|{{large|{{lang|zh-cn|上沙}}}}
+|{{rint|shenzhen|22|na}}
+|{{small|26 28 44 71 80 103 121 202 215 303 317 322 339 362 372 374 377 B689 M347 M362 M370 M433 M453 M500 Futian-FTZ 1（福田保税区1）}}
+|1.50
+|16.84
+|-
+|align="center"|●||align="center"|{{pipe}}
+| style="background:#ffd700;" |
+|{{stl|SZM|Shawei}}
+|{{large|{{lang|zh-cn|沙尾}}}}
+|
+|{{small|26 44 71 80 103 121 202 303 317 322 339 372 377 B685 B689 M347 M362 M370 M433 M453 M500}}
+|0.84
+|17.68
+|-
+|align="center"|●||align="center"|{{pipe}}
+| style="background:#3cb371;" |
+|{{stl|SZM|Shixia}}
+|{{large|{{lang|zh-cn|石厦}}}}
+|{{rint|shenzhen|3}}
+|{{small|28 34 73 202 303 372 B689 K113 M370 M389 M390 Peak-time 14（高峰14）}}
+|1.37
+|19.05
+|-
+|align="center"|●||align="center"|{{pipe}}
+| style="background:#9370db;" |
+|{{stl|SZM|Huanggangcun}}
+|{{large|{{lang|zh-cn|皇岗村}}}}
+|
+|{{small|28 34 63 73 202 303 372 385 B689 B858 K113 M370 N10}}
+|0.63
+|19.68
+|-
+|align="center"|●||align="center"|{{pipe}}
+| style="background:#ffff80;" |
+|{{stl|SZM|Fumin}}
+|{{large|{{lang|zh-cn|福民}}}}
+|{{rint|shenzhen|4}} {{rint|shenzhen|10}}
+|{{small|4 26 28 52 60 62 73 103 202 203 225 235 303 339 362 372 377 385 B689 B858 M204 M362 M370 M389 M441 M476 N9 Peak-time 21（高峰21）}}
+|0.63
+|20.31
+|-
+|align="center"|●||align="center"|{{pipe}}
+| style="background:#c0c0c0;" |
+|{{stl|SZM|Huanggang Checkpoint}}
+|{{large|{{lang|zh-cn|皇岗口岸}}}}
+|
+|{{small|9 23 26 121 235 313 325 326 338 357 362 366 M433 N25 Airport 9（机场9）}}
+|0.85
+|21.16
+|- bgcolor="lightgrey"
+|align="center"|{{pipe}}||align="center"|{{pipe}}
+|
+|''Fulin''
+|{{large|{{lang|zh-cn|福邻}}}}
+|
+|
+|1.04
+|22.20
+|-
+|align="center"|●||align="center"|{{pipe}}
+| style="background:#ffff80;" |
+|{{stl|SZM|Chiwei}}
+|{{large|{{lang|zh-cn|赤尾}}}}
+|
+|{{small|23 28 52 73 214 229 337 366 369 372 382 J1 M362 M463}}
+|0.80
+|23.00
+|-
+|align="center"|●||align="center"|{{pipe}}
+| style="background:#40e0d0;" |
+|{{stl|SZM|Huaqiang South}}
+|{{large|{{lang|zh-cn|华强南}}}}
+|{{rint|shenzhen|11}}
+|{{small|9 13 14 23 32 38 62 63 214 216 225 317 377 385 391 B622 B812 M370 M374 N10 N14 Peak-time 106（高峰106）}}
+|0.76
+|23.76
+|-
+|align="center"|●||align="center"|{{pipe}}
+| style="background:#4169e1;" |
+|{{stl|SZM|Huaqiang North}}
+|{{large|{{lang|zh-cn|华强北}}}}
+|{{rint|shenzhen|2}} {{rint|shenzhen|8|}}
+|{{small|65 67 80 302区间 M202 M389 M476}}
+|0.70
+|24.46
+|-
+|align="center"|●||align="center"|{{pipe}}
+| style="background:#b0c4de;" |
+|{{stl|SZM|Huaxin}}
+|{{large|{{lang|zh-cn|华新}}}}
+|{{rint|shenzhen|3}}
+|{{small|10 13 41 59 64 67 108 123 225 236 303 311 383 385 K105 N6 Peak-express 4（高快4） Peak-time 119（高峰119）}}
+|0.62
+|25.08
+|-
+|align="center"|●||align="center"|{{pipe}}
+| style="background:#3cb371;" |
+|{{stl|SZM|Huangmugang}}
+|{{large|{{lang|zh-cn|黄木岗}}}}
+|{{rint|shenzhen|14}}
+|{{small|9 11 12 46 58 59 79 102 107 111 207 209 213 216 234 302 302区间 317 317区间 320 322 323 333 357 365 371 379 398 B615 B622 E2 E5 E11 E12 E20 M201 M202 M203 M369 M401 M405 M414 M460 M481 N6 N12 N25 U1 Peak-time 95（高峰95） Sightseeing 2（观光2）}}
+|0.80
+|25.88
+|-
+|align="center"|●||align="center"|{{pipe}}
+| style="background:#daa520;" |
+|{{stl|SZM|Bagualing}}
+|{{large|{{lang|zh-cn|八卦岭}}}}
+|{{rint|shenzhen|6}}
+|{{small|323 M152 M156}}
+|1.16
+|27.04
+|-
+|align="center"|●||align="center"|{{pipe}}
+| style="background:#f4a460;" |
+|{{stl|SZM|Hongling North}}
+|{{large|{{lang|zh-cn|红岭北}}}}
+|{{rint|shenzhen|9}}
+|{{small|5 8 Peak-time 29（Original 9） 23 57 69 79 85 222 321 323 385 E8 E25 M105 M193 M360 M389 M463 N6 N16 N17 N25 }}
+|1.02
+|28.06
+|rowspan="5"|[[Luohu District|Luohu]]
+|-
+|align="center"|●||align="center"|{{pipe}}
+| style="background:#87ceeb;" |
+|{{stl|SZM|Sungang}}
+|{{large|{{lang|zh-cn|笋岗}}}}
+|{{rint|shenzhen|17|na}}
+|{{small|18 57 63 69 80 225 303 322 323 333 366 371 381 323区间 366区间 M132 M482 M406 N10 }}
+|0.71
+|28.77
+|-
+|align="center"|●||align="center"|{{pipe}}
+| style="background:#7fffd4;" |
+|{{stl|SZM|Honghu}}
+|{{large|{{lang|zh-cn|洪湖}}}}
+|
+|{{small|1 27 80 82 213 303 307 312 320 322 323 357 363 366 369 371 377 977 M183 M192 M203 M239 M402 M403 M404 M406 M408 M414 M437 M526 M555 N7 N19 Holiday 12、Peak-time 32（高峰32） Peak-express 20 （高快20）}}
+|1.26
+|30.03
+|-
+|align="center"|●||align="center"|{{pipe}}
+| style="background:#ff8c00;" |
+|{{stl|SZM|Tianbei}}
+|{{large|{{lang|zh-cn|田贝}}}}
+|{{rint|shenzhen|3}}
+|{{small|1 2 40 57 59 62 83 107 203 242 320 333 376 977 M482 N2 N6 N7}}
+|0.70
+|30.73
+|-
+|align="center"|●||align="center"|{{pipe}}
+| style="background:#9370db;" |
+|{{stl|SZM|Tai'an}}
+|{{large|{{lang|zh-cn|太安}}}}
+|{{rint|shenzhen|5}}
+|{{small|2 23 308 363 376 B840 M364 M437 Dameisha-holiday 2（大梅沙假日2）}}
+|1.23
+|31.96
+|- style="background:#{{rcr|SZM|7}}; height: 2pt"
+| colspan="10" |
+|-bgcolor="lightgrey"
+|align="center"| ||align="center"|●
+|
+|Wenti Park{{efn|name=transfer1|The station is staff-only. Not open to public.}}
+|{{large|{{lang|zh-cn|文体公园}}}}
+|align="center"|
+|align="center"|
+|
+|
+|[[Nanshan District, Shenzhen|Nanshan]]
+|- style="background:#{{rcr|SZM|7}}; height: 2pt"
+| colspan="10" |
+|}
+{{notelist}}
+
+==Staff-only branch==
+A branch to Wenti Park station is operating. Wenti Park station is a staff-only station.
+
+==Rolling stock==
+In 2014, Shenzhen Metro Group purchased 70 trains (420 carriages) from CNR [[Changchun Railway Vehicles]] for the future Line 7 and [[Line 9, Shenzhen Metro|Line 9]], in which Line 7 will use 41 while Line 9 will use 29.<ref>{{Cite web|url=http://www.sznews.com/news/content/2014-05/13/content_9490804.htm|title=中国北车揽30亿元深圳地铁大单 将装备7号线和9号线_深圳新闻_最全最迅速的深圳资讯—深圳新闻网|website=www.sznews.com|access-date=2016-06-11|language=zh|archive-url=https://web.archive.org/web/20150927213010/http://www.sznews.com/news/content/2014-05/13/content_9490804.htm|archive-date=2015-09-27|url-status=dead}}</ref> The first train arrived in mid-March 2016.
+
+{| border=0 style="border: 1px solid #999; background-color:white; text-align:left;font-size:90%"
+|- align="center" bgcolor=#cccccc
+!Type !!Date of manufacture !!Series !!Sets !!Serial number !!Assembly !!Notes
+|-
+|'''Type A''' ||2015–2016 ||A-size stock ||41||0701-0741||Tc+Mp+M+M+Mp+Tc ||Manufactured by [[CRRC Changchun Railway Vehicles]]
+|}
+
+==References==
+{{Reflist}}
+{{Shenzhen Metro}}
+{{Shenzhen Metro stations|line7=yes}}
+
+[[Category:Shenzhen Metro lines]]
+[[Category:1500 V DC railway electrification]]
+[[Category:2016 establishments in China]]
+[[Category:Railway lines opened in 2016]]

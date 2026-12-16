@@ -1,0 +1,465 @@
+{{short description|Metro line in Shenzhen, China}}
+{{Infobox rail line
+| name            = 
+| other_name      = Longgang line<br />({{lang-zh|s=龙岗线|t=龍崗線|p=Lónggǎng Xiàn|j=Lung4 Gong1 Sin3|labels=no}})
+| native_name     = {{lang-zh|s=三号线|t=三號線|p=Sānhào Xiàn|j=Saam1 Hou6 Sin3|labels=no}}
+| logo            = ShenzhenMetroLine3.svg
+| logo_width      = 100px
+| color           = {{rcr|SZM|3}}
+| mapcolor        = {{rcb|SZM|3|box}} Light Blue (#{{rcr|SZM|3}})
+| image           = Shenzhen Metro Line 3 2015 B Stock.jpg
+| image_width     = 300px
+| image_alt       = 
+| caption         = Interior of [[CRRC Nanjing Puzhen|CSR Nanjing Puzhen]] train
+| type            = [[Rapid transit]]
+| system          = [[Shenzhen Metro]]
+| status          = Operational
+| locale          = [[Shenzhen]], [[Guangdong]], [[China]]
+| lastextension   = {{Start date and age|2024|12|28|df=y}}
+| start           = {{stl|SZM|Futian Bonded Area}}
+| end             = {{stl|SZM|Pingdi Liulian}}
+| stations        = 38
+| routes          = 1
+| daily_ridership = 1 million (2018 peak)<ref>{{cite news|url=http://news.stnn.cc/fzsjxw/2018/0923/578584.shtml|title=创历史新高！21日深圳地铁总客流量达646.9万人次|publisher=stnn.cc|date=2018-07-21|archive-date=2018-10-15|access-date=2018-10-14|archive-url=https://web.archive.org/web/20181015003025/http://news.stnn.cc/fzsjxw/2018/0923/578584.shtml|url-status=dead}}</ref>
+| open            = {{Start date and age|2010|12|28|df=y}}
+| owner           = 
+| operator        = (SZMC) Shenzhen Metro Group
+| character       = Underground and elevated
+| depot           = Henggang depot<br/>Central Park stabling yard
+| stock           = CNR Changchun (301–343) (6B)<br />CSR Nanjing Puzhen (344–376) (6B)
+| linelength      = {{cvt|52.33|km|mi|2|abbr=on}}
+| tracklength     = 
+| tracks          = 2
+| gauge           = {{RailGauge|sg|allk=on}}
+| electrification = {{1,500 V DC}} ([[third rail]])
+| speed           = {{cvt|90|km/h|mph|0|abbr=on}}
+| trainprotection = 
+| signalling      = [[Bombardier Transportation|Bombardier]] [[Cityflo 650 CBTC|Cityflo 650]] [[CBTC]] [[Moving block]]
+| elevation       = 
+| website         = 
+| map             = {{Line 3 (Shenzhen Metro) RDT}}
+| map_state       = collapsed
+}}
+
+'''Line 3''' (formerly branded as '''Longgang line''') of the [[Shenzhen Metro]] runs northeastward from {{stl|SZM|Futian Bonded Area}} to {{stl|SZM|Pingdi Liulian}}. Line 3 opened on 28 December 2010.<ref>Han Ximin. "[http://szdaily.sznews.com/html/2010-12/24/content_1374832.htm Caopu and Yitian Village in Futian District open June 2011] {{webarchive|url=https://web.archive.org/web/20101227030023/http://szdaily.sznews.com/html/2010-12/24/content_1374832.htm |date=2010-12-27 }}." ''[[Shenzhen Daily]]''. 24 December 2010.</ref>
+
+Since opening, it has been heavily trafficked and became a major transport option for urban workers. Line 3 currently has a service interval of 5 minutes between trains across the entire length of the line. Sectional trains operate on weekdays, between Huaxin and Tangkeng, from 7:15&nbsp;am to 9:15&nbsp;am and from 5:45&nbsp;pm to 7:45&nbsp;pm. This is to alleviate surges in passenger traffic at {{stl|SZM|Buji}}, since the opening of the connecting {{stl|CR|Shenzhen East}}.<ref name="szdaily">{{cite web|url=http://szdaily.sznews.com/html/2013-01/18/content_2354101.htm|title=Sectional trains coming to Longgang Line---szdaily多媒体数字报刊平台|archive-url=https://web.archive.org/web/20140521185107/http://szdaily.sznews.com/html/2013-01/18/content_2354101.htm|archive-date=2014-05-21|url-status=live|access-date=2013-01-18}}</ref>
+
+==History==
+The first phase of Shenzhen Metro Line 3 started construction in July 2007. On 23 April 2008, the Shenzhen Municipal Planning Bureau renamed the still under construction Shenzhen Metro Line 3 to "Longgang Line". The renaming was later reverted in 2013.<ref>{{cite web|url=http://news.qq.com/a/20080422/003925.htm |title=深圳5条地铁线路有了新名字 1号线叫"罗宝" |publisher=深圳新闻网 |access-date=2012-11-29 |url-status=live |archive-url=https://web.archive.org/web/20131214122419/http://news.qq.com/a/20080422/003925.htm |archive-date=2013-12-14 }}</ref>
+
+=== First stage ===
+The first phase of the line from {{stl|SZM|Shuanglong}} to {{stl|SZM|Caopu}} stations officially began operations on 28 December 2010. This section is almost entirely elevated except near {{stl|SZM|Tangkeng}}. It starts from [[Longgang District, Shenzhen|Longgang District]] and runs mainly along Shenhui Road, to [[Luohu District]]. The first phase has 16 stations, with a total length of {{cvt|25.138|km|abbr=on}}.
+
+=== Second stage ===
+The first phase (underground section) of the line from {{stl|SZM|Caopu}} to {{stl|SZM|Hongling}} stations and the second phase of the line from {{stl|SZM|Hongling}} to {{stl|SZM|Yitian}} stations, opened on 28 June 2011.
+
+=== Third stage ===
+The third phase of the line from {{stl|SZM|Futian Bonded Area}} to {{stl|SZM|Yitian}} stations, opened on 28 October 2020.
+
+=== Fourth stage ===
+The fourth phase of the line from {{stl|SZM|Shuanglong}} to {{stl|SZM|Pingdi Liulian}} stations, opened on 28 December 2024.
+
+{| class="wikitable" style="border-collapse: collapse; text-align: right;"
+!Segment!!Commencement!!Length!!Station(s)!!Name
+|-
+|style="text-align: left;"| Caopu — Shuanglong
+| 28 December 2010
+| {{cvt|25.138|km|mi|2|abbr=on}}
+| 16
+|style="text-align: left;"| Phase 1 (elevated section)
+|-
+|style="text-align: left;"| Yitian — Caopu
+| 28 June 2011
+| {{cvt|16.522|km|mi|2|abbr=on}}
+| 14
+|style="text-align: left;"| Phase 1 (underground section) & Phase 2
+|-
+|style="text-align: left;"| Futian Bonded Area — Yitian
+| 28 October 2020
+| {{cvt|1.5|km|mi|2|abbr=on}}
+| 1
+|style="text-align: left;"| Phase 3
+|-
+|style="text-align: left;"| Shuanglong — Pingdi Liulian
+| 28 December 2024
+| {{cvt|9.4|km|mi|2|abbr=on}}
+| 7
+|style="text-align: left;"| Phase 4
+|}
+
+==Future development==
+===Long term plans===
+Long term plans include extending Line 3 even further east into neighboring [[Huizhou|Huizhou City]] along with Line 14. On 7 August 2013 a "Memorandum of Cooperation" was signed to coordinate transport planning and urban development between the two cities, formalizing the planning process for the proposal.<ref>{{cite web |url=http://wb.sznews.com/html/2013-08/08/content_2580522.htm |script-title=zh:深圳地铁3号线12号线延至惠州] |publisher=Shenzhen Evening News |date=2013-08-08 |access-date=2015-10-04 |archive-url=https://web.archive.org/web/20160304124922/http://wb.sznews.com/html/2013-08/08/content_2580522.htm |archive-date=2016-03-04 |url-status=dead }}</ref><ref>{{cite web |url=http://e.hznews.com/paper/hzrb/20130808/A4/2/ |script-title=zh:尽快建成深莞惠轨道交通网络 |publisher=Huizhou Post ({{lang|zh-hans|惠州日报}}) |date=2013-08-08 |access-date=2015-10-04 |archive-url=https://web.archive.org/web/20160304041815/http://e.hznews.com/paper/hzrb/20130808/A4/2/ |archive-date=2016-03-04 |url-status=dead }}</ref>
+
+==Service routes==
+* {{stl|SZM|Futian Bonded Area}} — {{stl|SZM|Pingdi Liulian}} (Before 11:00 PM)
+* {{stl|SZM|Huaxin}} — {{stl|SZM|Tangkeng}} (Working days peak hours only)
+* Some train services from Futian Bonded Area to Tangkeng (usually at peak hours and 11:00 PM to 11:30 PM).
+* Some train services from Pingdi Liulian to Huaxin (usually at peak hours and 11:00 PM to 11:30 PM).
+
+==Stations==
+{| class="wikitable"
+! rowspan="2" colspan="4" | Service<br />routes
+! colspan="3" | Station name
+! rowspan="2" | Connections
+! rowspan="2" | Nearby bus stops
+! colspan="2" rowspan="2" | Distance<br />{{small|km}}
+! rowspan="2" | Location
+|-
+! colspan="2" | {{small|English}}
+! {{small|Chinese}}
+|- style = "background:#{{rcr|SZM|3}}; height: 2pt"
+| colspan = "11" |
+|-
+|align="center"|● ||align="center"|↓||align="center"| ||align="center"| 
+| style="background:#ffffff;" |
+|{{stl|SZM|Futian Bonded Area}}
+|{{large|{{lang|zh-cn|福保}}}}
+|
+|{{small|26 52 60 62 385 B618 B962 M120 M476}}
+|0.00
+|0.00
+|rowspan=10|[[Futian District|Futian]]
+|-
+|align="center"|● ||align="center"|↓||align="center"| ||align="center"| 
+| style="background:#ffd700;" |
+|{{stl|SZM|Yitian}}
+|{{large|{{lang|zh-cn|益田}}}}
+|
+|{{small|4 26 71 80 103 317 339 362 375 377 B685 B820 M347 M362 M433 M453 M500 M511}}
+|1.60
+|1.60
+|-
+|align="center"|● ||align="center"|↓||align="center"| ||align="center"| 
+| style="background:#7fffd4;" |
+|{{stl|SZM|Shixia}}
+|{{large|{{lang|zh-cn|石厦}}}}
+|{{rint|shenzhen|7}}
+|{{small|28 34 73 202 303 372 B689 B957 K113 M370 M389 M390}}
+|0.88
+|2.48
+|-
+|align="center"|● ||align="center"|↓||align="center"| ||align="center"| 
+| style="background:#8b0000;" |
+|{{stl|SZM|Shopping Park}}
+|{{large|{{lang|zh-cn|购物公园}}}}
+|{{rint|shenzhen|1}}
+|{{small|3 9 64 71 235 325 327 371 373 374 379 398 B709 E1 E20 E25 K318 K359 M221 M223 M224 M441 M454 M459 Peak-time 14（高峰14） Peak-time 17（高峰17） Peak-time 95（高峰95） Sightseeing 4（观光4）}}
+|1.10
+|3.58
+|-
+|align="center"|● ||align="center"|↓||align="center"| ||align="center"| 
+| style="background:#ffffff;" |
+|{{stl|SZM|Futian}}
+|{{large|{{lang|zh-cn|福田}}}}
+|{{rint|shenzhen|2}} {{rint|shenzhen|8|}} {{rint|shenzhen|11}} {{RouteBox|GSH|Guangzhou–Shenzhen–Hong Kong Express Rail Link|#{{rcr|CRH|intercity}}}} {{rint|cn|rail|link=Futian railway station}} [[Futian railway station (Guangdong)|NZQ]]
+|{{small|9 32 38 60 71 101 107 113 123 204 223 234 235 236 320 326 327 330/Airport 1（机场1） 374 395 398 B613 B709 E18 E28 K204 K318 K578 M221 M262 M363 M390 M413 M414 M435 M447 M448 N3 N4 N4区间 N9 Peak-express 18（高快18） Peak-express 20（高快20） Peak-time 15（高峰15） Peak-time 18（高峰18） Peak-time 38（高峰38） Peak-time 49（高峰49） Peak-time 58（高峰58） Peak-time 62（高峰62） Peak-time 119（高峰119） Peak-time 134（高峰134） Sightseeing 1（观光1）}}
+|0.73
+|4.31
+|-
+|align="center"|● ||align="center"|↓||align="center"| ||align="center"| 
+| style="background:#6495ed;" |
+|{{stl|SZM|Children's Palace}}
+|{{large|{{lang|zh-cn|少年宫}}}}
+|{{rint|shenzhen|4}}
+|{{small|10 34 41 46 64 65 108 111 215 383 M262 M372 M459 M488 Peak-time 123（高峰123）}}
+|1.53
+|5.84
+|-
+|align="center"|● ||align="center"|↓||align="center"| ||align="center"| 
+| style="background:#b8da89;" |
+|{{stl|SZM|Lianhuacun}}
+|{{large|{{lang|zh-cn|莲花村}}}}
+|{{rint|shenzhen|10}}
+|{{small|10 14 34 46 64 65 67 75 104 108 111 123 215 237 313 322 333 339 357 371 379 383 398 E28 K105 M204 M221 M223 M262 M347 M372 M374 M383 M389 M454 M459 M488 M500 M521 Peak-express 18（高快18） Peak-time 15（高峰15） Peak-time 21（高峰21） Peak-time 106（高峰106） Peak-time 123（高峰123）}}
+|0.80
+|6.64
+|-
+|align="center"|● ||align="center"|↓||align="center"|↑||align="center"|●
+| style="background:#b0c4de;" |
+|{{stl|SZM|Huaxin}}
+|{{large|{{lang|zh-cn|华新}}}}
+|{{rint|shenzhen|7}}
+|{{small|9 10 13 41 64 67 108 123 225 236 302区间 303 383 385 B622 K105 M202 M460 N6 Peak-express 4（高快4） Peak-time 119（高峰119）}}
+|1.93
+|8.57
+|-
+|align="center"|● ||align="center"|↓||align="center"|↑||align="center"|●
+| style="background:#ffc0cb;" |
+|{{stl|SZM|Tongxinling}}
+|{{large|{{lang|zh-cn|通新岭}}}}
+|{{rint|shenzhen|6}}
+|{{small|4 8 9 10 12 13 64 65 80 108 123 202 207 225 303 375 383 393 B622 K105 M370 M389 M476 M481 N6 N17}}
+|1.00
+|9.57
+|-
+|align="center"|● ||align="center"|↓||align="center"|↑||align="center"|●
+| style="background:#b22222;" |
+|{{stl|SZM|Hongling}}
+|{{large|{{lang|zh-cn|红岭}}}}
+|{{rint|shenzhen|9}}
+|{{small|7 10 23 63 64 85 108 207 225 352 383 393 E8 E25 M360 M401 M463 N6 N10}}
+|0.70
+|10.27
+|-
+|align="center"|● ||align="center"|↓||align="center"|↑||align="center"|●
+| style="background:#f0e68c;" |
+|{{stl|SZM|Laojie}}
+|{{large|{{lang|zh-cn|老街}}}}
+|{{rint|shenzhen|1}} {{rint|shenzhen|17|na}}
+|{{small|3 10 12 14 29 59 64 85 103 104 113 203 204 211 214 215 223 302 309 336 337 351 E8 K113 M399 M402 M481 M482 N3 N4 N6 N14 Sightseeing 1（观光1） Sightseeing 2（观光2）}}
+|1.46
+|11.73
+|rowspan=6|[[Luohu District|Luohu]]
+|-
+|align="center"|● ||align="center"|↓||align="center"|↑||align="center"|●
+| style="background:#a52a2a;" |
+|{{stl|SZM|Shaibu}}
+|{{large|{{lang|zh-cn|晒布}}}}
+|
+|{{small|1 3 5 11 59 64 69 82 102 103 113 203 211 306 307 309 351 369 B909 H92 M399 M402 M403 M404 M407 M408 M481 M482 M508 M509 N3 N6 N7 N16 N19 Peak-express 20（高快20） Sightseeing 2（观光2）}}
+|0.93
+|12.66
+|-
+|align="center"|● ||align="center"|↓||align="center"|↑||align="center"|●
+| style="background:#008000;" |
+|{{stl|SZM|Cuizhu}}
+|{{large|{{lang|zh-cn|翠竹}}}}
+|
+|{{small|2 3 13 57 59 62 64 65 83 103 107 113 202 203 211 218 242 306 333 351 E11 E11区间 E12 H92 M348 M399 M407 M481 M482 M508 N2 N3 N6 U1 Airport 6（机场6） Peak-time 97（高峰97）}}
+|1.11
+|13.77
+|-
+|align="center"|● ||align="center"|↓||align="center"|↑||align="center"|●
+| style="background:#ff8c00;" |
+|{{stl|SZM|Tianbei}}
+|{{large|{{lang|zh-cn|田贝}}}}
+|{{rint|shenzhen|7}}
+|{{small|1 2 57 59 62 63 83 107 203 209 242 320 333 371 376 379 977 M406 M482 N2 N6 N7 N10}}
+|1.46
+|15.23
+|-
+|align="center"|● ||align="center"|↓||align="center"|↑||align="center"|●
+| style="background:#afcff0;" |
+|{{stl|SZM|Shuibei}}
+|{{large|{{lang|zh-cn|水贝}}}}
+|
+|{{small|23 225 B840}}
+|1.06
+|16.29
+|-
+|align="center"|● ||align="center"|↓||align="center"|↑||align="center"|●
+| rowspan="23" style="background:#ffffff;" |
+|{{stl|SZM|Caopu}}
+|{{large|{{lang|zh-cn|草埔}}}}
+|
+|{{small|2 18 27 201 213 222 303 307 308 309 312 321 322 323 357 366 369 371 373 374 375 376 377 383 398 836 956 977 B698 E24 M203 M224 M240 M267 M269 M283 M358 M402 M403 M404 M406 M408 M414 M421 M476 M485 M511 N6 N17 N19 Peak-time 11（高峰11） Peak-time 18（高峰18） Peak-time 19（高峰19） Peak-time 32（高峰32） Shen-Hui 3A（深惠3A） Sightseeing 2（观光2）}}
+|1.56
+|17.85
+|-
+|align="center"|● ||align="center"|↓||align="center"|↑||align="center"|●
+|{{stl|SZM|Buji}}
+|{{large|{{lang|zh-cn|布吉}}}}
+|{{rint|shenzhen|5}} {{rint|shenzhen|14}} {{rint|cn|rail|link=Shenzhen East railway station}} [[Shenzhen East railway station|BJQ]] {{RouteBox|GS|Guangzhou–Shenzhen railway|#{{rcr|CR}}}}
+|{{small|8 85 309 321 322 323 357 366 371 372 375 376 379 383 398 839 954 977 980 E24 M203 M224 M233 M244 M265 M268 M271 M273 M283 M295 M310 M311 M358 M378 M379 M404 M406 M408 M415 M485 M511 Peak-time 79（高峰79） Peak-time 124（高峰124） Shen-Hui 3A（深惠3A） Sightseeing 2（观光2） Wutong-Hill 2（梧桐山2）}}
+|2.18
+|20.03
+|rowspan=22|[[Longgang District, Shenzhen|Longgang]]
+|-
+|align="center"|● ||align="center"|↓||align="center"|↑||align="center"|●
+|{{stl|SZM|Mumianwan}}
+|{{large|{{lang|zh-cn|木棉湾}}}}
+|
+|{{small|8 58 306 309 321 322 323 357 366 371 372 373 374 375 376 379 383 398 822 836 839 954 977 B695 M203 M224 M233 M265 M268 M271 M272 M273 M281 M283 M295 M310 M358 M378 M379 M403 M404 M406 M408 M476 M485 M508 Peak-time 17（高峰17） Peak-time 19（高峰19） Peak-time 32（高峰32） Shen-Hui 3A（深惠3A） Wutong-Hill 2（梧桐山2）}}
+|1.08
+|21.11
+|-
+|align="center"|● ||align="center"|↓||align="center"|↑||align="center"|●
+|{{stl|SZM|Dafen}}
+|{{large|{{lang|zh-cn|大芬}}}}
+|
+|{{small|8 309 322 323 357 366 372 373 374 380B 398 812 839 977 B695 B810 K359 M227 M233 M268 M273 M283 M295 M300 M358 M363 M378 M395 M485 M508 M511 Peak-express 20（高快20） Peak-time 17（高峰17） Peak-time 19（高峰19） Peak-time 124（高峰124） Shen-Hui 3A（深惠3A）}}
+|1.16
+|22.27
+|-
+|align="center"|● ||align="center"|↓||align="center"|↑||align="center"|●
+|{{stl|SZM|Danzhutou}}
+|{{large|{{lang|zh-cn|丹竹头}}}}
+|{{rint|shenzhen|17|na}}
+|{{small|8 9 61 309 357 366 372 379 380B 812 839 B810 B882 M227 M233 M268 M283 M295 M324 M358 M378 M485 M491 M498 Peak-express 20（高快20） Peak-time 89（高峰89） Shen-Hui 3A（深惠3A）}}
+|1.26
+|23.43
+|-
+|align="center"|● ||align="center"|↓||align="center"|↑||align="center"|●
+|{{stl|SZM|Liuyue}}
+|{{large|{{lang|zh-cn|六约}}}}
+|
+|{{small|61 309 351 357 366 380B 812 M229 M266 M268 M295 M309 M324 M359 M378 Peak-express 20（高快20） Shen-Hui 3（深惠3） Shen-Hui 3A（深惠3A）}}
+|3.91
+|27.34
+|-
+|align="center"|● ||align="center"|↓||align="center"|↑||align="center"|●
+|{{stl|SZM|Tangkeng}}
+|{{large|{{lang|zh-cn|塘坑}}}}
+|
+|{{small|309 351 357 366 380B 812 B679 B750 M266 M268 M295 M309 M359 M378 Peak-express 20（高快20） Shen-Hui 3（深惠3） Shen-Hui 3A（深惠3A）}}
+|1.37
+|28.71
+|-
+|align="center"|● ||align="center"| ||align="center"|↑||align="center"|
+|{{stl|SZM|Henggang}}
+|{{large|{{lang|zh-cn|横岗}}}}
+|
+|{{small|309 351 358 366 380A 812 B750 M266 M268 M295 M309 M359 M378 Peak-express 15（高快15） Peak-time 64（高峰64） Shen-Hui 3（深惠3） Shen-Hui 3A（深惠3A）}}
+|2.00
+|30.71
+|-
+|align="center"|● ||align="center"| ||align="center"|↑||align="center"|
+|{{stl|SZM|Yonghu}}
+|{{large|{{lang|zh-cn|永湖}}}}
+|
+|{{small|309 351 358 366 380A 812 906 B679 M266 M268 M295 M314 M357 M359 M394 M466 Peak-time 64（高峰64） Shen-Hui 3（深惠3） Shen-Hui 3A（深惠3A）}}
+|1.51
+|32.22
+|-
+|align="center"|● ||align="center"| ||align="center"|↑||align="center"|
+|{{stl|SZM|He'ao}}
+|{{large|{{lang|zh-cn|荷坳}}}}
+|
+|{{small|309 351 358 366 380A 812 833 M229 M266 M268 M294 M314 M357 M359 M368 M386 M394 M466 Dapeng-holiday 1（大鹏假日1） Shen-Hui 3A（深惠3A）}}
+|1.71
+|33.93
+|-
+|align="center"|● ||align="center"| ||align="center"|↑||align="center"|
+|{{stl|SZM|Universiade}}
+|{{large|{{lang|zh-cn|大运}}}}
+|{{rint|shenzhen|14}} {{rint|shenzhen|16}}
+|{{small|309 330B 351 358 366 380A 812 833 868 868区间1 923 B852 E21 E23 M229 M266 M268 M294 M303 M314 M316 M317 M318 M322 M357 M359 M367 M368 M386 M446 M466 T1 T2A Dapeng-holiday 1（大鹏假日1） Shen-Hui 3A（深惠3A）}}
+|1.48
+|35.41
+|-
+|align="center"|● ||align="center"| ||align="center"|↑||align="center"|
+|{{stl|SZM|Ailian}}
+|{{large|{{lang|zh-cn|爱联}}}}
+|
+|{{small|309 330B 358 366 380A 811 812 833 868 868区间1 E23 M266 M268 M278 M319 M320 M322 M359 T1 T2A Dapeng-holiday 1（大鹏假日1） Shen-Hui 3A（深惠3A）}}
+|1.48
+|36.89
+|-
+|align="center"|● ||align="center"| ||align="center"|↑||align="center"|
+|{{stl|SZM|Jixiang}}
+|{{large|{{lang|zh-cn|吉祥}}}}
+|
+|{{small|309 330B 358 366 380A 811 812 833 868 868区间1 M266 M268 M275 M278 M319 M320 M359 M367 M502 T1 T2A Dapeng-holiday 1（大鹏假日1） Shen-Hui 2支（深惠2支） Shen-Hui 3A（深惠3A）}}
+|1.72
+|38.61
+|-
+|align="center"|● ||align="center"| ||align="center"|↑||align="center"|
+|{{stl|SZM|Longcheng Square}}
+|{{large|{{lang|zh-cn|龙城广场}}}}
+|
+|{{small|309 351 365 366 380A 811 812 818 818大站快 839 862 868 868区间1 929 B723 B751 E6 E7 E21 E23 E25 E27 M220 M230 M266 M268 M275 M303 M306 M315 M359 M361 M367 M431 M447 M502 T1 Dapeng-holiday 1（大鹏假日1） Dapeng-holiday 12（大鹏假日12） Shen-Hui 3A（深惠3A）}}
+|1.37
+|39.98
+|-
+|align="center"|● ||align="center"| ||align="center"|↑||align="center"|
+|{{stl|SZM|Nanlian}}
+|{{large|{{lang|zh-cn|南联}}}}
+|
+|{{small|309 351 365 366 380A 811 812 818 818大站快 839 868 868区间1 B669 E6 E27 M220 M266 M268 M275 M303 M305 M308 M315 M317 M359 M361 M394 M431 M447 M452 T1 Dapeng-holiday 1（大鹏假日1） Shen-Hui 1（深惠1） Shen-Hui 3A（深惠3A）}}
+|1.26
+|41.24
+|-
+|align="center"|● ||align="center"| ||align="center"|↑||align="center"|
+|{{stl|SZM|Shuanglong}}
+|{{large|{{lang|zh-cn|双龙}}}}
+|{{rint|shenzhen|16}}
+|{{small|309 351 365 366 380A 810 811 812 818 818大站快 839 862 862区间 868 868区间1 B669 E6 E7 E21 E23 E25 M230 M266 M268 M275 M276 M277 M278 M280 M304 M305 M307 M308 M316 M359 M361 M386 M431 M447 M497 T1 Dapeng-holiday 1（大鹏假日1） Dapeng-holiday 12（大鹏假日12） Shen-Hui 1（深惠1） Shen-Hui 2（深惠2） Shen-Hui 2支（深惠2支） Shen-Hui 3A（深惠3A）}}
+|1.44
+|42.68
+|-
+|align="center"|● ||align="center"| ||align="center"|↑||align="center"|
+|{{stl|SZM|Liyuan}}
+|{{large|{{lang|zh-cn|梨园}}}}
+|
+|{{small|351 802 810 811 862 M139 M219 M239 M275 M276 M279 M280 M307 M308 M386 M396}}
+|0.94
+|43.62
+|-
+|align="center"|● ||align="center"| ||align="center"|↑||align="center"|
+|{{stl|SZM|Xinsheng}}
+|{{large|{{lang|zh-cn|新生}}}}
+|
+|{{small|811 862 M139 M239 M275 M279 M280 M308 M396}}
+|1.42
+|45.04
+|-
+|align="center"|● ||align="center"| ||align="center"|↑||align="center"|
+|{{stl|SZM|Pingxi}}
+|{{large|{{lang|zh-cn|坪西}}}}
+|
+|{{small|811 M163 M219 M275}}
+|1.80
+|46.84
+|-
+|align="center"|● ||align="center"| ||align="center"|↑||align="center"|
+|{{stl|SZM|Low Carbon City}}
+|{{large|{{lang|zh-cn|低碳城}}}}
+|
+|{{small|811 M163 M275}}
+|1.18
+|48.02
+|-
+|align="center"|● ||align="center"| ||align="center"|↑||align="center"|
+|{{stl|SZM|Baishitang}}
+|{{large|{{lang|zh-cn|白石塘}}}}
+|
+|{{small|M308 M316 M367}}
+|1.43
+|49.45
+|-
+|align="center"|● ||align="center"| ||align="center"|↑||align="center"|
+|{{stl|SZM|Fuping}}
+|{{large|{{lang|zh-cn|富坪}}}}
+|
+|
+|1.00
+|50.45
+|-
+|align="center"|● ||align="center"| ||align="center"|↑||align="center"|
+|{{stl|SZM|Pingdi Liulian}}
+|{{large|{{lang|zh-cn|坪地六联}}}}
+|
+|
+|1.63
+|52.08
+|- style = "background:#{{rcr|SZM|3}}; height: 2pt"
+| colspan = "11" |
+|}
+
+==Rolling stock==
+{| border=0 style="border: 1px solid #999; background-color:white; text-align:left;font-size:90%"
+|- align="center" bgcolor=#cccccc
+!Type !!Date of manufacture !!Series !!Sets !!Serial number !!Assembly !!Notes
+|-
+|'''Type B''' ||2009–2010 ||B-size stock ||43||0301-0343||Tc+M+M+M+M+Tc ||Manufactured by [[CRRC Changchun Railway Vehicles|CNR Changchun Railway Vehicles]], traction units by [[Hyundai Rotem]] (Some trains now use CRRC Times Electric traction units after undergoing routine maintenance in Changchun)
+|-
+|'''Type B''' ||2014–2016 ||B-size stock ||33||0344-0376||Tc+M+M+M+M+Tc ||Manufactured by [[CRRC Nanjing Puzhen|CSR Nanjing Puzhen]], traction units by [[Hyundai Rotem]]
+|-
+|'''Type B''' ||2023–2024 ||B-size stock ||22||0377-0398||Tc+M+M+M+M+Tc ||Manufactured by [[CRRC Nanjing Puzhen]]
+|}
+<gallery mode="packed">
+File:03B4306长型列车驶入大芬站.jpg|CNR Changchun Railway Vehicles train
+File:03B3306浦型列车驶入大芬站.jpg|CSR Nanjing Puzhen train
+File:03B2206浦型列车驶入大芬站.jpg|CRRC Nanjing Puzhen train
+</gallery>
+
+==References==
+{{Reflist}}
+{{Shenzhen Metro}}
+{{Shenzhen Metro stations|line3=yes}}
+
+[[Category:Shenzhen Metro lines]]
+[[Category:Railway lines opened in 2010]]
+[[Category:2010 establishments in China]]

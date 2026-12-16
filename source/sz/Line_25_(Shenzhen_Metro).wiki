@@ -1,0 +1,113 @@
+{{Short description|Future Shenzhen Metro line}}
+{{Infobox rail line
+| name        =
+| other_name  = 
+| logo        = {{huge|{{rint|shenzhen|25}}}}
+| logo_width  = 
+| color       = {{rcr|SZM|25}}
+| image       = 
+| image_width = 
+| caption     =
+| type        = [[Rapid transit]]
+| system      = [[Shenzhen Metro]]
+| status      = Under construction
+| locale      = [[Shenzhen]], [[Guangdong]]
+| start       = {{stl|SZM|Jihua Hospital}} (Phase 1)<br>Future: {{stl|SZM|Wenjindu}}
+| end         = {{stl|SZM|Shilong}} (Phase 1)<br>Future: {{stl|SZM|Shiyan}}
+| stations    = 14 (Phase 1)
+| routes      = 1
+| planopen    = {{start date and age|2028}}
+| owner       = 
+| operator    = SZMC (Shenzhen Metro Group)
+| character   = Underground
+| depot       = 
+| stock       = 
+| linelength  = 16.2km (Phase 1)
+| tracklength = 
+| speed       = 80km/h
+| website     =
+| map         = 
+| map_state   = 
+}}
+
+'''Line 25''' of the [[Shenzhen Metro]] is a line under construction, which will connect across [[Shenzhen]] through the districts of [[Luohu District|Luohu]], [[Longhua District, Shenzhen|Longhua]], [[Longgang District, Shenzhen|Longgang]] and [[Bao'an District|Bao'an]] for 38.5 kilometers and 30 stations.<ref>{{cite web |script-title=zh:多条地铁规划涉及宝安！深圳市城市轨道交通第五期建设规划公示|url=https://www.sznews.com/news/content/2022-08/27/content_25335361.htm|website=www.sznews.com|date=2022-08-27}}</ref> Construction began on 26 February 2024, and the line is expected to open in 2028. The first phase of Line 25 will run from Jihua Hospital in [[Longgang District, Shenzhen|Longgang District]] to Shilong in [[Bao'an District]], with 14 stations and 16.2 kilometers of track.<ref>{{cite web |script-title=zh:新增13条地铁！深圳轨道交通第五期规划环评首次公示，速看 |url=http://view.inews.qq.com/a/20220827A031WT00|website=mp.weixin.qq.com|date=2022-08-28}}</ref> The line is proposed to use 6 car type A trains.<ref>{{cite web |script-title=zh:地铁五期13条线路规划公布|url=http://www.sz.gov.cn/cn/ydmh/zwdt/content/post_10089697.html|website=www.sz.gov.cn|date=2022-09-07}}</ref>
+
+==Stations (Phase 1)==
+{| class="wikitable"
+! colspan="2" | Station name
+! rowspan="2" | Connections
+! rowspan="2" | Location
+|-
+! {{small|English}}
+! {{small|Chinese}}
+|- style = "background:#{{rcr|SZM|25}}; height: 2pt"
+| colspan = "7" |
+|-bgcolor="lightgrey"
+|{{stl|SZM|Jihua Hospital}}
+|{{large|{{lang|zh-cn|吉华医院}}}}
+|{{rint|shenzhen|27|na}}
+|rowspan=3|[[Longgang District, Shenzhen|Longgang]]
+|-bgcolor="lightgrey"
+|{{stl|SZM|Bei'er Road}}
+|{{large|{{lang|zh-cn|贝尔路}}}}
+|{{rint|shenzhen|10}}
+|-bgcolor="lightgrey"
+|{{stl|SZM|Huangjun Hill}}
+|{{large|{{lang|zh-cn|黄君山}}}}
+|
+|-bgcolor="lightgrey"
+|{{stl|SZM|Shangyousong}}
+|{{large|{{lang|zh-cn|上油松}}}}
+|
+|rowspan=10|[[Longhua District, Shenzhen|Longhua]]
+|-bgcolor="lightgrey"
+|{{stl|SZM|Yousong}}
+|{{large|{{lang|zh-cn|油松}}}}
+|{{rint|shenzhen|22|na}}
+|-bgcolor="lightgrey"
+|{{stl|SZM|Youfu}}
+|{{large|{{lang|zh-cn|油福}}}}
+|{{rint|shenzhen|27|na}}
+|-bgcolor="lightgrey"
+|{{stl|SZM|Jinglong}}
+|{{large|{{lang|zh-cn|景龙}}}}
+|
+|-bgcolor="lightgrey"
+|{{stl|SZM|Longhua}}
+|{{large|{{lang|zh-cn|龙华}}}}
+|{{rint|shenzhen|4}}
+|-bgcolor="lightgrey"
+|{{stl|SZM|Longhua Park}}
+|{{large|{{lang|zh-cn|龙华公园}}}}
+|
+|-bgcolor="lightgrey"
+|{{stl|SZM|Huafu}}
+|{{large|{{lang|zh-cn|华富}}}}
+|
+|-bgcolor="lightgrey"
+|{{stl|SZM|Huachang}}
+|{{large|{{lang|zh-cn|华昌}}}}
+|
+|-bgcolor="lightgrey"
+|{{stl|SZM|Shi'ao}}
+|{{large|{{lang|zh-cn|石凹}}}}
+|
+|-bgcolor="lightgrey"
+|{{stl|SZM|Creative Town}}
+|{{large|{{lang|zh-cn|创意城}}}}
+|
+|-bgcolor="lightgrey"
+|{{stl|SZM|Shilong}}
+|{{large|{{lang|zh-cn|石龙}}}}
+|
+| [[Bao'an District|Bao'an]]
+|- style = "background:#{{rcr|SZM|25}}; height: 2pt"
+| colspan = "7" |
+|}
+
+==References==
+{{Reflist}}
+{{Shenzhen Metro}}
+
+[[Category:Shenzhen Metro lines]]
+[[Category:Transport infrastructure under construction in China]]

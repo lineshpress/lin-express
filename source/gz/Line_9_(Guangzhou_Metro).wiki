@@ -1,0 +1,214 @@
+{{Short description|Line of the Guangzhou Metro}}
+{{Infobox rail line
+| box_width       = auto
+| name            = 
+| other_name      = M14e (2010 plan name)<br />M9 (2013 plan name)<br />Huadu line ({{lang|zh-hans|花都线}})
+| logo            = GZM_Line_9_icon.svg
+| logo_width      = 100px
+| color           = {{rcr|GZM|9}}
+| image           = Guangzhou Metro B6 train at Qishan Depot 20240716-B.jpg
+| image_width     = 300px
+| caption         = Line 9 train
+| type            = [[Rapid transit]]
+| system          = {{rint|guangzhou|metro}} [[Guangzhou Metro]]
+| status          = Operational
+| locale          = [[Baiyun District, Guangzhou|Baiyun]] and [[Huadu District|Huadu]] districts<br />[[Guangzhou]], [[Guangdong]]
+| start           = {{stl|GZM|Fei'eling}}
+| end             = {{stl|GZM|Gaozeng}}
+| stations        = 11
+| routes          = 1
+| daily_ridership = 111,800 (2025 daily average)<ref>{{cite news | url=https://huacheng.gz-cmc.com:443/pages/2026/06/08/3b8253162b0a46e1a10becbbb0d52298.html|title=Guangzhou Metro's passenger volume increased by 4.87% year-on-year last year, with three lines experiencing double-digit growth.|publisher = Guangzhou Daily New Flower City | date = 30 August 2026 }}</ref>
+| open            = {{Start date and age|2017|12|28|df=yes}}
+| close           = 
+| owner           = [[Guangzhou|City of Guangzhou]]
+| operator        = [[Guangzhou Metro Corporation]]
+| character       = 
+| stock           = 
+| linelength      = {{convert|19.21|km|abbr=on}}
+| tracklength     = 
+| tracks          = 
+| gauge           = {{track gauge|sg}}
+| electrification = [[Overhead lines]], 1,500&nbsp;V [[Direct current|DC]]
+| speed           = {{convert|95|km/h|abbr=on}}
+| elevation       = 
+| map             = {{Line 9 (Guangzhou Metro) RDT}}
+| map_state       = collapsed
+}}
+{{Infobox Chinese
+|s=广州地铁9号线
+|t=廣州地鐵9號線
+|p=Guǎngzhōu Dìtiě Jiǔ Hào Xiàn
+|y=Gwóngjāu Deihtit Gáu Houh Sin
+<!--|gd=guong2 zeo1 déi6 tid3 yi6 hou6 xin3-->
+|j=gwong<sup>2</sup>zau<sup>1</sup> dei<sup>6</sup>tit<sup>3</sup> gau<sup>2</sup> hou<sup>6</sup> sin<sup>3</sup>
+|order=st
+}}
+[[File:Guangzhou Metro L9 LCD above train doors.jpg|thumb|Line 9 train interior LCD]]
+'''Line 9''' of the [[Guangzhou Metro]] is a rapid transit line running across the [[Huadu District]]. It starts at {{stl|GZM|Fei'eling}} and ends at {{stl|GZM|Gaozeng}}. Its only interchange is with [[Line 3 (Guangzhou Metro)|Line 3]] at {{stl|GZM|Gaozeng}}. The total length is {{convert|20.1|km|4=2|abbr=on}} with 11 stations.<ref name=":0">{{Cite web |date=2017-11-20 |title=最高时速120公里的广州地铁9号线要开通啦 全线各站设有厕所 |trans-title=With a top speed of 120km/h, Guangzhou Metro's Line 9 is about to open  Toilets at every station |url=http://news.sina.com.cn/o/2017-11-20/doc-ifynwxum7407368.shtml |access-date=2025-12-28 |website=Sina News}}</ref> Line 9's color is pale green. Line 9 was opened for operation on 28 December 2017.
+
+==History==
+[[File:GZMTRLine9InScale.png|400px|thumb|right|Line 9 drawn to scale.]]Line 9 was first announced in July 2009, with an environmental impact report released for public comment. It would start as an elevated line at Fei'eling in Huadu Autocity, before diving down to cross the Tianma River and passing through Guangzhou North Railway Station. It would then climb over the Airport Expressway North Extension before diving down again to meet Line 3 at Gaozeng station, with a total of 8 stations. Works were planned to start in September the same year, with an indicative opening date of December 2012.<ref>{{Cite web |date=2009-07-17 |title=广州地铁九号线有望9月开工 环评报告书正公示-搜狐新闻 |trans-title=Guangzhou Metro Line 9 has hope of starting work in September  Environmental impact report on public exhibition |url=https://news.sohu.com/20090717/n265275247.shtml |access-date=2025-12-28 |website=Sohu News}}</ref>
+
+In May 2011, the line was approved by the National Development and Reform Commission. By then, the alignment had shifted to entirely underground, with the addition of 2 stations (Huachenglu and Liantang) and one future infill station (Qingtang).<ref>{{Cite web |date=2011-06-10 |title=广州市轨道交通九号线一期工程可行性研究报告通过批复 |trans-title=Feasibility study report for Guangzhou Metro Line 9 Phase I project approved |url=https://www.ndrc.gov.cn/fzggw/jgsj/zcs/sjdt/201106/t20110610_1145123.html |access-date=2025-12-28 |website=中华人民共和国国家发展和改革委员会}}</ref>
+
+Qingtang station was approved to be built by the local government in August 2015, with a planned completion date in the first half of 2018.<ref name=":0" />
+
+Timetable simulation testing began on 16 November 2017<ref name=":0" />, with the full line except Qingtang opening on 28 December 2017.<ref>{{Cite web |date=2017-12-29 |title=15.56万市民搭地铁新线 |trans-title=155,600 citizens ride new metro lines |url=http://www.gzmtr.com/ygwm/xwzx/gsxw/201712/t20171229_55562.html |archive-url=https://web.archive.org/web/20181118211404/http://www.gzmtr.com/ygwm/xwzx/gsxw/201712/t20171229_55562.html |archive-date=2018-11-18 |access-date=2025-12-28 |website=广州地铁}}</ref> Qingtang opened on 30 June 2018.<ref>{{Cite web |date=2018-06-29 |title=清塘站6月30日开通 |trans-title=Qingtang station opens June 30 |url=http://www.gzmtr.com/ygwm/xwzx/gsxw/201806/t20180629_57678.html |archive-url=https://web.archive.org/web/20181219134604/http://www.gzmtr.com/ygwm/xwzx/gsxw/201806/t20180629_57678.html |archive-date=2018-12-19 |access-date=2025-12-28 |website=广州地铁}}</ref>
+{| class="wikitable" style="border-collapse: collapse; text-align: right;"
+!Segment!!Commencement!!Length!!Station(s)!!Name
+|-
+| style="text-align: left;" | Fei'eling — Gaozeng
+| 28 December 2017
+| {{convert|20.1|km|mi|2|abbr=on}}
+| 10
+| style="text-align: left;" | Phase 1
+|-
+| style="text-align: left;" | Qingtang
+| 30 June 2018
+| Infill station
+| 1
+| style="text-align: left;" |
+|}
+
+== Future ==
+A {{convert|4.8|km|4=2|abbr=on}} extension of Line 9 is planned to [[Forest Park station (Guangzhou Metro)|Forest Park station]] from [[Fei'eling station]].<ref>{{Cite web |date=2014-09-12 |title=广州市轨道交通七号线一期、十三号线首期、六号线二期、九号线一期、八号线北延段、四号线南延段工程屏蔽门设备采购（包安装）项目（C标段） |url=https://www.gzggzy.cn/fileStorage/jyzx/bbfj/2014/9/xmbaqgfj/bb_JG2014-1487-003_huanggx_1409907490881.doc |url-status=dead |website=广州公共资源交易中心}}</ref>
+
+== Route ==
+The line roughly runs east-west through the [[Huadu, Guangzhou|Huadu District]] of Guangzhou. It is fully underground apart from the Qishan Depot.
+{| class="wikitable"
+! rowspan="2" colspan="2" | Station<br />No.
+! colspan="2" | Station name
+! rowspan="2" | Connections
+! rowspan="2" |Future Connections
+! colspan="2" rowspan="2" | Distance<br />{{small|km}}
+! rowspan="2" | Location
+|-
+! {{small|English}}
+! {{small|Chinese}}
+|- style = "background:#{{rcr|GZM|9}}; height: 2pt"
+| colspan = "9" |
+|-
+|{{Guangzhou Metro Station Numbering|9|01}}
+|style="background:#894c53"|
+|{{stl|GZM|Fei'eling}}
+|{{large|{{lang|zh-cn|飞鹅岭}}}}
+|
+|
+|0.00
+|0.00
+|rowspan="10"|[[Huadu District|Huadu]]
+|-
+|{{Guangzhou Metro Station Numbering|9|02}}
+|style="background:#326195"|
+|{{stl|GZM|Huadu Autocity}}
+|{{large|{{lang|zh-cn|花都汽车城}}}}
+|
+|
+|2.57
+|2.57
+|-
+|{{Guangzhou Metro Station Numbering|9|03}}
+|style="background:#426ca9"|
+|[[Guangzhou North Railway Station (Metro)|Guangzhou North Railway Station]]
+|{{large|{{lang|zh-cn|广州北站}}}}
+|{{rint|cn|PRDIR}} [[Huadu railway station|HAA]] {{rint|PRD|GQ}} {{rint|PRD|ER}} {{rint|cn|rail|link=Guangzhou North railway station}} {{rint|cn|crh|link=Guangzhou North railway station}} [[Guangzhou North railway station|GBQ]] 
+|{{rint|guangzhou|24|na}}
+|2.43
+|5.00
+|-
+|{{Guangzhou Metro Station Numbering|9|04}}
+|style="background:#cf0a2c"|
+|{{stl|GZM|Huachenglu}}
+|{{large|{{lang|zh-cn|花城路}}}}
+|
+|
+|1.00
+|6.00
+|-
+|{{Guangzhou Metro Station Numbering|9|05}}
+|style="background:#72a951"|
+|{{stl|GZM|Huaguoshan Park}}
+|{{large|{{lang|zh-cn|花果山公园}}}}
+|
+|
+|1.24
+|7.24
+|-
+|{{Guangzhou Metro Station Numbering|9|06}}
+|style="background:#c05727"|
+|{{stl|GZM|Huadu Square}}
+|{{large|{{lang|zh-cn|花都广场}}}}
+|
+|
+|1.90
+|9.14
+|-
+|{{Guangzhou Metro Station Numbering|9|07}}
+|style="background:#2b7051"|
+|{{stl|GZM|Ma'anshan Park}}
+|{{large|{{lang|zh-cn|马鞍山公园}}}}
+|
+|{{rint|guangzhou|18|na}}
+|1.60
+|10.74
+|-
+|{{Guangzhou Metro Station Numbering|9|08}}
+|style="background:#f4be49"|
+|{{stl|GZM|Liantang}}
+|{{large|{{lang|zh-cn|莲塘}}}}
+|
+|
+|1.42
+|12.16
+|-
+|{{Guangzhou Metro Station Numbering|9|09}}
+|style="background:#f1e87c"|
+|{{stl|GZM|Qingbu}}
+|{{large|{{lang|zh-cn|清㘵}}}}
+|
+|
+|1.53
+|13.69
+|-
+|{{Guangzhou Metro Station Numbering|9|10}}
+|style="background:#5c85b2"|
+|{{stl|GZM|Qingtang}}
+|{{large|{{lang|zh-cn|清塘}}}}
+|
+|
+|2.07
+|15.76
+|-
+|{{Guangzhou Metro Station Numbering|9|11}}
+|style="background:#ea002a"|
+|{{stl|GZM|Gaozeng}}
+|{{large|{{lang|zh-cn|高增}}}}
+|{{rint|guangzhou|3}} {{Guangzhou Metro Station Numbering|3|28}}
+|
+|3.45
+|19.21
+|[[Baiyun District, Guangzhou|Baiyun]]
+|- style = "background:#{{rcr|GZM|9}}; height: 2pt"
+| colspan = "9" |
+|}
+
+== Rolling Stock ==
+Line 9 uses 6 car Type B trains.
+
+Eleven trains were ordered for the initial opening and given internal designation '''B6'''. They have a top speed of 120km/h and capacity of 1492 passengers (2032 crush load). The first train was manufactured by [[CRRC Zhuzhou Locomotive|CRRC Zhuzhou]], with the rest manufactured locally by Guangzhou CRRC Rail Transit Equipment.<ref>{{Cite web |last= |title=广州地铁九号线 |trans-title=Guangzhou Metro Line 9 |url=https://www.crrcgc.cc/zjgz/g15976/s29386/t327320.aspx |archive-url=https://web.archive.org/web/20230409140032/https://www.crrcgc.cc/zjgz/g15976/s29386/t327320.aspx |archive-date=2023-04-09 |access-date=2025-12-28 |website=广州中车轨道交通装备有限公司 |language=zh-CN}}</ref> This was the first class of train to use LCD passenger information displays, a standard that has now been adopted across all new rollingstock. The livery features a rippling waistline in the line's colour (pale green) and orange lotus patterns, symbolising respectively the ripples of the [[Pearl River]] and Huadu subdistrict, which literally translates as ''Flower City''.<ref name=":0" />
+
+==References==
+{{reflist}}
+
+{{Northern Guangdong transit}}
+{{Guangzhou and Foshan Metro lines}}
+{{Guangzhou Metro|line9=yes}}
+
+{{DEFAULTSORT:Guangzhou Metro, Line 09}}
+[[Category:Guangzhou Metro lines|09]]
+[[Category:Railway lines opened in 2017]]
+[[Category:2017 establishments in China]]
+[[Category:1500 V DC railway electrification]]
+
+
+{{PRChina-metro-stub}}

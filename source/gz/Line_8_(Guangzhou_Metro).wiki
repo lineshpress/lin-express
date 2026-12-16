@@ -1,0 +1,528 @@
+{{short description|Guangzhou Metro line}}
+{{Infobox rail line
+| name                            = 
+| other_name                      = M2e ("{{lang|zh|十}}" shape plan name)<br />M2e / M3e (5 lines plan name)<br />M4 / M5 (7 lines plan name)<br />M8 (2000 plan name)<br />Pazhou line<br />({{lang|zh-hans|琶洲线}})
+| logo                            = GZM_Line_8_icon.svg
+| logo_width                      = 100px
+| color                           = {{rcr|GZM|8}}
+| image                           = Guangzhou Metro A6 train at Chisha Depot.jpg
+| image_width                     = 300px
+| image_alt                       = 
+| caption                         = A train of Guangzhou Metro Line 8
+| type                            = [[Rapid transit]]
+| system                          = {{rint|guangzhou|metro}} [[Guangzhou Metro]]
+| status                          = Operational
+| locale                          = [[Haizhu District|Haizhu]], [[Liwan District|Liwan]] and [[Baiyun District, Guangzhou|Baiyun]] Districts<!--[[Huadu District|Huadu]]--><br />[[Guangzhou]], [[Guangdong]]
+| start                           = {{stl|GZM|Jiaoxin}}
+| end                             = {{stl|GZM|Wanshengwei}}
+| stations                        = 28
+| routes                          = 1
+| daily_ridership                 = 910,700 (2025 daily average)<ref>{{cite news | url=https://huacheng.gz-cmc.com:443/pages/2026/06/08/3b8253162b0a46e1a10becbbb0d52298.html|title=Guangzhou Metro's passenger volume increased by 4.87% year-on-year last year, with three lines experiencing double-digit growth.|publisher = Guangzhou Daily New Flower City | date = 30 August 2026 }}</ref><br>
+878,000 (2019 Peak)<ref name="peak">{{cite web |url=http://sn.people.com.cn/n2/2020/0102/c378296-33682040.html |script-title=zh:广州地铁刷新单日客流新高 达逾1156万人次|website=人民网 |date=2020-01-02 |access-date=2020-01-02}}</ref>
+| open                            = {{Start date and age|2010|9|25|df=yes}}
+| close                           = 
+| owner                           = [[Guangzhou|City of Guangzhou]]
+| operator                        = [[Guangzhou Metro Corporation]]
+| character                       = Underground
+| depot                           = 
+| stock                           = ?? [[CRRC Zhuzhou Locomotive]] Metro cars<ref>{{Cite web|url=https://rail.kychung.com/en/2d-en/guangzhou-metro-line-8-stock/|title=Guangzhou Metro Line 8 Stock|date=10 December 2015}}</ref>
+| linelength                      = {{convert|33.9|km|mi|1|abbr=on}}<ref name=dayoo201912-8n1 /><ref name="Line8-2020" />
+| tracklength                     = 
+| tracks                          = 2
+| gauge                           = {{RailGauge|sg}}
+| electrification                 = [[Overhead lines]], 1,500&nbsp;V [[Direct current|DC]]
+| speed                           = {{convert|80|km/h|mph|1|abbr=on}}
+| elevation                       = 
+| website                         = 
+| map                             = {{Line 8 (Guangzhou Metro) RDT}}
+| map_state                       = collapsed
+}}
+{{Infobox Chinese
+| s = 广州地铁8号线
+| t = 廣州地鐵8號線
+| p = Guǎngzhōu Dìtiě Bā Hào Xiàn
+| y = Gwóngjāu Deihtit Baat Houh Sin
+| gd = guong2 zeo1 déi6 tid3 bad3 hou6 xin3
+| j = gwong2 zau1 dei6 tit3 baat3 hou6 sin3
+| showflag = y
+| order = st
+}}
+'''Line 8''' of the [[Guangzhou Metro]] is a north-west L-shaped line on the system that runs from {{stl|GZM|Jiaoxin}} to {{stl|GZM|Wanshengwei}}, spanning a total of {{convert|33.9|km|4=2|abbr=on}}<ref name=dayoo201912-8n1 /><ref name=Line8-2020 /> with 28 stations. It interchanges with Line 1 at {{stl|GZM|Chen Clan Academy}}, Line 2 at {{stl|GZM|Changgang}}, Line 3 at {{stl|GZM|Kecun}}, Line 4 at {{stl|GZM|Wanshengwei}}, Line 6 at {{stl|GZM|Cultural Park}}, Line 11 at {{stl|GZM|Pazhou}}, Line 12 at {{stl|GZM|Julong}} and {{stl|GZM|Chigang}} and Line 18 at {{stl|GZM|Modiesha}}. All stations on Line 8 are underground.<ref>{{cite web|url=http://www.railway-technology.com/projects/guangzhou/|title=Guangzhou Metro|work=Railway-Technology.com|access-date=14 March 2017}}</ref> Line 8's color is <span style="color:#{{rcr|GZM|8}};">'''teal'''</span>.
+
+Line 8 used to run as part of Line 2 until the extension to both lines opened for trial operation on 25 September 2010, and Changgang to Fenghuang Xincun started operation on 3 November 2010.<ref>{{Cite web | url=http://www.canton.com.cn/node/160 | title=广州在线 | language=zh | trans-title=Guangzhou Online | archive-url=https://web.archive.org/web/20100921224603/http://www.canton.com.cn/node/160 | archive-date=2010-09-21 | website=www.canton.com.cn}}</ref><ref>{{cite web|url=http://www.gzmtr.com/ttxw/t20100916_228961.htm |script-title=zh:广州地铁 |publisher=Gzmtr.com |date=16 September 2010 |access-date=12 July 2013 |url-status=dead |archive-url=https://web.archive.org/web/20120228232308/http://www.gzmtr.com/ttxw/t20100916_228961.htm |archive-date=28 February 2012 }}</ref> With the northern extension of Line 8, daily ridership is projected to immediately reach 960,000 passengers per day, growing to 1.33 million per day in the short term and topping 1.65 million per day in the long-term.<ref>{{Cite web|url=http://gd.people.com.cn/n2/2019/0117/c123932-32541774.html|title=广州力争今年建成两条地铁新线--广东频道--人民网|website=gd.people.com.cn|access-date=2019-01-23}}{{Dead link|date=December 2025 |bot=InternetArchiveBot }}</ref>
+
+==History==
+[[File:GZMTRLine8InScale.png|400px|thumb|right|Line 8 drawn to scale.]]
+[[File:GZMTRFormerLine2InScale.png|400px|thumb|right|The former alignment of Line 2 before the creation of Line 8 drawn to scale.]]
+* 2004 - The Line 2 and 8 realignment project; and Line 8 Cultural Park to Xiaogang extension was announced. Creating Line 8 by splitting off the southeastern portion (Xiaogang to Wanshengwei) from Line 2.
+* June 2007 - Line 2 and 8 realignment; and Line 8 phase 1 (Cultural Park to Xiaogang extension) was approved by the [[National Development and Reform Commission|NDRC]].
+* 1 August 2007 - Construction of Line 2 and 8 realignment project; and Line 8 phase 1 extension officially commenced.
+* 10 March 2010 - Line 8 phase 2 (northern extension) was announced by extend Line 8 from Liwan to Baiyun.
+* 21 September 2010 - Line 2's services of train bound between Sanyuanli to Wanshengwei ends.
+* 25 September 2010 - Line 2 and 8 realignment project; and Line 8 phase 1 extension first section was completed and enter operation.
+* 3 November 2010 - Line 2 and 8 realignment project; and Line 8 phase 1 extension second section enter operation.
+* 9 July 2014 - Line 8 phase 3 (further north extension) was announced by further extend Line 8 from Baiyun to Huadu.
+* 28 December 2019 - The section from Cultural Park to Fenghuang Xincun was opened.<ref name=dayoo201912-8n1 />
+* 26 November 2020 - The section from Cultural Park to Jiaoxin was opened, except for [[Xicun station|Xicun]] and Caihongqiao stations.<ref name=Line8-2020>{{Cite web|title=广州地铁八号线北延段正式开通 同德围"解围"-新华网|url=http://www.gd.xinhuanet.com/newscenter/2020-11/27/c_1126791602.htm|archive-url=https://web.archive.org/web/20201204084348/http://www.gd.xinhuanet.com/newscenter/2020-11/27/c_1126791602.htm|url-status=dead|archive-date=December 4, 2020|access-date=2020-11-27|website=www.gd.xinhuanet.com|quote=此次开通的八号线北延段全长16.3公里}}</ref>
+* 28 September 2022 - Caihongqiao station was opened.
+* 28 December 2022 - Xicun station was opened.
+
+{| class="wikitable" style="border-collapse: collapse; text-align: right;"
+!Segment!!Commencement!!Length!!Station(s)!!Name
+|-
+|style="text-align: left;"| Xiaogang — Wanshengwei
+| 25 September 2010
+| {{convert|10.8|km|mi|2|abbr=on}}
+| 9
+|rowspan="4" style="text-align: left;"| Line 2 & 8 realignment project
+|-
+|style="text-align: left;"| Changgang — Xiaogang
+| 25 September 2010
+| {{convert|0.6|km|mi|2|abbr=on}}
+| 1
+|-
+|style="text-align: left;"| Fenghuang Xincun — Changgang
+| 3 November 2010
+| {{convert|4.4|km|mi|2|abbr=on}}
+| 3
+|-
+|style="text-align: left;"| Cultural Park — Fenghuang Xincun
+| 28 December 2019<ref name=dayoo201912-8n1>{{cite web|url=http://news.dayoo.com/gzrbrmt/201912/27/158562_52998890.htm|date=2019-12-27|title=八号线凤凰新村至文化公园段明天正式运营|archive-url=https://web.archive.org/web/20191227073223/http://news.dayoo.com/gzrbrmt/201912/27/158562_52998890.htm|archive-date=2019-12-27|quote=凤凰新村至文化公园段长1.8公里，开通后，将连通广州“河南”与沿江路，八号线增加至17.6公里}}</ref>
+| {{convert|1.8|km|mi|2|abbr=on}}<ref name=dayoo201912-8n1 />
+| 2
+|-
+|style="text-align: left;"| Jiaoxin — Cultural Park
+| 26 November 2020
+| {{convert|16.3|km|mi|2|abbr=on}}<ref name=Line8-2020 />
+| 11
+|rowspan="3" style="text-align: left;"| Northern extension
+|-
+|style="text-align: left;"| Caihong Bridge
+| 28 September 2022
+| Infill station
+| 1
+|-
+|style="text-align: left;"| Xicun
+| 28 December 2022
+| Infill station
+| 1
+|}
+
+==Stations==
+{| class="wikitable"
+! colspan="2" rowspan="2" |Service
+routes
+! rowspan="2" colspan="2" | Station<br />no.
+! colspan="2" | Station name
+! rowspan="2" | Connections
+! rowspan="2" |Future Connections
+! colspan="2" rowspan="2" | Distance<br />{{small|km}}
+! rowspan="2" | Location
+|-
+! {{small|English}}
+! {{small|Chinese}}
+|- style = "background:#{{rcr|GZM|8}}; height: 2pt"
+| colspan="11" |
+|-
+|●
+|
+|{{Guangzhou Metro Station Numbering|8|01}}
+|style="background:#dc143c;"|
+|{{stl|GZM|Jiaoxin}}
+|{{large|{{lang|zh-cn|滘心}}}}
+|
+|
+|0.00
+|0.00
+|rowspan="9"|[[Baiyun District, Guangzhou|Baiyun]]
+|-
+|●
+|
+|{{Guangzhou Metro Station Numbering|8|02}}
+|style="background:#f4e600;"|
+|{{stl|GZM|Tinggang}}
+|{{large|{{lang|zh-cn|亭岗}}}}
+|
+|
+|1.66
+|1.66
+|-
+|●
+|
+|{{Guangzhou Metro Station Numbering|8|03}}
+|style="background:#40e0d0;"|
+|{{stl|GZM|Shijing}}
+|{{large|{{lang|zh-cn|石井}}}}
+|
+|
+|1.83
+|3.49
+|-
+|●
+|
+|{{Guangzhou Metro Station Numbering|8|04}}
+|style="background:#00bbff;"|
+|{{stl|GZM|Xiaoping}}
+|{{large|{{lang|zh-cn|小坪}}}}
+|
+|
+|2.00
+|5.49
+|-
+|●
+|
+|{{Guangzhou Metro Station Numbering|8|05}}
+|style="background:#66bbb0;"|
+|{{stl|GZM|Shitan}}
+|{{large|{{lang|zh-cn|石潭}}}}
+|{{nowrap|{{rint|cn|rail|link=Guangzhou Baiyun railway station}} [[Guangzhou Baiyun railway station|GBA]]}} {{rint|cn|prdir}} {{rint|PRD|GQ}}
+|
+|1.35
+|6.84
+|-
+|●
+|●
+|{{Guangzhou Metro Station Numbering|8|06}}
+|style="background:#87cefa;"|
+|{{stl|GZM|Julong}}
+|{{large|{{lang|zh-cn|聚龙}}}}
+|{{rint|guangzhou|12}} {{Guangzhou Metro Station Numbering|12|04}}
+|
+|0.79
+|7.63
+|-
+|●
+|●
+|{{Guangzhou Metro Station Numbering|8|07}}
+|style="background:#6ccdb3;"|
+|{{stl|GZM|Shangbu}}
+|{{large|{{lang|zh-cn|上步}}}}
+|
+|
+|1.14
+|8.77
+|-
+|●
+|●
+|{{Guangzhou Metro Station Numbering|8|08}}
+|style="background:grey;"|
+|{{stl|GZM|Tongde}}
+|{{large|{{lang|zh-cn|同德}}}}
+|
+|
+|0.85
+|9.62
+|-
+|●
+|●
+|{{Guangzhou Metro Station Numbering|8|09}}
+|style="background:#dc6016;"|
+|{{stl|GZM|Ezhangtan}}
+|{{large|{{lang|zh-cn|鹅掌坦}}}}
+|
+|
+|0.83
+|10.45
+|-
+|●
+|●
+|{{Guangzhou Metro Station Numbering|8|10}}
+|style="background:#20b2aa;"|
+|{{stl|GZM|Xicun}}
+|{{large|{{lang|zh-cn|西村}}}}
+|{{rint|guangzhou|5}} {{Guangzhou Metro Station Numbering|5|05}}
+|
+|1.86
+|12.31
+|rowspan="5"|[[Liwan District|Liwan]]
+|-
+|●
+|●
+|{{Guangzhou Metro Station Numbering|8|11}}
+|style="background:#edce9c"|
+|{{stl|GZM|Caihong Bridge}}
+|{{large|{{lang|zh-cn|彩虹桥}}}}
+|{{rint|guangzhou|11}} {{Guangzhou Metro Station Numbering|11|16}} 
+|{{rint|guangzhou|13|na}} {{Guangzhou Metro Station Numbering|13|09|uc=1}} {{rint|guangzhou|22|na}}
+|0.96
+|13.27
+|-
+|●
+|●
+|{{Guangzhou Metro Station Numbering|8|12}}
+|style="background:#F5F5F5;"|
+|{{stl|GZM|Chen Clan Academy}}
+|{{large|{{lang|zh-cn|陈家祠}}}}
+|{{rint|guangzhou|1}} {{Guangzhou Metro Station Numbering|1|07}}
+|
+|1.05
+|14.32
+|-
+|●
+|●
+|{{Guangzhou Metro Station Numbering|8|13}}
+|style="background-image: linear-gradient(to bottom, #000000, #F5F5F5);"|
+|{{stl|GZM|Hualinsi Buddhist Temple}}
+|{{large|{{lang|zh-cn|华林寺}}}}
+|
+|
+|0.76
+|15.08
+|-
+|●
+|●
+|{{Guangzhou Metro Station Numbering|8|14}}
+|style="background:#c7b784"|
+|{{stl|GZM|Cultural Park}}
+|{{large|{{lang|zh-cn|文化公园}}}}
+|{{rint|guangzhou|6}} {{Guangzhou Metro Station Numbering|6|08}}
+|
+|1.02
+|16.10
+|-
+|●
+|●
+|{{Guangzhou Metro Station Numbering|8|15}}
+|style="background:#f3ce00"|
+|{{stl|GZM|Tongfuxi}}
+|{{large|{{lang|zh-cn|同福西}}}}
+|
+|
+|0.88
+|16.98
+|rowspan=14|[[Haizhu District|Haizhu]]
+|-
+|●
+|●
+|{{Guangzhou Metro Station Numbering|8|16}}
+|style="background:#050D9E"|
+|{{stl|GZM|Fenghuang Xincun}}
+|{{large|{{lang|zh-cn|凤凰新村}}}}
+|
+|
+|0.86
+|17.84
+|-
+|●
+|●
+|{{Guangzhou Metro Station Numbering|8|17}}
+|style="background:#FF4611"|
+|{{stl|GZM|Shayuan}}
+|{{large|{{lang|zh-cn|沙园}}}}
+|{{rint|guangzhou|GF}} {{Guangzhou Metro Station Numbering|GF|21}}
+|
+|0.83
+|18.67
+|-
+|●
+|●
+|{{Guangzhou Metro Station Numbering|8|18}}
+|style="background:#006140"|
+|{{stl|GZM|Baogang Dadao}}
+|{{large|{{lang|zh-cn|宝岗大道}}}}
+|
+|
+|1.05
+|19.72
+|-
+|●
+|●
+|{{Guangzhou Metro Station Numbering|8|19}}
+|style="background:#407CC9"|
+|{{stl|GZM|Changgang}}
+|{{large|{{lang|zh-cn|昌岗}}}}
+|{{rint|guangzhou|2}} {{Guangzhou Metro Station Numbering|2|09}}
+|
+|0.84
+|20.56
+|-
+|●
+|●
+|{{Guangzhou Metro Station Numbering|8|20}}
+|style="background:#A3D55D"|
+|{{stl|GZM|Xiaogang}}
+|{{large|{{lang|zh-cn|晓港}}}}
+|
+|
+|0.67
+|21.23
+|-
+|●
+|●
+|{{Guangzhou Metro Station Numbering|8|21}}
+|style="background:#208648"|
+|{{stl|GZM|Sun Yat-sen University}}
+|{{large|{{lang|zh-cn|中大}}}}
+|
+|
+|1.19
+|22.42
+|-
+|●
+|●
+|{{Guangzhou Metro Station Numbering|8|22}}
+|style="background:#C3A01C"|
+|{{stl|GZM|Lujiang}}
+|{{large|{{lang|zh-cn|鹭江}}}}
+|
+|
+|1.69
+|24.11
+|-
+|●
+|●
+|{{Guangzhou Metro Station Numbering|8|23}}
+|style="background:#5D7E95"|
+|{{stl|GZM|Kecun}}
+|{{large|{{lang|zh-cn|客村}}}}
+|{{rint|guangzhou|3}} {{Guangzhou Metro Station Numbering|3|08}}
+|
+|1.24
+|25.35
+|-
+|●
+|●
+|{{Guangzhou Metro Station Numbering|8|24}}
+|style="background:#B21E27"|
+|{{stl|GZM|Chigang}}
+|{{large|{{lang|zh-cn|赤岗}}}}
+|{{rint|guangzhou|12}} {{Guangzhou Metro Station Numbering|12|19}}
+|
+|1.48
+|26.83
+|-
+|●
+|●
+|{{Guangzhou Metro Station Numbering|8|25}}
+|style="background:#BD955A"|
+|{{stl|GZM|Modiesha}}
+|{{large|{{lang|zh-cn|磨碟沙}}}}
+|{{rint|guangzhou|18}} {{Guangzhou Metro Station Numbering|18|07}}
+|{{rint|guangzhou|28|na}}
+|0.77
+|27.60
+|-
+|●
+|●
+|{{Guangzhou Metro Station Numbering|8|26}}
+|style="background:#675dc6"|
+|{{stl|GZM|Xingangdong}}
+|{{large|{{lang|zh-cn|新港东}}}}
+|
+|
+|1.57
+|29.17
+|-
+|●
+|●
+|{{Guangzhou Metro Station Numbering|8|27}}
+|style="background:#000000"|
+|{{stl|GZM|Pazhou}}
+|{{large|{{lang|zh-cn|琶洲}}}}
+|{{rint|guangzhou|11}} {{Guangzhou Metro Station Numbering|11|02}} {{rint|CN|PRDIR}} {{rint|PRD|ER}} {{rint|PRD|PL}}
+|{{rint|guangzhou|28|na}} 
+|0.99
+|30.16
+|-
+|●
+|●
+|{{Guangzhou Metro Station Numbering|8|28}}
+|style="background:#0047BA"|
+|{{stl|GZM|Wanshengwei}}
+|{{large|{{lang|zh-cn|万胜围}}}}
+|{{rint|guangzhou|4}} {{Guangzhou Metro Station Numbering|4|21}}<br>{{rint|tram|link=Haizhu Tram}} {{rint|guangzhou|THZ1}} {{Guangzhou Metro Station Numbering|THZ1|10}}
+|
+|1.83
+|31.99
+|- style = "background:#{{rcr|GZM|8}}; height: 2pt"
+| colspan="11" |
+|}
+
+===Further North Extension===
+Part of Phase 3 adjustment plan of Guangzhou Metro, now under review by the [[National Development and Reform Commission]] as of September 2022.<ref>{{cite web|url=https://news.dayoo.com/guangzhou/202209/20/139995_54360205.htm|title=广州地铁24号线、8号线北延江府段正纳入建设规划调整向国家申报|date=2022-09-20|archive-url=https://archive.today/20221101120718/https://news.dayoo.com/guangzhou/202209/20/139995_54360205.htm|archive-date=2022-11-01}}</ref> This extension will bring Line further North beyond Jiaoxin Station.<ref>{{Cite web|url=http://cj.sina.com.cn/article/detail/1661325893/557557|title=今明两年共7条地铁新线动工 快看看有没有经过你家！|website=cj.sina.com.cn|access-date=2018-01-27}}</ref> The extension will have provisions to be divided into two lines at Jiangfu Station. With the northern section of Line 8 between Jiangfu Station and Guangzhou North Railway Station will be spun off to form the new [[Line 24 (Guangzhou Metro)|Line 24]].<ref>{{Cite web|url=http://gz.house.qq.com/a/20171127/001814.htm|title=广州8号线北延段拟分为两条线 江府站以南为8号线_房产广州站_腾讯网|website=gz.house.qq.com|language=zh-CN|access-date=2018-01-27|archive-date=2018-07-12|archive-url=https://web.archive.org/web/20180712091041/http://gz.house.qq.com/a/20171127/001814.htm|url-status=dead}}</ref><ref>{{Cite web|title=详细页|url=http://www.gzggzy.cn/cms/wz/view/index/layout3/index.jsp?siteId=1&channelId=503&infoId=567632|access-date=2020-08-22|website=www.gzggzy.cn|archive-date=2018-10-15|archive-url=https://web.archive.org/web/20181015080247/http://www.gzggzy.cn/cms/wz/view/index/layout3/index.jsp?siteId=1&channelId=503&infoId=567632|url-status=dead}}</ref>
+
+However, according to the latest environmental impact assessment announcement, Line 24 is used as an extension of Line 8 to announce the line design information. The part to the north of Jiangfu Station is taken as part of the further north extension of Line 8, and the part to the south of Jiangfu Station is taken as the "Subline of the North Extension of Line 8". Even so, the line specifications of these two parts are still configured according to the separate Line 24, because it avoids the need to increase the number of new service lines when it is submitted to the National Development and Reform Commission for approval.<ref>{{Cite web |date=2022-12-11 |title=广州市城市轨道交通8号线北延段工程（滘心～广州北站）社会稳定风险分析公众意见征询公示 |url=https://www.gzmtr.com/ygwm/gsgk/gs/202212/t20221211_77305.htm |url-status=live |archive-url=https://web.archive.org/web/20221211121021/https://www.gzmtr.com/ygwm/gsgk/gs/202212/t20221211_77305.htm |archive-date=2022-12-11 |publisher=广州地铁集团有限公司}}</ref><ref>{{Cite web |date=2022-12-11 |title=广州市城市轨道交通8号线北延段支线工程（江府～纪念堂）社会稳定风险分析公众意见征询公示 |url=https://www.gzmtr.com/ygwm/gsgk/gs/202212/t20221211_77306.htm |url-status=live |archive-url=https://web.archive.org/web/20221211120958/https://www.gzmtr.com/ygwm/gsgk/gs/202212/t20221211_77306.htm |archive-date=2022-12-11 |publisher=广州地铁集团有限公司}}</ref><ref>{{Cite news |author=王彤 |date=2019-12-10 |title=地铁24号线纳入三期调整 争取年内上报国家审批 |work=新快报 |url=https://www.xkb.com.cn/article_555503 |archiveurl=https://web.archive.org/web/20221213155408/https://www.xkb.com.cn/article_555503 |archivedate=2022-12-13 |url-status=live}}</ref><ref name="第二次环评公示">{{Cite web |author=李天研 |date=2022-12-21 |title=8号线北延段速度分两档，快速列车可由广州北站直通纪念堂 |url=https://news.dayoo.com/guangzhou/202212/21/139995_54395823.htm |url-status=live |archive-url=https://archive.today/20221222040525/https://news.dayoo.com/guangzhou/202212/21/139995_54395823.htm |archive-date=2022-12-22 |publisher=广州日报}}</ref>
+{| class="wikitable"
+! colspan="2" | Station name
+! rowspan="2" | Connections
+! rowspan="2" | Location
+|-
+! {{small|English}}
+! {{small|Chinese}}
+|-
+|{{stl|GZM|Jiangfu}}
+|{{large|{{lang|zh-cn|江府}}}}
+|{{Rint|guangzhou|24|na}}
+| rowspan="4" |[[Baiyun District, Guangzhou|Baiyun]]
+|-
+|{{stl|GZM|Jiangcun}}
+|{{large|{{lang|zh-cn|江村}}}}
+|
+|-
+|{{stl|GZM|Jianggao}}
+|{{large|{{lang|zh-cn|江高}}}}
+|{{rint|CN|PRDIR}} {{rint|PRD|GQ|}}
+|-
+|{{stl|GZM|Fengxiang Road}}
+|{{large|{{lang|zh-cn|凤翔路}}}}
+|
+|}
+
+===East Extension===
+*Under construction. The extension is 18 km with 7 new stations.<ref name=M8E-2023>{{cite web|url=https://news.dayoo.com/guangzhou/202303/09/139995_54438334.htm |title=8号线东延段新版站点揭晓，拟增设龙泽路站 |date=2023-03-09}}</ref>
+{| class="wikitable"
+! colspan="2" | Station name<ref name=M8E-2023 />
+! rowspan="2" | Connections
+! rowspan="2" | Location
+|-
+! {{small|English}}
+! {{small|Chinese}}
+|-
+|{{stl|GZM|Fengpu Park}}
+|{{large|{{lang|zh-cn|凤浦公园}}}}
+|
+| rowspan="2" |[[Haizhu District|Haizhu]]
+|-
+|{{stl|GZM|Xinzhou}}
+|{{large|{{lang|zh-cn|新洲}}}}
+|
+|-
+|{{stl|GZM|Changzhou}}
+|{{large|{{lang|zh-cn|长洲}}}}
+|{{rint|guangzhou|7}} {{Guangzhou Metro Station Numbering|7|11}}
+|[[Huangpu District, Guangzhou|Huangpu]]
+|-
+|{{stl|GZM|Exhibition & Trade City}}
+|{{large|{{lang|zh-cn|展贸城}}}}
+|
+| rowspan="5" |[[Panyu District|Panyu]]
+|-
+|[[Hualong station (Guangzhou Metro)|Hualong]]
+|{{large|{{lang|zh-cn|化龙}}}}
+|
+|-
+|{{stl|GZM|Mengdi}}
+|{{large|{{lang|zh-cn|蒙地}}}}
+|
+|-
+|{{stl|GZM|Longze Road}}
+|{{large|{{lang|zh-cn|龙泽路}}}}
+|
+|-
+|[[Lianhua station (Guangzhou Metro)|Lianhua]]
+|{{large|{{lang|zh-cn|莲花}}}}
+|{{rint|cn|prdir}} [[Guangzhou Lianhuashan railway station|GLA]] {{rint|PRD|GH}} {{rint|PRD|PL}}
+|}
+
+==References==
+{{reflist}}
+
+{{Northern Guangdong transit}}
+{{Guangzhou and Foshan Metro lines}}
+{{Guangzhou Metro|line8=yes}}
+
+{{DEFAULTSORT:Guangzhou Metro, Line 08}}
+[[Category:Guangzhou Metro lines|08]]
+[[Category:Railway lines opened in 2010]]
+[[Category:2010 establishments in China]]
+[[Category:1500 V DC railway electrification]]

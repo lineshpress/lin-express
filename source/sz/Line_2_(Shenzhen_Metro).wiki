@@ -1,0 +1,424 @@
+{{short description|Metro line in Shenzhen}}
+{{Infobox rail line
+| name                            = 
+| other_name                      = Shekou line<br />({{lang-zh|first=s|s=蛇口线|t=蛇口線|p=Shékǒu xiàn|j=Se4 Hau2 Sin3|labels=no}})
+| native_name                     = {{lang-zh|s=二号线|t=二號線|p=Èrhào Xiàn|j=Ji6 Hou6 Sin3|labels=no}}
+| logo                            = ShenzhenMetroLine2.svg
+| logo_width                      = 100px
+| color                           = {{rcr|SZM|2}}
+| mapcolor                        = {{rcb|SZM|2|box}} Dark Orange (#{{rcr|SZM|2}})
+| image                           = Shenzhen Metro Shekou Line.jpg
+| image_width                     = 300px
+| image_alt                       = 
+| caption                         = Interior of [[CRRC Changchun Railway Vehicles|CRRC Changchun]] train
+| type                            = [[Rapid transit]]
+| system                          = [[Shenzhen Metro]]
+| status                          = Operational
+| locale                          = [[Shenzhen]], [[China]]
+| start                           = {{stl|SZM|Chiwan}}
+| end                             = {{stl|SZM|Liantang}}
+| stations                        = 32
+| routes                          = 1
+| daily_ridership                 = 717,000 (2018 Peak)<ref>{{cite news|url=http://news.stnn.cc/fzsjxw/2018/0923/578584.shtml|title=创历史新高！21日深圳地铁总客流量达646.9万人次|publisher=stnn.cc|date=2018-07-21|archive-date=2018-10-15|access-date=2018-10-14|archive-url=https://web.archive.org/web/20181015003025/http://news.stnn.cc/fzsjxw/2018/0923/578584.shtml|url-status=dead}}</ref>
+| open                            = {{Start date and age|2010|12|28|df=y}}
+| lastextension                   = {{start date and age|2020|10|28|df=y}}
+| close                           = 
+| owner                           = 
+| operator                        = SZMC (Shenzhen Metro Group)
+| character                       = Underground
+| depot                           = Shekou West depot<br/>Houhai stabling yard
+| stock                           = CRRC Changchun (201–252) (6A)<br/>CRRC Zhuzhou (253–257) (6A)
+| linelength                      = {{cvt|39.6|km|mi|2|abbr=on}}
+| tracklength                     = 
+| tracks                          = 2
+| gauge                           = {{RailGauge|sg|allk=on}}
+| electrification                 = {{1,500 V DC}} ([[overhead lines]])
+| signalling                      = [[CBTC]] Moving block<br>Urbalis 888
+| elevation                       = 
+| speed                           = {{cvt|80|km/h|mph|0|abbr=on}}
+| website                         = 
+| map                             = {{Line 2 & Line 8 (Shenzhen Metro) RDT}}
+| map_state                       = collapsed
+}}
+
+[[File:Shenzhen Metro Line 2 Window of the World Sta Platform 3.jpg|thumb|Train exterior]]
+'''Line 2''' (formerly branded as '''Shekou line''') of the [[Shenzhen Metro]] runs West–East from {{stl|SZM|Chiwan}} to {{stl|SZM|Liantang}}. It opened on 28 December 2010. Line 2 merges into [[Line 8 (Shenzhen Metro)|Line 8]] at Liantang station, where trains continue service as Line 8 to [[Xichong station]].<ref>{{Cite web |url=http://szdaily.sznews.com/html/2010-12/24/content_1374832.htm |title=Caopu and Yitian Village in Futian District open June 2011 |access-date=2011-01-25 |archive-url=https://web.archive.org/web/20101227030023/http://szdaily.sznews.com/html/2010-12/24/content_1374832.htm |archive-date=2010-12-27 |url-status=dead }}</ref><ref>{{Cite web |url=http://www.startinchina.com/shenzhen/transport/shenzhen_metro_subway.html |title=photo of ongoing construction in Shekou |access-date=2011-01-25 |archive-url=https://web.archive.org/web/20130925060407/http://www.startinchina.com/shenzhen/transport/shenzhen_metro_subway.html |archive-date=2013-09-25 |url-status=dead }}</ref>
+
+==History==
+{{Unreferenced section|date=October 2023}}
+
+===First stage===
+The first section of Line 2 runs from {{stl|SZM|Chiwan}} to {{stl|SZM|Window of the World}}, it is {{cvt|15.514|km|abbr=on}} long, and these 12 stations are all underground. This section opened on 28 December 2010.
+
+===Second stage===
+The second section runs from {{stl|SZM|Window of the World}} to {{stl|SZM|Xinxiu}}, it is {{cvt|20.65|km|abbr=on}} long, and has 17 stations. The second stage of Line 2 opened on 28 June 2011.
+
+===Third stage===
+The third section runs from {{stl|SZM|Xinxiu}} to {{stl|SZM|Liantang}}, it is {{cvt|3.82|km|abbr=on}} long, and has 3 stations. The third stage of Line 2 opened on 28 October 2020.
+
+===Timeline===
+{| class="wikitable" style="border-collapse: collapse; text-align: right;"
+!Segment!!Commencement!!Length!!Station(s)!!Name
+|-
+|style="text-align: left;"| Chiwan — Window of the World
+| 28 December 2010
+| {{cvt|15.514|km|mi|2|abbr=on}}
+| 12
+|style="text-align: left;"| Phase 1
+|-
+|style="text-align: left;"| Window of the World — Xinxiu
+| 28 June 2011
+| {{cvt|20.266|km|mi|2|abbr=on}}
+| 17
+|style="text-align: left;"| Phase 2
+|-
+|style="text-align: left;"| Xinxiu — Liantang
+| 28 October 2020
+| {{cvt|3.82|km|mi|2|abbr=on}}
+| 3
+|style="text-align: left;"| Phase 3
+|}
+
+==Service routes==
+* {{stl|SZM|Chiwan}} — {{stl|SZM|Xichong}} (trains are through service with Line 8 after {{stl|SZM|Liantang}})
+* {{stl|SZM|Wanxia}} — {{stl|SZM|Liantang}} (Working days peak hours only)
+
+==Stations==
+{| class="wikitable"
+! rowspan="2" colspan="2" | Service<br />routes
+! colspan="3" | Station name
+! rowspan="2" | Connections
+! rowspan="2" | Nearby bus stops
+! colspan="2" rowspan="2" | Distance<br>{{small|km}}
+! rowspan="2" | Location
+|-
+! colspan="2" | {{small|English}}
+! {{small|Chinese}}
+|- style = "background:#{{rcr|SZM|2}}; height: 2pt"
+| colspan = "10" |
+|-
+|align="center"|●||align="center"|
+| style="background:#2c3d8d;" |
+|{{stl|SZM|Chiwan}}
+|{{large|{{lang|zh-cn|赤湾}}}}
+|{{rint|shenzhen|5}}
+|{{small|79 80 B945 M489 N4 N8}}
+|0.00
+|0.00
+|rowspan=13|[[Nanshan District, Shenzhen|Nanshan]]
+|-
+|align="center"|●||align="center"|
+| style="background:#87ceeb;" |
+|{{stl|SZM|Shekou Port}}
+|{{large|{{lang|zh-cn|蛇口港}}}}
+|
+|{{small|22 70 79 80 113 122 204 226 233 328 331 332 K105 K113 K204 M371 M400 M409 M430 M448 N4 N8}}
+|1.85
+|1.85
+|-
+|align="center"|●||align="center"|
+| style="background:#d8bfd8;" |
+|{{stl|SZM|Sea World}}
+|{{large|{{lang|zh-cn|海上世界}}}}
+|{{rint|shenzhen|12}}
+|{{small|37 122 204 226 233 328 331 332 B816 K105 K113 K204 M371 M400 M409 M430 M448 M493 M519 N4 N4区间 Airport 10（机场10） Q-H 8（前海行8）}}
+|1.10
+|2.95
+|-
+|align="center"|●||align="center"|
+| style="background:#87ceeb;" |
+|{{stl|SZM|Shuiwan}}
+|{{large|{{lang|zh-cn|水湾}}}}
+|
+|{{small|204 226 233 331 K105 K204 M241 M371 M400 M430 M519 N4 N4区间 Q-H 8（前海行8）}}
+|0.62
+|3.57
+|-
+|align="center"|●||align="center"|
+| style="background:#ffffe0;" |
+|{{stl|SZM|Dongjiaotou}}
+|{{large|{{lang|zh-cn|东角头}}}}
+|{{rint|shenzhen|13|na}}
+|{{small|22 37 72 79 80 B737 M241 M519 N8 Peak-time 7（高峰7） Seaside Leisure Line}}
+|1.20
+|4.77
+|-
+|align="center"|●||align="center"|●
+| style="background:#98fb98;" |
+|{{stl|SZM|Wanxia}}
+|{{large|{{lang|zh-cn|湾厦}}}}
+|
+|{{small|M493}}
+|1.55
+|6.32
+|-
+|align="center"|●||align="center"|●
+| style="background:#7fffd4;" |
+|{{stl|SZM|Haiyue}}
+|{{large|{{lang|zh-cn|海月}}}}
+|
+|{{small|B737 B817 M418 M430}}
+|0.75
+|7.07
+|-
+|align="center"|●||align="center"|●
+| style="background:#98fb98;" |
+|{{stl|SZM|Dengliang}}
+|{{large|{{lang|zh-cn|登良}}}}
+|
+|{{small|M474}}
+|1.02
+|8.09
+|-
+|align="center"|●||align="center"|●
+| style="background:#ffa500;" |
+|{{stl|SZM|Houhai}}
+|{{large|{{lang|zh-cn|后海}}}}
+|{{rint|shenzhen|11}} {{rint|shenzhen|13}}
+|{{small|229 B964 M299 M429 M467 M474 M483 M493 M519 N24 Peak-time 10（高峰10）}}
+|0.95
+|9.04
+|-
+|align="center"|●||align="center"|●
+| rowspan="2" style="background:#ffffff;" |
+|{{stl|SZM|Keyuan}}
+|{{large|{{lang|zh-cn|科苑}}}}
+|{{rint|shenzhen|13}}
+|{{small|72 B682 B964 E19 M299 M429 M474 Peak-time 10（高峰10） Peak-time 92（高峰92） Peak-time 94（高峰94） Peak-time 120（高峰120） Peak-time 121（高峰121） Peak-time 122（高峰122） Peak-time 138（高峰138）}}
+|1.35
+|10.39
+|-
+|align="center"|●||align="center"|●
+|{{stl|SZM|Hongshuwan}}
+|{{large|{{lang|zh-cn|红树湾}}}}
+|
+|{{small|58 B795 B911 M313 M355 M486 M487 Peak-time 30（高峰30） Peak-time 135（高峰135）}}
+|2.25
+|12.64
+|-
+|align="center"|●||align="center"|●
+| style="background:#87ceeb;" |
+|{{stl|SZM|Window of the World}}
+|{{large|{{lang|zh-cn|世界之窗}}}}
+|{{rint|shenzhen|1}}
+|{{small|21 26 32 42 43 66 70 79 90 101 113 123 204 209 222 223 234 323 324 327 338 365 369 373 383 390 392 392区间 395 B795 E10 K578 M222 M372 M388 M398 M413 M425 M433 M435 M448 M486 M487 M488 N4 N4区间 N6 N24 Peak-time 8（高峰8） Peak-time 12（高峰12） Peak-time 74（高峰74） Peak-time 93（高峰93） Peak-time 134（高峰134） Sightseeing 1（观光1） Sightseeing 4（观光4）}}
+|1.80
+|14.44
+|-
+|align="center"|●||align="center"|●
+| rowspan="2" style="background:#98fb98;" |
+|{{stl|SZM|Qiaocheng North}}
+|{{large|{{lang|zh-cn|侨城北}}}}
+|
+|{{small|72 104 237 325 326 390 B706 B729 M486 Peak-time 62（高峰62） Peak-time 119（高峰119）}}
+|2.25
+|16.69
+|-
+|align="center"|●||align="center"|●
+|{{stl|SZM|Shenkang}}
+|{{large|{{lang|zh-cn|深康}}}}
+|
+|{{small|70 72 M500 N24}}
+|1.20
+|17.89
+|rowspan=12|[[Futian District|Futian]]
+|-
+|align="center"|●||align="center"|●
+| style="background:#40e0d0;" |
+|{{stl|SZM|Antuo Hill}}
+|{{large|{{lang|zh-cn|安托山}}}}
+|{{rint|shenzhen|7}}
+|{{small|374}}
+|0.80
+|18.69
+|-
+|align="center"|●||align="center"|●
+| style="background:#98fb98;" |
+|{{stl|SZM|Qiaoxiang}}
+|{{large|{{lang|zh-cn|侨香}}}}
+|
+|{{small|45 73 104 323 325 B611 B729 B968 M222 M312 M398 Peak-time 12（高峰12）}}
+|0.88
+|19.57
+|-
+|align="center"|●||align="center"|●
+| rowspan="2" style="background:#87ceeb;" |
+|{{stl|SZM|Xiangmi}}
+|{{large|{{lang|zh-cn|香蜜}}}}
+|
+|{{small|45 73 104 316 323 325 B689 M312 M369 M398 Peak-time 38（高峰38）}}
+|1.05
+|20.62
+|-
+|align="center"|●||align="center"|●
+|{{stl|SZM|Xiangmei North}}
+|{{large|{{lang|zh-cn|香梅北}}}}
+|{{rint|shenzhen|22|na}}
+|{{small|38 41 45 73 104 316 323 325 B689 E12 M312 M369 M398 M441 Peak-time 38（高峰38）}}
+|1.00
+|21.62
+|-
+|align="center"|●||align="center"|●
+| style="background:#7fffd4;" |
+|{{stl|SZM|Jingtian}}
+|{{large|{{lang|zh-cn|景田}}}}
+|{{rint|shenzhen|9}}
+|{{small|11 21 38 41 45 73 79 104 213 222 316 323 328 365 B613 E12 M369 M391 M392 N6}}
+|1.00
+|22.62
+|-
+|align="center"|●||align="center"|●
+| style="background:#d8bfd8;" |
+|{{stl|SZM|Lianhua West}}
+|{{large|{{lang|zh-cn|莲花西}}}}
+|
+|{{small|14 38 41 46 60 65 71 73 107 108 111 215 235 236 237 322 324 325 374 383 B613 K105 K359 M372 M390 M488 M499 N9 Peak-time 19（高峰19） Peak-time 38（高峰38） Peak-time 123（高峰123）}}
+|1.37
+|23.99
+|-
+|align="center"|●||align="center"|●
+| style="background:#ffffff;" |
+|{{stl|SZM|Futian}}
+|{{large|{{lang|zh-cn|福田}}}}
+|{{rint|shenzhen|3}} {{rint|shenzhen|11}} {{RouteBox|GSH|Guangzhou–Shenzhen–Hong Kong Express Rail Link|#{{rcr|CRH|intercity}}}} {{rint|cn|rail|link=Futian railway station}} [[Futian railway station (Guangdong)|NZQ]]
+|{{small|9 32 38 60 71 101 107 113 123 204 223 234 235 236 320 326 327 330/Airport 1（机场1） 374 395 398 B613 B709 E18 E28 K204 K318 K578 M221 M262 M363 M390 M413 M414 M435 M447 M448 N3 N4 N4区间 N9 Peak-express 18（高快18） Peak-express 20（高快20） Peak-time 15（高峰15） Peak-time 18（高峰18） Peak-time 38（高峰38） Peak-time 49（高峰49） Peak-time 58（高峰58） Peak-time 62（高峰62） Peak-time 119（高峰119） Peak-time 134（高峰134） Sightseeing 1（观光1）}}
+|0.95
+|24.94
+|-
+|align="center"|●||align="center"|●
+| style="background:#f0fff0;" |
+|{{stl|SZM|Civic Center}}
+|{{large|{{lang|zh-cn|市民中心}}}}
+|{{rint|shenzhen|4}}
+|{{small|34 38 60 64 326 371 373 398 E28 M347 M390 M435 M454 M459 M500 N3 N9 Peak-express 18（高快18） Peak-express 26（高快26） Peak-time 17（高峰17）}}
+|0.88
+|25.82
+|-
+|align="center"|●||align="center"|●
+| style="background:#ffffe0;" |
+|{{stl|SZM|Gangxia North}}
+|{{large|{{lang|zh-cn|岗厦北}}}}
+|{{rint|shenzhen|10}} {{rint|shenzhen|11}} {{rint|shenzhen|14}}
+|{{small|101 113 204 223 303 320 326 M102 M103 M106 M133 M190 M447 M448 Peak-express 47（高快47）Peak-express 60（高快60）Peak-time 3（高峰3）Peak-time 49（高峰49）Peak-time 119（高峰119）Peak-time 221（高峰221）}}
+|0.75
+|26.57
+|-
+|align="center"|●||align="center"|●
+| style="background:#4169e1;" |
+|{{stl|SZM|Huaqiang North}}
+|{{large|{{lang|zh-cn|华强北}}}}
+|{{rint|shenzhen|7}}<br />{{rint|shenzhen|1}} (via {{stl|SZM|Huaqiang Road}})<ref group="note">Out-of-station virtual transfer to Line 1 at {{stl|SZM|Huaqiang Road}}. This transfer will be counted as two separate journeys requiring two fares.</ref>
+|{{small|65 67 75 80 302区间 M202 M389 M476 Peak-time 119（高峰119）}}
+|1.75
+|28.32
+|-
+|align="center"|●||align="center"|●
+| style="background:#ffffff;" |
+|{{stl|SZM|Yannan}}
+|{{large|{{lang|zh-cn|燕南}}}}
+|
+|{{small|65 80 M389 M476}}
+|0.75
+|29.07
+|-
+|align="center"|●||align="center"|●
+| style="background:#000000;" |
+|{{stl|SZM|Grand Theater}}
+|{{large|{{lang|zh-cn|大剧院}}}}
+|{{rint|shenzhen|1}} {{rint|shenzhen|5}} <br />{{rint|shenzhen|9}} {{rint|shenzhen|11}} (via {{stl|SZM|Hongling South}})<ref group="note">Out-of-station virtual transfer to Line 9 at {{stl|SZM|Hongling South}}. This transfer will be counted as two separate journeys requiring two fares.</ref>
+|{{small|3 10 12 29 85 101 103 104 113 203 204 214 215 223 302 E8 K113 K204 M481 N3 N4 Sightseeing 1（观光1） Sightseeing 2（观光2）}}
+|1.60
+|30.67
+| rowspan="7" |[[Luohu District|Luohu]]
+|-
+|align="center"|●||align="center"|●
+| style="background:#ffffff;" |
+|{{stl|SZM|Hubei}}
+|{{large|{{lang|zh-cn|湖贝}}}}
+|{{rint|shenzhen|5}} (OSI)
+|{{small|2 10 17 29 85 104 205 214 220 223 K113 M290 M373 M383 N21 Peak-time 73（高峰73） Sightseeing 1（观光1）}}
+|1.85
+|32.52
+|-
+|align="center"|●||align="center"|●
+| style="background:#fffacd;" |
+|{{stl|SZM|Huangbeiling}}
+|{{large|{{lang|zh-cn|黄贝岭}}}}
+|{{rint|shenzhen|5}}
+|{{small|10 27 69 85 111 205 220 223 336 363 381 382 387 E26 K113 M290 M348 M383 M445 M511 N14 N18 N21 Dameisha-holiday 1（大梅沙假日1） Peak-time 32（高峰32） Peak-time 58（高峰58） Peak-time 97（高峰97）Sightseeing 1（观光1）}}
+|1.20
+|33.72
+|-
+|align="center"|●||align="center"|●
+| style="background:#c0c0c0;" |
+|{{stl|SZM|Xinxiu}}
+|{{large|{{lang|zh-cn|新秀}}}}
+|
+|{{small|85 111 B621 M133}}
+|1.35
+|35.07
+|-
+|align="center"|●||align="center"|●
+| rowspan="2" style="background:#87ceeb;" |
+|{{stl|SZM|Liantang Checkpoint}}
+|{{large|{{lang|zh-cn|莲塘口岸}}}}
+|
+|{{small|27 57 69 85 111 113 218 220 308 381 B621 E11 E26 M102 M103 M133 M182 M199 M205 M207 M348 M364 M383 M437 M468 M526 M555 Peak-time 33（高峰33）}}
+|1.1
+|36.17
+|-
+|align="center"|●||align="center"|●
+|{{stl|SZM|Xianhu Road}}
+|{{large|{{lang|zh-cn|仙湖路}}}}
+|
+|{{small|27 57 113 220 B621 M102 M468}}
+|1.9
+|38.07
+|-
+|align="center"|●||align="center"|●
+| style="background:#00fa9a;" |
+|{{stl|SZM|Liantang}}
+|{{large|{{lang|zh-cn|莲塘}}}}
+|{{rint|shenzhen|8}} (through service)
+|{{small|27 57 113 381 B621 B625 M207 M468}}
+|0.9
+|38.97
+|-
+| colspan="10" |'''{{rmri|D}} through train to {{stl|SZM|Xichong}} via Line {{rint|shenzhen|8}}'''
+|- style = "background:#{{rcr|SZM|8}}; height: 2pt;"
+| colspan = "10" |
+|}
+{{notelist}}
+
+==Rolling stock==
+
+{| border=0 style="border: 1px solid #999; background-color:white; text-align:left;font-size:90%"
+|- align="center" bgcolor=#cccccc
+!Type !!Date of manufacture !!Series !!Sets !!Serial number !!Assembly !!Notes
+|-
+|'''Type A''' ||2010–2011 || rowspan="4" |Type A stock ||35||201–235|| rowspan="4" |Tc+Mp+M+M+Mp+Tc ||Manufactured by [[Changchun Railway Vehicles]], Bombardier MITRAC traction system
+|-
+|'''Type A''' ||2012–2015 ||16||236–251||Manufactured by [[Changchun Railway Vehicles]], Bombardier MITRAC traction system (236–239、241–251) and  CRRC Qingdao Sifang traction system (240)
+|-
+|'''Type A''' ||2019||6||252–257||Manufactured by [[CRRC Zhuzhou Locomotive|CRRC Zhuzhou Electric Locomotive Works]]
+|-
+|'''Type A''' ||2025-2026||9||282–290||Manufactured by [[CRRC Zhuzhou Locomotive|CRRC Zhuzhou Electric Locomotive Works]]
+|}
+<gallery mode="packed">
+File:CNR Changchun 02A1606 EMU.jpg|Changchun Railway Vehicles train
+File:深圳地铁列车02A0606（五号线长岭陂站站）.jpg|CRRC Zhuzhou Electric Locomotive Works train
+</gallery>
+
+==Notes==
+{{reflist|group=note}}
+
+==References==
+{{Reflist}}
+
+{{Shenzhen Metro}}
+{{Shenzhen Metro stations|line2=yes}}
+
+[[Category:Shenzhen Metro lines]]
+[[Category:Railway lines opened in 2010]]
+[[Category:2010 establishments in China]]
+[[Category:2010 in Shenzhen]]

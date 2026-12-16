@@ -1,0 +1,183 @@
+{{short description|APM line of the Guangzhou Metro in Zhujiang New Town}}
+{{more citations needed|date=September 2015}}
+{{Infobox rail line
+| name            = APM
+| logo            = GZM_APM_Line_icon.svg
+| logo_width      = 100px
+| color           = {{rcr|GZM|apm}}
+| image           = APM Train (M1A012) at Guangzhou Opera House Station, Guangzhou Metro 20230701.jpg
+| image_width     = 300px
+| image_alt       =
+| caption         = Train at {{stl|GZM|Guangzhou Opera House}}
+| type            = [[People mover]]
+| system          = [[Guangzhou Metro]]
+| status          = Operational
+| locale          = [[Haizhu District|Haizhu]] and [[Tianhe District|Tianhe]] districts<br />[[Guangzhou]], [[Guangdong]]
+| start           = {{stl|GZM|Canton Tower}}
+| end             = {{stl|GZM|Linhexi}}
+| stations        = 9
+| routes          = 1
+| daily_ridership = 40,300 (2025 daily average)<ref>{{cite news | url=https://huacheng.gz-cmc.com:443/pages/2026/06/08/3b8253162b0a46e1a10becbbb0d52298.html|title=Guangzhou Metro's passenger volume increased by 4.87% year-on-year last year, with three lines experiencing double-digit growth.|publisher = Guangzhou Daily New Flower City | date = 30 August 2026 }}</ref>
+| open            = {{Start date and age|2010|11|08|df=yes}}
+| close           =
+| owner           = [[Guangzhou|City of Guangzhou]]
+| operator        = [[Guangzhou Metro Corporation]]
+| character       = Underground
+| depot           =
+| stock           =
+| linelength      = {{convert|3.9|km|mi|2|abbr=on}}
+| tracklength     =
+| tracks          = 2
+| gauge           = {{convert|2642|mm|ftin|frac=8|abbr=on}} central guideway with [[rubber tyre]]s
+| electrification = {{relec|600|AC|Third rail|freq=50|three-phase=yes}}
+| speed           = {{convert|55|km/h|abbr=on}}
+| elevation       =
+| website         =
+| map             = {{Zhujiang New Town Automated People Mover System RDT|inline=1}}
+| map_state       = collapsed
+}}
+{{Infobox Chinese
+ |order=st
+ |s=珠江新城旅客自动输送系统
+ |t=珠江新城旅客自動輸送系統
+ |p=Zhūjiāng Xīnchéng Lǚkè Zìdòng Shūsòng Xìtǒng
+ |j=zyu<sup>1</sup>gong<sup>1</sup> san<sup>1</sup>sing<sup>4</sup> leoi<sup>5</sup>haak<sup>3</sup> zi<sup>6</sup>dung<sup>6</sup> syu<sup>1</sup>sung<sup>3</sup> hai<sup>6</sup>tung<sup>2</sup>}}
+
+The '''Zhujiang New Town Automated People Mover System''' ({{zh|s=珠江新城旅客自动输送系统}}) of the [[Guangzhou Metro]] is an [[automated people mover]] (APM) system mainly serving the [[Zhujiang New Town]] area in [[Guangzhou]], the new [[Central Business District|CBD]] of the city. The line is fully underground. In terms of construction cost per kilometre, it is the most expensive people mover system in the world, yet it is the shortest and least used line in the Guangzhou Metro network. The APM began service before the [[2010 Asian Games|Asian Games]] on 8 November 2010 with the exception of {{stl|GZM|Haixinsha}} and {{stl|GZM|Canton Tower}}. This was due to the two stations being located close to the opening ceremony venue.
+
+==Opening timeline==
+{| class="wikitable" style="border-collapse: collapse; text-align: right;"
+!Segment!!Commencement!!Length!!Station(s)!!Name
+|-
+|style="text-align: left;"| Canton Tower — Linhexi
+| 8 November 2010
+| {{convert|4.0|km|mi|2|abbr=on}}
+| 8
+|style="text-align: left;"| (initial phase)
+|-
+|style="text-align: left;"| Haixinsha
+| 24 February 2011
+| Infill station
+| 1
+|style="text-align: left;"|
+|}
+
+==Fares==
+The APM is the first and only line of Guangzhou Metro system uses a flat fare rate as of March 2026. One ride costs 2 [[RMB]] regardless of the distance. The APM line has an independent fare system, so it is necessary to buy another ticket to transfer between the APM line and other [[Guangzhou Metro]] lines.<ref>{{Cite web|url=https://www.dacheche.com/jiaotong/250990.html|title=广州APM线和地铁有什么区别（广州地铁APM线）|date= 2025-12-04}}</ref>
+
+==Lengths and stations==
+[[File:GZMTRAPMInScale.png|thumb|300px|Map of Zhujiang New Town APM line]]
+The entire track of the APM is {{convert|3.49|km|abbr=on}} long, and all nine stations are laid underground,<ref>[http://www.gzlive.net/guangzhou/29568.html Metro station names of Guangzhou Metro Line 2] {{webarchive |url=https://web.archive.org/web/20100615022603/http://www.gzlive.net/guangzhou/29568.html |date=June 15, 2010 }} {{in lang|zh}}</ref> making it the first all underground urban people mover in the world.{{Dubious|first all underground urban people mover in the world|date=August 2023}} The shortest distance between two stations is {{Convert|315|m}} with an average of the entire line approximating {{Convert|473|m}}.
+
+===Stations===
+* OSI - Out-of-station interchange (only available for IC cards users)
+{| class="wikitable"
+! rowspan="2" colspan="2" | Station<br>No.
+! colspan="2" | Station name
+! rowspan="2" | Connections
+! colspan="2" rowspan="2" | Distance<br>{{small|km}}
+! rowspan="2" | Location
+|-
+! {{small|English}}
+! {{small|Chinese}}
+|- style = "background:#{{rcr|GZM|APM}}; height: 2pt"
+| colspan = "8" |
+|-
+|{{Guangzhou Metro Station Numbering|APM|01}}
+|style="background:#7BDEA7"|
+|{{stl|GZM|Canton Tower}}
+|{{large|{{lang|zh-cn|广州塔}}}}
+|{{rint|guangzhou|3}} {{Guangzhou Metro Station Numbering|3|09}} {{rint|guangzhou|THZ1}} {{Guangzhou Metro Station Numbering|THZ1|01}}
+|0.00
+|0.00
+|[[Haizhu District|Haizhu]]
+|-
+|{{Guangzhou Metro Station Numbering|APM|02}}
+|style="background:#2E7DE1"|
+|{{stl|GZM|Haixinsha}}
+|{{large|{{lang|zh-cn|海心沙}}}}
+|
+|0.69
+|0.69
+|rowspan=8|[[Tianhe District|Tianhe]]
+|-
+|{{Guangzhou Metro Station Numbering|APM|03}}
+|style="background:#FFFFFF"|
+|{{stl|GZM|Guangzhou Opera House}}
+|{{large|{{lang|zh-cn|大剧院}}}}
+|
+|0.47
+|1.16
+|-
+|{{Guangzhou Metro Station Numbering|APM|04}}
+|style="background:#F5DB6B"|
+|{{stl|GZM|Huacheng Dadao}}
+|{{large|{{lang|zh-cn|花城大道}}}}
+|
+|0.39
+|1.55
+|-
+|{{Guangzhou Metro Station Numbering|APM|05}}
+|style="background:#AB162B"|
+|{{stl|GZM|Guangzhou Women and Children's Medical Center}}
+|{{large|{{lang|zh-cn|妇儿中心}}}}
+|
+|0.38
+|1.93
+|-
+|{{Guangzhou Metro Station Numbering|APM|06}}
+|style="background:#81BD25"|
+|{{stl|GZM|Huangpu Dadao}}
+|{{large|{{lang|zh-cn|黄埔大道}}}}
+|''OSI: {{rint|guangzhou|13|na}} ({{stl|GZM|Huacheng Square North}})'' {{Guangzhou Metro Station Numbering|13|15|uc=1}}
+|0.49
+|2.42
+|-
+|{{Guangzhou Metro Station Numbering|APM|07}}
+|style="background:#1C2E5B"|
+|{{stl|GZM|Tianhenan}}
+|{{large|{{lang|zh-cn|天河南}}}}
+|OSI: ({{stl|GZM|Tiyu Xilu}} {{rint|guangzhou|1}} {{Guangzhou Metro Station Numbering|1|14}} {{rint|guangzhou|3}} {{Guangzhou Metro Station Numbering|3|11}})
+|0.51
+|2.93
+|-
+|{{Guangzhou Metro Station Numbering|APM|08}}
+|style="background:#D8C722"|
+|{{stl|GZM|Tianhe Sports Center South}}
+|{{large|{{lang|zh-cn|体育中心南}}}}
+|
+|0.32
+|3.25
+|-
+|{{Guangzhou Metro Station Numbering|APM|09}}
+|style="background:#D7B8D7"|
+|{{stl|GZM|Linhexi}}
+|{{large|{{lang|zh-cn|林和西}}}}
+|{{rint|guangzhou|3}} {{Guangzhou Metro Station Numbering|3|17}}
+|0.65
+|3.90
+|- style = "background:#{{rcr|GZM|APM}}; height: 2pt"
+| colspan = "8" |
+|}
+
+==Operating hours==
+The system was designed to provide service from 6:00 to 24:00 every day, and may run extra hours on special occasions, such as weekends, holidays or when major events are being held. But due to the low demand, trains operated from 8:00 to 20:00 when the line first opened. The service hours have since been gradually extended and from 4 October 2014 trains have been operating between 7:00 and 23:30.
+
+==Rolling stock==
+[[File:Interior of APM Train (M1A010), Guangzhou Metro 20230701.jpg|thumb|Train interior]]
+The APM uses 14 [[Bombardier Transportation]]'s [[Bombardier Innovia APM 100|APM 100]] cars built in [[Pittsburgh]], [[Pennsylvania]], United States of America.<ref>{{Cite web|url=http://www.railwaygazette.com/news/single-view/view/guangzhou-apm-enters-service.html|title=Guangzhou peoplemover enters service|access-date=2013-06-19|archive-date=2015-04-04|archive-url=https://web.archive.org/web/20150404081240/http://www.railwaygazette.com/news/single-view/view/guangzhou-apm-enters-service.html|url-status=dead}}</ref> The exterior and interior design of the 100 Bombardier Innovia APM vehicles on the system resemble the [[Bukit Panjang LRT Line|Singapore Bukit Panjang LRT]] [[Bombardier Innovia APM 100 C801A]] vehicles. Circular [[Light-emitting diode|LED]] headlights and taillights create a more streamlined look.
+
+==References==
+{{Reflist}}
+
+{{Northern Guangdong transit}}
+{{Guangzhou and Foshan Metro lines}}
+{{Guangzhou Metro|APM=yes}}
+{{Urban rail transit in China}}
+
+[[Category:2010 establishments in China]]
+[[Category:Guangzhou Metro]]
+[[Category:People mover systems in China]]
+[[Category:Railway lines opened in 2010]]
+[[Category:Rubber-tyred metros]]
+[[Category:Urban people mover systems]]

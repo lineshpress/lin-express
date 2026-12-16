@@ -1,0 +1,399 @@
+{{Short description|Inter-city line of the Guangzhou Metro and Foshan Metro}}
+{{Distinguish|Guangzhou–Foshan circular intercity railway}}
+<noinclude>{{Requested move notice|1=Guangfo Line|2=Talk:Urban rail transit in China#Requested move 12 December 2026}}
+</noinclude>{{Infobox rail line
+| name                            = Guangfo line
+| other_name                      = Guangfo Metro<br />Line 1 of [[Foshan Metro]]
+| logo                            = GZM Guangfo Line icon.svg
+| logo_width                      = 100px
+| color                           = {{rcr|GZM|gf}}
+| image                           = Exit D1, Guicheng Station, Foshan Metro 20240825-A.jpg
+| image_width                     = 300px
+| image_alt                       = 
+| caption                         = The D1 entrance/exit of {{stl|FSM|Guicheng}}
+| type                            = [[Rapid transit]], [[Intercity rail]]
+| system                          = {{ric|GZM|name=y}}<br>{{ric|FSM|name=y}}
+| status                          = Operational
+| locale                          = [[Foshan]] <small>([[Shunde District|Shunde]], [[Chancheng District|Chancheng]] and [[Nanhai District|Nanhai]] districts)</small> and [[Guangzhou]] <small>([[Liwan District|Liwan]] and [[Haizhu District|Haizhu]] districts)</small><br />[[Guangdong]]
+| start                           = {{stl|Foshan Metro|Xincheng Dong}}
+| end                             = {{stl|Guangzhou Metro|Lijiao}}
+| stations                        = 25
+| routes                          = 1
+| daily_ridership                 = 557,000 (2025 daily average)<ref name= Gfline>{{Cite web|url=https://finance.sina.com.cn/jjxw/2025-11-04/doc-infwftun9965712.shtml|date= 4 November 2025|title= 广佛地铁首通十五载：南海怎样当好同城主力军?}}</ref> <br>759,000 (31 December 2025 Peak)<ref>{{cite web |url=https://baijiahao.baidu.com/s?id=1853082084174807131&wfr=spider&for=pc|
+script-title=zh:1409.3万人次！2025年最后一天，广州地铁单日客流创历史新高、破全国纪录|date=1 January 2026}}</ref>
+| open                            = {{Start date and age|2010|11|3|df=y|p=y}}
+| lastextension                   = {{start date and age|2018|12|18|df=y|p=y}}
+| close                           = 
+| owner                           = Phase I: Guangdong Guangfo Metro Co., Ltd.<br>Phase II: [[Foshan Metro Group|Foshan Rail Transit Development Co., Ltd.]]
+| operator                        = [[Guangzhou Metro Corporation]]<!--<br>[[Foshan Rail Transit Group]]-->
+| character                       = Underground
+| depot                           = 
+| stock                           = 
+| linelength                      = {{cvt|39.6|km|mi|2|abbr=on}}
+| tracklength                     = 
+| tracks                          = [[Double-track railway|Double-track]]
+| gauge                           = {{Gauge|sg|allk=on}}
+| electrification                 = {{1,500 V DC}} ([[Overhead lines]])
+| speed                           = {{cvt|80|km/h}}
+| signalling                      = [[Siemens]] [[Trainguard MT]] [[Moving block]] [[CBTC]]
+| elevation                       = 
+| website                         = 
+| map                             = {{Guangfo Metro RDT}}
+| map_state                       = collapsed
+}}
+{{Infobox Chinese
+| altname = Guangfo Metro
+| s = 广佛线
+| t = 廣佛線
+| p = Guǎngfó Xiàn
+| y = Gwóngfaht Sin
+| j = gwong<sup>2</sup>fat<sup>6</sup> sin<sup>3</sup>
+| order = st
+| s2 = 广佛地铁
+| t2 = 廣佛地鐵
+| p2 = Guǎngfó Dìtiě
+| y2 = Gwóngfaht Deihtit
+<!--|gd=guong2 zeo1 déi6 tid3 yi6 hou6 xin3-->
+| j2 = gwong<sup>2</sup>fat<sup>6</sup> dei<sup>6</sup>tit<sup>3</sup>
+| altname3 = FMetro line 1
+| s3 = 佛山地铁1号线
+| t3 = 佛山地鐵1號線
+| p3 = Fóshān Dìtiě Yī Hào Xiàn
+| y3 = Fahtsàan / Fahtsāan Deihtit Yāt Houh Sin
+| j3 = fat<sup>6</sup>saan<sup>1</sup> dei<sup>6</sup>tit<sup>3</sup> jat<sup>1</sup> hou<sup>6</sup> sin<sup>3</sup>
+| altname4 = Guangzhou&ndash;Foshan intercity railway
+| s4 = 广佛城际轨道交通
+| t4 = 廣佛城際軌道交通
+| p4 = Guǎngfó Chéngjì Guǐdào Jiāotōng
+| j4 = gwong<sup>2</sup>fat<sup>6</sup> sing<sup>4</sup>zai<sup>3</sup> gwai<sup>2</sup>dou<sup>6</sup> gaau<sup>1</sup>tung<sup>1</sup>
+}}
+
+The '''Guangfo line''' or '''Guangfo Metro''' or '''[[Foshan Metro]] Line 1''' is an intercity [[rapid transit|metro]] line in [[China]] that connects the cities of [[Foshan]] and [[Guangzhou]] in [[Guangdong]] province. As of December 2018, the line is {{convert|39.6|km|2|abbr=on}} long and has 25 [[metro station|stations]], all underground. Guangfo Line is the first intercity metro line in China that span two cities: [[Guangzhou]] and [[Foshan]], and has become a "golden corridor" for the integrated development of the [[Guangdong-Hong Kong-Macao Greater Bay Area]].<ref name= Gfline/>
+
+==History==
+[[File:GFMetroInScale.png|thumb|300px|Map of Guangfo Line]]
+The line was expected to start [[construction]] in 2002 with a tentative opening in 2009.<ref>{{Cite web |date=2007-01-11 |title=Guangzhou-Foshan Metro to be Completed |url=http://www.lifeofguangzhou.com/node_10/node_37/node_84/2007/01/11/116848001213580.shtml |archive-url=https://web.archive.org/web/20070310133046/http://www.lifeofguangzhou.com/node_10/node_37/node_84/2007/01/11/116848001213580.shtml |archive-date=March 10, 2007 |url-status=dead|website=lifeofguangzhou.com}}</ref><ref>{{Cite web |title=Metro to link Guangzhou, Foshan and Nanhai |url=http://en.cnta.gov.cn/gl/1_view.asp?id=656 |website=en.cnta.gov.cn}}{{dead link|date=September 2023}}</ref><ref>{{Cite web |title=Guangzhou Metro |url=http://www.chinadiscover.net/china-tour/guangdongguide/guangdong-guangzhou-metro.htm |archive-url=https://web.archive.org/web/20081118202623/http://www.chinadiscover.net/china-tour/guangdongguide/guangdong-guangzhou-metro.htm |archive-date=November 18, 2008 |url-status=dead|website=chinadiscover.net}}</ref> However, due to [[Financial capital|capital]] shortage, its construction was claimed to be suspended until it resumed in 2007.<ref>{{Cite web |date=2007-02-27 |title=Guangzhou-Foshan Metro Set up In the First Half Year |url=http://www.newsgd.com/pictures/construction/200702270063.htm |url-status=dead |website=News Guangdong |access-date=2008-12-27 |archive-date=2008-10-07 |archive-url=https://web.archive.org/web/20081007023125/http://www.newsgd.com/pictures/construction/200702270063.htm}}</ref> The section between {{stl|Foshan Metro|Kuiqi Lu}} and {{stl|Guangzhou Metro|Xilang}} was completed in 2010. The Xilang–Yangang section began operation on December 28, 2015.<ref>{{Cite news |date=2015-12-15 |script-title=zh:广佛线西朗至燕岗段月底通地铁 |language=zh |script-work=zh:新华网 |url=http://news.xinhuanet.com/house/gz/2015-12-15/c_1117458144.htm |url-status=dead |access-date=2015-12-24 |archive-url=https://web.archive.org/web/20151225174339/http://news.xinhuanet.com/house/gz/2015-12-15/c_1117458144.htm |archive-date=2015-12-25}}</ref> The section between {{stl|Guangzhou Metro|Yangang}} and {{stl|Guangzhou Metro|Lijiao}} was completed in 2018.<ref>{{Cite news |date=2018-12-25 |script-title=zh:广佛线月底全线通车，新增三个站可与广州地铁2、3号线换乘，40分钟千灯湖轻松到广州南站 |language=zh-hans |url=https://www.foshannews.net/zt/appzt/201812/t20181225_215616.html |script-work=zh:APP专题}}</ref>
+
+Since 24 April 2016, [[Wi-Fi]] is available across the entire line.<ref>{{Cite news |date=2016-04-25 |script-title=zh:广佛地铁全线开通Wi-Fi |language=zh |url=http://news.xinhuanet.com/local/2016-04/25/c_128926584.htm |url-status=dead |access-date=2016-04-25 |archive-url=https://web.archive.org/web/20160602024433/http://news.xinhuanet.com/local/2016-04/25/c_128926584.htm |archive-date=2016-06-02 |script-work=zh:新华网}}</ref>
+
+==Opening timeline==
+{| class="wikitable" style="border-collapse: collapse; text-align: right;"
+!Segment!!Commencement!!Length!!Station(s)!!Name
+|-
+|style="text-align: left;"| Kuiqi Lu — Xilang
+| 3 November 2010
+| {{convert|20.4|km|mi|2|abbr=on}}
+| 14
+|style="text-align: left;"| Phase 1 (1st section)
+|-
+|style="text-align: left;"| Xilang — Yangang
+| 28 December 2015
+| {{convert|7.3|km|mi|2|abbr=on}}
+| 4
+|style="text-align: left;"| Phase 1 (2nd section)
+|-
+|style="text-align: left;"| Xincheng Dong — Kuiqi Lu
+| 28 December 2016
+| {{convert|6.7|km|mi|2|abbr=on}}
+| 4
+|style="text-align: left;"| Phase 2
+|-
+|style="text-align: left;"| Yangang — Lijiao
+| 28 December 2018
+| {{convert|5.5|km|mi|2|abbr=on}}
+| 3
+|style="text-align: left;"| Phase 1 (3rd section)
+|}
+
+==Stations==
+{| class="wikitable"
+! rowspan="2" colspan="2" | Station<br>No.
+! colspan="2" | Station name
+! rowspan="2" | Connections
+! rowspan="2" |Future Connections
+! colspan="2" rowspan="2" | Distance<br>{{small|km}}
+! colspan="2" rowspan="2" | Location
+|-
+! {{small|English}}
+! {{small|Chinese}}
+|- style = "background:#{{rcr|GZM|Guangfo}}; height: 2pt"
+| colspan="10" |
+|-
+|{{Guangzhou Metro Station Numbering|GF|01}}
+|rowspan="20" style="background:#B87333"|
+|{{stl|Foshan Metro|Xincheng Dong}}
+|{{large|{{lang|zh-cn|新城东}}}}
+|
+|
+|0.00
+|0.00
+| rowspan="3" |[[Shunde District|Shunde]]
+| rowspan="15" |[[Foshan]]
+|-
+|{{Guangzhou Metro Station Numbering|GF|02}}
+|{{stl|Foshan Metro|Dongping}}
+|{{large|{{lang|zh-cn|东平}}}}
+|{{rint|foshan|3}} {{Foshan Metro Station Numbering|3|19}}<br>{{rint|cn|prdir}} [[Shundebei railway station|SVA]]
+|{{rint|guangzhou|metro}} {{rint|guangzhou|28|na}}
+|1.52
+|1.52
+|-
+|{{Guangzhou Metro Station Numbering|GF|03}}
+|{{stl|Foshan Metro|Shijilian}}
+|{{large|{{lang|zh-cn|世纪莲}}}}
+|
+|
+|1.46
+|2.98
+|-
+|{{Guangzhou Metro Station Numbering|GF|04}}
+|{{stl|Foshan Metro|Lanshi}}
+|{{large|{{lang|zh-cn|澜石}}}}
+|
+|
+|2.71
+|5.69
+|rowspan=7|[[Chancheng District|Chancheng]]
+|-
+|{{Guangzhou Metro Station Numbering|GF|05}}
+|{{stl|Foshan Metro|Kuiqi Lu}}
+|{{large|{{lang|zh-cn|魁奇路}}}}
+|{{rint|foshan|2}} {{Foshan Metro Station Numbering|2|18}}
+|
+|1.16
+|6.85
+|-
+|{{Guangzhou Metro Station Numbering|GF|06}}
+|{{stl|Foshan Metro|Jihua Park}}
+|{{large|{{lang|zh-cn|季华园}}}}
+|
+|{{rint|foshan|4|na}}{{efn|name=OSI|Will require an out-of-system interchange.}}<ref>{{cite web |title=官方回复4号线季华园站换乘问题 |url=http://www.ditiezu.com/thread-741279-1-1.html |archive-url=https://web.archive.org/web/20220321180649/http://www.ditiezu.com/thread-741279-1-1.html |archive-date=2022-03-21 |accessdate=2022-12-28}}</ref>
+|1.44
+|8.29
+|-
+|{{Guangzhou Metro Station Numbering|GF|07}}
+|{{stl|Foshan Metro|Tongji Lu}}
+|{{large|{{lang|zh-cn|同济路}}}}
+|
+|
+|1.30
+|9.59
+|-
+|{{Guangzhou Metro Station Numbering|GF|08}}
+|{{stl|Foshan Metro|Zumiao}}
+|{{large|{{lang|zh-cn|祖庙}}}}
+|
+|
+|1.19
+|10.78
+|-
+|{{Guangzhou Metro Station Numbering|GF|09}}
+|{{stl|Foshan Metro|Pujun Beilu}}
+|{{large|{{lang|zh-cn|普君北路}}}}
+|
+|{{rint|guangzhou|metro}} {{rint|guangzhou|28|na}}
+|1.03
+|11.81
+|-
+|{{Guangzhou Metro Station Numbering|GF|10}}
+|{{stl|Foshan Metro|Chao'an}}
+|{{large|{{lang|zh-cn|朝安}}}}
+|
+|
+|1.15
+|12.96
+|-
+|{{Guangzhou Metro Station Numbering|GF|11}}
+|{{stl|Foshan Metro|Guicheng}}
+|{{large|{{lang|zh-cn|桂城}}}}
+|{{rint|foshan|3}} {{Foshan Metro Station Numbering|3|24}}
+|
+|0.86
+|13.82
+|rowspan=5|[[Nanhai District|Nanhai]]
+|-
+|{{Guangzhou Metro Station Numbering|GF|12}}
+|{{stl|Foshan Metro|Nangui Lu}}
+|{{large|{{lang|zh-cn|南桂路}}}}
+|
+|
+|1.33
+|15.15
+|-
+|{{Guangzhou Metro Station Numbering|GF|13}}
+|{{stl|Foshan Metro|Leigang}}
+|{{large|{{lang|zh-cn|𧒽岗}}}}
+|{{RouteBox|TNH1|Nanhai Tram Line 1|#78C7EB}} {{Foshan Metro Station Numbering|TNH1|01}} (OSI)
+|
+|1.14
+|16.29
+|-
+|{{Guangzhou Metro Station Numbering|GF|14}}
+|{{stl|Foshan Metro|Qiandeng Lake}}
+|{{large|{{lang|zh-cn|千灯湖}}}}
+|
+|
+|1.27
+|17.56
+|-
+|{{Guangzhou Metro Station Numbering|GF|15}}
+|{{stl|Foshan Metro|Financial Hi-Tech Zone}}
+|{{large|{{lang|zh-cn|金融高新区}}}}
+|
+|
+|1.42
+|18.98
+|-
+|{{Guangzhou Metro Station Numbering|GF|16}}
+|{{stl|Guangzhou Metro|Longxi}}
+|{{large|{{lang|zh-cn|龙溪}}}}
+|
+|
+|3.49
+|22.47
+| rowspan="5" |[[Liwan District|Liwan]]
+| rowspan="10" |[[Guangzhou]]
+|-
+|{{Guangzhou Metro Station Numbering|GF|17}}
+|{{stl|Guangzhou Metro|Jushu}}
+|{{large|{{lang|zh-cn|菊树}}}}
+|
+|
+|2.09
+|24.56
+|-
+|{{Guangzhou Metro Station Numbering|GF|18}}
+|{{stl|Guangzhou Metro|Xilang}}
+|{{large|{{lang|zh-cn|西塱}}}}
+|{{rint|guangzhou|1}} {{Guangzhou Metro Station Numbering|1|01}} {{rint|guangzhou|10}} {{Guangzhou Metro Station Numbering|10|01}} {{rint|guangzhou|22}} {{Guangzhou Metro Station Numbering|22|07}}
+|
+|2.08
+|26.64
+|-
+|{{Guangzhou Metro Station Numbering|GF|19}}
+|{{stl|Guangzhou Metro|Hedong}}
+|{{large|{{lang|zh-cn|鹤洞}}}}
+|
+|
+|1.25
+|27.89
+|-
+|{{Guangzhou Metro Station Numbering|GF|20}}
+|{{stl|Guangzhou Metro|Shachong}}
+|{{large|{{lang|zh-cn|沙涌}}}}
+|{{rint|guangzhou|11}} {{Guangzhou Metro Station Numbering|11|22}}
+|
+|1.34
+|29.23
+|-
+|{{Guangzhou Metro Station Numbering|GF|21}}
+|style="background:#FF4611"|
+|{{stl|Guangzhou Metro|Shayuan}}
+|{{large|{{lang|zh-cn|沙园}}}}
+|{{rint|guangzhou|8}} {{Guangzhou Metro Station Numbering|8|17}}
+|
+|1.75
+|30.98
+|rowspan=5|[[Haizhu District|Haizhu]]
+|-
+|{{Guangzhou Metro Station Numbering|GF|22}}
+|rowspan="4" style="background:#B87333"|
+|{{stl|Guangzhou Metro|Yangang}}
+|{{large|{{lang|zh-cn|燕岗}}}}
+|{{rint|guangzhou|11}} {{Guangzhou Metro Station Numbering|11|25}}
+|
+|1.81
+|32.79
+|-
+|{{Guangzhou Metro Station Numbering|GF|23}}
+|{{stl|Guangzhou Metro|Shixi}}
+|{{large|{{lang|zh-cn|石溪}}}}
+|
+|
+|1.67
+|34.46
+|-
+|{{Guangzhou Metro Station Numbering|GF|24}}
+|{{stl|Guangzhou Metro|Nanzhou}}
+|{{large|{{lang|zh-cn|南洲}}}}
+|{{rint|guangzhou|2}} {{Guangzhou Metro Station Numbering|2|06}}
+|
+|1.28
+|35.74
+|-
+|{{Guangzhou Metro Station Numbering|GF|25}}
+|{{stl|Guangzhou Metro|Lijiao}}
+|{{large|{{lang|zh-cn|沥滘}}}}
+|{{rint|guangzhou|3}} {{Guangzhou Metro Station Numbering|3|06}}
+|
+|2.58
+|38.32
+|- style = "background:#{{rcr|GZM|Guangfo}}; height: 2pt"
+| colspan="10" |
+|}
+
+==Rolling stock==
+{| class="wikitable" style="text-align:center;"
+!Internal Code
+!Series
+!Manufacturer
+!Time of<br />manufacturing
+!Sets
+!Assembly
+!Purchaser
+|-
+!Phase I (B3)
+|DKZ29
+|[[CRRC Changchun Railway Vehicles|CNR Changchun]]
+|2009-2011
+|27
+| rowspan="3" |Tc+Mp+Mp+Tc
+|Guangdong Guangfo Metro
+|-
+!Phase II (B3-I)
+|SFM27
+| rowspan="2" |[[CRRC Qingdao Sifang|CRRC Sifang]]
+|2015
+|6
+|[[Foshan Metro Group|Foshan Railway Investment & Construction Group]]
+|-
+!Additional Purchased
+|SFM77
+|2019-2020
+|18
+|Guangdong Guangfo Metro
+|}
+<gallery mode="packed">
+File:广佛线地铁列车（DKZ29）.jpg|Two B3 trains at the depot
+File:B3-I Train (GFx055-056) at Lijiao Station, Guangfo Metro 20250712.jpg|B3-I train
+File:B3-II Train (GFx087-088) at Lijiao Station, Guangfo Metro 20250712.jpg|B3-II train
+File:Interior of B3 Train (GFA010), Guangfo Metro 20221231.jpg|Interior of B3 train
+File:Interior of B3-I Train (GFB065), Guangfo Metro 20230106.jpg|Interior of B3-I train
+File:LCD Route Map of B3-II Train (GFA092), Guangfo Metro 20250712.jpg|LCD Display of B3-II train
+</gallery>
+
+==Future Development==
+===Guangzhou section===
+An eastern extension from {{stl|Guangzhou Metro|Lijiao}} to Dashacundong is under planning. The extension will be {{convert|2.4|km|2|abbr=on}} in length.<ref>{{Cite web |date=2021-10-11 |script-title=zh:广州地铁通车里程将突破860公里 广佛、穗莞中心实现30分钟互通 |url=https://gd.china.com/roll/20001170/20211011/25461692.html |archive-url=https://web.archive.org/web/20211014100943/https://gd.china.com/roll/20001170/20211011/25461692.html |archive-date=2021-10-14 |website=China.com |language=zh|quote=广佛线东延线工程:新建城市轨道2.4公里，沥滘-大沙村东}}</ref>
+
+==Notes==
+{{notelist}}
+
+==References==
+{{reflist}}
+
+==External links==
+{{commons category}}
+* {{official website|name=Website of Guangdong Guangfo Metro Co., Ltd.}} {{in lang|zh}}
+{{Guangzhou and Foshan Metro lines}}
+{{FMetro|line1=yes}}
+{{Guangzhou Metro|lineGF=yes}}<!--Midpoint-->
+{{coord|23.0660|113.2047|display=title}}
+
+[[Category:Guangzhou Metro]]
+[[Category:Foshan Metro lines]]
+[[Category:Rail transport in Guangdong]]
+[[Category:Railway lines opened in 2010]]
+[[Category:2010 establishments in China]]
+[[Category:2010 in Foshan]]
+[[Category:2010 in Guangzhou]]

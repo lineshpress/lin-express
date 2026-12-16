@@ -1,0 +1,351 @@
+{{Short description|Metro line in Shenzhen, China}}
+{{Infobox rail line
+| name                            = 
+| other_name                      = Shiyan Line<br>({{lang-zh|first=s|s=石岩线|t=石岩線|p=shíyán xiàn|labels=no}})
+| logo                            = MTR Style Shenzhen Metro Line 13 Icon.svg
+| logo_width                      = 100px
+| color                           = {{rcr|SZM|13}}
+| image                           = Shenzhen metro CRRC Qingdao Sifang SFM108.jpg
+| image_width                     = 300px
+| caption                         = A train of Shenzhen Metro Line 13
+| type                            = [[Rapid transit]]
+| system                          = [[Shenzhen Metro]]
+| status                          = Operational
+| locale                          = [[Bao'an District|Bao'an]], [[Nanshan, Shenzhen|Nanshan]] and [[Guangming, Shenzhen|Guangming]] districts<br/>[[Shenzhen]], [[Guangdong]]
+| start                           = {{stn|Shenzhen Bay Checkpoint}}
+| end                             = {{stn|Lisonglang}}
+| stations                        = 26
+| routes                          = 1
+| daily_ridership                 = 
+| mapcolor                        = {{rcb|SZM|13|box}} Mandarin Orange (#{{rcr|SZM|13}})
+| open                            = {{start date and age|df=y|2024|12|28}} (Phase 1 South Section)<ref name="13 Phase 1 South"/>
+| lastextension                   = {{start date and age|df=y|2026|6|28}} (Phase 2 North Section)<ref name="13 Phase 2 North"/>
+| owner                           = 
+| operator                        = [[MTR Corporation#Shenzhen|MTR CREC Metro (Shenzhen) Company Limited]]<ref>{{cite web|url=http://www.sznews.com/news/content/2020-08/03/content_23414228.htm|date=2020-08-03|title=港铁咨询公司联合体中标深圳市轨道交通13号线公私合营项目}}</ref><ref name=sz>{{cite web|url=https://www.linkedin.com/posts/mtr-corporation-ltd._shenzhenmetroline13phase1-metroexpansion-activity-7411706375678005249-yqI8|title=MTR Corporation Limited 香港鐵路有限公司's Post}}</ref><ref name=longhua>{{cite web|url=https://www.mtr.com.hk/en/corporate/consultancy/szmtr-l13.html|title=SHENZHEN METRO LINE 13}}</ref>
+| character                       = Underground
+| depot                           = 
+| stock                           = 
+| linelength                      = 41.8km (Phase 1)
+| tracklength                     = 
+| tracks                          = 2
+| gauge                           = {{RailGauge|sg}}
+| electrification                 = Overhead Line, 1,500 V DC
+| speed                           = {{convert|100|km/h|abbr=on}}
+| map                             = {{Line 13 (Shenzhen Metro) RDT}}
+| map_state                       = collapsed
+}}
+
+'''Line 13''' of the [[Shenzhen Metro]] is one of the four new operational metro lines of the metro's Phase IV expansion in the city of [[Shenzhen]], [[Guangdong]].<ref>{{cite news|title=WORK ON 4 NEW METRO LINES TO START THIS YEAR|url=http://www.szdaily.com/content/2017-02/09/content_15227355.htm|access-date=9 February 2017|publisher=Shenzhen Daily|date=9 February 2017}}</ref><ref>{{cite news|title=Metro lines to connect with Dong guan and Hui zhou|url=https://thenanfang.com/sz-metro-lines-to-connect-with-both-dongguan-and-huizhou/|access-date=9 February 2017|publisher=The Nanfang|date=11 December 2016}}</ref> The line first opened on 28 December 2024.<ref>{{Cite web |date=2024-12-30 |title=Everything You Need To Know About The New Hong Kong To Shenzhen Metro |url=https://www.travelandleisureasia.com/hk/news/everything-you-need-to-know-about-the-new-hong-kong-to-shenzhen-metro/ |access-date=2025-09-21 |website=Travel and Leisure Asia {{!}} Hong Kong |language=en-HK}}</ref>
+
+The 6.36&nbsp;km Phase 1 South section between Shenzhen Bay Checkpoint and Hi-Tech Central opened on 28 December 2024.<ref name="13 Phase 1 South">{{cite news |url=https://mp.weixin.qq.com/s/wF9vq5yAmOP3sq-N_MZubA |title=定了！深圳地铁13号线南段明日开通 |trans-title=It’s settled! The southern section of Shenzhen Metro Line 13 will open tomorrow |work=Shekou News |date=2024-12-27 |access-date=2025-01-11 |language=zh-Hans}}</ref> The Phase 1 North section (except Xili High Speed Railway Station) entered service on 28 December 2025 at 10:18 am,<ref>{{Cite web|url=https://www.mtrsz.com.cn/frontend/default/src/channel/detail.html?id=13199|date=28 December 2025|title=13号线一期全线通车  37分钟贯通南北}}</ref> connecting Hi-Tech North to Shangwu (except Xili High Speed Railway Station). The Phase 2 North section opened on 28 June 2026 at 11:18 am.<ref name=shiyan>{{cite web|url=https://news.qq.com/rain/a/20260628A04UTP00|title=深圳地铁“上新”！市民飞奔入站|date=28 June 2026}}</ref><ref name="13 Phase 2 North">{{Cite news |title=地铁13号线二期北延段今日开通 |trans-title=The northern extension of Metro Line 13 Phase II opened today. |url=https://www.sznews.com/news/content/2026-06/28/content_32105354.htm |work=Shenzhen Special Zone Daily |date=28 June 2026 |access-date=29 June 2026 |language=zh-Hans |archive-date=28 June 2026 |archive-url=https://web.archive.org/web/20260628045735/https://www.sznews.com/news/content/2026-06/28/content_32105354.htm |via=Shenzhen News Network}}</ref> The Phase 2 South section is expected to open in 2027, and Xili High Speed Railway Station is expected to open in 2029. The first phase of the line is {{convert|23|km|abbr=on}} long and uses eight car type A trains with a maximum operating speed of {{convert|100|km/h|0|abbr=on}}.<ref name=":0">{{Cite web|url=http://news.sina.com.cn/o/2018-01-09/doc-ifyqinzt0992891.shtml |script-title=zh:深圳地铁12、13、14、16等5条线明天开工，5年建成|website=news.sina.com.cn|date=9 January 2018 |access-date=2018-03-07}}</ref>
+
+On 15 March 2026, Phase 2 North section extension of Line 13 began trial operation without passengers.<ref>{{cite web |url=https://www.mtrsz.com.cn/frontend/default/src/channel/detail.html?id=13718 |title=又近一步 ！13号线二期（北延）将开启“跑图”试运行 |trans-title=Another step closer! The second phase (northern extension) of Line 13 will begin trial operation. |language=zh-Hans |date=20 May 2026}}</ref>
+
+Line 13 is operated by [[MTR Corporation#Shenzhen|MTR CREC Metro (Shenzhen) Company Limited]], a consortium comprising [[MTR Corporation|MTR Consulting (Shenzhen) Co. Ltd]] (owns 83%), China Railway Electrification Bureau (Group) Co. Ltd (owns 15%), and a subsidiary of the [[Shenzhen]] Municipal Government (owns 2%) under a Public-Private Partnership (PPP) model for a term of 30 years.<ref name=sz/><ref name=longhua/><ref>{{cite web|url=https://www.railwaypro.com/wp/shenzhen-line-13-ppp-contract-awarded/#:~:text=The%20Line%2013%20PPP%20project,of%20the%20Shenzhen%20Municipal%20Government.|title=Shenzhen Line 13 PPP contract awarded|date=7 August 2020}}</ref>
+
+==History==
+===Timeline===
+{| class="wikitable" style="border-collapse: collapse; text-align: right;"
+!Segment!!Commencement!!Length!!Station(s)!!Name
+|-
+|style="text-align: left;"| Shenzhen Bay Checkpoint — Hi-Tech Central
+| 28 December 2024<ref name="13 Phase 1 South"/>
+| {{cvt|6.36|km|mi|2|abbr=on}}
+| 7
+|style="text-align: left;"| Phase 1 South
+|-
+|style="text-align: left;"| Hi-Tech Central — Shangwu
+| 28 December 2025
+| {{cvt|16.1|km|mi|2|abbr=on}}
+| 8
+|style="text-align: left;"| Phase 1 North
+|-
+|style="text-align: left;"| Shangwu — Lisonglang
+| 28 June 2026<ref name="13 Phase 2 North"/>
+| {{cvt|19.25|km|mi|2|abbr=on}}
+| 11
+|style="text-align: left;"| Phase 2 North
+|-bgcolor=lightgrey
+|style="text-align: left;"| Dongjiaotou — Shenzhen Bay Checkpoint
+| 2027 (Expected)
+| {{cvt|4.07|km|mi|2|abbr=on}}
+| 3
+|style="text-align: left;"| Phase 2 South
+|-bgcolor=lightgrey
+|style="text-align: left;"| Xili High Speed Railway Station
+| 2029 (Planned)
+| Infill station
+| 1
+|style="text-align: left;"| Phase 1 North
+|}
+
+==Stations==
+[[File:Interior of L13 Train (13033), Shenzhen Metro 20251018.jpg|thumb|Line 13 Train car interior]]
+{| class="wikitable"
+! rowspan="2" |Stage
+! colspan="3" | Station name
+! rowspan="2" | Connections
+! rowspan="2" | Nearby bus stops
+! colspan="2" rowspan="2" | Distance<br>{{small|km}}
+! rowspan="2" | Location
+|-
+! colspan="2" | {{small|English}}
+! {{small|Chinese}}
+|- style="background:#{{rcr|SZM|13}}; height: 2pt"
+| colspan="9" |
+|- bgcolor="lightgrey"
+| rowspan="3" |Phase 2 (Southern Extension)<ref>{{Cite web|url=http://jb.sznews.com/html/2012-11/20/content_2283077.htm|archive-url=https://web.archive.org/web/20140222041843/http://jb.sznews.com/html/2012-11/20/content_2283077.htm|archive-date=2014-02-22 |title=未来可坐地铁18号线去"农批"买菜---晶报多媒体数字报刊平台 }}</ref>
+|
+|{{stl|SZM|Dongjiaotou}}
+|{{large|{{lang|zh-cn|东角头}}}}
+|{{rint|shenzhen|2}} {{rint|shenzhen|8}}
+|
+|
+|
+| rowspan="15" bgcolor="#f8f9fa" |[[Nanshan District, Shenzhen|Nanshan]]
+|- bgcolor="lightgrey"
+|
+|{{stl|SZM|Opera House}}
+|{{large|{{lang|zh-cn|歌剧院}}}}
+|
+|
+|
+|
+|- bgcolor="lightgrey"
+|
+|{{stl|SZM|Tide Park}}
+|{{large|{{lang|zh-cn|潮汐公园}}}}
+|
+|
+|
+|
+|-
+| rowspan="7" |Phase 1
+(South Section)<ref name=":0" /><ref>{{cite web|title=Shenzhen metro official website|url=http://www.szmc.net/page/en/index.html|access-date=9 February 2017|website=www.szmc.net}}</ref><ref>{{Cite web |title=深圳市城市轨道交通第四期建设规划 |url=http://www.ndrc.gov.cn/zcfb/zcfbghwb/201707/W020170712339982329520.pdf}}</ref>
+| style="background:#ffffff;" |
+|{{stl|SZM|Shenzhen Bay Checkpoint}}
+|{{large|{{lang|zh-cn|深圳湾口岸}}}}
+|
+|{{small|90 E3 E19 M177 M242 M409 M484 M506 M507 M528 N73 N90}}
+|
+|
+|-
+| rowspan="4" style="background:#87ceeb;" |
+|{{stl|SZM|Talent Park}}
+|{{large|{{lang|zh-cn|人才公园}}}}
+|
+|
+|
+|
+|-
+|{{stl|SZM|Houhai}}
+|{{large|{{lang|zh-cn|后海}}}}
+|{{rint|shenzhen|2}} {{rint|shenzhen|8}} {{rint|shenzhen|11}}
+|{{small|229 B605 B615 B669 M209 M299 M467 M474 M483 M519}}
+|
+|
+|-
+|{{stl|SZM|Keyuan}}
+|{{large|{{lang|zh-cn|科苑}}}}
+|{{rint|shenzhen|2}} {{rint|shenzhen|8}}
+|{{small|72 325 334 B605 E9 E19 M109 M209 M299 M467 M554 M562 Peak-express 50（高快50）Peak-express 51（高快51）Peak-express 53（高快53）Peak-time 22（高峰22）Peak-time 34（高峰34）Peak-time 92（高峰92）Peak-time 120（高峰120）Peak-time 150（高峰150）}}
+|
+|
+|-
+|{{stl|SZM|Yuehaimen}}
+|{{large|{{lang|zh-cn|粤海门}}}}
+|{{rint|shenzhen|9}}
+|{{small|325 334 E9 M209 M528 M554 Peak-express 42（高快42）Peak-express 43（高快43）Peak-express 50（高快50）Peak-express 53（高快53）Peak-time 21（高峰21）Peak-time 22（高峰22）Peak-time 34（高峰34）Peak-time 92（高峰92）Peak-time 128（高峰128）Peak-time 150（高峰150）}}
+|
+|
+|-
+| style="background:#c0c0c0;" |
+|{{stl|SZM|Shenzhen University}}
+|{{large|{{lang|zh-cn|深大}}}}
+|{{rint|shenzhen|1}} {{rint|shenzhen|20|na}}
+|{{small|19 21 42 49 81 101 113 204 223 234 320 323 324 328 338 339 369 B610 B616 B668 M191 M194 M200 M358 M372 M413 M435 M448 M530 Peak-express 32（高快32）Peak-express 49（高快49）Peak-time 36（高峰36）Peak-time 128（高峰128）Peak-time 158（高峰158）Peak-time 165（高峰165）N4}}
+|
+|
+|-
+| rowspan="2" style="background:#87ceeb;" |
+|{{stl|SZM|Hi-Tech Central}}
+|{{large|{{lang|zh-cn|高新中}}}}
+|
+|
+|
+|
+|-
+| rowspan="9" |Phase 1
+(North Section)
+|{{stl|SZM|Hi-Tech North}}
+|{{large|{{lang|zh-cn|高新北}}}}
+|
+|
+|
+|
+|- bgcolor="lightgrey"
+|
+|[[Xili railway station|Xili High Speed Railway Station]]
+|{{large|{{lang|zh-cn|西丽高铁站}}}}
+|{{rint|cn|crh}} [[Xili railway station|ELQ]]<br>{{rint|shenzhen|15|na}} {{rint|shenzhen|27|na}} {{rint|shenzhen|29|na}}
+|
+|
+|
+|-
+| style="background:#ffffff;" |
+|{{stl|SZM|Shigu}}
+|{{large|{{lang|zh-cn|石鼓}}}}
+|
+|
+|
+|
+|-
+| style="background:#87ceeb;" |
+|{{stl|SZM|Liuxiandong}}
+|{{large|{{lang|zh-cn|留仙洞}}}}
+|{{rint|shenzhen|5}}
+|
+|
+|
+|-
+| style="background:#fffacd;" |
+|{{stl|SZM|Baiwang}}
+|{{large|{{lang|zh-cn|百旺}}}}
+|
+|
+|
+|
+|-
+|rowspan="2" style="background:#36e7d6;" |
+|{{stl|SZM|Yingrenshi}}
+|{{large|{{lang|zh-cn|应人石}}}}
+|
+|
+|
+|
+|rowspan="4"| [[Bao'an District|Bao'an]]
+|-
+|{{stl|SZM|Luozu}}
+|{{large|{{lang|zh-cn|罗租}}}}
+|
+|
+|
+|
+|-
+| style="background:#fffacd;" |
+|{{stl|SZM|Shiyan}}
+|{{large|{{lang|zh-cn|石岩}}}}
+|
+|
+|
+|
+|-
+| style="background:#36e7d6;" |
+|{{stl|SZM|Shangwu}}
+|{{large|{{lang|zh-cn|上屋}}}}
+|{{rint|shenzhen|6}}
+|
+|
+|
+|-
+| rowspan="11" |Phase 2 (Northern Extension)
+| style="background:#c6a300;" |
+|{{stl|SZM|Hong'ao Park}}
+|{{large|{{lang|zh-cn|红坳公园}}}}
+|
+|
+|
+|
+| rowspan="11" |[[Guangming District|Guangming]]
+|-
+| style="background:#{{rcr|SZM|6B}};" |
+|{{stl|SZM|Guangmingcheng}}
+|{{large|{{lang|zh-cn|光明城}}}}
+|{{rint|Shenzhen|6B}} {{rint|cn|crh|link=Guangmingcheng railway station}} [[Guangmingcheng railway station|IMQ]]
+|
+|
+|
+|-
+| style="background:#{{rcr|SZM|13}};" |
+|{{stl|SZM|Deya Road}}
+|{{large|{{lang|zh-cn|德雅路}}}}
+|
+|
+|
+|
+|-
+| style="background:#ffd36b;" |
+|{{stl|SZM|Fenghuang Town}}
+|{{large|{{lang|zh-cn|凤凰城}}}}
+|{{rint|shenzhen|6}}
+|
+|
+|
+|-
+| rowspan="2" style="background:#{{rcr|SZM|13}};" |
+|{{stl|SZM|Yueliang Road}}
+|{{large|{{lang|zh-cn|月亮路}}}}
+|
+|
+|
+|
+|-
+|{{stl|SZM|Jiangwei}}
+|{{large|{{lang|zh-cn|将围}}}}
+|
+|
+|
+|
+|-
+| style="background:#2a419d;" |
+|[[Xinzhuang station (Shenzhen Metro)|Xinzhuang]]
+|{{large|{{lang|zh-cn|新庄}}}}
+|
+|
+|
+|
+|-
+| rowspan="4" style="background:#{{rcr|SZM|13}};" |
+|{{stl|SZM|Gongming Square}}
+|{{large|{{lang|zh-cn|公明广场}}}}
+|{{rint|shenzhen|6}}
+|
+|
+|
+|-
+|{{stl|SZM|Shangcun}}
+|{{large|{{lang|zh-cn|上村}}}}
+|
+|
+|
+|
+|-
+|{{stl|SZM|Xiacun}}
+|{{large|{{lang|zh-cn|下村}}}}
+|
+|
+|
+|
+|-
+|{{stl|SZM|Lisonglang}}
+|{{large|{{lang|zh-cn|李松蓢}}}}
+|
+|
+|
+|
+|- style="background:#{{rcr|SZM|13}}; height: 2pt"
+| colspan="9" |
+|}
+
+==References==
+{{Reflist}}
+{{Shenzhen Metro}}
+{{Shenzhen Metro stations|line13=yes}}
+
+[[Category:Shenzhen Metro lines]]
+[[Category:Transport infrastructure under construction in China]]
+[[Category:2024 establishments in China]]
+[[Category:Railway lines opened in 2024]]
+[[Category:Long stubs with short prose]]
+
+{{PRChina-metro-stub}}

@@ -1,0 +1,92 @@
+{{Short description|Future Shenzhen Metro line}}
+{{Infobox rail line
+| name        =
+| other_name  = 
+| logo        = {{huge|{{rint|shenzhen|29}}}}
+| logo_width  = 
+| color       = {{rcr|SZM|29}}
+| image       = 
+| image_width = 
+| caption     =
+| type        = [[Rapid transit]]
+| system      = [[Shenzhen Metro]]
+| status      = Under construction
+| locale      = [[Shenzhen]], [[Guangdong]]
+| start       = {{stl|SZM|Hongshuwan South}}
+| end         = {{stl|SZM|Xingdong}} (Phase 1)<br>Future: {{stl|SZM|Gongming}}
+| stations    = 9 (Phase 1)
+| routes      = 1
+| planopen    = {{start date and age|2029}}
+| owner       = 
+| operator    = SZMC (Shenzhen Metro Group)
+| character   = Underground
+| depot       = 
+| stock       = 
+| linelength  = 11.3km (Phase 1)
+| tracklength = 
+| speed       = 80km/h
+| website     =
+| map         = 
+| map_state   = 
+}}
+
+'''Line 29''' of the [[Shenzhen Metro]] is a line under construction, which will connect the districts of [[Nanshan District, Shenzhen|Nanshan]], [[Bao'an District|Bao'an]] and [[Guangming District|Guangming]] for 30.6 kilometers and 24 stations.<ref>{{cite web |script-title=zh:多条地铁规划涉及宝安！深圳市城市轨道交通第五期建设规划公示|url=https://www.sznews.com/news/content/2022-08/27/content_25335361.htm|website=www.sznews.com|date=2022-08-27}}</ref> Construction began on 6 June 2024, and the line is expected to open in 2029. The first phase of Line 29 will run from [[Hongshuwan South station|Hongshuwan South]] in [[Nanshan District, Shenzhen|Nanshan District]] to [[Xingdong station|Xingdong]] in [[Bao'an District, Shenzhen|Bao'an District]], with 9 stations and 11.3 kilometers of track.<ref>{{cite web |script-title=zh:新增13条地铁！深圳轨道交通第五期规划环评首次公示，速看 |url=http://view.inews.qq.com/a/20220827A031WT00|website=mp.weixin.qq.com|date=2022-08-28}}</ref> The line is proposed to use 6 car type B trains.<ref>{{cite web |script-title=zh:地铁五期13条线路规划公布|url=http://www.sz.gov.cn/cn/ydmh/zwdt/content/post_10089697.html|website=www.sz.gov.cn|date=2022-09-07}}</ref>
+
+==Stations (Phase 1)==
+{| class="wikitable"
+! colspan="2" | Station name
+! rowspan="2" | Connections
+! rowspan="2" | Location
+|-
+! {{small|English}}
+! {{small|Chinese}}
+|- style = "background:#{{rcr|SZM|29}}; height: 2pt"
+| colspan = "7" |
+|-bgcolor="lightgrey"
+|{{stl|SZM|Hongshuwan South}}
+|{{large|{{lang|zh-cn|红树湾南}}}}
+|{{rint|shenzhen|9}} {{rint|shenzhen|11}}
+|rowspan=8|[[Nanshan District, Shenzhen|Nanshan]]
+|-bgcolor="lightgrey"
+|{{stl|SZM|Baishizhou}}
+|{{large|{{lang|zh-cn|白石洲}}}}
+|{{rint|shenzhen|1}} {{rint|shenzhen|20|na}}
+|-bgcolor="lightgrey"
+|{{stl|SZM|Baishizhou North}}
+|{{large|{{lang|zh-cn|白石洲北}}}}
+|
+|-bgcolor="lightgrey"
+|{{stl|SZM|Dashahe Park East}}
+|{{large|{{lang|zh-cn|大沙河公园东}}}}
+|
+|-bgcolor="lightgrey"
+|{{stl|SZM|Zhuguang}}
+|{{large|{{lang|zh-cn|珠光}}}}
+|{{rint|shenzhen|7}}
+|-bgcolor="lightgrey"
+|{{stl|SZM|Xili East}}
+|{{large|{{lang|zh-cn|西丽东}}}}
+|
+|-bgcolor="lightgrey"
+|[[Xili railway station|Xili High Speed Railway Station]]
+|{{large|{{lang|zh-cn|西丽高铁站}}}}
+|{{rint|shenzhen|13|na}} {{rint|shenzhen|15|na}} {{rint|shenzhen|27|na}}<br>{{rint|cn|crh}} [[Xili railway station|ELQ]]
+|-bgcolor="lightgrey"
+|{{stl|SZM|Xili West}}
+|{{large|{{lang|zh-cn|西丽西}}}}
+|
+|-bgcolor="lightgrey"
+|{{stl|SZM|Xingdong}}
+|{{large|{{lang|zh-cn|兴东}}}}
+|{{rint|shenzhen|5}}
+|[[Bao'an District|Bao'an]]
+|- style = "background:#{{rcr|SZM|29}}; height: 2pt"
+| colspan = "7" |
+|}
+
+==References==
+{{Reflist}}
+{{Shenzhen Metro}}
+
+[[Category:Shenzhen Metro lines]]
+[[Category:Transport infrastructure under construction in China]]

@@ -1,0 +1,408 @@
+{{Short description|Line of the Guangzhou Metro}}
+{{Infobox rail line
+| name            = 
+| other_name      = M7 (plan name)<br>Panyu line ({{lang|zh-hans|番禺线}})
+| logo            = GZM_Line_7_icon.svg
+| logo_width      = 100px
+| color           = {{rcr|GZM|7}}
+| image           = Guangzhou Metro B5 train.jpg
+| image_width     = 300px
+| caption         = Line 7 train
+| type            = [[Rapid transit]]
+| system          = {{rint|guangzhou|metro}} [[Guangzhou Metro]]
+| status          = Operating
+| locale          = [[Guangzhou]] ([[Panyu District]] and [[Huangpu, Guangzhou|Huangpu District]]), [[Foshan]] ([[Shunde District]])<br/>[[Guangdong]]
+| start           = {{stl|GZM|Meidi Dadao}}
+| end             = {{stl|GZM|Yanshan}}
+| stations        = 28 (including 1 complete but unopened){{efn|name=a}}
+| routes          = 1
+| daily_ridership = 392,100 (2025 daily average)<ref>{{cite news | url=https://huacheng.gz-cmc.com:443/pages/2026/06/08/3b8253162b0a46e1a10becbbb0d52298.html|title=Guangzhou Metro's passenger volume increased by 4.87% year-on-year last year, with three lines experiencing double-digit growth.|publisher = Guangzhou Daily New Flower City | date = 30 August 2026 }}</ref>
+| open            = {{Start date and age|2016|12|28}}
+| close           = 
+| owner           = Phase 1 West Extension: Guangdong Shunguang Rail Transit Co., Ltd.<br />Others: Guangzhou Metro Group Co., Ltd.
+| operator        = [[Guangzhou Metro Group]]
+| character       = 
+| stock           = 
+| linelength      = {{convert|54.24|km|abbr=on}}
+| tracklength     = 
+| gauge           = {{convert|1435|mm|abbr=on}}
+| speed           = {{convert|90|km/h|mph|0|abbr=on}}
+| elevation       = 
+| map             = {{Line 7 (Guangzhou Metro) RDT}}
+| map_state       = collapsed
+}}
+{{Infobox Chinese
+|s=广州地铁7号线
+|t=廣州地鐵7號線
+|p=Guǎngzhōu Dìtiě Qī Hào Xiàn
+<!--|y=Gwóngjāu Deihtit Yih Houh Sin-->
+<!--|gd=guong2 zeo1 déi6 tid3 yi6 hou6 xin3-->
+|j=gwong<sup>2</sup>zau<sup>1</sup> dei<sup>6</sup>tit<sup>3</sup> cat<sup>1</sup> hou<sup>6</sup> sin<sup>3</sup>
+|order=st}}
+
+[[File:GZMTRLine7InScale.png|300px|thumb|right|Map of Line 7 drawn to scale]]
+'''Line 7''' of the [[Guangzhou Metro]] is a [[rapid transit]] line in [[Guangzhou]] and [[Foshan]], [[Guangdong|Guangdong Province]], China. It is envisioned as a tangential line that runs across southeast Guangzhou and Foshan, allowing for orbital traffic between the suburbs of [[Shunde District|Shunde]], [[Panyu District|Panyu]] and [[Huangpu District, Guangzhou|Huangpu]] to avoid the crowded stations in the city center. Line 7's color is <span style="color:#{{rcr|GZM|7}};">'''light green'''</span>.
+
+==History==
+{| class="wikitable" style="border-collapse: collapse; text-align: right;"
+!Segment!!Commencement!!Length!!Station(s)!!Name
+|-
+|style="text-align: left;"| Guangzhou South Railway Station <br>— Higher Education Mega Center South
+| 28 December 2016
+| {{convert|18.6|km|mi|2|abbr=on}}
+| 9
+|style="text-align: left;"| Phase 1
+|-
+|style="text-align: left;"| Meidi Dadao <br>— Guangzhou South Railway Station
+| 1 May 2022
+| {{convert|13.4|km|mi|2|abbr=on}}<ref name="gz7west">{{cite web|url=https://www.gzmtr.com/ygwm/xwzx/gsxw/202205/t20220502_75536.html|date=2022-05-02|title=广州地铁七号线西延顺德段工程正式开通初期运营|archive-date=2022-05-02|archive-url=https://web.archive.org/web/20220502102518/https://www.gzmtr.com/ygwm/xwzx/gsxw/202205/t20220502_75536.html|quote=全长约13.447千米，总投资约99.01亿元，全线地下，共设8座车站}}</ref>
+| 8
+|style="text-align: left;"| Phase 1 West extension
+|-
+|style="text-align: left;"| Higher Education Mega Center South <br>— Yanshan
+| 28 December 2023
+| {{convert|22.2|km|mi|2|abbr=on}}<ref name="7phase2">{{cite web|url=https://weibo.com/2612249974/Nz4FIDDVW |title=【开通官宣：#广州两条地铁新线开通#时间敲定】|website=weibo.com|author=广州地铁|date=2023-12-27|access-date=2023-12-28|language=zh}}</ref>
+| 10
+|style="text-align: left;"| Phase 2
+|}
+
+=== Planning ===
+A tangential line serving southern Guangzhou was first proposed in 2002 as the Fangcun-Panyu-Huangpu Line. It would have started at [[Xilang station]] on Line 1 in the southwest, running southeast to [[Nanpu station|Nanpu]], then east along the northern edge of [[Panyu, Guangzhou|Panyu District]]. Interchanges were planned at [[Dashi station|Dashi]] and [[Xinzao station|Xinzao]] with what is now [[Line 3 (Guangzhou Metro)|Line 3]] and [[Line 4 (Guangzhou Metro)|Line 4]] respectively. Finally the line would cross the [[Pearl River]] to terminate at the [[Guangzhou Economic and Technological Development Zone]].<ref>{{Cite web |title=广州地铁规划方案征集市民意见 |url=http://www.guangzhou.gov.cn/zhuanti/2002/metro-fanan/index.htm |archive-url=https://web.archive.org/web/20170411140411/http://www.guangzhou.gov.cn/zhuanti/2002/metro-fanan/index.htm |archive-date=2017-04-11 |access-date=2017-04-11 |url-status=dead|website=guangzhou.gov.cn|year=2002|trans-title=Guangzhou Metro Planning Public Consultation}}</ref>
+
+Subsequently, Line 7's design was greatly revised in 2003, with most of the line realigned further south. It would now start at Guangzhou New Passenger Station, what is now [[Guangzhou South railway station]], with the interchange with Line 3 at [[Hanxi Changlong station]]. From here, it would turn northeast to meet Line 4 at [[Guangzhou Higher Education Mega Center|Higher Education Mega Center]], passing [[Changzhou Island]] before crossing the Pearl River west of the original plan into [[Huangpu District, Guangzhou|Huangpu District]].{{Citation needed|date=May 2026}}
+
+By 2010, the line had been split into two stages at Higher Education Mega Center South, with stage 1 being the western section from Guangzhou South Railway Station and stage 2 the eastern section to [[Dashadong station|Dashadong]].<ref>{{Cite web |title=广州2015年前将投千亿新建9条地铁(图)|trans-title=Guangzhou will invest in 9 new metro lines by 2015|url=https://news.sina.com.cn/c/2010-04-27/170920164119.shtml|access-date=2026-05-23|website=news.sina.com.cn}}</ref>
+
+===Phase 1===
+On 16 July 2012, Phase 1 of the line received approval from the [[National Development and Reform Commission]]. It would run from {{stl|GZM|Guangzhou South}} to {{stl|GZM|Higher Education Mega Center South}}, with 9 stations and a total route length of {{Convert|18.6|km|mi|abbr=on}}. The line would share Line 3's control center at [[Dashi station|Dashi]].<ref name=":02">{{Cite web |title=国家发展改革委关于广州市轨道交通7号线一期工程可行性研究报告的批复|trans-title=National Development and Reform Commission approval for Guangzhou Rail Transport Line 7 Phase 1 Feasibility Report|url=https://gf.gzggzy.cn/gz1/M00/19/D3/CsUnsWDkHXmAXEIuAN_lzrd4t_w528.pdf|url-status=live|archive-url=https://web.archive.org/web/20250906214216/https://gf.gzggzy.cn/gz1/M00/19/D3/CsUnsWDkHXmAXEIuAN_lzrd4t_w528.pdf|archive-date=2025-09-06|access-date=2026-05-29|website=广州公共资源交易中心|date=2012-07-16|pages=56-58}}</ref>
+
+On 27 May 2014, the first tunnel section was completed, from Guangzhou South Railway Station to Dazhou depot.<ref>{{Cite web |title=七号线首个盾构隧道贯通 |trans-title=First tunnel section on Line 7 completed |url=http://www.gzmtr.com/ygwm/xwzx/gsxw/201405/t20140530_35353.html |archive-url=https://web.archive.org/web/20140812210438/http://www.gzmtr.com/ygwm/xwzx/gsxw/201405/t20140530_35353.html |archive-date=2014-08-12 |access-date=2026-05-29 |website=www.gzmtr.com}}</ref>
+
+By April 2016, tunnelling and the main structure of all stations was complete.<ref>{{Cite web |last= |title=七号线一期首批列车今日交付广州地铁调试 首条地铁全部列车“广州造” |trans-title=First train for Line 7 Phase 1 to be handed over today for testing, first line to have all trains made in Guangzhou |url=http://news.dayoo.com/guangzhou/201605/04/139995_47421102.htm |archive-url=https://web.archive.org/web/20160506225113/http://news.dayoo.com/guangzhou/201605/04/139995_47421102.htm |archive-date=2016-05-06 |access-date=2026-05-29 |website=Guangzhou Daily |language=zh-CN}}</ref>
+
+Phase 1 opened for passenger operation on 28 December 2016.<ref>{{Cite web |last= |date=2016-12-28 |title=广州三条地铁线同日开通 线网总里程迈入世界前十 |trans-title=Three metro lines open in Guangzhou on same day, network length reaches top 10 in world |url=https://www.chinanews.com.cn/sh/2016/12-28/8107798.shtml |archive-url=https://web.archive.org/web/20220510011250/https://www.chinanews.com.cn/sh/2016/12-28/8107798.shtml |archive-date=2022-05-10 |access-date=2026-05-29 |website=www.chinanews.com.cn}}</ref>
+
+===Phase 1 west extension===
+[[File:Platform 1, Chencun Station, Guangzhou Metro 20220503.jpg|thumb|Platform of {{stl|GZM|Chencun}}]]
+The plan for west extension of the first phase from {{stl|GZM|Guangzhou South}} to Meidi Dadao in [[Shunde District]], [[Foshan]] was approved in October 2015.<ref name="ndrc201510">{{Cite web |date=2015-10-08 |script-title=zh:国家发展改革委办公厅关于同意调整广州市轨道交通7号线一期工程建设方案的复函 |url=https://www.ndrc.gov.cn/xxgk/zcfb/tz/201510/t20151013_963461_ext.html |language=zh |script-website=zh:中华人民共和国国家发展和改革委员会}}</ref> The construction of the west extension to Shunde began in June 2016.<ref>{{Cite web |last=Liu |first=Yong 刘勇 |date=2015-10-11 |script-title=zh:未来7条地铁 无缝连通广佛 |url=http://gz.house.sina.com.cn/news/2015-10-11/14426058863970637627425.shtml |url-status= |language=zh |script-website=zh:广州乐居网}}{{deadlink|date=September 2023}}</ref> The west extension opened on 1 May 2022.<ref name="Line7W">{{cite web|url=https://weibo.com/2612249974/LqQZCgnPl|title=【官宣来了！#七号线西延段5月1日开门迎客#】|website=weibo.com|date=2022-04-30}}</ref><ref>{{Cite web |date=2019-04-03 |script-title=zh:顺德落实省委"1+1+9"工作部署部分重点项目 |url=http://zwgk.shunde.gov.cn/view.php?id=40000017055/2019-08355&sid=12/view.php?id=40000017055/2019-08355&sid=12 |website=zwgk.shunde.gov.cn |language=zh}}</ref><ref>{{Cite web |script-title=zh:广州市軌道交通七號線一期工程西延順德段項目環境影響報告書 |url=http://www.gdep.gov.cn/hpsp/jsxmsp/slgg/201512/P020151216557981931556.pdf}}</ref> The extension is {{convert|13.447|km|abbr=on}} in length with 8 stations.<ref name="gz7west" /> It has an interchange with [[Line 3 (Foshan Metro)|Foshan Metro Line 3]] at {{stl|GZM|Beijiao Park}}.
+
+===Phase 2===
+The Northern extension to {{stl|GZM|Yanshan}} opened on 28 December 2023. It extends the line into [[Huangpu, Guangzhou|Huangpu District]], having a total length of {{convert|22.2|km|4=2|abbr=on}} with 11 stations, 10 of which are operational<ref name="7phase2" /> ({{stl|GZM|Hongshengsha}} station is complete, but was not opened pending development in the area). It has interchanges with Line 13 at {{stl|GZM|Yufengwei}}, Line 5 at {{stl|GZM|Dashadong}}, Line 6 at {{stl|GZM|Luogang}} and Line 21 and Huangpu Tram Line 1 at {{stl|GZM|Shuixi}}.
+
+==Stations==
+{| class="wikitable"
+! rowspan="2" colspan="2" | Station<br>No.
+! colspan="2" | Station name
+! rowspan="2" | Connections
+! rowspan="2" |Future Connections
+! colspan="2" rowspan="2" | Distance<br>{{small|km}}
+! colspan="2" rowspan="2" | Location
+|-
+! {{small|English}}
+! {{small|Chinese}}
+|- style = "background:#{{rcr|GZM|7}}; height: 2pt"
+| colspan = "10" |
+|-
+|{{Guangzhou Metro Station Numbering|7|01-8}}
+|style="background:#B6DCD3"|
+|{{stl|GZM|Meidi Dadao}}
+|{{large|{{lang|zh-cn|美的大道}}}}
+|
+|
+| -
+|0
+| rowspan="7" |[[Shunde District|Shunde]]
+| rowspan="7" |[[Foshan]]
+|-
+|{{Guangzhou Metro Station Numbering|7|01-7}}
+|style="background:#006DB1"|
+|{{stl|GZM|Beijiao Park}}
+|{{large|{{lang|zh-cn|北滘公园}}}}
+|{{rint|foshan|metro}} {{rint|foshan|3}} {{Foshan Metro Station Numbering|3|13}}
+|
+|2.3
+|2.3
+|-
+|{{Guangzhou Metro Station Numbering|7|01-6}}
+|rowspan="5" style="background:#B6DCD3"|
+|{{stl|GZM|Midea}}
+|{{large|{{lang|zh-cn|美的}}}}
+|
+|
+|2.2
+|4.5
+|-
+|{{Guangzhou Metro Station Numbering|7|01-5}}
+|{{stl|GZM|Nanchong}}
+|{{large|{{lang|zh-cn|南涌}}}}
+|
+|
+|1.3
+|5.8
+|-
+|{{Guangzhou Metro Station Numbering|7|01-4}}
+|{{stl|GZM|Jinlong}}
+|{{large|{{lang|zh-cn|锦龙}}}}
+|
+|
+|2.0
+|7.8
+|-
+|{{Guangzhou Metro Station Numbering|7|01-3}}
+|{{stl|GZM|Chencun}}
+|{{large|{{lang|zh-cn|陈村}}}}
+|{{rint|cn|prdir}} {{rint|PRD|Guangzhao}}
+|
+|1.6
+|9.4
+|-
+|{{Guangzhou Metro Station Numbering|7|01-2}}
+|{{stl|GZM|Chencunbei}}
+|{{large|{{lang|zh-cn|陈村北}}}}
+|
+|{{rint|foshan|metro}} {{Rint|foshan|11|na}}
+|1.5
+|10.9
+|-
+|{{Guangzhou Metro Station Numbering|7|01-1}}
+|style="background:#82AEB6"|
+|{{stl|GZM|Dazhou}}
+|{{large|{{lang|zh-cn|大洲}}}}
+|
+|
+|1.5
+|12.4
+|rowspan=10|[[Panyu District|Panyu]]
+| rowspan="21" |[[Guangzhou]]
+|-
+|{{Guangzhou Metro Station Numbering|7|01}}
+|style="background:#C9910D"|
+|{{stl|GZM|Guangzhou South}}
+|{{large|{{lang|zh-cn|广州南站}}}}
+|{{rint|guangzhou|2}} {{Guangzhou Metro Station Numbering|2|01}} {{rint|guangzhou|22}} {{Guangzhou Metro Station Numbering|22|03}}<br>{{rint|foshan|metro}} {{rint|foshan|2}} {{Foshan Metro Station Numbering|2|27}}<br>{{rint|cn|crh|link=Guangzhou South railway station}} [[Guangzhou South railway station|IZQ]] {{RouteBox|Guangzhu|Guangzhou–Zhuhai intercity railway|#{{rcr|CRH|intercity}}}} {{RouteBox|GSH|Guangzhou–Shenzhen–Hong Kong Express Rail Link|#{{rcr|CRH|intercity}}}}<br>{{rint|cn|prdir}} [[Panyu railway station|PYA]] {{rint|PRD|Guangzhao}} {{rint|PRD|GH}} {{rint|PRD|ER}}
+|
+|1.4
+|13.8
+|-
+|{{Guangzhou Metro Station Numbering|7|02}}
+|style="background:#3DB5E6"|
+|{{stl|GZM|Shibi}}
+|{{large|{{lang|zh-cn|石壁}}}}
+|{{rint|guangzhou|2}} {{Guangzhou Metro Station Numbering|2|02}}
+|
+|1.1
+|14.9
+|-
+|{{Guangzhou Metro Station Numbering|7|03}}
+|rowspan="2" style="background:#A0D0CB"|
+|{{stl|GZM|Xiecun}}
+|{{large|{{lang|zh-cn|谢村}}}}
+|
+|
+|1.9
+|16.8
+|-
+|{{Guangzhou Metro Station Numbering|7|04}}
+|{{stl|GZM|Zhongcun}}
+|{{large|{{lang|zh-cn|钟村}}}}
+|
+|
+|2.2
+|19.0
+|-
+|{{Guangzhou Metro Station Numbering|7|05}}
+|style="background:#A3D55F"|
+|{{stl|GZM|Hanxi Changlong}}
+|{{large|{{lang|zh-cn|汉溪长隆}}}}
+|{{rint|guangzhou|3}} {{Guangzhou Metro Station Numbering|3|03}} {{rint|cn|prdir}} {{rint|PRD|GH}}
+|
+|1.6
+|20.6
+|-
+|{{Guangzhou Metro Station Numbering|7|06}}
+|style="background:#7B98AC"|
+|{{stl|GZM|Nancun Wanbo}}
+|{{large|{{lang|zh-cn|南村万博}}}}
+|{{rint|guangzhou|18}} {{Guangzhou Metro Station Numbering|18|04}}
+|
+|2.1
+|22.7
+|-
+|{{Guangzhou Metro Station Numbering|7|07}}
+|rowspan="2" style="background:#A0D0CB"|
+|{{stl|GZM|Yuangang}}
+|{{large|{{lang|zh-cn|员岗}}}}
+|
+|
+|2.4
+|25.1
+|-
+|{{Guangzhou Metro Station Numbering|7|08}}
+|{{stl|GZM|Banqiao}}
+|{{large|{{lang|zh-cn|板桥}}}}
+|
+|
+|2.4
+|27.5
+|-
+|{{Guangzhou Metro Station Numbering|7|09}}
+|style="background:#009878"|
+|{{stl|GZM|Higher Education Mega Center South}}
+|{{large|{{lang|zh-cn|大学城南}}}}
+|{{rint|guangzhou|4}} {{Guangzhou Metro Station Numbering|4|18}} {{rint|guangzhou|12}} {{Guangzhou Metro Station Numbering|12|25}}
+|
+|3.8
+|31.3
+|-
+|{{Guangzhou Metro Station Numbering|7|10}}
+|style="background-image: linear-gradient(to bottom, #004eff, #00ea6d);"|
+|{{stl|GZM|Shenjing}}
+|{{large|{{lang|zh-cn|深井}}}}
+|{{rint|cn|prdir}} {{rint|PRD|PL}}
+|
+|3.3
+|34.6
+|rowspan="11"|[[Huangpu District, Guangzhou|Huangpu]]
+|-
+|{{Guangzhou Metro Station Numbering|7|11}}
+|style="background:#ecd7a7"|
+|{{stl|GZM|Changzhou}}
+|{{large|{{lang|zh-cn|长洲}}}}
+|
+|{{rint|guangzhou|8|na}}
+|2.3
+|36.9
+|-style="background:#cccccc; color:#666666;"
+|{{Guangzhou Metro Station Numbering|7|12|uc=1}}
+|style="background-image: linear-gradient(to bottom, #004eff, #00ea6d);"|
+|{{stl|GZM|Hongshengsha}}{{efn|name=a|Hongshengsha station is complete, but it is not open pending development in the area.}}
+|{{large|{{lang|zh-cn|洪圣沙}}}}
+|
+|
+|1.6
+|38.5
+|-
+|{{Guangzhou Metro Station Numbering|7|13}}
+|style="background:#FF4611"|
+|{{stl|GZM|Yufengwei}}
+|{{large|{{lang|zh-cn|裕丰围}}}}
+|{{rint|guangzhou|13}} {{Guangzhou Metro Station Numbering|13|25}}
+|
+|1.9
+|40.4
+|-
+|{{Guangzhou Metro Station Numbering|7|14}}
+|style="background:#3db5e6"|
+|{{stl|GZM|Dashadong}}
+|{{large|{{lang|zh-cn|大沙东}}}}
+|{{rint|guangzhou|5}} {{Guangzhou Metro Station Numbering|5|23}}
+|
+|1.5
+|41.9
+|-
+|{{Guangzhou Metro Station Numbering|7|15}}
+|style="background-image: linear-gradient(to bottom, #000000, #004eff, #00ea6d);"|
+|{{stl|GZM|Jitang}}
+|{{large|{{lang|zh-cn|姬堂}}}}
+|
+|
+|2.9
+|44.8
+|-
+|{{Guangzhou Metro Station Numbering|7|16}}
+|style="background-image: linear-gradient(to bottom, #004eff, #00ea6d);"|
+|{{stl|GZM|Jiazhuang}}
+|{{large|{{lang|zh-cn|加庄}}}}
+|
+|
+|1.7
+|46.5
+|-
+|{{Guangzhou Metro Station Numbering|7|17}}
+|style="background-image: linear-gradient(to bottom, #004eff, #00ea6d);"|
+|{{stl|GZM|Kefeng Lu}}
+|{{large|{{lang|zh-cn|科丰路}}}}
+|
+|
+|1.9
+|48.4
+|-
+|{{Guangzhou Metro Station Numbering|7|18}}
+|rowspan="2" style="background:#1e90ff"|
+|{{stl|GZM|Luogang}}
+|{{large|{{lang|zh-cn|萝岗}}}}
+|{{rint|guangzhou|6}} {{Guangzhou Metro Station Numbering|6|31}}<br>{{rint|light rail|1|link=Trams in China}} Civic Square: {{RouteBox|THP1|Line 1 (Guangzhou Huangpu Tram)|#D42D1B}} {{Guangzhou Metro Station Numbering|THP1|04}}
+|
+|2.7
+|51.1
+|-
+|{{Guangzhou Metro Station Numbering|7|19}}
+|{{stl|GZM|Shuixi}}
+|{{large|{{lang|zh-cn|水西}}}}
+|{{rint|guangzhou|21}} {{Guangzhou Metro Station Numbering|21|10}}<br>{{rint|light rail|1|link=Trams in China}}{{RouteBox|THP1|Line 1 (Guangzhou Huangpu Tram)|#D42D1B}} {{Guangzhou Metro Station Numbering|THP1|06}}
+|
+|1.3
+|52.4
+|-
+|{{Guangzhou Metro Station Numbering|7|20}}
+|style="background-image: linear-gradient(to bottom, #004eff, #00ea6d);"|
+|{{stl|GZM|Yanshan}}
+|{{large|{{lang|zh-cn|燕山}}}}
+|
+|
+|1.0
+|53.4
+|- style = "background:#{{rcr|GZM|7}}; height: 2pt"
+| colspan = "10" |
+|}
+
+== Rolling stock ==
+During initial planning, Line 7 considered the use of 4 car L-type [[light metro]] trains for operation. However, severe congestion issues were created after the opening of [[Line 3 (Guangzhou Metro)|Line 3]], which only uses low capacity 3 car Type B trains and [[Line 6 (Guangzhou Metro)|Line 6]] which uses even lower capacity 4 car L-shaped trains, prompted heavy public criticism.{{Citation needed|date=May 2026}} Planners subsequently reevaluated the passenger flow forecasts for the entire line of Line 7, and upgraded the design to use 6 car B-type trains.<ref name=":02" /> Therefore, at the time of construction of Line 7, the partly completed station structures of Line 7 platforms at Guangzhou South Railway Station and [[Higher Education Mega Center South station]] were expanded to accommodate the longer trains.{{Citation needed|date=May 2026}}
+
+
+Type B9 trains were equipped with 36.6-inch LCD displays at the end of each car and above each door.<ref name=":0">{{Cite web |title=羊城晚报-广州南站到美的大道 仅22分钟 |url=http://ep.ycwb.com/epaper/ycwb/html/2022-04/26/content_7_489944.htm |access-date=2022-11-23 |website=ep.ycwb.com}}</ref><gallery widths="180">
+File:Interior of B5 Train (07A014), Guangzhou Metro 20220503.jpg|Interior of a B5 series train.
+File:Interior of B9 Train (07B056), Guangzhou Metro 20220503.jpg|Interior of a B9 series train.
+File:LCD screen of Guangzhou B9.jpg|LCD screens on the ends of each B9 series car.
+File:LCD route map of Guangzhou B9 (03).jpg|LCD passenger information display over each door of a B9 series train.
+</gallery>
+{| border="0" style="border: 1px solid #999; background-color:white; text-align:left;font-size:90%"
+!Type
+!Time of manufacturing
+!Series
+!Sets
+!Notes
+|-
+|'''Type B'''
+|2015–2016
+|B5
+|23
+|Manufactured by [[CRRC]] Guangzhou for Phase I.<ref name="中标">{{Cite web |date=2013-11-18 |title=南车株机获广州138辆地铁订单 首列明年11月交付 |url=http://news.163.com/13/1118/17/9DVS68PB00014AEE.html |archive-url=https://web.archive.org/web/20161229100112/http://news.163.com/13/1118/17/9DVS68PB00014AEE.html |archive-date=2016-12-29 |access-date=2016-12-28 |language=zh |url-status=dead}}</ref><ref>{{Cite web |author=广州地铁 |date=2016-05-04 |title=七号线一期首批列车5月4日交付广州地铁调试 |url=http://www.gzmtr.com/ygwm/xwzx/gsxw/201605/t20160504_45159.html |archive-url=https://web.archive.org/web/20170104164918/http://www.gzmtr.com/ygwm/xwzx/gsxw/201605/t20160504_45159.html |archive-date=2017-01-04 |access-date=2016-12-28 |language=zh |url-status=live}}</ref><ref>{{cite journal |author1=李骏 |date=2015-05-20 |title=广州轨道交通七号线地铁车辆 |journal=电力机车与城轨车辆 |volume=38 |issue=3 |pages=11–15 |doi=10.16212/j.cnki.1672-1187.2015.03.003 |author2=李春明}}</ref>
+|- bgcolor="#efefef"
+|'''Type B'''
+|2021–2022
+|B9
+|12
+|Manufactured by [[CRRC Qingdao Sifang]] for the Phase I West Extension.<ref name=":0" /><ref name="ycwb20220426">{{Cite news |author=徐振天 |author2=梁正杰 |date=2022-04-26 |title=广州南站到美的大道 仅22分钟 |work=羊城晚报 |url=http://ep.ycwb.com/epaper/ycwb/html/2022-04/26/content_7_489944.htm}}</ref>
+|-
+|'''Type B'''
+|2023
+|B12
+|19
+|Manufactured by [[CRRC Zhuzhou Locomotive]] for Phase II.<ref>[http://www.gzggzy.cn/cms/wz/view/index/layout3/index.jsp?siteId=1&channelId=503&infoId=2018428 广州市轨道交通十一号线及十三五线路车辆监理采购项目招标公告] {{webarchive|url=https://web.archive.org/web/20210329083919/http://www.gzggzy.cn/cms/wz/view/index/layout3/index.jsp?siteId=1&channelId=503&infoId=2018428}} 廣州公共資源交易中心</ref>
+|}
+
+==Notes==
+{{notelist}}
+
+==References==
+{{reflist}}
+
+{{Northern Guangdong transit}}
+{{Guangzhou and Foshan Metro lines}}
+{{Guangzhou Metro|line7=yes}}
+
+{{DEFAULTSORT:Guangzhou Metro, Line 07}}
+[[Category:Guangzhou Metro lines|07]]
+[[Category:Railway lines opened in 2016]]
+[[Category:2016 establishments in China]]

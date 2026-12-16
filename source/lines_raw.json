@@ -1,0 +1,3623 @@
+[
+{
+"city": "GZ",
+"id": "GZ1",
+"name": "Line 1",
+"color": "#f3d03e",
+"stations": [
+{
+"en": "Xilang",
+"zh": "西塱"
+},
+{
+"en": "Kengkou",
+"zh": "坑口"
+},
+{
+"en": "Huadiwan",
+"zh": "花地湾"
+},
+{
+"en": "Fangcun",
+"zh": "芳村"
+},
+{
+"en": "Huangsha",
+"zh": "黄沙"
+},
+{
+"en": "Changshou Lu",
+"zh": "长寿路"
+},
+{
+"en": "Chen Clan Academy",
+"zh": "陈家祠"
+},
+{
+"en": "Ximenkou",
+"zh": "西门口"
+},
+{
+"en": "Gongyuanqian",
+"zh": "公园前"
+},
+{
+"en": "Peasant Movement Institute",
+"zh": "农讲所"
+},
+{
+"en": "Martyrs' Park",
+"zh": "烈士陵园"
+},
+{
+"en": "Dongshankou",
+"zh": "东山口"
+},
+{
+"en": "Yangji",
+"zh": "杨箕"
+},
+{
+"en": "Tiyu Xilu",
+"zh": "体育西路"
+},
+{
+"en": "Tianhe Sports Center",
+"zh": "体育中心"
+},
+{
+"en": "Guangzhou East",
+"zh": "广州东站"
+}
+]
+},
+{
+"city": "GZ",
+"id": "GZ2",
+"name": "Line 2",
+"color": "#00629b",
+"stations": [
+{
+"en": "Guangzhou South",
+"zh": "广州南站"
+},
+{
+"en": "Shibi",
+"zh": "石壁"
+},
+{
+"en": "Huijiang",
+"zh": "会江"
+},
+{
+"en": "Nanpu",
+"zh": "南浦"
+},
+{
+"en": "Luoxi",
+"zh": "洛溪"
+},
+{
+"en": "Nanzhou",
+"zh": "南洲"
+},
+{
+"en": "Dongxiao South",
+"zh": "东晓南"
+},
+{
+"en": "Jiangtai Road",
+"zh": "江泰路"
+},
+{
+"en": "Changgang",
+"zh": "昌岗"
+},
+{
+"en": "Jiangnanxi",
+"zh": "江南西"
+},
+{
+"en": "The 2nd Workers' Cultural Palace",
+"zh": "市二宫"
+},
+{
+"en": "Haizhu Square",
+"zh": "海珠广场"
+},
+{
+"en": "Gongyuanqian",
+"zh": "公园前"
+},
+{
+"en": "Sun Yat-sen Memorial Hall",
+"zh": "纪念堂"
+},
+{
+"en": "Yuexiu Park",
+"zh": "越秀公园"
+},
+{
+"en": "Guangzhou",
+"zh": "广州火车站"
+},
+{
+"en": "Sanyuanli",
+"zh": "三元里"
+},
+{
+"en": "Feixiang Park",
+"zh": "飞翔公园"
+},
+{
+"en": "Baiyun Park",
+"zh": "白云公园"
+},
+{
+"en": "Baiyun Culture Square",
+"zh": "白云文化广场"
+},
+{
+"en": "Xiao-gang",
+"zh": "萧岗"
+},
+{
+"en": "Jiangxia",
+"zh": "江夏"
+},
+{
+"en": "Huangbian",
+"zh": "黄边"
+},
+{
+"en": "Jiahewanggang",
+"zh": "嘉禾望岗"
+}
+]
+},
+{
+"city": "GZ",
+"id": "GZ3",
+"name": "Line 3",
+"color": "#eca154",
+"stations": [
+{
+"en": "Haibang",
+"zh": "海傍"
+},
+{
+"en": "Haichong Lu",
+"zh": "海涌路"
+},
+{
+"en": "Shiqinan",
+"zh": "石碁南"
+},
+{
+"en": "Bangjiang",
+"zh": "傍江"
+},
+{
+"en": "Panyu Square",
+"zh": "番禺广场"
+},
+{
+"en": "Shiqiao",
+"zh": "市桥"
+},
+{
+"en": "Hanxi Changlong",
+"zh": "汉溪长隆"
+},
+{
+"en": "Dashi",
+"zh": "大石"
+},
+{
+"en": "Xiajiao",
+"zh": "厦滘"
+},
+{
+"en": "Lijiao",
+"zh": "沥滘"
+},
+{
+"en": "Datang",
+"zh": "大塘"
+},
+{
+"en": "Kecun",
+"zh": "客村"
+},
+{
+"en": "Canton Tower",
+"zh": "广州塔"
+},
+{
+"en": "Zhujiang New Town",
+"zh": "珠江新城"
+},
+{
+"en": "Tiyu Xilu",
+"zh": "体育西路"
+},
+{
+"en": "Shipaiqiao",
+"zh": "石牌桥"
+},
+{
+"en": "Gangding",
+"zh": "岗顶"
+},
+{
+"en": "South China Normal University",
+"zh": "华师"
+},
+{
+"en": "Wushan",
+"zh": "五山"
+},
+{
+"en": "Tianhe Coach Terminal",
+"zh": "天河客运站"
+}
+],
+"note": "If a train shows a nearer terminus than the one named here, it still works as long as that terminus is past your stop."
+},
+{
+"city": "GZ",
+"id": "GZ3N",
+"name": "Line 3 (North branch)",
+"color": "#eca154",
+"stations": [
+{
+"en": "Tiyu Xilu",
+"zh": "体育西路"
+},
+{
+"en": "Linhexi",
+"zh": "林和西"
+},
+{
+"en": "Guangzhou East",
+"zh": "广州东站"
+},
+{
+"en": "Yantang",
+"zh": "燕塘"
+},
+{
+"en": "Meihuayuan",
+"zh": "梅花园"
+},
+{
+"en": "Jingxi Nanfang Hospital",
+"zh": "京溪南方医院"
+},
+{
+"en": "Tonghe",
+"zh": "同和"
+},
+{
+"en": "Yongtai",
+"zh": "永泰"
+},
+{
+"en": "Baiyundadaobei",
+"zh": "白云大道北"
+},
+{
+"en": "Jiahewanggang",
+"zh": "嘉禾望岗"
+},
+{
+"en": "Longgui",
+"zh": "龙归"
+},
+{
+"en": "Renhe",
+"zh": "人和"
+},
+{
+"en": "Gaozeng",
+"zh": "高增"
+},
+{
+"en": "Airport South",
+"zh": "机场南"
+},
+{
+"en": "Airport North",
+"zh": "机场北"
+}
+],
+"note": "Line 3 runs as two separate services: the main line (Haibang ↔ Tianhe Coach Terminal) and this north branch (Tiyu Xilu ↔ Airport North). To go between them, change trains at Tiyu Xilu (体育西路)."
+},
+{
+"city": "GZ",
+"id": "GZ4",
+"name": "Line 4",
+"color": "#00843d",
+"stations": [
+{
+"en": "Nansha Passenger Port",
+"zh": "南沙客运港"
+},
+{
+"en": "Nanheng",
+"zh": "南横"
+},
+{
+"en": "Tangkeng",
+"zh": "塘坑"
+},
+{
+"en": "Dachong",
+"zh": "大涌"
+},
+{
+"en": "Guanglong",
+"zh": "广隆"
+},
+{
+"en": "Feishajiao",
+"zh": "飞沙角"
+},
+{
+"en": "Jinzhou",
+"zh": "金洲"
+},
+{
+"en": "Jiaomen",
+"zh": "蕉门"
+},
+{
+"en": "Huangge",
+"zh": "黄阁"
+},
+{
+"en": "Huangge Auto Town",
+"zh": "黄阁汽车城"
+},
+{
+"en": "Qingsheng",
+"zh": "庆盛"
+},
+{
+"en": "Dongchong",
+"zh": "东涌"
+},
+{
+"en": "Dichong",
+"zh": "低涌"
+},
+{
+"en": "Haibang",
+"zh": "海傍"
+},
+{
+"en": "Shiqi",
+"zh": "石碁"
+},
+{
+"en": "Xinzao",
+"zh": "新造"
+},
+{
+"en": "Higher Education Mega Center South",
+"zh": "大学城南"
+},
+{
+"en": "Higher Education Mega Center North",
+"zh": "大学城北"
+},
+{
+"en": "Guanzhou",
+"zh": "官洲"
+},
+{
+"en": "Wanshengwei",
+"zh": "万胜围"
+},
+{
+"en": "Chebeinan",
+"zh": "车陂南"
+},
+{
+"en": "Chebei",
+"zh": "车陂"
+},
+{
+"en": "Huangcun",
+"zh": "黄村"
+}
+]
+},
+{
+"city": "GZ",
+"id": "GZ5",
+"name": "Line 5",
+"color": "#c5003e",
+"stations": [
+{
+"en": "Jiaokou",
+"zh": "滘口"
+},
+{
+"en": "Tanwei",
+"zh": "坦尾"
+},
+{
+"en": "Zhongshanba",
+"zh": "中山八"
+},
+{
+"en": "Xichang",
+"zh": "西场"
+},
+{
+"en": "Xicun",
+"zh": "西村"
+},
+{
+"en": "Guangzhou",
+"zh": "广州火车站"
+},
+{
+"en": "Xiaobei",
+"zh": "小北"
+},
+{
+"en": "Taojin",
+"zh": "淘金"
+},
+{
+"en": "Ouzhuang",
+"zh": "区庄"
+},
+{
+"en": "Zoo",
+"zh": "动物园"
+},
+{
+"en": "Yangji",
+"zh": "杨箕"
+},
+{
+"en": "Wuyangcun",
+"zh": "五羊邨"
+},
+{
+"en": "Zhujiang New Town",
+"zh": "珠江新城"
+},
+{
+"en": "Liede",
+"zh": "猎德"
+},
+{
+"en": "Tancun",
+"zh": "潭村"
+},
+{
+"en": "Yuancun",
+"zh": "员村"
+},
+{
+"en": "Keyun Lu",
+"zh": "科韵路"
+},
+{
+"en": "Chebeinan",
+"zh": "车陂南"
+},
+{
+"en": "Dongpu",
+"zh": "东圃"
+},
+{
+"en": "Sanxi",
+"zh": "三溪"
+},
+{
+"en": "Yuzhu",
+"zh": "鱼珠"
+},
+{
+"en": "Dashadi",
+"zh": "大沙地"
+},
+{
+"en": "Dashadong",
+"zh": "大沙东"
+},
+{
+"en": "Wenchong",
+"zh": "文冲"
+},
+{
+"en": "Shuangsha",
+"zh": "双沙"
+},
+{
+"en": "Miaotou",
+"zh": "庙头"
+},
+{
+"en": "Xiayuan",
+"zh": "夏园"
+},
+{
+"en": "Baoying Dadao",
+"zh": "保盈大道"
+},
+{
+"en": "Xiagang",
+"zh": "夏港"
+},
+{
+"en": "Huangpu New Port",
+"zh": "黄埔新港"
+}
+]
+},
+{
+"city": "GZ",
+"id": "GZ6",
+"name": "Line 6",
+"color": "#80225f",
+"stations": [
+{
+"en": "Xunfenggang",
+"zh": "浔峰岗"
+},
+{
+"en": "Hengsha",
+"zh": "横沙"
+},
+{
+"en": "Shabei",
+"zh": "沙贝"
+},
+{
+"en": "Hesha",
+"zh": "河沙"
+},
+{
+"en": "Tanwei",
+"zh": "坦尾"
+},
+{
+"en": "Ruyifang",
+"zh": "如意坊"
+},
+{
+"en": "Huangsha",
+"zh": "黄沙"
+},
+{
+"en": "Cultural Park",
+"zh": "文化公园"
+},
+{
+"en": "Yide Lu",
+"zh": "一德路"
+},
+{
+"en": "Haizhu Square",
+"zh": "海珠广场"
+},
+{
+"en": "Beijing Lu",
+"zh": "北京路"
+},
+{
+"en": "Tuanyida Square",
+"zh": "团一大广场"
+},
+{
+"en": "Donghu",
+"zh": "东湖"
+},
+{
+"en": "Dongshankou",
+"zh": "东山口"
+},
+{
+"en": "Ouzhuang",
+"zh": "区庄"
+},
+{
+"en": "Huanghuagang",
+"zh": "黄花岗"
+},
+{
+"en": "Shaheding",
+"zh": "沙河顶"
+},
+{
+"en": "Shahe",
+"zh": "沙河"
+},
+{
+"en": "Tianpingjia",
+"zh": "天平架"
+},
+{
+"en": "Yantang",
+"zh": "燕塘"
+},
+{
+"en": "Tianhe Coach Terminal",
+"zh": "天河客运站"
+},
+{
+"en": "Changban",
+"zh": "长湴"
+},
+{
+"en": "Botanical Garden",
+"zh": "植物园"
+},
+{
+"en": "Longdong",
+"zh": "龙洞"
+},
+{
+"en": "Kemulang",
+"zh": "柯木塱"
+},
+{
+"en": "Gaotangshi",
+"zh": "高塘石"
+},
+{
+"en": "Huangbei",
+"zh": "黄陂"
+},
+{
+"en": "Jinfeng",
+"zh": "金峰"
+},
+{
+"en": "Xiangang",
+"zh": "暹岗"
+},
+{
+"en": "Suyuan",
+"zh": "苏元"
+},
+{
+"en": "Luogang",
+"zh": "萝岗"
+},
+{
+"en": "Xiangxue",
+"zh": "香雪"
+}
+]
+},
+{
+"city": "GZ",
+"id": "GZ7",
+"name": "Line 7",
+"color": "#97d700",
+"stations": [
+{
+"en": "Meidi Dadao",
+"zh": "美的大道"
+},
+{
+"en": "Beijiao Park",
+"zh": "北滘公园"
+},
+{
+"en": "Midea",
+"zh": "美的"
+},
+{
+"en": "Nanchong",
+"zh": "南涌"
+},
+{
+"en": "Jinlong",
+"zh": "锦龙"
+},
+{
+"en": "Chencun",
+"zh": "陈村"
+},
+{
+"en": "Chencunbei",
+"zh": "陈村北"
+},
+{
+"en": "Dazhou",
+"zh": "大洲"
+},
+{
+"en": "Guangzhou South",
+"zh": "广州南站"
+},
+{
+"en": "Shibi",
+"zh": "石壁"
+},
+{
+"en": "Xiecun",
+"zh": "谢村"
+},
+{
+"en": "Zhongcun",
+"zh": "钟村"
+},
+{
+"en": "Hanxi Changlong",
+"zh": "汉溪长隆"
+},
+{
+"en": "Nancun Wanbo",
+"zh": "南村万博"
+},
+{
+"en": "Yuangang",
+"zh": "员岗"
+},
+{
+"en": "Banqiao",
+"zh": "板桥"
+},
+{
+"en": "Higher Education Mega Center South",
+"zh": "大学城南"
+},
+{
+"en": "Shenjing",
+"zh": "深井"
+},
+{
+"en": "Changzhou",
+"zh": "长洲"
+},
+{
+"en": "Yufengwei",
+"zh": "裕丰围"
+},
+{
+"en": "Dashadong",
+"zh": "大沙东"
+},
+{
+"en": "Jitang",
+"zh": "姬堂"
+},
+{
+"en": "Jiazhuang",
+"zh": "加庄"
+},
+{
+"en": "Kefeng Lu",
+"zh": "科丰路"
+},
+{
+"en": "Luogang",
+"zh": "萝岗"
+},
+{
+"en": "Shuixi",
+"zh": "水西"
+},
+{
+"en": "Yanshan",
+"zh": "燕山"
+}
+]
+},
+{
+"city": "GZ",
+"id": "GZ8",
+"name": "Line 8",
+"color": "#008c95",
+"stations": [
+{
+"en": "Jiaoxin",
+"zh": "滘心"
+},
+{
+"en": "Tinggang",
+"zh": "亭岗"
+},
+{
+"en": "Shijing",
+"zh": "石井"
+},
+{
+"en": "Xiaoping",
+"zh": "小坪"
+},
+{
+"en": "Shitan",
+"zh": "石潭"
+},
+{
+"en": "Julong",
+"zh": "聚龙"
+},
+{
+"en": "Shangbu",
+"zh": "上步"
+},
+{
+"en": "Tongde",
+"zh": "同德"
+},
+{
+"en": "Ezhangtan",
+"zh": "鹅掌坦"
+},
+{
+"en": "Xicun",
+"zh": "西村"
+},
+{
+"en": "Caihong Bridge",
+"zh": "彩虹桥"
+},
+{
+"en": "Chen Clan Academy",
+"zh": "陈家祠"
+},
+{
+"en": "Hualinsi Buddhist Temple",
+"zh": "华林寺"
+},
+{
+"en": "Cultural Park",
+"zh": "文化公园"
+},
+{
+"en": "Tongfuxi",
+"zh": "同福西"
+},
+{
+"en": "Fenghuang Xincun",
+"zh": "凤凰新村"
+},
+{
+"en": "Shayuan",
+"zh": "沙园"
+},
+{
+"en": "Baogang Dadao",
+"zh": "宝岗大道"
+},
+{
+"en": "Changgang",
+"zh": "昌岗"
+},
+{
+"en": "Xiaogang",
+"zh": "晓港"
+},
+{
+"en": "Sun Yat-sen University",
+"zh": "中大"
+},
+{
+"en": "Lujiang",
+"zh": "鹭江"
+},
+{
+"en": "Kecun",
+"zh": "客村"
+},
+{
+"en": "Chigang",
+"zh": "赤岗"
+},
+{
+"en": "Modiesha",
+"zh": "磨碟沙"
+},
+{
+"en": "Xingangdong",
+"zh": "新港东"
+},
+{
+"en": "Pazhou",
+"zh": "琶洲"
+},
+{
+"en": "Wanshengwei",
+"zh": "万胜围"
+}
+]
+},
+{
+"city": "GZ",
+"id": "GZ9",
+"name": "Line 9",
+"color": "#71cc98",
+"stations": [
+{
+"en": "Fei'eling",
+"zh": "飞鹅岭"
+},
+{
+"en": "Huadu Autocity",
+"zh": "花都汽车城"
+},
+{
+"en": "Huachenglu",
+"zh": "花城路"
+},
+{
+"en": "Huaguoshan Park",
+"zh": "花果山公园"
+},
+{
+"en": "Huadu Square",
+"zh": "花都广场"
+},
+{
+"en": "Ma'anshan Park",
+"zh": "马鞍山公园"
+},
+{
+"en": "Liantang",
+"zh": "莲塘"
+},
+{
+"en": "Qingbu",
+"zh": "清㘵"
+},
+{
+"en": "Qingtang",
+"zh": "清塘"
+},
+{
+"en": "Gaozeng",
+"zh": "高增"
+}
+]
+},
+{
+"city": "GZ",
+"id": "GZ10",
+"name": "Line 10",
+"color": "#7389b2",
+"stations": [
+{
+"en": "Xilang",
+"zh": "西塱"
+},
+{
+"en": "Dongsha",
+"zh": "东沙"
+},
+{
+"en": "Daganwei",
+"zh": "大干围"
+},
+{
+"en": "Gongye Avenue South",
+"zh": "工业大道南"
+},
+{
+"en": "Dongxiao South",
+"zh": "东晓南"
+},
+{
+"en": "Wufeng",
+"zh": "五凤"
+},
+{
+"en": "Sun Yat-sen University South Gate",
+"zh": "中大南门"
+},
+{
+"en": "Donghu",
+"zh": "东湖"
+},
+{
+"en": "Wuyangcun",
+"zh": "五羊邨"
+},
+{
+"en": "Yangji East",
+"zh": "杨箕东"
+}
+]
+},
+{
+"city": "GZ",
+"id": "GZ11",
+"name": "Line 11",
+"color": "#ffb40c",
+"stations": [
+{
+"en": "Chisha",
+"zh": "赤沙"
+},
+{
+"en": "Pazhou",
+"zh": "琶洲"
+},
+{
+"en": "Yuancun",
+"zh": "员村"
+},
+{
+"en": "Tianhe Park",
+"zh": "天河公园"
+},
+{
+"en": "Huajing Road",
+"zh": "华景路"
+},
+{
+"en": "South China Normal University",
+"zh": "华师"
+},
+{
+"en": "Longkou West",
+"zh": "龙口西"
+},
+{
+"en": "Guangzhou East",
+"zh": "广州东站"
+},
+{
+"en": "Shahe",
+"zh": "沙河"
+},
+{
+"en": "Yuntai Garden",
+"zh": "云台花园"
+},
+{
+"en": "Dajinzhong Road",
+"zh": "大金钟路"
+},
+{
+"en": "Guangzhou University of Chinese Medicine",
+"zh": "中医药大学"
+},
+{
+"en": "Ziyuangang",
+"zh": "梓元岗"
+},
+{
+"en": "Liuhua",
+"zh": "流花"
+},
+{
+"en": "Caihong Bridge",
+"zh": "彩虹桥"
+},
+{
+"en": "Zhongshanba",
+"zh": "中山八"
+},
+{
+"en": "Ruyifang",
+"zh": "如意坊"
+},
+{
+"en": "Shiweitang",
+"zh": "石围塘"
+},
+{
+"en": "Fangcun",
+"zh": "芳村"
+},
+{
+"en": "Dachongkou",
+"zh": "大冲口"
+},
+{
+"en": "Shachong",
+"zh": "沙涌"
+},
+{
+"en": "Hedong East",
+"zh": "鹤洞东"
+},
+{
+"en": "Diyuan",
+"zh": "棣园"
+},
+{
+"en": "Yangang",
+"zh": "燕岗"
+},
+{
+"en": "Jiangtai Road",
+"zh": "江泰路"
+},
+{
+"en": "Wufeng",
+"zh": "五凤"
+},
+{
+"en": "Yijing Road",
+"zh": "逸景路"
+},
+{
+"en": "Shangchong",
+"zh": "上涌"
+},
+{
+"en": "Datang",
+"zh": "大塘"
+},
+{
+"en": "Longtan",
+"zh": "龙潭"
+}
+],
+"loop": true
+},
+{
+"city": "GZ",
+"id": "GZ12W",
+"name": "Line 12 (West)",
+"color": "#505d12",
+"stations": [
+{
+"en": "Xunfenggang",
+"zh": "浔峰岗"
+},
+{
+"en": "Xunfenggang North",
+"zh": "浔峰岗北"
+},
+{
+"en": "Xizhou",
+"zh": "西洲"
+},
+{
+"en": "Julong",
+"zh": "聚龙"
+},
+{
+"en": "Guangzhou Baiyun Railway Station",
+"zh": "广州白云站"
+},
+{
+"en": "Tangchong",
+"zh": "棠涌"
+},
+{
+"en": "Xinshixu",
+"zh": "新市墟"
+},
+{
+"en": "Baiyun Culture Square",
+"zh": "白云文化广场"
+},
+{
+"en": "Guangzhou Gymnasium",
+"zh": "广州体育馆"
+}
+]
+},
+{
+"city": "GZ",
+"id": "GZ12E",
+"name": "Line 12 (East)",
+"color": "#505d12",
+"stations": [
+{
+"en": "Ersha Island",
+"zh": "二沙岛"
+},
+{
+"en": "Chigang Pagoda",
+"zh": "赤岗塔"
+},
+{
+"en": "Chigang",
+"zh": "赤岗"
+},
+{
+"en": "Chisha North",
+"zh": "赤沙北"
+},
+{
+"en": "Chisha",
+"zh": "赤沙"
+},
+{
+"en": "Beishan",
+"zh": "北山"
+},
+{
+"en": "Guanzhou",
+"zh": "官洲"
+},
+{
+"en": "Higher Education Mega Center North",
+"zh": "大学城北"
+},
+{
+"en": "Higher Education Mega Center South",
+"zh": "大学城南"
+}
+]
+},
+{
+"city": "GZ",
+"id": "GZ13",
+"name": "Line 13",
+"color": "#8e8c13",
+"stations": [
+{
+"en": "Tianhe Park",
+"zh": "天河公园"
+},
+{
+"en": "Tangxia",
+"zh": "棠下"
+},
+{
+"en": "Chebei",
+"zh": "车陂"
+},
+{
+"en": "Tianhe Zhucun",
+"zh": "天河珠村"
+},
+{
+"en": "Yuzhu",
+"zh": "鱼珠"
+},
+{
+"en": "Yufengwei",
+"zh": "裕丰围"
+},
+{
+"en": "Shuanggang",
+"zh": "双岗"
+},
+{
+"en": "Nanhai God Temple",
+"zh": "南海神庙"
+},
+{
+"en": "Nangang",
+"zh": "南岗"
+},
+{
+"en": "Shacun",
+"zh": "沙村"
+},
+{
+"en": "Baijiang",
+"zh": "白江"
+},
+{
+"en": "Xintang",
+"zh": "新塘"
+},
+{
+"en": "Guanhu",
+"zh": "官湖"
+},
+{
+"en": "Xinsha",
+"zh": "新沙"
+}
+]
+},
+{
+"city": "GZ",
+"id": "GZ14",
+"name": "Line 14",
+"color": "#81312f",
+"stations": [
+{
+"en": "Lejia Road",
+"zh": "乐嘉路"
+},
+{
+"en": "Yunxiao Road",
+"zh": "云霄路"
+},
+{
+"en": "Xinshixu",
+"zh": "新市墟"
+},
+{
+"en": "Mawu",
+"zh": "马务"
+},
+{
+"en": "Hebian",
+"zh": "鹤边"
+},
+{
+"en": "Helong",
+"zh": "鹤龙"
+},
+{
+"en": "Pengbian",
+"zh": "彭边"
+},
+{
+"en": "Jiahewanggang",
+"zh": "嘉禾望岗"
+},
+{
+"en": "Baiyun Dongping",
+"zh": "白云东平"
+},
+{
+"en": "Xialiang",
+"zh": "夏良"
+},
+{
+"en": "Taihe",
+"zh": "太和"
+},
+{
+"en": "Zhuliao",
+"zh": "竹料"
+},
+{
+"en": "Zhongluotan",
+"zh": "钟落潭"
+},
+{
+"en": "Mali",
+"zh": "马沥"
+},
+{
+"en": "Xinhe",
+"zh": "新和"
+},
+{
+"en": "Taiping",
+"zh": "太平"
+},
+{
+"en": "Shengang",
+"zh": "神岗"
+},
+{
+"en": "Chicao",
+"zh": "赤草"
+},
+{
+"en": "Conghua Coach Terminal",
+"zh": "从化客运站"
+},
+{
+"en": "Dongfeng",
+"zh": "东风"
+}
+],
+"note": "Express trains skip some stations – if your stop is small, take a train marked 普通 / Local."
+},
+{
+"city": "GZ",
+"id": "GZ14B",
+"name": "Line 14 (Knowledge City branch)",
+"color": "#81312f",
+"stations": [
+{
+"en": "Xinhe",
+"zh": "新和"
+},
+{
+"en": "Hongwei",
+"zh": "红卫"
+},
+{
+"en": "Xinnan",
+"zh": "新南"
+},
+{
+"en": "Fengxia",
+"zh": "枫下"
+},
+{
+"en": "Sino-Singapore Guangzhou Knowledge City",
+"zh": "知识城"
+},
+{
+"en": "Hetangxia",
+"zh": "何棠下"
+},
+{
+"en": "Wangcun",
+"zh": "旺村"
+},
+{
+"en": "Tangcun",
+"zh": "汤村"
+},
+{
+"en": "Zhenlongbei",
+"zh": "镇龙北"
+},
+{
+"en": "Zhenlong",
+"zh": "镇龙"
+}
+]
+},
+{
+"city": "GZ",
+"id": "GZ18",
+"name": "Line 18",
+"color": "#0047ba",
+"stations": [
+{
+"en": "Xiancun",
+"zh": "冼村"
+},
+{
+"en": "Modiesha",
+"zh": "磨碟沙"
+},
+{
+"en": "Longtan",
+"zh": "龙潭"
+},
+{
+"en": "Shaxi",
+"zh": "沙溪"
+},
+{
+"en": "Nancun Wanbo",
+"zh": "南村万博"
+},
+{
+"en": "Panyu Square",
+"zh": "番禺广场"
+},
+{
+"en": "Hengli",
+"zh": "横沥"
+},
+{
+"en": "Wanqingsha",
+"zh": "万顷沙"
+}
+],
+"note": "Express trains skip Longtan and Shaxi."
+},
+{
+"city": "GZ",
+"id": "GZ21",
+"name": "Line 21",
+"color": "#201747",
+"stations": [
+{
+"en": "Tianhe Park",
+"zh": "天河公园"
+},
+{
+"en": "Tangdong",
+"zh": "棠东"
+},
+{
+"en": "Huangcun",
+"zh": "黄村"
+},
+{
+"en": "Daguannanlu",
+"zh": "大观南路"
+},
+{
+"en": "Tianhe Smart City",
+"zh": "天河智慧城"
+},
+{
+"en": "Shenzhoulu",
+"zh": "神舟路"
+},
+{
+"en": "Suyuan",
+"zh": "苏元"
+},
+{
+"en": "Shuixi",
+"zh": "水西"
+},
+{
+"en": "Changping",
+"zh": "长平"
+},
+{
+"en": "Jinkeng",
+"zh": "金坑"
+},
+{
+"en": "Zhenlongxi",
+"zh": "镇龙西"
+},
+{
+"en": "Zhenlong",
+"zh": "镇龙"
+},
+{
+"en": "Zhongxin",
+"zh": "中新"
+},
+{
+"en": "Kengbei",
+"zh": "坑贝"
+},
+{
+"en": "Fenggang",
+"zh": "凤岗"
+},
+{
+"en": "Zhucun",
+"zh": "朱村"
+},
+{
+"en": "Shantian",
+"zh": "山田"
+},
+{
+"en": "Zhonggang",
+"zh": "钟岗"
+},
+{
+"en": "Zengcheng Square",
+"zh": "增城广场"
+}
+],
+"note": "Rapid express trains only stop at Tangdong, Huangcun, Tianhe Smart City, Shenzhoulu, Suyuan, Shuixi, Zhenlong, Fenggang, Zengcheng Square."
+},
+{
+"city": "GZ",
+"id": "GZ22",
+"name": "Line 22",
+"color": "#cd5228",
+"stations": [
+{
+"en": "Fangcun",
+"zh": "芳村"
+},
+{
+"en": "Xilang",
+"zh": "西塱"
+},
+{
+"en": "Nanjiao",
+"zh": "南漖"
+},
+{
+"en": "Nanpu West",
+"zh": "南浦西"
+},
+{
+"en": "Chentougang",
+"zh": "陈头岗"
+},
+{
+"en": "Guangzhou South",
+"zh": "广州南站"
+},
+{
+"en": "Shiguanglu",
+"zh": "市广路"
+},
+{
+"en": "Panyu Square",
+"zh": "番禺广场"
+}
+]
+},
+{
+"city": "GZ",
+"id": "GZAPM",
+"name": "APM Line",
+"color": "#00b5e2",
+"stations": [
+{
+"en": "Canton Tower",
+"zh": "广州塔"
+},
+{
+"en": "Haixinsha",
+"zh": "海心沙"
+},
+{
+"en": "Guangzhou Opera House",
+"zh": "大剧院"
+},
+{
+"en": "Huacheng Dadao",
+"zh": "花城大道"
+},
+{
+"en": "Guangzhou Women and Children's Medical Center",
+"zh": "妇儿中心"
+},
+{
+"en": "Huangpu Dadao",
+"zh": "黄埔大道"
+},
+{
+"en": "Tianhenan",
+"zh": "天河南"
+},
+{
+"en": "Tianhe Sports Center South",
+"zh": "体育中心南"
+},
+{
+"en": "Linhexi",
+"zh": "林和西"
+}
+]
+},
+{
+"city": "GZ",
+"id": "GZGF",
+"name": "Guangfo Line",
+"color": "#c4d600",
+"stations": [
+{
+"en": "Xincheng Dong",
+"zh": "新城东"
+},
+{
+"en": "Dongping",
+"zh": "东平"
+},
+{
+"en": "Shijilian",
+"zh": "世纪莲"
+},
+{
+"en": "Lanshi",
+"zh": "澜石"
+},
+{
+"en": "Kuiqi Lu",
+"zh": "魁奇路"
+},
+{
+"en": "Jihua Park",
+"zh": "季华园"
+},
+{
+"en": "Tongji Lu",
+"zh": "同济路"
+},
+{
+"en": "Zumiao",
+"zh": "祖庙"
+},
+{
+"en": "Pujun Beilu",
+"zh": "普君北路"
+},
+{
+"en": "Chao'an",
+"zh": "朝安"
+},
+{
+"en": "Guicheng",
+"zh": "桂城"
+},
+{
+"en": "Nangui Lu",
+"zh": "南桂路"
+},
+{
+"en": "Leigang",
+"zh": "𧒽岗"
+},
+{
+"en": "Qiandeng Lake",
+"zh": "千灯湖"
+},
+{
+"en": "Financial Hi-Tech Zone",
+"zh": "金融高新区"
+},
+{
+"en": "Longxi",
+"zh": "龙溪"
+},
+{
+"en": "Jushu",
+"zh": "菊树"
+},
+{
+"en": "Xilang",
+"zh": "西塱"
+},
+{
+"en": "Hedong",
+"zh": "鹤洞"
+},
+{
+"en": "Shachong",
+"zh": "沙涌"
+},
+{
+"en": "Shayuan",
+"zh": "沙园"
+},
+{
+"en": "Yangang",
+"zh": "燕岗"
+},
+{
+"en": "Shixi",
+"zh": "石溪"
+},
+{
+"en": "Nanzhou",
+"zh": "南洲"
+},
+{
+"en": "Lijiao",
+"zh": "沥滘"
+}
+]
+},
+{
+"city": "SZ",
+"id": "SZ1",
+"name": "Line 1",
+"color": "#00ab39",
+"stations": [
+{
+"en": "Luohu",
+"zh": "罗湖"
+},
+{
+"en": "Guomao",
+"zh": "国贸"
+},
+{
+"en": "Laojie",
+"zh": "老街"
+},
+{
+"en": "Grand Theater",
+"zh": "大剧院"
+},
+{
+"en": "Science Museum",
+"zh": "科学馆"
+},
+{
+"en": "Huaqiang Road",
+"zh": "华强路"
+},
+{
+"en": "Gangxia",
+"zh": "岗厦"
+},
+{
+"en": "Convention and Exhibition Center",
+"zh": "会展中心"
+},
+{
+"en": "Shopping Park",
+"zh": "购物公园"
+},
+{
+"en": "Xiangmihu",
+"zh": "香蜜湖"
+},
+{
+"en": "Chegongmiao",
+"zh": "车公庙"
+},
+{
+"en": "Zhuzilin",
+"zh": "竹子林"
+},
+{
+"en": "Qiaocheng East",
+"zh": "侨城东"
+},
+{
+"en": "Overseas Chinese Town",
+"zh": "华侨城"
+},
+{
+"en": "Window of the World",
+"zh": "世界之窗"
+},
+{
+"en": "Baishizhou",
+"zh": "白石洲"
+},
+{
+"en": "Hi-Tech Park",
+"zh": "高新园"
+},
+{
+"en": "Shenzhen University",
+"zh": "深大"
+},
+{
+"en": "Taoyuan",
+"zh": "桃园"
+},
+{
+"en": "Daxin",
+"zh": "大新"
+},
+{
+"en": "Liyumen",
+"zh": "鲤鱼门"
+},
+{
+"en": "Qianhaiwan",
+"zh": "前海湾"
+},
+{
+"en": "Xin'an",
+"zh": "新安"
+},
+{
+"en": "Bao'an Center",
+"zh": "宝安中心"
+},
+{
+"en": "Bao'an Stadium",
+"zh": "宝体"
+},
+{
+"en": "Pingzhou",
+"zh": "坪洲"
+},
+{
+"en": "Xixiang",
+"zh": "西乡"
+},
+{
+"en": "Gushu",
+"zh": "固戍"
+},
+{
+"en": "Hourui",
+"zh": "后瑞"
+},
+{
+"en": "Airport East",
+"zh": "机场东"
+}
+]
+},
+{
+"city": "SZ",
+"id": "SZ2",
+"name": "Line 2 / Line 8",
+"color": "#db6d1c",
+"stations": [
+{
+"en": "Chiwan",
+"zh": "赤湾"
+},
+{
+"en": "Shekou Port",
+"zh": "蛇口港"
+},
+{
+"en": "Sea World",
+"zh": "海上世界"
+},
+{
+"en": "Shuiwan",
+"zh": "水湾"
+},
+{
+"en": "Dongjiaotou",
+"zh": "东角头"
+},
+{
+"en": "Wanxia",
+"zh": "湾厦"
+},
+{
+"en": "Haiyue",
+"zh": "海月"
+},
+{
+"en": "Dengliang",
+"zh": "登良"
+},
+{
+"en": "Houhai",
+"zh": "后海"
+},
+{
+"en": "Keyuan",
+"zh": "科苑"
+},
+{
+"en": "Hongshuwan",
+"zh": "红树湾"
+},
+{
+"en": "Window of the World",
+"zh": "世界之窗"
+},
+{
+"en": "Qiaocheng North",
+"zh": "侨城北"
+},
+{
+"en": "Shenkang",
+"zh": "深康"
+},
+{
+"en": "Antuo Hill",
+"zh": "安托山"
+},
+{
+"en": "Qiaoxiang",
+"zh": "侨香"
+},
+{
+"en": "Xiangmi",
+"zh": "香蜜"
+},
+{
+"en": "Xiangmei North",
+"zh": "香梅北"
+},
+{
+"en": "Jingtian",
+"zh": "景田"
+},
+{
+"en": "Lianhua West",
+"zh": "莲花西"
+},
+{
+"en": "Futian",
+"zh": "福田"
+},
+{
+"en": "Civic Center",
+"zh": "市民中心"
+},
+{
+"en": "Gangxia North",
+"zh": "岗厦北"
+},
+{
+"en": "Huaqiang North",
+"zh": "华强北"
+},
+{
+"en": "Yannan",
+"zh": "燕南"
+},
+{
+"en": "Grand Theater",
+"zh": "大剧院"
+},
+{
+"en": "Hubei",
+"zh": "湖贝"
+},
+{
+"en": "Huangbeiling",
+"zh": "黄贝岭"
+},
+{
+"en": "Xinxiu",
+"zh": "新秀"
+},
+{
+"en": "Liantang Checkpoint",
+"zh": "莲塘口岸"
+},
+{
+"en": "Xianhu Road",
+"zh": "仙湖路"
+},
+{
+"en": "Liantang",
+"zh": "莲塘"
+},
+{
+"en": "Wutong Mountain South",
+"zh": "梧桐山南"
+},
+{
+"en": "Shatoujiao",
+"zh": "沙头角"
+},
+{
+"en": "Haishan",
+"zh": "海山"
+},
+{
+"en": "Yantian Port West",
+"zh": "盐田港西"
+},
+{
+"en": "Shenwai Senior Campus",
+"zh": "深外高中"
+},
+{
+"en": "Yantian Road",
+"zh": "盐田路"
+},
+{
+"en": "Hong'anwei",
+"zh": "洪安围"
+},
+{
+"en": "Yantianxu",
+"zh": "盐田墟"
+},
+{
+"en": "Dameisha",
+"zh": "大梅沙"
+},
+{
+"en": "Xiaomeisha",
+"zh": "小梅沙"
+},
+{
+"en": "Xichong",
+"zh": "溪涌"
+}
+],
+"note": "Lines 2 and 8 run as one through service (Chiwan ↔ Xichong). Some trains terminate at Liantang (莲塘) or Xiaomeisha (小梅沙)."
+},
+{
+"city": "SZ",
+"id": "SZ3",
+"name": "Line 3",
+"color": "#00a2e1",
+"stations": [
+{
+"en": "Futian Bonded Area",
+"zh": "福保"
+},
+{
+"en": "Yitian",
+"zh": "益田"
+},
+{
+"en": "Shixia",
+"zh": "石厦"
+},
+{
+"en": "Shopping Park",
+"zh": "购物公园"
+},
+{
+"en": "Futian",
+"zh": "福田"
+},
+{
+"en": "Children's Palace",
+"zh": "少年宫"
+},
+{
+"en": "Lianhuacun",
+"zh": "莲花村"
+},
+{
+"en": "Huaxin",
+"zh": "华新"
+},
+{
+"en": "Tongxinling",
+"zh": "通新岭"
+},
+{
+"en": "Hongling",
+"zh": "红岭"
+},
+{
+"en": "Laojie",
+"zh": "老街"
+},
+{
+"en": "Shaibu",
+"zh": "晒布"
+},
+{
+"en": "Cuizhu",
+"zh": "翠竹"
+},
+{
+"en": "Tianbei",
+"zh": "田贝"
+},
+{
+"en": "Shuibei",
+"zh": "水贝"
+},
+{
+"en": "Caopu",
+"zh": "草埔"
+},
+{
+"en": "Buji",
+"zh": "布吉"
+},
+{
+"en": "Mumianwan",
+"zh": "木棉湾"
+},
+{
+"en": "Dafen",
+"zh": "大芬"
+},
+{
+"en": "Danzhutou",
+"zh": "丹竹头"
+},
+{
+"en": "Liuyue",
+"zh": "六约"
+},
+{
+"en": "Tangkeng",
+"zh": "塘坑"
+},
+{
+"en": "Henggang",
+"zh": "横岗"
+},
+{
+"en": "Yonghu",
+"zh": "永湖"
+},
+{
+"en": "He'ao",
+"zh": "荷坳"
+},
+{
+"en": "Universiade",
+"zh": "大运"
+},
+{
+"en": "Ailian",
+"zh": "爱联"
+},
+{
+"en": "Jixiang",
+"zh": "吉祥"
+},
+{
+"en": "Longcheng Square",
+"zh": "龙城广场"
+},
+{
+"en": "Nanlian",
+"zh": "南联"
+},
+{
+"en": "Shuanglong",
+"zh": "双龙"
+},
+{
+"en": "Liyuan",
+"zh": "梨园"
+},
+{
+"en": "Xinsheng",
+"zh": "新生"
+},
+{
+"en": "Pingxi",
+"zh": "坪西"
+},
+{
+"en": "Low Carbon City",
+"zh": "低碳城"
+},
+{
+"en": "Baishitang",
+"zh": "白石塘"
+},
+{
+"en": "Fuping",
+"zh": "富坪"
+},
+{
+"en": "Pingdi Liulian",
+"zh": "坪地六联"
+}
+]
+},
+{
+"city": "SZ",
+"id": "SZ4",
+"name": "Line 4",
+"color": "#dc241f",
+"stations": [
+{
+"en": "Futian Checkpoint",
+"zh": "福田口岸"
+},
+{
+"en": "Fumin",
+"zh": "福民"
+},
+{
+"en": "Convention and Exhibition Center",
+"zh": "会展中心"
+},
+{
+"en": "Civic Center",
+"zh": "市民中心"
+},
+{
+"en": "Children's Palace",
+"zh": "少年宫"
+},
+{
+"en": "Lianhua North",
+"zh": "莲花北"
+},
+{
+"en": "Shangmeilin",
+"zh": "上梅林"
+},
+{
+"en": "Minle",
+"zh": "民乐"
+},
+{
+"en": "Baishilong",
+"zh": "白石龙"
+},
+{
+"en": "Shenzhen North",
+"zh": "深圳北站"
+},
+{
+"en": "Hongshan",
+"zh": "红山"
+},
+{
+"en": "Shangtang",
+"zh": "上塘"
+},
+{
+"en": "Longsheng",
+"zh": "龙胜"
+},
+{
+"en": "Longhua",
+"zh": "龙华"
+},
+{
+"en": "Qinghu",
+"zh": "清湖"
+},
+{
+"en": "Qinghu North",
+"zh": "清湖北"
+},
+{
+"en": "Zhucun",
+"zh": "竹村"
+},
+{
+"en": "Xikeng",
+"zh": "茜坑"
+},
+{
+"en": "Changhu",
+"zh": "长湖"
+},
+{
+"en": "Guanlan",
+"zh": "观澜"
+},
+{
+"en": "Songyuanxia",
+"zh": "松元厦"
+},
+{
+"en": "Mission Hills",
+"zh": "观澜湖"
+},
+{
+"en": "Niuhu",
+"zh": "牛湖"
+}
+]
+},
+{
+"city": "SZ",
+"id": "SZ5",
+"name": "Line 5",
+"color": "#9950b2",
+"stations": [
+{
+"en": "Chiwan",
+"zh": "赤湾"
+},
+{
+"en": "Liwan",
+"zh": "荔湾"
+},
+{
+"en": "Railway Park",
+"zh": "铁路公园"
+},
+{
+"en": "Mawan",
+"zh": "妈湾"
+},
+{
+"en": "Qianwan Park",
+"zh": "前湾公园"
+},
+{
+"en": "Qianwan",
+"zh": "前湾"
+},
+{
+"en": "Guiwan",
+"zh": "桂湾"
+},
+{
+"en": "Qianhaiwan",
+"zh": "前海湾"
+},
+{
+"en": "Linhai",
+"zh": "临海"
+},
+{
+"en": "Baohua",
+"zh": "宝华"
+},
+{
+"en": "Bao'an Center",
+"zh": "宝安中心"
+},
+{
+"en": "Fanshen",
+"zh": "翻身"
+},
+{
+"en": "Lingzhi",
+"zh": "灵芝"
+},
+{
+"en": "Honglang North",
+"zh": "洪浪北"
+},
+{
+"en": "Xingdong",
+"zh": "兴东"
+},
+{
+"en": "Liuxiandong",
+"zh": "留仙洞"
+},
+{
+"en": "Xili",
+"zh": "西丽"
+},
+{
+"en": "University Town",
+"zh": "大学城"
+},
+{
+"en": "Tanglang",
+"zh": "塘朗"
+},
+{
+"en": "Changlingpi",
+"zh": "长岭陂"
+},
+{
+"en": "Shenzhen North",
+"zh": "深圳北站"
+},
+{
+"en": "Minzhi",
+"zh": "民治"
+},
+{
+"en": "Wuhe",
+"zh": "五和"
+},
+{
+"en": "Bantian",
+"zh": "坂田"
+},
+{
+"en": "Yangmei",
+"zh": "杨美"
+},
+{
+"en": "Shangshuijing",
+"zh": "上水径"
+},
+{
+"en": "Xiashuijing",
+"zh": "下水径"
+},
+{
+"en": "Changlong",
+"zh": "长龙"
+},
+{
+"en": "Buji",
+"zh": "布吉"
+},
+{
+"en": "Baigelong",
+"zh": "百鸽笼"
+},
+{
+"en": "Buxin",
+"zh": "布心"
+},
+{
+"en": "Tai'an",
+"zh": "太安"
+},
+{
+"en": "Yijing",
+"zh": "怡景"
+},
+{
+"en": "Huangbeiling",
+"zh": "黄贝岭"
+},
+{
+"en": "Hubei",
+"zh": "湖贝"
+},
+{
+"en": "Dongmen",
+"zh": "东门"
+},
+{
+"en": "Grand Theater",
+"zh": "大剧院"
+}
+]
+},
+{
+"city": "SZ",
+"id": "SZ6",
+"name": "Line 6",
+"color": "#3abca8",
+"stations": [
+{
+"en": "Songgang",
+"zh": "松岗"
+},
+{
+"en": "Xitou",
+"zh": "溪头"
+},
+{
+"en": "Songgang Park",
+"zh": "松岗公园"
+},
+{
+"en": "Shutianpu",
+"zh": "薯田埔"
+},
+{
+"en": "Heshuikou",
+"zh": "合水口"
+},
+{
+"en": "Gongming Square",
+"zh": "公明广场"
+},
+{
+"en": "Honghuashan",
+"zh": "红花山"
+},
+{
+"en": "Loucun",
+"zh": "楼村"
+},
+{
+"en": "Science Park",
+"zh": "科学公园"
+},
+{
+"en": "Guangming",
+"zh": "光明"
+},
+{
+"en": "Guangming Street",
+"zh": "光明大街"
+},
+{
+"en": "Fenghuang Town",
+"zh": "凤凰城"
+},
+{
+"en": "Changzhen",
+"zh": "长圳"
+},
+{
+"en": "Shangwu",
+"zh": "上屋"
+},
+{
+"en": "Guantian",
+"zh": "官田"
+},
+{
+"en": "Yangtai Mountain East",
+"zh": "阳台山东"
+},
+{
+"en": "Yuanfen",
+"zh": "元芬"
+},
+{
+"en": "Shangfen",
+"zh": "上芬"
+},
+{
+"en": "Hongshan",
+"zh": "红山"
+},
+{
+"en": "Shenzhen North",
+"zh": "深圳北站"
+},
+{
+"en": "Meilinguan",
+"zh": "梅林关"
+},
+{
+"en": "Hanling",
+"zh": "翰岭"
+},
+{
+"en": "Yinhu",
+"zh": "银湖"
+},
+{
+"en": "Bagualing",
+"zh": "八卦岭"
+},
+{
+"en": "Sports Center",
+"zh": "体育中心"
+},
+{
+"en": "Tongxinling",
+"zh": "通新岭"
+},
+{
+"en": "Science Museum",
+"zh": "科学馆"
+}
+]
+},
+{
+"city": "SZ",
+"id": "SZ6B",
+"name": "Line 6 Branch",
+"color": "#037776",
+"stations": [
+{
+"en": "SIAT",
+"zh": "深理工"
+},
+{
+"en": "Sun Yat-sen University",
+"zh": "中大"
+},
+{
+"en": "Zhenmei",
+"zh": "圳美"
+},
+{
+"en": "Guangming",
+"zh": "光明"
+},
+{
+"en": "Biyan",
+"zh": "碧眼"
+},
+{
+"en": "Hongqiao Park",
+"zh": "虹桥公园"
+},
+{
+"en": "Guangmingcheng",
+"zh": "光明城"
+}
+]
+},
+{
+"city": "SZ",
+"id": "SZ7",
+"name": "Line 7",
+"color": "#0035ad",
+"stations": [
+{
+"en": "SZU Lihu Campus",
+"zh": "深大丽湖"
+},
+{
+"en": "Peking University",
+"zh": "北大"
+},
+{
+"en": "Xili Lake",
+"zh": "西丽湖"
+},
+{
+"en": "Xili",
+"zh": "西丽"
+},
+{
+"en": "Chaguang",
+"zh": "茶光"
+},
+{
+"en": "Zhuguang",
+"zh": "珠光"
+},
+{
+"en": "Longjing",
+"zh": "龙井"
+},
+{
+"en": "Taoyuancun",
+"zh": "桃源村"
+},
+{
+"en": "Shenyun",
+"zh": "深云"
+},
+{
+"en": "Antuo Hill",
+"zh": "安托山"
+},
+{
+"en": "Nonglin",
+"zh": "农林"
+},
+{
+"en": "Chegongmiao",
+"zh": "车公庙"
+},
+{
+"en": "Shangsha",
+"zh": "上沙"
+},
+{
+"en": "Shawei",
+"zh": "沙尾"
+},
+{
+"en": "Shixia",
+"zh": "石厦"
+},
+{
+"en": "Huanggangcun",
+"zh": "皇岗村"
+},
+{
+"en": "Fumin",
+"zh": "福民"
+},
+{
+"en": "Huanggang Checkpoint",
+"zh": "皇岗口岸"
+},
+{
+"en": "Chiwei",
+"zh": "赤尾"
+},
+{
+"en": "Huaqiang South",
+"zh": "华强南"
+},
+{
+"en": "Huaqiang North",
+"zh": "华强北"
+},
+{
+"en": "Huaxin",
+"zh": "华新"
+},
+{
+"en": "Huangmugang",
+"zh": "黄木岗"
+},
+{
+"en": "Bagualing",
+"zh": "八卦岭"
+},
+{
+"en": "Hongling North",
+"zh": "红岭北"
+},
+{
+"en": "Sungang",
+"zh": "笋岗"
+},
+{
+"en": "Honghu",
+"zh": "洪湖"
+},
+{
+"en": "Tianbei",
+"zh": "田贝"
+},
+{
+"en": "Tai'an",
+"zh": "太安"
+}
+]
+},
+{
+"city": "SZ",
+"id": "SZ9",
+"name": "Line 9",
+"color": "#846e74",
+"stations": [
+{
+"en": "Qianwan",
+"zh": "前湾"
+},
+{
+"en": "Menghai",
+"zh": "梦海"
+},
+{
+"en": "Yihai",
+"zh": "怡海"
+},
+{
+"en": "Litchi Orchards",
+"zh": "荔林"
+},
+{
+"en": "Nanyou West",
+"zh": "南油西"
+},
+{
+"en": "Nanyou",
+"zh": "南油"
+},
+{
+"en": "Nanshan Book Mall",
+"zh": "南山书城"
+},
+{
+"en": "Shenzhen University South",
+"zh": "深大南"
+},
+{
+"en": "Yuehaimen",
+"zh": "粤海门"
+},
+{
+"en": "Hi-Tech South",
+"zh": "高新南"
+},
+{
+"en": "Hongshuwan South",
+"zh": "红树湾南"
+},
+{
+"en": "Shenwan",
+"zh": "深湾"
+},
+{
+"en": "Shenzhen Bay Park",
+"zh": "深圳湾公园"
+},
+{
+"en": "Xiasha",
+"zh": "下沙"
+},
+{
+"en": "Chegongmiao",
+"zh": "车公庙"
+},
+{
+"en": "Xiangmei",
+"zh": "香梅"
+},
+{
+"en": "Jingtian",
+"zh": "景田"
+},
+{
+"en": "Meijing",
+"zh": "梅景"
+},
+{
+"en": "Xiameilin",
+"zh": "下梅林"
+},
+{
+"en": "Meicun",
+"zh": "梅村"
+},
+{
+"en": "Shangmeilin",
+"zh": "上梅林"
+},
+{
+"en": "Maling",
+"zh": "孖岭"
+},
+{
+"en": "Yinhu",
+"zh": "银湖"
+},
+{
+"en": "Nigang",
+"zh": "泥岗"
+},
+{
+"en": "Hongling North",
+"zh": "红岭北"
+},
+{
+"en": "Yuanling",
+"zh": "园岭"
+},
+{
+"en": "Hongling",
+"zh": "红岭"
+},
+{
+"en": "Hongling South",
+"zh": "红岭南"
+},
+{
+"en": "Ludancun",
+"zh": "鹿丹村"
+},
+{
+"en": "Renmin South",
+"zh": "人民南"
+},
+{
+"en": "Xiangxicun",
+"zh": "向西村"
+},
+{
+"en": "Wenjin",
+"zh": "文锦"
+}
+]
+},
+{
+"city": "SZ",
+"id": "SZ10",
+"name": "Line 10",
+"color": "#f8779e",
+"stations": [
+{
+"en": "Shuangyong Street",
+"zh": "双拥街"
+},
+{
+"en": "Pinghu",
+"zh": "平湖"
+},
+{
+"en": "Hehua",
+"zh": "禾花"
+},
+{
+"en": "Huanancheng",
+"zh": "华南城"
+},
+{
+"en": "Mugu",
+"zh": "木古"
+},
+{
+"en": "Shanglilang",
+"zh": "上李朗"
+},
+{
+"en": "Liangmao Hill",
+"zh": "凉帽山"
+},
+{
+"en": "Gankeng",
+"zh": "甘坑"
+},
+{
+"en": "Xuexiang",
+"zh": "雪象"
+},
+{
+"en": "Gangtou",
+"zh": "岗头"
+},
+{
+"en": "Huawei",
+"zh": "华为"
+},
+{
+"en": "Bei'er Road",
+"zh": "贝尔路"
+},
+{
+"en": "Bantian North",
+"zh": "坂田北"
+},
+{
+"en": "Wuhe",
+"zh": "五和"
+},
+{
+"en": "Guangyayuan",
+"zh": "光雅园"
+},
+{
+"en": "Nankeng",
+"zh": "南坑"
+},
+{
+"en": "Yabao",
+"zh": "雅宝"
+},
+{
+"en": "Maling",
+"zh": "孖岭"
+},
+{
+"en": "Donggualing",
+"zh": "冬瓜岭"
+},
+{
+"en": "Lianhuacun",
+"zh": "莲花村"
+},
+{
+"en": "Gangxia North",
+"zh": "岗厦北"
+},
+{
+"en": "Gangxia",
+"zh": "岗厦"
+},
+{
+"en": "Fumin",
+"zh": "福民"
+},
+{
+"en": "Futian Checkpoint",
+"zh": "福田口岸"
+}
+]
+},
+{
+"city": "SZ",
+"id": "SZ11",
+"name": "Line 11",
+"color": "#6a1d44",
+"stations": [
+{
+"en": "Bitou",
+"zh": "碧头"
+},
+{
+"en": "Songgang",
+"zh": "松岗"
+},
+{
+"en": "Houting",
+"zh": "后亭"
+},
+{
+"en": "Shajing",
+"zh": "沙井"
+},
+{
+"en": "Ma'an Hill",
+"zh": "马安山"
+},
+{
+"en": "Tangwei",
+"zh": "塘尾"
+},
+{
+"en": "Qiaotou",
+"zh": "桥头"
+},
+{
+"en": "Fuyong",
+"zh": "福永"
+},
+{
+"en": "Airport North",
+"zh": "机场北"
+},
+{
+"en": "Airport",
+"zh": "机场"
+},
+{
+"en": "Bihaiwan",
+"zh": "碧海湾"
+},
+{
+"en": "Bao'an",
+"zh": "宝安"
+},
+{
+"en": "Qianhaiwan",
+"zh": "前海湾"
+},
+{
+"en": "Nanshan",
+"zh": "南山"
+},
+{
+"en": "Houhai",
+"zh": "后海"
+},
+{
+"en": "Hongshuwan South",
+"zh": "红树湾南"
+},
+{
+"en": "Chegongmiao",
+"zh": "车公庙"
+},
+{
+"en": "Futian",
+"zh": "福田"
+},
+{
+"en": "Gangxia North",
+"zh": "岗厦北"
+},
+{
+"en": "Fuxing",
+"zh": "福星"
+},
+{
+"en": "Huaqiang South",
+"zh": "华强南"
+},
+{
+"en": "Hongling South",
+"zh": "红岭南"
+}
+],
+"note": "Express trains skip some stations; business-class carriages cost extra."
+},
+{
+"city": "SZ",
+"id": "SZ12",
+"name": "Line 12",
+"color": "#a192b2",
+"stations": [
+{
+"en": "Zuopaotai East",
+"zh": "左炮台东"
+},
+{
+"en": "Taiziwan",
+"zh": "太子湾"
+},
+{
+"en": "Sea World",
+"zh": "海上世界"
+},
+{
+"en": "Huaguoshan",
+"zh": "花果山"
+},
+{
+"en": "Sihai",
+"zh": "四海"
+},
+{
+"en": "Nanyou",
+"zh": "南油"
+},
+{
+"en": "Nanguang",
+"zh": "南光"
+},
+{
+"en": "Nanshan",
+"zh": "南山"
+},
+{
+"en": "Taoyuan",
+"zh": "桃园"
+},
+{
+"en": "Nantou Ancient City",
+"zh": "南头古城"
+},
+{
+"en": "Zhongshan Park",
+"zh": "中山公园"
+},
+{
+"en": "Tongle South",
+"zh": "同乐南"
+},
+{
+"en": "Xin'an Park",
+"zh": "新安公园"
+},
+{
+"en": "Lingzhi",
+"zh": "灵芝"
+},
+{
+"en": "Shangchuan",
+"zh": "上川"
+},
+{
+"en": "Liutang",
+"zh": "流塘"
+},
+{
+"en": "Bao'an Passenger Transport Terminal",
+"zh": "宝安客运站"
+},
+{
+"en": "Baotian 1st Road",
+"zh": "宝田一路"
+},
+{
+"en": "Pingluan Hill",
+"zh": "平峦山"
+},
+{
+"en": "Xixiang Taoyuan",
+"zh": "西乡桃源"
+},
+{
+"en": "Zhongwu South",
+"zh": "钟屋南"
+},
+{
+"en": "Huangtian",
+"zh": "黄田"
+},
+{
+"en": "Xingwei",
+"zh": "兴围"
+},
+{
+"en": "Airport East",
+"zh": "机场东"
+},
+{
+"en": "Fuwei",
+"zh": "福围"
+},
+{
+"en": "Huaide",
+"zh": "怀德"
+},
+{
+"en": "Fuyong",
+"zh": "福永"
+},
+{
+"en": "Qiaotou West",
+"zh": "桥头西"
+},
+{
+"en": "Fuhai West",
+"zh": "福海西"
+},
+{
+"en": "Shenzhen World",
+"zh": "国展"
+},
+{
+"en": "Shenzhen World North",
+"zh": "国展北"
+},
+{
+"en": "Waterlands Resort South",
+"zh": "海上田园南"
+},
+{
+"en": "Waterlands Resort East",
+"zh": "海上田园东"
+},
+{
+"en": "Haoxiang",
+"zh": "蚝乡"
+},
+{
+"en": "Shahao",
+"zh": "沙蚝"
+},
+{
+"en": "Shajing Ancient Market",
+"zh": "沙井古墟"
+},
+{
+"en": "Buchong",
+"zh": "步涌"
+},
+{
+"en": "Langxia",
+"zh": "朗下"
+},
+{
+"en": "Songgang",
+"zh": "松岗"
+}
+]
+},
+{
+"city": "SZ",
+"id": "SZ13",
+"name": "Line 13",
+"color": "#de7c00",
+"stations": [
+{
+"en": "Shenzhen Bay Checkpoint",
+"zh": "深圳湾口岸"
+},
+{
+"en": "Talent Park",
+"zh": "人才公园"
+},
+{
+"en": "Houhai",
+"zh": "后海"
+},
+{
+"en": "Keyuan",
+"zh": "科苑"
+},
+{
+"en": "Yuehaimen",
+"zh": "粤海门"
+},
+{
+"en": "Shenzhen University",
+"zh": "深大"
+},
+{
+"en": "Hi-Tech Central",
+"zh": "高新中"
+},
+{
+"en": "Hi-Tech North",
+"zh": "高新北"
+},
+{
+"en": "Shigu",
+"zh": "石鼓"
+},
+{
+"en": "Liuxiandong",
+"zh": "留仙洞"
+},
+{
+"en": "Baiwang",
+"zh": "百旺"
+},
+{
+"en": "Yingrenshi",
+"zh": "应人石"
+},
+{
+"en": "Luozu",
+"zh": "罗租"
+},
+{
+"en": "Shiyan",
+"zh": "石岩"
+},
+{
+"en": "Shangwu",
+"zh": "上屋"
+},
+{
+"en": "Hong'ao Park",
+"zh": "红坳公园"
+},
+{
+"en": "Guangmingcheng",
+"zh": "光明城"
+},
+{
+"en": "Deya Road",
+"zh": "德雅路"
+},
+{
+"en": "Fenghuang Town",
+"zh": "凤凰城"
+},
+{
+"en": "Yueliang Road",
+"zh": "月亮路"
+},
+{
+"en": "Jiangwei",
+"zh": "将围"
+},
+{
+"en": "Gongming Square",
+"zh": "公明广场"
+},
+{
+"en": "Shangcun",
+"zh": "上村"
+},
+{
+"en": "Xiacun",
+"zh": "下村"
+},
+{
+"en": "Lisonglang",
+"zh": "李松蓢"
+}
+]
+},
+{
+"city": "SZ",
+"id": "SZ14",
+"name": "Line 14",
+"color": "#f2c75c",
+"stations": [
+{
+"en": "Gangxia North",
+"zh": "岗厦北"
+},
+{
+"en": "Huangmugang",
+"zh": "黄木岗"
+},
+{
+"en": "Luohu North",
+"zh": "罗湖北"
+},
+{
+"en": "Buji",
+"zh": "布吉"
+},
+{
+"en": "Shiyaling",
+"zh": "石芽岭"
+},
+{
+"en": "Liuyue North",
+"zh": "六约北"
+},
+{
+"en": "Silian",
+"zh": "四联"
+},
+{
+"en": "Aobei",
+"zh": "坳背"
+},
+{
+"en": "Universiade",
+"zh": "大运"
+},
+{
+"en": "Zhangbei",
+"zh": "嶂背"
+},
+{
+"en": "Nanyue",
+"zh": "南约"
+},
+{
+"en": "Baolong",
+"zh": "宝龙"
+},
+{
+"en": "Jinlong",
+"zh": "锦龙"
+},
+{
+"en": "Pingshanwei",
+"zh": "坪山围"
+},
+{
+"en": "Pingshan Square",
+"zh": "坪山广场"
+},
+{
+"en": "Pingshan Center",
+"zh": "坪山中心"
+},
+{
+"en": "Kengzi",
+"zh": "坑梓"
+},
+{
+"en": "Shatian",
+"zh": "沙田"
+}
+],
+"note": "Express trains skip some stations."
+},
+{
+"city": "SZ",
+"id": "SZ16",
+"name": "Line 16",
+"color": "#1e22aa",
+"stations": [
+{
+"en": "Yuanshan Xikeng",
+"zh": "园山西坑"
+},
+{
+"en": "Anliang",
+"zh": "安良"
+},
+{
+"en": "Fukeng",
+"zh": "福坑"
+},
+{
+"en": "Dakang",
+"zh": "大康"
+},
+{
+"en": "Yuanshan",
+"zh": "园山"
+},
+{
+"en": "Da'an",
+"zh": "大安"
+},
+{
+"en": "Jixi",
+"zh": "吉溪"
+},
+{
+"en": "Jinyuan",
+"zh": "金源"
+},
+{
+"en": "Universiade",
+"zh": "大运"
+},
+{
+"en": "Universiade Center",
+"zh": "大运中心"
+},
+{
+"en": "Longcheng Park",
+"zh": "龙城公园"
+},
+{
+"en": "Huanggekeng",
+"zh": "黄阁坑"
+},
+{
+"en": "Yuyuan",
+"zh": "愉园"
+},
+{
+"en": "Huilongpu",
+"zh": "回龙埔"
+},
+{
+"en": "Shangjing",
+"zh": "尚景"
+},
+{
+"en": "Shengping",
+"zh": "盛平"
+},
+{
+"en": "Longyuan",
+"zh": "龙园"
+},
+{
+"en": "Shuanglong",
+"zh": "双龙"
+},
+{
+"en": "Xintangwei",
+"zh": "新塘围"
+},
+{
+"en": "Longdong",
+"zh": "龙东"
+},
+{
+"en": "Baolong Tongle",
+"zh": "宝龙同乐"
+},
+{
+"en": "Pingshan",
+"zh": "坪山"
+},
+{
+"en": "Xinhe",
+"zh": "新和"
+},
+{
+"en": "Liuhe",
+"zh": "六和"
+},
+{
+"en": "Pingshanwei",
+"zh": "坪山围"
+},
+{
+"en": "Pinghuan",
+"zh": "坪环"
+},
+{
+"en": "Dongjiang Column Memorial Hall",
+"zh": "东纵纪念馆"
+},
+{
+"en": "Shabo",
+"zh": "沙壆"
+},
+{
+"en": "Yanzihu",
+"zh": "燕子湖"
+},
+{
+"en": "Shijing",
+"zh": "石井"
+},
+{
+"en": "Technology University",
+"zh": "技术大学"
+},
+{
+"en": "Tianxin",
+"zh": "田心"
+}
+]
+},
+{
+"city": "SZ",
+"id": "SZ20",
+"name": "Line 20",
+"color": "#88dbdf",
+"stations": [
+{
+"en": "Convention & Exhibition City",
+"zh": "会展城"
+},
+{
+"en": "Shenzhen World North",
+"zh": "国展北"
+},
+{
+"en": "Shenzhen World",
+"zh": "国展"
+},
+{
+"en": "Shenzhen World South",
+"zh": "国展南"
+},
+{
+"en": "Airport North",
+"zh": "机场北"
+}
+]
+}
+]

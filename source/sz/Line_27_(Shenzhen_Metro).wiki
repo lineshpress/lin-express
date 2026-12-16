@@ -1,0 +1,146 @@
+{{Short description|Future Shenzhen Metro line}}
+{{Infobox rail line
+| name        =
+| other_name  = 
+| logo        = {{huge|{{rint|shenzhen|27}}}}
+| logo_width  = 
+| color       = {{rcr|SZM|27}}
+| image       = 
+| image_width = 
+| caption     =
+| type        = [[Rapid transit]]
+| system      = [[Shenzhen Metro]]
+| status      = Under construction
+| locale      = [[Shenzhen]], [[Guangdong]]
+| start       = {{stl|SZM|Songpingcun}}, {{stl|SZM|Jihua Hospital}} (Phase 1)<br>Future: {{stl|SZM|Qianwan Park West}}
+| end         = {{stl|SZM|Gangtou West}}, {{stl|SZM|Yangmei North}} (Phase 1)<br>Future: {{stl|SZM|Yangmei}}
+| stations    = 21 (Phase 1)
+| routes      = 2
+| planopen    = {{start date and age|2029}}
+| owner       = 
+| operator    = SZMC (Shenzhen Metro Group)
+| character   = Underground
+| depot       = 
+| stock       = 
+| linelength  = 25.6km (Phase 1)
+| tracklength = 
+| speed       = 80km/h
+| website     =
+| map         = 
+| map_state   = 
+}}
+
+'''Line 27''' of the [[Shenzhen Metro]] is a line under construction, which will connect the districts of [[Nanshan District, Shenzhen|Nanshan]], [[Longhua District, Shenzhen|Longhua]] and [[Longgang District, Shenzhen|Longgang]].<ref>{{cite web |script-title=zh:多条地铁规划涉及宝安！深圳市城市轨道交通第五期建设规划公示|url=https://www.sznews.com/news/content/2022-08/27/content_25335361.htm|website=www.sznews.com|date=2022-08-27}}</ref> Construction began on 25 April 2024. The first phase of Line 27 will run from Songpingcun in [[Nanshan District, Shenzhen|Nanshan District]] near [[Xili railway station|Xili High Speed Railway Station]] to Gangtou West in [[Longgang, Shenzhen|Longgang District]], and from Jihua Hospital to Yangmei North in [[Longgang, Shenzhen|Longgang District]], with 21 stations and 25.6 kilometers of track.<ref>{{cite web |script-title=zh:新增13条地铁！深圳轨道交通第五期规划环评首次公示，速看 |url=http://view.inews.qq.com/a/20220827A031WT00|website=mp.weixin.qq.com|date=2022-08-28}}</ref> The line is proposed to use 6 car type A trains.<ref>{{cite web |script-title=zh:地铁五期13条线路规划公布|url=http://www.sz.gov.cn/cn/ydmh/zwdt/content/post_10089697.html|website=www.sz.gov.cn|date=2022-09-07}}</ref>
+
+[[File:深圳市城市轨道交通27号线规划方案图.jpg|thumb|Line 27 full alignment (in Chinese)]]
+
+==Stations (Phase 1)==
+{| class="wikitable"
+! colspan="2" | Station name
+! rowspan="2" | Connections
+! rowspan="2" | Location
+|-
+! {{small|English}}
+! {{small|Chinese}}
+|- style = "background:#{{rcr|SZM|27}}; height: 2pt"
+| colspan = "7" |
+|-bgcolor="lightgrey"
+|{{stl|SZM|Songpingcun}}
+|{{large|{{lang|zh-cn|松坪村}}}}
+|
+|rowspan=9|[[Nanshan District, Shenzhen|Nanshan]]
+|-bgcolor="lightgrey"
+|[[Xili railway station|Xili High Speed Railway Station]]
+|{{large|{{lang|zh-cn|西丽高铁站}}}}
+|{{rint|shenzhen|13|na}} {{rint|shenzhen|15|na}} {{rint|shenzhen|29|na}} {{rint|shenzhen|Shenhui|na}}<br>{{rint|cn|crh}} [[Xili railway station|ELQ]]
+|-bgcolor="lightgrey"
+|{{stl|SZM|Wenguang}}
+|{{large|{{lang|zh-cn|文光}}}}
+|
+|-bgcolor="lightgrey"
+|{{stl|SZM|Xili}}
+|{{large|{{lang|zh-cn|西丽}}}}
+|{{rint|shenzhen|5}} {{rint|shenzhen|7}}  
+|-bgcolor="lightgrey"
+|{{stl|SZM|Lishan}}
+|{{large|{{lang|zh-cn|丽山}}}}
+|
+|-bgcolor="lightgrey"
+|[[Lishui station (Shenzhen Metro)|Lishui]]
+|{{large|{{lang|zh-cn|丽水}}}}
+|
+|-bgcolor="lightgrey"
+|{{stl|SZM|SZU Lihu Campus}}
+|{{large|{{lang|zh-cn|深大丽湖}}}}
+|{{rint|shenzhen|7}}
+|-bgcolor="lightgrey"
+|{{stl|SZM|Nanshan Innovation Park / SUSTech}}
+|{{large|{{lang|zh-cn|南科大}}}}
+|
+|-bgcolor="lightgrey"
+|{{stl|SZM|Changlingpi}}
+|{{large|{{lang|zh-cn|长岭陂}}}}
+|{{rint|shenzhen|5}}
+|-bgcolor="lightgrey"
+|{{stl|SZM|Shenzhen North Station West Square}}
+|{{large|{{lang|zh-cn|北站西广场}}}}
+|{{rint|shenzhen|4}} {{rint|shenzhen|5}} {{rint|shenzhen|6}} (via {{stl|SZM|Shenzhen North}})<br/>{{RouteBox|XS|Xiamen–Shenzhen railway|#{{rcr|CRH|intercity}}}} {{RouteBox|GSH|Guangzhou–Shenzhen–Hong Kong Express Rail Link|#{{rcr|CRH|intercity}}}} {{rint|cn|crh}} [[Shenzhen North railway station|IOQ]]
+|rowspan=9|[[Longhua District, Shenzhen|Longhua]]
+|-bgcolor="lightgrey"
+|{{stl|SZM|Minfeng Road}}
+|{{large|{{lang|zh-cn|民丰路}}}}
+|
+|-bgcolor="lightgrey"
+|{{stl|SZM|Baishilong}}
+|{{large|{{lang|zh-cn|白石龙}}}}
+|{{rint|shenzhen|4}}
+|-bgcolor="lightgrey"
+|{{stl|SZM|Zhangkeng}}
+|{{large|{{lang|zh-cn|樟坑}}}}
+|
+|-bgcolor="lightgrey"
+|{{stl|SZM|Minbao}}
+|{{large|{{lang|zh-cn|民宝}}}}
+|
+|-bgcolor="lightgrey"
+|{{stl|SZM|Huacheng}}
+|{{large|{{lang|zh-cn|华城}}}}
+|
+|-bgcolor="lightgrey"
+|{{stl|SZM|Yinquan}}
+|{{large|{{lang|zh-cn|银泉}}}}
+|
+|-bgcolor="lightgrey"
+|{{stl|SZM|Youfu}}
+|{{large|{{lang|zh-cn|油福}}}}
+|{{rint|shenzhen|25|na}}
+|-bgcolor="lightgrey"
+|{{stl|SZM|Songhe}}
+|{{large|{{lang|zh-cn|松和}}}}
+|{{rint|shenzhen|22|na}}
+|-bgcolor="lightgrey"
+|{{stl|SZM|Gangtou West}}
+|{{large|{{lang|zh-cn|岗头西}}}}
+|
+|[[Longgang, Shenzhen|Longgang]]
+|- style="background:#{{rcr|SZM|27}}; height: 2pt"
+| colspan="4" |
+|-bgcolor="lightgrey"
+|{{stl|SZM|Jihua Hospital}}
+|{{large|{{lang|zh-cn|吉华医院}}}}
+|{{rint|shenzhen|25|na}}
+| rowspan=2|[[Longgang, Shenzhen|Longgang]]
+|-bgcolor="lightgrey"
+|{{stl|SZM|Yangmei North}}
+|{{large|{{lang|zh-cn|杨美北}}}}
+|
+|- style = "background:#{{rcr|SZM|27}}; height: 2pt"
+| colspan = "7" |
+|}
+
+==References==
+{{Reflist}}
+{{Shenzhen Metro}}
+
+[[Category:Shenzhen Metro lines]]
+[[Category:Transport infrastructure under construction in China]]

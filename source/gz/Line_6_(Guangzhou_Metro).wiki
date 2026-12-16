@@ -1,0 +1,485 @@
+{{Short description|Line of the Guangzhou Metro}}
+{{Infobox rail line
+| name                            = 
+| other_name                      = M7 (7 lines plan name)<br>M6 (2000 plan name)<br>Luogang line ({{lang|zh-hans|萝岗线}})
+| logo                            = GZM_Line_6_icon.svg
+| logo_width                      = 100px
+| color                           = {{rcr|GZM|6}}
+| image                           = Guangzhou Metro L6 Stock For Xunfenggang Station 20201209.jpg
+| image_width                     = 300px
+| image_alt                       = 
+| caption                         = A Line 6 train
+| type                            = [[Rapid transit]]
+| system                          = {{rint|guangzhou|metro}} [[Guangzhou Metro]]
+| status                          = Operational
+| locale                          = [[Huangpu District, Guangzhou|Huangpu]], [[Tianhe District|Tianhe]], [[Yuexiu District|Yuexiu]], [[Liwan District|Liwan]], and [[Baiyun District, Guangzhou|Baiyun]] districts<br/>[[Guangzhou]], [[Guangdong]]
+| start                           = {{stl|GZM|Xunfenggang}}
+| end                             = {{stl|GZM|Xiangxue}}
+| stations                        = 32
+| routes                          = 2
+| daily_ridership                 = 785,900 (2025 daily average)<ref>{{cite news | url=https://huacheng.gz-cmc.com:443/pages/2026/06/08/3b8253162b0a46e1a10becbbb0d52298.html|title=Guangzhou Metro's passenger volume increased by 4.87% year-on-year last year, with three lines experiencing double-digit growth.|publisher = Guangzhou Daily New Flower City | date = 30 August 2026 }}</ref><br>1.153 million (2019 Peak)<ref name="peak">{{cite web |url=http://sn.people.com.cn/n2/2020/0102/c378296-33682040.html |script-title=zh:广州地铁刷新单日客流新高 达逾1156万人次|website=人民网 |date=2020-01-02 |access-date=2020-01-02}}</ref>
+| open                            = {{Start date and age|2013|12|28}}
+| close                           = 
+| owner                           = [[Guangzhou|City of Guangzhou]]
+| operator                        = [[Guangzhou Metro Corporation]]
+| character                       = Underground/Elevated (Three stations)
+| depot                           = 
+| stock                           = [[CRRC Qingdao Sifang]]/[[Kawasaki Heavy Industries]] Metro cars<ref>{{Cite web|url=https://rail.kychung.com/en/2d-en/guangzhou-metro-line-6-csr-sifang-emu/|title=Guangzhou Metro Line 6 CSR Sifang EMU|date=10 December 2015}}</ref>
+| linelength                      = {{convert|41.7|km|abbr=on}}
+| tracklength                     = 
+| tracks                          = 
+| gauge                           = {{RailGauge|sg}}
+| electrification                 = [[Third rail]]s, 1,500&nbsp;V [[Direct current|DC]]
+| speed                           = {{convert|90|km/h|mph|0|abbr=on}}       
+| elevation                       = 
+| website                         = 
+| map                             = {{Line 6 (Guangzhou Metro) RDT}}
+| map_state                       = collapsed
+}}
+{{Infobox Chinese
+| s = 广州地铁6号线
+| t = 廣州地鐵6號線
+| p = Guǎngzhōu Dìtiě Liù Hào Xiàn
+<!--|y=Gwóngjāu Deihtit Yih Houh Sin-->
+<!--|gd=guong2 zeo1 déi6 tid3 yi6 hou6 xin3-->| j = gwong<sup>2</sup>zau<sup>1</sup> dei<sup>6</sup>tit<sup>3</sup> luk<sup>6</sup> hou<sup>6</sup> sin<sup>3</sup>
+| order = st
+}}
+
+'''Line 6''' of the [[Guangzhou Metro]] runs from [[Baiyun, Guangzhou|Baiyun District]] to [[Huangpu District, Guangzhou|Huangpu District]]. It starts at {{stl|GZM|Xunfenggang}} and ends at {{stl|GZM|Xiangxue}}, interchanging with Line 5 at {{stl|GZM|Tanwei}} and {{stl|GZM|Ouzhuang}}; Line 1 at {{stl|GZM|Huangsha}} and {{stl|GZM|Dongshankou}}; Line 8 at {{stl|GZM|Cultural Park}}; Line 2 at {{stl|GZM|Haizhu Square}}; Line 11 at {{stl|GZM|Shahe}}; Line 21 at {{stl|GZM|Suyuan}}; Line 3 at {{stl|GZM|Yantang}} and {{stl|GZM|Tianhe Coach Terminal}}, and Line 7 at {{stl|GZM|Luogang}}. The total length is {{convert|41.9|km|4=2|abbr=on}} with 32 stations. Line&nbsp;6 serves densely populated areas including residential communities in Jinshazhou, the pedestrian street in Beijing Lu and wholesale markets in Shahe. Nevertheless, Line&nbsp;6, which runs four-car trains, has long had a questionable train capacity. The phase one section between {{stl|GZM|Xunfenggang}} and {{stl|GZM|Changban}} began to provide service from 28 December 2013 with the exception of {{stl|GZM|Yide Lu}} and {{stl|GZM|Shahe}} stations.<ref>{{cite web|last=Zheng|first=Xiaojia|title=Guangzhou Metro Line 6 opens on Dec. 28|url=http://www.lifeofguangzhou.com/node_981/node_989/node_997/node_1007/2013/12/25/1387961244147533.shtml|work=Life of Guangzhou|publisher=Guangzhou Interactive Information Network|access-date=10 January 2014}}</ref> {{stl|GZM|Yide Lu}} opened over a year later on 28 January 2015, and {{stl|GZM|Shahe}} opened on 28 December 2024. The second phase of Line 6 from {{stl|GZM|Changban}} to {{stl|GZM|Xiangxue}} has been in operation since 28 December 2016. Like Lines 4 and 5, Line 6 is equipped with [[linear induction motor]] technology. Line 6's color is <span style="color:#{{rcr|GZM|6}};">'''maroon'''</span>.
+
+==History==
+
+=== Route ===
+What would become Line 6 first appeared in the ''Guangzhou Fast Rail Transit Network Design Report'' in 1997. It proposed a Line 7 starting from Sanyanqiao near [[Jiaokou station|Jiaokou]], running along the north bank of the Pearl River, then turning sharp north for an interchange with Line 1 at [[Martyrs' Park station|Martyrs' Park]], then northeast out of the city centre to Gaotangshi.<ref name="gzdaily131225">{{cite news |date=25 December 2013 |script-title=zh:八年苦战 六号线终破茧 |trans-title=Line&nbsp;6 to open after 8 difficult years of construction |url=http://gzdaily.dayoo.com/html/2013-12/25/content_2493149.htm |url-status=dead |archive-url=https://web.archive.org/web/20131225234036/http://gzdaily.dayoo.com/html/2013-12/25/content_2493149.htm |archive-date=25 December 2013 |access-date=2013-12-26 |newspaper=Guangzhou Daily |language=zh-hans}}</ref>
+
+By 2003, the western end of the plan had been rearranged, with Line 5 now heading to Jiaokou, and Line 6 moved further north to terminate on [[Jinshazhou]] Island. The interchange with Line 1 had also been moved one stop down to Dongshankou.<ref name="gzdaily131225" />
+
+Line 6's Environmental Impact Assessment received approval on 13 July 2006.<ref>{{Cite web |date=2006-07-13 |title=六号线工程环境影响报告获国家环保总局批复 |trans-title=Line 6 Environmental Impact Report receives approval from the National Environmental Protection Agency |url=http://www.gzmtr.com/xwzx/gsxw/jsdt/t20060713_34201.htm |url-status=dead |archive-url=https://archive.today/20130426121737/http://www.gzmtr.com/xwzx/gsxw/jsdt/t20060713_34201.htm |archive-date=2013-04-26 |access-date=2026-01-04 |website=Guangzhou Metro}}</ref> The route was confirmed in a government announcement in December that year, running {{Convert|31.3|km|mi}} from Xunfenggang to Gaotangshi with 26 stations in total (identical to the current route). A depot would be constructed on Jinshazhou island, with a stabling yard in Kemulang at the other end of the line (ultimately not constructed). It was expected to be completed in 2010.<ref>{{Cite web |date=2006-12-03 |title=关于轨道交通六号线工程建设的通告（已失效） |trans-title=Rail Transit Line 6 construction notice (no longer in effect) |url=https://www.gz.gov.cn/zwgk/fggw/szfwj/content/post_2832818.html |access-date=2026-01-04 |website=The People's Government of Guangzhou Municipality}}</ref>
+
+A further east extension from Changban to Xiangxue was announced in 2009. By now, the first stage announced in 2006 had been truncated to Changban, with Changban to Gaotangshi now part of the extension. Accordingly, the proposed stabling yard at Kemulang was replaced with one in Luogang district.<ref>{{Cite web |date=2009-10-23 |title=关于轨道交通六号线东延线和九号线工程建设的通告 |trans-title=Rail Transit Line 6 east extension and Line 9 construction notice |url=https://www.gz.gov.cn/zwgk/fggw/szfwj/content/post_2832947.html |access-date=2026-01-04 |website=The People's Government of Guangzhou Municipality}}</ref>
+
+=== Construction ===
+[[File:GZMTRLine6InScale.png|400px|thumb|right|Line 6 drawn to scale.]]Huangsha was chosen as an experimental construction site, being the first to start construction on 28 June 2005. The first tunnel section (Huangsha - Haizhu Square) was completed in October 2009, with all tunneling was completed by April 2013. Track laying started in December 2011, being completed in May 2013. Phase 1 was successfully opened on 28 December 2013.<ref>{{Cite web |date=2013-12-26 |title=金沙洲到北京路20分钟搞掂 |trans-title=Jinshazhou to Beijing Rd in 20 minutes |url=http://news.dichan.sina.com.cn/2013/12/26/996251.html |access-date=2026-01-04 |website=新浪地产网}}</ref>
+{| class="wikitable" style="border-collapse: collapse; text-align: right;"
+!Segment!!Commencement!!Length!!Station(s)!!Name
+|-
+|style="text-align: left;"| Xunfenggang — Changban
+| 28 December 2013
+| {{convert|24.5|km|mi|2|abbr=on}}
+| 20
+|style="text-align: left;"| Phase 1
+|-
+|style="text-align: left;"| Yide Lu
+| 28 January 2015
+| Infill station
+| 1
+|style="text-align: left;"| 
+|-
+|style="text-align: left;"| Changban — Xiangxue
+| 28 December 2016
+| {{convert|17.2|km|mi|2|abbr=on}}
+| 8
+|style="text-align: left;"| Phase 2
+|-
+|style="text-align: left;"| Botanical Garden, 	Kemulang
+| 28 June 2017
+| rowspan="2" | Infill stations
+| 2
+|style="text-align: left;"| 
+|-
+|style="text-align: left;"| Shahe
+|28 December 2024<ref>{{Cite web |date=25 December 2024 |title=12月28日14时，广州首条地铁环线开通！ |url=https://mp.weixin.qq.com/s/mC0shLIB5l4Nol9TYknp8Q}}</ref>
+|1
+|
+|}
+
+=== Capacity ===
+In 2004, when feasibility studies began for Line 6, it was noted on Line 1, ridership had turned out to be much lower at opening (172-176k passengers per day) compared to estimates during planning (290k/day). As a result, Guangzhou Metro adopted a policy to use shorter trains, with higher service frequency when necessary. As such, it was planned to use smaller, shorter L type trains of 4 cars on Line 6, especially as the line was considered to serve an auxiliary role in the network.<ref name="gzdaily131225" />
+
+By 2009, overcrowding on Line 3, which had also been designed under the same principle, caused Guangzhou Metro to again consider the capacity of Line 6. It was calculated that an upgrade to 6 car B type trains as used on Line 3 would increase capacity by 50%. However at this time it was found it was no longer feasible to increase train length as construction had already started and so redesign of the stations was no longer possible.<ref name="gzdaily131225" /><ref>{{Cite web |title=站台设计只能容下四节车厢_新闻中心_新浪网 |url=http://news.sina.com.cn/c/2009-07-17/013215965271s.shtml |access-date=2021-03-13 |website=news.sina.com.cn}}</ref>
+
+In response, it was instead decided to remove 2 rows of seats in each carriage - increasing capacity by around 80 passengers per carriage. This practice has continued for all new rolling stock orders.<ref>{{Cite web |title=从头站到尾，6号线能不能重装座位？广州地铁回应了 |url=https://mvp.leju.com/article/6418045389240884054.html |access-date=2021-03-13 |website=mvp.leju.com}}</ref> A further 4 trains were ordered, bringing the minimum service headway to 3 minutes 22 seconds.<ref name="gzdaily131225" />[[File:广州地铁6号线拆座椅车厢.jpg|thumb|Line 6 car with seats removed.]]Even so, overcrowding was experienced as soon as the line opened. The initial ridership was projected to be  428k passengers per day, however it was revealed the line averaged almost 700k/day in its first month.<ref name="gzdaily131225" /> With the opening of Phase II in late 2016 ridership continued to increase, averaging 850,000 passengers per day as of April 2018.<ref>{{Cite web |last1=Li |first1=Jian (李健) |script-title=zh:广州地铁六号线运力再升级！间隔首次压缩到小于3分钟_广州日报大洋网 |url=http://news.dayoo.com/guangzhou/201804/28/139995_52161588.htm |access-date=2018-05-04 |website=news.dayoo.com |language=zh-CN}}</ref> Since 2017, daily ridership of Line 6 consistently peaks over 1 million passengers per day during high load periods such as holidays.<ref name="peak" /><ref>{{Cite web |title=铁路、民航、广州地铁客流均创新高_旅客 |url=https://www.sohu.com/a/464205081_115354 |access-date=2021-05-02 |website=[[Sohu]] |archive-date=May 3, 2021 |archive-url=https://web.archive.org/web/20210503042646/http://www.sohu.com/a/464205081_115354 |url-status=live |language=en}}</ref><ref name="peak2">{{cite web |date=2018-01-02 |script-title=zh:1002.57万人次！广州地铁客流首次突破千万 |url=http://news.ycwb.com/2018-01/02/content_25842113.htm |access-date=2018-01-12 |website=金羊网}}</ref>
+
+Guangzhou Metro has responded to the crowding by decreasing headways and buying supplementary rolling stock to further increase frequencies.<ref name=":1">{{Cite web |title=广州地铁六号线年内三次提升运能 最短间隔2分25秒_南方网 |url=http://kb.southcn.com/content/2020-11/22/content_191747989.htm |access-date=2021-03-13 |website=kb.southcn.com}}</ref> Phase II stations east of Botanical Garden Station were redesigned before stating construction to allow for at least 6 car Type L trains to be used.<ref>{{Cite web |last=网易 |date=2019-05-03 |title=广州地铁6号线的"痛点"在哪里？ |url=https://www.163.com/dy/article/EE8QB2LD0539880T.html |access-date=2021-03-13 |website=www.163.com}}</ref> There are various plans to separate this section of Line 6 to be an independent line, allowing for the use of 6 car trains and diverting passenger traffic away from the central Phase I section Line 6.<ref>{{Cite web |title=广州地铁6号线长湴至香雪段将成为地铁20号线的组成部分？_腾讯网 |url=https://xw.qq.com/partner/vivoscreen/20190531A0ATPJ00?isNews=1&name=vivoscreen&showComments=0&showOriginalComments=true&vivoRcdMark=1 |access-date=2021-03-13 |website=xw.qq.com}}</ref>
+
+== Future ==
+The Third Phase of Line 6 was originally planned to further extend the line east deeper into [[Zengcheng District|Zengcheng]], terminating at [[Guanhu station]] and connect with the [[Zengcheng Development Zone railway station|Zengcheng Development Zone Station]] on the [[Guangzhou–Shenzhen intercity railway|Xinbaiguang intercity railway]]. The extension would be {{convert|19|km|4=2|abbr=on}} long with provisions to be spun off into an independent line (Line 23). The spun off line was planned to run between [[Jingxi Nanfang Hospital station|Jingxi Nanfang Hospital]] and [[Guanhu station|Guanhu stations]] with the central section reusing the Phase II section of Line 6 between {{stl|GZM|Botanical Garden}} and {{stl|GZM|Xiangxue}} Stations making use of provisions made at Botanical Garden Station for interchanging with the rest of Line 6.<ref>{{Cite web |title=我不相信！竟有人说，地铁23号线规划发生变化，只延长到香雪公园？ |url=https://www.sohu.com/a/205890567_682225 |access-date=2020-08-22 |website=Sohu |archive-date=February 21, 2025 |archive-url=https://web.archive.org/web/20250221201629/http://www.sohu.com/a/205890567_682225 |url-status=live |language=en}}</ref> However in 2018, plans for Line 23 using any section of Line 6 was abandoned and the proposed Phase III east extension of Line 6 was folded permanently into the eastern section of a new Line 23 plan that is completely independent of Line 6. The western section of this new independent Line 23 will no longer be using any Phase II trackage of Line 6, instead heading southwest to [[Chisha station]] in [[Haizhu District]]. The new Line 6 Phase III extension plan will instead be a short {{convert|4|km|4=2|abbr=on}} two station extension to Liucun.<ref>{{Cite web |date=2020-02-20 |title=地铁23号线最新站点曝光！6号线是否再东延香雪公园？-本地新闻-广州乐居网 |url=https://gz.leju.com/news/2018-07-15/07566424048859856815046.shtml |archive-url=https://web.archive.org/web/20200220191150/https://gz.leju.com/news/2018-07-15/07566424048859856815046.shtml |archive-date=2020-02-20 |access-date=2020-08-22}}</ref>
+
+In 2019, another proposal to spin off the eastern section of Line 6 east of Botanical Garden Station. This time the new line will take over the eastern section beyond Botanical Garden Station and head south to [[Canton Tower station]]. This new line is tentatively named Line 20.<ref>{{Cite web |title=地铁6号线再次拆解！二期变成20号线，萝岗直达广州塔！_东段 |url=http://www.sohu.com/a/286777375_120053273 |url-status=dead |archive-url=https://web.archive.org/web/20190507094458/http://www.sohu.com/a/286777375_120053273 |archive-date=2019-05-07 |access-date=2020-08-22 |website=Sohu |language=en}}</ref>
+
+==Stations==
+{| class="wikitable"
+! rowspan="2" colspan="2" | Service<br>routes
+! rowspan="2" colspan="2" | Station<br>No.
+! colspan="2" | Station name
+! rowspan="2" | Connections
+! rowspan="2" |Future Connections
+! colspan="2" rowspan="2" | Distance<br>{{small|km}}
+! rowspan="2" | Location
+|-
+! {{small|English}}
+! {{small|Chinese}}
+|- style = "background:#{{rcr|GZM|6}}; height: 2pt"
+| colspan = "11" |
+|-
+|align="center"|●||align="center"|●
+|{{Guangzhou Metro Station Numbering|6|01}}
+|rowspan="5" style="background:#9FD4C9"|
+|{{stl|GZM|Xunfenggang}}
+|{{large|{{lang|zh-cn|浔峰岗}}}}
+|{{rint|guangzhou|12}} {{Guangzhou Metro Station Numbering|12|01}}
+|
+|0.00
+|0.00
+|rowspan=3|[[Baiyun District, Guangzhou|Baiyun]]
+|-
+|align="center"|●||align="center"|●
+|{{Guangzhou Metro Station Numbering|6|02}}
+|{{stl|GZM|Hengsha}}
+|{{large|{{lang|zh-cn|横沙}}}}
+|
+|
+|0.87
+|0.87
+|-
+|align="center"|●||align="center"|●
+|{{Guangzhou Metro Station Numbering|6|03}}
+|{{stl|GZM|Shabei}}
+|{{large|{{lang|zh-cn|沙贝}}}}
+|
+|
+|0.81
+|1.68
+|-
+|align="center"|●||align="center"|●
+|{{Guangzhou Metro Station Numbering|6|04}}
+|{{stl|GZM|Hesha}}
+|{{large|{{lang|zh-cn|河沙}}}}
+|
+|
+|2.21
+|1.89
+|rowspan=5|[[Liwan District|Liwan]]
+|-
+|align="center"|●||align="center"|●
+|{{Guangzhou Metro Station Numbering|6|05}}
+|{{stl|GZM|Tanwei}}
+|{{large|{{lang|zh-cn|坦尾}}}}
+|{{rint|guangzhou|5}} {{Guangzhou Metro Station Numbering|5|02}}
+|
+|1.09
+|2.98
+|-
+|align="center"|●||align="center"|●
+|{{Guangzhou Metro Station Numbering|6|06}}
+|style="background:#CC9A8E"|
+|{{stl|GZM|Ruyifang}}
+|{{large|{{lang|zh-cn|如意坊}}}}
+|{{rint|guangzhou|11}} {{Guangzhou Metro Station Numbering|11|18}}
+|
+|1.86
+|4.84
+|-
+|align="center"|●||align="center"|●
+|{{Guangzhou Metro Station Numbering|6|07}}
+|style="background:#BF887E"|
+|{{stl|GZM|Huangsha}}
+|{{large|{{lang|zh-cn|黄沙}}}}
+|{{rint|guangzhou|1}} {{Guangzhou Metro Station Numbering|1|05}}
+|
+|1.19
+|6.03
+|-
+|align="center"|●||align="center"|●
+|{{Guangzhou Metro Station Numbering|6|08}}
+|style="background:#C78B66"|
+|{{stl|GZM|Cultural Park}}
+|{{large|{{lang|zh-cn|文化公园}}}}
+|{{rint|guangzhou|8}} {{Guangzhou Metro Station Numbering|8|14}}
+|
+|0.85
+|6.88
+|-
+|align="center"|●||align="center"|●
+|{{Guangzhou Metro Station Numbering|6|09}}
+|style="background:#9FD4C9"|
+|{{stl|GZM|Yide Lu}}
+|{{large|{{lang|zh-cn|一德路}}}}
+|
+|
+|0.95
+|7.83
+|rowspan=8|[[Yuexiu]]
+|-
+|align="center"|●||align="center"|●
+|{{Guangzhou Metro Station Numbering|6|10}}
+|style="background:#7A9B49"|
+|{{stl|GZM|Haizhu Square}}
+|{{large|{{lang|zh-cn|海珠广场}}}}
+|{{rint|guangzhou|2}} {{Guangzhou Metro Station Numbering|2|12}}
+|
+|0.95
+|8.78
+|-
+|align="center"|●||align="center"|●
+|{{Guangzhou Metro Station Numbering|6|11}}
+|style="background:#4B8B2A"|
+|{{stl|GZM|Beijing Lu}}
+|{{large|{{lang|zh-cn|北京路}}}}
+|
+|
+|0.56
+|9.34
+|-
+|align="center"|●||align="center"|●
+|{{Guangzhou Metro Station Numbering|6|12}}
+|style="background:#EB0028"|
+|{{stl|GZM|Tuanyida Square}}
+|{{large|{{lang|zh-cn|团一大广场}}}}
+|
+|
+|0.83
+|10.17
+|-
+|align="center"|●||align="center"|●
+|{{Guangzhou Metro Station Numbering|6|13}}
+|style="background:#9FD4C9"|
+|{{stl|GZM|Donghu}}
+|{{large|{{lang|zh-cn|东湖}}}}
+|{{rint|guangzhou|10}} {{Guangzhou Metro Station Numbering|10|10}} 
+|{{rint|guangzhou|12|na}} {{Guangzhou Metro Station Numbering|12|16|uc=1}}
+|1.15
+|11.32
+|-
+|align="center"|●||align="center"|●
+|{{Guangzhou Metro Station Numbering|6|14}}
+|style="background:#BDC391"|
+|{{stl|GZM|Dongshankou}}
+|{{large|{{lang|zh-cn|东山口}}}}
+|{{rint|guangzhou|1}} {{Guangzhou Metro Station Numbering|1|12}}
+|
+|1.36
+|12.68
+|-
+|align="center"|●||align="center"|●
+|{{Guangzhou Metro Station Numbering|6|15}}
+|style="background:#9FD4C9"|
+|{{stl|GZM|Ouzhuang}}
+|{{large|{{lang|zh-cn|区庄}}}}
+|{{rint|guangzhou|5}} {{Guangzhou Metro Station Numbering|5|09}}
+|
+|1.10
+|13.78
+|-
+|align="center"|●||align="center"|●
+|{{Guangzhou Metro Station Numbering|6|16}}
+|style="background:#6986B7"|
+|{{stl|GZM|Huanghuagang}}
+|{{large|{{lang|zh-cn|黄花岗}}}}
+|
+|
+|1.07
+|14.85
+|-
+|align="center"|●||align="center"|●
+|{{Guangzhou Metro Station Numbering|6|17}}
+|style="background:#9FD4C9"|
+|{{stl|GZM|Shaheding}}
+|{{large|{{lang|zh-cn|沙河顶}}}}
+|
+|
+|0.97
+|15.82
+|rowspan=10|[[Tianhe District|Tianhe]]
+|-
+|align="center"|●|| align="center" |●
+|{{Guangzhou Metro Station Numbering|6|18}}
+|style="background:light-grey"|
+|{{stl|GZM|Shahe}}
+|{{large|{{lang|zh-cn|沙河}}}}
+|{{rint|guangzhou|11}} {{Guangzhou Metro Station Numbering|11|09}}
+|
+|1.03
+|16.85
+|-
+|align="center"|●||align="center"|●
+|{{Guangzhou Metro Station Numbering|6|19}}
+|rowspan="4" style="background:#9FD4C9"|
+|{{stl|GZM|Tianpingjia}}
+|{{large|{{lang|zh-cn|天平架}}}}
+|
+|
+|1.10
+|17.95
+|-
+|align="center"|●||align="center"|●
+|{{Guangzhou Metro Station Numbering|6|20}}
+|{{stl|GZM|Yantang}}
+|{{large|{{lang|zh-cn|燕塘}}}}
+|{{rint|guangzhou|3}} {{Guangzhou Metro Station Numbering|3|19}}
+|
+|0.64
+|18.59
+|-
+|align="center"|●||align="center"|●
+|{{Guangzhou Metro Station Numbering|6|21}}
+|{{stl|GZM|Tianhe Coach Terminal}}
+|{{large|{{lang|zh-cn|天河客运站}}}}
+|{{rint|guangzhou|3}} {{Guangzhou Metro Station Numbering|3|16}}<br>(Operated by Line {{rint|guangzhou|10|na}} in the future)
+|{{Rint|guangzhou|10|na}}
+|2.21
+|20.80
+|-
+|align="center"|●||align="center"|●
+|{{Guangzhou Metro Station Numbering|6|22}}
+|{{stl|GZM|Changban}}
+|{{large|{{lang|zh-cn|长湴}}}}
+|
+|
+|0.99
+|21.79
+|-
+|align="center"|●||align="center"|
+|{{Guangzhou Metro Station Numbering|6|23}}
+|style="background:#4CA686"|
+|{{stl|GZM|Botanical Garden}}
+|{{large|{{lang|zh-cn|植物园}}}}
+|
+|
+|1.89
+|23.68
+|-
+|align="center"|●||align="center"|
+|{{Guangzhou Metro Station Numbering|6|24}}
+|rowspan="5" style="background:#9FD4C9"|
+|{{stl|GZM|Longdong}}
+|{{large|{{lang|zh-cn|龙洞}}}}
+|{{rint|cn|prdir}} {{rint|PRD|ER}}
+|
+|1.74
+|25.42
+|-
+|align="center"|●||align="center"|
+|{{Guangzhou Metro Station Numbering|6|25}}
+|{{stl|GZM|Kemulang}}
+|{{large|{{lang|zh-cn|柯木塱}}}}
+|
+|
+|1.94
+|27.36
+|-
+|align="center"|●||align="center"|
+|{{Guangzhou Metro Station Numbering|6|26}}
+|{{stl|GZM|Gaotangshi}}
+|{{large|{{lang|zh-cn|高塘石}}}}
+|
+|
+|1.52
+|28.88
+|-
+|align="center"|●||align="center"|
+|{{Guangzhou Metro Station Numbering|6|27}}
+|{{stl|GZM|Huangbei}}
+|{{large|{{lang|zh-cn|黄陂}}}}
+|
+|
+|2.42
+|31.30
+|rowspan=6|[[Huangpu District, Guangzhou|Huangpu]]
+|-
+|align="center"|●||align="center"|
+|{{Guangzhou Metro Station Numbering|6|28}}
+|{{stl|GZM|Jinfeng}}
+|{{large|{{lang|zh-cn|金峰}}}}
+|
+|
+|2.20
+|33.50
+|-
+|align="center"|●||align="center"|
+|{{Guangzhou Metro Station Numbering|6|29}}
+|style="background:#DB918A"|
+|{{stl|GZM|Xiangang}}
+|{{large|{{lang|zh-cn|暹岗}}}}
+|
+|
+|1.30
+|34.80
+|-
+|align="center"|●||align="center"|
+|{{Guangzhou Metro Station Numbering|6|30}}
+|rowspan="2" style="background:#9FD4C9"|
+|{{stl|GZM|Suyuan}}
+|{{large|{{lang|zh-cn|苏元}}}}
+|{{rint|guangzhou|21}} {{Guangzhou Metro Station Numbering|21|09}}
+|
+|0.93
+|35.73
+|-
+|align="center"|●||align="center"|
+|{{Guangzhou Metro Station Numbering|6|31}}
+|{{stl|GZM|Luogang}}
+|{{large|{{lang|zh-cn|萝岗}}}}
+|{{rint|guangzhou|7}} {{Guangzhou Metro Station Numbering|7|18}}<br>{{Rint|tram}} Civic Square: {{RouteBox|THP1|Line 1 (Guangzhou Huangpu Tram)|#D42D1B}} {{Guangzhou Metro Station Numbering|THP1|04}}
+|
+|1.53
+|37.26
+|-
+|align="center"|●||align="center"|
+|{{Guangzhou Metro Station Numbering|6|32}}
+|style="background:#E2E768"|
+|{{stl|GZM|Xiangxue}}
+|{{large|{{lang|zh-cn|香雪}}}}
+|{{Rint|tram}} {{RouteBox|THP1|Line 1 (Guangzhou Huangpu Tram)|#D42D1B}} {{Guangzhou Metro Station Numbering|THP1|01}} {{rint|guangzhou|THP2}} {{Guangzhou Metro Station Numbering|THP2|01}}
+|
+|2.09
+|39.35
+|- style = "background:#{{rcr|GZM|6}}; height: 2pt"
+| colspan = "11" |
+|}
+
+== Rolling stock ==
+[[File:LCD Map, Guangzhou Metro Line6 Train 105-106.jpg|thumb|Line 6 train interior LCD]]
+As of September 2021, Line 6 is served by 89 sets of four car [[linear motor]] trains.<ref name=":2">{{Cite web|title=地铁6号线将配置89列车，数量创广州地铁之最_段后|url=https://www.sohu.com/a/491049098_120152148|access-date=2021-09-21|website=Sohu|archive-date=September 21, 2021|archive-url=https://web.archive.org/web/20210921162737/http://www.sohu.com/a/491049098_120152148|url-status=live|language=en}}</ref>
+{| border="0" style="border: 1px solid #999; background-color:white; text-align:left;font-size:90%"
+!Type
+!Time of manufacturing
+!Series
+!Sets
+!Assembly
+!Notes
+|-
+|'''Type L'''
+|2011–2012
+|L3
+|40
+|Mc+Mp+Mp+Mc
+|First batch by [[CRRC Qingdao Sifang]]<ref name=":0">{{Cite web|title=广州地铁 全程为你--公司新闻|url=http://www.gzmtr.com/ygwm/xwzx/gsxw/201610/t20161024_48550.html|access-date=2020-08-22|website=www.gzmtr.com|archive-date=2016-11-09|archive-url=https://web.archive.org/web/20161109221802/http://www.gzmtr.com/ygwm/xwzx/gsxw/201610/t20161024_48550.html|url-status=dead}}</ref>
+|- bgcolor="#efefef"
+|'''Type L'''
+|2015–2016
+|L3
+|11
+|Mc+Mp+Mp+Mc
+|Second batch by [[CRRC Qingdao Sifang]]<ref name=":0" />
+|-
+|'''Type L'''
+|2019–2021
+|L6
+|38
+|Mcp+M+M+Mcp
+|Manufactured by [[CRRC|CRRC Guangdong]]<ref>{{Cite web|last=我哋嘅👉|title=这两条线路上新车啦！|url=http://mp.weixin.qq.com/s?__biz=MzA4MDAwMjAwNA==&mid=2653573249&idx=1&sn=0acf341e4104e3988956404739ad660a&chksm=84741e3ab303972c3fe5216dfcf9844fc0aa9fa25e0935ad5b1105201219a3546c2136fbadaf#rd|access-date=2020-08-22|website=WeChat}}</ref><ref>{{Cite web|last=中车广东公司|title=叮咚！"双十二"提前发货了！|url=http://mp.weixin.qq.com/s?__biz=MzU0NDU4NzI5Mg==&mid=2247485490&idx=1&sn=7211d6c17fcd8ab8ba35c0a03ca44e15&chksm=fb78a341cc0f2a5715adaf8be36e90fb5eafe3fcc0aa4cb86bcbb86dc1e8abad036183f8d649#rd|access-date=2020-08-22|website=WeChat Official Accounts Platform}}</ref><ref name=":2" />
+|}
+
+==References==
+{{reflist}}
+
+{{Northern Guangdong transit}}
+{{Guangzhou and Foshan Metro lines}}
+{{Guangzhou Metro|line6=yes}}
+{{DEFAULTSORT:Guangzhou Metro, Line 06}}
+[[Category:Guangzhou Metro lines|06]]
+[[Category:Linear motor metros]]
+[[Category:Railway lines opened in 2013]]
+[[Category:2013 establishments in China]]
+[[Category:1500 V DC railway electrification]]

@@ -1,0 +1,157 @@
+{{Short description|Planned metro line in Shenzhen, China}}
+{{Infobox rail line
+| name        =
+| other_name  = 
+| logo        = {{huge|{{rint|shenzhen|17}}}}
+| logo_width  = 
+| color       = {{rcr|SZM|17}}
+| image       = 
+| image_width = 
+| caption     =
+| type        = [[Rapid transit]]
+| system      = [[Shenzhen Metro]]
+| status      = Under construction
+| locale      = [[Shenzhen]], [[Guangdong]]
+| start       = {{stl|SZM|Qiaoshe}}
+| end         = {{stl|SZM|Shanglilang}} (Phase 1)
+| stations    = 18 (Phase 1)
+| routes      = 1
+| daily_ridership = 
+| planopen    = {{start date and age|2028}}
+| owner       = 
+| operator    = SZMC (Shenzhen Metro Group)
+| character   = Underground
+| depot       = 
+| stock       = 
+| linelength  = 18.8 km (Phase 1)
+| tracklength = 
+| speed       = 
+| website     =
+| map         = 
+| map_state   = 
+}}
+
+'''Line 17''' ({{zh|s=十七号线|t=十七號線|p=Shíqī Hàoxiàn|j=Sap6 Cat1 Hou6 Sin3}}) of the [[Shenzhen Metro]] is a Phase V expansion metro line under construction in the eastern [[Shenzhen]] districts of [[Luohu District|Luohu]] and [[Longgang District, Shenzhen|Longgang]]. Construction on Phase 1 started on 10 October 2023, and the line is expected to open in 2028, which will run from Luohu West in [[Luohu District]] to {{stl|SZM|Shanglilang}} in [[Longgang District, Shenzhen|Longgang District]], with 18 stations and 18.8 kilometers of track.<ref>{{cite web |url=http://sz.people.com.cn/n2/2022/0907/c202846-40114100.html|date=2022-09-07|title=深圳13条规划地铁新线的具体走向和站点设置公布|quote=地铁17号线一期由罗湖西至上李朗，设站18座，线路总长约18.8公里，全线采用地下敷设方式}}</ref><ref>{{cite web |script-title=zh:深圳地铁五期规划建设13条线路 年底运营里程将破500公里|url=https://new.qq.com/rain/a/20220907A09SOY00.html|website=new.qq.com|date=2022-09-07}}</ref>
+
+==Stations (Phase 1)==
+{| class="wikitable"
+! colspan="2" | Station name
+! rowspan="2" | Connections
+! rowspan="2" | Location
+|-
+! {{small|English}}
+! {{small|Chinese}}
+|- style = "background:#{{rcr|SZM|17}}; height: 2pt"
+| colspan = "7" |
+|-bgcolor="lightgrey"
+|{{stl|SZM|Qiaoshe}}
+|{{large|{{lang|zh-cn|侨社}}}}
+|{{rint|shenzhen|1}} (via {{stl|SZM|Luohu}})
+|rowspan=8|[[Luohu District, Shenzhen|Luohu]]
+|-bgcolor="lightgrey"
+|{{stl|SZM|Jiabin}}
+|{{large|{{lang|zh-cn|嘉宾}}}}
+|
+|-bgcolor="lightgrey"
+|{{stl|SZM|Laojie}}
+|{{large|{{lang|zh-cn|老街}}}}
+|{{rint|shenzhen|1}} {{rint|shenzhen|3}}<br>{{rint|shenzhen|5}} (via {{stl|SZM|Dongmen}})
+|-bgcolor="lightgrey"
+|{{stl|SZM|Datanglong}}
+|{{large|{{lang|zh-cn|大塘龙}}}}
+|
+|-bgcolor="lightgrey"
+|{{stl|SZM|Sungang}}
+|{{large|{{lang|zh-cn|笋岗}}}}
+|{{rint|shenzhen|7}}
+|-bgcolor="lightgrey"
+|{{stl|SZM|Sungang North}}
+|{{large|{{lang|zh-cn|笋岗北}}}}
+|
+|-bgcolor="lightgrey"
+|{{stl|SZM|Luohu North}}
+|{{large|{{lang|zh-cn|罗湖北}}}}
+|{{rint|shenzhen|14}}<br>''{{rint|cn|rail|link=Luohu North railway station}} [[Luohu North railway station|Luohu North]]'' (U/C)
+|-bgcolor="lightgrey"
+|{{stl|SZM|Dexing}}
+|{{large|{{lang|zh-cn|德兴}}}}
+|
+|-bgcolor="lightgrey"
+|[[Luogang station (Shenzhen Metro)|Luogang]]
+|{{large|{{lang|zh-cn|罗岗}}}}
+|
+|rowspan=10|[[Longgang District, Shenzhen|Longgang]]
+|-bgcolor="lightgrey"
+|{{stl|SZM|Baigelong}}
+|{{large|{{lang|zh-cn|百鸽笼}}}}
+|{{rint|shenzhen|5}}
+|-bgcolor="lightgrey"
+|{{stl|SZM|Qiushuishan}}
+|{{large|{{lang|zh-cn|求水山}}}}
+|
+|-bgcolor="lightgrey"
+|{{stl|SZM|Nanling}}
+|{{large|{{lang|zh-cn|南岭}}}}
+|
+|-bgcolor="lightgrey"
+|{{stl|SZM|Nanling North}}
+|{{large|{{lang|zh-cn|南岭北}}}}
+|
+|-bgcolor="lightgrey"
+|{{stl|SZM|Danzhutou}}
+|{{large|{{lang|zh-cn|丹竹头}}}}
+|{{rint|shenzhen|3}}
+|-bgcolor="lightgrey"
+|{{stl|SZM|Shiyaling}}
+|{{large|{{lang|zh-cn|石芽岭}}}}
+|{{rint|shenzhen|14}}
+|-bgcolor="lightgrey"
+|{{stl|SZM|Xialilang}}
+|{{large|{{lang|zh-cn|下李朗}}}}
+|
+|-bgcolor="lightgrey"
+|{{stl|SZM|Shenlang}}
+|{{large|{{lang|zh-cn|深朗}}}}
+|
+|-bgcolor="lightgrey"
+|{{stl|SZM|Shanglilang}}
+|{{large|{{lang|zh-cn|上李朗}}}}
+|{{rint|shenzhen|10}}
+<!--|-bgcolor="lightgrey"
+|{{stl|SZM|Liang'antian}}
+|{{large|{{lang|zh-cn|良安田}}}}
+|
+|-bgcolor="lightgrey"
+|{{stl|SZM|Egongling}}
+|{{large|{{lang|zh-cn|鹅公岭}}}}
+|
+|-bgcolor="lightgrey"
+|{{stl|SZM|Fu'an}}
+|{{large|{{lang|zh-cn|富安}}}}
+|
+|-bgcolor="lightgrey"
+|[[Xinnan station (Shenzhen Metro)|Xinnan]]
+|{{large|{{lang|zh-cn|新南}}}}
+|
+|-bgcolor="lightgrey"
+|{{stl|SZM|Pinghu}}
+|{{large|{{lang|zh-cn|平湖}}}}
+|{{rint|shenzhen|10}}<br>{{rint|cn|rail|link=Pinghu railway station}} [[Pinghu railway station|Pinghu]]
+|-bgcolor="lightgrey"
+|{{stl|SZM|Shanxia}}
+|{{large|{{lang|zh-cn|山厦}}}}
+|
+|-bgcolor="lightgrey"
+|{{stl|SZM|Shanxia West}}
+|{{large|{{lang|zh-cn|山厦西}}}}
+|
+|-->
+|- style = "background:#{{rcr|SZM|17}}; height: 2pt"
+| colspan = "7" |
+|}
+
+==References==
+{{Reflist}}
+{{Shenzhen Metro}}
+
+[[Category:Shenzhen Metro lines]]

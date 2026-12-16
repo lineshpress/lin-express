@@ -1,0 +1,603 @@
+{{Short description|Line of the Guangzhou Metro}}
+{{Infobox rail line
+| name                            = 
+| other_name                      = M3 (5 lines plan name)<br />M6 (7 lines plan name)<br />M3 (2000 plan name)<br />Southern-Northern express line ({{lang|zh-hans|南北快线}})<br />Shiqiao line ({{lang|zh-hans|市桥线}})<br />Airport line ({{lang|zh-hans|机场线}})
+| logo                            = GZM Line 3 icon.svg
+| logo_width                      = 100px
+| color                           = {{rcr|GZM|3}}
+| image                           = Tiyu Xilu Station Line 3 Platforms East 202009.jpg
+| image_width                     = 300px
+| image_alt                       = 
+| caption                         = Platform of {{stl|GZM|Tiyu Xilu}}
+| type                            = [[Rapid transit]]
+| system                          = {{rint|guangzhou|metro}} [[Guangzhou Metro]]
+| status                          = Operational
+| locale                          = [[Panyu District|Panyu]], [[Haizhu District|Haizhu]], [[Tianhe District|Tianhe]], [[Baiyun District, Guangzhou|Baiyun]], and [[Huadu District|Huadu]] districts<br />[[Guangzhou]], [[Guangdong]]
+| start                           = {{stl|GZM|Tiyu Xilu}}/{{stl|GZM|Haibang}}
+| end                             = {{stl|GZM|Airport North}}/{{stl|GZM|Tianhe Coach Terminal}}
+| stations                        = 34 (33 in operation)
+| routes                          = 2
+| daily_ridership                 = 1.7204 million (Includes Airport Branch) (2025 Avg.)<ref name=e>{{Cite web |url=https://news.qq.com/rain/a/20260625A03ZBO00|title=广州地铁3号线，凭什么成为全国最忙的地铁？|date=25 June 2026}}</ref>
+<br>2.759 million (2019 Main and Airport combined Peak)<ref name="peak">{{cite web |url=http://sn.people.com.cn/n2/2020/0102/c378296-33682040.html |script-title=zh:广州地铁刷新单日客流新高 达逾1156万人次|website=人民网 |date=2020-01-02 |access-date=2020-01-02}}</ref>
+| open                            = {{Start date and age|2005|12|26|df=yes}}
+| close                           = 
+| owner                           = [[Guangzhou|City of Guangzhou]]
+| operator                        = [[Guangzhou Metro Corporation]]
+| character                       = Underground
+| depot                           = 
+| stock                           = 120 [[Siemens Modular Metro|Siemens Mobility]]-[[CRRC Zhuzhou Locomotive]] Modular Metro [[B1 (Guangzhou Metro car)|cars]]<ref>{{Cite web|url=http://www.railway-technology.com/projects/guangzhou/|title = Guangzhou Metro - Railway Technology}}</ref>
+| linelength                      = {{convert|74.83|km|mi|2|abbr=on}}
+| tracklength                     = 
+| tracks                          = 2
+| gauge                           = {{RailGauge|sg}}
+| electrification                 = [[Overhead lines]], 1,500&nbsp;V [[Direct current|DC]]
+| speed                           = {{convert|120|km/h|mph|0|abbr=on}}
+| elevation                       = 
+| website                         = 
+| map                             = {{Line 3 (Guangzhou Metro) RDT}}
+| map_state                       = collapsed
+}}
+{{Infobox Chinese
+| s = 广州地铁3号线
+| t = 廣州地鐵3號線
+| p = Guǎngzhōu Dìtiě Sān Hào Xiàn
+<!--|y=Gwóngjāu Deihtit Yih Houh Sin-->
+<!--|gd=guong2 zeo1 déi6 tid3 yi6 hou6 xin3-->| j = gwong<sup>2</sup>zau<sup>1</sup> dei<sup>6</sup>tit<sup>3</sup> saam<sup>1</sup> hou<sup>6</sup> sin<sup>3</sup>
+| order = st
+| altname = Shiqiao line
+| s2 = 市桥线
+| t2 = 市橋線
+| p2 = Shìqiáo Xiàn
+| j2 = si<sup>5</sup>kiu<sup>4</sup> sin<sup>3</sup>
+| altname3 = Airport line
+| s3 = 机场线
+| t3 = 機場線
+| p3 = Jīchǎng Xiàn
+| j3 = gei<sup>1</sup>coeng<sup>4</sup> sin<sup>3</sup>
+}}
+
+'''Line 3''' of the [[Guangzhou Metro]] is a {{convert|74.83|km|adj=on|sp=us}} [[rapid transit]] line that connects {{stl|GZM|Haibang}} to {{stl|GZM|Airport North}}. The entire line, including all track and stations, is located in [[tunnel]]s.<ref>{{cite web|url=http://www.chinadaily.com.cn/english/doc/2005-12/26/content_506614.htm |title=Fastest advanced metro starts service |website=Chinadaily.com.cn |date=2005-12-26 |access-date=2016-09-17}}</ref> Its {{convert|67.33|km|adj=on|abbr=on|sp=us}} main branch, excluding the {{convert|7.5|km|adj=on|4=2|abbr=on|sp=us}} branch between [[Tianhe Coach Terminal station|Tianhe Coach Terminal]] and [[Tiyu Xilu station|Tiyu Xilu]] is now the second [[List of longest subway tunnel sections|longest continuous subway tunnel]] in the world, and the [[List of longest railway tunnels|longest rail tunnel of any kind]] (surpassing the [[Gotthard Base Tunnel]] in Switzerland). Line 3 is the busiest metro line of [[Guangzhou Metro]] system and also the busiest metro line in [[China]]<ref name=e/>.
+
+Line 3 is split into two sections, '''Shiqiao line''' (main line, from Haibang to Tianhe Coach Terminal) and '''Airport line''' (northern branch, Tiyu Xilu to Airport North), and are branded with the colour orange. The line is extremely congested, with numerous sections officially operating over 100% capacity.<ref>{{Cite web|date=2018-04-09|title=广州日报数字报-地铁高峰时段燕塘至广州东最挤|url=http://gzdaily.dayoo.com/pc/html/2018-04/09/content_20_2.htm?v=39|access-date=2020-08-02|archive-url=https://web.archive.org/web/20180409111447/http://gzdaily.dayoo.com/pc/html/2018-04/09/content_20_2.htm?v=39|archive-date=2018-04-09}}</ref> The line uses Seltrac S40 [[communications-based train control]] from [[Alcatel-Lucent|Alcatel]].<ref>{{Cite web|title=阿尔卡特将为广州地铁3号线提供信号系统_产经动态_财经纵横_新浪网|url=http://finance.sina.com.cn/b/20030530/1609346884.shtml|access-date=2020-08-01|website=finance.sina.com.cn}}</ref>
+
+Line 3 is the first metro line in China to adopt a "Y"-shaped route<ref name=e/>.
+
+[[File:GZMTRLine3InScale.png|200px|thumb|right|Line 3 drawn to scale.]]
+
+== History ==
+
+=== Initial section ===
+Line 3 started out as a short peripheral line in Guangzhou's "Five-Line" subway masterplan in the early 1990s. It was envisioned as a north south circulator line for the [[Tianhe District]]'s new CBD connecting [[Guangzhou East railway station]] with the proposed [[Zhujiang New Town]] CBD, crossing the [[Pearl River (China)|Pearl River]] to [[Chigang station]] on what was then [[Line 2 (Guangzhou Metro)|Line 2]] and turning east to Xinzhou.<ref name=":2">{{Cite web|title=成果展示{{!}} 广州市交通规划研究院|url=http://www.gztpri.com/html/achievements/%E5%B9%BF%E5%B7%9E%E8%BD%A8%E9%81%93%E4%BA%A4%E9%80%9A%E7%BA%BF%E7%BD%91%E8%A7%84%E5%88%92.html|access-date=2021-05-22|website=www.gztpri.com}}</ref> Essentially taking over the section of Today's [[Line 8 (Guangzhou Metro)|Line 8]] between [[Chigang station|Chigang]] and [[Wanshengwei station|Wanshengwei]] stations. However at the time it was planned to run under Liede Avenue just east of the new CBD instead of under Xiyu West Road like it does today.<ref name=":2" /> In Guangzhou's updated "Seven-Line" subway masterplan published in the late 1990s the proposed Line 3 plan was extended north to arc over old Guangzhou terminating around [[Chatou Station]] on [[Line 12 (Guangzhou Metro)|Line 12]] and [[Line 13 (Guangzhou Metro)|Line 13]]. Additionally the southern section of the line was rerouted southwest roughly following today's [[Line 12 (Guangzhou Metro)|Line 12]] between [[Chigang station|Chigang]] and [[Luntou Station|Luntou]],<ref name=":2" /> with the section east to Xinzhou mostly being taken over by what is today [[Line 8 (Guangzhou Metro)|Line 8]].
+
+Line 3 was redesigned into a pure north south line running between Guangzhou East Railway station to reach [[Panyu District]]. A branch line was added between [[Tiyu Xilu station]] and [[Tianhe Coach Terminal station]].<ref name="sina_mobile">{{Cite web|last=sina_mobile|date=2000-05-31|title=None|url=https://news.sina.cn/sa/2000-05-31/detail-ikkntiak6597347.d.html|access-date=2021-05-22|website=news.sina.cn}}</ref> The change was done in response with the local government's "Southern Expansion" plan to develop the southern areas of Guangzhou.<ref name="sina_mobile"/> This plan required faster transportation links with [[Panyu District]] and the new CBD. At the time limited ridership of the first phases of Line 1 and 2 as well as underestimated urban growth rates lead to downscaling of Line 3's trains.<ref>{{Cite web |title=从地铁三号线"地狱式"折磨来看广州规划的败笔_网易新闻 |url=http://help.3g.163.com/16/1115/20/C5UL5L2500964J4O.html |url-status=dead |archive-url=https://web.archive.org/web/20161124154814/http://help.3g.163.com/16/1115/20/C5UL5L2500964J4O.html |archive-date=2016-11-24 |access-date=2016-11-24}}</ref> The line would use three car Type B trains instead of higher capacity six car Type A trains used in Line 1 and 2; assuming that capacity shortfalls would be mitigated by running a more frequent service, with an ultimate train configuration of six cars in the future as demand slowly increases.<ref>{{Cite book|last=Lin|first=Shusen|title=广州城记|publisher=广东人民出版社|year=2013|isbn=9787218086347}}</ref> Additionally, a separate Airport Express line between [[Guangzhou Baiyun International Airport|Guangzhou's New Baiyun International Airport]] and the new CBD was proposed.<ref>{{Cite book|last=Liu|first=Tuoyu|title=广州市快速轨道交通近期线网规划研究|year=2001}}</ref>
+
+Construction the first section of Line 3 between East Guangzhou Railway station and officially commenced with groundbreaking on the experimental segment at [[Datang station (Guangzhou Metro)|Datang station]] in 2001. On January 26, 2003, construction work at Datang was completed and capped.<ref>{{Cite web|title=广东新闻：广州地铁工程建设开门红 三号线大塘站率先封顶|url=http://news.southcn.com/gdnews/hotspot/gzdt/dtjc/200301260281.htm|access-date=2020-08-01|website=news.southcn.com}}</ref> On February 8, 2003 [[tunnel boring machine]]s begin boring tunnels on the first section of Line 3.<ref>{{Cite web|title=广东新闻：首台盾构机吊装下井 地铁三号线建设号角吹响|url=http://news.southcn.com/gdnews/hotspot/gzdt/dtjc/200302080714.htm|access-date=2020-08-01|website=news.southcn.com}}</ref> Tunnel boring machines beginning boring tunnels on a section of Line 3 at [[Tiyu Xilu station]]. Tiyu Xilu Station will use [[cut-and-cover]] construction with a bored section in the middle where it runs under [[Line 1 (Guangzhou Metro)|Line 1]] with only {{convert|80|cm|adj=on|abbr=on|sp=us}} of cover.<ref>{{Cite web|title=广东新闻：广州地铁一号线隧道80厘米底下将再挖地铁|url=http://news.southcn.com/gdnews/hotspot/gzdt/dtjc/200306260171.htm|access-date=2020-08-01|website=news.southcn.com}}</ref> On May 30, 2003 Construction work at [[Shiqiao station (Guangzhou Metro)|Shiqiao station]] was completed and capped one month ahead of schedule.<ref>{{Cite web|date=2016-06-04|title=广州地铁三号线市桥站提前封顶|url=http://www.ycwb.com/gb/content/2003-05/31/content_536097.htm|archive-url=https://web.archive.org/web/20160604123056/http://www.ycwb.com/gb/content/2003-05/31/content_536097.htm|archive-date=2016-06-04|access-date=2020-08-01}}</ref> At the same time, [[Lijiao station]] begin construction works.<ref>{{Cite web|date=2015-09-24|title=广东新闻：三地铁交汇 国内首个城际轨道交接站沥滘站开工|url=http://www.southcn.com/news/gdnews/hotspot/gzdt/dtjc/200306260164.htm|archive-url=https://web.archive.org/web/20150924115842/http://www.southcn.com/news/gdnews/hotspot/gzdt/dtjc/200306260164.htm|archive-date=2015-09-24|access-date=2020-08-01}}</ref> 99 sets of escalators were purchased from [[Hitachi]] for the project.<ref>{{Cite web|title=完善配套设施 穗地铁三号线定购99台自动扶梯·广东新闻·南方网|url=http://news.southcn.com/gdnews/hotspot/gzdt/dtjc/200307310374.htm|access-date=2020-08-01|website=news.southcn.com}}</ref> The entire project was opened in stages between 2005 and 2006.
+
+=== North South Express Line ===
+During construction of the initial segment, Line 3 and the Airport Express Line were redesigned and now planned as a single project that begins to resemble its configuration today; A line from Baiyun International Airport to [[Haibang station]] via [[Zhujiang New Town]] and [[Panyu Square station|Panyu Square]].<ref name=":2" /> The Airport Express Line was merged into Line 3 as the Line 3 Phase 2 project. The expected long term peak demand section of the Phase 2 project is 20,000 [[passengers per hour per direction]].<ref>{{Cite web|title=广州地铁三号线新机场线17公里高架改走地下-搜狐新闻|url=https://news.sohu.com/20070515/n250024235.shtml|access-date=2021-05-23|archive-date=May 23, 2021|archive-url=https://web.archive.org/web/20210523160832/http://news.sohu.com/20070515/n250024235.shtml|url-status=live|website=[[Sohu]]}}</ref> This allowed for the use of Line 3's three car Type B trains on the Airport Line, again assuming that capacity shortfalls would be mitigated by running a more frequent service, with an ultimate train configuration of six cars in the future. Additionally, [[Passing loop|passing loops]] and higher speed ({{convert|140|km/h|adj=on|abbr=on|sp=us}}) operations were proposed for the Airport Line to allow for distinct airport express and regular local services similar to the MTR [[Tung Chung line]] and [[Airport Express (MTR)|Airport Express]] in Hong Kong.<ref name=":5">{{Cite web |title=广州地铁3号线的尘封往事：从规划到建成，“消失”了什么？_腾讯新闻 |url=https://new.qq.com/rain/a/20221101A09VXF00 |access-date=2022-11-22 |website=new.qq.com}}</ref> The express services would run between [[Guangzhou Baiyun International Airport]] and [[Tiyu Xilu station|Tiyu Xilu]] and only stop at what is today [[Jiahewanggang station|Jiahewanggang]], [[Yantang station|Yantang]], [[Guangzhou East railway station|Guangzhou East railway]] stations.<ref name=":5" /> The Phase 2 Project extends Line 3 north to the new airport on a mostly elevated alignment.<ref>{{Cite web|title=新快报:'机场线'拟设12个车站_新闻频道|url=https://news.sohu.com/20040710/n220942036.shtml|access-date=2021-05-23|archive-date=May 23, 2021|archive-url=https://web.archive.org/web/20210523160834/http://news.sohu.com/20040710/n220942036.shtml|url-status=live|website=Sohu}}</ref> In 2007, {{convert|17|km|adj=on|4=2|abbr=on|sp=us}} of Phase 2 line also redesigned to run underground instead of elevated at a cost of an additional 1 billion Yuan.<ref>{{Cite web|title=广州地铁三号线新机场线17公里高架改走地下-搜狐新闻|url=https://news.sohu.com/20070515/n250024554.shtml|access-date=2020-08-02|archive-date=January 17, 2021|archive-url=https://web.archive.org/web/20210117171945/http://news.sohu.com/20070515/n250024554.shtml|url-status=live|website=Sohu}}</ref><ref>{{Cite web |title=广州地铁三号线新机场线17公里高架改走地下 |url=http://www.gzuda.gov.cn/news/view.asp?id=XW200705161033455282&fdID=CL200301290021207522&tbColor=&trColor= |archive-url=https://web.archive.org/web/20140317181859/http://www.gzuda.gov.cn/news/view.asp?id=XW200705161033455282&fdID=CL200301290021207522&tbColor=&trColor= |archive-date=2014-03-17 |accessdate=2007-05-15 |url-status=live}}</ref> With the redesigned underground alignment, passing loops for express services were removed to control construction costs.<ref name=":5" /> The line was now completely transformed into a north south express line with wide stop spacings and {{convert|120|km/h|adj=on|abbr=on|sp=us}} operation in suburban sections instead of a local metro line, with aspects of an express railway link, as first envisioned.<ref>{{Cite web|title=优化小环线 地铁规划成型_新闻中心_新浪网|url=http://news.sina.com.cn/c/2009-04-10/011915442235s.shtml|access-date=2021-05-23|website=news.sina.com.cn}}</ref> Later [[Yongtai station]] and [[Gaozeng station]] was added to the plan the latter station added in anticipation for [[Line 9 (Guangzhou Metro)|Line 9]]. On October 30, 2010 Line 3 Phase 2 entered operation.<ref>{{cite web|title=Dates fixed for opening of six new metro lines|url=http://www.newsgd.com/news/GDNews/content/2010-09/21/content_16097728.htm|access-date=1 August 2012|publisher=NEWSGD.com}}</ref>
+
+=== Congestion ===
+In 2010, after the completion of Phase 2, Line 3 has become the most important north-south traffic artery in the urban area of Guangzhou. This is a far cry from the peripheral circulator line it was originally envisioned to be in the 1990s. Massive developments at the [[Zhujiang New Town]] CBD and strong population growth of Guangzhou as a whole, created unforeseen high demand and heavy congestion for the line which forced new B2 and B4 series six car trains to be ordered and existing B1 series three car trains were linked together to form six car sets, decades ahead of the original timeline.<ref>{{Cite web|title=广州地铁三号线下月车厢加长一倍_新闻中心_新浪网|url=http://news.sina.com.cn/c/2010-03-22/004517252578s.shtml?from=wap|access-date=2020-08-02|website=news.sina.com.cn}}</ref><ref name=":3">{{Cite web|title=广州地铁三号线列车提前加长 3节车厢改6节_新闻_腾讯网|url=https://news.qq.com/a/20100405/000680.htm|access-date=2020-08-02|website=news.qq.com}}</ref> The new B2 and B4 series trains will have luggage racks to support Line 3's role as an [[airport rail link]].<ref name=":3" /> The new trains gradually allowed the line to operate to its ultimate configuration of six car type B trains running just at two minute headways. Severe congestion continued to plague the line even at its ultimate design configuration as demand continued to increase. In June 2014, the maximum full load rate in the morning peak of the whole line of Line 3 was as high as 136%, appearing in the interval between Kecun Station and Guangzhou Tower Station.<ref>{{Cite web|last1=Huang|first1=Jiayu (黄嘉瑜)|script-title=zh:穗地铁3号线列车多了 等车时间却长了?_广州新闻_广州大洋网|url=http://news.dayoo.com/guangzhou/201407/10/73437_37224407.htm|url-status=dead|archive-url=https://web.archive.org/web/20161221003421/http://news.dayoo.com/guangzhou/201407/10/73437_37224407.htm|archive-date=21 December 2016|access-date=2016-12-14|website=news.dayoo.com}}</ref> In 2015, with daily average ridership reaching over 1.5 million passengers per day, several rows of seats and all luggage racks where removed from all trains in an attempt to increase capacity.<ref>{{Cite web|title=广州地铁为缓解客流压力将座椅拆除(图)-新华网|url=http://www.xinhuanet.com/politics/2015-09/03/c_128191430.htm|access-date=2021-05-23|website=www.xinhuanet.com}}</ref><ref>{{Cite web |title=广州地铁为缓解客流压力将座椅拆除(图)--生态--人民网 |url=http://env.people.com.cn/n/2015/0903/c1010-27543070.html |access-date=2022-11-13 |website=env.people.com.cn}}</ref> In June 2017, the ridership of Line 3 has grown to average over 2 million passengers per day.<ref>{{Cite web|title=3号线日均客流量破200万人次 高峰期增加空车|url=https://www.sohu.com/a/167851030_124706|access-date=2021-05-23|website=Sohu|archive-date=May 23, 2021|archive-url=https://web.archive.org/web/20210523163348/http://www.sohu.com/a/167851030_124706|url-status=live|language=en}}</ref> In March 2018, the whole line heading in the peak direction of the [[Zhujiang New Town]] CBD exceeded 100% capacity during the AM peak period with a maximum full load rate exceeding 120% in the section from Yantang Station to Guangzhou East Station on the Airport Line.<ref name=":4">{{Cite web|date=2018-04-09|title=广州日报数字报-地铁高峰时段燕塘至广州东最挤|url=http://gzdaily.dayoo.com/pc/html/2018-04/09/content_20_2.htm?v=39|access-date=2021-05-23|archive-url=https://web.archive.org/web/20180409111447/http://gzdaily.dayoo.com/pc/html/2018-04/09/content_20_2.htm?v=39|archive-date=2018-04-09}}</ref> The busiest section of Line 3 carries over 60,000 [[Passengers per hour per direction|pphpd]] in 2018,<ref>{{Cite web|title=详情|url=https://www.camet.org.cn/tjxx/5133|access-date=2020-08-02|website=www.camet.org.cn|archive-date=2024-06-20|archive-url=https://web.archive.org/web/20240620122047/https://www.camet.org.cn/tjxx/5133|url-status=dead}}</ref> multiples over the long term 20,000 pphpd volume projected during the Airport Line's construction. By 2020, the most congested section of Line 3 reached 150% capacity.<ref>{{Cite web |title=广州地铁26号线何时建设，地铁官方给答复了 |url=https://view.inews.qq.com/k/20201228A0HDOP00?web_channel=wap&openApp=false |access-date=2022-11-17 |website=view.inews.qq.com}}</ref> Peak period headways have been reduced to every 1 minute 58 seconds and now reaches fleet and signal system capacities.<ref name=":4" /> [[Line 18 (Guangzhou Metro)|Line 18]] and the proposed Line 26 are expected to relieve the congestion of Line 3.
+
+=== Eastern extension ===
+A further extension east of Haibang Station to Hai'ou Island and eventually across the [[Pearl River (China)|Pearl River]] to [[Dongguan]] was proposed in 2007. In 2017, the Guangzhou Municipal Land Planning Commission approved the planning for Line 3 to be extended to Hai'ou Island.<ref>{{Cite web|date=2017-04-09|title=地铁三号线确定东延至海鸥岛_网易新闻中心|url=http://news.163.com/16/0217/14/BG1IN4DH00014AED.html|access-date=2020-08-02|archive-url=https://web.archive.org/web/20170409202909/http://news.163.com/16/0217/14/BG1IN4DH00014AED.html|archive-date=2017-04-09}}</ref> However, the extension eastward beyond [[Panyu Square station]] was approved by [[National Development and Reform Commission]] to only reach [[Haibang station]] as part of Guangzhou's (2015–2025) subway expansion plan in March 2018.<ref name="news.163.com">{{Cite web|date=2018-01-21|title=方便亚运城居民出行，地铁三号线将向东延至海傍站，不延至海鸥岛_网易新闻|url=http://news.163.com/18/0121/10/D8LU8K4I000187VE.html|access-date=2020-08-02|archive-url=https://web.archive.org/web/20180121184621/http://news.163.com/18/0121/10/D8LU8K4I000187VE.html|archive-date=2018-01-21}}</ref> It was revealed that the extension to Hai'ou Island is reserved for future planning.<ref name="news.163.com"/> The extension is 9.58&nbsp;km long as will add four new stations and connect Line 3 to [[Line 4 (Guangzhou Metro)|Line 4]].<ref>{{Cite web|title=广州地铁又有新消息！！十号线、三号线东延段拿到开工纸_南方快报_南方网|url=http://kb.southcn.com/content/2018-01/21/content_180506045.htm|access-date=2020-08-02|website=kb.southcn.com}}</ref> Construction of this extension started November 19, 2018.<ref>{{Cite web|title=直击新线│三号线东延段多工点全面动工|url=http://mp.weixin.qq.com/s?__biz=MzA4MDAwMjAwNA==&mid=2653568560&idx=1&sn=a7ab6e929133ed1f2c9e1fd657d0431e&chksm=8474708bb303f99d219f900940dd3cac7a4fa0382e0af0a233a82a5a203beb1f78d7ee73d3cb#rd|access-date=2020-08-02|website=WeChat Official Accounts Platform}}</ref> It opened just under 6 years later on November 1, 2024.<ref name=3Eopen/>
+
+== Opening timeline ==
+{| class="wikitable" style="border-collapse: collapse; text-align: right;"
+!Segment!!Commencement!!Length!!Station(s)!!Name
+|-
+|style="text-align: left;"| Kecun — Guangzhou East Railway Station
+| 26 December 2005
+| {{convert|7.8|km|mi|2|abbr=on}}
+| 5
+|style="text-align: left;"| (northern section)
+|-
+|style="text-align: left;"| Panyu Square — Kecun
+|rowspan="2"| 30 December 2006
+| {{convert|19.6|km|mi|2|abbr=on}}
+| 7
+|style="text-align: left;"| (southern section)
+|-
+|style="text-align: left;"| Tiyu Xilu — Tianhe Coach Terminal
+| {{convert|7.5|km|mi|2|abbr=on}}
+| 5
+|style="text-align: left;"| (spur section)
+|-
+|style="text-align: left;"| Airport South — Guangzhou East Railway Station
+| 30 October 2010
+| {{convert|29.3|km|mi|2|abbr=on}}
+| 10
+|style="text-align: left;"| Northern extension
+|-
+|style="text-align: left;"| Gaozeng
+| 28 December 2017
+| Infill station
+| 1
+|style="text-align: left;"| Line 9 connector
+|-
+|style="text-align: left;"| Airport North — Airport South
+| 26 April 2018
+| {{convert|1.23|km|mi|2|abbr=on}}
+| 1
+|style="text-align: left;"| Airport extension
+|-
+|style="text-align: left;"| Haibang — Panyu Square
+| 1 November 2024<ref name="3Eopen">{{Cite news |url=https://www.xkb.com.cn/articleDetail/353370 |title=广州地铁三号线东延段11月1日开通 |trans-title=Guangzhou Metro Line 3 East Extension to open on November 1 |author=李佳文 |work=Xin Kuai Bao |date=2024-10-30 |access-date=2024-11-03 |language=zh-Hans}}</ref>
+|{{convert|9.6|km|mi|2|abbr=on}}
+|4
+|style="text-align: left;"| Eastern extension
+|-
+|style="text-align: left;"| Airport South (Terminal 1)
+| 7 May 2026
+| 
+| -1
+|style="text-align: left;"| Closed due to renovation of [[Baiyun Airport]] Terminal 1.
+|}
+
+==Train service==
+Due to the existence of a branch in the middle of the line, and to balance demand for travel in all directions, there are a number of different service patterns operated on Line 3.
+
+The following services run in both directions at all times:<ref name=":6">{{Cite web |last=广州地铁 |date=2025-03-04 |title=你知道三号线有多少种交路吗？ |trans-title=Do you know how many routes there are on Line 3? |url=https://mp.weixin.qq.com/s/Tvh_lV63a3nWm9z1E8Becg |access-date=2025-12-21 |website=Weixin Official Accounts Platform}}</ref>
+
+*Airport North - Tiyu Xilu
+*Airport North - Panyu Square
+*Airport North - Haibang
+*Tianhe Coach Terminal - Panyu Square
+*Tianhe Coach Terminal - Haibang
+During the morning peak, there are additional short working services:<ref name=":6" />
+
+* Tonghe - Tiyu Xilu
+* Tianhe Coach Terminal - Dashi
+* Airport North - Dashi
+
+Other terminating stations (e.g. Jiahewanggang) are also possible when trains are entering or leaving service.
+
+To assist passengers with identifying the correct service, trains bound for stations between Airport North and Tiyu Xilu (ie. the North Branch) will show on platform screens in green.<ref name=":6" />
+
+From 2:00am on 7 May 2026, {{stl|GZM|Airport South}} station is temporarily closed and trains pass non-stop due to Terminal 1 of [[Baiyun Airport]] being temporarily closed for upgrading facilities.<ref name="newsgd20260501">{{cite news |title=Guangzhou Baiyun Int'l Airport to relocate all Terminal 1 airlines to Terminal 3 from May 7 |url=https://www.newsgd.com/node_99363c4f3b/a298a1baa3.shtml|author=Zeng Xiangxing |work=Guangdong News |date=2026-05-01 |access-date=2026-05-04 |archive-url=https://web.archive.org/web/20260504150020/https://www.newsgd.com/node_99363c4f3b/a298a1baa3.shtml |url-status=live |archivedate=2026-05-04}}</ref><ref name= gzz>{{Cite web|url=https://news.qq.com/rain/a/20260503A06NIH00|title=5月7日起白云机场T1航站楼航司转场T3，交通接驳攻略|date= 3 May 2026}}</ref>
+
+==Stations==
+*'''N''' - Northern extension (Airport Branch)
+*'''M''' - Main line
+*'''MN''' - Thru Services
+* OSI - Out-of-station interchange (only available for IC cards users)
+{| class="wikitable"
+! rowspan="2" | N
+! rowspan="2" | M
+! rowspan="2" | MN
+! colspan="2" rowspan="2" | Station<br />No.
+! colspan="2" | Station name
+! rowspan="2" | Connections
+! rowspan="2" |Future Connections
+! colspan="2" rowspan="2" | Distance<br />{{small|km}}
+! rowspan="2" | Location
+|-
+!{{small|English}}
+!{{small|Chinese}}
+|- style="background:#{{rcr|GZM|3}}; height: 2pt"
+| colspan="12" |
+|-
+| style="text-align:center;" |  || style="text-align:center;" |●|| style="text-align:center;" |●
+|{{Guangzhou Metro Station Numbering|3|01-4}}
+| style="background-image: linear-gradient(to bottom, #8dc9e8, #004065);"|
+|{{stl|GZM|Haibang}}
+|{{large|{{lang|zh-cn|海傍}}}}
+|{{rint|guangzhou|4}} {{Guangzhou Metro Station Numbering|4|14}}
+|
+|0.00
+|0.00
+| rowspan=9 |[[Panyu District|Panyu]]
+|-
+| style="text-align:center;" |  || style="text-align:center;" |●|| style="text-align:center;" |●
+|{{Guangzhou Metro Station Numbering|3|01-3}}
+| style="background:#FF9E1B" |
+|{{stl|GZM|Haichong Lu}}
+|{{large|{{lang|zh-cn|海涌路}}}}
+|
+|
+|2.00
+|2.00
+|-
+| style="text-align:center;" |  || style="text-align:center;" |●|| style="text-align:center;" |●
+|{{Guangzhou Metro Station Numbering|3|01-2}}
+| style="background:#A4C8E1" |
+|{{stl|GZM|Shiqinan}}
+|{{large|{{lang|zh-cn|石碁南}}}}
+|
+|
+|1.90
+|3.90
+|-
+| style="text-align:center;" |  || style="text-align:center;" |●|| style="text-align:center;" |●
+|{{Guangzhou Metro Station Numbering|3|01-1}}
+| style="background:#FF4885" |
+|{{stl|GZM|Bangjiang}}
+|{{large|{{lang|zh-cn|傍江}}}}
+|
+|
+|3.10
+|7.00
+|-
+| style="text-align:center;" |  || style="text-align:center;" |●|| style="text-align:center;" |●
+|{{Guangzhou Metro Station Numbering|3|01}}
+| style="background:#00A5B5" |
+|{{stl|GZM|Panyu Square}}
+|{{large|{{lang|zh-cn|番禺广场}}}}
+|{{rint|guangzhou|18}} {{Guangzhou Metro Station Numbering|18|03}} {{rint|guangzhou|22}} {{Guangzhou Metro Station Numbering|22|01}}
+|
+|2.40
+|9.40
+|-
+| style="text-align:center;" |  || style="text-align:center;" |●|| style="text-align:center;" |●
+|{{Guangzhou Metro Station Numbering|3|02}}
+| style="background:#D8C722" |
+|{{stl|GZM|Shiqiao}}
+|{{large|{{lang|zh-cn|市桥}}}}
+|
+|
+|3.86
+|13.26
+|-
+| style="text-align:center;" |  || style="text-align:center;" |●|| style="text-align:center;" |●
+|{{Guangzhou Metro Station Numbering|3|03}}
+| style="background:#009ABE" |
+|{{stl|GZM|Hanxi Changlong}}
+|{{large|{{lang|zh-cn|汉溪长隆}}}}
+|{{rint|guangzhou|7}} {{Guangzhou Metro Station Numbering|7|05}} {{rint|cn|prdir}} {{rint|PRD|GH}}
+|
+|6.27
+|19.53
+|-
+| style="text-align:center;" |  || style="text-align:center;" |●|| style="text-align:center;" |●
+|{{Guangzhou Metro Station Numbering|3|04}}
+| style="background:#696D9F" |
+|{{stl|GZM|Dashi}}
+|{{large|{{lang|zh-cn|大石}}}}
+|{{rint|CN|PRDIR}} {{rint|PRD|ER}} (Dashi East)
+|
+|2.44
+|21.97
+|-
+| style="text-align:center;" |  || style="text-align:center;" |●|| style="text-align:center;" |●
+|{{Guangzhou Metro Station Numbering|3|05}}
+| style="background:#B86B78" |
+|{{stl|GZM|Xiajiao}}
+|{{large|{{lang|zh-cn|厦滘}}}}
+|
+|
+|2.85
+|24.82
+|-
+| style="text-align:center;" |  || style="text-align:center;" |●|| style="text-align:center;" |●
+|{{Guangzhou Metro Station Numbering|3|06}}
+| style="background:#ECE813" |
+|{{stl|GZM|Lijiao}}
+|{{large|{{lang|zh-cn|沥滘}}}}
+|{{rint|guangzhou|gf}} {{Guangzhou Metro Station Numbering|GF|25}}
+|
+|1.85
+|26.67
+| rowspan="4" |[[Haizhu District|Haizhu]]
+|-
+| style="text-align:center;" |  || style="text-align:center;" |●|| style="text-align:center;" |●
+|{{Guangzhou Metro Station Numbering|3|07}}
+| style="background:#CEA1DC" |
+|{{stl|GZM|Datang}}
+|{{large|{{lang|zh-cn|大塘}}}}
+|{{rint|guangzhou|11}} {{Guangzhou Metro Station Numbering|11|30}}
+|
+|2.57
+|29.24
+|-
+| style="text-align:center;" |  || style="text-align:center;" |●|| style="text-align:center;" |●
+|{{Guangzhou Metro Station Numbering|3|08}}
+| style="background:#00953A" |
+|{{stl|GZM|Kecun}}
+|{{large|{{lang|zh-cn|客村}}}}
+|{{rint|guangzhou|8}} {{Guangzhou Metro Station Numbering|8|23}}
+|
+|2.02
+|31.26
+|-
+| style="text-align:center;" |  || style="text-align:center;" |●|| style="text-align:center;" |●
+|{{Guangzhou Metro Station Numbering|3|09}}
+| style="background:#DEC7B6" |
+|{{stl|GZM|Canton Tower}}
+|{{large|{{lang|zh-cn|广州塔}}}}
+| align="left" |{{rint|guangzhou|APM}} {{Guangzhou Metro Station Numbering|APM|01}} <br>{{Rint|tram|link=Canton Tower station (Tram)}} {{rint|guangzhou|THZ1}} {{Guangzhou Metro Station Numbering|THZ1|01}} OSI: {{rint|guangzhou|12}} ({{stl|GZM|Chigang Pagoda}} {{Guangzhou Metro Station Numbering|12|18}})
+|
+|1.15
+|32.41
+|-
+| style="text-align:center;" |  || style="text-align:center;" |●|| style="text-align:center;" |●
+|{{Guangzhou Metro Station Numbering|3|10}}
+| style="background:#3A5CAC" |
+|{{stl|GZM|Zhujiang New Town}}
+|{{large|{{lang|zh-cn|珠江新城}}}}
+|{{rint|guangzhou|5}} {{Guangzhou Metro Station Numbering|5|10}}
+|
+|1.51
+|33.92
+| rowspan="2" |[[Tianhe District|Tianhe]]
+|-
+| style="text-align:center;" |●|| style="text-align:center;" |●|| style="text-align:center;" |●
+|{{Guangzhou Metro Station Numbering|3|11}}
+| style="background:#FEE01E" |
+|{{stl|GZM|Tiyu Xilu}}
+|{{large|{{lang|zh-cn|体育西路}}}}
+|{{rint|guangzhou|1}} {{Guangzhou Metro Station Numbering|1|14}} {{rint|bus|rapid|link=Guangzhou Bus Rapid Transit}} [[Guangzhou Bus Rapid Transit|GBRT]]<br>OSI: {{rint|guangzhou|APM}} ({{stl|GZM|Tianhenan}}{{Guangzhou Metro Station Numbering|APM|07}})
+|{{rint|guangzhou|10|na}}<br>''OSI: {{rint|guangzhou|13|na}} ({{stl|GZM|Huacheng Square North}})'' {{Guangzhou Metro Station Numbering|13|15|uc=1}}
+|1.31
+|35.23
+|- style="background:#{{rcr|GZM|3}}; height: 2pt"
+| colspan="12" |
+|-
+| style="text-align:center;" |｜|| style="text-align:center;" |●|| style="text-align:center;" |｜
+|{{Guangzhou Metro Station Numbering|3|12}}
+| style="background:#CF0A2C" |
+|{{stl|GZM|Shipaiqiao}}
+|{{large|{{lang|zh-cn|石牌桥}}}}
+|{{rint|bus|rapid|link=Guangzhou Bus Rapid Transit}} [[Guangzhou Bus Rapid Transit|GBRT]]
+|
+|1.34
+|36.57
+| rowspan="5" |[[Tianhe, Guangzhou|Tianhe]]
+|-
+| style="text-align:center;" |｜|| style="text-align:center;" |●|| style="text-align:center;" |｜
+|{{Guangzhou Metro Station Numbering|3|13}}
+| style="background:#3BD42E" |
+|{{stl|GZM|Gangding}}
+|{{large|{{lang|zh-cn|岗顶}}}}
+|{{rint|bus|rapid|link=Guangzhou Bus Rapid Transit}} [[Guangzhou Bus Rapid Transit|GBRT]]
+|
+|0.85
+|37.42
+|-
+| style="text-align:center;" |｜|| style="text-align:center;" |●|| style="text-align:center;" |｜
+|{{Guangzhou Metro Station Numbering|3|14}}
+| style="background:#ECDE97" |
+|{{stl|GZM|South China Normal University}}
+|{{large|{{lang|zh-cn|华师}}}}
+|{{rint|guangzhou|11}} {{Guangzhou Metro Station Numbering|11|06}}
+|
+|0.88
+|38.30
+|-
+| style="text-align:center;" |｜|| style="text-align:center;" |●|| style="text-align:center;" |｜
+|{{Guangzhou Metro Station Numbering|3|15}}
+| style="background:#BC83C9" |
+|{{stl|GZM|Wushan}}
+|{{large|{{lang|zh-cn|五山}}}}
+|
+|
+|1.59
+|39.89
+|-
+| style="text-align:center;" |｜|| style="text-align:center;" |●|| style="text-align:center;" |｜
+|{{Guangzhou Metro Station Numbering|3|16}}
+| style="background:#F38A00" |
+|{{stl|GZM|Tianhe Coach Terminal}}
+|{{large|{{lang|zh-cn|天河客运站}}}}
+|{{rint|guangzhou|6}} {{Guangzhou Metro Station Numbering|6|21}}
+|
+|2.59
+|42.48
+|- style="background:#{{rcr|GZM|3}}; height: 2pt"
+| colspan="12" |
+|-
+| style="text-align:center;" |●|| style="text-align:center;" |  || style="text-align:center;" |●
+|{{Guangzhou Metro Station Numbering|3|17}}
+| style="background:#FF6B0B" |
+|{{stl|GZM|Linhexi}}
+|{{large|{{lang|zh-cn|林和西}}}}
+|{{rint|guangzhou|APM}} {{Guangzhou Metro Station Numbering|APM|09}}
+|
+|1.15
+|36.38
+| rowspan="3" |[[Tianhe District|Tianhe]]
+|-
+| style="text-align:center;" |●|| style="text-align:center;" |  || style="text-align:center;" |●
+|{{Guangzhou Metro Station Numbering|3|18}}
+| style="background:#FFFFFF" |
+|{{stl|GZM|Guangzhou East}}
+|{{large|{{lang|zh-cn|广州东站}}}}
+|{{rint|guangzhou|1}} {{Guangzhou Metro Station Numbering|1|16}} {{rint|guangzhou|11}} {{Guangzhou Metro Station Numbering|11|08}}<br>{{RouteBox|GS|Guangzhou–Shenzhen railway|#{{rcr|CR}}}} {{rint|cn|rail|link=Guangzhou East railway station}} [[Guangzhou East railway station|GGQ]]
+| {{rint|guangzhou|18|na}}
+|1.09
+|37.47
+|-
+| style="text-align:center;" |●|| style="text-align:center;" |  || style="text-align:center;" |●
+|{{Guangzhou Metro Station Numbering|3|19}}
+| style="background:#FF4611" |
+|{{stl|GZM|Yantang}}
+|{{large|{{lang|zh-cn|燕塘}}}}
+|{{rint|guangzhou|6}} {{Guangzhou Metro Station Numbering|6|20}}
+|
+|1.07
+|38.54
+|-
+| style="text-align:center;" |●|| style="text-align:center;" |  || style="text-align:center;" |●
+|{{Guangzhou Metro Station Numbering|3|20}}
+| style="background:#93B6BB" |
+|{{stl|GZM|Meihuayuan}}
+|{{large|{{lang|zh-cn|梅花园}}}}
+|
+|
+|1.90
+|40.44
+| rowspan="9" |[[Baiyun District, Guangzhou|Baiyun]]
+|-
+| style="text-align:center;" |●|| style="text-align:center;" |  || style="text-align:center;" |●
+|{{Guangzhou Metro Station Numbering|3|21}}
+| style="background:#82BC00" |
+|{{stl|GZM|Jingxi Nanfang Hospital}}
+|{{large|{{lang|zh-cn|京溪南方医院}}}}
+|
+|
+|1.36
+|41.80
+|-
+| style="text-align:center;" |●|| style="text-align:center;" |  || style="text-align:center;" |●
+|{{Guangzhou Metro Station Numbering|3|22}}
+| style="background:#D7A284" |
+|{{stl|GZM|Tonghe}}
+|{{large|{{lang|zh-cn|同和}}}}
+|
+|
+|1.39
+|43.19
+|-
+| style="text-align:center;" |●|| style="text-align:center;" |  || style="text-align:center;" |●
+|{{Guangzhou Metro Station Numbering|3|23}}
+| style="background:#4B9461" |
+|{{stl|GZM|Yongtai}}
+|{{large|{{lang|zh-cn|永泰}}}}
+|
+|
+|3.34
+|46.53
+|-
+| style="text-align:center;" |●|| style="text-align:center;" |  || style="text-align:center;" |●
+|{{Guangzhou Metro Station Numbering|3|24}}
+| style="background:#A0ACAA" |
+|{{stl|GZM|Baiyundadaobei}}
+|{{large|{{lang|zh-cn|白云大道北}}}}
+|
+|
+|0.85
+|47.38
+|-
+| style="text-align:center;" |●|| style="text-align:center;" |  || style="text-align:center;" |●
+|{{Guangzhou Metro Station Numbering|3|25}}
+| style="background:#E24301" |
+|{{stl|GZM|Jiahewanggang}}
+|{{large|{{lang|zh-cn|嘉禾望岗}}}}
+|{{rint|guangzhou|2}} {{Guangzhou Metro Station Numbering|2|24}} {{rint|guangzhou|14}} {{Guangzhou Metro Station Numbering|14|09}}
+|
+|2.25
+|49.63
+|-
+| style="text-align:center;" |●|| style="text-align:center;" |  || style="text-align:center;" |●
+|{{Guangzhou Metro Station Numbering|3|26}}
+| style="background:#407CC9" |
+|{{stl|GZM|Longgui}}
+|{{large|{{lang|zh-cn|龙归}}}}
+|
+|
+|6.30
+|55.93
+|-
+| style="text-align:center;" |●|| style="text-align:center;" |  || style="text-align:center;" |●
+|{{Guangzhou Metro Station Numbering|3|27}}
+| style="background:#F98D29" |
+|{{stl|GZM|Renhe}}
+|{{large|{{lang|zh-cn|人和}}}}
+|
+|{{rint|guangzhou|22|na}}
+|5.37
+|61.30
+|-
+| style="text-align:center;" |●|| style="text-align:center;" |  || style="text-align:center;" |●
+|{{Guangzhou Metro Station Numbering|3|28}}
+| style="background:#CF0A3C" |
+|{{stl|GZM|Gaozeng}}
+|{{large|{{lang|zh-cn|高增}}}}
+|{{rint|guangzhou|9}} {{Guangzhou Metro Station Numbering|9|11}}
+|
+|2.46
+|63.76
+|- style="background:#cccccc; color:#666666;"
+| style="text-align:center;" |<nowiki>|</nowiki>|| style="text-align:center;" |  || style="text-align:center;" |<nowiki>|</nowiki>
+|{{Guangzhou Metro Station Numbering|3|29|uc=1}}
+| style="background:#FFFFFF" |
+|{{stl|GZM|Airport South}}
+|{{large|{{lang|zh-cn|机场南{{small|（1号航站楼）}}}}}}
+| align="left" |{{rint|air|link=Guangzhou Baiyun International Airport}} [[Guangzhou Baiyun International Airport|CAN]] {{rint|CN|PRDIR}} {{rint|PRD|ER|na}}
+|{{rint|guangzhou|22|na}}
+|3.81
+|67.57
+| rowspan="2" bgcolor="#F8F9FA" |[[Huadu District|Huadu]]
+|-
+| style="text-align:center;" |●|| style="text-align:center;" |  || style="text-align:center;" |●
+|{{Guangzhou Metro Station Numbering|3|30}}
+| style="background:#407CC9" |
+|{{stl|GZM|Airport North}}
+|{{large|{{lang|zh-cn|机场北{{small|（2号航站楼）}}}}}}
+|{{rint|guangzhou|22|na}} {{rint|air|link=Guangzhou Baiyun International Airport}} [[Guangzhou Baiyun International Airport|CAN]] {{rint|cn|prdir}} {{rint|PRD|ER}}
+|
+|1.23
+|68.80
+|- style="background:#{{rcr|GZM|3}}; height: 2pt"
+| colspan="12" |
+|}
+
+== Future expansion ==
+
+=== [[Line 10 (Guangzhou Metro)|Line 10]] ===
+The Tiyu Xilu-Tianhe Coach Terminal Section is planned to no longer operate as part of Line 3. The Shipaiqiao-Tianhe Coach Terminal Section will be transferred to Line 10, with the remaining Main and Northern sections being combined into one single service.
+
+== Rolling stock ==
+At the time of introduction Line 3 trains were one of the fastest subway trains in China when initially introduced, reaching up to {{convert|120|km/h|adj=on|abbr=on|sp=us}} in service.<ref name=":0">{{Cite web|title=我国设计时速最快的地铁列车在湖南株洲下线|url=http://www.most.gov.cn/dfkjgznew/200512/t20051219_26927.htm|language=zh|access-date=2020-08-22|website=www.most.gov.cn}}</ref> As of 2020 there is a fleet of 71 six car trains serving Line 3.<ref name=":1">{{Cite web|title=地铁二、三号线启动新车采购招标 - 广州市人民政府门户网站|url=http://www.gz.gov.cn/xw/jrgz/content/mpost_6500601.html|access-date=2020-08-22|language=zh|website=www.gz.gov.cn}}</ref> To accommodate increased fleet requirements for the eastern extension, an additional 10 six car trainsets have been ordered.<ref>{{Cite web |title=广州市轨道交通十一号线、十三号线二期、十二号线、三号线东延线、十号线、七号线二期、十四号线二期车辆监理采购项目招标公告 |url=https://www.gzmtr.com/bid/bizzbgg/bid_xxjsysbzx/201905/t20190529_63074.html |url-status=dead |archive-url=https://web.archive.org/web/20220114150124/https://www.gzmtr.com/bid/bizzbgg/bid_xxjsysbzx/201905/t20190529_63074.html |archive-date=2022-01-14}}</ref> In August 2020, plans were announced a further 18 additional trains to be purchased for Line 3 to reduce headways and improve capacity.<ref>{{Cite web|title=招标公告 - 详情页|url=http://ggzy.gz.gov.cn/jyywjsgcszgczbgg/722829.jhtml|access-date=2020-08-22|language=zh|website=ggzy.gz.gov.cn|archive-date=2021-01-20|archive-url=https://web.archive.org/web/20210120110659/http://ggzy.gz.gov.cn/jyywjsgcszgczbgg/722829.jhtml|url-status=dead}}</ref> This will push the fleet serving Line 3 to 99 trainsets.<ref name=":1" />
+{| border="0" style="border: 1px solid #999; background-color:white; text-align:left;font-size:90%"
+!Type
+!Time of manufacturing
+!Series
+!Sets
+!Assembly
+!Notes
+|-
+| rowspan="5" |'''Type B'''
+|2005–2007
+|B1
+|20
+|Mcp+T+Mcp=Mcp+T+Mcp
+|Manufactured by [[CRRC Zhuzhou Locomotive]] and [[Siemens Mobility]] initially as 40 three car sets but later reformed into 20 six car sets.<ref name=":0" /><ref>{{Cite web|title=广州市轨道交通三号线B1型车过三北线运营列车广播系统改造项目招标公告|url=http://www.gzzb.gd.cn/cms/wz/view/other/jgy.jsp?infoId=227936|language=zh}}</ref>
+|- bgcolor="#efefef"
+|2009–2011
+|B2
+|25
+|Mc+Tp+M+M+Tp+Mc
+|First batch manufactured by [[CRRC Zhuzhou Locomotive]]<ref>{{Cite web|title=广州地铁三号线列车提前加长 3节车厢改6节_新闻_腾讯网|url=https://news.qq.com/a/20100405/000680.htm|access-date=2020-08-22|language=zh|website=news.qq.com}}</ref>
+|-
+|2011–2012
+|B4
+|26
+|Mc+Tp+M+M+Tp+Mc
+|Second batch manufactured by [[CRRC Zhuzhou Locomotive]]
+|-
+|2021–2023
+|B10
+|10
+|Mc+Tp+M+M+Tp+Mc
+|Third batch manufactured by [[CRRC Zhuzhou Locomotive]]
+|-
+|2022–2023
+|B11
+|18
+|Mc+Tp+M+M+Tp+Mc
+|Manufactured by [[CRRC Changchun Railway Vehicles]]
+|}
+<gallery mode="packed">
+File:CSR Zhuzhou-Siemens train of Line 3, Guangzhou Metro.jpg|[[B1 (Guangzhou Metro car)|Guangzhou Metro B1]]
+File:中国南车株洲电力机车-广州地铁B型列车.JPG|Guangzhou Metro B2
+File:03x131-132 at Xiajiao Depot (02).jpg|Guangzhou Metro B4
+File:03x157-158 at Xiajiao Depot.jpg|Guangzhou Metro B10
+File:CCD5059 (B11) at Xiajiao Depot.jpg|Guangzhou Metro B11
+</gallery>
+
+== Notes ==
+{{notelist}}
+
+== References ==
+{{reflist}}
+
+{{Northern Guangdong transit}}
+{{Guangzhou and Foshan Metro lines}}
+{{Guangzhou Metro|line3=yes}}
+
+{{DEFAULTSORT:Guangzhou Metro, Line 03}}
+[[Category:Guangzhou Metro lines|03]]
+[[Category:Railway lines opened in 2005]]
+[[Category:2005 establishments in China]]
+[[Category:Airport rail links in China]]
+[[Category:1500 V DC railway electrification]]

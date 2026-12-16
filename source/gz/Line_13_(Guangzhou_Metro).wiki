@@ -1,0 +1,427 @@
+{{Short description|Line of the Guangzhou Metro}}
+{{Infobox rail line
+| box_width = 
+| name = 
+| other_name = M9 (2000 plan name)<br />M13 (2013 plan name)<br />East&ndash;West express line ({{nowrap|{{lang|zh-hans|东西快线}}}})
+| logo = GZM_Line_13_icon.svg
+| logo_width = 100px
+| color = {{rcr|GZM|13}}
+| image = Guangzhou Metro A7 train at Guanhu Depot-B 20240416.jpg
+| image_width = 300px
+| caption = A train of Guangzhou Metro Line 13
+| type = [[Rapid transit]]
+| system = {{rint|guangzhou|metro}} [[Guangzhou Metro]]
+| status = Phase 1 and Phase 2 East Section operational, Phase 2 West Section under construction
+| locale = [[Zengcheng District|Zengcheng]], [[Huangpu District, Guangzhou|Huangpu]] and [[Tianhe District|Tianhe]]<!--[[Yuexiu District|Yuexiu]], and [[Baiyun District|Baiyun]]--> districts<br />[[Guangzhou]], [[Guangdong]]
+| start = {{stl|GZM|Tianhe Park}}
+| end = {{stl|GZM|Xinsha}}
+| stations = 15
+| routes = 1
+| daily_ridership = 146,000 (2025 daily average)<ref>{{cite news | url=https://huacheng.gz-cmc.com:443/pages/2026/06/08/3b8253162b0a46e1a10becbbb0d52298.html|title=Guangzhou Metro's passenger volume increased by 4.87% year-on-year last year, with three lines experiencing double-digit growth.|publisher = Guangzhou Daily New Flower City | date = 30 August 2026 }}</ref>
+| open = {{Start date and age|2017|12|28|df=yes}}
+| close = 
+| owner = [[Guangzhou|City of Guangzhou]]
+| operator = [[Guangzhou Metro Corporation]]
+| character = 
+| stock = 
+| linelength = {{convert|36.9|km|abbr=on}}
+| tracklength = 
+| gauge = {{RailGauge|1435mm}}
+| speed = {{convert|100|km/h|abbr=on}}
+| elevation = 
+| map = {{Line 13 (Guangzhou Metro) RDT}}
+| map_state = collapsed
+}}
+{{Infobox Chinese
+|s=广州地铁13号线
+|t=廣州地鐵13號線
+|p=Guǎngzhōu Dìtiě Shísān Hào Xiàn
+<!--|y=Gwóngjāu Deihtit Yih Houh Sin-->
+<!--|gd=guong2 zeo1 déi6 tid3 yi6 hou6 xin3-->
+|j=gwong<sup>2</sup>zau<sup>1</sup> dei<sup>6</sup>tit<sup>3</sup> sap<sup>6</sup>saam<sup>1</sup> hou<sup>6</sup> sin<sup>3</sup>
+|order=st}}
+
+'''Line 13''' of the [[Guangzhou Metro]] is a [[rapid transit]] rail line in [[Guangzhou]], China. When complete, it will form the "east-west express line" complementing [[Line 3 (Guangzhou Metro)|Line 3]] which is the "north-south express line". The line will serve some of the most popular areas in Guangzhou such as Luochongwei Bus Terminal, [[Zhujiang New Town|Zhujiang New Town CBD]] and Yuancun while passing through some of the densest and most populated areas of [[Tianhe District|Tianhe]], [[Yuexiu District|Yuexiu]], and [[Liwan District|Liwan]] Districts.<ref name=":0">{{Cite web |date=2015-04-16 |title=十三号线首个地铁站东洲站封顶 |trans-title=First station of Line 13, Dongzhou, is completed |url=http://gzmtr.com/ygwm/xwzx/gsxw/201504/t20150416_39065.html |archive-url=https://web.archive.org/web/20180630000044/http://gzmtr.com/ygwm/xwzx/gsxw/201504/t20150416_39065.html |archive-date=2018-06-30 |access-date=2026-05-18 |website=Guangzhou Metro}}</ref> The first section of the line opened on 28 December 2017.
+
+==History==
+[[File:GZMTRLine13InScale.png|400px|thumb|right|Line 13 drawn to scale.]]
+{| class="wikitable" style="border-collapse: collapse; text-align: right;"
+!Segment!!Commencement!!Length!!Station(s)!!Name
+|-
+|style="text-align: left;"| Yuzhu — Xinsha
+| 28 December 2017
+| {{convert|25.61|km|mi|2|abbr=on}}
+| 11
+|style="text-align: left;"| Phase 1
+|-
+|style="text-align: left;"| Tianhe Park – Yuzhu
+| 29 September 2025
+| {{convert|8.6|km|mi|2|abbr=on}}
+| 4
+|style="text-align: left;"| Phase 2 East Section
+|}
+
+=== Planning ===
+A line resembling Line 13 first appeared in long-term planning for Guangzhou Metro in 2003, running from west to east across the city between Chatou (near Huanggang in the current plan) and Xintang.<ref>{{Cite web |date=2003-10-29 |title=广州拟建14条地铁(图) |trans-title=Guangzhou to construct 14 metro lines (image) |url=https://news.sohu.com/62/34/news214953462.shtml |access-date=2026-05-17 |website=[[Sohu]]}}</ref> It remained in long-term plans in 2007, now renamed Line 14, with construction planned to start after 2010.<ref>{{Cite web |date=2007-08-06 |title=广州中山大道有望通地铁 城市总里程达200公里 |trans-title=Zhongshan Ave, Guangzhou has hope of a metro, network to exceed 200km |url=https://news.sohu.com/20070806/n251431905.shtml |access-date=2026-05-17 |website=Sohu}}</ref>
+
+By 2009, it had been renamed again to Line 13 and the route was firming, having been extended east to Xiangjingling (present day Xinsha). The line would be constructed in sections, with the initial opening from Yuzhu to Xiangjingling.<ref>{{Cite web |date=2009-08-08 |title=广州地铁13号线:新塘到北京路只要半小时 |trans-title=Guangzhou Metro Line 13: Xintang to Beijing Rd in half an hour |url=https://finance.sina.com.cn/roll/20090808/01436589176.shtml |access-date=2026-05-17 |website=finance.sina.com.cn}}</ref> At the same time, plans formed for a branch off line 13 at Shapu (near present day Nanhai God Temple station) running to [[Port of Guangzhou|Huangpu Passenger Port]].<ref>{{Cite web |date=2008-10-31 |title=广州城区将添环状轨道线 |trans-title=Guangzhou to get a circular rail line |url=https://news.sina.com.cn/o/2008-10-31/023514656259s.shtml |access-date=2026-05-17 |website=news.sina.com.cn}}</ref>
+
+In 2012, it was considered to split Line 13 into two lines, with the western section terminating at Tangxia and the east section at Tianhe Park, and a [[cross-platform interchange]] at both stations. This was proposed to increase capacity of the eastern section, with eastbound passenger demand expected to reach 55,000 [[Passengers per hour per direction|pphpd]] in the morning peak.<ref name=":1">{{Cite web |last=Ruan |first=Ying |title=广州轨道交通13号线线路拆分方案研究--《城市轨道交通研究》2012年08期 |url=http://www.cnki.com.cn/Article/CJFDTOTAL-GDJT201208007.htm |website=www.cnki.com.cn |publisher=城市轨道交通研究 |location=上海市 |issn=1007-869X |archive-date=29 November 2014 |archive-url=https://web.archive.org/web/20141129033739/http://www.cnki.com.cn/Article/CJFDTOTAL-GDJT201208007.htm |url-status=dead}}</ref>
+
+Ultimately this split did not proceed, with Phase 1 of the line receiving approval from the Guangdong Development and Reform Commission on 16 December 2013. It would consist of 11 stations between Yuzhu and Xiangjingling, with a depot south of Guanhu. The total budget for this phase was ¥19.026b.<ref name=":02">{{Cite web |title=广东省发展改革委关于州市城市轨道交通十三号线首期工程可行性研究报告的批复|trans-title=Guangdong Development and Reform Commission approval for Guangzhou Rail Transport Line 13 Phase 1 Feasibility Report|url=https://gf.gzggzy.cn/gz1/M00/19/D3/CsUnsWDkHXmAXEIuAN_lzrd4t_w528.pdf|url-status=live|archive-url=https://web.archive.org/web/20250906214216/https://gf.gzggzy.cn/gz1/M00/19/D3/CsUnsWDkHXmAXEIuAN_lzrd4t_w528.pdf|archive-date=2025-09-06|access-date=2026-05-07|website=广州公共资源交易中心|pages=70-71}}</ref>
+
+In 2016, an "initial extension" of Line 13 west to Tianhe Park was proposed ahead of a full Phase 2, in order to reduce expected pressure on [[Line 5 (Guangzhou Metro)|Line 5]] following opening of Phase 1.<ref>{{Cite web |date=2016-11-04 |title=广州地铁13号线首期延伸线路亮相 车厢为广州最长 |trans-title=Guangzhou Metro Line 13 Initial Extension debuts, carriages to be longest in Guangzhou |url=http://gd.sina.com.cn/news/gz/2016-11-04/detail-ifxxneua4054848.shtml |access-date=2026-05-17 |website=gd.sina.com.cn}}</ref>
+
+Ultimately, this extension was folded into Phase 2 and was approved on 15 October 2017 by the Guangzhou Development and Reform Commission. This would bring the line east through the city centre to Chaoyang. Initial ridership upon the opening of both phases is expected to reach 1.2 million passengers per day.<ref>{{Cite web |title=广州市城市轨道交通第三期建设规划（2017-2023年） |url=http://www.sdpc.gov.cn/zcfb/zcfbghwb/201703/W020170323543423087180.pdf |url-status=dead |archive-url=https://web.archive.org/web/20170326141536/http://www.sdpc.gov.cn/zcfb/zcfbghwb/201703/W020170323543423087180.pdf |archive-date=26 March 2017 |website=NDRC}}</ref><ref>{{Cite web |date=16 October 2017 |title=广州地铁十三号线二期获"开工纸" 全线23站9站可换乘_南方快报_南方网 |url=http://kb.southcn.com/content/2017-10/15/content_178163653.htm |archive-url=https://web.archive.org/web/20171016071716/http://kb.southcn.com/content/2017-10/15/content_178163653.htm |archive-date=16 October 2017 |url-status=dead}}</ref>
+
+=== Construction ===
+
+==== Phase 1 ====
+The first tunnel section of Line 13 was completed on 4 August 2016.<ref>{{Cite web |last=孙学鹏 |date=2016-08-11 |title=中铁一局施工 广州地铁十三号线全线首条盾构区间双线贯通 |trans-title=China Railway Department 1 finishes first tunnel boring section of Line 13 |url=http://www.crfeb.com.cn/1j/_43/142673/index.html |access-date=2026-05-17 |website=中铁一局集团有限公司}}</ref>
+
+The first station structure to be completed was Dongzhou (final name Baijiang) on 15 April 2015.<ref name=":0" /> The last was Nangang on 28 February 2017.<ref>{{Cite web |date=2017-02-28 |title=十三号线首期最后一座车站28日封顶 |trans-title=Last station structure of Line 13 Phase 1 completed on the 28th |url=http://www.gzmtr.com/ygwm/xwzx/gsxw/201702/t20170228_50042.html |archive-url=https://web.archive.org/web/20170302033637/http://www.gzmtr.com/ygwm/xwzx/gsxw/201702/t20170228_50042.html |archive-date=2017-03-02 |access-date=2026-05-17 |website=www.gzmtr.com}}</ref>
+
+Phase 1 opened for passenger service on 28 December 2017.<ref>{{Cite web |date=2017-12-27 |title=最快时速100公里！广州地铁13号线28日开通运营 |trans-title=Max speed of 100km/h! Guangzhou Metro Line 13 opens on the 28th |url=https://www.cnr.cn/gd/gdkx/20171227/t20171227_524077892_1.shtml |access-date=2026-05-17 |website=www.cnr.cn}}</ref>
+
+==== Phase 2 ====
+Tianhe Park station started construction on 26 December 2017, marking the start of construction for Phase 2.<ref>{{Cite web |date=2017-12-27 |title=穗十三号线天河公园站动工 将成亚洲最大在建地铁站 |trans-title=Work starts on Tianhe Park on Line 13, to be Asia's largest metro station |url=http://gd.sina.com.cn/news/qy/2017-12-27/detail-ifypyuvc5822074.shtml |access-date=2026-05-18 |website= |publisher=Guangzhou Daily |via=Sina Guangdong}}</ref> Both tunnels between here and Baimagang were completed in June 2020, making it the first tunnel section of Phase 2 to be completed.<ref>{{Cite web |last=刘德智 |last2=陈虎辉 |date=2020-06-09 |title=直击新线{{!}} 首个区间隧道双线贯通，十三号线二期进度有更新 |url=https://mp.weixin.qq.com/s/w_QMjhKCvV3ZzXXSs6UKyg |access-date=2026-05-18 |publisher=Guangzhou Metro |via=WeChat}}</ref> On 30 December 2020, the main structure of Qingfeng station was completed, the first on Phase 2.<ref>{{Cite web |last=陈虎辉 |last2=郭胄 |date=2020-12-31 |title=直击新线 {{!}} 2020年结束前夕，这条线首座车站封顶了！ |trans-title=This line's first station is completed before the end of the year! |url=https://mp.weixin.qq.com/s/-Sty7cFMeAO1yGaUx6BYww |access-date=2026-05-18 |publisher=Guangzhou Metro |via=WeChat}}</ref> All tunnelling had been completed by September 2024.<ref>{{Cite news |last=李天研 |date=2024-09-01 |title=地铁十三号线二期全线“洞通” |url=https://huacheng.gz-cmc.com/pages/2024/09/01/SF12544040bc586c346c5f4faeb6ca5c.html |access-date=2026-05-18 |work=Guangzhou Daily}}</ref>
+
+By August 2025, a section of Phase 2 (Tianhe Park - Yuzhu) had begun trial operation. Trains were running the full length between Tianhe Park and Xinsha, but only taking passengers on the Phase 1 section east of Yuzhu.<ref>{{Cite news |last=许婉婕 |date=2024-08-07 |title=广州地铁十三号线二期今年将开通鱼珠至天河公园段 |trans-title=Guangzhou Metro Line 13 Phase 2 Yuzhu - Tianhe Park section will open this year |url=https://www.xkb.com.cn/articleDetail/424764 |access-date=2026-05-18 |work=新快报}}</ref> This section opened for passengers on 29 September 2025.<ref name="phase2A">{{Cite news |title=广州地铁官宣：3条（段）城际铁路2条（段）地铁9月29日开通 |trans-title=Guangzhou Metro officially announced: 3 intercity railway lines (sections) and 2 subway lines (sections) will open on 29 September |url=https://huacheng.gz-cmc.com/pages/2025/09/28/fc77b1e9a9a64973a5cb609eb8197e2d.html |author=李天研 |work=[[Guangzhou Daily]] |date=28 September 2025 |access-date=28 September 2025 |archive-url=https://archive.today/20250928092051/https://huacheng.gz-cmc.com/pages/2025/09/28/fc77b1e9a9a64973a5cb609eb8197e2d.html |archive-date=28 September 2025}}</ref>
+
+==Stations==
+;Legend:
+{{Color box|lightgray|border=darkgray}} - Stations under construction
+
+{| class="wikitable"
+! rowspan="2" colspan="2" | Station<br />No.
+! colspan="2" | Station name
+! rowspan="2" | Connections
+! rowspan="2" | Future Connections
+! colspan="2" rowspan="2" | Distance<br />{{small|km}}
+! rowspan="2" | Location
+|-
+! {{small|English}}
+! {{small|Chinese}}
+|- style = "background:#{{rcr|GZM|13}}; height: 2pt"
+| colspan = "9" |
+|-bgcolor="lightgrey"
+|{{Guangzhou Metro Station Numbering|13|01|uc=1}}
+|style="background:#ffffff;" rowspan="3"|
+|{{stl|GZM|Yagang}}
+|{{large|{{lang|zh-cn|鸦岗}}}}
+|
+|
+|
+|
+|rowspan="7" |[[Baiyun District, Guangzhou|Baiyun]]
+|-bgcolor="lightgrey"
+|{{Guangzhou Metro Station Numbering|13|02|uc=1}}
+|{{stl|GZM|Qingfeng}}
+|{{large|{{lang|zh-cn|庆丰}}}}
+|
+|
+|
+|
+|-bgcolor="lightgrey"
+|{{Guangzhou Metro Station Numbering|13|03|uc=1}}
+|{{stl|GZM|Huanggang}}
+|{{large|{{lang|zh-cn|凰岗}}}}
+|
+|
+|
+|
+|-bgcolor="lightgrey"
+|{{Guangzhou Metro Station Numbering|13|04|uc=1}}
+|style="background:#98fb98;"|
+|{{stl|GZM|Xizhou}}
+|{{large|{{lang|zh-cn|西洲}}}}
+|{{rint|guangzhou|12}} {{Guangzhou Metro Station Numbering|12|03}}
+|
+|
+|
+|-bgcolor="lightgrey"
+|{{Guangzhou Metro Station Numbering|13|05|uc=1}}
+|style="background:#ffffff;" rowspan="4"|
+|{{stl|GZM|Chalong}}
+|{{large|{{lang|zh-cn|槎龙}}}}
+|
+|
+|
+|
+|-bgcolor="lightgrey"
+|{{Guangzhou Metro Station Numbering|13|06|uc=1}}
+|{{stl|GZM|Songzhou}}
+|{{large|{{lang|zh-cn|松洲}}}}
+|
+|
+|
+|
+|-bgcolor="lightgrey"
+|{{Guangzhou Metro Station Numbering|13|07|uc=1}}
+|{{stl|GZM|Luochongwei}}
+|{{large|{{lang|zh-cn|罗冲围}}}}
+|
+|
+|
+|
+|-bgcolor="lightgrey"
+|{{Guangzhou Metro Station Numbering|13|08|uc=1}}
+|{{stl|GZM|Xichang}}
+|{{large|{{lang|zh-cn|西场}}}}
+|{{rint|guangzhou|5}} {{Guangzhou Metro Station Numbering|5|04}}
+|
+|
+|
+|rowspan="2" |[[Liwan District, Guangzhou|Liwan]]
+|-bgcolor="lightgrey"
+|{{Guangzhou Metro Station Numbering|13|09|uc=1}}
+|style="background:#edce9c"|
+|{{stl|GZM|Caihong Bridge}}
+|{{large|{{lang|zh-cn|彩虹桥}}}}
+|{{rint|guangzhou|8}} {{Guangzhou Metro Station Numbering|8|11}} {{rint|guangzhou|11}} {{Guangzhou Metro Station Numbering|11|16}}
+|{{rint|guangzhou|22|na}}
+|
+|
+|-bgcolor="lightgrey"
+|{{Guangzhou Metro Station Numbering|13|10|uc=1}}
+|style="background:#0e38a0;"|
+|{{stl|GZM|Sun Yat-sen Memorial Hall}}
+|{{large|{{lang|zh-cn|纪念堂}}}}
+|{{rint|guangzhou|2}} {{Guangzhou Metro Station Numbering|2|14}} 
+|{{rint|guangzhou|24|na}}
+|
+|
+|rowspan="5" |[[Yuexiu District, Guangzhou|Yuexiu]]
+|-bgcolor="lightgrey"
+|{{Guangzhou Metro Station Numbering|13|11|uc=1}}
+|style="background:#ee3511;"|
+|{{stl|GZM|Cangbian Road}}
+|{{large|{{lang|zh-cn|仓边路}}}}
+|
+|
+|
+|
+|-bgcolor="lightgrey"
+|{{Guangzhou Metro Station Numbering|13|12|uc=1}}
+|style="background:#d7d3c8;"|
+|{{stl|GZM|Jianshe 6th Road}}
+|{{large|{{lang|zh-cn|建设六马路}}}}
+|{{stl|GZM|Taojin}}: {{rint|guangzhou|5}} {{Guangzhou Metro Station Numbering|5|08}} 
+|{{rint|guangzhou|12|na}} {{Guangzhou Metro Station Numbering|12|14|uc=1}}
+|
+|
+|-bgcolor="lightgrey"
+|{{Guangzhou Metro Station Numbering|13|13|uc=1}}
+|style="background:#d95fc9;"|
+|{{stl|GZM|Zhixin}}
+|{{large|{{lang|zh-cn|执信}}}}
+|
+|
+|
+|
+|-bgcolor="lightgrey"
+|{{Guangzhou Metro Station Numbering|13|14|uc=1}}
+|style="background:#f17e18;"|
+|{{stl|GZM|Meidong Road}}
+|{{large|{{lang|zh-cn|梅东路}}}}
+|
+|
+|
+|
+|-bgcolor="lightgrey"
+|{{Guangzhou Metro Station Numbering|13|15|uc=1}}
+|style="background:#ffffff;" rowspan="4"|
+|{{stl|GZM|Huacheng Square North}}
+|{{large|{{lang|zh-cn|花城广场北}}}}
+|OSI: <br>{{rint|guangzhou|APM}} (via [[Huangpu Dadao station|Huangpu Dadao]] {{Guangzhou Metro Station Numbering|APM|06}})
+|
+|
+|
+|rowspan="5" |[[Tianhe, Guangzhou|Tianhe]]
+|-bgcolor="lightgrey"
+|{{Guangzhou Metro Station Numbering|13|16|uc=1}}
+|{{stl|GZM|Xiancun}}
+|{{large|{{lang|zh-cn|冼村}}}}
+|{{rint|guangzhou|18}} {{Guangzhou Metro Station Numbering|18|08}}
+|
+|
+|
+|-bgcolor="lightgrey"
+|{{Guangzhou Metro Station Numbering|13|17|uc=1}}
+|{{stl|GZM|Shipai South}}
+|{{large|{{lang|zh-cn|石牌南}}}}
+|
+|
+|
+|
+|-bgcolor="lightgrey"
+|{{Guangzhou Metro Station Numbering|13|18|uc=1}}
+|{{stl|GZM|Jinan University}}
+|{{large|{{lang|zh-cn|暨大}}}}
+|
+|
+|
+|
+|-bgcolor="lightgrey"
+|{{Guangzhou Metro Station Numbering|13|19|uc=1}}
+|style="background:#3ee26a;"|
+|{{stl|GZM|Yuancun Shanding}}
+|{{large|{{lang|zh-cn|员村山顶}}}}
+|
+|
+|
+|
+|- style = "background:#{{rcr|GZM|13}}; height: 2pt"
+| colspan = "9" | 
+|-
+|{{Guangzhou Metro Station Numbering|13|20}}
+|style="background:#c3c6c6;"|
+|{{stl|GZM|Tianhe Park}}
+|{{large|{{lang|zh-cn|天河公园}}}}
+|{{rint|guangzhou|11}} {{Guangzhou Metro Station Numbering|11|04}} {{rint|guangzhou|21}} {{Guangzhou Metro Station Numbering|21|02}}
+|
+|
+|
+| rowspan="4" |[[Tianhe, Guangzhou|Tianhe]]
+|-
+|{{Guangzhou Metro Station Numbering|13|21}}
+|style="background:#ffffff;"|
+|{{stl|GZM|Tangxia}}
+|{{large|{{lang|zh-cn|棠下}}}}
+|
+|
+|
+|
+|-
+|{{Guangzhou Metro Station Numbering|13|22}}
+|style="background:#00aacc;"|
+|{{stl|GZM|Chebei}}
+|{{large|{{lang|zh-cn|车陂}}}}
+|{{rint|guangzhou|4}} {{Guangzhou Metro Station Numbering|4|23}}
+|
+|
+|
+|-
+|{{Guangzhou Metro Station Numbering|13|23}}
+|style="background:#d40e2f"|
+|{{stl|GZM|Tianhe Zhucun}}
+|{{large|{{lang|zh-cn|天河珠村}}}}
+|
+|
+|
+|-
+|{{Guangzhou Metro Station Numbering|13|24}}
+|style="background:#f0e68c"|
+|{{stl|GZM|Yuzhu}}
+|{{large|{{lang|zh-cn|鱼珠}}}}
+|{{rint|guangzhou|5}} {{Guangzhou Metro Station Numbering|5|21}}
+|
+|0.00
+|0.00
+| rowspan="6" |[[Huangpu, Guangzhou|Huangpu]]
+|-
+|{{Guangzhou Metro Station Numbering|13|25}}
+|rowspan="2" style="background:#b5d4db"|
+|{{stl|GZM|Yufengwei}}
+|{{large|{{lang|zh-cn|裕丰围}}}}
+|{{rint|guangzhou|7}} {{Guangzhou Metro Station Numbering|7|13}}
+|
+|2.64
+|2.64
+|-
+|{{Guangzhou Metro Station Numbering|13|26}}
+|{{stl|GZM|Shuanggang}}
+|{{large|{{lang|zh-cn|双岗}}}}
+|{{rint|bus|rapid|link=Guangzhou Bus Rapid Transit}} [[Guangzhou Bus Rapid Transit|GBRT]]
+|
+|2.23
+|4.87
+|-
+|{{Guangzhou Metro Station Numbering|13|27}}
+|style="background:#cf0a2c"|
+|{{stl|GZM|Nanhai God Temple}}
+|{{large|{{lang|zh-cn|南海神庙}}}}
+|{{rint|bus|rapid|link=Guangzhou Bus Rapid Transit}} [[Guangzhou Bus Rapid Transit|GBRT]]
+|
+|2.61
+|7.48
+|-
+|{{Guangzhou Metro Station Numbering|13|28}}
+|rowspan="7" style="background:#b5d4db"|
+|[[Xiayuan station (Guangzhou Metro)|Xiayuan]]
+|{{large|{{lang|zh-cn|夏园}}}}
+|{{rint|guangzhou|5}} {{Guangzhou Metro Station Numbering|5|27}}<br>{{rint|bus|rapid|link=Guangzhou Bus Rapid Transit}} [[Guangzhou Bus Rapid Transit|GBRT]]
+|
+|2.18
+|9.66
+|-
+|{{Guangzhou Metro Station Numbering|13|29}}
+|{{stl|GZM|Nangang}}
+|{{large|{{lang|zh-cn|南岗}}}}
+|
+|
+|2.88
+|12.54
+|-
+|{{Guangzhou Metro Station Numbering|13|30}}
+|{{stl|GZM|Shacun}}
+|{{large|{{lang|zh-cn|沙村}}}}
+|
+|
+|3.63
+|16.17
+|rowspan="5"|[[Zengcheng, Guangzhou|Zengcheng]]
+|-
+|{{Guangzhou Metro Station Numbering|13|31}}
+|{{stl|GZM|Baijiang}}
+|{{large|{{lang|zh-cn|白江}}}}
+|
+|
+|3.27
+|19.44
+|-
+|{{Guangzhou Metro Station Numbering|13|32}}
+|{{stl|GZM|Xintang}}
+|{{large|{{lang|zh-cn|新塘}}}}
+|{{rint|cn|rail|link=Xintang South railway station}} {{rint|CN|PRDIR}} [[Xintang South railway station|NUQ]] {{rint|PRD|SS}}
+|
+|1.44
+|20.88
+|-
+|{{Guangzhou Metro Station Numbering|13|33}}
+|{{stl|GZM|Guanhu}}
+|{{large|{{lang|zh-cn|官湖}}}}
+|
+|
+|3.41
+|24.29
+|-
+|{{Guangzhou Metro Station Numbering|13|34}}
+|{{stl|GZM|Xinsha}}
+|{{large|{{lang|zh-cn|新沙}}}}
+|
+|
+|1.32
+|25.61
+|- style = "background:#{{rcr|GZM|13}}; height: 2pt"
+| colspan = "9" |
+|}
+
+== Rolling stock ==
+During initial planning, Line 13 considered the use of 4 car L-type [[light metro]] trains for operation. However, severe congestion issues appeared just after the opening of [[Line 3 (Guangzhou Metro)|Line 3]], which only uses low capacity 3 car Type B trains and [[Line 6 (Guangzhou Metro)|Line 6]] which uses even lower capacity 4 car Type L light metro trains, prompted heavy public criticism.{{Citation needed|date=May 2026}}
+
+By 2013, plans had changed. With a predicted daily ridership of 1.44m when complete<ref name=":0" />, the approval for Phase 1 specified 8 car type A trains with a maximum speed of {{Convert|100|km/h|mph|abbr=on}} and 1500V DC overhead wires. Seventeen trains would initially be needed.<ref name=":02" /> [[CRRC Dalian]] won the ¥740m contract to build the trains<ref>{{Cite web |title=地铁13号线将开通 成广州迄今载客量最大列车 - 新华网广东频道 |url=http://www.gd.xinhuanet.com/newscenter/2015-10/10/c_1116776375.htm |archive-url=https://web.archive.org/web/20170104000842/http://www.gd.xinhuanet.com/newscenter/2015-10/10/c_1116776375.htm |archive-date=2017-01-04 |access-date=2026-05-17 |website=www.gd.xinhuanet.com}}</ref>, with the first two handed over to Guangzhou Metro on 18 May 2017.<ref>{{Cite web |date=2017-05-19 |title=“巨无霸”广州地铁13号线一期有望今年底开通 |url=http://news.ycwb.com/2017-05/19/content_24859947.htm |archive-url=https://web.archive.org/web/20170519062138/http://news.ycwb.com/2017-05/19/content_24859947.htm |archive-date=2017-05-19 |access-date=2026-05-17 |website=news.ycwb.com}}</ref>
+
+In 2020, CRRC Dalian won another ¥2.5b to build another 42 trains in preparation for Phase 2.<ref>{{Cite web |date=2020-07-20 |title=中国中车大连机车获25亿元广州地铁订单 |url=https://www.chinanews.com.cn/cj/2020/07-20/9243317.shtml |access-date=2026-05-17 |website=www.chinanews.com.cn}}</ref> These trains are identical to the first batch from the exterior, but feature new [[Permanent magnet motor|permanent magnet motors]] and upgraded [[Liquid-crystal display|LCD]] passenger information screens. The first train arrived at Huanggang depot in May 2026.<ref>{{Cite web |last=李岩 |date=2026-05-13 |title=入库成功！这个新线停车场迎来首列车 |url=https://mp.weixin.qq.com/s/T2A_euTAKM-dxTMDaidycA |publisher=Guangzhou Metro |via=WeChat}}</ref>
+
+==References==
+{{Reflist}}
+
+{{Northern Guangdong transit}}
+{{Guangzhou and Foshan Metro lines}}
+{{Guangzhou Metro|line13=yes}}
+
+{{DEFAULTSORT:Guangzhou Metro, Line 13}}
+[[Category:Guangzhou Metro lines|13]]
+[[Category:Railway lines opened in 2017]]
+[[Category:2017 establishments in China]]

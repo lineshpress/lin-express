@@ -1,0 +1,277 @@
+{{Short description|Metro line in Shenzhen, China}}
+{{Infobox rail line
+| name                            = 
+| logo                            = ShenzhenMetroLine12.svg
+| logo_width                      = 100px
+| color                           = {{rcr|SZM|12}}
+| mapcolor                        = {{rcb|SZM|12|box}} [[Lavender (color)|Lavender ]] (#{{rcr|SZM|12}})
+| image                           = 南山站12号线南下月台.jpg
+| caption                         = [[Nanshan station]]
+| type                            = [[Rapid transit]]
+| system                          = [[Shenzhen Metro]]
+| status                          = Operational
+| locale                          = [[Shenzhen]], [[China]]
+| start                           = {{stl|SZM|Zuopaotai East}}
+| end                             = {{stl|SZM|Songgang}}
+| stations                        = 39
+| open                            = {{Start date and age|2022|11|28|df=y}}
+| operator                        = SZMC (Shenzhen Metro Group)
+| character                       = Underground
+| depot                           = 
+| stock                           = 
+| linelength                      = {{cvt|48.59|km|mi|1|abbr=on}}
+| tracklength                     = 
+| tracks                          = 2
+| gauge                           = {{RailGauge|sg|allk=on}}
+| electrification                 = {{1,500 V DC}} ([[Overhead lines]])
+| speed                           = {{cvt|80|km/h|abbr=on}}
+| elevation                       = 
+| website                         = 
+| map                             = {{Line 12 (Shenzhen Metro) RDT}}
+| map_state                       = collapsed
+}}
+
+[[File:202111212 深圳地铁12号线列车 浦镇测试.jpg|thumb|Line 12 train]]
+'''Line 12''' of the [[Shenzhen Metro]] is one of the four new metro lines of Phase IV expansion in the Chinese city of [[Shenzhen]].<ref>{{Cite news |last=Zhang |first=Qian |date=9 February 2017 |title=Work on 4 New Metro Lines to Start This Year |language=en |work=Shenzhen Daily |url=http://www.szdaily.com/content/2017-02/09/content_15227355.htm |access-date=9 February 2017}}</ref> Its construction began in 2017 and it opened on 28 November 2022.<ref>{{Cite web |last=McGeary |first=Kevin |date=12 August  2013 |title=Metro Lines to Connect with Dong Guan and Hui Zhou |url=https://thenanfang.com/sz-metro-lines-to-connect-with-both-dongguan-and-huizhou/ |archive-url=https://web.archive.org/web/20170211081355/https://thenanfang.com/sz-metro-lines-to-connect-with-both-dongguan-and-huizhou/ |archive-date=2017-02-11 |access-date=9 February 2017 |website=The Nanfang |language=en}}</ref> The line uses six car type A trains and runs north to south on the east banks of the Pearl River Delta.<ref name="Sina 2018">{{Cite web |date=2018-01-09 |title=Shēnzhèn dìtiě 12, 13, 14, 16 děng 5 tiáo xiàn míngtiān kāigōng, 5 nián jiànchéng |script-title=zh:深圳地铁12、13、14、16等5条线明天开工，5年建成 |url=http://news.sina.com.cn/o/2018-01-09/doc-ifyqinzt0992891.shtml |access-date=2018-03-07 |website=news.sina.com.cn |language=zh}}</ref>
+
+==History==
+===Timeline===
+{| class="wikitable" style="border-collapse: collapse; text-align: right;"
+!Segment!!Commencement!!Length!!Station(s)!!Name
+|-
+|style="text-align: left;"| Zuopaotai East — Waterlands Resort East
+| 28 November 2022
+| {{cvt|40.56|km|mi|2|abbr=on}}<ref name=SZ12-P1/>
+| 33
+|style="text-align: left;"| Phase 1
+|-
+|style="text-align: left;"| Waterlands Resort East — Songgang
+| 28 December 2024
+| {{cvt|8.16|km|mi|2|abbr=on}}
+| 6
+|style="text-align: left;"| Phase 2 (north extension)
+|}
+
+==Stations==
+Phase 1 of Line 12 starts at {{stl|SZM|Zuopaotai East}} in [[Shekou]], [[Nanshan District, Shenzhen|Nanshan District]] at the South west end of Shenzhen and ends at {{stl|SZM|Waterlands Resort East}} in Shajing, [[Bao'an District]] in the northwest end of Shenzhen.<ref>{{Cite web |title=Shenzhen metro official website |url=http://www.szmc.net/page/en/index.html |access-date=9 February 2017 |website=www.szmc.net}}</ref> Phase 1 of the line is 40.56 km in length with 33 stations.<ref name=SZ12-P1>{{cite web|url=https://sz.oeeee.com/html/202211/03/1299173.html|date=2022-11-03|title=深圳地铁12号线预计11月底开通运营|quote=深圳地铁12号线线路全长约40.56公里，南起左炮台站，北至海上田园东站|archive-url=https://web.archive.org/web/20221105104036/https://sz.oeeee.com/html/202211/03/1299173.html|archive-date=2022-11-05}}</ref>  Phase 2 to {{stl|SZM|Songgang}} adds 6 stations north of Waterlands Resort East and extends the line to [[Line 6 (Shenzhen Metro)|Line 6]] and [[Line 11 (Shenzhen Metro)|Line 11]]. The extension is 8.16 km in length and opened on 28 December 2024.
+{| class="wikitable"
+! colspan="2" | Station name
+! rowspan="2" | Connections
+! rowspan="2" | Nearby bus stops
+! rowspan="2" | Location
+|-
+! {{small|English}}
+! {{small|Chinese}}
+|- style="background:#{{rcr|SZM|12}}; height: 2pt"
+| colspan="7" |
+|-
+|{{stl|SZM|Zuopaotai East}}
+|{{large|{{lang|zh-cn|左炮台东}}}}
+|
+|{{small|70 M400}}
+|rowspan="12"| [[Nanshan District, Shenzhen|Nanshan]]
+|-
+|{{stl|SZM|Taiziwan}}
+|{{large|{{lang|zh-cn|太子湾}}}}
+|
+|{{small|M105 M448}}
+|-
+|{{stl|SZM|Sea World}}
+|{{large|{{lang|zh-cn|海上世界}}}}
+|{{rint|shenzhen|2}} {{rint|shenzhen|8|}}
+|{{small|37 113 122 204 226 B607 M105 M106 M133 M400 M409 M430 M448 M493 M519 M527}}
+|-
+|{{stl|SZM|Huaguoshan}}
+|{{large|{{lang|zh-cn|花果山}}}}
+|
+|{{small|113 M133 M241 M409 M448 M493 M527}}
+|-
+|{{stl|SZM|Sihai}}
+|{{large|{{lang|zh-cn|四海}}}}
+|{{rint|shenzhen|15|na}}
+|{{small|113 122 204 B605 B817 M106 M133 M241 M400 M409 M448 M484 M527}}
+|-
+|{{stl|SZM|Nanyou}}
+|{{large|{{lang|zh-cn|南油}}}}
+|{{rint|shenzhen|9}}
+|{{small|113 122 226 328 M106 M133 M242 M398 M448 M467 M506 M527}}
+|-
+|{{stl|SZM|Nanguang}}
+|{{large|{{lang|zh-cn|南光}}}}
+|
+|{{small|74 204 369 B615 E3 M105 M241 M372 M483 M506 N4}}
+|-
+|{{stl|SZM|Nanshan}}
+|{{large|{{lang|zh-cn|南山}}}}
+|{{rint|shenzhen|11}}
+|{{small|58 74 204 369 377 E3 M105 M182 M222 M241 M347 M372 M463 M483 M506 M562 N4}}
+|-
+|{{stl|SZM|Taoyuan}}
+|{{large|{{lang|zh-cn|桃园}}}}
+|{{rint|shenzhen|1}}
+|{{small|58 74 204 223 226 234 337 369 E3 M176 M182 M222 M241 M242 M349 M372 M463 M479 M492 M562 N4 NM242}}
+|-
+|{{stl|SZM|Nantou Ancient City}}
+|{{large|{{lang|zh-cn|南头古城}}}}
+|{{rint|shenzhen|20|na}}
+|{{small|21 22 42 122 201 204 320 323 324 328 337 338 395 M176 M191 M194 M200 M241 M349 M358 M364 M413 M435 M463 M492 M506 M527 M530 N4 Peak-express 32（高快32）Peak-time 62（高峰62）Charming-Bay-Area Line（魅力湾区线）}}
+|-
+|{{stl|SZM|Zhongshan Park}}
+|{{large|{{lang|zh-cn|中山公园}}}}
+|
+|{{small|21 22 37 122 201 206 324 B627 M176 M241 M298 M349 M475 M492 M506 Peak-time 62（高峰62）}}
+|-
+|{{stl|SZM|Tongle South}}
+|{{large|{{lang|zh-cn|同乐南}}}}
+|
+|{{small|M245 M249 M349}}
+|-
+|{{stl|SZM|Xin'an Park}}
+|{{large|{{lang|zh-cn|新安公园}}}}
+|
+|{{small|605 606 615 718 B832 B904 M206 M245 M246 M349 M377 M469 M550 Peak-time 172（高峰172）}}
+|rowspan="28"| [[Bao'an District|Bao'an]]
+|-
+|{{stl|SZM|Lingzhi}}
+|{{large|{{lang|zh-cn|灵芝}}}}
+|{{rint|shenzhen|5}}
+|{{small|395 606 610 615 629 B831 B832 E23 M182 M197 M245 M249 M250 M313 M378 M393 M395 M518 Peak-express 33（高快33）Peak-time 121（高峰121）}}
+|-
+|{{stl|SZM|Shangchuan}}
+|{{large|{{lang|zh-cn|上川}}}}
+|
+|{{small|395 603 615 629 704 718 B831 M182 M197 M245 M246 M250 M259 M313 M379 M382 M393 M469 M518 M560}}
+|-
+|{{stl|SZM|Liutang}}
+|{{large|{{lang|zh-cn|流塘}}}}
+|{{rint|shenzhen|15|na}}
+|{{small|606 718 B864 M131 M250 M259 M313 M376 M393}}
+|-
+|{{stl|SZM|Bao'an Passenger Transport Terminal}}
+|{{large|{{lang|zh-cn|宝安客运站}}}}
+|
+|{{small|395 603 605 606 718 B834 B864 M131 M191 M209 M235 M241 M242 M250 M313 M375 M393 M528 Peak-express 29（高快29）Peak-express 47（高快47）Peak-time 179（高峰179）}}
+|-
+|{{stl|SZM|Baotian 1st Road}}
+|{{large|{{lang|zh-cn|宝田一路}}}}
+|
+|{{small|395 603 606 704 707 E36 M210 M250 M350 M355 Peak-express 32（高快32）Peak-express 47（高快47）}}
+|-
+|{{stl|SZM|Pingluan Hill}}
+|{{large|{{lang|zh-cn|平峦山}}}}
+|
+|{{small|395 603 707 E36 M210 M246 M250 M350 M355}}
+|-
+|{{stl|SZM|Xixiang Taoyuan}}
+|{{large|{{lang|zh-cn|西乡桃源}}}}
+|
+|{{small|395 603 707 E23 E36 M210 M250 M350 M355 M358 M470 Peak-express 32（高快32）Peak-express 47（高快47）}}
+|-
+|{{stl|SZM|Zhongwu South}}
+|{{large|{{lang|zh-cn|钟屋南}}}}
+|
+|{{small|B965 M179 M246 M350 M511 M558}}
+|-
+|{{stl|SZM|Huangtian}}
+|{{large|{{lang|zh-cn|黄田}}}}
+|
+|{{small|337 362 629 B836 E16 E40 M246 M335 M350 M395 M413 M435 M511 M522 M531 Peak-express 29（高快29）Peak-time 121（高峰121）}}
+|-
+|{{stl|SZM|Xingwei}}
+|{{large|{{lang|zh-cn|兴围}}}}
+|
+|{{small|337 362 629 B827 B875 B929 E16 E40 M335 M350 M395 M413 M435 M531 Peak-express 29（高快29）Peak-time 121（高峰121）}}
+|-
+|{{stl|SZM|Airport East}}
+|{{large|{{lang|zh-cn|机场东}}}}
+|{{rint|shenzhen|1}} {{rint|shenzhen|20|na}}
+|{{small|338 615 B875 B929 M237 M291 M331 M332 M334 M351 M370 M387 M395 M419 M472 M530 M531}}
+|-
+|{{stl|SZM|Fuwei}}
+|{{large|{{lang|zh-cn|福围}}}}
+|
+|{{small|338 615 B875 B929 M237 M291 M331 M334 M351 M371 M387 M419 M472 M530}}
+|-
+|{{stl|SZM|Huaide}}
+|{{large|{{lang|zh-cn|怀德}}}}
+|
+|{{small|615 B635 B875 M159 M251 M310 M514 M530 M531}}
+|-
+|{{stl|SZM|Fuyong}}
+|{{large|{{lang|zh-cn|福永}}}}
+|{{rint|shenzhen|11}}
+|{{small|338 B635 B929 M159 M236 M237 M251 M252 M291 M310 M331 M351 M387 M395 M472 M514}}
+|-
+|{{stl|SZM|Qiaotou West}}
+|{{large|{{lang|zh-cn|桥头西}}}}
+|
+|{{small|M251}}
+|-
+|{{stl|SZM|Fuhai West}}
+|{{large|{{lang|zh-cn|福海西}}}}
+|{{rint|cn|rail|link=Fuhai West railway station}} [[Fuhai West railway station|FHA]]
+|{{small|615 B892 B893 M159 M236 M237 M252 M310 M331 M515 M536}}
+|-
+|{{stl|SZM|Shenzhen World}}
+|{{large|{{lang|zh-cn|国展}}}}
+|{{rint|shenzhen|20}}
+|{{small|615 B892 M515}}
+|-
+|{{stl|SZM|Shenzhen World North}}
+|{{large|{{lang|zh-cn|国展北}}}}
+|{{rint|shenzhen|20}}
+|{{small|B892 M515 Peak-time 81（高峰81）}}
+|-
+|{{stl|SZM|Waterlands Resort South}}
+|{{large|{{lang|zh-cn|海上田园南}}}}
+|
+|
+|-
+|{{stl|SZM|Waterlands Resort East}}
+|{{large|{{lang|zh-cn|海上田园东}}}}
+|
+|{{small|337 652 779 M331 M351}}
+|-
+|{{stl|SZM|Haoxiang}}
+|{{large|{{lang|zh-cn|蚝乡}}}}
+|
+|{{small|650}}
+|-
+|{{stl|SZM|Shahao}}
+|{{large|{{lang|zh-cn|沙蚝}}}}
+|
+|{{small|337 652 M179}}
+|-
+|{{stl|SZM|Shajing Ancient Market}}
+|{{large|{{lang|zh-cn|沙井古墟}}}}
+|
+|{{small|M159}}
+|-
+|{{stl|SZM|Buchong}}
+|{{large|{{lang|zh-cn|步涌}}}}
+|
+|{{small|652 M184}}
+|-
+|{{stl|SZM|Langxia}}
+|{{large|{{lang|zh-cn|朗下}}}}
+|
+|{{small|Dongguan 289（莞289）}}
+|-
+|{{stl|SZM|Songgang}}
+|{{large|{{lang|zh-cn|松岗}}}}
+|{{rint|shenzhen|6}} {{rint|shenzhen|11}}
+|{{small|B900 B933 B941 B980 M178 M255 M291 M490 M494 M512 M513}}
+|- style="background:#{{rcr|SZM|12}}; height: 2pt"
+| colspan="7" |
+|}
+
+==References==
+{{Reflist}}
+{{Shenzhen Metro}}
+{{Shenzhen Metro stations|line12=yes}}
+
+[[Category:Shenzhen Metro lines]]
+[[Category:Railway lines opened in 2022]]
+[[Category:2022 establishments in China]]
+[[Category:Airport rail links in China]]
+{{PRChina-metro-stub}}

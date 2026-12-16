@@ -1,0 +1,203 @@
+{{Short description|Metro line in Shenzhen, China}}
+{{Infobox rail line
+| name                            = 
+| other_name                      = Fuyong line<br>({{lang-zh|s=福永线|t=福永線|p=Fúyǒng xiàn|j=fuk1 wing5 sin3|labels=no}})
+| native_name                     = {{lang-zh|first=s|s=二十号线|t=二十號線|p=Èrshí hào xiàn|j=ji6 sap6 hou6 sin3|labels=no}}
+| logo                            = ShenzhenMetroLine20.svg
+| logo_width                      = 100px
+| color                           = {{rcr|SZM|20}}
+| mapcolor                        = {{rcb|SZM|20|box}} [[Cyan]] (#{{rcr|SZM|20}})
+| image                           = 深圳地铁20号线会展城站站台与列车_2022-01-01.jpg
+| type                            = [[Rapid transit]]
+| system                          = [[Shenzhen Metro]]
+| status                          = Operational
+| locale                          = [[Shenzhen]], [[China]]
+| start                           = {{stl|SZM|Convention & Exhibition City}}
+| end                             = {{stl|SZM|Airport North}}
+| stations                        = 5 (Phase 1)
+| operator                        = SZMC (Shenzhen Metro Group)
+| character                       = Underground
+| stock                           = CRRC Changchun (2001-2009) (Type A, 8 cars)
+| owner                           = Shenzhen Metro Group
+| linelength                      = {{convert|8.43|km|mi|2|abbr=on}} (Phase 1)<ref name=sz202004>{{cite web|url=http://sz.people.com.cn/n2/2020/0411/c202846-33941491.html|date=2020-04-11|title=深圳地铁四期建设规划调整方案获批}}</ref>
+| tracklength                     = 
+| tracks                          = [[Double-track railway|Double-track]]
+| gauge                           = {{Gauge|sg|allk=on}}
+| electrification                 = {{1,500 V DC}} ([[overhead lines]])
+| speed                           = {{convert|120|km/h|mph|2|abbr=on}}
+| map                             = {{Line 20 (Shenzhen Metro) RDT}}
+| map_state                       = collapsed
+| open                            = {{Start date and age|2021|12|28|df=yes}}
+}}
+
+'''Line 20''' is a rapid transit line in the [[Shenzhen Metro]] system. The line connects {{stl|SZM|Airport North}} with the {{stl|SZM|Convention & Exhibition City}}.<ref name=sz201611>{{cite web|url=http://sz.people.com.cn/n2/2016/1124/c202846-29360303.html|date=2016-11-24|title=深圳市地铁20号线全线开工}}</ref><ref>{{Cite web|url=http://mp.weixin.qq.com/s?__biz=MzAwODYwNzM1NA==&mid=2651152141&idx=7&sn=f5407ae2d88a5d08263e88b4371f957a&scene=4#wechat_redirect|title=深圳国际会展中心配套市政项目总体设计专家评审会顺利召开|website=mp.weixin.qq.com|access-date=2016-07-08}}</ref><ref>{{Cite news|url=https://www.exhibitionworld.co.uk/shenzhen-world-now-connected-by-metro-line-20|publisher=Exhibition World|access-date=23 October 2023|date=6 January 2022|title=Shenzhen World now connected by Metro Line 20|first=Paul|last=Colston|archive-url=https://web.archive.org/web/20220202142943/https://www.exhibitionworld.co.uk/shenzhen-world-now-connected-by-metro-line-20|archive-date=2 February 2022|url-status=live}}</ref>
+
+Construction started on 24 November 2016.<ref name=sz201611/> The [[National Development and Reform Commission]] approved the project in March 2020.<ref name=ndrc2020>{{cite web|url=https://www.ndrc.gov.cn/xxgk/zcfb/tz/202004/t20200410_1225513.html|date=2020-03-26|access-date=2020-04-26|title=国家发展改革委关于调整深圳市城市轨道交通第四期建设规划方案的批复}}</ref> It  opened on 28 December 2021,<ref name="ref01">{{cite news|title=铁建南方领导到20号线检查工作|publisher=铁建南方|url=https://mp.weixin.qq.com/s/DdlvnRx1oY-Rlc1MDPaE8g}}</ref> after being delayed since 2018.<ref name=sz201611 />
+
+== Stations ==
+{| class="wikitable"
+! colspan="3" | Station name<ref>{{cite web|url=http://pnr.sz.gov.cn/attachment/0/919/919382/9384909.jpg|title=市规划和自然资源局关于深圳市城市轨道交通20号线交通详细规划（草案）的公示|date=2021-11-22|access-date=2021-11-22|archive-date=2021-11-22|archive-url=https://web.archive.org/web/20211122111946/http://pnr.sz.gov.cn/attachment/0/919/919382/9384909.jpg|url-status=dead}}</ref>
+! rowspan="2" | Connections
+! rowspan="2" | Nearby bus stops
+! colspan="2" rowspan="2" | Distance<br>{{small|km}}
+! rowspan="2" | Location
+|-
+! colspan="2" | {{small|English}}
+! {{small|Chinese}}
+|- style="background:#{{rcr|SZM|20}}; height: 2pt"
+| colspan="8" |
+|-
+| style="background:#e0ffff;" |
+|{{stl|SZM|Convention & Exhibition City}}
+|{{large|{{lang|zh-cn|会展城}}}}
+|
+|
+|0.0
+|0.0
+|rowspan="6"| [[Bao'an District|Bao'an]]
+|-
+| style="background:#afefd2;" |
+|{{stl|SZM|Shenzhen World North}}
+|{{large|{{lang|zh-cn|国展北}}}}
+|{{rint|shenzhen|12}}
+|{{small|B892 M515 Peak-time 81（高峰81）}}
+|1.6
+|1.6
+|-
+| style="background:#7091ff;" |
+|{{stl|SZM|Shenzhen World}}
+|{{large|{{lang|zh-cn|国展}}}}
+|{{rint|shenzhen|12}}
+|{{small|615 B892 M515}}
+|0.8
+|2.4
+|-
+| rowspan="2" style="background:#e0ffff;" |
+|{{stl|SZM|Shenzhen World South}}
+|{{large|{{lang|zh-cn|国展南}}}}
+|
+|{{small|M341}}
+|1.3
+|3.7
+|-
+|{{stl|SZM|Airport North}}
+|{{large|{{lang|zh-cn|机场北}}}}
+|{{rint|shenzhen|11}} {{rint|air|link=Shenzhen Bao'an International Airport}} [[Shenzhen Bao'an International Airport|SZX]]<br>{{rint|cn|rail|link=Shenzhen Airport North railway station}} [[Shenzhen Airport North railway station|SBA]]
+|
+|4.4
+|8.1
+|- style="background:#{{rcr|SZM|20}}; height: 2pt"
+| colspan="8" |
+|}
+
+===Phase 2===
+* Phase 2 of Line 20 will add 14 stations from {{stl|SZM|Airport North}} to Futian Bonded Area South. The line is 24.9&nbsp;km in length. Construction started on the section between {{stl|SZM|Airport North}} and {{stl|SZM|Baishizhou}} on 10 October 2023, and this section is expected to open in 2028. The remaining section between {{stl|SZM|Baishizhou}} and Futian Convention and Exhibition Centre is still under planning, and the section between Futian Convention and Exhibition Centre and Futian Bonded Area South has not been submitted for approval.
+{| class="wikitable"
+! colspan="2" | Station name
+! rowspan="2" | Connections
+! rowspan="2" | Location
+|-
+! {{small|English}}
+! {{small|Chinese}}
+|- style="background:#{{rcr|SZM|20}}; height: 2pt"
+| colspan="4" |
+|-style="background:lightgray"
+|{{stl|SZM|Airport East}}
+|{{large|{{lang|zh-cn|机场东}}}}
+|{{rint|Shenzhen|1}} {{rint|Shenzhen|12}} 
+|rowspan="6"|[[Bao'an District|Bao'an]]
+|-style="background:lightgray"
+|{{stl|SZM|Hangcheng Hospital}}
+|{{large|{{lang|zh-cn|航城医院}}}}
+|
+|-style="background:lightgray"
+|{{stl|SZM|Hangcheng}}
+|{{large|{{lang|zh-cn|航城}}}}
+|
+|-style="background:lightgray"
+|{{stl|SZM|Xixiang Park}}
+|{{large|{{lang|zh-cn|西乡公园}}}}
+|{{rint|Shenzhen|15|na}} 
+|-style="background:lightgray"
+|{{stl|SZM|Shangchuan 1st Road}}
+|{{large|{{lang|zh-cn|上川一路}}}}
+|
+|-style="background:lightgray"
+|{{stl|SZM|Xin'an Old Town}}
+|{{large|{{lang|zh-cn|新安老城}}}}
+|
+|-style="background:lightgray"
+|{{stl|SZM|Zhongshan Park West}}
+|{{large|{{lang|zh-cn|中山公园西}}}}
+|
+|rowspan="5"|[[Nanshan District, Shenzhen|Nanshan]]
+|-style="background:lightgray"
+|{{stl|SZM|Nantou Ancient City}}
+|{{large|{{lang|zh-cn|南头古城}}}}
+|{{rint|Shenzhen|12}} 
+|-style="background:lightgray"
+|{{stl|SZM|Shenzhen University}}
+|{{large|{{lang|zh-cn|深大}}}}
+|{{rint|Shenzhen|1}} {{rint|Shenzhen|13}}
+|-style="background:lightgray"
+|{{stl|SZM|Hi-Tech Park}}
+|{{large|{{lang|zh-cn|高新园}}}}
+|{{rint|Shenzhen|1}}
+|-style="background:lightgray"
+|{{stl|SZM|Baishizhou}}
+|{{large|{{lang|zh-cn|白石洲}}}}
+|{{rint|Shenzhen|1}} {{rint|Shenzhen|29|na}}
+|- style="background:#{{rcr|SZM|20}}; height: 2pt"
+| colspan="4" | {{rmri|D}} Under Planning (Phase 2 remaining section) {{rmri|D}}
+|-style="background:lightgray"
+|[[Window of the World station|Window of the World]]
+|{{Large|世界之窗}}
+|{{rint|Shenzhen|1}} {{rint|Shenzhen|2}} {{rint|Shenzhen|8}}
+| rowspan="1" |[[Nanshan District, Shenzhen|Nanshan]]
+|-style="background:lightgray"
+|[[Xiangmihu West station|Xiangmihu West]]
+|{{Large|香蜜湖西}}
+|{{rint|Shenzhen|14|na}} {{Rint|Shenzhen|22|na}}
+| rowspan="5" |[[Futian District|Futian]]
+|-style="background:lightgray"
+|[[Futian Convention & Exhibition Center station|Futian Convention & Exhibition Center]]
+|{{Large|福田会展}}
+|
+|-style="background:lightgray"
+|[[Huanggang Checkpoint station|Huanggang Checkpoint]]
+|{{Large|皇岗口岸}}
+|{{Rint|shenzhen|xili}} | '''Through border checkpoint to:''' {{ric|MTR}} ''{{rcb|MTR|nol|croute}} Spur Line'' Huanggang Port ''<small>(proposed)</small>''
+|-style="background:lightgray"
+|[[Futian Checkpoint station|Futian Checkpoint]]
+|{{Large|福田口岸}}
+|{{Rint|Shenzhen|Longhua}}  {{Rint|Shenzhen|10}}
+'''Through border checkpoint to:''' {{ric|MTR}}{{rcb|MTR|eal|croute}} [[Lok Ma Chau station|Lok Ma Chau]]
+|-style="background:lightgray"
+|[[Futian Bonded Area South station|Futian Bonded Area South]]
+|{{Large|福保南}}
+|{{Rint|Shenzhen|22|Na}}
+|- style="background:#{{rcr|SZM|20}}; height: 2pt"
+| colspan="4" |
+|}
+
+==Rolling stock==
+[[File:深圳地铁20号线列车.jpg|thumb|Line 20 train]]
+Line 20 currently uses 9 sets of Size A subway trains in eight car sets (no. 2001–2009) with a maximum speed of {{convert|120|km/h|0|abbr=on}}. It's the first time that Shenzhen Metro use GoA4 [[automatic train operation]]. The GoA4 construction standard is applied to Phase I of Shenzhen Metro Line 20, which can fully achieve the automatic operation of unattended trains after opening, and the trains can also automatically sleep, wake up and conduct self inspection. In addition, the train also has more than ten functions, such as train stop control, door platform door alignment isolation, etc.<ref name=SZ20ATO>{{cite web|url=https://m.thepaper.cn/baijiahao_12216583|date=2021-04-15|title=无人驾驶！20号线一期首列车本月抵深，通车时间为......}}</ref>
+
+{| border=0 style="border: 1px solid #999; background-color:white; text-align:left;font-size:90%"
+|- style="text-align:center; background:#cccccc"
+!Type !!Date of manufacture !!Series !!Sets !!Serial number !!Assembly !!Notes
+|-
+|'''Type A''' ||2020 - 2021||A-size stock ||9||2001-2009||Tc+Mp+M+Mp+M+M+Mp+Tc ||Manufactured by [[CRRC Changchun Railway Vehicles]]
+|-
+|}
+
+==References==
+{{Reflist}}
+
+{{Shenzhen Metro}}
+{{Shenzhen Metro stations|line20=yes}}
+
+[[Category:Shenzhen Metro lines]]
+[[Category:Railway lines opened in 2021]]
+[[Category:2021 establishments in China]]

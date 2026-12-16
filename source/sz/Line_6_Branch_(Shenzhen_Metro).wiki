@@ -1,0 +1,143 @@
+{{Short description|Metro line in Shenzhen, Guangdong, China}}
+{{Infobox rail line
+| name             = 
+| logo             = 
+| logo_width       = 
+| color            = {{rcr|SZM|6B}}
+| mapcolor         = {{rcb|SZM|6B|box}} Turquoise blue (#{{rcr|SZM|6B}})
+| image            = 深理工站站台1.jpg
+| image_width      = 300px
+| image_alt        = 
+| caption          = [[Shenzhen University of Advanced Technology station|SUAT station]]
+| type             = [[Rapid transit]]
+| system           = [[Shenzhen Metro]]
+| status           = Operational
+| locale           = [[Shenzhen]], Guangdong, China
+| start            = [[SUAT station|SUAT]]
+| end              = [[Guangmingcheng railway station|Guangmingcheng]]
+| stations         = 7
+| routes           = 
+| daily_ridership  = 
+| open             = {{Start date and age|2022|11|28|df=y}}
+| close            = 
+| owner            = 
+| operator         = SZMC (Shenzhen Metro Group)
+| character        = Underground and elevated
+| depot            = Changzhen Depot (Phase 1, before Phase 2 open)
+| stock            = 
+| linelength       = {{convert|11.07|km|mi|1|abbr=on}}
+| tracklength      = 
+| tracks           = 2
+| gauge            = {{Gauge|sg|allk=on}}
+| electrification  = {{1,500 V DC}} [[overhead line]]s
+| signalling       = [[CBTC]] [[Moving block]]
+| speed            = {{cvt|120|km/h|mph|0|abbr=on}}
+| elevation        = 
+| website          = 
+| map              = {{Line 6 Branch (Shenzhen Metro) RDT}}
+| map_state        = collapsed
+}}
+
+[[File:Shenzhen Metro Line 6 Branch Train (20221204).jpg|thumb|Line 6 Branch train]]
+'''Line 6 Branch''' ({{zh|s=六号线支线|t=六號線支線|p=Liùhào Xiàn Zhīxiàn}}) of the [[Shenzhen Metro]], also known as '''Branch Line 6''', is a [[rapid transit|metro]] line in Shenzhen. Despite being nominally the branch of [[Line 6 (Shenzhen Metro)|Line 6]], it is actually a separate line, whose color, train type and train numbers are all different from those of the main line of Line 6.
+
+==Sections==
+===Phase 1===
+Phase 1 of Line 6 Branch has a length of {{convert|6.13|km|abbr=on}} with four stations, from [[SIAT station|SIAT]] to [[Guangming station|Guangming]]. Phase 1 from Shenzhen Institute of Advanced Technology to Guangming opened on 28 November 2022.<ref name=SZ6B-P1>{{Cite web|url=https://www.sznews.com/news/content/2022-11/04/content_25437479.htm|title=车站配置艺术品 每站都是打卡地 地铁6号线支线迎来首批市民试乘，11月28日正式开通|date=2022-11-04|quote=全长约6.13公里，共设4站4区间，分别为光明站、圳美站、中大站和深理工站|archive-url=https://web.archive.org/web/20221105103220/https://www.sznews.com/news/content/2022-11/04/content_25437479.htm|archive-date=2022-11-05}}</ref>
+
+===Phase 2===
+Phase 2 has a length of {{convert|4.9|km|abbr=on}} with three more stations, from [[Guangming station|Guangming]] to [[Guangmingcheng railway station|Guangmingcheng]].<ref>[http://shenzhen.sina.com.cn/news/n/2020-12-30/detail-iiznctke9251086.shtml 深圳地铁四期调整路线五个项目开工 预计2025年陆续通车]</ref> Phase 2 from Guangming to Guangmingcheng opened on 28 September 2025.<ref>{{cite news |title=深圳地铁6号线支线二期9月28日开通运营 |trans-title=The second phase of Shenzhen Metro Line 6 branch line will open on September 28 |url=http://iguangming.sznews.com/content/2025-09/25/content_31702023.htm |access-date=28 September 2025 |date=25 September 2025}}</ref>
+
+===Northern extension===
+A reserved northern extension from [[SIAT station|SIAT]], currently under planning and not submitted to [[National Development and Reform Commission]], will connect Line 6 Branch with [[Dongguan Rail Transit]] [[Line 1 (Dongguan Rail Transit)|Line 1]].<ref name=":1">{{Cite web|url=http://shenzhen.sysu.edu.cn/content/304|script-title=zh:大手笔！明日深圳5条新地铁齐开工，6号线直通中大深圳校区|website=中山大学|access-date=2018-07-15|archive-url=https://web.archive.org/web/20180621170708/http://shenzhen.sysu.edu.cn/content/304|archive-date=2018-06-21|url-status=dead}}</ref><ref>{{Cite web|url=http://news.sznews.com/content/2012-05/26/content_6778686_2.htm|script-title=zh:深莞惠城际轨道联网指日可待_焦点新闻_深圳新闻网|last=黄淳|website=news.sznews.com|access-date=2016-12-11|archive-url=https://web.archive.org/web/20131213010756/http://news.sznews.com/content/2012-05/26/content_6778686_2.htm|archive-date=2013-12-13|url-status=dead}}</ref>
+
+== Stations ==
+{| class="wikitable"
+<!--! rowspan="2" | Service<br>routes-->
+! colspan="3" | Station name
+! rowspan="2" | Connections
+! rowspan="2" | Nearby bus stops
+! colspan="2" rowspan="2" | Distance<br>{{small|km}}
+! rowspan="2" | Location
+|-
+! colspan="2" | {{small|English}}
+! {{small|Chinese}}
+|- style="background:#{{rcr|SZM|6B}}; height: 2pt"
+| colspan = "9" |
+|- 
+<!--| align="center" |●-->
+| style="background:#ffffff;" |
+|{{stl|SZM|SIAT}}
+|{{large|{{lang|zh-cn|深理工}}}}
+|
+|{{small|Dongguan 747（莞747）}}
+|
+|
+| rowspan="7" |[[Guangming District|Guangming]]
+|-
+<!--| align="center" |●-->
+| style="background:#e6bf61;" |
+|{{stl|SZM|Sun Yat-sen University}}
+|{{large|{{lang|zh-cn|中大}}}}
+|
+|{{small|M356 Dongguan 747（莞747）}}
+|
+|
+|- 
+<!--| align="center" |●-->
+| rowspan="2" style="background:#ffffff;" |
+|{{stl|SZM|Zhenmei}}
+|{{large|{{lang|zh-cn|圳美}}}}
+|
+|{{small|325 B901 E3 M356 M411 M490 M596 Peak-time 149（高峰149）Dongguan 747（莞747）}}
+|
+|
+|- 
+<!--| align="center" |●-->
+|{{stl|SZM|Guangming}}
+|{{large|{{lang|zh-cn|光明}}}}
+|{{rint|shenzhen|6}}
+|
+|
+|
+|- 
+<!--| align="center" |●-->
+| style="background:#e6bf61;" |
+|{{stl|SZM|Biyan}}
+|{{large|{{lang|zh-cn|碧眼}}}}
+|
+|
+|
+|
+|- 
+<!--| align="center" |●-->
+| style="background:#b4d8e9;" |
+|{{stl|SZM|Hongqiao Park}}
+|{{large|{{lang|zh-cn|虹桥公园}}}}
+|
+|
+|
+|
+|- 
+<!--| align="center" |●-->
+| style="background:#037776;" |
+|{{stl|SZM|Guangmingcheng}}
+|{{large|{{lang|zh-cn|光明城}}}}
+|{{rint|shenzhen|13}} {{rint|cn|crh|link=Guangmingcheng railway station}} [[Guangmingcheng railway station|IMQ]]
+|
+|
+|
+|- style="background:#{{rcr|SZM|6B}}; height: 2pt"
+| colspan="9" |
+|}
+
+== References ==
+{{reflist}}
+{{Shenzhen Metro}}
+{{Shenzhen Metro stations
+|line6B=yes
+}}
+
+[[Category:Shenzhen Metro lines]]
+[[Category:2022 establishments in China]]
+[[Category:Railway lines opened in 2022]]

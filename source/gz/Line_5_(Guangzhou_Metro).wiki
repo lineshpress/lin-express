@@ -1,0 +1,428 @@
+{{Short description|Line of the Guangzhou Metro}}
+{{Infobox rail line
+| name                            = 
+| other_name                      = L2 (5 lines plan name)<br />M3 (7 lines plan name)<br />M5 (2000 plan name)<br />Huanshilu line ({{lang|zh-hans|环市路线}})
+| logo                            = GZM_Line_5_icon.svg
+| logo_width                      = 100px
+| color                           = {{rcr|GZM|5}}
+| image                           = CSR Qingdao Sifang L2 EMU.jpg
+| image_width                     = 300px
+| image_alt                       = 
+| caption                         = A Line 5 train
+| type                            = [[Rapid transit]]
+| system                          = {{rint|guangzhou|metro}} [[Guangzhou Metro]]
+| status                          = Operational
+| locale                          = [[Huangpu District, Guangzhou|Huangpu]], [[Tianhe District|Tianhe]], [[Yuexiu District|Yuexiu]], and [[Liwan District|Liwan]] districts<br />[[Guangzhou]], [[Guangdong]]
+| start                           = {{stl|GZM|Jiaokou}}
+| end                             = {{stl|GZM|Huangpu New Port}}
+| stations                        = 30
+| routes                          = 1
+| daily_ridership                 = 966,900 (2025 daily average)<ref>{{cite news | url=https://huacheng.gz-cmc.com:443/pages/2026/06/08/3b8253162b0a46e1a10becbbb0d52298.html|title=Guangzhou Metro's passenger volume increased by 4.87% year-on-year last year, with three lines experiencing double-digit growth.|publisher = Guangzhou Daily New Flower City | date = 30 August 2026 }}</ref>
+| open                            = {{Start date and age|2009|12|28|df=yes}}
+| close                           = 
+| owner                           = [[Guangzhou|City of Guangzhou]]
+| operator                        = [[Guangzhou Metro Corporation]]
+| character                       = Underground and Elevated
+| depot                           = 
+| stock                           = [[CRRC Qingdao Sifang]]/[[Kawasaki Heavy Industries]] Metro cars<ref>{{Cite web|url=http://www.railway-technology.com/projects/guangzhou/|title = Guangzhou Metro - Railway Technology}}</ref>
+| linelength                      = {{convert|41.7|km|mi|2|abbr=on}}
+| tracklength                     = 
+| tracks                          = 2
+| gauge                           = {{RailGauge|sg}}
+| electrification                 = [[Third rail]], 1,500&nbsp;V [[Direct current|DC]]<br />([[Overhead lines]] with same voltage installed in depot)
+| speed                           = {{convert|90|km/h|mph|0|abbr=on}}
+| elevation                       = 
+| website                         = 
+| map                             = {{Line 5 (Guangzhou Metro) RDT}}
+| map_state                       = collapsed
+}}
+{{Infobox Chinese
+| s = 广州地铁5号线
+| t = 廣州地鐵5號線
+| p = Guǎngzhōu Dìtiě Wǔ Hào Xiàn
+<!--|y=Gwóngjāu Deihtit Yih Houh Sin-->
+<!--|gd=guong2 zeo1 déi6 tid3 yi6 hou6 xin3-->| j = gwong<sup>2</sup>zau<sup>1</sup> dei<sup>6</sup>tit<sup>3</sup> ng<sup>5</sup> hou<sup>6</sup> sin<sup>3</sup>
+| order = st
+}}
+
+'''Line 5''' is a line on [[Guangzhou Metro]] that runs {{convert|41.7|km|4=2|abbr=on}} in a wide "∩" shape across Guangzhou, from {{stl|GZM|Jiaokou}} in [[Liwan District]] to {{stl|GZM|Huangpu New Port}} in [[Huangpu District, Guangzhou|Huangpu District]]. Line 5's color is <span style="color:#{{rcr|GZM|5}};">'''red'''</span>. It began operation on 28 December 2009, from {{stl|GZM|Jiaokou}} to {{stl|GZM|Wenchong}},<ref>{{Cite web |date=2009-12-28 |title=广州地铁五号线开通试运营 |url=http://www.gov.cn/jrzg/2009-12/28/content_1498423.htm |url-status=dead |archive-url=https://web.archive.org/web/20200601054951/http://www.gov.cn/jrzg/2009-12/28/content_1498423.htm |archive-date=2020-06-01}}</ref> and was extended east from {{stl|GZM|Wenchong}} to {{stl|GZM|Huangpu New Port}} on 28 December 2023.<ref name=":1">{{Cite news |last=李天研 |date=2023-12-28 |title=现场直击！广州两条地铁新线开通，记者抢先试乘 |url=https://oss.gzdaily.cn/site2/pad/content/2023-12/28/content_2110237.html |archive-url=https://web.archive.org/web/20231228114244/https://oss.gzdaily.cn/site2/pad/content/2023-12/28/content_2110237.html |archive-date=2023-12-28 |access-date=2026-05-10 |work=Guangzhou Daily |language=zh}}</ref>
+
+==History==
+
+=== Construction ===
+Line 5 received approval from the [[National Development and Reform Commission]] in 2005. It was intended to connect the old city centre, the growing Tianhe CBD and new development in both the east and west of the city. It would run {{convert|31.9|km|4=2|abbr=on}} from Jiakou in the west to Wenyuan (renamed Wenchong before opening) in the east, via Guangzhou Railway Station and Zhujiang New Town. Of this, {{convert|29.9|km|4=2|abbr=on}} would be underground, with the remainer on viaduct. There would be 24 stations (22 underground, 2 elevated).<ref name=":2">{{Cite web |title=国家发展改革委关于广州市轨道交通5号线(滘口-文园段)可行性研究报告的批复 |trans-title=National Development and Reform Commission approval for Guangzhou Rail Transport Line 5 (Jiaokou - Wenyuan section) Feasibility Report |url=https://gf.gzggzy.cn/gz1/M00/19/D3/CsUnsWDkHXmAXEIuAN_lzrd4t_w528.pdf |archive-url=https://web.archive.org/web/20250906214216/https://gf.gzggzy.cn/gz1/M00/19/D3/CsUnsWDkHXmAXEIuAN_lzrd4t_w528.pdf |archive-date=2025-09-06 |access-date=2026-05-10 |website=广州公共资源交易中心 |page=43}}</ref>
+
+Major works started on the line's construction on 26 June 2006, with the simulatanous launch of 3 tunnel boring machines. The line was expected to be completed by the end of 2008, however it was noted there were challenging geological conditions expected in several sections. Indeed, in January 2008, a sinkhole opened near the site of [[Zhongshanba station|Zhongshanba]] station during construction of a cross-passage.<ref>{{Cite web |date=2008-01-18 |title=珠江大桥桥头地陷过百平方 |trans-title=Sinkhole over 100m² at foot of Zhujiang Bridge |url=http://news.sina.com.cn/o/2008-01-18/144213285387s.shtml |archive-url=https://web.archive.org/web/20140903111049/http://news.sina.com.cn/o/2008-01-18/144213285387s.shtml |archive-date=2014-09-03 |access-date=2026-05-10 |website=Sina News}}</ref><ref>{{Cite web |date=2006-06-27 |title=广州地铁五号线全面开建 一天开动三台盾构机 |trans-title=Guangzhou Metro Line 5 begins linewide construction, 3 tunnel boring machines launched in one day |url=http://gd.sohu.com/20060627/n243961370.shtml |archive-url=https://web.archive.org/web/20140903062755/http://gd.sohu.com/20060627/n243961370.shtml |archive-date=2014-09-03 |access-date=2026-05-10 |website=Sohu Guangdong}}</ref>
+
+By 20 September 2009, train testing was well underway, with trains being tested at speeds of up to 98km/h along the entire line, with opening expected by the end of the year.<ref>{{Cite web |date=2009-09-21 |title=地铁五号线列车带电试跑成功 |trans-title=Metro Line 5 train successfully completes powered testing |url=http://www.gzmtr.com/ttxw/t20090921_210246.htm |archive-url=https://web.archive.org/web/20090929105154/http://www.gzmtr.com/ttxw/t20090921_210246.htm |archive-date=2009-09-29 |access-date=2026-05-10 |website=Guangzhou Metro}}</ref> The line was opened on 28 December 2009, with an opening ceremony at Zhujiang New Town station.<ref>{{Cite web |date=2009-12-29 |title=广州地铁五号线开通试运营 |trans-title=Guangzhou Metro Line 5 opens |url=https://www.chinadaily.com.cn/dfpd/gd/2009-12/29/content_9240420.htm |access-date=2026-05-10 |website=China Daily}}</ref>[[File:GZMTRLine5InScale.png|400px|thumb|right|Line 5 drawn to scale.]]
+
+=== Extension ===
+As part of the ''Guangzhou Urban Rail Transit Near-term Plan (2016-2022)'', an eastern extension of Line 5 from Wenchong to Huangpu Passenger Port (renamed New Port before opening) was proposed. The project passed expert review in November 2016<ref>{{Cite web |date=2016-11-22 |title=两条地铁规划通过专家评估 |trans-title=Two metro line plans pass expert review |url=http://cydb.gdd.gov.cn/view.asp?id=40992 |archive-url=https://web.archive.org/web/20161124222007/http://cydb.gdd.gov.cn/view.asp?id=40992 |archive-date=2016-11-24 |access-date=2026-05-10 |website=cydb.gdd.gov.cn}}</ref> and was approved by the National Development and Reform Commission in January 2018.<ref>{{Cite web |last=网易 |date=2018-01-22 |title=广州地铁5号线东延段要开工啦！黄埔、开发区往返市区更方便！ |trans-title=Works to start on Guangzhou Metro Line 5 eastern extension! Easier access from Huangpu and Development Zone to city! |url=http://news.163.com/18/0122/17/D8P7GJ2J000187VE.html |archive-url=https://web.archive.org/web/20180122235054/http://news.163.com/18/0122/17/D8P7GJ2J000187VE.html |archive-date=2018-01-22 |access-date=2026-05-10 |website=163 News}}</ref>
+
+Work started on the extension on 19 November 2018.<ref>{{Cite web |date=2018-11-20 |title=广州地铁建设再提速 “六线齐发”打开城市发展新格局 |url=https://page.om.qq.com/page/OeiiTUacKYkOx_dKiZ0TWxuA0 |access-date=2026-05-10 |website=page.om.qq.com}}</ref> The rail corridor and new stabling yard at Shuanggang were handed over from the construction contractors to Guangzhou Metro for final testing in August 2023.<ref>{{Cite news |last=郑慧梓 |date=2023-08-31 |title=广州地铁五号线东延段实现“双目标”！轨行区、停车场移交运营调试 |url=http://pc.nfapp.southcn.com/38/8051533.html |archive-url=https://web.archive.org/web/20230831140604/http://pc.nfapp.southcn.com/38/8051533.html |archive-date=2023-08-31 |access-date=2026-05-10 |language=zh-CN}}</ref> Likewise the stations were handed over in November the same year.<ref>{{Cite news |last=郑慧梓 |date=2023-11-07 |title=广州地铁5号线东延段全线6座车站进入运营调试 |url=https://pc.nfapp.southcn.com/6866/8274040.html |archive-url=https://web.archive.org/web/20231107084609/https://pc.nfapp.southcn.com/6866/8274040.html |archive-date=2023-11-07 |access-date=2026-05-10 |language=zh-CN}}</ref>
+
+The extension was opened on 28 December 2023, together with Phase 2 of Line 7.<ref name=":1" />
+
+=== Summary ===
+{| class="wikitable" style="border-collapse: collapse; text-align: right;"
+!Segment!!Commencement!!Length!!Station(s)!!Name
+|-
+| style="text-align: left;" | Jiaokou — Wenchong
+| 28 December 2009
+| {{convert|31.9|km|mi|2|abbr=on}}
+| 24
+| style="text-align: left;" | (initial phase)
+|-
+| style="text-align: left;" | Wenchong — Huangpu New Port
+| 28 December 2023<ref name="5e">{{cite web|url=https://weibo.com/2612249974/Nz4FIDDVW |title=【开通官宣：#广州两条地铁新线开通#时间敲定】|website=weibo.com|author=广州地铁|date=2023-12-27|access-date=2023-12-28|language=zh}}</ref>
+| {{convert|9.8|km|mi|2|abbr=on}}
+| 6
+| style="text-align: left;" | Eastern extension
+|}
+
+== Stations ==
+{| class="wikitable"
+! colspan="2" rowspan="2" | Station<br />No.
+! colspan="2" | Station name
+! rowspan="2" | Connections
+! rowspan="2" |Future Connections
+! colspan="2" rowspan="2" | Distance<br />{{small|km}}
+! rowspan="2" | Location
+|-
+! {{small|English}}
+! {{small|Chinese}}
+|- style="background:#{{rcr|GZM|5}}; height: 2pt"
+| colspan="9" |
+|-
+|{{Guangzhou Metro Station Numbering|5|01}}
+| rowspan="2" style="background:#FFFFFF" |
+|{{stl|GZM|Jiaokou}}
+|{{large|{{lang|zh-cn|滘口}}}}
+|
+|
+|0.00
+|0.00
+| rowspan="5" |[[Liwan District|Liwan]]
+|-
+|{{Guangzhou Metro Station Numbering|5|02}}
+|{{stl|GZM|Tanwei}}
+|{{large|{{lang|zh-cn|坦尾}}}}
+|{{rint|guangzhou|6}} {{Guangzhou Metro Station Numbering|6|05}}
+|
+|1.75
+|1.75
+|-
+|{{Guangzhou Metro Station Numbering|5|03}}
+| style="background:#9FD4C9" |
+|{{stl|GZM|Zhongshanba}}
+|{{large|{{lang|zh-cn|中山八}}}}
+|{{rint|guangzhou|11}} {{Guangzhou Metro Station Numbering|11|17}}
+|
+|1.54
+|3.29
+|-
+|{{Guangzhou Metro Station Numbering|5|04}}
+| style="background:#FFBF00" |
+|{{stl|GZM|Xichang}}
+|{{large|{{lang|zh-cn|西场}}}}
+|
+|{{rint|guangzhou|13|na}} {{Guangzhou Metro Station Numbering|13|08|uc=1}}
+|1.53
+|4.82
+|-
+|{{Guangzhou Metro Station Numbering|5|05}}
+| style="background:#20B2AA" |
+|{{stl|GZM|Xicun}}
+|{{large|{{lang|zh-cn|西村}}}}
+|{{rint|guangzhou|8}} {{Guangzhou Metro Station Numbering|8|10}}
+|
+|0.68
+|5.50
+|-
+|{{Guangzhou Metro Station Numbering|5|06}}
+| style="background:#FF0000" |
+|{{stl|GZM|Guangzhou}}
+|{{large|{{lang|zh-cn|广州火车站}}}}
+|{{rint|guangzhou|2}} {{Guangzhou Metro Station Numbering|2|16}}<br>{{RouteBox|GS|Guangzhou–Shenzhen railway|#{{rcr|CR}}}} {{rint|cn|rail|link=Guangzhou railway station}} [[Guangzhou railway station|GZQ]]
+|{{rint|guangzhou|11|na}} {{Guangzhou Metro Station Numbering|11|14|uc=1}} {{rint|guangzhou|14|na}} {{Guangzhou Metro Station Numbering|14|01|uc=1}} {{rint|guangzhou|22|na}}
+|1.58
+|7.08
+| rowspan="7" |[[Yuexiu District|Yuexiu]]
+|-
+|{{Guangzhou Metro Station Numbering|5|07}}
+| style="background:#0047AB" |
+|{{stl|GZM|Xiaobei}}
+|{{large|{{lang|zh-cn|小北}}}}
+|
+|
+|2.40
+|9.48
+|-
+|{{Guangzhou Metro Station Numbering|5|08}}
+| style="background:#FFD700" |
+|{{stl|GZM|Taojin}}
+|{{large|{{lang|zh-cn|淘金}}}}
+|
+| {{stl|GZM|Jianshe 6th Road}}: {{rint|guangzhou|12|na}} {{Guangzhou Metro Station Numbering|12|14|uc=1}} {{rint|guangzhou|13|na}} {{Guangzhou Metro Station Numbering|13|12|uc=1}}
+|1.10
+|10.58
+|-
+|{{Guangzhou Metro Station Numbering|5|09}}
+| style="background:#20B2AA" |
+|{{stl|GZM|Ouzhuang}}
+|{{large|{{lang|zh-cn|区庄}}}}
+|{{rint|guangzhou|6}} {{Guangzhou Metro Station Numbering|6|15}}
+|
+|1.03
+|11.61
+|-
+|{{Guangzhou Metro Station Numbering|5|10}}
+| style="background:#E60012" |
+|{{stl|GZM|Zoo}}
+|{{large|{{lang|zh-cn|动物园}}}}
+|
+|
+|1.09
+|12.70
+|-
+|{{Guangzhou Metro Station Numbering|5|11}}
+| style="background:#9FD4C9" |
+|{{stl|GZM|Yangji}}
+|{{large|{{lang|zh-cn|杨箕}}}}
+|{{rint|guangzhou|1}} {{Guangzhou Metro Station Numbering|1|13}}
+|
+|1.05
+|13.75
+|-
+|{{Guangzhou Metro Station Numbering|5|12}}
+| style="background:#800080" |
+|{{stl|GZM|Wuyangcun}}
+|{{large|{{lang|zh-cn|五羊邨}}}}
+|{{rint|guangzhou|10}} {{Guangzhou Metro Station Numbering|10|11}} (OSI)
+|
+|1.06
+|14.81
+|-
+|{{Guangzhou Metro Station Numbering|5|13}}
+| style="background:#3A5CAC" |
+|{{stl|GZM|Zhujiang New Town}}
+|{{large|{{lang|zh-cn|珠江新城}}}}
+|{{rint|guangzhou|3}} {{Guangzhou Metro Station Numbering|3|10}}
+|
+|0.76
+|15.57
+| rowspan="8" |[[Tianhe District|Tianhe]]
+|-
+|{{Guangzhou Metro Station Numbering|5|14}}
+| style="background:#0000FF" |
+|{{stl|GZM|Liede}}
+|{{large|{{lang|zh-cn|猎德}}}}
+|
+|
+|1.15
+|16.72
+|-
+|{{Guangzhou Metro Station Numbering|5|15}}
+| style="background:#FF4D40" |
+|{{stl|GZM|Tancun}}
+|{{large|{{lang|zh-cn|潭村}}}}
+|
+|
+|1.44
+|18.16
+|-
+|{{Guangzhou Metro Station Numbering|5|16}}
+| style="background:#FFFF00" |
+|{{stl|GZM|Yuancun}}
+|{{large|{{lang|zh-cn|员村}}}}
+|{{rint|guangzhou|11}} {{Guangzhou Metro Station Numbering|11|03}}
+|
+|1.79
+|19.95
+|-
+|{{Guangzhou Metro Station Numbering|5|17}}
+| style="background:#800080" |
+|{{stl|GZM|Keyun Lu}}
+|{{large|{{lang|zh-cn|科韵路}}}}
+|{{rint|CN|PRDIR}} {{rint|PRD|ER}}
+|
+|1.55
+|21.50
+|-
+|{{Guangzhou Metro Station Numbering|5|18}}
+| style="background:#DE3163" |
+|{{stl|GZM|Chebeinan}}
+|{{large|{{lang|zh-cn|车陂南}}}}
+|{{rint|guangzhou|4}} {{Guangzhou Metro Station Numbering|4|22}}
+|
+|1.37
+|22.87
+|-
+|{{Guangzhou Metro Station Numbering|5|19}}
+| style="background:#24367D" |
+|{{stl|GZM|Dongpu}}
+|{{large|{{lang|zh-cn|东圃}}}}
+|
+|
+|1.37
+|24.24
+|-
+|{{Guangzhou Metro Station Numbering|5|20}}
+| style="background:#008000" |
+|{{stl|GZM|Sanxi}}
+|{{large|{{lang|zh-cn|三溪}}}}
+|
+|
+|1.55
+|25.79
+|-
+|{{Guangzhou Metro Station Numbering|5|21}}
+| style="background:#F0E68C" |
+|{{stl|GZM|Yuzhu}}
+|{{large|{{lang|zh-cn|鱼珠}}}}
+|{{rint|guangzhou|13}} {{Guangzhou Metro Station Numbering|13|24}}
+|{{rint|guangzhou|28|na}}
+|1.79
+|27.58
+| rowspan="10" |[[Huangpu District, Guangzhou|Huangpu]]
+|-
+|{{Guangzhou Metro Station Numbering|5|22}}
+| style="background:#483D8B" |
+|{{stl|GZM|Dashadi}}
+|{{large|{{lang|zh-cn|大沙地}}}}
+|
+|
+|1.55
+|29.13
+|-
+|{{Guangzhou Metro Station Numbering|5|23}}
+| style="background:#FF4D40" |
+|{{stl|GZM|Dashadong}}
+|{{large|{{lang|zh-cn|大沙东}}}}
+|{{rint|guangzhou|7}} {{Guangzhou Metro Station Numbering|7|14}}
+|
+|1.33
+|30.46
+|-
+|{{Guangzhou Metro Station Numbering|5|24}}
+| style="background:#F5F5F5" |
+|{{stl|GZM|Wenchong}}
+|{{large|{{lang|zh-cn|文冲}}}}
+|
+|
+|1.19
+|31.65
+|-
+|{{Guangzhou Metro Station Numbering|5|25}}
+| rowspan="5" style="background:#FFFFFF" |
+|{{stl|GZM|Shuangsha}}
+|{{large|{{lang|zh-cn|双沙}}}}
+|
+|
+|
+|
+|-
+|{{Guangzhou Metro Station Numbering|5|26}}
+|{{stl|GZM|Miaotou}}
+|{{large|{{lang|zh-cn|庙头}}}}
+|{{rint|bus|rapid|link=Guangzhou Bus Rapid Transit}} [[Guangzhou Bus Rapid Transit|GBRT]]
+|
+|
+|
+|-
+|{{Guangzhou Metro Station Numbering|5|27}}
+|{{stl|GZM|Xiayuan}}
+|{{large|{{lang|zh-cn|夏园}}}}
+||{{rint|guangzhou|13}} {{Guangzhou Metro Station Numbering|13|28}}<br>{{rint|bus|rapid|link=Guangzhou Bus Rapid Transit}} [[Guangzhou Bus Rapid Transit|GBRT]]
+|
+|
+|
+|-
+|{{Guangzhou Metro Station Numbering|5|28}}
+|{{stl|GZM|Baoying Dadao}}
+|{{large|{{lang|zh-cn|保盈大道}}}}
+|
+|
+|
+|
+|-
+|{{Guangzhou Metro Station Numbering|5|29}}
+|{{stl|GZM|Xiagang}}
+|{{large|{{lang|zh-cn|夏港}}}}
+|
+|
+|
+|
+|-
+|{{Guangzhou Metro Station Numbering|5|30}}
+| style="background:#9b9b9b" |
+|{{stl|GZM|Huangpu New Port}}
+|{{large|{{lang|zh-cn|黄埔新港}}}}
+|
+|
+|
+|
+|- style="background:#{{rcr|GZM|5}}; height: 2pt"
+| colspan="9" |
+|}
+
+== Rolling stock ==
+Like line 4, Line 5 was designed to use smaller type L trains with [[linear induction motor]] technology. It was originally planned to have a fleet of 45 four-car trains initially, with trains gradually built up to six cars as patronage grew, up to 67 trains in the long-term.<ref name=":2" /> However, it was later decided to open with six-car trains and thus the order was changed to thirty six-car trains. The initial trains were designated class '''L2''' and manufactured by [[Kawasaki Heavy Industries]], in collaboration with [[Itochu]] and [[CRRC Qingdao Sifang|CSR Sifang]].<ref>{{Cite web |date=2005-11-28 |title=中国で初めてとなるリニアメトロ車両の初編成が完成 {{!}} プレスリリース |trans-title=China's first linear metro train formation completed |url=https://www.khi.co.jp/pressrelease/detail/c3051128-1.html |access-date=2026-05-09 |website=川崎重工業株式会社 |language=ja}}</ref>
+
+With patronage growing, more trains (designated class '''L4''') were ordered in 2010. The first twenty (subclass '''L4-I''') were produced by CSR Sifang in collaboration with [[Itochu]] and were very similar to the L2 trains, with the only major change being the use of fully domestically designed [[Bogie|bogies]].<ref>{{Cite web |last= |date=2011-05-09 |title=广州地铁五号线增购车首两列抵穗 |trans-title=First two Guangzhou Metro Line 5 growth trains arrive |url=http://www.chnrailway.com/news/20110509/0509338948.html |archive-url=https://web.archive.org/web/20110524230235/http://www.chnrailway.com/news/20110509/0509338948.html |archive-date=2011-05-24 |access-date=2026-05-10 |website=中华铁道网}}</ref> The remaining 12 (subclass '''L4-II''') had even more domestic content, with the full traction package being locally made.<ref>{{Cite web |last= |date=2011-12-03 |title=我国首列具有自主知识产权的直线电机地铁列车下线 |trans-title=My country's first linear motor subway train with independent intellectual property rights rolls off the production line |url=http://news.163.com/11/1203/08/7KB8ENQ100014AED.html |archive-url=https://web.archive.org/web/20170114061239/http://news.163.com/11/1203/08/7KB8ENQ100014AED.html |archive-date=2017-01-14 |access-date=2026-05-10 |website=163 News}}</ref>
+
+In 2020, Guangzhou Metro released a tender for 14 additional trains to supplement the fleet in preparation for the east extension.<ref>{{Cite web|title=广州市轨道交通十一号线及十三五线路车辆监理采购项目|url=http://www.gzggzy.cn/cms/wz/view/index/layout3/index.jsp?siteId=1&channelId=503&infoId=2018428|access-date=2020-08-22|website=Guangzhou Public Resources Trading Center|archive-date=2021-03-29|archive-url=https://web.archive.org/web/20210329083919/http://www.gzggzy.cn/cms/wz/view/index/layout3/index.jsp?siteId=1&channelId=503&infoId=2018428|url-status=dead|date=2019-05-29}}</ref> These trains entered service with the eastern extension of the line and feature LCD passenger information displays.<ref name=":3">{{Cite news |last= |title=新线来啦｜今天12点，我们在这两条新线等你！ |trans-title=New lines are here {{!}} From 12pm today, two new lines are waiting for you! |url=https://mp.weixin.qq.com/s/a16nqDSwHJYSzJa3thJ6rA |archive-url=https://web.archive.org/web/20241211214852/https://mp.weixin.qq.com/s/a16nqDSwHJYSzJa3thJ6rA |archive-date=2024-12-11 |access-date=2026-05-26 |publisher=Guangzhou Metro |via=WeChat}}</ref> 
+[[File:LCD route map of Guangzhou L7 (01).jpg|thumb|LCD passenger information display on a L7 series train.]]
+{| border="0" style="border: 1px solid #999; background-color:white; text-align:left;font-size:90%"
+!Type
+!Time of manufacturing
+!Class
+!Sets
+!Assembly
+!Notes
+|-
+|'''Type L'''
+|2008–2010
+|L2
+|30
+|Mcp+M+Mp+M+M+Mcp
+|Manufactured by [[CRRC Qingdao Sifang]] and [[Itochu]]<ref>{{Cite web|date=2017-01-14|title=地铁五号线最后一列运到 下月启用27辆新车_广州新闻_大洋网|url=http://news.dayoo.com/guangzhou/201005/11/73437_12733098.htm|access-date=2020-08-22|archive-url=https://web.archive.org/web/20170114063636/http://news.dayoo.com/guangzhou/201005/11/73437_12733098.htm|archive-date=2017-01-14}}</ref>
+|- bgcolor="#efefef"
+|'''Type L'''
+|2011–2013
+|L4-I & L4-II
+|32
+|Mcp+M+Mp+M+M+Mcp
+|Manufactured by [[CRRC Qingdao Sifang]] and [[Itochu]]<ref>{{Cite web |title=广州地铁五号线增购车首两列抵穗 |url=https://www.chnrailway.com/news/20110509/0509338948.html |access-date=2022-11-30 |archive-date=2011-05-24 |archive-url=https://web.archive.org/web/20110524230235/http://www.chnrailway.com/news/20110509/0509338948.html |url-status=dead }}</ref>
+|-
+|'''Type L'''
+|2021–2022
+|L7
+|14
+|Mcp+M+Mp+M+M+Mcp
+|Manufactured by [[CRRC|CRRC Guangdong]].<ref>{{Cite web |title=广州地铁招标投标网站 |url=https://www.gzmtr.com/bid/bizzbgg/bid_xxjsysbzx/201905/t20190529_63074.html |access-date=2022-11-30 |website=www.gzmtr.com |archive-date=2022-01-14 |archive-url=https://web.archive.org/web/20220114150124/https://www.gzmtr.com/bid/bizzbgg/bid_xxjsysbzx/201905/t20190529_63074.html |url-status=dead }}</ref> 
+|}
+
+== Operations ==
+[[File:LCD Route Map of L7 Train (05C132), Guangzhou Metro 20231230-B.jpg|thumb|The three service patterns of Line 5, as shown on a L7 series train]]
+
+=== Timetable ===
+The full trip from Jiaokou to Huangpu Passenger Port is scheduled to take 70 minutes each way. Services run as frequently as every 2 minutes during peak hours, the highest frequency of any line on the Guangzhou Metro network. Short workings from Jiaokou to Wenchong operate throughout the day.<ref name=":3" /> In addition, during the morning peak, short workings run between Jiaokou and Sanxi.<ref>{{Cite web |date=2019-12-18 |title=二十一号线准备开行快车模式，提前了解一下吧 |trans-title=Line 21 is preparing for express train operations, take a look |url=https://mp.weixin.qq.com/s/znYZ_bE3ivZOzOWr1vKxhQ |access-date=2026-05-26 |publisher=Guangzhou Metro |via=WeChat}}</ref>[[File:Platform 2, Yuancun Station, Guangzhou Metro 20220121.jpg|thumb|Rush-hour congestion in January 2022 at [[Yuancun station (Guangzhou Metro)|Yuancun station]].]]
+=== Ridership ===
+On 31 December 2009, Line 5 set a record of 567,000 daily passengers, surpassing the ten year ridership projections in the span of just 4 days after its opening. By May 2017, Line 5 carried an average of 1.05 million passengers per day and was extremely congested throughout the day, operating at over 100% capacity during rush hours.<ref>{{Cite web|url=http://news.ycwb.com/2017-07/05/content_25186904.htm|script-title=zh:广州地铁五号线最小行车间隔压缩至2分06秒_金羊网新闻|website=news.ycwb.com|access-date=2017-07-08|archive-date=2017-07-05|archive-url=https://web.archive.org/web/20170705135812/http://news.ycwb.com/2017-07/05/content_25186904.htm|url-status=dead}}</ref><ref>{{Cite web|title=广州日报数字报-地铁高峰时段燕塘至广州东最挤|url=http://gzdaily.dayoo.com/pc/html/2018-04/09/content_20_2.htm?v=39|archive-url=https://web.archive.org/web/20180409111447/http://gzdaily.dayoo.com/pc/html/2018-04/09/content_20_2.htm?v=39|url-status=dead|archive-date=2018-04-09|date=2018-04-09|access-date=2020-05-10}}</ref> The opening of Phase I of [[Line 13 (Guangzhou Metro)|Line 13]] further increased traffic demand on the west end of Line 5 and pushing congestion to over 130% capacity,<ref name=":0">{{Cite web|title=广州地铁 全程为你--公司新闻|url=http://gzmtr.com/ygwm/xwzx/gsxw/201801/t20180108_55610.html|website=gzmtr.com|access-date=2020-05-10|archive-date=2018-01-09|archive-url=https://web.archive.org/web/20180109063625/http://gzmtr.com/ygwm/xwzx/gsxw/201801/t20180108_55610.html|url-status=dead}}</ref> prompting the Guangzhou Metro to limit passenger traffic at a number of stations on Line 5.<ref name=":0" /> In 2018, the busiest section of Line 5 reaches over 50,000 pphpd of traffic volume during peak periods.<ref>{{Cite web |title=详情 |url=https://www.camet.org.cn/tjxx/5133 |access-date=2022-12-20 |website=www.camet.org.cn |archive-date=2024-06-20 |archive-url=https://web.archive.org/web/20240620122047/https://www.camet.org.cn/tjxx/5133 |url-status=dead }}</ref> By 2019, the line was used by 1.18 million passengers each day.<ref name="ridership">{{Cite web | url=https://www.gzmtr.com/ygwm/gsgk/qynb/202106/P020210625600848762741.pdf | title=Annual Report 2020 | language=zh | archive-url=https://web.archive.org/web/20211019163424/https://www.gzmtr.com/ygwm/gsgk/qynb/202106/P020210625600848762741.pdf | archive-date=2021-10-19 | website=www.gzmtr.com}}</ref>
+
+== Future ==
+The current eastern terminus at Huangpu New Port is only one river crossing away from the neighbouring city of [[Dongguan]] and space has been reserved for a further extension into Dongguan.<ref name=":1" />
+
+==References==
+{{reflist}}
+
+{{Northern Guangdong transit}}
+{{Guangzhou and Foshan Metro lines}}
+{{Guangzhou Metro|line5=yes}}
+
+{{DEFAULTSORT:Guangzhou Metro, Line 05}}
+[[Category:Guangzhou Metro lines|05]]
+[[Category:Railway lines opened in 2009]]
+[[Category:2009 establishments in China]]
+[[Category:Linear motor metros]]

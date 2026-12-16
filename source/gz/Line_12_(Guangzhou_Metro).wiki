@@ -1,0 +1,268 @@
+{{Short description|Metro line in Guangzhou, China}}
+{{Infobox rail line
+| logo            = GZM_Line_12_icon.svg
+| logo_width      = 100px
+| color           = {{rcr|GZM|12}}
+| image           = A10 Train (12x053-054) at Xunfenggang Station, Guangzhou Metro 20250706.jpg
+| image_width     = 280px
+| caption         = Line 12 train at [[Xunfenggang station]]
+| type            = [[Rapid transit]]
+| system          = {{rint|guangzhou|metro}} [[Guangzhou Metro]]
+| status          = In operation
+| locale          = [[Baiyun, Guangzhou|Baiyun]], [[Yuexiu, Guangzhou|Yuexiu]], [[Haizhu, Guangzhou|Haizhu]] and [[Panyu, Guangzhou|Panyu]] districts<br />[[Guangzhou]], [[Guangdong]]
+| start           = {{stl|Guangzhou Metro|Xunfenggang}}
+| end             = {{stl|Guangzhou Metro|Higher Education Mega Center South}}
+| stations        = 18 as of 13 February 2026; 7 under construction
+| routes          = 2; East and West
+| open            = {{Start date and age|2025|6|29|df=y}}
+| owner           = [[Guangzhou|City of Guangzhou]]
+| operator        = [[Guangzhou Metro Corporation]]
+| character       = 
+| stock           = 
+| daily_ridership = 169,900 (2025)
+| linelength      = {{convert|37.6|km|mi|2|abbr=on}}
+| gauge           = {{track gauge|sg}}
+| speed           = {{convert|80|km/h|mph|2|abbr=on}}
+| map             = {{Line 12 (Guangzhou Metro) RDT}}
+| map_state       = collapsed
+}}
+'''Line 12''' of the [[Guangzhou Metro]] ({{zh|s=广州地铁12号线|p=}}) is a {{convert|27.9|km|mi|2|abbr=on}} fully automated [[rapid transit]] line in [[Guangzhou]], China.<ref>{{Cite web |title=广州地铁十二号线将实现无人驾驶_央广网 |url=http://www.cnr.cn/gd/gdkx/20170529/t20170529_523777583.shtml |access-date=2022-11-13 |website=www.cnr.cn}}</ref> It currently operates as 2 separate services, with a western and eastern section. The 9-station western section between {{stl|GZM|Xunfenggang}} and {{stl|GZM|Guangzhou Gymnasium}} and the 9-station eastern section between {{stl|GZM|Ersha Island}} and {{stl|GZM|Higher Education Mega Center South}} except {{stl|GZM|Chigang}} opened on 29 June 2025,<ref name=EWopen>{{Cite web |date=27 June 2025 |title=6月29日14时，广州地铁十号线和十二号线东、西段开通 |url=https://weibo.com/ttarticle/p/show?id=2309405182241398718637}}</ref> while the middle section between Guangzhou Gymnasium and Ersha Island is still under construction. {{stl|GZM|Chigang}} station opened on 13 February 2026.
+
+==History==
+The line was proposed as part of the ''Guangzhou Urban Rail Transit Phase 3 Construction Plan'' in 2016, which received approval from the [[National Development and Reform Commission]] on 23 March 2017.<ref>{{Cite web |last=国家发展改革委 |date=2017-03-15 |editor-last=雷丽娜 |title=发展改革委关于广州市城市轨道交通第三期建设规划（2017-2023年）的批复 |trans-title=Approval from the National Development and Reform Commission regarding the Guangzhou Urban Rail Transit Phase 3 Construction Plan (2017-2023) |url=http://www.gov.cn/xinwen/2017-03/23/content_5180079.htm |url-status=dead |archive-url=https://web.archive.org/web/20190112071541/http://www.gov.cn/xinwen/2017-03/23/content_5180079.htm |archive-date=2019-01-12 |access-date=2026-01-14 |website=www.gov.cn}}</ref> It was slated to run {{Convert|37.6|km|mi}} between Xunfenggang and Higher Education Mega Center South, with 25 stations in total. Construction would start in 2018, with a planned completion date in 2023 and an estimated total cost of ¥35.12b.<ref>{{Cite web |title=广州市城市轨道交通第三期建设规划 |trans-title=Guangzhou Urban Rail Transit Phase 3 Construction Plan |url=http://www.gov.cn/xinwen/2017-03/23/5180079/files/d764253433a944c0a620def88bf6f446.pdf |archive-url=https://web.archive.org/web/20210311083741/http://www.gov.cn/xinwen/2017-03/23/5180079/files/d764253433a944c0a620def88bf6f446.pdf |archive-date=2021-03-11 |access-date=2026-01-14 |website=www.gov.cn}}</ref>
+
+Construction officially began in November 2018.<ref>{{Cite web|last=|first=|date=20 November 2018|title=广州一天开建6条地铁|trans-title=Guangzhou starts construction on six metro lines in a single day|url=http://finance.people.com.cn/n1/2018/1120/c1004-30409717.html|access-date=12 February 2021|website=人民网|language=zh}}</ref> The first tunnel section was completed in June 2021, between Xunfenggang and Xunfenggang North stations. At this time the line was said to be 23% complete, with the main structure complete at 3 stations.<ref>{{Cite news |date=2021-06-30 |title=好消息！地铁12号线（浔峰岗-大学城南）首个区间双线贯通 |trans-title=Good News! First section of Metro Line 12 (Xunfenggang - Higher Education Mega Center South) has both lines completed |url=https://baijiahao.baidu.com/s?id=1703988162965347924 |access-date=2026-01-15 |work=Guangzhou Daily}}</ref> As construction was not progressing well (38% complete by the end of February 2022), a one-year delay was announced in March 2022, pushing the expected completion date into 2024.<ref>{{cite web |author1=徐振天 |date=2022-03-22 |title=建设进度不理想，广州3条地铁延迟一年竣工 |trans-title=Three Guangzhou Metro lines delayed by a year, construction progress not ideal |url=http://news.ycwb.com/2022-03/22/content_40650203.htm |accessdate=2022-03-27 |website=金羊網 |language=zh-cn |location=廣州}}</ref> Track laying started in July 2022.<ref>{{Cite news |date=2022-07-27 |title=斜穿中心城区，广州地铁十二号线今天开始铺轨 |trans-title=Diagonally crossing the city center, track laying begins on Guangzhou Metro Line 12 today |url=https://baijiahao.baidu.com/s?id=1739485547978291653 |access-date=2026-01-15 |work=Guangzhou Daily}}</ref>
+
+The first station (Guanzhou) passed acceptance inspection in July 2024.<ref>{{Cite web |last=中交轨道交通事业部 |date=2024-07-07 |title=广州地铁十二号线官洲站单位工程顺利通过验收 |trans-title=Guangzhou Metro Line 12 Guanzhou Station successfully passes acceptance inspection |url=https://mp.weixin.qq.com/s/us3WV2-VK2RRG1vI5LB5Mg |access-date=2026-01-14 |website=Weixin Official Accounts Platform}}</ref> By this time it had become clear construction progress had formed clear splits at Guangzhou Gymnasium and Ersha Island, forming three sections: west, central and east. In November 2024, train testing had commenced on the eastern section, however elsewhere 3 stations were still under construction and 5 tunnel boring machines were still boring.<ref>{{Cite news |date=2024-11-08 |title=地铁十二号线东段（大学城南-东湖）进入列车调试阶段 |trans-title=Metro Line 12 East Section (High Education Mega Center South - Donghu) enters train testing stage |url=https://baijiahao.baidu.com/s?id=1815148369299633595 |access-date=2026-01-15 |work=Guangzhou Daily}}</ref> Train testing also commenced on the western section in December 2024.<ref name=":0">{{Cite web |last=广州地铁建设 |date=2025-06-29 |title=双线今日开通 建设大事记等你解锁 |trans-title=Two lines open day, a log of construction events is waiting for you |url=https://mp.weixin.qq.com/s/L9xWMz-esPAQZoM0xhUgWg |access-date=2026-01-14 |website=Weixin Official Accounts Platform}}</ref>
+
+The western and eastern sections were opened together on 29 June 2025.<ref name=":0" /> Construction remains ongoing on the central section, which was delayed due to difficulties with land acquisition at Jianshe 6th Road and relocation of utilities. Track laying commenced in this section in July 2025.<ref>{{Cite web |last=广州白云发布 |date=2025-07-12 |title=地铁12号线中段，铺轨工程全面启动！ |trans-title=Track laying begins on Line 12 Central section |url=https://mp.weixin.qq.com/s/-lNvWbIXY0l-OCDAYrsTKQ |access-date=2026-01-14 |website=Weixin Official Accounts Platform}}</ref>
+
+===Opening timeline===
+{| class="wikitable" style="border-collapse: collapse; text-align: right;"
+!Segment!!Commencement!!Length!!Station(s)!!Name
+|-
+|style="text-align: left;"| Xunfenggang — Guangzhou Gymnasium
+| rowspan="2" | 29 June 2025
+| rowspan="2" | {{convert|27.9|km|mi|2|abbr=on}}
+| 9
+|style="text-align: left;"| West section
+|-
+|style="text-align: left;"| Ersha Island — Higher Education Mega Center South
+| 8
+|style="text-align: left;" rowspan="2" | East section
+|-
+|style="text-align: left;"| Chigang
+| 13 February 2026
+| Infill station
+| 1
+|-bgcolor=lightgrey
+|style="text-align: left;"| Guangzhou Gymnasium — Ersha Island
+| December 2026 (expected)
+| {{convert|9.7|km|mi|2|abbr=on}}
+| 7
+|style="text-align: left;" | Middle section
+|}
+
+==Stations==
+[[File:GZMTRLine12InScale.png|300px|thumb|right|Map of Line 12]]
+
+;Legend:
+{{Color box|lightgray|border=darkgray}} - Stations under construction
+
+{| class="wikitable"
+! rowspan="2" colspan="2" | Station<br>№
+! colspan="2" | Station name<ref>{{cite web|url=http://mzj.gz.gov.cn/gk/dmgg/content/post_10267270.html|title=广州市民政局地名公告（20250516）|date=2025-05-16}}</ref>
+! rowspan="2" | Connections
+<!--! colspan="2" rowspan="2" | Distance<br>{{small|km}}-->
+! rowspan="2" |Future Connections
+! rowspan="2" | Location
+|-
+! {{small|English}}
+! {{small|Chinese}}
+|- style = "background:#{{rcr|GZM|12}}; height: 2pt"
+| colspan = "7" |
+|-
+|{{Guangzhou Metro Station Numbering|12|01}}
+|rowspan="4" style=background:#98fb98|
+|{{stl|GZM|Xunfenggang}}
+|{{large|{{lang|zh-cn|浔峰岗}}}}
+|{{rint|guangzhou|6}} {{Guangzhou Metro Station Numbering|6|01}}
+|
+| rowspan="12" |[[Baiyun, Guangzhou|Baiyun]]
+|-
+|{{Guangzhou Metro Station Numbering|12|02}}
+|{{stl|GZM|Xunfenggang North}}
+|{{large|{{lang|zh-cn|浔峰岗北}}}}
+|
+|
+|-
+|{{Guangzhou Metro Station Numbering|12|03}}
+|{{stl|GZM|Xizhou}}
+|{{large|{{lang|zh-cn|西洲}}}}
+|
+|{{rint|guangzhou|13|na}} {{Guangzhou Metro Station Numbering|13|04|uc=1}}
+|-
+|{{Guangzhou Metro Station Numbering|12|04}}
+|{{stl|GZM|Julong}}
+|{{large|{{lang|zh-cn|聚龙}}}}
+|{{rint|guangzhou|8}} {{Guangzhou Metro Station Numbering|8|06}}
+|
+|-
+|{{Guangzhou Metro Station Numbering|12|05}}
+|style=background:#fff8e7|
+|{{stl|GZM|Guangzhou Baiyun Railway Station}}
+|{{large|{{lang|zh-cn|广州白云站}}}}
+|{{nowrap|{{rint|cn|rail|link=Guangzhou Baiyun railway station}}}} [[Guangzhou Baiyun railway station|GBA]] {{rint|cn|prdir}} {{rint|PRD|GQ}}
+|{{rint|guangzhou|22|na}} {{rint|guangzhou|24|na}}
+|-
+|{{Guangzhou Metro Station Numbering|12|06}}
+|rowspan="3" style=background:#98fb98|
+|{{stl|GZM|Tangchong}}
+|{{large|{{lang|zh-cn|棠涌}}}}
+|
+|
+|-
+|{{Guangzhou Metro Station Numbering|12|07}}
+|{{stl|GZM|Xinshixu}}
+|{{large|{{lang|zh-cn|新市墟}}}}
+|{{rint|guangzhou|14}} {{Guangzhou Metro Station Numbering|14|04}}
+|
+|-
+|{{Guangzhou Metro Station Numbering|12|08}}
+|{{stl|GZM|Baiyun Culture Square}}
+|{{large|{{lang|zh-cn|白云文化广场}}}}
+|{{rint|guangzhou|2}} {{Guangzhou Metro Station Numbering|2|20}}
+|
+|-
+|{{Guangzhou Metro Station Numbering|12|09}}
+|style=background:#f8f8ff|
+|{{stl|GZM|Guangzhou Gymnasium}}
+|{{large|{{lang|zh-cn|广州体育馆}}}}
+|
+|
+|-bgcolor="lightgrey"
+|{{Guangzhou Metro Station Numbering|12|10|uc=1}}
+|rowspan="4" style=background:#98fb98|
+|{{stl|GZM|Jingtai}}
+|{{large|{{lang|zh-cn|景泰}}}}
+|
+|
+|-bgcolor="lightgrey"
+|{{Guangzhou Metro Station Numbering|12|11|uc=1}}
+|{{stl|GZM|Keziling}}
+|{{large|{{lang|zh-cn|柯子岭}}}}
+|
+|
+|-bgcolor="lightgrey"
+|{{Guangzhou Metro Station Numbering|12|12|uc=1}}
+|{{stl|GZM|Guangzhou University of Chinese Medicine}}
+|{{large|{{lang|zh-cn|中医药大学}}}}
+|{{rint|guangzhou|11}} {{Guangzhou Metro Station Numbering|11|12}}
+|
+|-bgcolor="lightgrey"
+|{{Guangzhou Metro Station Numbering|12|13|uc=1}}
+|{{stl|GZM|Luhu Lake}}
+|{{large|{{lang|zh-cn|麓湖}}}}
+|
+|
+| rowspan="5" bgcolor="#f8f9fa" |[[Yuexiu, Guangzhou|Yuexiu]]
+|-bgcolor="lightgrey"
+|{{Guangzhou Metro Station Numbering|12|14|uc=1}}
+|style="background:#d7d3c8;"|
+|{{stl|GZM|Jianshe 6th Road}}
+|{{large|{{lang|zh-cn|建设六马路}}}}
+| {{stl|GZM|Taojin}}: {{rint|guangzhou|5}} {{Guangzhou Metro Station Numbering|5|08}} 
+|{{rint|guangzhou|13|na}} {{Guangzhou Metro Station Numbering|13|12|uc=1}}
+|-bgcolor="lightgrey"
+|{{Guangzhou Metro Station Numbering|12|15|uc=1}}
+|rowspan="2" style=background:#98fb98|
+|{{stl|GZM|Martyrs' Park}}
+|{{large|{{lang|zh-cn|烈士陵园}}}}
+|{{rint|guangzhou|1}} {{Guangzhou Metro Station Numbering|1|11}}
+|
+|-bgcolor="lightgrey"
+|{{Guangzhou Metro Station Numbering|12|16|uc=1}}
+|{{stl|GZM|Donghu}}
+|{{large|{{lang|zh-cn|东湖}}}}
+|{{rint|guangzhou|6}} {{Guangzhou Metro Station Numbering|6|13}} {{rint|guangzhou|10}} {{Guangzhou Metro Station Numbering|10|10}}
+|
+|-
+|{{Guangzhou Metro Station Numbering|12|17}}
+|style=background:#f4a460|
+|{{stl|GZM|Ersha Island}}
+|{{large|{{lang|zh-cn|二沙岛}}}}
+|
+|
+|-
+|{{Guangzhou Metro Station Numbering|12|18}}
+|style="background-image: linear-gradient(to bottom, #004eff, #FFFFFF);"|
+|{{stl|GZM|Chigang Pagoda}}
+|{{large|{{lang|zh-cn|赤岗塔}}}}
+|
+|{{rint|guangzhou|28|na}}
+| rowspan="6" |[[Haizhu, Guangzhou|Haizhu]]
+|-
+|{{Guangzhou Metro Station Numbering|12|19}}
+|rowspan="2" style=background:#98fb98|
+|{{stl|GZM|Chigang}}
+|{{large|{{lang|zh-cn|赤岗}}}}
+|{{rint|guangzhou|8}} {{Guangzhou Metro Station Numbering|8|24}}
+|
+|-
+|{{Guangzhou Metro Station Numbering|12|20}}
+|{{stl|GZM|Chisha North}}
+|{{large|{{lang|zh-cn|赤沙北}}}}
+|
+|
+|-
+|{{Guangzhou Metro Station Numbering|12|21}}
+|style=background:#FFFFFF|
+|{{stl|GZM|Chisha}}
+|{{large|{{lang|zh-cn|赤沙}}}}
+|{{rint|guangzhou|11}} {{Guangzhou Metro Station Numbering|11|01}}
+|
+|-
+|{{Guangzhou Metro Station Numbering|12|22}}
+|rowspan="4" style=background:#98fb98|
+|{{stl|GZM|Beishan}}
+|{{large|{{lang|zh-cn|北山}}}}
+|
+|
+|-
+|{{Guangzhou Metro Station Numbering|12|23}}
+|{{stl|GZM|Guanzhou}}
+|{{large|{{lang|zh-cn|官洲}}}}
+|{{rint|guangzhou|4}} {{Guangzhou Metro Station Numbering|4|20}}
+|
+|-
+|{{Guangzhou Metro Station Numbering|12|24}}
+|{{stl|GZM|Higher Education Mega Center North}}
+|{{large|{{lang|zh-cn|大学城北}}}}
+|{{rint|guangzhou|4}} {{Guangzhou Metro Station Numbering|4|19}}
+|
+| rowspan="2" |[[Panyu, Guangzhou|Panyu]]
+|-
+|{{Guangzhou Metro Station Numbering|12|25}}
+|{{stl|GZM|Higher Education Mega Center South}}
+|{{large|{{lang|zh-cn|大学城南}}}}
+|{{rint|guangzhou|4}} {{Guangzhou Metro Station Numbering|4|18}} {{rint|guangzhou|7}} {{Guangzhou Metro Station Numbering|7|09}}
+|
+|- style = "background:#{{rcr|GZM|12}}; height: 2pt"
+| colspan = "7" |
+|}
+
+==Rolling stock==
+Line 12 uses GoA4 fully automated, 6-car type A trains with a maximum speed of 80 km/h.<ref>{{Cite web |title=中车株机研制时速80公里全自动驾驶地铁列车 |url=https://cn.chinadaily.com.cn/a/202112/20/WS61bff712a3107be4979fde36.html |url-status=dead |archive-url=https://web.archive.org/web/20220518124939/https://cn.chinadaily.com.cn/a/202112/20/WS61bff712a3107be4979fde36.html |archive-date=2022-05-18}}</ref><ref>{{Cite web |date=2018-03-05 |title=广州市轨道交通十二号线工程（浔峰岗~大学城南）环境影响报告书全本公示 |url=http://gzmtr.com/ygwm/gsgk/xxjs/201803/t20180305_56052.html |url-status=dead |archive-url=https://web.archive.org/web/20180403234724/http://gzmtr.com/ygwm/gsgk/xxjs/201803/t20180305_56052.html |archive-date=2018-04-03}}</ref>
+
+==Notes==
+{{notelist}}
+
+==References==
+{{Reflist}}
+
+{{Guangzhou and Foshan Metro lines}}
+{{Guangzhou Metro|line12=yes}}
+{{DEFAULTSORT:Guangzhou Metro, Line 12}}
+[[Category:Guangzhou Metro lines|12]]
+[[Category:Railway lines opened in 2025]]
+[[Category:2025 establishments in China]]

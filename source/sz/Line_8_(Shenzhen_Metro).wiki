@@ -1,0 +1,227 @@
+{{Short description|Metro line in Shenzhen, China}}
+{{Infobox rail line
+| name = 
+| logo = ShenzhenMetroLine8.svg
+| logo_width = 100px
+| color = {{rcr|SZM|8}}
+| mapcolor = {{rcb|SZM|8|box}} Dark Orange (#{{rcr|SZM|8}})
+| image = 深外高中站_月台.jpg
+| image_width = 300px
+| image_alt = 
+| caption = [[Shenwai Senior Campus station]]
+| type = [[Rapid transit]]
+| system = [[Shenzhen Metro]]
+| status = Operational
+| locale = [[Shenzhen]], [[China]]
+| start = {{stn|Liantang||Shenzhen Metro}}
+| end = {{stn|Xichong}}
+| stations = 12
+| routes = 
+| daily_ridership = 
+| close = 
+| owner = 
+| operator = SZMC (Shenzhen Metro Group)
+| character = Underground
+| depot = Wangji Lake stabling yard
+| stock = Trains service in [[Line 2 (Shenzhen Metro)|Line 2]]<br/>CRRC Zhuzhou (258–281[801–824]) (6A)
+| linelength = {{cvt|24.33|km|mi|1|abbr=on}}<ref name=sznews201908>{{cite web|url=http://www.sznews.com/news/content/2019-08/01/content_22322810.htm|date=2019-08-01|title=深圳地铁8号线开始铺设轨道，盐田2020年进入地铁时代}}</ref>
+| tracklength = 
+| tracks = [[Double-track railway|Double-track]]
+| gauge = {{RailGauge|sg|allk=on}}
+| electrification = {{1,500 V DC}} ([[Overhead lines]])
+| speed = {{cvt|80|km/h}}
+| signalling = Urbalis 888 [[CBTC]] [[Moving block]]
+| elevation = 
+| website = 
+| map = {{Line 2 & Line 8 (Shenzhen Metro) RDT}}
+| map_state = collapsed
+| open = {{Start date and age|2020|10|28|df=y}}<ref>{{cite web|url=http://www.sznews.com/news/content/2019-08/13/content_22382685.htm|title=深圳地铁8号线将于2020年10月28日正式投入运营|date=2019-08-13}}</ref>
+}}
+
+'''Line 8''' of the [[Shenzhen Metro]] (also known as the Yantian line) is an East-West line with 12 stations from [[Liantang station (Shenzhen Metro)|Liantang]] to [[Xichong station|Xichong]]. It opened on 28 October 2020 between Liantang and {{stl|SZM|Yantian Road}}, with a length of {{convert|12.367|km|mi|1|abbr=on}} and a total of 7 stations.<ref name=sznews201908 /> Line 8 is the first line to serve [[Yantian District]]. Line 8 merges into [[Line 2 (Shenzhen Metro)|Line 2]] at Liantang station, with trains on Line 8 continuing service to [[Chiwan station]].
+
+Phase 2 opened on 27 December 2023, which extended the line from [[Yantian Road station|Yantian Road]] to {{stl|SZM|Xiaomeisha}}.<ref>{{Cite web |date=2023-03-13 |title=深圳地铁8号线二期开通日期 |url=https://m.sz.citys114.com/jt/17068.htm |access-date=2023-04-23 |website=citys114}}</ref>
+
+Phase 3 opened on 28 December 2025, which extended the line from [[Xiaomeisha station|Xiaomeisha]] to [[Xichong station|Xichong]].<ref>{{Cite web |date=2025-12-28 |title=Shenzhen metro line 8 extension brings 1st rail service to Dapeng |url=https://www.sz.gov.cn/en_szgov/aboutsz/photos/content/post_12557063.html |access-date=2025-12-30 |website=Shenzhen Government Online}}</ref>
+
+==Timeline==
+{| class="wikitable" style="border-collapse: collapse; text-align: right;"
+!Segment!!Commencement!!Length!!Station(s)!!Name
+|-
+|style="text-align: left;"| Liantang — Yantian Road
+| 28 October 2020
+| {{convert|12.367|km|mi|2|abbr=on}}
+| 7
+|style="text-align: left;"| Phase 1
+|-
+|style="text-align: left;"| Yantian Road — Xiaomeisha
+| 27 December 2023
+| {{convert|7.96|km|mi|2|abbr=on}}
+| 4
+|style="text-align: left;"| Phase 2
+|-
+| style="text-align: left;" |Xiaomeisha — Xichong
+|28 December 2025
+|{{convert|3.69|km|mi|2|abbr=on}}
+|1
+| style="text-align: left;" |Phase 3
+|}
+
+==Service routes==
+* {{stl|SZM|Chiwan}} — {{stl|SZM|Xichong}} (trains are through service with Line 2 after {{stl|SZM|Liantang}})
+
+==Stations==
+{| class="wikitable"
+! rowspan="2" | Service<br />routes
+! colspan="3" | Station name
+! rowspan="2" | Connections
+! rowspan="2" | Nearby bus stops
+! colspan="2" rowspan="2" |Distance
+! rowspan="2" |Location
+|-
+! colspan="2" | {{small|English}}
+! {{small|Chinese}}
+|- style = "background:#{{rcr|SZM|8}}; height: 2pt;"
+| colspan = "9" |
+|-
+| colspan="9" |'''{{rmri|U}} through train to {{stl|SZM|Chiwan}} via Line {{rint|shenzhen|2}}'''
+|-
+| align="center" |●
+| style="background:#00fa9a;" |
+|{{stl|SZM|Liantang}}
+|{{Large|莲塘}}
+|{{rint|Shenzhen|2}} (through service)
+|{{small|27 57 113 381 B621 B625 M207 M468}}
+|0
+|0
+| rowspan="2" |[[Luohu, Shenzhen|Luohu]]
+|-
+| align="center" |●
+| rowspan="2" style="background:#ffffff;" |
+|{{stl|SZM|Wutong Mountain South}}
+|{{large|{{lang|zh-cn|梧桐山南}}}}
+|
+|{{small|27 57 69 85 111 113 308 M103 M133 M191 M199 M205 M207 M364 M437 M468 M520 M555}}
+|1.46
+|1.46
+|-
+| align="center" |●
+|{{stl|SZM|Shatoujiao}}
+|{{large|{{lang|zh-cn|沙头角}}}}
+|
+|{{small|68 85 308 B619 M199 M205 M437 M520}}
+|4.32
+|5.78
+| rowspan="9" |[[Yantian, Shenzhen|Yantian]]
+|-
+| align="center" |●
+| style="background:#98fb98;" |
+|{{stl|SZM|Haishan}}
+|{{large|{{lang|zh-cn|海山}}}}
+|
+|{{small|68 85 308 358 308-Fast（358快线）E26 M191 M196 M199 M205 M288 M362 M437 M444 M520}}
+|1.57
+|7.35
+|-
+| align="center" |●
+| style="background:#6495ed;" |
+|{{stl|SZM|Yantian Port West}}
+|{{large|{{lang|zh-cn|盐田港西}}}}
+|
+|{{small|68 308 358 308-Fast（358快线）E26 M191 M196 M199 M205 M288 M362 M437 M444 M520}}
+|1.24
+|8.59
+|-
+| align="center" |●
+| style="background:#90ee90;" |
+|{{stl|SZM|Shenwai Senior Campus}}
+|{{large|{{lang|zh-cn|深外高中}}}}
+|
+|{{small|B925 C4 M348 M444 M465}}
+|2.68
+|11.27
+|-
+| align="center" |●
+| style="background:#87ceeb;" | 
+|{{stl|SZM|Yantian Road}}
+|{{large|{{lang|zh-cn|盐田路}}}}
+|
+|{{small|68 85 358 B676 B925 B927 M205 M205X（M205大站快车）M348 M380 M444 Dameisha-holiday-express-1（大梅沙假日专线1）}}
+|1.41
+|12.68
+|-
+| align="center" |●
+| style="background:#00918c;" | 
+|{{stl|SZM|Hong'anwei}}
+|{{large|{{lang|zh-cn|洪安围}}}}
+|
+|
+|1.10
+|13.78
+|-
+| align="center" |●
+| style="background:#0083be;" | 
+|{{stl|SZM|Yantianxu}}
+|{{large|{{lang|zh-cn|盐田墟}}}}
+|
+|
+|1.14
+|14.92
+|-
+| align="center" |●
+| style="background:#4169e1;" |
+|{{stl|SZM|Dameisha}}
+|{{large|{{lang|zh-cn|大梅沙}}}}
+|
+|
+|3.58
+|18.50
+|-
+| align="center" |●
+| style="background:#a9e2f3;" | 
+|{{stl|SZM|Xiaomeisha}}
+|{{large|{{lang|zh-cn|小梅沙}}}}
+|
+|
+|2.14
+|20.64
+|-
+| align="center" |●
+| style="background:#9dda95;" | 
+|{{stl|SZM|Xichong}}
+|{{large|{{lang|zh-cn|溪涌}}}}
+|{{rint|Shenzhen|32|na}} (through service)
+|
+|3.69
+|24.33
+|[[Dapeng New Area|Dapeng]]
+|-bgcolor="lightgrey"
+| colspan="9" |'''{{rmri|D}} planned through train to {{stl|SZM|Kuichong East}} via Line {{rint|shenzhen|32|na}} (from {{stl|SZM|Shenwai Senior Campus}} only)'''
+|- style = "background:#{{rcr|SZM|8}}; height: 2pt"
+| colspan = "9" |
+|}
+{{notelist}}
+
+==Rolling stock==
+[[File:CRRC Zhuzhou 08A2406 EMU.jpg|thumb|Line 8 train]]
+{| border=0 style="border: 1px solid #999; background-color:white; text-align:left;font-size:90%"
+|- align="center" bgcolor=#cccccc
+!Type !!Date of manufacture !!Series !!Sets !!Serial number !!Assembly !!Notes
+|-
+|'''Type A''' ||2019–2020||Type A stock ||24||258–281 (801-824)||Tc+Mp+M+M+Mp+Tc ||Manufactured by [[CRRC Zhuzhou Locomotive|CRRC Zhuzhou Electric Locomotive Works]]
+|-
+|}
+
+==Notes==
+{{reflist|group=note}}
+
+==References==
+{{reflist}}
+
+{{Shenzhen Metro}}
+{{Shenzhen Metro stations|line8=yes}}
+
+[[Category:Shenzhen Metro lines]]
+[[Category:Transport infrastructure under construction in China]]
+[[Category:2020 establishments in China]]
+[[Category:Railway lines opened in 2020]]

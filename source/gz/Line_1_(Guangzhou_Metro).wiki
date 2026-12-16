@@ -1,0 +1,284 @@
+{{Short description|Line of the Guangzhou Metro}}
+{{Infobox rail line
+| name                            = Line 1
+| other_name                      = M1 ("{{lang|zh|十}}" shape plan name)<br />Zhongshanlu line<br />({{lang|zh-hans|中山路线}})
+| logo                            = GZM Line 1 icon.svg
+| logo_width                      = 100px
+| color                           = {{rcr|GZM|1}}
+| image                           = ADtranz-Siemens Modular Metro A1 1x05-06 EMU.jpg
+| image_width                     = 300px
+| image_alt                       = 
+| caption                         = A [[A1 (Guangzhou Metro car)|Line 1 train]] in 2023
+| type                            = [[Rapid transit]]
+| system                          = {{ric|GZM|name=y}}
+| status                          = Operational
+| locale                          = [[Tianhe District|Tianhe]], [[Yuexiu District|Yuexiu]], and [[Liwan District|Liwan]] districts<br />[[Guangzhou]], [[Guangdong]]
+| start                           = {{stl|GZM|Guangzhou East}}
+| end                             = {{stl|GZM|Xilang}}
+| stations                        = 16
+| routes                          = 1
+| daily_ridership                 = 788,700 (2025 daily average)<ref>{{cite news | url=https://huacheng.gz-cmc.com:443/pages/2026/06/08/3b8253162b0a46e1a10becbbb0d52298.html|title=Guangzhou Metro's passenger volume increased by 4.87% year-on-year last year, with three lines experiencing double-digit growth.|publisher = Guangzhou Daily New Flower City | date = 30 August 2026 }}</ref> <br />2 million (2015 Peak)<ref name="31dec15ridership">{{cite news
+ |url          = http://gz.southcn.com/content/2016-01/02/content_140038176.htm
+ |script-title = zh:879万人次！2015年最后一天广州地铁客流创历史新高
+ |trans-title  = 8.79 million people! Guangzhou Metro achieved daily ridership record on the last day of 2015
+ |publisher    = Nanfang News
+ |date         = 4 January 2016
+ |language     = zh
+ |access-date  = 2015-01-04
+ |archive-date = 2016-03-04
+ |archive-url  = https://web.archive.org/web/20160304105638/http://gz.southcn.com/content/2016-01/02/content_140038176.htm
+ |url-status   = dead
+}}</ref>
+| open                            = {{Start date and age|1997|6|28|df=y|p=y}}
+| lastextension                   = {{start date and age|1999|02|16|df=y|p=y}}
+| close                           = 
+| owner                           = [[Guangzhou|City of Guangzhou]]
+| operator                        = [[Guangzhou Metro Corporation]]
+| character                       = Underground and At-grade
+| depot                           = Xilang Depot
+| stock                           = 21 [[A1 (Guangzhou Metro car)|cars]] [[Siemens Modular Metro]]-[[AEG (German company)|AEG]]/[[Adtranz]] (original order) <br /> 48 [[Bombardier Movia]] with [[CRRC Changchun Railway Vehicles]]<ref>{{Cite web|url=http://www.railway-technology.com/projects/guangzhou/|title = Guangzhou Metro}}</ref>
+| linelength                      = {{cvt|18.5|km|mi|2|abbr=on}}
+| tracklength                     = 
+| tracks                          = [[Double-track railway|Double-track]]
+| gauge                           = {{RailGauge|sg|allk=on}}
+| electrification                 = {{1,500 V DC}} ([[overhead lines]])
+| signalling                      = [[Siemens]] Trainguard LZB 700 M, FTGS [[Moving block]]
+| speed                           = {{convert|80|km/h|mph|0|abbr=on}}
+| elevation                       = 
+| mapcolor                        = {{rcb|GZM|1|box}} [[Yellow]] (#{{rcr|GZM|1}})
+| website                         = 
+| map                             = {{Line 1 (Guangzhou Metro) RDT}}
+| map_state                       = collapsed
+}}
+{{Infobox Chinese
+| s = 广州地铁1号线
+| t = 廣州地鐵1號線
+| p = Guǎngzhōu Dìtiě Yī Hào Xiàn
+| y = Gwóngjāu Deihtit Yāt Houh Sin
+| gd = guong2 zeo1 déi6 tid3 yed1 hou6 xin3
+| j = gwong2 zau1 dei6 tit3 jat1 hou6 sin3
+| showflag = y
+| order = st
+}}
+'''Line 1''' of the [[Guangzhou Metro]] runs from {{stl|GZM|Xilang}} to {{stl|GZM|Guangzhou East}} ({{convert|18.5|km|mi|2|abbr=on}}). Apart from {{stl|GZM|Kengkou}} and Xilang, all stations in Line 1 are underground.<ref>{{Cite web|url=http://www.urbanrail.net/as/guan/guangzhou.htm|archiveurl=https://web.archive.org/web/20100302081742/http://www.urbanrail.net/as/guan/guangzhou.htm| title=Guangzhou Metro Line 1|archivedate=March 2, 2010}}</ref> The first section, from Xilang to Huangsha, opened on 28 June 1997. The full line started operation on 28 June 1999. Line 1 is coloured yellow.
+
+== History ==
+
+=== Planning ===
+Guangzhou began investigating a metro in the 1960s. In August 1960, work started with a series of 6 boreholes across Guangzhou to assess ground conditions. A report was produced, however no further progress was made following an economic downturn.<ref name=":0">{{Cite web |date=2009-09-20 |title=地下腾龙 三十九年圆梦 |url=http://gd.news.sina.com.cn/news/2009/09/20/665656.html |archive-url=https://web.archive.org/web/20170819190647/http://gd.news.sina.com.cn/news/2009/09/20/665656.html |archive-date=2017-08-19 |access-date=2026-05-12 |website=Sina News}}</ref>
+
+In 1965, with the [[Vietnam War]] escalating, it was decided to build a tunnel, initially as an air raid shelter, but with provision to run trains through it once the war was over. To maintain secrecy, the project was called 九号工程 (Project No. 9), named for the nine strokes in the characters for underground (地下). In the end, due to the lack of resources and rushed construction, the tunnel was never suitable for trains and the project was abandoned after the war. In the decades after, there were another 5 proposals for a metro, however none of these proceeded for various reasons.<ref name=":0" /><ref name=":1">{{Cite web |last=张婧婧 |date=2023-02-24 |title=广州地铁30年：从绝密工程到湾区奇迹 |url=https://k.sina.com.cn/article_5787187353_158f1789902001kx1a.html |archive-url=https://web.archive.org/web/20250425131104/https://k.sina.com.cn/article_5787187353_158f1789902001kx1a.html |archive-date=2025-04-25 |access-date=2026-05-12 |website=k.sina.com.cn}}</ref>
+
+By the 1990s, the growing population and traffic congestion in Guangzhou had renewed interest in a metro. The Guangzhou Municipal Government committed to building Line 1 in May 1991 and a year later, the Guangzhou Mass Transit Railway Corporation (now Guangzhou Metro Corporation) was formed. In March 1993, Line 1 received planning approval.<ref name=":1" />
+
+As this was only the fourth metro system in China, Guangzhou Metro looked overseas for expertise. Initially, there were talks with the [[France]], however these were ultimately unsuccessful. In November 1993, Germany sent a delegation to China to negotiate a series of contracts, including a US$416m contract to build Line 1, which they ultimately won.<ref name=":0" /><ref>{{Cite web |last=Tempest |first=Rone |date=1993-11-16 |title=Kohl Seeks China Contracts With No Tie to Rights Issue : Trade: German chancellor heads a delegation expecting to cash in. Moral tone is left to U.S. |url=https://www.latimes.com/archives/la-xpm-1993-11-16-mn-57535-story.html |access-date=2026-05-12 |website=Los Angeles Times |language=en-US}}</ref>
+
+=== Construction ===
+Work started on 28 December 1994.<ref name=":0" /> The main structure of Tiyu Xilu station was the first to be completed on 18 April 1997.<ref name=":2">{{Cite web |title=广州地铁一号线 |url=http://www.gzuda.gov.cn/news/view.asp?id=XW200302251351523598&fdID=CL200301290021207522 |archive-url=https://web.archive.org/web/20140317122015/http://www.gzuda.gov.cn/news/view.asp?id=XW200302251351523598&fdID=CL200301290021207522 |archive-date=2014-03-17 |access-date=2026-05-12 |website=广州城市建设档案馆}}</ref> On 28 June 1997, the line between Xilang and Huangsha was opened to passengers. At this time the line was in "sightseeing operation", operating with much lower frequencies and a flat fare of ¥5.<ref>{{Cite web |last=梁怿韬 |last2=刘勇 |date=2017-06-27 |title=【广州地铁20岁】 市民讲述我的地铁记忆 |trans-title=(20 year of Guangzhou Metro) Citizens discuss their metro memories |url=http://news.ycwb.com/2017-06/27/content_25130510.htm |archive-url=https://web.archive.org/web/20200607075023/http://news.ycwb.com/2017-06/27/content_25130510.htm |archive-date=2020-06-07 |access-date=2026-05-12 |website=金羊网 |language=zh}}</ref>
+
+The largest station, Gongyuanqian, was completed on 20 August the same year and all tunnel boring was completed on 3 October. Train testing began on 30 September the following year, and all construction work had been completed by 28 December. From 16 February - 2 March 1999, the full line opened for "sightseeing operation" again. Following more testing, the line was officially opened on 28 June 1999.<ref name=":2" /> The total investment was 12.2616 billion yuan with an average cost per kilometer of 662.9 million yuan.<ref>{{Cite web |date=2002-12-29 |title=感受广州发展脉动 "新"看广州地铁二号线 |url=http://news.sina.com.cn/c/2002-12-29/1013856139.shtml |url-status=dead |archive-url=https://web.archive.org/web/20040610104407/http://news.sina.com.cn/c/2002-12-29/1013856139.shtml |archive-date=2004-06-10}}</ref>
+{| class="wikitable" style="border-collapse: collapse; text-align: right;"
+!Segment!!Commencement!!Length!!Station(s)!!Name
+|-
+| style="text-align: left;" | Xilang — Huangsha
+| 28 June 1997
+| {{convert|5.4|km|mi|2|abbr=on}}
+| 5
+| style="text-align: left;" | (initial section)
+|-
+| style="text-align: left;" | Huangsha — Guangzhou East
+| 16 February 1999
+| {{convert|13.1|km|mi|2|abbr=on}}
+| 11
+| style="text-align: left;" | (final section)
+|}
+
+=== Upgrades ===
+In 2004, station ventilation and electrical systems started to be updated and platforms strengthened in preparation for retrofitting of [[platform screen doors]] in all stations, one of the first PSD retrofit projects in Mainland China.<ref>[http://news.sina.com.cn/c/2004-12-24/14225321058.shtml 广州地铁1号线加装新式屏蔽门保障乘客安全] {{webarchive|url=https://web.archive.org/web/20200508135447/http://news.sina.com.cn/c/2004-12-24/14225321058.shtml}}.新浪新闻转载大洋网.2004-12-24.</ref> By 2009, all stations on Line 1 were retrofitted with PSDs.<ref>[https://news.sohu.com/20090725/n265469024.shtml 广州地铁线路全部安装屏蔽门].搜狐新闻转载中国新闻网.2009-07-25</ref>
+
+[[File:Metrocomeon.jpg|thumb|Retrofitting for PSDs on Line 1|center]]
+
+Since Line 1 began operation, there have been several incidents of service disruptions due to overhead catenary cable breakages.<ref>{{Cite web |title=广州地铁1号线发生故障中断81分钟 |url=http://news.sina.com.cn/c/p/2007-08-08/015413614173.shtml |archive-url=https://web.archive.org/web/20140317110741/http://news.sina.com.cn/c/p/2007-08-08/015413614173.shtml |archive-date=2014-03-17 |access-date=2012-08-28 |url-status=live}}</ref> During that period, Guangzhou Metro experimented rigid catenary installations between Kengkou and Huadiwan stations.<ref>{{Cite web|url=http://www.ccmetro.com/newsite/readnews.aspx?id=16001|archiveurl=https://web.archive.org/web/20140317122244/http://www.ccmetro.com/newsite/readnews.aspx?id=16001| title=www.中国城市轨道交通网-官网首页|archivedate=March 17, 2014|website=www.ccmetro.com}}</ref> Rigid catenary was promoted on all newer lines using overhead electric traction such as Line 2. Beginning in 2007, Guangzhou Metro began converting Line 1's overhead into rigid catenary without shutting down regular service. Instead, trains ran at a speed of {{convert|30|km/h|||abbr=on}} when passing through the temporary transition sections.<ref>{{Deprecated archive|url=https://archive.today/20130426105951/http://www.gzmtr.com/ttxw/t20071214_153827.htm|title=一号线杨箕—体育西区间接触网成功实现“柔”变“刚”}}</ref><ref>{{Cite web |title=接触网"柔"改"刚" 一号线来回多跑1分钟 |url=http://news.qq.com/a/20071212/000403.htm |archive-url=https://web.archive.org/web/20140317110520/http://news.qq.com/a/20071212/000403.htm |archive-date=2014-03-17 |access-date=2012-08-28 |url-status=live}}</ref><ref>{{Cite web |title=广州：地铁一号线将换"刚性网" |url=http://city.finance.sina.com.cn/city/2006-05-25/70588.html |archive-url=https://web.archive.org/web/20140317110748/http://city.finance.sina.com.cn/city/2006-05-25/70588.html |archive-date=2014-03-17 |access-date=2012-08-28 |url-status=live}}</ref>
+
+In 2011, Line 1 carried out renovation work on the walls of stations along the entire line, removing the original wall tiles and replacing them with gray tiles. Chen Yihua, a middle school student from Guangzhou No. 16 Middle School, attracted media attention by protesting the rationale behind the renovation, arguing that the new uniform tiles destroyed the unique decoration and design features of each Line 1 station. In the end, the project was suspended with only some stations renovated. The rest of the stations remained as is temporarily.<ref>{{cite news |date=2011-05-06 |title=高中生举牌反对地铁站统一翻新 |work=南方都市报 |publisher=南都网 |url=http://gcontent.oeeee.com/3/cc/3cc797184d3b3698/Blog/5b2/0f18c2.html |access-date=2011-06-01 |archive-url=https://web.archive.org/web/20110509022615/http://gcontent.oeeee.com/3/cc/3cc797184d3b3698/Blog/5b2/0f18c2.html |archive-date=2011-05-09 |url-status=dead}}</ref><ref>{{cite news |date=2011-05-19 |title=广州仔陈逸华 |work=中国新闻周刊 |publisher=和讯网 |url=http://news.hexun.com/2011-05-19/129767465.html |access-date=2011-06-01 |archive-url=https://web.archive.org/web/20140901052506/http://news.hexun.com/2011-05-19/129767465.html |archive-date=2014-09-01 |url-status=dead}}</ref> In 2017, the platforms of Line 1's Guangzhou East Railway Station began to be renovated, having its wall tiles and false ceiling decorations replaced. However, the replaced tiles and decorations were similar in color to the original. Subsequently, the rest of the underground stations also began to have wall tiles replaced and decorations hung up accordingly, completing the remaining station renovations using designs as close to the original style as possible.
+In June 2016, Guangzhou Metro began to study how to extend the service life of [[A1 (Guangzhou Metro car)|A1 trains]], which were introduced in 1997.<ref name="研究翻新">{{cite web |title=广州地铁一号线列车正被研究延长寿命中 |url=https://www.sohu.com/a/84678265_252634 |archive-url=https://web.archive.org/web/20220311120454/https://www.sohu.com/a/84678265_252634 |archive-date=2022-03-11 |access-date=2021-10-25 |website=[[sohu.com]] |url-status=live}}</ref><ref>{{Cite journal |author=何霖 |author2=朱士友 |author3=陈凯 |author4=左亮 |author5=王丹 |author6=阎锋 |author7=汤劲松 |year=2018 |title=广州地铁1号线铝合金车体结构服役寿命研究 |url=https://kns.cnki.net/kcms/detail/detail.aspx?dbcode=CJFD&dbname=CJFDLAST2018&filename=TDCL201804001 |journal=铁道车辆 |volume=56 |issue=4 |pages=1–4}}</ref> The A1s were the rolling stock used during the opening of Line 1 and are the oldest in the Guangzhou Metro. The first A1 train started the refurbishment process between 2019–2020.<ref name="major-repair">{{cite web |author1=广州地铁集团有限公司 |title=A1型车电气系统更新改造项目及车体维修项目 |url=http://www.gzggzy.cn/cms/wz/view/index/layout3/index.jsp?infoId=2030425&channelId=450&siteId=1 |archive-url=https://web.archive.org/web/20200730171225/http://www.gzggzy.cn/cms/wz/view/index/layout3/index.jsp?infoId=2030425&channelId=450&siteId=1 |archive-date=2020-07-30 |website=广州公共资源交易中心}}</ref> The refurbished trains feature rebuilt interiors, lighting and electrical systems as well as LCD passenger information screens.<ref name="First New GZMTRL1 Train">{{Cite web |date=2022-06-01 |title=广州最"老"地铁上线首列翻新车，有这些惊喜 |url=https://news.ycwb.com/2022-06/01/content_40817103.htm |archive-url=https://web.archive.org/web/20220601170802/https://news.ycwb.com/2022-06/01/content_40817103.htm |archive-date=2022-06-01 |access-date= |website= |publisher=羊城晚报金羊网}}</ref> The A3 trains were also updated with their dot-matrix route maps replaced by full color LCD passenger information screens. [[File:LCD Map, Train 01x057-058, Guangzhou Metro.jpg|center|thumb|Retrofitted LCD passenger display on an A3 car.]]In order to ensure the continuation of reliable daily operations, there were plans to upgrade the existing aging signaling system of Line 1. According to the tender information, it will be upgraded to a newer version of the Siemens signaling system.<ref>{{Cite web |date=2017-07-12 |title=广州市轨道交通一号线正线信号系统更新改造工程设备采购项目中标结果公告 |url=http://chinabidding.mofcom.gov.cn/bidDetail/bidding/bulletin/201707/230913977.html |archive-url=https://web.archive.org/web/20220306143134/http://chinabidding.mofcom.gov.cn/bidDetail/bidding/bulletin/201707/230913977.html |archive-date=2022-03-06 |access-date=2022-03-06 |publisher=中国国际招标网}}</ref> In February 2022, Guangzhou Metro decided to use the holidays in March and April to upgrade the catenary, signaling system and other equipment of Line 1. During the 16-day upgrade and renovation period, the two-way traffic of Line 1 was closed 1.5 hours earlier.<ref>{{Cite news |author=李天研 |date=2022-02-24 |title=设备升级改造，3、4月广州地铁一号线将有16天提早收车 |work=广州日报 |url=https://news.dayoo.com/gzrbrmt/202202/24/158562_54203797.htm}}</ref>
+
+== Description ==
+Line 1 starts at Xilang on the southwest edge of Guangzhou in [[Liwan, Guangzhou|Liwan district]] (formerly [[Fangcun District|Fangcun district]]) as a surface level line. It then runs north, diving underground to cross the [[Pearl River]] in an [[Immersed tube|immersed tube tunnel]], the first to be built in China.<ref name=":1" /> It then enters the old city at Huangsha, turning east to follow Zhongshan Road. Finally, it reaches the newer [[Tianhe, Guangzhou|Tianhe district]], turning north to terminate at [[Guangzhou East railway station|Guangzhou East Railway Station]].<ref name=":2" />
+
+Although Line 1 has largely not been expanded since 1999, the passenger flows of Line 1 has been increasing as the Guangzhou Metro network continues to rapidly expand its coverage in and around Guangzhou. At present, the average daily passenger flow has exceeded one million passengers per day, ranking among highest of Guangzhou Metro's lines. Trains are often crowded during the morning and evening peak hours, and the platforms of key transfer stations ([[Gongyuanqian station|Gongyuanqian]], [[Tiyu Xilu station|Tiyu Xilu]] etc.) are even more crowded. Line 1 remains busy throughout the day leading to it being the subway line with the highest passenger intensity in Mainland China with 55,000 passengers/day/km in 2019.<ref>{{Cite book |last=崔学忠 |url=https://www.pishu.com.cn/skwx_ps/bookdetail?SiteID=14&ID=11049093 |title=中国城市轨道交通运营发展报告（2018～2019） |last2=贾文峥 |last3=蔡昌俊 |last4=毛保华 |publisher=[[Social Sciences Literature Press]] |year=2019 |isbn=978-7-5201-5135-1 |location=北京 |pages=5 |quote=从线路层面来看，线路客运强度最高的是广州地铁1号线，为5.6万人次/（公里·日），与2017年相比仍旧是客运强度最高的线路。 |access-date=2021-11-03 |archive-url=https://web.archive.org/web/20220317011645/https://www.pishu.com.cn/skwx_ps/bookdetail?SiteID=14&ID=11049093 |archive-date=2022-03-17}}</ref>[[File:GZMTRLine1InScale.png|400px|thumb|right|Line 1 drawn to scale.]]
+==Stations==
+* OSI - Out-of-station interchange (only available for IC cards users)
+{| class="wikitable"
+! rowspan="2" colspan="2" | Station<br />No.
+! colspan="2" | Station name
+! rowspan="2" | Connections
+! rowspan="2" |Future Connections
+! colspan="2" rowspan="2" | Distance<br />{{small|km}}
+! rowspan="2" | Location
+|-
+! {{small|English}}
+! {{small|Chinese}}
+|- style = "background:#{{rcr|GZM|1}}; height: 2pt"
+| colspan = "9" |
+|-
+|{{Guangzhou Metro Station Numbering|1|01}}
+|style="background:#bfa5bb"|
+|{{stl|GZM|Xilang}}
+|{{large|{{lang|zh-cn|西塱}}}}
+|{{rint|guangzhou|Guangfo}} {{Guangzhou Metro Station Numbering|GF|18}} {{rint|guangzhou|10}} {{Guangzhou Metro Station Numbering|10|01}} {{rint|guangzhou|22}} {{Guangzhou Metro Station Numbering|22|07}}
+|
+|0.00
+|0.00
+|rowspan=7|[[Liwan District|Liwan]]
+|-
+|{{Guangzhou Metro Station Numbering|1|02}}
+|style="background:#6aba97"|
+|{{stl|GZM|Kengkou}}
+|{{large|{{lang|zh-cn|坑口}}}}
+|
+|
+|1.64
+|1.64
+|-
+|{{Guangzhou Metro Station Numbering|1|03}}
+|style="background:#ffffff"|
+|{{stl|GZM|Huadiwan}}
+|{{large|{{lang|zh-cn|花地湾}}}}
+|
+|
+|1.03
+|2.67
+|-
+|{{Guangzhou Metro Station Numbering|1|04}}
+|style="background:#9d7b63"|
+|{{stl|GZM|Fangcun}}
+|{{large|{{lang|zh-cn|芳村}}}}
+|{{rint|guangzhou|11}} {{Guangzhou Metro Station Numbering|11|20}} {{rint|guangzhou|22}} {{Guangzhou Metro Station Numbering|22|08}}
+|
+|1.35
+|4.02
+|-
+|{{Guangzhou Metro Station Numbering|1|05}}
+|style="background:#d7dcdf"|
+|{{stl|GZM|Huangsha}}
+|{{large|{{lang|zh-cn|黄沙}}}}
+|{{rint|guangzhou|6}} {{Guangzhou Metro Station Numbering|6|07}}
+|
+|1.45
+|5.47
+|-
+|{{Guangzhou Metro Station Numbering|1|06}}
+|style="background:#ae805c"|
+|{{stl|GZM|Changshou Lu}}
+|{{large|{{lang|zh-cn|长寿路}}}}
+|
+|
+|0.77
+|6.24
+|-
+|{{Guangzhou Metro Station Numbering|1|07}}
+|style="background:#5d5b49"|
+|{{stl|GZM|Chen Clan Academy}}
+|{{large|{{lang|zh-cn|陈家祠}}}}
+|{{rint|guangzhou|8}} {{Guangzhou Metro Station Numbering|8|12}}
+|
+|1.16
+|7.4
+|-
+|{{Guangzhou Metro Station Numbering|1|08}}
+|style="background:#9da29e"|
+|{{stl|GZM|Ximenkou}}
+|{{large|{{lang|zh-cn|西门口}}}}
+|
+|
+|1.01
+|8.41
+|rowspan=6|[[Yuexiu District|Yuexiu]]
+|-
+|{{Guangzhou Metro Station Numbering|1|09}}
+|style="background:#ffffff"|
+|{{stl|GZM|Gongyuanqian}}
+|{{large|{{lang|zh-cn|公园前}}}}
+|{{rint|guangzhou|2}} {{Guangzhou Metro Station Numbering|2|13}}
+|
+|1.02
+|9.43
+|-
+|{{Guangzhou Metro Station Numbering|1|10}}
+|style="background:#ae4e52"|
+|{{stl|GZM|Peasant Movement Institute}}
+|{{large|{{lang|zh-cn|农讲所}}}}
+|
+|
+|1.17
+|10.6
+|-
+|{{Guangzhou Metro Station Numbering|1|11}}
+|style="background:#d7dcdf"|
+|{{stl|GZM|Martyrs' Park}}
+|{{large|{{lang|zh-cn|烈士陵园}}}}
+|
+|{{rint|guangzhou|12|na}} {{Guangzhou Metro Station Numbering|12|15|uc=1}}
+|1.08
+|11.68
+|-
+|{{Guangzhou Metro Station Numbering|1|12}}
+|style="background:#9f8d77"|
+|{{stl|GZM|Dongshankou}}
+|{{large|{{lang|zh-cn|东山口}}}}
+|{{rint|guangzhou|6}} {{Guangzhou Metro Station Numbering|6|14}}
+|
+|1.07
+|12.75
+|-
+|{{Guangzhou Metro Station Numbering|1|13}}
+|style="background:#d7dcdf"|
+|{{stl|GZM|Yangji}}
+|{{large|{{lang|zh-cn|杨箕}}}}
+|{{rint|guangzhou|5}} {{Guangzhou Metro Station Numbering|5|11}}
+|
+|1.41
+|14.16
+|-
+|{{Guangzhou Metro Station Numbering|1|14}}
+|style="background:#758695"|
+|{{stl|GZM|Tiyu Xilu}}
+|{{large|{{lang|zh-cn|体育西路}}}}
+|{{rint|guangzhou|3}} {{Guangzhou Metro Station Numbering|3|11}}<br>{{rint|bus|brt|link=Guangzhou Bus Rapid Transit}} [[Guangzhou Bus Rapid Transit|GBRT]]<br>OSI: {{rint|guangzhou|APM}} ({{stl|GZM|Tianhenan}} {{Guangzhou Metro Station Numbering|APM|07}})
+|{{rint|guangzhou|10|na}} (via {{stl|GZM|Tianhe Road}}) ''OSI: {{rint|guangzhou|13|na}} ({{stl|GZM|Huacheng Square North}})'' {{Guangzhou Metro Station Numbering|13|15|uc=1}}
+|1.36
+|15.52
+|rowspan=3|[[Tianhe District|Tianhe]]
+|-
+|{{Guangzhou Metro Station Numbering|1|15}}
+|style="background:#9d7b63"|
+|{{stl|GZM|Tianhe Sports Center}}
+|{{large|{{lang|zh-cn|体育中心}}}}
+|
+|
+|1.04
+|16.56
+|-
+|{{Guangzhou Metro Station Numbering|1|16}}
+|style="background:#b6b9b8"|
+|{{stl|GZM|Guangzhou East}}
+|{{large|{{lang|zh-cn|广州东站}}}}
+|{{rint|guangzhou|3}} {{Guangzhou Metro Station Numbering|3|18}} {{rint|guangzhou|11}} {{Guangzhou Metro Station Numbering|11|08}}<br>{{RouteBox|GS|Guangzhou–Shenzhen railway|#{{rcr|CR}}}} {{rint|cn|rail|link=Guangzhou East railway station}} [[Guangzhou East railway station|GGQ]]
+|{{rint|guangzhou|18|na}}
+|1.96
+|18.52
+|- style = "background:#{{rcr|GZM|1}}; height: 2pt"
+| colspan = "9" |
+|}
+
+==References==
+{{reflist}}
+
+{{Guangzhou and Foshan Metro lines}}
+{{Guangzhou Metro|line1=yes}}
+
+{{DEFAULTSORT:Guangzhou Metro, Line 01}}
+[[Category:Guangzhou Metro lines|01]]
+[[Category:Railway lines opened in 1997]]
+[[Category:1997 establishments in China]]

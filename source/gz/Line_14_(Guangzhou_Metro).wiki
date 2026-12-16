@@ -1,0 +1,449 @@
+{{Short description|Line of the Guangzhou Metro}}
+{{Redirect|Taiping station|the railway station in Malaysia|Taiping railway station}}
+{{Infobox rail line
+| box_width       = 
+| name            = 
+| other_name      = M14 / M14b (plan name)<br />Conghua line ({{zh|s=从化线}})
+| logo            = GZM Line 14 icon.svg
+| logo_width      = 100px
+| color           = {{rcr|GZM|14}}
+| image           = Guangzhou Metro B7 train p4.jpg
+| image_width     = 300px
+| caption         = Line 14 train near {{stl|GZM|Mali}}
+| type            = [[Rapid transit]]
+| system          = {{rint|guangzhou|metro}} [[Guangzhou Metro]]
+| status          = In Operation
+| locale          = [[Baiyun District, Guangzhou|Baiyun]], [[Huangpu District, Guangzhou|Huangpu]] and [[Conghua District|Conghua]] districts<br />[[Guangzhou]], [[Guangdong]]
+| start           = Mainline: {{stl|GZM|Lejia Road}}—{{stl|GZM|Dongfeng}}<br>Branch line: {{stl|GZM|Xinhe}}—{{stl|GZM|Zhenlong}}
+| stations        = 29
+| routes          = 3
+| daily_ridership = 251,200 (2025 daily average)<ref>{{cite news | url=https://huacheng.gz-cmc.com:443/pages/2026/06/08/3b8253162b0a46e1a10becbbb0d52298.html|title=Guangzhou Metro's passenger volume increased by 4.87% year-on-year last year, with three lines experiencing double-digit growth.|publisher = Guangzhou Daily New Flower City | date = 30 August 2026 }}</ref>
+| open            = {{Start date and age|2017|12|28|df=yes}}
+| close           = 
+| owner           = [[Guangzhou|City of Guangzhou]]
+| operator        = [[Guangzhou Metro Corporation]]
+| character       = Underground and elevated
+| stock           = 
+| linelength      = {{convert|84.19|km|abbr=on}}
+| tracklength     = 
+| gauge           = {{RailGauge|1435mm}}
+| electrification = [[Third rail]], 1,500&nbsp;V [[Direct current|DC]]<br />([[Overhead lines]] with same voltage installed in depot)
+| speed           = {{convert|120|km/h|mph|0|abbr=on}}
+| elevation       = 
+| map             = {{Line 14 (Guangzhou Metro) RDT}}
+| map_state       = collapsed
+}}
+{{Infobox Chinese
+|s=广州地铁14号线
+|t=廣州地鐵14號線
+|p=Guǎngzhōu Dìtiě Shísìhàoxiàn
+|j= gwong<sup>2</sup>zau<sup>1</sup>dei<sup>6</sup>tit<sup>3</sup>sap<sup>6</sup>sei<sup>3</sup>hou<sup>6</sup>sin<sup>3</sup>
+|order=st
+}}
+'''Line 14''' of the [[Guangzhou Metro]] is a [[rapid transit]] line serving the city of [[Guangzhou]]. Like [[Line 21, Guangzhou Metro|Line 21]], Line 14 is a rapid suburban metro line envisioned to promote development in Guangzhou's northeast regions. Unlike other Guangzhou Metro lines, Line 14 contains [[Passing loop|passing loops]] at some stations to allow for express service between the city center and the outlying district of [[Conghua]].<ref>{{Cite web |url=http://www.gzmtr.com/ygwm/xwzx/gsxw/201403/t20140304_34058.html |script-title=zh:广州地铁 全程为你--公司新闻 |website=www.gzmtr.com |access-date=23 December 2016}}</ref> Trains on Line 14 reach a maximum service speed of {{convert|120|km/h|abbr=on}},<ref name="scies">{{Cite web |url=http://www.scies.org/UploadPic/Files_2012813174822832.pdf |script-title=zh:广州市轨道交通十四号线一期及知识城支线工程 |archive-url=https://web.archive.org/web/20140808045127/http://www.scies.org/UploadPic/Files_2012813174822832.pdf |archive-date=8 August 2014 |url-status=dead | language=zh | trans-title=Environmental Impact Report}}</ref> allowing for passengers to travel from outer Guangzhou to the city center in one hour. Line 14 actually consists of two independent services - a mainline which opened on 28 December 2018, connecting {{stl|GZM|Lejia Road}} in [[Baiyun District, Guangzhou|Baiyun]] to {{stl|GZM|Dongfeng}} in [[Conghua]] and a shuttle branch referred to as the Knowledge City Line, which runs from {{stl|GZM|Xinhe}} in [[Baiyun District, Guangzhou|Baiyun]] to {{stl|GZM|Zhenlong}} in [[Huangpu District, Guangzhou|Huangpu]].<ref name="ycdtb120712">{{cite news
+ |url          = http://ycdtb.dayoo.com/html/2012-07/12/content_1772996.htm
+ |script-title = zh:广州规划7条新线地铁 里程超500公里
+ |trans-title  = Guangzhou plans 7 new metro lines, total metro length to exceed 500&nbsp;km
+ |publisher    = Guangzhou Metro Daily
+ |date         = 12 July 2012
+ |language     = zh
+ |access-date  = 12 July 2012
+ |url-status   = dead
+ |archive-url  = https://web.archive.org/web/20160303224906/http://ycdtb.dayoo.com/html/2012-07/12/content_1772996.htm
+ |archive-date = 3 March 2016
+}}</ref> Passengers can use a [[cross-platform interchange]] to transfer between the Line 14 mainline and the Knowledge City Line at [[Xinhe station (Guangzhou Metro)|Xinhe station]]. An extension south to [[Guangzhou railway station]] is currently under construction, with long-term plans to separate the Knowledge City branch into its own line as [[Line 27 (Guangzhou Metro)|Line 27]].
+
+With a length of 84.19 km (52.31 mi), Line 14 is the longest line in [[Guangzhou Metro]].
+
+==History==
+[[File:GZMTRLine14InScale.png|400px|thumb|right|Line 14 drawn to scale.]]
+===Planning===
+The rough route now served by Line 14 was first proposed in the 1987 "Cross Line Network" plan as part of the then-proposed Line 2. Portions of the route were designated for subway lines in both the 1997 and 2003 plans as well. The current version of Line 14 was first proposed in the 2008 long term plan, following the Guangcong route of the old Line 9 and the airport route of the old Line 2. After Taihe, it continued southward, passing through Jiahe and Xinshi, ultimately terminating at Guangzhou Railway Station. The line was split in two phases for construction with Jiahewanggang as the dividing point, both of which were submitted for approval and built separately.
+
+In 2010, in order to implement Guangzhou City's "Northern Excellence" development strategy and support the regional development of Conghua and Knowledge City, the "Guangzhou Rail Transit Construction Plan for 2011-2015 and the 2020 Planning Plan Announcement" proposed the construction of the first phase of Line 14 and branch lines. At that time, the Knowledge City branch line ran from Xinhe Station to Knowledge City South Station with three stations along the way, which was later extended to Zhenlong to facilitate a connection to Line 21. On August 13, 2012, the second environmental assessment of Line 14 Phase I was released with the main line serving 13 stations, including 6 underground stations and 7 elevated stations. Initially, the main line and branch lines of the first phase of Line 14 were planned to start construction in 2011 and be opened to traffic in 2015, however initial construction was delayed. According to the approval document from the National Development and Reform Commission, the main line was planned to start construction between 2013 and 2017, while the construction of the Knowledge City line would be dependent on the degree of surrounding development.
+
+===Construction===
+On August 13, 2012, the Ministry of Environmental Protection published the second environmental impact report.<ref  name="scies"/> In April 2013, Taihe Station was changed from elevated to underground, and the parking lot originally located near Dongping Station was changed to be connected to Taihe Station. In March 2014, the first phase of Line 14 and the Knowledge City branch line were approved by the Guangdong Provincial Development and Reform Commission to start construction. Tunnel boring began in March 2015. In May 2017, the main structure of Zhenlong Station was finished, marking the completion of structural construction of all stations on the Knowledge City branch line. On May 28, tunnel boring from Xinnan Station to Fengxia Station was finished, marking the completion of the entire tunnel of the Knowledge City branch line. On August 22, all tracks of the Knowledge City Line were successfully completed. On November 2, the main structure of Jiekou (now Dongfeng Station), the largest station in the first phase of Line 14, was completed. On January 30, 2018, the main structure of Zhongluotan Station was finished, marking the completion of the main structure project of all stations in the first phase of the main line. On May 8, tunnel boring from Jiekou Station (now Dongfeng Station) to Jiangpu Station (now Conghua Passenger Terminal) was completed.
+
+Line 14 was constructed alongside major works on Xinguangcong Road. Original plans had the construction of the metro occurring after completion of roadway reconstruction, however delays in starting the roadway project led to Line 14 being constructed first. Xinguangcong Road was fully open to traffic in June 2021, four years after completion of Line 14. 
+
+===Chronology===
+{| class="wikitable" style="border-collapse: collapse; text-align: right;"
+!Segment!!Commencement!!Length!!Station(s)!!Name
+|-
+|style="text-align: left;"| Xinhe — Zhenlong
+| 28 December 2017
+| {{convert|21.01|km|mi|2|abbr=on}}
+| 10
+|style="text-align: left;"| Knowledge City line
+|-
+|style="text-align: left;"| Jiahewanggang — Dongfeng
+| 28 December 2018
+| {{convert|54.38|km|mi|2|abbr=on}}
+| 12
+|style="text-align: left;"| Phase 1
+|-
+|style="text-align: left;"| Lejia Road — Jiahewanggang
+| 29 September 2025
+| {{convert|8.8|km|mi|2|abbr=on}}
+| 7
+|style="text-align: left;" rowspan=2| Phase 2
+|-bgcolor="lightgrey"
+|style="text-align: left;"| Guangzhou Railway Station — Lejia Road
+| To be determined
+| {{convert|3.0|km|mi|2|abbr=on}}
+| 1
+|}
+The first stage of Line 14 to begin service was the section between Xinhe and Zhenlong, now known as the Knowledge City Line ({{Zh|s=知识城线}}). It opened on December 28, 2017 as a standalone line separate from the rest of the system.<ref>{{Cite web |date=29 December 2017 |title=知识城线于12月28日开通 正式迎来地铁时代! |trans-title=Knowledge City Line opened on December 28th, officially ushering in the subway era! |url=https://www.sohu.com/a/213460024_100089210 |archive-url=https://web.archive.org/web/20181227040821/http://www.sohu.com/a/213460024_100089210 |url-status=dead |archive-date=December 27, 2018 |access-date=6 April 2021 |website=[[Sohu]] |language=zh}}</ref> The current mainline section between Jiahewanggang and Dongfeng opened a year later on December 28, 2018.<ref>{{cite web |date=29 December 2018 |title=至高质造-广州地铁14号线 |url=http://www.cmc-ceilings.com/news_read.asp?new_class=1&id=457 |access-date=6 April 2021 |publisher=Compton Metal Ceilings |language=zh}}</ref> Phase 2 opened between Jiahewanggang and Lejia Road on 29 September 2025.<ref name=phase2open>{{Cite news |title=广州地铁官宣：3条（段）城际铁路2条（段）地铁9月29日开通 |trans-title=Guangzhou Metro officially announced: 3 intercity railway lines (sections) and 2 subway lines (sections) will open on 29 September |url=https://huacheng.gz-cmc.com/pages/2025/09/28/fc77b1e9a9a64973a5cb609eb8197e2d.html |author=李天研 |work=[[Guangzhou Daily]] |date=28 September 2025 |access-date=29 September 2025 |archive-url=https://archive.today/20250928092051/https://huacheng.gz-cmc.com/pages/2025/09/28/fc77b1e9a9a64973a5cb609eb8197e2d.html |archive-date=28 September 2025}}</ref>
+
+===Phase 2 Southern Extension===
+The second phase of Line 14 extends the mainline south to Guangzhou Railway Station from Jiahewanggang. The extension is about {{convert|11.74|km|abbr=on}} long, and is entirely underground with 8 new stations. It will have shorter station spacing than the rest of the mainline in order to better serve denser areas closer to the city center, with an average station spacing of {{convert|1.46|km|abbr=on}}. The electrical substation at [[Baiyun Culture Square station|Baiyun Culture Square]] was expanded to meet the necessary power requirements.
+
+This section received project approval by the National Development and Reform Commission in late March 2017, with the work feasibility report approved in early January 2018. A groundbreaking ceremony occurred on 19 November 2018, with official construction beginning shortly later.<ref>{{Cite web |date=3 December 2020 |title=定了！地铁14号线二期开通时间 |trans-title=It's set! The opening time of the second phase of Metro Line 14 |url=https://m.k.sohu.com/d/500982404?channelId=2&page=3 |access-date=5 April 2021 |website=[[Sohu]] |language=zh}}{{dead link|date=December 2026|bot=medic}}{{cbignore|bot=medic}}</ref> On June 30, 2019, the first [[tunnel boring machine]] departed south from the Jiahewanggang Station construction site.
+
+Due to renovation requirements of the [[China Railway|national rail]] station at [[Guangzhou railway station]], construction for this station was postponed, therefore the section between {{stl|GZM|Jiahewanggang}} and {{stl|GZM|Lejia Road}} opened first on 29 September 2025.<ref name=phase2open/>
+
+==Future Expansion==
+===Knowledge City Line===
+Current long-term plans have the Knowledge City Line splitting off from Line 14 to be its own standalone route, [[Line 27 (Guangzhou Metro)|Line 27]]. These plans include a southeastern extension from {{stl|GZM|Zhenlong}} down past [[Xinsha station|Xinsha]] on [[Line 13 (Guangzhou Metro)|Line 13]] and crossing the [[Dong River (China)|Dongjiang river]] into [[Dongguan]].
+
+==Service Patterns==
+Line 14 currently hosts 3 separate service patterns:
+
+* {{stl|GZM|Lejia Road}} — {{stl|GZM|Dongfeng}} Local: Mainline local services, stop at every stations on mainline
+* {{stl|GZM|Lejia Road}} — {{stl|GZM|Dongfeng}} Express: Mainline limited express services, stop all stations between Lejia Road and Baiyun Dongping, then Zhuliao, Xinhe, Conghua Coach Terminal, Dongfeng
+* {{stl|GZM|Xinhe}} — {{stl|GZM|Zhenlong}}: Knowledge City branch line service operating independently from mainline services
+
+==Stations==
+* '''L''' - local services
+* '''R''' - rapid express services
+* '''BL''' - branch line local services
+{| class="wikitable"
+! rowspan="2" | Section
+! rowspan="2" | L
+! rowspan="2" | R
+! rowspan="2" | B<br />L
+! rowspan="2" colspan="2" | Station<br />№
+! colspan="2" | Station name
+! rowspan="2" | Connections
+! rowspan="2" |Future Connections
+! colspan="2" rowspan="2" | Distance<br />{{small|km}}
+! rowspan="2" | Location
+|-
+! {{small|English}}
+! {{small|Chinese}}
+|- style = "background:#{{rcr|GZM|14}}; height: 2pt"
+| colspan = "13" |
+|-
+|-style="background:#cccccc; color:#666666;"
+|rowspan="8" style="background:#f8f9fa;" |Phase 2
+|
+|
+|
+|{{Guangzhou Metro Station Numbering|14|01|uc=1}}
+|
+|''{{stl|GZM|Guangzhou}}''{{efn|To cooperate with the planned renovation of the respective national railway station, the Line 14 station at Guangzhou Railway Station will not be built until a later date.}}
+|{{large|{{lang|zh-cn|广州火车站}}}}
+|{{rint|guangzhou|2}} {{Guangzhou Metro Station Numbering|2|16}}<br>{{rint|guangzhou|5}} {{Guangzhou Metro Station Numbering|5|06}} {{nowrap|{{rint|cn|rail|link=Guangzhou railway station}} [[Guangzhou railway station|GZQ]]}}
+|{{rint|guangzhou|11|na}} {{Guangzhou Metro Station Numbering|11|14|uc=1}}<br>{{rint|guangzhou|22|na}}
+|
+|
+|[[Yuexiu District|Yuexiu]]
+|-
+| style="text-align:center;"|●|| style="text-align:center;"|●|| style="text-align:center;" |
+|{{Guangzhou Metro Station Numbering|14|02|}}
+| rowspan="4" style="background:#82afda;" |
+|{{stl|GZM|Lejia Road}}
+|{{large|{{lang|zh-cn|乐嘉路}}}}
+|
+|
+|
+|
+|rowspan="7"|[[Baiyun District, Guangzhou|Baiyun]]
+|-
+| style="text-align:center;"|●|| style="text-align:center;"|●|| style="text-align:center;" |
+|{{Guangzhou Metro Station Numbering|14|03}}
+|{{stl|GZM|Yunxiao Road}}
+|{{large|{{lang|zh-cn|云霄路}}}}
+|
+|
+|
+|
+|-
+| style="text-align:center;"|●|| style="text-align:center;"|●|| style="text-align:center;" |
+|{{Guangzhou Metro Station Numbering|14|04}}
+|{{stl|GZM|Xinshixu}}
+|{{large|{{lang|zh-cn|新市墟}}}}
+|{{rint|guangzhou|12}} {{Guangzhou Metro Station Numbering|12|07}}
+|
+|
+|
+|-
+| style="text-align:center;"|●|| style="text-align:center;"|●|| style="text-align:center;" |
+|{{Guangzhou Metro Station Numbering|14|05}}
+|{{stl|GZM|Mawu}}
+|{{large|{{lang|zh-cn|马务}}}}
+|
+|
+|
+|
+|-
+| style="text-align:center;"|●|| style="text-align:center;"|●|| style="text-align:center;" |
+|{{Guangzhou Metro Station Numbering|14|06}}
+| style="background:#9bc9d2;" |
+|{{stl|GZM|Hebian}}
+|{{large|{{lang|zh-cn|鹤边}}}}
+|
+|
+|
+|
+|-
+| style="text-align:center;"|●|| style="text-align:center;"|●|| style="text-align:center;" |
+|{{Guangzhou Metro Station Numbering|14|07}}
+| rowspan="2" style="background:#82afda;" |
+|{{stl|GZM|Helong}}
+|{{large|{{lang|zh-cn|鹤龙}}}}
+|
+|
+|
+|
+|-
+| style="text-align:center;"|●|| style="text-align:center;"|●|| style="text-align:center;" |
+|{{Guangzhou Metro Station Numbering|14|08}}
+|{{stl|GZM|Pengbian}}
+|{{large|{{lang|zh-cn|彭边}}}}
+|
+|
+|
+|
+|-
+|rowspan="13"|Phase 1
+| style="text-align:center;"|●|| style="text-align:center;"|●|| style="text-align:center;"|
+|{{Guangzhou Metro Station Numbering|14|09}}
+|style="background:#F57A0D;"|
+|{{stl|GZM|Jiahewanggang}}
+|{{large|{{lang|zh-cn|嘉禾望岗}}}}
+|{{rint|guangzhou|2}} {{Guangzhou Metro Station Numbering|2|24}} {{rint|guangzhou|3}} {{Guangzhou Metro Station Numbering|3|25}}
+|
+|0.00
+|0.00
+|rowspan="8"|[[Baiyun District, Guangzhou|Baiyun]]
+|-
+| style="text-align:center;"|●|| style="text-align:center;"|●|| style="text-align:center;" |
+|{{Guangzhou Metro Station Numbering|14|10}}
+|style="background:#97c8d1;" rowspan=2 |
+|{{stl|GZM|Baiyun Dongping}}
+|{{large|{{lang|zh-cn|白云东平}}}}
+|
+|{{rint|guangzhou|18|na}}
+|4.31
+|4.31
+|-
+| style="text-align:center;"|●|| style="text-align:center;"|｜|| style="text-align:center;"|
+|{{Guangzhou Metro Station Numbering|14|11}}
+|{{stl|GZM|Xialiang}}
+|{{large|{{lang|zh-cn|夏良}}}}
+|
+|
+|3.16
+|7.47
+|-
+| style="text-align:center;"|●|| style="text-align:center;"|｜|| style="text-align:center;"|
+|{{Guangzhou Metro Station Numbering|14|12}}
+|style="background:#7EC75C;"|
+|{{stl|GZM|Taihe}}
+|{{large|{{lang|zh-cn|太和}}}}
+|
+|
+|3.50
+|10.97
+|-
+| style="text-align:center;"|●|| style="text-align:center;"|●|| style="text-align:center;"|
+|{{Guangzhou Metro Station Numbering|14|13}}
+|style="background:#97c8d1;" rowspan=8 |
+|{{stl|GZM|Zhuliao}}
+|{{large|{{lang|zh-cn|竹料}}}}
+|{{rint|CN|PRDIR}} [[Zhuliao railway station|ZUA]] {{rint|PRD|ER}} {{rint|PRD|SS}}
+|
+|6.18
+|17.15
+|-
+| style="text-align:center;"|●|| style="text-align:center;"|｜|| style="text-align:center;"|
+|{{Guangzhou Metro Station Numbering|14|14}}
+|{{stl|GZM|Zhongluotan}}
+|{{large|{{lang|zh-cn|钟落潭}}}}
+|
+|
+|4.70
+|21.85
+|-
+| style="text-align:center;"|●|| style="text-align:center;"|｜|| style="text-align:center;"|
+|{{Guangzhou Metro Station Numbering|14|15}}
+|{{stl|GZM|Mali}}
+|{{large|{{lang|zh-cn|马沥}}}}
+|
+|
+|6.11
+|27.96
+|-
+| style="text-align:center;"|●|| style="text-align:center;"|●|| style="text-align:center;"|●
+|{{Guangzhou Metro Station Numbering|14|16}}
+|{{stl|GZM|Xinhe}}
+|{{large|{{lang|zh-cn|新和}}}}
+|{{rint|guangzhou|14}} (Knowledge
+City Branch)
+|
+|2.02
+|29.98
+|-
+|-
+| style="text-align:center;"|●|| style="text-align:center;"|｜|| style="text-align:center;"|｜
+|{{Guangzhou Metro Station Numbering|14|17}}
+|{{stl|GZM|Taiping}}
+|{{large|{{lang|zh-cn|太平}}}}
+|
+|
+|5.16
+|35.14
+|rowspan="5"|[[Conghua]]
+|-
+| style="text-align:center;"|●|| style="text-align:center;"|｜|| style="text-align:center;"|｜
+|{{Guangzhou Metro Station Numbering|14|18}}
+|{{stl|GZM|Shengang}}
+|{{large|{{lang|zh-cn|神岗}}}}
+|
+|
+|3.90
+|39.04
+|-
+| style="text-align:center;"|●|| style="text-align:center;"|｜|| style="text-align:center;"|｜
+|{{Guangzhou Metro Station Numbering|14|19}}
+|{{stl|GZM|Chicao}}
+|{{large|{{lang|zh-cn|赤草}}}}
+|
+|
+|5.46
+|44.50
+|-
+| style="text-align:center;"|●|| style="text-align:center;"|●|| style="text-align:center;"|｜
+|{{Guangzhou Metro Station Numbering|14|20}}
+|{{stl|GZM|Conghua Coach Terminal}}
+|{{large|{{lang|zh-cn|从化客运站}}}}
+|
+|
+|5.03
+|49.53
+|-
+| style="text-align:center;"|●|| style="text-align:center;"|●|| style="text-align:center;"|｜
+|{{Guangzhou Metro Station Numbering|14|21}}
+|style="background:#4C85B8;"|
+|{{stl|GZM|Dongfeng}}
+|{{large|{{lang|zh-cn|东风}}}}
+|
+|
+|4.58
+|54.38
+|- style = "background:#{{rcr|GZM|14}}; height: 2pt"
+| colspan = "13" |
+|-
+|rowspan="9"|Knowledge <br /> City Branch
+| style="text-align:center;"| || style="text-align:center;"| || style="text-align:center;"|●
+|{{Guangzhou Metro Station Numbering|14|22}}
+| rowspan=8 |
+|{{stl|GZM|Hongwei}}
+|{{large|{{lang|zh-cn|红卫}}}}
+|
+|
+|3.66
+|58.04
+| rowspan="9" |[[Huangpu District, Guangzhou|Huangpu]]
+|-
+| style="text-align:center;"| || style="text-align:center;"| || style="text-align:center;"|●
+|{{Guangzhou Metro Station Numbering|14|23}}
+|{{stl|GZM|Xinnan}}
+|{{large|{{lang|zh-cn|新南}}}}
+|{{rint|cn|prdir}} [[Jiufo railway station|JFA]] {{rint|PRD|SS}}
+|
+|2.58
+|60.62
+|-
+| style="text-align:center;"| || style="text-align:center;"| || style="text-align:center;"|●
+|{{Guangzhou Metro Station Numbering|14|24}}
+|{{stl|GZM|Fengxia}}
+|{{large|{{lang|zh-cn|枫下}}}}
+|
+|
+|2.12
+|62.74
+|-
+| style="text-align:center;"| || style="text-align:center;"| || style="text-align:center;"|●
+|{{Guangzhou Metro Station Numbering|14|25}}
+|{{stl|GZM|Sino-Singapore Guangzhou Knowledge City}}
+|{{large|{{lang|zh-cn|知识城}}}}
+|
+|
+|2.41
+|65.15
+|-
+| style="text-align:center;"| || style="text-align:center;"| || style="text-align:center;"|●
+|{{Guangzhou Metro Station Numbering|14|26}}
+|{{stl|GZM|Hetangxia}}
+|{{large|{{lang|zh-cn|何棠下}}}}
+|
+|
+|2.74
+|67.89
+|-
+| style="text-align:center;"| || style="text-align:center;"| || style="text-align:center;"|●
+|{{Guangzhou Metro Station Numbering|14|27}}
+|{{stl|GZM|Wangcun}}
+|{{large|{{lang|zh-cn|旺村}}}}
+|
+|
+|1.19
+|69.08
+|-
+| style="text-align:center;"| || style="text-align:center;"| || style="text-align:center;"|●
+|{{Guangzhou Metro Station Numbering|14|28}}
+|{{stl|GZM|Tangcun}}
+|{{large|{{lang|zh-cn|汤村}}}}
+|
+|
+|2.24
+|71.32
+|-
+| style="text-align:center;"| || style="text-align:center;"| || style="text-align:center;"|●
+|{{Guangzhou Metro Station Numbering|14|29}}
+|{{stl|GZM|Zhenlongbei}}
+|{{large|{{lang|zh-cn|镇龙北}}}}
+|
+|
+|2.25
+|73.57
+|-
+| style="text-align:center;"| || style="text-align:center;"| || style="text-align:center;"|●
+|{{Guangzhou Metro Station Numbering|14|30}}
+|style="background:#B1A3DC;"|
+|{{stl|GZM|Zhenlong}}
+|{{large|{{lang|zh-cn|镇龙}}}}
+|{{rint|guangzhou|21}} {{Guangzhou Metro Station Numbering|21|14}} {{rint|CN|PRDIR}} [[Zhenlong railway station|ZEA]] {{rint|PRD|SS}}
+|
+|1.82
+|75.39
+|- style = "background:#{{rcr|GZM|14}}; height: 2pt"
+| colspan = "13" |
+|}
+
+==Notes==
+{{Notelist}}
+
+==References==
+{{Reflist}}
+
+{{Northern Guangdong transit}}
+{{Guangzhou and Foshan Metro lines}}
+{{Guangzhou Metro|line14=yes}}
+{{DEFAULTSORT:Guangzhou Metro, Line 14}}
+[[Category:Guangzhou Metro lines|14]]
+[[Category:Railway lines opened in 2017]]
+[[Category:2017 establishments in China]]

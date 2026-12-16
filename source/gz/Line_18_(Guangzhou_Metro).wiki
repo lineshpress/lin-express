@@ -1,0 +1,381 @@
+{{Short description|Railway line in Guangzhou, China}}
+{{Use dmy dates|date=October 2021}}
+{{Infobox rail line
+| box_width = 
+| name = Line 18
+| other_name = North-South express line ({{zh|s=南北快线}})<br />[[Nansha, Guangzhou|Nansha]] express line ({{zh|s=南沙快线}})
+| logo = GZM_Line_18_icon.svg
+| logo_width = 100px
+| color = {{rcr|GZM|18}}
+| image = L18 Concourse N., Panyu Square Station, Guangzhou Metro 20210929-B.jpg
+| caption = Concourse of [[Panyu Square Station]]
+| type = [[Rapid transit]]
+| system = {{rint|guangzhou|metro}} [[Guangzhou Metro]]
+| status = Operational; extensions under construction
+| locale = [[Huadu District|Huadu]], [[Baiyun District, Guangzhou|Baiyun]], [[Tianhe District|Tianhe]], [[Haizhu District|Haizhu]], [[Panyu District|Panyu]] and [[Nansha, Guangzhou|Nansha]] districts, [[Guangzhou]], [[Guangdong]]<br />[[Zhongshan]] (under construction)
+| start = {{stl|GZM|Wanqingsha}}
+| end = {{stl|GZM|Xiancun}}
+| stations = 8 operational<br />1 under construction in Phase 1<br />7 under construction on the north extension
+| routes = 2 (express and local)
+| daily_ridership = 141,300 (2025 daily average)<ref>{{cite news | url=https://huacheng.gz-cmc.com:443/pages/2026/06/08/3b8253162b0a46e1a10becbbb0d52298.html|title=Guangzhou Metro's passenger volume increased by 4.87% year-on-year last year, with three lines experiencing double-digit growth.|publisher = Guangzhou Daily New Flower City | date = 30 August 2026 }}</ref>
+| open = {{Start date and age|2021|09|28|df=y|br=y}}<br />(Wanqingsha-Xiancun)<ref name="gzm18commence" />
+| owner = [[Guangzhou|City of Guangzhou]]
+| operator = [[Guangdong Intercity]]<br />(wholly owned by [[Guangzhou Metro Corporation]])
+| character = Underground
+| stock = 8-car Type D urban express trains
+| linelength = {{convert|58.3|km|abbr=on}} operational<ref name="yc" /><ref name="gz2021" /><br />{{convert|61.3|km|abbr=on}} full Phase 1<ref name="gz2021" /><br />{{convert|39.6|km|abbr=on}} north extension<ref name="north-progress-2021" />
+| gauge = {{RailGauge|sg}}
+| speed = {{convert|160|km/h|abbr=on|round=10}}<ref name="speed-plan" />
+| electrification = {{25 kV 50 Hz}} [[Overhead line|overhead catenary]]
+| signalling = High-speed [[communications-based train control|CBTC]]; [[Grade of automation|GoA3]] automatic operation<ref name="goa3" />
+| depot = Wanqingsha depot; Longzhen stabling yard
+| map = {{Line 18 (Guangzhou Metro) RDT}}
+| map_state = collapsed
+}}
+
+[[File:GZMTRLine18InScale.png|360px|thumb|right|Line 18 drawn to scale.]]
+
+'''Line 18''' of the [[Guangzhou Metro]] ({{zh|s=广州地铁18号线|p=Guǎngzhōu Dìtiě Shíbāhàoxiàn}}) is a north-south express [[rapid transit]] line in [[Guangzhou]], [[Guangdong]], China. It is one of the high-speed metro lines in Guangzhou's rapid-transit network and operates at up to {{convert|160|km/h|mph|0|abbr=on}}.<ref name="speed-plan">{{cite web |script-title=zh:广州最高规格地铁——18号线、22号线计划2020年建成 |url=http://jt.gz.bendibao.com/news/2017323/229083.shtml |publisher=bendibao.com |language=zh-hans |date=25 July 2017 |access-date=12 June 2020}}</ref>
+
+The opened section runs from {{stl|GZM|Wanqingsha}} in [[Nansha, Guangzhou|Nansha District]] to {{stl|GZM|Xiancun}} in [[Tianhe District]], via [[Panyu District]], [[Haizhu District]] and [[Zhujiang New Town]]. It opened on 28 September 2021.<ref name="gzm18commence">{{cite web |url=https://mp.weixin.qq.com/s/btHiVqTTzpqajjFNC3pxSQ |script-title=zh:官宣！十八号线首通段开通时间定了 |publisher=[[Guangzhou Metro]] |language=zh-hans |date=27 September 2021 |access-date=27 September 2021}}</ref> The remaining Phase 1 section from Xiancun to {{stl|GZM|Guangzhou East}} is under construction, while northern and southern extensions are being developed as intercity-style projects toward [[Huadu District|Huadu]], [[Zhongshan]] and [[Zhuhai]].<ref name="gze-progress-2026" /><ref name="north-progress-2026" /><ref name="south-start" />
+
+Line 18 uses all-stop and express stopping patterns. Express trains currently serve Xiancun, {{stl|GZM|Modiesha}}, {{stl|GZM|Nancun Wanbo}}, {{stl|GZM|Panyu Square}}, {{stl|GZM|Hengli}} and Wanqingsha, with a typical end-to-end express journey of about 35 minutes.<ref name="express-timetable-2025" /><ref name="mayday-2025" />
+
+== Overview ==
+
+Line 18 was designed as Guangzhou's first opened high-speed metro line in a three-tier urban rail network of high-speed, express and ordinary metro services.<ref name="network-plan-2021">{{cite news |url=https://news.dayoo.com/guangzhou/202107/14/139995_53989839.htm |script-title=zh:首度曝光！广州地铁新线网规划5条高速地铁、11条快速地铁 |trans-title=New Guangzhou metro network plan reveals five high-speed metro lines and eleven express metro lines |author=Li Tianyan |work=Guangzhou Daily |language=zh-hans |date=14 July 2021 |access-date=27 September 2021 |archive-url=https://web.archive.org/web/20210714022346/https://news.dayoo.com/guangzhou/202107/14/139995_53989839.htm |archive-date=14 July 2021 |url-status=live}}</ref> Phase 1 is {{convert|61.3|km|abbr=on}} long and entirely underground. It was planned with nine stations, eight of which are interchange stations. The opened Wanqingsha-Xiancun section is {{convert|58.3|km|abbr=on}} long and has eight stations.<ref name="gz2021">{{cite web |url=http://www.gz.gov.cn/zwfw/zxfw/jtfw/content/post_7231850.html |script-title=zh:十八号线首通段"轨通" |publisher=Guangzhou Municipal People's Government |language=zh-hans |access-date=20 September 2021 |quote=全长61.3公里，其中首通段58.3公里}}</ref><ref name="yc">{{cite web |url=http://news.ycwb.com/2021-02/20/content_1487877.htm |date=20 February 2021 |script-title=zh:广州地铁18号线陇枕停车场首次迎接"活力橙" |publisher=Yangcheng Evening News |language=zh-hans |access-date=20 September 2021}}</ref>
+
+The line has unusually long station spacing for a metro service. The longest interval in Phase 1 is the {{convert|26.0|km|abbr=on}} section between Hengli and Panyu Square. Two emergency evacuation and rescue platforms were built in this interval; the one near Xili Village was reported to have the physical conditions for possible later conversion into a station, although Guangzhou Metro later said such conversion could not be carried out under existing operating and construction constraints.<ref name="reserved-platform">{{cite news |url=https://gzdaily.dayoo.com/pc/html/2020-10/28/content_872_728299.htm |script-title=zh:18号线首期未来可加一站 位置在南沙 |trans-title=Phase 1 of Line 18 may add a station in future, located in Nansha |author=Li Tianyan |work=Guangzhou Daily |language=zh-hans |date=27 October 2020}}</ref><ref name="reserved-platform-denied">{{cite news |url=https://ep.ycwb.com/epaper/ycwb/html/2020-10/28/content_114_324583.htm |script-title=zh:18号线或在南沙“加站”? 广州地铁予以否定 |trans-title=Guangzhou Metro denies possible station addition on Line 18 in Nansha |author=Xu Zhentian |work=Yangcheng Evening News |language=zh-hans |date=28 October 2020 |archive-url=https://web.archive.org/web/20221029050944/https://ep.ycwb.com/epaper/ycwb/html/2020-10/28/content_114_324583.htm |archive-date=29 October 2022 |url-status=live}}</ref>
+
+== History ==
+
+=== Planning ===
+
+Early plans for the corridor were different from the route eventually built. In 2003, a planned Line 13 corridor linked Dagang and Nansha, later becoming Line 18, or the "Dagang line". Subsequent schemes extended the line toward Panyu and Guangzhou South railway station before the route was reorganised with the former Line 22 concept.<ref name="early-plan-2003">{{cite news |url=http://news.sina.com.cn/c/2003-06-21/0835245805s.shtml |script-title=zh:广州轨道交通规划确定 2010年9条线路穿梭全城 |author=Zhang Lin |work=New Express |via=Sina News |language=zh-hans |date=21 June 2003 |access-date=30 January 2024 |archive-url=https://web.archive.org/web/20040109075129/http://news.sina.com.cn/c/2003-06-21/0835245805s.shtml |archive-date=9 January 2004 |url-status=live}}</ref><ref name="gzdaily20150312">{{cite news |title=22号线通南沙 起点未定 |url=http://news.sina.com.cn/o/2015-03-12/054031597097.shtml |author=Li Tianyan |work=Guangzhou Daily |date=12 March 2015 |access-date=19 July 2022 |archive-url=https://web.archive.org/web/20220719152049/http://news.sina.com.cn/o/2015-03-12/054031597097.shtml |archive-date=19 July 2022 |url-status=live |via=Sina News |language=zh-hans}}</ref>
+
+The finalised Line 18 alignment was promoted as a rapid link between the [[China (Guangdong) Pilot Free-Trade Zone|Nansha Free Trade Zone]] and central Guangzhou, and as a way to divert some demand from [[Line 3 (Guangzhou Metro)|Line 3]]. The route was revised to pass more deeply through [[Zhujiang New Town]] along Xiancun Road, while the southern section was moved to follow Panyu Avenue instead of the earlier Lanhe-Dagang corridor.<ref name="panyu-avenue-north">{{cite web |title=关于保留及提早开通佛莞线与广州地铁18号线交汇站点（番禺大道北站）的建议 |url=http://www.panyu.gov.cn/zwgk/yajytacl/2019/yajy/content/post_6457436.html |publisher=Panyu District People's Government |language=zh-hans |archive-url=https://web.archive.org/web/20220627085858/http://www.panyu.gov.cn/zwgk/yajytacl/2019/yajy/content/post_6457436.html |archive-date=27 June 2022 |url-status=live}}</ref> Line 18 and Line 22 had originally been longer-term projects, but were brought forward to support Nansha's development.<ref name="dayoo-201512">{{cite news |url=http://news.dayoo.com/guangzhou/201512/22/139995_45684383.htm |script-title=zh:壕气！投三千来亿，广州未来15年新建15条地铁线 |author=Lu Wenjie |work=Guangzhou Daily |language=zh-hans |date=22 December 2015 |access-date=14 March 2026 |archive-url=https://web.archive.org/web/20151223155548/http://news.dayoo.com/guangzhou/201512/22/139995_45684383.htm |archive-date=23 December 2015 |url-status=dead}}</ref>
+
+=== Construction and opening ===
+
+The feasibility study report for Phase 1 was approved by the Guangdong Provincial Development and Reform Commission on 14 August 2017.<ref name="phase1-approval">{{cite news |url=http://gd.sina.com.cn/news/2017-08-14/detail-ifyixias0483943.shtml |script-title=zh:广州地铁18号线获动工许可：30分钟可从南站到东站 |author=Guo Suying |work=Information Times |via=Sina News |language=zh-hans |date=14 August 2017 |access-date=29 October 2022 |archive-url=https://web.archive.org/web/20221029084206/http://gd.sina.com.cn/news/2017-08-14/detail-ifyixias0483943.shtml |archive-date=29 October 2022 |url-status=live}}</ref> The first large shield machine for Lines 18 and 22 began tunnelling on 29 August 2018.<ref name="first-shield">{{cite news |url=http://news.ycwb.com/2018-08/29/content_30077487.htm |script-title=zh:广州地铁十八号线、二十二号线两条地铁新线首台大盾构始发 |author=Chen Zeyun |work=Yangcheng Evening News |language=zh-hans |date=29 August 2018 |access-date=29 October 2022 |archive-url=https://web.archive.org/web/20220611033903/http://news.ycwb.com/2018-08/29/content_30077487.htm |archive-date=11 June 2022 |url-status=live}}</ref> The first operating section, from Wanqingsha to Xiancun, opened at 14:00 on 28 September 2021.<ref name="first-open">{{cite news |url=https://news.southcn.com/node_4538da31bd/758b5f9de9.shtml |script-title=zh:湾区最快！现场直击广州地铁十八号线首通段开通 |author=Huang Shumin |author2=Tan Chao |author3=Fu Chaojun |work=Nanfang Daily |language=zh-hans |date=28 September 2021 |access-date=29 September 2021 |archive-url=https://web.archive.org/web/20210928100810/https://news.southcn.com/node_4538da31bd/758b5f9de9.shtml |archive-date=28 September 2021 |url-status=live}}</ref>
+
+The short remaining Phase 1 section from Xiancun to Guangzhou East has been delayed by the reconstruction of the national railway station at Guangzhou East. As of the end of May 2026, civil works on this section were reported to be 57 percent complete; the shield-bored part of the Guangzhou East-Xiancun interval had been completed, while mined sections and the southern approach works at Guangzhou East were still under construction.<ref name="gze-progress-2026">{{cite news |title=广州地铁在建线路刷新进度条，十号线后通段累计完成70% |url=https://huacheng.gz-cmc.com/pages/2026/05/27/8e01310fb03d4173a249a73140d02c8d.html |author=Li Tianyan |work=Guangzhou Daily |language=zh-hans |date=27 May 2026 |access-date=27 May 2026 |archive-url=https://web.archive.org/web/20260529190318/https://huacheng.gz-cmc.com/pages/2026/05/27/8e01310fb03d4173a249a73140d02c8d.html |archive-date=29 May 2026 |url-status=live}}</ref>
+
+On 20 July 2022, Guangdong Intercity and Nansha Port Logistics tested freight carriage on Line 18. A compartment of the first pre-service test train of the day was used as a logistics compartment to move small parcels from Xiancun to Wanqingsha.<ref name="freight-test">{{cite news |url=https://news.dayoo.com/gzrbrmt/202207/23/158562_54315465.htm |script-title=zh:地铁18号线变身货运专列 国内首个高速地铁货运物流试点 |author=Li Yan |work=Guangzhou Daily |language=zh-hans |date=23 July 2022 |access-date=26 July 2022}}</ref>
+
+== Service patterns ==
+
+Line 18 is operated with both all-stop and express services. All-stop trains call at every open station between Xiancun and Wanqingsha. Express trains call at Xiancun, Modiesha, Nancun Wanbo, Panyu Square, Hengli and Wanqingsha, with a typical headway of about 20 to 40 minutes.<ref name="express-timetable-2025">{{cite web |title=十八号线快车时刻表有更新 |url=https://pc.nfnews.com/3392/11222159.html |publisher=Guangzhou Metro |via=Nanfang Daily |language=zh-hans |date=24 April 2025 |access-date=16 May 2025 |archive-url=https://web.archive.org/web/20250515164239/https://pc.nfnews.com/3392/11222159.html |archive-date=15 May 2025 |url-status=live}}</ref> The express end-to-end running time is about 35 minutes.<ref name="mayday-2025">{{cite news |title=五月天广州站本周开唱！观演、打卡地铁最快攻略来了 |url=https://www.nfnews.com/content/X3RvAGKq3P.html |author=Zheng Huizi |work=Nanfang Daily |language=zh-hans |date=7 December 2025 |access-date=7 December 2025 |archive-url=https://web.archive.org/web/20251207155309/https://www.nfnews.com/content/X3RvAGKq3P.html |archive-date=7 December 2025 |url-status=live}}</ref>
+
+When the line opened, express trains skipped Longtan and Shaxi and stopped at Hengli, Panyu Square, Nancun Wanbo and Modiesha only after later service changes. Modiesha was added as an express stop on 28 September 2022, and Nancun Wanbo was added from 28 September 2024.<ref name="express-modiesha">{{cite news |url=https://news.ycwb.com/2022-09/28/content_41072904.htm |script-title=zh:今起十八号线快车新增停靠磨碟沙站 |author=Xu Zhentian |work=Yangcheng Evening News |language=zh-hans |date=28 September 2022 |access-date=29 October 2022 |archive-url=https://web.archive.org/web/20220928112812/https://news.ycwb.com/2022-09/28/content_41072904.htm |archive-date=28 September 2022 |url-status=live}}</ref><ref name="express-nancun">{{cite news |url=https://pc.nfnews.com/38/10077772.html |script-title=zh:南村万博12分钟到珠江新城！28日起地铁十八号线快车增停南村万博站 |author=Zheng Huizi |work=Nanfang Daily |language=zh-hans |date=25 September 2024 |access-date=25 September 2024 |archive-url=https://web.archive.org/web/20240925102626/https://pc.nfnews.com/38/10077772.html |archive-date=25 September 2024 |url-status=live}}</ref>
+
+For large events near southern Wanqingsha, such as concerts at the [[Greater Bay Area Cultural and Sports Centre]], the line may run later Xiancun-bound services and additional express trains with event-specific boarding restrictions.<ref name="event-service-2026">{{cite news |title=“五一”假期，广州地铁部分线路多日延迟1小时收车 |url=https://news.ycwb.com/ikimvkotio/content_54083585.htm |author=Yan Yiwen |work=Yangcheng Evening News |language=zh-hans |date=24 April 2026 |access-date=24 April 2026 |archive-url=https://web.archive.org/web/20260425171218/https://news.ycwb.com/ikimvkotio/content_54083585.htm |archive-date=25 April 2026 |url-status=live}}</ref>
+
+== Opening timeline ==
+
+{| class="wikitable" style="border-collapse: collapse; text-align: right;"
+! Segment !! Commencement !! Length !! Stations !! Section
+|-
+| style="text-align: left;" | Xiancun - Wanqingsha
+| 28 September 2021
+| {{convert|58.3|km|abbr=on}}<ref name="gz2021" /><ref name="yc" />
+| 8
+| rowspan="2" | Phase 1
+|- bgcolor="lightgrey"
+| style="text-align: left;" | Guangzhou East railway station - Xiancun
+| TBA (under construction)
+| {{convert|3.0|km|abbr=on}}
+| 1
+|- bgcolor="lightgrey"
+| style="text-align: left;" | Huachengjie - Guangzhou East railway station
+| TBA (under construction)
+| {{convert|39.6|km|abbr=on}}<ref name="north-progress-2021" />
+| 7
+| North extension
+|- bgcolor="lightgrey"
+| style="text-align: left;" | Wanqingsha - Xingzhong
+| TBA (under construction)
+| about {{convert|47.6|km|abbr=on}}<ref name="south-approval-2023" />
+| 10, plus reserved stations
+| South-western extension
+|}
+
+== Stations ==
+
+;Legend:
+{{Color box|#ffffff|border=darkgray}} - Opened on 28 September 2021
+<br />{{Color box|lightgray|border=darkgray}} - Under construction or reserved
+
+{| class="wikitable"
+! rowspan="2" | Section
+! rowspan="2" | Station<br />No.
+! rowspan="2" | Express
+! rowspan="2" | Regular
+! colspan="2" | Station name<ref name="gz2021" />
+! rowspan="2" | Connections
+! rowspan="2" | Future connections
+! rowspan="2" | Location
+|-
+! {{small|English}}
+! {{small|Chinese}}
+|- style="background:#{{rcr|GZM|18}}; height: 2pt"
+| colspan="12" |
+|- bgcolor="lightgrey"
+| rowspan="7" | North ext.
+|
+| align="center" | || align="center" |
+| {{stl|GZM|Huachengjie}}
+| {{large|{{lang|zh-cn|花城街}}}}
+| {{rint|cn|prdir}} [[Huachengjie railway station|HCA]] {{rint|PRD|ER}}
+|
+| rowspan="3" | [[Huadu District|Huadu]]
+|- bgcolor="lightgrey"
+|
+| align="center" | || align="center" |
+| {{stl|GZM|Ma'anshan Park}}
+| {{large|{{lang|zh-cn|马鞍山公园}}}}
+| {{rint|Guangzhou|9}} {{Guangzhou Metro Station Numbering|9|05}}
+|
+|- bgcolor="lightgrey"
+|
+| align="center" | || align="center" |
+| {{stl|GZM|Fenghuangnanlu}}
+| {{large|{{lang|zh-cn|凤凰南路}}}}
+|
+|
+|- bgcolor="lightgrey"
+|
+| align="center" | || align="center" |
+| {{stl|GZM|Fangshi}}
+| {{large|{{lang|zh-cn|方石}}}}
+|
+| {{rint|guangzhou|22|na}} {{Guangzhou Metro Station Numbering|22|14|uc=1}}
+| rowspan="4" | [[Baiyun District, Guangzhou|Baiyun]]
+|- bgcolor="lightgrey"
+|
+| align="center" | || align="center" |
+| {{stl|GZM|Baiyun Urban Center}}
+| {{large|{{lang|zh-cn|白云城市中心}}}}
+|
+| {{rint|guangzhou|22|na}} {{Guangzhou Metro Station Numbering|22|13|uc=1}}
+|- bgcolor="lightgrey"
+|
+| align="center" | || align="center" |
+| {{stl|GZM|Baiyun Dongping}}
+| {{large|{{lang|zh-cn|白云东平}}}}
+| {{rint|Guangzhou|14}} {{Guangzhou Metro Station Numbering|14|10}}
+|
+|- bgcolor="lightgrey"
+|
+| align="center" | || align="center" |
+| {{stl|GZM|Jingxilu}}
+| {{large|{{lang|zh-cn|京溪路}}}}
+|
+|
+|- bgcolor="lightgrey"
+| bgcolor="F8F9FA" rowspan="9" | Phase 1
+| {{Guangzhou Metro Station Numbering|18|09|uc=1}}
+| align="center" | || align="center" |
+| {{stl|GZM|Guangzhou East}}
+| {{large|{{lang|zh-cn|广州东站}}}}
+| {{rint|guangzhou|1}} {{Guangzhou Metro Station Numbering|1|16}} {{rint|guangzhou|3}} {{Guangzhou Metro Station Numbering|3|18}} {{rint|guangzhou|11}} {{Guangzhou Metro Station Numbering|11|08}}<br />{{rint|cn|rail|link=Guangzhou East railway station}} [[Guangzhou East railway station|GGQ]]
+|
+| rowspan="2" bgcolor="F8F9FA" | [[Tianhe District|Tianhe]]
+|-
+| {{Guangzhou Metro Station Numbering|18|08}}
+| align="center" | ● || align="center" | ●
+| {{stl|GZM|Xiancun}}
+| {{large|{{lang|zh-cn|冼村}}}}
+|
+| {{rint|guangzhou|13|na}} {{Guangzhou Metro Station Numbering|13|16|uc=1}}
+|-
+| {{Guangzhou Metro Station Numbering|18|07}}
+| align="center" | ● || align="center" | ●
+| {{stl|GZM|Modiesha}}
+| {{large|{{lang|zh-cn|磨碟沙}}}}
+| {{rint|guangzhou|8}} {{Guangzhou Metro Station Numbering|8|25}}
+|
+| rowspan="2" | [[Haizhu District|Haizhu]]
+|-
+| {{Guangzhou Metro Station Numbering|18|06}}
+| align="center" | ｜ || align="center" | ●
+| {{stl|GZM|Longtan}}
+| {{large|{{lang|zh-cn|龙潭}}}}
+| {{rint|guangzhou|11}} {{Guangzhou Metro Station Numbering|11|31}}
+|
+|-
+| {{Guangzhou Metro Station Numbering|18|05}}
+| align="center" | ｜ || align="center" | ●
+| {{stl|GZM|Shaxi}}
+| {{large|{{lang|zh-cn|沙溪}}}}
+|
+|
+| rowspan="3" | [[Panyu District|Panyu]]
+|-
+| {{Guangzhou Metro Station Numbering|18|04}}
+| align="center" | ● || align="center" | ●
+| {{stl|GZM|Nancun Wanbo}}
+| {{large|{{lang|zh-cn|南村万博}}}}
+| {{rint|guangzhou|7}} {{Guangzhou Metro Station Numbering|7|06}}
+|
+|-
+| {{Guangzhou Metro Station Numbering|18|03}}
+| align="center" | ● || align="center" | ●
+| {{stl|GZM|Panyu Square}}
+| {{large|{{lang|zh-cn|番禺广场}}}}
+| {{rint|guangzhou|3}} {{Guangzhou Metro Station Numbering|3|01}} {{rint|guangzhou|22}} {{Guangzhou Metro Station Numbering|22|01}}
+|
+|-
+| {{Guangzhou Metro Station Numbering|18|02}}
+| align="center" | ● || align="center" | ●
+| {{stl|GZM|Hengli}}
+| {{large|{{lang|zh-cn|横沥}}}}
+|
+|
+| rowspan="2" | [[Nansha, Guangzhou|Nansha]]
+|-
+| {{Guangzhou Metro Station Numbering|18|01}}
+| align="center" | ● || align="center" | ●
+| {{stl|GZM|Wanqingsha}}
+| {{large|{{lang|zh-cn|万顷沙}}}}
+| {{rint|cn|rail|link=Nansha railway station}} [[Nansha railway station]]
+| {{rint|guangzhou|15|na}}
+|- style="background:#{{rcr|GZM|18}}; height: 2pt"
+| colspan="12" |
+|}
+
+=== South-western extension ===
+
+{| class="wikitable"
+! rowspan="2" | Section
+! colspan="2" | Station name
+! rowspan="2" | Connections
+! rowspan="2" | Location
+! rowspan="2" | City
+|-
+! {{small|English}}
+! {{small|Chinese}}
+|- style="background:#{{rcr|GZM|18}}; height: 2pt"
+| colspan="12" |
+|- bgcolor="lightgrey"
+| rowspan="12" | South-western ext.
+| {{stl|GZM|Shichong}} (reserved station)
+| {{large|{{lang|zh-cn|十涌}}}}
+|
+| rowspan="3" | [[Nansha, Guangzhou|Nansha]]
+| rowspan="3" | [[Guangzhou]]
+|- bgcolor="lightgrey"
+| {{stl|GZM|Shisanchong}}
+| {{large|{{lang|zh-cn|十三涌}}}}
+|
+|- bgcolor="lightgrey"
+| {{stl|GZM|Ershichong}}
+| {{large|{{lang|zh-cn|二十涌}}}}
+|
+|- bgcolor="lightgrey"
+| [[Xiangshan station (Guangzhou Metro)|Xiangshan]]
+| {{large|{{lang|zh-cn|香山}}}}
+|
+| [[Nanlang]]
+| rowspan="9" | [[Zhongshan]]
+|- bgcolor="lightgrey"
+| {{stl|GZM|Huoju East}} (reserved station)
+| {{large|{{lang|zh-cn|火炬东}}}}
+|
+| rowspan="4" | [[Zhongshan Torch Hi-tech Industrial Development Zone|Zhongshangang<br />Subdistrict]]
+|- bgcolor="lightgrey"
+| {{stl|GZM|Huoju}}
+| {{large|{{lang|zh-cn|火炬}}}}
+|
+|- bgcolor="lightgrey"
+| {{stl|GZM|Huoju West}}
+| {{large|{{lang|zh-cn|火炬西}}}}
+|
+|- bgcolor="lightgrey"
+| [[Zhongshan railway station|Zhongshan]]
+| {{large|{{lang|zh-cn|中山}}}}
+| {{rint|cn|rail|link=Zhongshan railway station}} [[Zhongshan railway station|ZSQ]]
+|- bgcolor="lightgrey"
+| {{stl|GZM|Qijiangdao}}
+| {{large|{{lang|zh-cn|岐江道}}}}
+|
+| [[Dongqu Subdistrict]]
+|- bgcolor="lightgrey"
+| {{stl|GZM|Qijiang New Town}} (reserved station)
+| {{large|{{lang|zh-cn|岐江新城}}}}
+|
+| rowspan="2" | [[Shiqi Subdistrict, Guangdong|Shiqi Subdistrict]]
+|- bgcolor="lightgrey"
+| [[Shiqi station (Zhongshan)|Shiqi]]
+| {{large|{{lang|zh-cn|石岐}}}}
+|
+|- bgcolor="lightgrey"
+| {{stl|GZM|Xingzhong}}
+| {{large|{{lang|zh-cn|兴中}}}}
+|
+| [[Dongqu Subdistrict]]
+|- style="background:#{{rcr|GZM|18}}; height: 2pt"
+| colspan="12" |
+|}
+
+== Rolling stock and signalling ==
+
+[[File:Interior of D1 Train (18C018), Guangzhou Metro 20210929.jpg|thumb|Train interior]]
+[[File:Line 18 D1 train model at Canton Fair Complex.jpg|thumb|Model of D1 train]]
+
+Line 18 uses 8-car Type D urban express trains with a maximum operating speed of {{convert|160|km/h|mph|0|abbr=on}}, making it one of the fastest metro services in mainland China. It was also reported as the first line in China to use a high-speed-grade [[communications-based train control|CBTC]] signalling system.<ref name="fastest-metro">{{cite news |url=https://gzdaily.dayoo.com/pc/html/2021-09/30/content_871_770681.htm |script-title=zh:“大湾区最快地铁”炼成记 |author=Li Tianyan |author2=Xu Kunjie |work=Guangzhou Daily |language=zh-hans |date=30 September 2021 |archive-url=https://web.archive.org/web/20250223040405/https://gzdaily.dayoo.com/pc/html/2021-09/30/content_871_770681.htm |archive-date=23 February 2025 |url-status=live}}</ref>
+
+The trains are manufactured by [[CRRC Zhuzhou Locomotive]].<ref name="rollingstock-contract">{{cite web |date=29 May 2019 |script-title=zh:广州市轨道交通十一号线及十三五线路车辆监理采购项目招标公告 |url=http://www.gzggzy.cn/cms/wz/view/index/layout3/index.jsp?siteId=1&channelId=503&infoId=2018428 |language=zh-hans |website=Guangzhou Public Resources Trading Center |archive-url=https://web.archive.org/web/20210329083919/http://www.gzggzy.cn/cms/wz/view/index/layout3/index.jsp?siteId=1&channelId=503&infoId=2018428 |archive-date=29 March 2021 |url-status=live}}</ref> The first train was officially delivered on 25 September 2020, and 15 trains were initially placed into operation when the line opened.<ref name="train-delivery">{{cite news |url=http://news.southcn.com/nfplus/nfsp/content/2020-09/25/content_191510636.htm |script-title=zh:对标“复兴号”！中国最高时速地铁在广州首次亮相 |author=Tan Chao |author2=Fu Chaojun |work=Nanfang Daily |language=zh-hans |date=25 September 2020 |access-date=25 September 2020 |archive-url=https://web.archive.org/web/20201203073433/http://news.southcn.com/nfplus/nfsp/content/2020-09/25/content_191510636.htm |archive-date=3 December 2020 |url-status=live}}</ref><ref name="first-open" /> Line 18 services may also use Line 22 trainsets in mixed operation.
+
+GoA3 [[automatic train operation]] was activated on 7 January 2023, making Line 18 Guangzhou Metro's second GoA3 line.<ref name="goa3">{{cite news |url=https://www.xkb.com.cn/article_725878 |script-title=zh:广州地铁十八号线实现全自动驾驶功能 |author=Li Jiawen |work=New Express |language=zh-hans |date=13 January 2023 |archive-url=https://web.archive.org/web/20230113132446/https://www.xkb.com.cn/article_725878 |archive-date=13 January 2023 |url-status=live}}</ref> Some trains include business-class soft seats in the end cars; Guangzhou Metro has stated that differentiated fares may be introduced in future.<ref name="gzdaily20211103">{{cite news |url=https://news.dayoo.com/guangzhou/202111/03/139995_54102455.htm |script-title=zh:18号线“满月”：又有两个广州“首次” 但还有这点遗憾 |author=Li Tianyan |work=Guangzhou Daily |language=zh-hans |date=3 November 2021 |access-date=3 November 2021 |archive-url=https://web.archive.org/web/20211103013430/https://news.dayoo.com/guangzhou/202111/03/139995_54102455.htm |archive-date=3 November 2021 |url-status=live}}</ref>
+
+== Ridership and planning issues ==
+
+During the environmental review in 2017, some residents and commentators asked for additional stations, including one near [[Tianhe Sports Center]] to interchange with [[Line 1 (Guangzhou Metro)|Line 1]], and another at Yuwotou. Guangzhou planning authorities rejected these proposals, saying that the line needed wide station spacing to meet the target of a fast Nansha-central Guangzhou journey.<ref name="extra-tiyudong">{{cite news |url=http://news.dayoo.com/guangzhou/201704/19/139995_51135061.htm |script-title=zh:广州地铁18号线能加个体育东站吗？ |author=Li Tianyan |work=Guangzhou Daily |language=zh-hans |date=19 April 2017 |archive-url=https://web.archive.org/web/20170519001544/http://news.dayoo.com/guangzhou/201704/19/139995_51135061.htm |archive-date=19 May 2017 |url-status=dead}}</ref><ref name="extra-yuwotou">{{cite news |url=http://news.ycwb.com/2017-04/20/content_24681492.htm |script-title=zh:榄核大岗诉求如何实现？鱼窝头加个站可缓解 |author=Liang Yitao |work=Yangcheng Evening News |language=zh-hans |date=20 April 2017 |archive-url=https://web.archive.org/web/20180123073808/http://news.ycwb.com/2017-04/20/content_24681492.htm |archive-date=23 January 2018 |url-status=dead}}</ref><ref name="no-more-stations">{{cite news |url=http://gd.sina.com.cn/news/gz/2017-05-11/detail-ifyfekhi7222567.shtml |script-title=zh:地铁18号线不再增设站点 未来向南延伸至中山 |author=Du Juan |work=Guangzhou Daily |via=Sina News |language=zh-hans |date=11 May 2017 |access-date=29 October 2022 |archive-url=https://web.archive.org/web/20221029083611/http://gd.sina.com.cn/news/gz/2017-05-11/detail-ifyfekhi7222567.shtml |archive-date=29 October 2022 |url-status=live}}</ref> The limited number of stations reduced the line's ability to relieve Line 3, and the planned [[Line 26 (Guangzhou Metro)|Line 26]] along Guangzhou Avenue was later proposed as a further relief route.
+
+Initial ridership was lower than expected. The Wanqingsha and Hengli areas of Nansha were still lightly developed when the first section opened, and the line did not yet interchange with other metro lines in Tianhe. From opening in September 2021 to the end of that year, average daily ridership was 75,600 passengers.<ref name="ridership-2021">{{cite news |url=https://news.dayoo.com/gzrbrmt/202206/24/158543_54295696.htm |script-title=zh:里程全国第三、客运量第二，广州地铁年报新鲜出炉 |author=Li Tianyan |work=Guangzhou Daily |language=zh-hans |date=24 June 2022 |access-date=2 July 2022}}</ref> Ridership later grew as commuting demand around Hengli and nearby areas increased. In 2025, average daily ridership reached 141,300 passengers, up nearly 24 percent year on year, the highest growth rate in the Guangzhou Metro network that year.<ref name="ridership-2025">{{cite news |title=十八号线日均客流量增长23.95% 连接广州外围五区的地铁线客流大幅增长 |url=https://www.xkb.com.cn/articleDetail/500957 |author=Li Jiawen |author2=Wang Tong |work=New Express |language=zh-hans |date=11 June 2026 |access-date=15 June 2026 |archive-url=https://web.archive.org/web/20260615003703/https://www.xkb.com.cn/articleDetail/500957 |archive-date=15 June 2026 |url-status=live}}</ref>
+
+== Future development ==
+
+[[File:GZML18 train at CARS Testing Track (20260306150011).jpg|thumb|A prototype SRC160CZ suburban EMU with both CTCS and CBTC signalling equipment under test at the China Academy of Railway Sciences test track in Beijing]]
+
+Line 18 is planned to extend north and south as part of the [[Guangdong-Hong Kong-Macau Greater Bay Area]] intercity railway programme.<ref name="gba-plan-2020">{{cite news |url=https://news.dayoo.com/gzrbyc/202008/05/158752_53465681.htm |script-title=zh:地铁升级城际铁路！这些区域身价将“再进一步”？ |author=Chen Baifan |author2=Liu Liqin |work=Guangzhou Daily |language=zh-hans |date=5 August 2020 |access-date=12 August 2020}}</ref>
+
+=== North extension ===
+
+The northern extension, also known as the '''Guangzhou East-Huadu Tiangui intercity railway''' ({{zh|s=广州东至花都天贵城际}}) or '''Guanghua intercity railway''' ({{zh|s=广花城际}}), was approved in August 2020.<ref name="gba-plan-2020" /> It runs from Guangzhou East railway station to Huachengjie in Huadu District, adding seven stations: Jingxilu, Baiyun Dongping, Baiyun Urban Center, Fangshi, Fenghuangnanlu, Ma'anshan Park and Huachengjie. The extension is {{convert|39.6|km|abbr=on}} long and fully underground.<ref name="north-progress-2021">{{cite web |url=http://www.gz.gov.cn/zwfw/zxfw/jtfw/content/post_7735463.html |script-title=zh:广州地铁18、22号线北延段有新进展 |publisher=Guangzhou Municipal People's Government |language=zh-hans |date=25 August 2021 |access-date=27 September 2021 |quote=广州地铁18号线北延段，线路起于广州东站（不含），止于花城街站，线路长约39.6公里，全地下敷设}}</ref>
+
+Construction began on 28 September 2021.<ref name="north-start">{{cite news |url=https://news.dayoo.com/guangzhou/202109/28/139995_54067235.htm |script-title=zh:开通+开工！广州地铁18号线同日实现“双喜临门” |author=Li Tianyan |work=Guangzhou Daily |language=zh-hans |date=28 September 2021 |archive-url=https://web.archive.org/web/20211017192743/https://news.dayoo.com/guangzhou/202109/28/139995_54067235.htm |archive-date=17 October 2021 |url-status=live}}</ref> In January 2026, Jingxilu station topped out, meaning all seven stations on the north extension had completed their main structures.<ref name="north-all-stations-2026">{{cite news |title=广花城际全线车站封顶！最大直径盾构隧道贯通 |url=https://www.nfnews.com/content/lyKmV9El65.html |author=Zheng Huizi |work=Nanfang Daily |language=zh-hans |date=6 January 2026 |access-date=6 January 2026 |archive-url=https://web.archive.org/web/20260106111853/https://www.nfnews.com/content/lyKmV9El65.html |archive-date=6 January 2026 |url-status=live}}</ref> As of April 2026, civil works were reported to be 63 percent complete; all stations had topped out, one interval had been completed, and 18 shield machines were tunnelling on the remaining intervals.<ref name="north-progress-2026">{{cite news |title=广花城际铁路又通一段隧道，土建工程累计完成63% |url=https://huacheng.gz-cmc.com/pages/2026/04/20/ca23c784ca0c46b3b48a62b78892e94c.html |author=Li Tianyan |work=Guangzhou Daily |language=zh-hans |date=20 April 2026 |access-date=20 April 2026 |archive-url=https://web.archive.org/web/20260420063058/https://huacheng.gz-cmc.com/pages/2026/04/20/ca23c784ca0c46b3b48a62b78892e94c.html |archive-date=20 April 2026 |url-status=live}}</ref>
+
+The north extension includes provision for cross-line operation with the north extension of [[Line 22 (Guangzhou Metro)|Line 22]], which could allow Line 18 trains to run toward [[Guangzhou Baiyun International Airport]]. A planned connecting line via [[Huadu railway station]] would also allow through operation with the [[Guangzhou-Qingyuan intercity railway]].<ref name="north-cross-operation">{{cite news |url=https://gzdaily.dayoo.com/pc/html/2021-08/25/content_872_766880.htm |script-title=zh:广州地铁18、22号线北延段有新进展 首设商旅专厢 运营分快慢线 |author=Li Tianyan |work=Guangzhou Daily |language=zh-hans |date=25 August 2021 |archive-url=https://web.archive.org/web/20260104235332/https://gzdaily.dayoo.com/pc/html/2021-08/25/content_872_766880.htm |archive-date=4 January 2026 |url-status=live}}</ref>
+
+Further northward extension toward [[Qingyuan]] has been studied, but later planning became more uncertain after tighter national requirements for intercity railway construction. Huadu District has more recently proposed an extension to [[Shiling, Guangdong|Shiling]] in future Greater Bay Area intercity planning revisions.<ref name="shiling-2026">{{cite web |title=关于广州市花都区2025年国民经济和社会发展计划执行情况与2026年国民经济和社会发展计划草案的报告 |url=https://www.huadu.gov.cn/xxgk/ghjh/fzgh/content/post_10731425.html |publisher=Huadu District Development and Reform Bureau |language=zh-hans |date=18 March 2026 |access-date=3 May 2026 |archive-url=https://web.archive.org/web/20260502183058/https://www.huadu.gov.cn/xxgk/ghjh/fzgh/content/post_10731425.html |archive-date=2 May 2026 |url-status=live}}</ref>
+
+=== South extension ===
+
+The southern extension was approved in August 2020 under the project name '''Nansha-Zhuhai (Zhongshan) intercity railway''' ({{zh|s=南沙至珠海（中山）城际}}), also known as the '''Nanzhongzhu intercity railway''' ({{zh|s=南中珠城际}}). The approved concept included a main line from Wanqingsha through Zhongshan and Zhuhai toward Gongbei, and a Zhongshan branch.<ref name="gba-plan-2020" />
+
+The first part to advance was the western route to Zhongshan, also known as the Nanzhong intercity railway. Construction on the Wanqingsha-Xingzhong section began on 30 March 2023.<ref name="south-start">{{cite news |url=http://pc.nfapp.southcn.com/7765/7509201.html |script-title=zh:南珠（中）城际开工！广州、中山中心城区未来45分钟可通达 |author=Huang Shumin |work=Nanfang Daily |language=zh-hans |date=30 March 2023 |access-date=2 April 2023 |archive-url=https://web.archive.org/web/20230330060745/http://pc.nfapp.southcn.com/7765/7509201.html |archive-date=30 March 2023 |url-status=live}}</ref> The approved western section is about {{convert|47.6|km|abbr=on}} long and includes ten stations, with some additional reserved stations. It is intended to support a Guangzhou-Zhongshan express journey of about 45 minutes after opening.<ref name="south-approval-2023">{{cite web |date=10 February 2023 |title=新建南沙至珠海（中山）城际万顷沙至兴中段项目可行性研究报告审批前公示 |url=http://drc.gd.gov.cn/xmgs/content/mpost_4093180.html |publisher=Guangdong Provincial Development and Reform Commission |language=zh-hans |archive-url=https://web.archive.org/web/20250223214935/http://drc.gd.gov.cn/xmgs/content/mpost_4093180.html |archive-date=23 February 2025 |url-status=live}}</ref>
+
+By February 2026, civil works on the Guangzhou section of the south-western extension were reported to be 91 percent complete, with all three Guangzhou stations topped out and all three intervals completed. By April 2026, seven of the nine Zhongshan-section stations had topped out, and several tunnel sections had been completed.<ref name="south-gz-progress-2026">{{cite web |title=2027年通车？南沙这条「跨市地铁」最新进展→ |url=https://mp.weixin.qq.com/s/H2r9uXmZOi4yuxPHLXj5YQ |website=Nansha Buluo |language=zh-hans |date=11 February 2026 |access-date=11 February 2026}}</ref><ref name="south-zs-progress-2026">{{cite news |title=综合实力不断增强！中山市属国资国企实现一季度“开门红” |url=https://zsrbapp.zsnews.cn/home/content/newsContent/94/718811 |author=Huang Qiyan |work=Zhongshan Daily |language=zh-hans |date=17 April 2026 |access-date=17 April 2026 |archive-url=https://web.archive.org/web/20260417163412/https://zsrbapp.zsnews.cn/home/content/newsContent/94/718811 |archive-date=17 April 2026 |url-status=live}}</ref> Zhongshan's 2026 government work report referred to a target of opening the first section to Xiangshan in 2027.<ref name="zs-2026-report">{{cite web |title=2026年中山市政府工作报告 |url=https://www.zs.gov.cn/zwgk/ghzj/zfgzbg/content/post_2594774.html |publisher=Zhongshan Municipal People's Government |language=zh-hans |date=3 March 2026 |access-date=14 March 2026 |archive-url=https://web.archive.org/web/20260307234053/http://www.zs.gov.cn/zwgk/ghzj/zfgzbg/content/post_2594774.html |archive-date=7 March 2026 |url-status=live}}</ref>
+
+The eastern route toward Zhuhai has been less settled. Earlier plans considered a route toward [[Zhuhai North railway station]], [[Gongbei Port]] and the [[Hong Kong-Zhuhai-Macau Bridge]] port area, but later Zhongshan and Zhuhai planning documents continued to revise the scheme. In 2026, local authorities were again reported to be adjusting the project in response to national intercity railway policy requirements.<ref name="zhuhai-2020">{{cite news |url=https://gzdaily.dayoo.com/pc/html/2020-12/08/content_874_735916.htm |script-title=zh:18号线正研究延至港珠澳大桥口岸 |author=Li Tianyan |work=Guangzhou Daily |language=zh-hans |date=8 December 2020}}</ref><ref name="intercity-policy-2026">{{cite news |title=国家首部城际铁路专项政策出台 设客流硬指标、严控“建而不用” |url=http://www.cb.com.cn/index/show/zj/cv/cv135343961266 |author=Sun Lichao |work=China Business Journal |language=zh-hans |date=26 January 2026 |access-date=27 January 2026}}</ref>
+
+=== Reserved stations ===
+
+Line 18 has several reserved or potential stations. In Phase 1, the rescue platform near Xili Village between Hengli and Panyu Square has been discussed as a possible long-term station and appears in Guangzhou's long-term network planning as an interchange with the planned [[Line 33 (Guangzhou Metro)|Line 33]].<ref name="reserved-platform" /><ref name="future-network-2035">{{cite web |author=Mo Zhihua |date=3 August 2022 |title=广州到2035年将新增30条轨道交通，线路达1004公里 |url=https://m.mp.oeeee.com/a/BAAFRD000020220802709080.html |publisher=Southern Metropolis Daily |language=zh-hans |archive-url=https://web.archive.org/web/20221029102530/https://m.mp.oeeee.com/a/BAAFRD000020220802709080.html |archive-date=29 October 2022 |url-status=live}}</ref> The 2026 economic development plan for Nansha District proposed starting preliminary work for conversion and opening of that station.<ref name="nansha-reserved-2026">{{cite web |title=广州市南沙区2025年国民经济和社会发展计划执行情况与2026年计划草案的报告 |url=https://www.gzns.gov.cn/zwgk/ghjh/wngh/ssw/content/post_10809631.html |publisher=Nansha District Development and Reform Bureau |language=zh-hans |date=29 March 2026 |access-date=5 June 2026 |archive-url=https://web.archive.org/web/20260605143102/https://www.gzns.gov.cn/zwgk/ghjh/wngh/ssw/content/post_10809631.html |archive-date=5 June 2026 |url-status=live}}</ref>
+
+On the north extension, Yinghu junction is planned as a connection point with the Guangzhou-Qingyuan intercity connecting line and appears in long-term planning as an interchange with the planned [[Line 41 (Guangzhou Metro)|Line 41]].<ref name="future-network-2035" /> The south-western extension also includes several reserved stations, including Shichong, Huojudong and Qijiang New Town.<ref name="south-approval-2023" />
+
+== References ==
+{{Reflist}}
+
+{{Northern Guangdong transit}}
+{{Guangzhou and Foshan Metro lines}}
+{{Guangzhou Metro|line18=yes}}
+
+{{DEFAULTSORT:Guangzhou Metro, Line 18}}
+[[Category:Guangzhou Metro lines|18]]
+[[Category:Railway lines opened in 2021]]
+[[Category:2021 establishments in China]]
+[[Category:25 kV AC railway electrification]]

@@ -1,0 +1,157 @@
+{{Short description|Future Shenzhen Metro line}}
+{{Infobox rail line
+| name                            = 
+| other_name                      = 
+| logo                            = 
+| logo_width                      = 100px
+| color                           = {{rcr|SZM|15}}
+| image                           = ShenzhenMetroLine15.svg
+| image_width                     = 100px
+| caption                         = 
+| type                            = [[Rapid transit]]
+| system                          = [[Shenzhen Metro]]
+| status                          = Under construction
+| locale                          = [[Shenzhen]], [[Guangdong]]
+| start                           = Loop line
+| stations                        = 24
+| routes                          = 1
+| daily_ridership                 = 
+| planopen                        = {{start date and age|2027}}
+| owner                           = 
+| operator                        = SZMC (Shenzhen Metro Group)
+| character                       = Underground
+| depot                           = 
+| stock                           = 
+| linelength                      = {{convert|32.2|km}}
+| electrification                 = 
+| speed                           = 80km/h
+| map                             = 
+| map_state                       = 
+}}
+
+'''Line 15''' of the [[Shenzhen Metro]] is a Phase V expansion metro line under construction. It will be a loop line which will connect the districts of [[Bao'an District|Bao'an]], [[Nanshan District, Shenzhen|Nanshan]] and Qianhai for 32.2 kilometers and 24 stations.<ref>{{cite web |script-title=zh:多条地铁规划涉及宝安！深圳市城市轨道交通第五期建设规划公示 |url=https://www.sznews.com/news/content/2022-08/27/content_25335361.htm|website=www.sznews.com|date=2022-08-27}}</ref><ref>{{cite web |script-title=zh:深圳地铁五期规划建设13条线路 年底运营里程将破500公里|url=https://new.qq.com/rain/a/20220907A09SOY00.html|website=new.qq.com|date=2022-09-07}}</ref><ref>{{cite web |script-title=zh:深圳地铁15号线、17号线、20号线二期相关进展！|url=https://view.inews.qq.com/k/20220617A05HQ100?web_channel=wap&openApp=false|website=view.inews.qq.com|date=2022-06-17}}</ref> Construction started on 28 June 2023,<ref>{{cite web |script-title=zh:新增13条地铁！深圳轨道交通第五期规划环评首次公示，速看|url=http://view.inews.qq.com/a/20220827A031WT00|website=mp.weixin.qq.com|date=2022-08-28}}</ref> and the line is expected to open in 2027. The line is proposed to use 4 car and 6 car type A trains.<ref>{{cite web |script-title=zh:地铁五期13条线路规划公布|url=http://www.sz.gov.cn/cn/ydmh/zwdt/content/post_10089697.html|website=www.sz.gov.cn|date=2022-09-07}}</ref>
+
+==Stations==
+{| class="wikitable"
+! colspan="2" | Station name
+! rowspan="2" | Connections
+! rowspan="2" | Location
+|-
+! {{small|English}}
+! {{small|Chinese}}
+|- style = "background:#{{rcr|SZM|15}}; height: 2pt"
+| colspan = "7" |
+|- bgcolor="lightgrey"
+| colspan="7" style="font-size:85%; text-align:center;"| — ↑ Loop line towards {{stl|SZM|Tinghai}} ↑ —
+|-bgcolor="lightgrey"
+|{{stl|SZM|Qianhai Bonded Area}}
+|{{large|{{lang|zh-cn|前保}}}}
+|
+|rowspan=14|[[Nanshan District, Shenzhen|Nanshan]]
+|-bgcolor="lightgrey"
+|{{stl|SZM|Tonggang Road}}
+|{{large|{{lang|zh-cn|通港路}}}}
+|
+|-bgcolor="lightgrey"
+|{{stl|SZM|Railway Park}}
+|{{large|{{lang|zh-cn|铁路公园}}}}
+|{{rint|shenzhen|5}}
+|-bgcolor="lightgrey"
+|{{stl|SZM|Moon Bay Park}}
+|{{large|{{lang|zh-cn|月亮湾公园}}}}
+|
+|-bgcolor="lightgrey"
+|{{stl|SZM|Sihai}}
+|{{large|{{lang|zh-cn|四海}}}}
+|{{rint|shenzhen|12}}
+|-bgcolor="lightgrey"
+|{{stl|SZM|Dongbin Road}}
+|{{large|{{lang|zh-cn|东滨路}}}}
+|
+|-bgcolor="lightgrey"
+|{{stl|SZM|Minghai}}
+|{{large|{{lang|zh-cn|名海}}}}
+|
+|-bgcolor="lightgrey"
+|{{stl|SZM|Shenzhen University South}}
+|{{large|{{lang|zh-cn|深大南}}}}
+|{{rint|shenzhen|9}}
+|-bgcolor="lightgrey"
+|{{stl|SZM|Shenzhen University North}}
+|{{large|{{lang|zh-cn|深大北}}}}
+|
+|-bgcolor="lightgrey"
+|{{stl|SZM|Maqueling}}
+|{{large|{{lang|zh-cn|麻雀岭}}}}
+|
+|-bgcolor="lightgrey"
+|{{stl|SZM|Langshan Road}}
+|{{large|{{lang|zh-cn|朗山路}}}}
+|
+|-bgcolor="lightgrey"
+|[[Xili railway station|Xili High Speed Railway Station]]
+|{{large|{{lang|zh-cn|西丽高铁站}}}}
+|{{rint|shenzhen|13|na}} {{rint|shenzhen|27|na}} {{rint|shenzhen|29|na}}<br>{{rint|cn|crh}} [[Xili railway station|ELQ]]
+|-bgcolor="lightgrey"
+|{{stl|SZM|Dashi Hill}}
+|{{large|{{lang|zh-cn|打石山}}}}
+|
+|-bgcolor="lightgrey"
+|{{stl|SZM|Tongleguan}}
+|{{large|{{lang|zh-cn|同乐关}}}}
+|
+|-bgcolor="lightgrey"
+|{{stl|SZM|Honglang North}}
+|{{large|{{lang|zh-cn|洪浪北}}}}
+|{{rint|shenzhen|5}}
+|rowspan=9|[[Bao'an District|Bao'an]]
+|-bgcolor="lightgrey"
+|{{stl|SZM|Bao'an Park}}
+|{{large|{{lang|zh-cn|宝安公园}}}}
+|
+|-bgcolor="lightgrey"
+|{{stl|SZM|Liutang}}
+|{{large|{{lang|zh-cn|流塘}}}}
+|{{rint|shenzhen|12}}
+|-bgcolor="lightgrey"
+|{{stl|SZM|Xixiang Park}}
+|{{large|{{lang|zh-cn|西乡公园}}}}
+|{{rint|shenzhen|20|na}}
+|-bgcolor="lightgrey"
+|{{stl|SZM|Pingzhou}}
+|{{large|{{lang|zh-cn|坪洲}}}}
+|{{rint|shenzhen|1}}
+|-bgcolor="lightgrey"
+|{{stl|SZM|Haicheng}}
+|{{large|{{lang|zh-cn|海城}}}}
+|
+|-bgcolor="lightgrey"
+|{{stl|SZM|Jingang}}
+|{{large|{{lang|zh-cn|金港}}}}
+|
+|-bgcolor="lightgrey"
+|{{stl|SZM|Chanwan}}
+|{{large|{{lang|zh-cn|铲湾}}}}
+|
+|-bgcolor="lightgrey"
+|{{stl|SZM|Chanwan South}}
+|{{large|{{lang|zh-cn|铲湾南}}}}
+|
+|-bgcolor="lightgrey"
+|{{stl|SZM|Tinghai}}
+|{{large|{{lang|zh-cn|听海}}}}
+|
+|[[Nanshan District, Shenzhen|Nanshan]]
+|- bgcolor="lightgrey"
+| colspan="7" style="font-size:85%; text-align:center;"| — ↓ Loop line towards {{stl|SZM|Qianhai Bonded Area}} ↓ —
+|- style = "background:#{{rcr|SZM|15}}; height: 2pt"
+| colspan = "7.00001" |
+|}
+
+==References==
+{{Reflist}}
+{{Shenzhen Metro}}
+{{Shenzhen Metro stations|line15=yes}}
+
+[[Category:Shenzhen Metro lines]]
+[[Category:Transport infrastructure under construction in China]]

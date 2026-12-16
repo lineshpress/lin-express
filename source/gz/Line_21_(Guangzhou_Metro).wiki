@@ -1,0 +1,286 @@
+{{Short description|Express suburban line of the Guangzhou Metro}}
+{{Use dmy dates|date=November 2021}}
+{{Infobox rail line
+| box_width       = 
+| name            = 
+| other_name      = M21 (plan name)<br>Eastern New Town express line ({{lang-zh|s=东部新城快线}})
+| logo            = GZM Line 21 icon.svg
+| logo_width      = 100px
+| color           = {{rcr|GZM|21}}
+| image           = Guangzhou Metro Line 21 B8 Train 21009-21010.jpg
+| image_width     = 300px
+| caption         = Line 21 train near {{stl|GZM|Jinkeng}}
+| type            = [[Rapid transit]]
+| system          = {{rint|guangzhou|metro}} [[Guangzhou Metro]]
+| status          = Operational
+| locale          = [[Tianhe, Guangzhou|Tianhe]], [[Huangpu, Guangzhou|Huangpu]] and [[Zengcheng, Guangzhou|Zengcheng]] districts<br />[[Guangzhou]], [[Guangdong]]
+| start           = {{stl|GZM|Tianhe Park}}
+| end             = {{stl|GZM|Zengcheng Square}}
+| stations        = 20
+| routes          = 2
+| daily_ridership = 298,300 (2025 daily average)<ref>{{cite news | url=https://huacheng.gz-cmc.com:443/pages/2026/06/08/3b8253162b0a46e1a10becbbb0d52298.html|title=Guangzhou Metro's passenger volume increased by 4.87% year-on-year last year, with three lines experiencing double-digit growth.|publisher = Guangzhou Daily New Flower City | date = 30 August 2026 }}</ref>
+| open            = {{start date and age|2018|12|28|df=y}}
+| owner           = [[Guangzhou|City of Guangzhou]]
+| operator        = [[Guangzhou Metro Corporation]]
+| character       = 
+| stock           = 
+| linelength      = {{convert|60.3|km|abbr=on}}<ref name=201912length>{{cite web|url=https://www.gz.gov.cn/gzgov/zxfwu/201912/6fa23b2c5caf4833aa5d393e37ee8200.shtml|title=广州地铁运营里程将突破500公里|trans-title=Total length of Guangzhou's metro service will reach 500km|website=City of Guangzhou|date=19 December 2019}}</ref>
+| tracklength     = 
+| gauge           = {{RailGauge|1435mm}}
+| electrification = [[Third rail]], 1,500&nbsp;V [[Direct current|DC]]<br>([[Overhead lines]] with same voltage installed in depot)
+| speed           = {{convert|120|km/h|mph|0|abbr=on}}
+| elevation       = 
+| map             = {{Line 21 (Guangzhou Metro) RDT}}
+| map_state       = collapsed
+}}
+{{Infobox Chinese
+|s=广州地铁21号线
+|t=廣州地鐵21號線
+|p=Guǎngzhōu Dìtiě Èrshíyīhàoxiàn
+<!--|y=Gwóngjāu Deihtit Ershiuyat Houh Sin-->
+<!--|gd=guong2 zeo1 déi6 tid3 Er6 Shop2 Yat1 hou6 xin3-->
+|j=gwong<sup>2</sup> zau<sup>1</sup> dei<sup>6</sup> tit<sup>3</sup> ji<sup>6</sup> sap<sup>6</sup> jat<sup>1</sup> hou<sup>6</sup> sin<sup>3</sup>
+|order=st}}
+'''Line 21''' of the [[Guangzhou Metro]] ({{lang-zh|s=广州地铁21号线|p=Guǎngzhōu Dìtiě Èrshíyīhàoxiàn}}) is a [[rapid transit]] rail line in [[Guangzhou]].
+
+Line 21 is an express suburban metro line along with [[Line 14 (Guangzhou Metro)|Line 14]]. Both lines were envisioned to connect and promote development in the northeast regions of Guangzhou. Line 21's unique role means that it has many design features that make it different from other Guangzhou metro lines. For example, several stations have [[passing loop]]s to allow for express and local stopping patterns and trains reach a maximum service speed of {{convert|120|km/h|abbr=on}}. These considerations allow for passengers to travel from outer Guangzhou to the city center in one hour.<ref>{{Cite web|url=http://www.gzmtr.com/ygwm/xwzx/gsxw/201402/t20140227_34031.html |script-title=zh:广州地铁 全程为你--公司新闻|website=Guangzhou Metro website|access-date=2016-12-23}}</ref> Line 21 runs from {{stl|GZM|Tianhe Park}} in [[Tianhe District|Tianhe]] to {{stl|GZM|Zengcheng Square}} in [[Zengcheng]].<ref name="ycdtb120712">{{cite news|url=http://ycdtb.dayoo.com/html/2012-07/12/content_1772996.htm|script-title=zh:广州规划7条新线地铁 里程超500公里|trans-title=Guangzhou plans 7 new metro lines, total metro length to exceed 500&nbsp;km|publisher=Guangzhou Metro website|date=2012-07-12|language=zh|access-date=2012-07-12|archive-url=https://web.archive.org/web/20160303224906/http://ycdtb.dayoo.com/html/2012-07/12/content_1772996.htm|archive-date=2016-03-03|url-status=dead}}</ref> The line is about {{convert|60.3|km|abbr=on}} long.<ref name=201912length /> The line has {{convert|38.8|km|abbr=on}} of underground sections, {{convert|6.8|km|abbr=on}} of mountain base tunneling and {{convert|14.7|km|abbr=on}} on viaducts.<ref>{{cite web|title=广州地铁21号线年底分段开通？多个站点再更名！|trans-title=Stations of Guangzhou's Line 21 renamed as launch date in doubt|url=https://new.qq.com/omn/20180425/20180425A0CJVB.html|access-date=20 December 2019}}</ref> The line has a total of 20 stations, of which 16 are underground and 4 are elevated.{{citation needed|date=July 2025}}
+
+The eastern section of Line 21 opened on 28 December 2018<ref>{{Cite web|url=http://gzmtr.com/ygwm/xwzx/gsxw/201812/t20181228_61293.html|title=广州确定12月28日开通三条新线|website=Guangzhou Metro|language=zh|trans-title=Confirmation of three lines opening in Guangzhou on 28 December|date=28 December 2018|access-date=7 September 2020}}</ref> and the western section opened on 20 December 2019.<ref name=southcn20191219 />
+
+Since 2 October 2024, the section from Tianhe Park to Yuancun was removed from Line 21, and after renovation was completed, it was transferred to [[Line 11 (Guangzhou Metro)|Line 11]]. [[Cross-platform interchange|Cross platform transfer]] has been provided at [[Tianhe Park station]] since 28 December 2024.<ref name=dismantling/>
+[[File:GZMTRLine21InScale.png|400px|thumb|right|Line 21 drawn to scale.]]
+
+==Opening timeline==
+{| class="wikitable" style="border-collapse: collapse; text-align: right;"
+! Segment !! Commencement !! Length !! Station(s) !! Name
+|-
+| style="text-align: left;" | Zhenlongxi — Zengcheng Square
+| style="text-align: left;" | 28 December 2018
+| {{convert|26.2|km|mi|1|abbr=on}}<ref name=gd201910 />
+| 9
+| style="text-align: left;" | Eastern section
+|-
+| style="text-align: left;" | Yuancun — Zhenlongxi
+| style="text-align: left;" | 20 December 2019<ref name=southcn20191219>{{cite web|url=http://kb.southcn.com/content/2019-12/19/content_189847942.htm|date=19 December 2019|title=定了！广州地铁21号线20日全线开通运营|trans-title=Guangzhou's Line 21 will launch on 20 Dec}}</ref>
+| {{convert|35.3|km|mi|1|abbr=on}}<ref name=gd201910>{{cite web|url=http://www.gd.xinhuanet.com/newscenter/2019-10/31/c_1125174806.htm|archive-url=https://web.archive.org/web/20191102110845/http://www.gd.xinhuanet.com/newscenter/2019-10/31/c_1125174806.htm|url-status=dead|archive-date=2 November 2019|date=31 October 2019|title=广州地铁21号线年底开通 设21座车站与7条线路换乘|trans-title=Guangzhou's Line 21 will launch later this year|work=[[Xinhua News Agency]]}}</ref>
+| 12
+| style="text-align: left;" | Western section
+|-
+| style="text-align: left;" | Yuancun — Tianhe Park (''closed'')
+| style="text-align: left;" |2 October 2024<ref name="dismantling">{{Cite news |url=https://huacheng.gz-cmc.com/pages/2024/09/11/SF1259837877823a17c36044da9d5952.html |title=广州首条地铁环线11号线年底开通！10月2日起，21号线“天河公园-员村”段停运拆解 |trans-title=Guangzhou's first subway loop line, Line 11, will open at the end of the year! Starting from 2 October, the "Tianhe Park-Yuancun" section of Line 21 will be dismantled |author=李天研 |work=[[Guangzhou Daily]] |date=2024-09-11 |access-date=2024-10-02 |language=zh-Hans |archive-url=https://web.archive.org/web/20240911033455/https://huacheng.gz-cmc.com/pages/2024/09/11/SF1259837877823a17c36044da9d5952.html |archive-date=2024-09-11}}</ref>
+|{{convert|-1.37|km|mi|1|abbr=on}}
+| -1
+| style="text-align: left;" | Converting to [[Line 11 (Guangzhou Metro)|Line 11]] section per initial design
+|}
+
+==Train service==
+There are 2 types of train services offered on Line 21:
+
+* {{stl|GZM|Tianhe Park}} — {{stl|GZM|Zengcheng Square}} (Local services, stop at every stations on mainline)
+* {{stl|GZM|Tianhe Park}} — {{stl|GZM|Zengcheng Square}} (Rapid express services, only stop at Tangdong, Huangcun, Tianhe Smart City, Shenzhoulu, Suyuan, Shuixi, Zhenlong, Fenggang, Zengcheng Square)
+
+==Stations==
+* '''L''' - local services
+* '''R''' - rapid express services
+{| class="wikitable"
+! rowspan="2" | R
+! rowspan="2" | L
+! rowspan="2" colspan="2" | Station<br>No.
+! colspan="2" | Station name
+! rowspan="2" | Connections
+! colspan="2" rowspan="2" | Distance<br>{{small|km}}
+! rowspan="2" | Location
+|-
+! {{small|English}}
+! {{small|Chinese}}
+|- style = "background:#{{rcr|GZM|21}}; height: 2pt"
+| colspan = "11" |
+|-
+|align="center"|●||align="center"|●
+|{{Guangzhou Metro Station Numbering|21|02}}
+|style="background:white;"|
+|{{stl|GZM|Tianhe Park}}
+|{{large|{{lang|zh-cn|天河公园}}}}
+|{{rint|guangzhou|11}} {{Guangzhou Metro Station Numbering|11|04}} {{rint|guangzhou|13|}} {{Guangzhou Metro Station Numbering|13|20|}}
+|0
+|0
+|rowspan="5" |[[Tianhe District, Guangzhou|Tianhe]]
+|-
+|align="center"|●||align="center"|●
+|{{Guangzhou Metro Station Numbering|21|03}}
+|style="background:blue;" rowspan="7"|
+|{{stl|GZM|Tangdong}}
+|{{large|{{lang|zh-cn|棠东}}}}
+|
+|3.41
+|3.41
+|-
+|align="center"|●||align="center"|●
+|{{Guangzhou Metro Station Numbering|21|04}}
+|{{stl|GZM|Huangcun}}
+|{{large|{{lang|zh-cn|黄村}}}}
+|{{rint|guangzhou|4}} {{Guangzhou Metro Station Numbering|4|24}}<br>{{rint|cn|rail|link=Tianhe East railway station}} [[Tianhe East railway station|JSQ]]
+|2.13
+|5.54
+|-
+|align="center"|｜|| align="center" |●
+|{{Guangzhou Metro Station Numbering|21|05}}
+|{{stl|GZM|Daguannanlu}}
+|{{large|{{lang|zh-cn|大观南路}}}}
+|
+|1.16
+|6.70
+|-
+|align="center"|●|| align="center" |●
+|{{Guangzhou Metro Station Numbering|21|06}}
+|{{stl|GZM|Tianhe Smart City}}
+|{{large|{{lang|zh-cn|天河智慧城}}}}
+|
+|2.08
+|8.78
+|-
+|align="center"|●|| align="center" |●
+|{{Guangzhou Metro Station Numbering|21|07}}
+|{{stl|GZM|Shenzhoulu}}
+|{{large|{{lang|zh-cn|神舟路}}}}
+|
+|3.27
+|12.05
+| rowspan="8" |[[Huangpu District, Guangzhou|Huangpu]]
+|-
+|align="center"|｜||align="center"|●
+|{{Guangzhou Metro Station Numbering|21|08}}
+|[[Science City station (Guangzhou Metro)|Science City]]
+|{{large|{{lang|zh-cn|科学城}}}}
+|
+|1.99
+|14.04
+|-
+|align="center"|●||align="center"|●
+|{{Guangzhou Metro Station Numbering|21|09}}
+|{{stl|GZM|Suyuan}}
+|{{large|{{lang|zh-cn|苏元}}}}
+|{{rint|guangzhou|6}} {{Guangzhou Metro Station Numbering|6|30}}
+|2.45
+|16.49
+|-
+|align="center"|●||align="center"|●
+|{{Guangzhou Metro Station Numbering|21|10}}
+|style="background:#42bcf5;"|
+|{{stl|GZM|Shuixi}}
+|{{large|{{lang|zh-cn|水西}}}}
+|{{rint|guangzhou|7}} {{Guangzhou Metro Station Numbering|7|19}}<br>{{Rint|tram|link=Line 1 (Guangzhou Huangpu Tram)}} {{RouteBox|THP1|Line 1 (Guangzhou Huangpu Tram)|#D42D1B}} {{Guangzhou Metro Station Numbering|THP1|06}}
+|2.31
+|18.80
+|-
+|align="center"|｜||align="center"|●
+|{{Guangzhou Metro Station Numbering|21|11}}
+||
+|{{stl|GZM|Changping}}
+|{{large|{{lang|zh-cn|长平}}}}
+|{{Rint|tram|link=Line 1 (Guangzhou Huangpu Tram)}} {{RouteBox|THP1|Line 1 (Guangzhou Huangpu Tram)|#D42D1B}} {{Guangzhou Metro Station Numbering|THP1|10}}
+|3.00
+|21.80
+|-
+|align="center"|｜||align="center"|●
+|{{Guangzhou Metro Station Numbering|21|12}}
+|style="background:#97c8d1;"|
+|{{stl|GZM|Jinkeng}}
+|{{large|{{lang|zh-cn|金坑}}}}
+|
+|6.27
+|28.07
+|-
+| align="center" |｜|| align="center" |●
+|{{Guangzhou Metro Station Numbering|21|13}}
+|style="background:blue;"|
+|{{stl|GZM|Zhenlongxi}}
+|{{large|{{lang|zh-cn|镇龙西}}}}
+|
+|5.94
+|34.01
+|-
+|align="center"|●||align="center"|●
+|{{Guangzhou Metro Station Numbering|21|14}}
+|style="background:#B1A3DC;"|
+|{{stl|GZM|Zhenlong}}
+|{{large|{{lang|zh-cn|镇龙}}}}
+|{{rint|guangzhou|14}} (branch) {{Guangzhou Metro Station Numbering|14|30}}<br>{{rint|CN|PRDIR}} [[Zhenlong railway station|ZEA]] {{rint|PRD|SS}}
+|2.17
+|36.18
+|-
+|align="center"|｜||align="center"|●
+|{{Guangzhou Metro Station Numbering|21|15}}
+|style="background:blue;" rowspan=3|
+|{{stl|GZM|Zhongxin}}
+|{{large|{{lang|zh-cn|中新}}}}
+|
+|2.12
+|38.30
+|rowspan="7"|[[Zengcheng]]
+|-
+|align="center"|｜||align="center"|●
+|{{Guangzhou Metro Station Numbering|21|16}}
+|{{stl|GZM|Kengbei}}
+|{{large|{{lang|zh-cn|坑贝}}}}
+|
+|3.59
+|41.89
+|-
+|align="center"|●||align="center"|●
+|{{Guangzhou Metro Station Numbering|21|17}}
+|{{stl|GZM|Fenggang}}
+|{{large|{{lang|zh-cn|凤岗}}}}
+|
+|2.54
+|44.43
+|-
+|align="center"|｜||align="center"|●
+|{{Guangzhou Metro Station Numbering|21|18}}
+|style="background:#97c8d1;" rowspan=2 |
+|{{stl|GZM|Zhucun}}
+|{{large|{{lang|zh-cn|朱村}}}}
+|
+|3.24
+|47.67
+|-
+|align="center"|｜||align="center"|●
+|{{Guangzhou Metro Station Numbering|21|19}}
+|{{stl|GZM|Shantian}}
+|{{large|{{lang|zh-cn|山田}}}}
+|
+|4.46
+|52.13
+|-
+|align="center"|｜||align="center"|●
+|{{Guangzhou Metro Station Numbering|21|20}}
+|style="background:blue;"|
+|{{stl|GZM|Zhonggang}}
+|{{large|{{lang|zh-cn|钟岗}}}}
+|
+|4.95
+|57.08
+|-
+|align="center"|●||align="center"|●
+|{{Guangzhou Metro Station Numbering|21|21}}
+|style="background:#e33a14;"|
+|{{stl|GZM|Zengcheng Square}}
+|{{large|{{lang|zh-cn|增城广场}}}}
+|
+|2.95
+|60.03
+|- style = "background:#{{rcr|GZM|21}}; height: 2pt"
+| colspan = "11" |
+|}
+
+==References==
+{{Reflist}}
+
+{{Northern Guangdong transit}}
+{{Guangzhou and Foshan Metro lines}}
+{{Guangzhou Metro|line21=yes}}
+
+{{DEFAULTSORT:Guangzhou Metro, Line 21}}
+[[Category:Guangzhou Metro lines|21]]
+[[Category:Railway lines opened in 2018]]
+[[Category:2018 establishments in China]]

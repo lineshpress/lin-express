@@ -1,0 +1,363 @@
+{{short description|Metro line in Shenzhen, China}}
+{{Use dmy dates|date=November 2019}}
+{{Infobox rail line
+| name            =
+| other_name      = Longhua line<br />({{zh|first=s|s=龙华线|t=龍華線|p=Lónghuá xiàn|j=Lung4 Waa4 Sin3|labels=no}})
+| native_name     = {{zh|first=s|s=四号线|t=四號線|p=Sìhào Xiàn|j=Sei3 Hou6 Sin3|labels=no}}
+| logo            = MTR Style Shenzhen Metro Line 4 Icon.svg
+| logo_width      = 100px
+| color           = {{rcr|SZM|4}}
+| mapcolor        = {{rcb|SZM|4|box}} Red (#{{rcr|SZM|4}})
+| image           = SZMetro Shangmeilin.jpg
+| image_width     = 300px
+| image_alt       =
+| caption         = MTR-designed [[Shangmeilin station]]
+| type            = [[Rapid transit]]
+| system          = [[Shenzhen Metro]]
+| status          = Operational
+| locale          = [[Futian District|Futian]] and [[Longhua District, Shenzhen|Longhua]] districts<br/>[[Shenzhen]], [[Guangdong]]
+| start           = {{stl|SZM|Futian Checkpoint}}
+| end             = {{stl|SZM|Niuhu}}
+| stations        = 23
+| routes          = 1
+| daily_ridership = 911,300 (peak on 31 December 2025)<ref name=lhua>{{cite web|url=https://news.qq.com/rain/a/20260626A062SE00|title=每天挤4号线到怀疑人生？别急，700亿大改造来了！|date=26 June 2026}}</ref>
+| open            = Phase 1: {{Start date and age|2004|12|28|df=y}}<br>Phase 2: {{Start date and age|2011|06|16|df=y}}
+| lastextension   = {{start date and age|2020|10|28|df=y}}
+| close           = 
+| owner           = 
+| operator        = [[Shenzhen Metro|Shenzhen Metro Group]] (28 December 2004 - 1 July 2010) <br /> [[MTR Corporation#Shenzhen|MTR Corporation (Shenzhen)]] (1 July 2010 - present)
+| character       = Underground and elevated
+| depot           = Longhua depot<br>Guanlan Stabling Yard
+| stock           = [[CRRC Nanjing Puzhen]] Type A Metro Rolling Stock (401–452)(6A)
+| linelength      = {{cvt|31.3|km|mi|2|abbr=on}}
+| tracklength     = 
+| tracks          = [[Double-track railway|Double-track]]
+| gauge           = {{RailGauge|sg|allk=on}}
+| electrification = {{1,500 V DC}} [[overhead line]]
+| speed           = {{cvt|80|km/h|mph|0|abbr=on}}
+| trainprotection = 
+| signalling      = FTGS Quasi-Moving block<br>[[Siemens]] Trainguard LZB 700M
+| elevation       = 
+| website         = 
+| map             = {{Line 4 (Shenzhen Metro) RDT}}
+| map_state       = collapsed
+}}
+'''Line 4''' of the [[Shenzhen Metro]], formerly branded as the '''Longhua line''', runs South–North from {{stl|SZM|Futian Checkpoint}} to {{stl|SZM|Niuhu}}. The line serves [[Futian District]] and [[Longhua District, Shenzhen|Longhua District]] of [[Shenzhen]].
+
+The line originally used 4-car trains, making it extremely crowded;<ref>{{Cite news |last=Gu |first=Xiaofang |last2=Li |first2=Martin |date=16 August 2012 |title=Complaints Target Congestion on Line 4 |language=en |work=Shenzhen Daily |url=http://szdaily.sznews.com/html/2012-08/16/content_2165380.htm |url-status=dead |access-date=2012-07-07 |archive-url=https://web.archive.org/web/20140103132248/http://szdaily.sznews.com/html/2012-08/16/content_2165380.htm |archive-date=3 January 2014}}</ref> although it still carried over 250,000 people daily,<ref>{{Cite news |last=Han |first=Ximin |date=6 September 2012 |title=Power Failure Suspends Longhua Trains for 6 hrs |language=en |work=Shenzhen Daily |url=http://szdaily.sznews.com/html/2012-09/06/content_2191244.htm |url-status=dead |access-date=2012-09-06 |archive-url=https://web.archive.org/web/20140521185332/http://szdaily.sznews.com/html/2012-09/06/content_2191244.htm |archive-date=21 May 2014}}</ref> peaking at 516,100 on 5 May 2014.<ref name="2013ridership">{{Cite news |last=Xu |first=Linying 徐琳英 |date=2014-05-05 |title=Yītiān 347.18 wàn réncì!: Shēnzhèn dìtiě quán wǎng "wǔyī" kèliú chuàng jìlù |script-title=zh:一天347.18万人次！：深圳地铁全网"五一"客流创纪录 |language=zh |work=Shēnzhèn dūshìbào |url=http://dtzbd.sznews.com/html/2014-05/05/content_2862428.htm |url-status=dead |access-date=21 May 2014 |archive-url=https://web.archive.org/web/20140512213001/http://dtzbd.sznews.com/html/2014-05/05/content_2862428.htm |archive-date=12 May 2014 |script-work=zh:深圳都市报}}</ref> Stations feature electronic passenger information systems, which display estimated train arrival times.
+
+When the second phase of the line opened in 2011, there were only eight trains which were completely unable to meet passenger demand. By 2012, 24 trains were in service. On 26 January 2014, the first 6-car train entered service, and as of 30 January 2015 all trains are 6 cars, 2 months earlier than planned.
+
+The line is currently coloured red, although it was originally coloured blue until 1 July 2010.
+
+==Operation by MTR==
+{{Main|MTR Corporation#Mainland China}}
+
+Line 4's operation and management was handed over to MTR Corporation (Shenzhen), a subsidiary of [[MTR Corporation]] on 1 July 2010 from [[Shenzhen Metro|Shenzhen Metro  Group]] (for 30 years, until 2040) under a [[Build-Operate-Transfer|BOT]] basis.<ref>{{Cite web|url=https://www.mtr.com.hk/en/corporate/consultancy/szmtr.html|title=Chinese Mainland & Int’l Business}}</ref>
+
+Upon MTR's takeover, elements of the existing stations were modified to match MTR Hong Kong's styles, such as changing of lighting, station maps and signs, posters and the introduction of station art similar to those found within stations in the Hong Kong MTR.<ref>{{Cite news |last=Li |first=Xiaolei 李晓蕾 |date=July 2, 2010 |title=Gǎngtiě zuó jiēguǎn dìtiě lónghuá xiàn |script-title=zh:港铁昨接管地铁龙华线 |language=zh |trans-title=MTR Takes Over Shenzhen Metro Line 4 |work=Shēnzhèn xīnwén wǎng |url=http://news.sznews.com/content/2010-07/02/content_4715838_3.htm |url-status=dead |access-date=5 August 2010 |archive-url=https://web.archive.org/web/20160303194822/http://news.sznews.com/content/2010-07/02/content_4715838_3.htm |archive-date=3 March 2016 |script-work=zh:深圳新闻网}}</ref> English station names were also modified (i.e. 'Futiankouan' changed to 'Futian Checkpoint') for easier recognition, and staff uniform and help desks were also changed to match the styles seen in Hong Kong's [[MTR]]. The line 4  color on map was changed from blue to red.
+
+The English font type and tickets remain unchanged.
+
+=== MTR Fare Saver ===
+{{Unreferenced section|date=October 2023}}
+An MTR Fare Saver kiosk is available in {{stl|SZM|Futian Checkpoint}}. Passengers with the Hong Kong [[Octopus card]] can utilise the kiosk and receive a [[Hong Kong dollar|HK$]]3 discount on the subsequent trip from {{stl|MTR|Lok Ma Chau}} on MTR Hong Kong's [[East Rail line]].
+
+==History==
+{{Unreferenced section|date=October 2023}}
+{| class="wikitable" style="border-collapse: collapse; text-align: right;"
+!Segment!!Commencement!!Length!!Station(s)!!Name
+|-
+|style="text-align: left;"| Fumin — Children's Palace
+| 28 December 2004<ref name=":1">{{Cite web |title=四号线皇岗站正式开通_新闻中心_新浪网 |url=https://news.sina.com.cn/c/2007-06-29/053312112429s.shtml |access-date=2026-09-19 |website=news.sina.com.cn}}</ref>
+| {{convert|3.379|km|mi|2|abbr=on}}
+| 4
+|style="text-align: left;"| Phase 1 (initial section)
+|-
+|style="text-align: left;"| Futian Checkpoint — Fumin
+| 28 June 2007<ref name=":1" />
+| {{convert|1.100|km|mi|2|abbr=on}}
+| 1
+|style="text-align: left;"| Phase 1 (extension)
+|-
+|style="text-align: left;"| Children's Palace — Qinghu
+| 16 June 2011
+| {{convert|15.481|km|mi|2|abbr=on}}
+| 10
+|rowspan="2" style="text-align: left;"| Phase 2
+|-
+|style="text-align: left;"| Shenzhen North
+| 22 June 2011
+| -
+| 1
+|-
+|style="text-align: left;"| Qinghu — Niuhu
+| 28 October 2020
+| {{convert|10.791|km|mi|2|abbr=on}}
+| 8
+|style="text-align: left;"| Phase 3
+|}
+
+==Service routes==
+{{Unreferenced section|date=October 2023}}
+* {{stl|SZM|Futian Checkpoint}} — {{stl|SZM|Niuhu}}
+* {{stl|SZM|Futian Checkpoint}} — {{stl|SZM|Xikeng}} (Working days peak hours only)
+
+==Stations==
+From 19 July 2025, the weekend daytime interval of Line 4 reduced from 5 minutes to 4 minutes. Every weekend at 14:00, [[Shenzhen North Railway Station]] opens a passage without security check connecting high-speed rail to the metro station, allowing passengers to exit without a second security check<ref name=lhua/>.
+
+{| class="wikitable"
+! rowspan="2" colspan="2" | Service<br />routes
+! colspan="3" | Station name
+! rowspan="2" | Connections
+! rowspan="2" | Nearby bus stops
+! colspan="2" rowspan="2" | Distance<br />{{small|km}}
+! rowspan="2" | Location
+|-
+! colspan="2" | {{small|English}}
+! {{small|Chinese}}
+|- style = "background:#{{rcr|SZM|4}}; height: 2pt"
+| colspan = "10" |
+|-
+|align="center"|●||align="center"|●
+| style="background:#c0c0c0;" |
+|{{stl|SZM|Futian Checkpoint}}
+|{{large|{{lang|zh-cn|福田口岸}}}}
+|{{rint|shenzhen|10}}{{efn|name=transfer2|Out-of-station interchange.}}<br>{{rint|HK|MTR}} {{rcb|MTR|er|croute}}{{efn|name=transfer|System transfer via {{stl|MTR|Lok Ma Chau}} [thru border check].}}
+|{{small|26 362 B685 B905 B957 M499}}
+|0.00
+|0.00
+|rowspan=7|[[Futian District|Futian]]
+|-
+|align="center"|●||align="center"|●
+| style="background:#ff8c00;" |
+|{{stl|SZM|Fumin}}
+|{{large|{{lang|zh-cn|福民}}}}
+|{{rint|shenzhen|7}} {{rint|shenzhen|10}}
+|{{small|26 34 52 60 62 63 73 303 339 377 M102 M103 M133 M138 M169 M347 M476}}
+|1.10
+|1.10
+|-
+|align="center"|●||align="center"|●
+| style="background:#bbaadd;" |
+|{{stl|SZM|Convention and Exhibition Center}}
+|{{large|{{lang|zh-cn|会展中心}}}}
+|{{rint|shenzhen|1}}
+|{{small|3 34 38 60 64 316 E10 E25 E38 M133 M192 M194 M198 M224 M347 M390 M454 M459 M500 M519 M588 Peak-express 27（高快27） Peak-express 31（高快31） Peak-express 47（高快47） Peak-time 23（高峰23） Peak-time 29（高峰29）}}
+|1.35
+|2.45
+|-
+|align="center"|●||align="center"|●
+| style="background:#00bfff;" |
+|{{stl|SZM|Civic Center}}
+|{{large|{{lang|zh-cn|市民中心}}}}
+|{{rint|shenzhen|2}} {{rint|shenzhen|8|}}
+|{{small|34 38 60 64 326 M192 M347 M390 M454 M459 M500 M588 Peak-express 28（高快28） Peak-express 47（高快47） Peak-express 60（高快60） Peak-time 16（高峰16）City Night Sightseeing Line - Yellow Line（城市夜景线-黄线）}}
+|0.80
+|3.25
+|-
+|align="center"|●||align="center"|●
+| style="background:#b22222;" |
+|{{stl|SZM|Children's Palace}}
+|{{large|{{lang|zh-cn|少年宫}}}}
+|{{rint|shenzhen|3}}
+|{{small|10 41 46 54 65 108 111 215 383 M262 M372 Peak-time 123（高峰123）}}
+|0.70
+|3.95
+|-
+|align="center"|●||align="center"|●
+| style="background:#00008b;" |
+|{{stl|SZM|Lianhua North}}
+|{{large|{{lang|zh-cn|莲花北}}}}
+|
+|{{small|11 12 14 58 71 104 222 323 M392 Lianhuashan Park 1 （莲花山公园1）}}
+|1.30
+|5.25
+|-
+|align="center"|●||align="center"|●
+| style="background:#00fa9a;" |
+|{{stl|SZM|Shangmeilin}}
+|{{large|{{lang|zh-cn|上梅林}}}}
+|{{rint|shenzhen|9}}
+|{{small|60 201 216 218 324 334 374 B821 M312 M460 Peak-time 201（高峰201）}}
+|1.20
+|6.45
+|-
+|align="center"|●||align="center"|●
+| style="background:#ffd700;" |
+|{{stl|SZM|Minle}}
+|{{large|{{lang|zh-cn|民乐}}}}
+|{{rint|shenzhen|22|na}}<br />{{rint|shenzhen|6}} (via [[Meilinguan station|Meilinguan]])
+|{{small|7 34 60 75 81 234 313 316 317 317区间 324 328 334 336 339 390 393 620 812 B653 B656 B657 B666 M112 M152 M193 M202 M207 M222 M262 M263 M302 M342 M346 M347 M383 M391 M392 M398 M401 M405 M453 M459 M500 M577 M579 Peak-express 6（高快6） Peak-express 14（高快14） Peak-express 17（高快17） Peak-express 27（高快27） Peak-time 21（高峰21） Peak-time 23（高峰23） Peak-time 34（高峰34） Peak-time 37（高峰37） Peak-time 91（高峰91）}}
+|2.95
+|9.40
+|rowspan=16|[[Longhua District, Shenzhen|Longhua]]
+|-
+|align="center"|●||align="center"|●
+| style="background:#daa520;" |
+|{{stl|SZM|Baishilong}}
+|{{large|{{lang|zh-cn|白石龙}}}}
+|{{rint|shenzhen|27|na}}
+|{{small|B653 B655 B657 B877 E3 M262 M342 M365 M385 Peak-time 91（高峰91）}}
+|1.05
+|10.45
+|-
+|align="center"|●||align="center"|●
+| style="background:#c0c0c0;" |
+|{{stl|SZM|Shenzhen North}}
+|{{large|{{lang|zh-cn|深圳北站}}}}
+|{{rint|shenzhen|5}} {{rint|shenzhen|6}} {{RouteBox|XS|Xiamen–Shenzhen railway|#{{rcr|CRH|intercity}}}} {{RouteBox|GSH|Guangzhou–Shenzhen–Hong Kong Express Rail Link|#{{rcr|CRH|intercity}}}} {{rint|cn|rail|link=Shenzhen North railway station}} [[Shenzhen North railway station|IOQ]]
+|{{small|75 81 B917A E7 E11 E22 M130 M207 M217 M225 M299 M300 M339 M340 M341 M347 M352 M353 M354 M363 M365-anticlockwise（M365外环） M385 M393 M405 M459 M462 M477 M566 M567 M572 M579 M597 Peak-time 120（高峰120） Peak-time 137（高峰137）}}
+|1.60
+|12.05
+|-
+|align="center"|●||align="center"|●
+| style="background:#d2691e;" |
+|{{stl|SZM|Hongshan}}
+|{{large|{{lang|zh-cn|红山}}}}
+|{{rint|shenzhen|6}}
+|{{small|43 B917A B917B M115 M130 M204 M352 M379 M381 M420 Peak-time 21（高峰21）}}
+|1.45
+|13.50
+|-
+|align="center"|●||align="center"|●
+| style="background:#79cfc6;" |
+|{{stl|SZM|Shangtang}}
+|{{large|{{lang|zh-cn|上塘}}}}
+|
+|{{small|B915 M130 M212 M214 M381 M500 M537 M579 Peak-time 23（高峰23） Peak-time 150（高峰150）}}
+|2.00
+|15.50
+|-
+|align="center"|●||align="center"|●
+| style="background:#ffd700;" |
+|{{stl|SZM|Longsheng}}
+|{{large|{{lang|zh-cn|龙胜}}}}
+|
+|{{small|612 E12 M130 M156 M193 M214 M301 M341 M415 M420 M462 M516 M537 M538 M544 M580 NA2 Peak-time 16（高峰16） Peak-express 70（高快70）}}
+|1.05
+|16.55
+|-
+|align="center"|●||align="center"|●
+| style="background:#9370db;" |
+|{{stl|SZM|Longhua}}
+|{{large|{{lang|zh-cn|龙华}}}}
+|{{rint|shenzhen|25|na}}
+|{{small|324 621 B920 E1 E9 M112 M152 M180 M211 M214 M244 M269 M282A M282B M352 M379 M401 M537 M538 M544 M577 M580 Peak-express 43（高快43） Peak-express 70（高快70） Peak-time 92（高峰92）}}
+|1.30
+|17.85
+|-
+|align="center"|●||align="center"|●
+| style="background:#00bfff;" |
+|{{stl|SZM|Qinghu}}
+|{{large|{{lang|zh-cn|清湖}}}}
+|{{rint|tram|1|link=Shenzhen Tram}} [[Shenzhen Tram|Longhua Tram]]
+|{{small|B603 M212 M228 M264 M287 M302 M337 M339 M401 M450 M510 M517 M540 Peak-express 43（高快43）}}
+|2.10
+|19.95
+|-
+|align="center"|●||align="center"|●
+| style="background:#b22222;" |
+|{{stl|SZM|Qinghu North}}
+|{{large|{{lang|zh-cn|清湖北}}}}
+|
+|{{small|624 882 A7 B603 E36 M112 M128 M173 M212 M228 M264 M282A M282B M287 M302 M337 M401 M450 M477 M509 M517 M538 M554}} 
+|0.95
+|20.90
+|-
+|align="center"|●||align="center"|●
+| style="background:#ffd700;" |
+|{{stl|SZM|Zhucun}}
+|{{large|{{lang|zh-cn|竹村}}}}
+|
+|{{small|312 M152 M188 M225 M263 M264 M269 M354 M360 M370 M392 M408 M424 M503 M509 M543 Peak-time 92（高峰92）}}
+|1.70
+|22.60
+|-
+|align="center"|●||align="center"|●
+| style="background:#ff8c00;" |
+|{{stl|SZM|Xikeng}}
+|{{large|{{lang|zh-cn|茜坑}}}}
+|
+|{{small|312 627 M135 M152 M188 M225 M263 M269 M360 M391 M392 M408 M424 M464 M503 M534 M597 Peak-time 157（高峰157）}}
+|1.20
+|23.80
+|-
+|align="center"|●||align="center"|
+| style="background:#20b2aa;" |
+|{{stl|SZM|Changhu}}
+|{{large|{{lang|zh-cn|长湖}}}}
+|
+|{{small|312 627 B769 B918 E16 E40 M135 M188 M226 M258 M263 M269 M285 M302 M360 M392 M408 M545 Peak-time 178（高峰178）}}
+|1.50
+|25.30
+|-
+|align="center"|●||align="center"|
+| style="background:#ffd700;" |
+|{{stl|SZM|Guanlan}}
+|{{large|{{lang|zh-cn|观澜}}}}
+|{{rint|tram|1|link=Shenzhen Tram}} [[Shenzhen Tram|Longhua Tram]] (Xinlan)
+|{{small|312 321 627 E16 E40 M188 M226 M258 M267 M269 M285 M287 M289 M302 M354 M360 M392 M408 Peak-time 66（高峰66）}}
+|1.30
+|26.60
+|-
+|align="center"|●||align="center"|
+| style="background:#c0c0c0;" |
+|{{stl|SZM|Songyuanxia}}
+|{{large|{{lang|zh-cn|松元厦}}}}
+|{{rint|shenzhen|22|na}}
+|{{small|312 321 627 E16 E40 M188 M226 M258 M267 M269 M285 M287 M289 M302 M344 M354 M360 M392 M408 Peak-time 66（高峰66）}}
+|1.30
+|27.90
+|-
+|align="center"|●||align="center"|
+| style="background:#daa620;" |
+|{{stl|SZM|Mission Hills}}
+|{{large|{{lang|zh-cn|观澜湖}}}}
+|
+|{{small|312 B877 B878 B880 B921 M258 M285 M289}}
+|1.20
+|29.10
+|-
+|align="center"|●||align="center"|
+| style="background:#20b2aa;" |
+|{{stl|SZM|Niuhu}}
+|{{large|{{lang|zh-cn|牛湖}}}}
+| 
+|{{small|312 B877 B878 B880 B921 E16 M258 M289 Dongguan 772（莞772）}}
+|1.40
+|30.50
+|- style = "background:#{{rcr|SZM|4}}; height: 2pt"
+| colspan = "10" |
+|}
+{{notelist}}
+
+==Rolling Stock==
+[[File:MTRsz_CSR_Rolling_Stock_in_Min_Le_201901.jpg|thumb|Line 4 train at Minle station]]
+{| border=0 style="border: 1px solid #999; background-color:white; text-align:left;font-size:90%"
+|- align="center" bgcolor=#cccccc
+!Type !!Date of manufacture !!Series !!Sets !!Serial number !!Assembly !!Notes
+|-
+|'''Type A''' ||2010–2012 ||A-size stock ||28||401–428||Tc+Mp+T+Mp+Mp+Tc ||Manufactured by [[CRRC Nanjing Puzhen|CSR Nanjing Puzhen]]
+|-
+|'''Type A''' ||2019–2020 ||A-size stock ||24||429–452||Tc+Mp+T+Mp+Mp+Tc ||Manufactured by [[CRRC Nanjing Puzhen]]
+|}
+
+
+==Accidents and incidents==
+At 8:30 am on 8 July 2026, due to equipment failure was occurred at Line 4 in both directions, causing the train to stay on the line for 50 minutes without moving<ref>{{cite web|url= https://news.qq.com/rain/a/20260708A03RO600|title=今早，深圳地铁4号线突发故障！有人在线上等了50分钟不动……港铁深圳最新回应|date=8 July 2026}}</ref>.
+
+==References==
+{{Reflist}}
+
+{{Shenzhen Metro}}
+{{Shenzhen Metro stations
+|line4=yes
+}}
+{{MTR Corporation|state=collapsed}}
+
+[[Category:Shenzhen Metro lines]]
+[[Category:Railway lines opened in 2004]]
+[[Category:2004 establishments in China]]
+[[Category:MTR Corporation]]
+[[Category:1500 V DC railway electrification]]

@@ -1,0 +1,895 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lin Express</title>
+<meta name="claude:search" content="Lin Express is an offline metro route planner for Guangzhou and Shenzhen with the official system maps. Pick a start and destination station in English or Chinese and it gives step-by-step directions naming each line and the terminus shown on the train (toward ...), with a zoomable network map, line diagrams and intercity rail options between the two cities. Works like a subway journey planner app, with light and dark themes.">
+<meta name="theme-color" content="#16181d">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Lin Express">
+<!--PWA--><link rel="apple-touch-icon" href="/*ICON*/">
+<link rel="icon" href="/*ICON*/">
+<style>
+:root{--ld0:#ffffff;--ld1:#15171c;--ld2:#5b616e;--ld3:#e3e5ea;--ld4:#f4f5f7;--ld5:#1a73e8;--ld6:transparent;--ld7:#f7f7f5;--ld8:#9a5b00}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--ld0:#121418;--ld1:#eceef2;--ld2:#9aa1ad;--ld3:#2a2e36;--ld4:#1b1e24;--ld5:#7ab4ff;--ld6:#3a3e47;--ld7:#0e1014;--ld8:#f0b357}}
+:root[data-theme=dark]{--ld0:#121418;--ld1:#eceef2;--ld2:#9aa1ad;--ld3:#2a2e36;--ld4:#1b1e24;--ld5:#7ab4ff;--ld6:#3a3e47;--ld7:#0e1014;--ld8:#f0b357}
+:root{color-scheme:light dark;--bg:var(--ld0);--ink:var(--ld1);--mute:var(--ld2);--line:var(--ld3);--card:var(--ld4);--sign:#16181d;--signink:#ffffff;--acc:#e60012;--focus:var(--ld5)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC","Noto Sans CJK SC",sans-serif;overflow-x:clip}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+header{background:var(--sign);color:var(--signink);padding:14px max(16px,4vw) 0}
+.top{display:flex;align-items:center;gap:14px;flex-wrap:wrap;max-width:1400px;margin:0 auto}
+.logo{display:flex;gap:4px}.logo i{width:12px;height:30px;border-radius:3px;display:block}
+h1{font-size:clamp(24px,3.4vw,36px);line-height:1.05;margin:0;font-weight:800;letter-spacing:-.01em}
+.hdr-r{margin-left:auto;align-self:flex-start;display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}.easybtn{border:1px solid #3a3e47;background:#24272e;color:#fff;border-radius:10px;padding:8px 12px;min-height:44px;font-weight:700;cursor:pointer}.easybtn[aria-pressed=true]{background:#ffd400;color:#16181d;border-color:#ffd400}
+header .theme{background:#24272e;border-color:#3a3e47}header .theme button{color:#c9cdd5}header .theme button[aria-pressed=true]{background:#fff;color:#16181d}
+@media(max-width:600px){.mapbar .seg button{padding:6px 10px;min-height:36px;font-size:14px}.zoom button{width:40px;height:40px}.top h1{order:3;flex-basis:100%}header .theme button{padding:6px 10px;min-height:34px;font-size:14px}.easybtn{min-height:40px;font-size:14px;padding:6px 10px}}
+h1 small{display:block;font-size:14px;font-weight:500;color:#b9bec8;margin-top:6px;letter-spacing:0}
+nav{display:flex;gap:6px;scrollbar-width:none;max-width:1400px;margin:12px auto 0;overflow-x:auto}
+nav .sm{display:none}@media(max-width:480px){nav .lg{display:none}nav .sm{display:inline}nav button{padding:12px 10px}}
+nav button{flex:none;background:none;border:0;color:#c9cdd5;padding:12px 14px;min-height:44px;border-bottom:3px solid transparent;cursor:pointer;font-weight:600;white-space:nowrap}
+nav button[aria-selected=true]{color:#fff;border-color:var(--acc)}
+main{max-width:1400px;margin:0 auto;padding:18px max(16px,4vw) 40px}
+section[hidden]{display:none}
+.plan{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:22px;align-items:start}
+@media(max-width:900px){.plan{grid-template-columns:minmax(0,1fr)}}
+.form{background:var(--card);border-radius:14px;padding:16px;display:grid;gap:10px}
+.field{position:relative}
+.field label{display:block;font-size:13px;color:var(--mute);font-weight:600;margin:0 0 4px}
+.field input{width:100%;font-size:17px;padding:12px 40px 12px 40px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);min-height:48px}
+.field .dot{position:absolute;left:14px;top:39px;width:14px;height:14px;border-radius:50%;border:3px solid var(--ink);background:var(--bg)}
+.field.to .dot{background:var(--acc);border-color:var(--acc)}
+.field .clr{position:absolute;right:4px;top:28px;width:40px;height:44px;border:0;background:none;cursor:pointer;color:var(--mute);font-size:20px}
+.sug{position:absolute;z-index:30;left:0;right:0;top:100%;margin-top:4px;background:var(--bg);border:1px solid var(--line);border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.18);max-height:330px;overflow:auto;padding:4px}
+.sug button{display:flex;width:100%;text-align:left;gap:10px;align-items:center;background:none;border:0;padding:9px 10px;border-radius:8px;cursor:pointer;min-height:44px}
+.sug button:hover,.sug button.on{background:var(--card)}
+.sug .nm{flex:1}
+.sug .city{font-size:12px;color:var(--mute);font-weight:600}
+.chips{display:inline-flex;gap:3px;flex-wrap:wrap}
+.chip{display:inline-block;font-size:12px;font-weight:700;line-height:1;padding:4px 6px;border-radius:4px;color:#fff;white-space:nowrap}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.seg{display:inline-flex;background:var(--bg);border:1.5px solid var(--line);border-radius:10px;padding:3px}
+.seg button{flex:none;border:0;background:none;padding:8px 12px;border-radius:7px;cursor:pointer;min-height:38px;font-weight:600;color:var(--mute)}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.btn{border:0;border-radius:10px;padding:10px 16px;min-height:44px;font-weight:700;cursor:pointer;background:var(--ink);color:var(--bg)}
+.btn.ghost{background:none;border:1.5px solid var(--line);color:var(--ink)}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) 44px;gap:8px;align-items:center}.fields{display:grid;gap:10px}
+.swap{width:44px;height:44px;margin-top:22px;border-radius:50%;border:1.5px solid var(--line);background:var(--bg);cursor:pointer;font-size:18px}
+.recent{font-size:13px;color:var(--mute)}
+.recent{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.recent button{border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;padding:6px 10px;border-radius:999px;min-height:36px;text-align:left;font-size:14px}
+.res{margin-top:16px}
+.sum{display:flex;gap:18px;flex-wrap:wrap;align-items:baseline;margin:4px 0 12px}
+.sum b{font-size:34px;line-height:1;font-weight:800}
+.sum span{color:var(--mute)}
+.steps{list-style:none;margin:0;padding:0}
+.st{display:grid;grid-template-columns:34px minmax(0,1fr);gap:10px;position:relative;padding-bottom:14px}
+.st .rail{position:relative;display:flex;justify-content:center}
+.st .rail::before{content:"";position:absolute;top:22px;bottom:-14px;width:6px;border-radius:3px;background:var(--c,var(--line))}
+.st:last-child .rail::before{display:none}
+.st.walk .rail::before{background:repeating-linear-gradient(var(--mute) 0 4px,transparent 4px 9px);width:3px}
+.st .node{position:relative;width:22px;height:22px;border-radius:50%;border:4px solid var(--c,var(--ink));background:var(--bg);margin-top:2px}
+.st .tt{font-weight:700;font-size:17px;line-height:1.3}
+.st .zh{font-weight:600}
+.st p{margin:4px 0 0;color:var(--mute);font-size:15px}
+.board{margin-top:8px;border-radius:10px;overflow:hidden;background:var(--sign);border:1px solid var(--ld6);color:#fff;display:flex;align-items:stretch}
+.board .ln{padding:10px 12px;font-weight:800;font-size:18px;display:flex;align-items:center;color:#fff}
+.board .tw{padding:8px 12px;line-height:1.25}
+.board .tw small{display:block;color:#aeb4bf;font-size:13px}
+.board .tw strong{font-size:20px}
+details.stops{margin-top:6px;font-size:15px}
+details.stops summary{cursor:pointer;color:var(--focus);padding:6px 0;min-height:36px}
+details.stops ol{margin:4px 0 0;padding-left:20px;color:var(--mute)}
+.note{font-size:14px;color:var(--mute);background:var(--card);border-radius:8px;padding:8px 10px;margin-top:8px}
+.alt{margin-top:18px}
+.alt h3{font-size:15px;margin:0 0 8px;color:var(--mute)}
+.alt button{display:block;width:100%;text-align:left;border:1.5px solid var(--line);background:var(--bg);border-radius:10px;padding:10px 12px;margin-bottom:8px;cursor:pointer}
+.alt button[aria-pressed=true]{border-color:var(--ink)}
+.mapwrap{position:relative;background:var(--ld7);border-radius:14px;overflow:hidden;height:min(78vh,760px);min-height:420px;border:1px solid var(--line);touch-action:none}
+@media(max-width:900px){.mapwrap{height:68vh}}
+.mapwrap svg{width:100%;height:100%;display:block;cursor:grab;user-select:none}
+.mapbar{position:absolute;top:10px;left:10px;right:10px;display:flex;justify-content:space-between;gap:8px;pointer-events:none}
+.mapbar>*{pointer-events:auto}
+.zoom{display:flex;flex-direction:column;gap:6px;position:absolute;right:10px;bottom:10px}
+.zoom button{width:44px;height:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg);font-size:20px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.12)}
+.lbl{fill:var(--ink);paint-order:stroke;stroke:var(--ld7);stroke-linejoin:round;pointer-events:none}
+.lbl.major{font-weight:700}
+.lbl.hid{display:none}
+.dim .ln-path{opacity:.16}.dim .stn{opacity:.2}.dim #net .lbl{opacity:.15}
+.pop{position:absolute;z-index:20;background:var(--bg);border:1px solid var(--line);border-radius:12px;box-shadow:0 12px 30px rgba(0,0,0,.22);padding:12px;width:240px}
+.pop h4{margin:0 0 2px;font-size:17px}
+.pop .r{display:flex;gap:6px;margin-top:10px}
+.pop .r button{flex:1}
+.viewer{background:#fff;cursor:grab}.viewer img{position:absolute;left:0;top:0;transform-origin:0 0;user-select:none;-webkit-user-drag:none;max-width:none;pointer-events:none}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.tools .btn{min-height:44px}
+.warnbox{border:2px solid #e0a000;background:var(--card);border-radius:10px;padding:10px 12px;margin:10px 0;font-size:15px}
+.warnbox b:first-child{color:#c07a00}
+.instbar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;margin:0 0 12px;font-size:15px}
+.instbar b{flex:1 1 200px}.instbar .x{border:0;background:none;color:var(--mute);font-size:20px;min-width:44px;min-height:44px;cursor:pointer}
+.offst{border-radius:10px;padding:10px 12px;background:var(--card);font-weight:600;margin:0 0 10px}.offst.ok{border-left:5px solid #16a34a}
+.updbar{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:90;display:flex;gap:10px;align-items:center;justify-content:space-between;background:var(--ink);color:var(--bg);border-radius:12px;padding:10px 12px;box-shadow:0 10px 30px rgba(0,0,0,.3);max-width:560px;margin:0 auto}
+.instbar[hidden],.updbar[hidden]{display:none}
+.updbar .btn{background:var(--bg);color:var(--ink)}
+.tipbox{border-left:4px solid var(--focus);background:var(--card);border-radius:8px;padding:8px 10px;margin-top:8px;font-size:14px}
+.check{font-size:15px;margin-top:6px}
+.fare{color:var(--mute)}
+.favs{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:13px;color:var(--mute)}
+.favs button{border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;padding:6px 10px;border-radius:999px;min-height:36px;font-size:14px}
+.favs button.add{border-style:dashed;color:var(--mute)}
+.panel{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px;display:grid;gap:8px;font-size:14px}
+.panel .row button{min-height:40px}
+.linkbtn{border:0;background:none;color:var(--focus);cursor:pointer;padding:6px 0;min-height:36px;font-size:14px;text-align:left}
+/* easy cards */
+.ecard{border:2px solid var(--line);border-radius:16px;padding:18px;background:var(--bg)}
+.ecard .num{font-size:15px;color:var(--mute);font-weight:700}
+.ecard h3{font-size:clamp(24px,6vw,32px);line-height:1.15;margin:6px 0 12px}
+.ecard p{font-size:19px;margin:8px 0}
+.ecard .big{font-size:clamp(26px,7vw,36px);font-weight:800;line-height:1.15}
+.sign{display:flex;align-items:stretch;border-radius:12px;overflow:hidden;background:#16181d;color:#fff;margin:10px 0;border:2px solid #3a3e47}
+.sign .ln{min-width:72px;display:flex;align-items:center;justify-content:center;font-size:30px;font-weight:800;padding:0 10px}
+.sign .tw{padding:10px 14px;line-height:1.15}
+.sign .tw small{display:block;font-size:15px;color:#c3c8d0}
+.sign .tw strong{font-size:clamp(30px,8vw,42px)}
+.sign .tw span{display:block;font-size:18px}
+.look{font-weight:800;font-size:17px;margin-top:12px}
+.enav{display:flex;gap:10px;margin-top:14px}
+.enav .btn{flex:1;min-height:56px;font-size:18px}
+.eacts{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.eacts .btn{min-height:48px}
+.dots{display:flex;gap:6px;justify-content:center;margin-top:12px}.dots i{width:10px;height:10px;border-radius:50%;background:var(--line)}.dots i.on{background:var(--ink)}
+/* overlays */
+.ovl{position:fixed;inset:0;z-index:100;background:var(--bg);overflow:auto;padding:max(16px,env(safe-area-inset-top)) 16px max(24px,env(safe-area-inset-bottom))}
+.ovl .bar{display:flex;justify-content:space-between;align-items:center;gap:8px;max-width:720px;margin:0 auto 12px}
+.ovl .inner{max-width:720px;margin:0 auto}
+.ovl .close{min-height:48px}
+.track{list-style:none;padding:0;margin:12px 0}
+.track li{display:flex;gap:12px;align-items:center;padding:8px 0;font-size:18px;color:var(--mute)}
+.track li i{width:18px;height:18px;border-radius:50%;border:4px solid var(--c);flex:none;background:var(--bg)}
+.track li.done{opacity:.45}
+.track li.now{color:var(--ink);font-weight:800;font-size:22px}
+.track li.now i{background:var(--c)}
+.track li.goal{color:var(--ink);font-weight:800}
+.alert{background:#e60012;color:#fff;border-radius:12px;padding:14px;font-size:22px;font-weight:800;margin:10px 0;text-align:center}
+.staff{background:#fff;color:#000}
+.staff .zh1{font-size:clamp(40px,11vw,84px);font-weight:800;line-height:1.2;margin:10px 0}
+.staff .zh2{font-size:clamp(28px,7vw,52px);font-weight:700;line-height:1.25;margin:14px 0}
+.staff .en{font-size:18px;color:#444}
+/* easy view global */
+body.easy{font-size:19px}
+body.easy .field input{font-size:20px;min-height:58px}
+body.easy .field .dot{top:44px}
+body.easy .btn,body.easy .seg button{min-height:52px;font-size:17px}
+body.easy .plan{grid-template-columns:minmax(0,1fr);max-width:760px}
+body.easy .plan>div:nth-child(2){display:none}
+body.easy.showmap .plan>div:nth-child(2){display:block}
+body.easy .recent button,body.easy .favs button{font-size:16px;min-height:44px}
+body.easy h2{font-size:30px}
+body.easy .lead{font-size:19px}
+.phr{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:10px;margin-bottom:24px}
+.phr div{border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.phr b{font-size:26px;display:block;line-height:1.2}
+.phr span{color:var(--mute);font-size:14px}
+.legend{font-size:13px;color:var(--mute);margin-top:8px}
+.lines{display:grid;align-items:start;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:12px}
+.lcard{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--bg)}
+.lcard summary{list-style:none;cursor:pointer;padding:12px 14px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;align-items:center}
+.lcard summary::-webkit-details-marker{display:none}
+.lcard .badge{grid-row:span 2;min-width:48px;height:48px;border-radius:10px;color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:18px;padding:0 6px}
+.lcard .ends{font-weight:700;line-height:1.25}
+.lcard .meta{font-size:13px;color:var(--mute)}
+.strip{list-style:none;margin:0;padding:6px 14px 14px 30px;position:relative}
+.strip::before{content:"";position:absolute;left:21px;top:14px;bottom:24px;width:6px;border-radius:3px;background:var(--c)}
+.strip li{position:relative;padding:3px 0 3px 8px}
+.strip li::before{content:"";position:absolute;left:-14px;top:10px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:3px solid var(--c)}
+.strip button{border:0;background:none;text-align:left;cursor:pointer;padding:2px 4px;min-height:30px;display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+h2{font-size:clamp(22px,2.6vw,30px);line-height:1.1;margin:4px 0 6px}
+.lead{color:var(--mute);max-width:70ch;margin:0 0 16px}
+.citytabs{margin-bottom:14px}
+.rails{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:12px;margin-bottom:22px}
+.rc{border:1px solid var(--line);border-radius:12px;padding:14px;background:var(--bg)}
+.rc h3{margin:0 0 4px;font-size:18px;line-height:1.25}
+.rc .big{font-size:28px;font-weight:800}
+.rc dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;margin:10px 0 0;font-size:15px}
+.rc dt{color:var(--mute)}
+.rc dd{margin:0}
+.tips{columns:2 320px;column-gap:28px;padding-left:20px;max-width:1100px}
+.tips li{margin-bottom:8px;break-inside:avoid}
+footer{border-top:1px solid var(--line);color:var(--mute);font-size:13px;padding:16px max(16px,4vw) 30px;max-width:1400px;margin:0 auto}
+.empty{color:var(--mute);padding:18px 4px}
+.warn{color:var(--ld8)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="top">
+    <div class="logo" aria-hidden="true"><i style="background:#f3d03e"></i><i style="background:#c5003e"></i><i style="background:#00ab39"></i><i style="background:#db6d1c"></i></div>
+    <h1>Lin Express<small>Guangzhou · Shenzhen metro guide — 广州 · 深圳地铁</small></h1>
+    <div class="hdr-r"><button type="button" class="easybtn" id="easybtn" aria-pressed="false">Easy view: Off</button><div class="seg theme" role="group" aria-label="Theme"><button type="button" data-th="auto" aria-pressed="true">Auto</button><button type="button" data-th="light" aria-pressed="false">Light</button><button type="button" data-th="dark" aria-pressed="false">Dark</button></div></div>
+  </div>
+  <nav role="tablist">
+    <button role="tab" id="t-route" aria-selected="true" data-tab="route"><span class="lg">Route planner</span><span class="sm">Route</span></button>
+    <button role="tab" id="t-lines" aria-selected="false" data-tab="lines"><span class="lg">Lines</span><span class="sm">Lines</span></button>
+    <button role="tab" id="t-maps" aria-selected="false" data-tab="maps"><span class="lg">Official maps</span><span class="sm">Maps</span></button>
+    <button role="tab" id="t-help" aria-selected="false" data-tab="help"><span class="lg">Help &amp; phrases</span><span class="sm">Help</span></button>
+    <button role="tab" id="t-rail" aria-selected="false" data-tab="rail"><span class="lg">Intercity trains</span><span class="sm">Trains</span></button>
+  </nav>
+</header>
+<main>
+<div class="instbar" id="instbar" hidden></div>
+<section id="route">
+  <div class="plan">
+    <div>
+      <form class="form" id="f" autocomplete="off">
+        <div class="pair"><div class="fields">
+        <div class="field from"><label for="from">From — your station <button type="button" class="linkbtn" id="near" style="float:right;padding:0;min-height:0">Nearest station to me</button></label><span class="dot"></span><input id="from" placeholder="Station name, e.g. Tiyu Xilu or 体育西路" enterkeyhint="next"><button type="button" class="clr" data-clr="from" aria-label="Clear start">×</button></div>
+        <div class="field to"><label for="to">To — destination</label><span class="dot"></span><input id="to" placeholder="Station name, e.g. Shenzhen North or 深圳北站" enterkeyhint="go"><button type="button" class="clr" data-clr="to" aria-label="Clear destination">×</button></div>
+        </div><button type="button" class="swap" id="swap" aria-label="Swap start and destination" title="Swap">⇅</button></div>
+        <div class="row">
+          <div class="seg" role="group" aria-label="Route preference"><button type="button" id="m-fast" aria-pressed="true">Fastest</button><button type="button" id="m-few" aria-pressed="false">Fewer changes</button></div>
+        </div>
+        <div class="favs" id="favs"></div>
+        <div id="favpanel"></div>
+        <div class="recent" id="recent"></div>
+        <div id="nearmsg" class="recent"></div>
+        <button type="button" class="linkbtn" id="mapbtn" hidden>Show map</button>
+      </form>
+      <div class="res" id="res" aria-live="polite"></div>
+    </div>
+    <div>
+      <div class="mapwrap" id="mapwrap">
+        <svg id="map" aria-label="Metro map"></svg>
+        <div class="mapbar"><div class="seg citysel" role="group" aria-label="Map city"><button type="button" data-city="GZ" aria-pressed="true">Guangzhou 广州</button><button type="button" data-city="SZ" aria-pressed="false">Shenzhen 深圳</button></div></div>
+        <div class="zoom"><button type="button" id="zin" aria-label="Zoom in">+</button><button type="button" id="zout" aria-label="Zoom out">−</button><button type="button" id="zfit" aria-label="Show whole network">⤢</button></div>
+      </div>
+      <div class="legend">Tap a station on the map to start or end a trip there. Drag to move, pinch or scroll to zoom. Positions are geographic; a few stations are placed approximately between neighbours.</div>
+    </div>
+  </div>
+</section>
+
+<section id="lines" hidden>
+  <h2>Lines and their terminus stations</h2>
+  <p class="lead">The platform signs name the last station of the line in each direction (往 … = “toward …”). Open a line to see every stop in order; tap a stop to plan from or to it.</p>
+  <div class="seg citytabs citysel2" role="group" aria-label="City"><button type="button" data-c="GZ" aria-pressed="true">Guangzhou 广州</button><button type="button" data-c="SZ" aria-pressed="false">Shenzhen 深圳</button></div>
+  <div class="lines" id="linelist"></div>
+</section>
+
+<section id="maps" hidden>
+  <h2>Official system maps</h2>
+  <p class="lead">The maps published by each metro operator. Drag to move, pinch or scroll to zoom, double-tap to zoom in.</p>
+  <div class="row" style="margin-bottom:12px"><div class="seg" role="group" aria-label="Official map city" id="omsel"><button type="button" data-om="GZ" aria-pressed="true">Guangzhou 广州</button><button type="button" data-om="SZ" aria-pressed="false">Shenzhen 深圳</button></div></div>
+  <div class="mapwrap viewer" id="ov"><img id="oimg" alt="Official metro system map" draggable="false"><div class="zoom"><button type="button" id="oin" aria-label="Zoom in">+</button><button type="button" id="oout" aria-label="Zoom out">−</button><button type="button" id="ofit" aria-label="Fit map">⤢</button></div></div>
+  <p class="legend" id="onote"></p>
+</section>
+
+<section id="help" hidden>
+  <h2>Ask for help</h2>
+  <p class="lead">Show the screen to station staff or anyone nearby. It asks, in Chinese, how to get to your destination.</p>
+  <div class="tools"><button type="button" class="btn" id="staffbtn2">Show “How do I get to …?” card</button></div>
+  <p class="lead" id="staffhint"></p>
+  <h2>Signs and words you will see</h2>
+  <div class="phr" id="phr"></div>
+  <h2>Using this app without internet</h2>
+  <p class="offst" id="offst">Checking offline status…</p>
+  <div class="tools" id="instbox"></div>
+  <ul class="tips">
+    <li>Everything (stations, routes and both official maps) is stored on your phone, so once it is installed it needs no internet.</li>
+    <li>Install it while you have Wi-Fi or data. After that it opens from your home screen with no signal, underground or in flight mode.</li>
+    <li>When a new version is published, the app downloads it in the background the next time you open it online, then offers an “Update” button.</li>
+    <li>“Nearest station to me” and “Read aloud” use your phone’s own location and voice, which also work offline. Some app viewers block them.</li>
+    <li>Times are estimates. Leave extra time at large stations and at rush hour.</li>
+  </ul>
+</section>
+
+<section id="rail" hidden>
+  <h2>Getting between Guangzhou and Shenzhen</h2>
+  <p class="lead">For most trips the high-speed train from <b>Guangzhou South 广州南</b> to <b>Shenzhen North 深圳北</b> is fastest: about half an hour, with trains every few minutes. The route planner picks the best rail option for your exact stations automatically when the start and destination are in different cities.</p>
+  <div class="rails" id="raillist"></div>
+  <h2>Tips for the train</h2>
+  <ul class="tips">
+    <li>Buy tickets in the <b>Railway 12306</b> app or at station ticket machines/counters. Foreigners book with a passport, and the passport is your ticket at the gate.</li>
+    <li>Arrive at least <b>30 minutes</b> before departure at big stations (Guangzhou South, Shenzhen North): there is a security check, and gates close about 5 minutes before the train leaves.</li>
+    <li>Follow signs for <b>出发 / 进站 Departures</b> when going in and <b>出站 / 地铁 Exit / Metro</b> when you arrive.</li>
+    <li>Your seat ticket shows the carriage (车厢) and seat number; platforms have numbered marks where each carriage stops.</li>
+    <li>The two metros are separate: Guangzhou and Shenzhen each have their own ride QR code in Alipay / WeChat. Set both up while you still have internet.</li>
+    <li>Holiday periods (Spring Festival, National Day in early October) sell out: book days ahead.</li>
+  </ul>
+</section>
+</main>
+<footer>
+  Station lists: Wikipedia line articles as of December 2026 — only lines open to passengers are included (lines and stations still under construction are left out). Journey times are estimates from station distances: allow a few extra minutes, more at rush hour and at large interchange stations. Intercity train times and frequencies are typical values; check the timetable in the Railway 12306 app before you go. This page works with no internet once it is open or saved to your phone.
+</footer>
+
+<div id="ovl"></div>
+<script id="data" type="application/json">/*DATA*/</script>
+<script>
+{
+const TH=['auto','light','dark'];
+function setTheme(t){if(t==='auto')delete document.documentElement.dataset.theme;else document.documentElement.dataset.theme=t;
+  document.querySelector('meta[name=theme-color]').content=t==='light'?'#16181d':'#0b0c0f';
+  document.querySelectorAll('[data-th]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.th===t));try{localStorage.setItem('lin-theme',t)}catch(e){}}
+document.querySelectorAll('[data-th]').forEach(b=>b.onclick=()=>setTheme(b.dataset.th));
+{let t0='auto';try{t0=localStorage.getItem('lin-theme')||'auto'}catch(e){}if(TH.includes(t0)&&t0!=='auto')setTheme(t0)}
+const D=JSON.parse(document.getElementById('data').textContent);
+const ST={},LN={};
+D.stations.forEach(s=>ST[s.id]=s);
+D.lines.forEach(l=>LN[l.id]=l);
+const CITY={GZ:'Guangzhou',SZ:'Shenzhen'},CZ={GZ:'广州',SZ:'深圳'};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm=s=>s.toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g,'').replace(/[\s'’\-–·.,()（）&]/g,'').replace(/road/g,'lu').replace(/station$/,'').replace(/站$/,'');
+const short=l=>l.name.replace(/^Line /,'').replace(/ \(.*\)$/,'').replace(' / Line ','/').replace('Guangfo Line','GF').replace('APM Line','APM').replace('Line 6 Branch','6B');
+const txtOn=c=>{const h=c.replace('#','');const r=parseInt(h.slice(0,2),16),g=parseInt(h.slice(2,4),16),b=parseInt(h.slice(4,6),16);return (r*299+g*587+b*114)/1000>165?'#15171c':'#fff'};
+const zhName=l=>({GZAPM:'APM线',GZGF:'广佛线',SZ2:'2号线/8号线',SZ6B:'6号线支线'})[l.id]||short(l)+'号线';
+const chip=id=>{const l=LN[id];return `<span class="chip" style="background:${l.color};color:${txtOn(l.color)}" title="${esc(l.name)}">${esc(short(l))}</span>`};
+const chipsFor=s=>{const seen=new Set();return '<span class="chips">'+s.lines.filter(id=>{const k=short(LN[id]);if(seen.has(k))return false;seen.add(k);return true}).map(chip).join('')+'</span>'};
+const sname=s=>`${s.en} <span class="zh">${esc(s.zh)}</span>`;
+for(const s of D.stations){s.k=[norm(s.en),s.py||'',...(s.al||[]).map(norm)]}
+
+/* ---------- timing model ---------- */
+const SPEED={GZ3:58,GZ3N:60,GZ14:66,GZ14B:66,GZ21:66,GZ18:110,GZ22:105,SZ11:66,SZ14:70,GZAPM:24,GZ9:48,GZ4:52,GZ13:50,SZ13:50,SZ16:48,SZ20:50,SZ10:48,SZ6:50};
+const hav=(a,b)=>{const R=6371,t=Math.PI/180,dl=(b[0]-a[0])*t,dn=(b[1]-a[1])*t;const h=Math.sin(dl/2)**2+Math.cos(a[0]*t)*Math.cos(b[0]*t)*Math.sin(dn/2)**2;return 2*R*Math.asin(Math.sqrt(h))};
+const hopT=(l,a,b)=>{const d=Math.min(Math.max(hav(ST[a].ll,ST[b].ll)*1.05,0.6),30);return d/(SPEED[l.id]||45)*60+0.5};
+const WAIT=3.5,XFER=4.5;
+/* ---------- graph per city ---------- */
+const G={};
+for(const l of D.lines){
+  const g=G[l.city]||(G[l.city]={adj:{},at:{}});
+  const n=l.st.length;
+  l.st.forEach((sid,i)=>{const k=l.id+'|'+i;g.adj[k]=[];(g.at[sid]||(g.at[sid]=[])).push(k)});
+  for(let i=0;i<n;i++){
+    const j=i+1<n?i+1:(l.loop?0:-1);if(j<0)continue;
+    const t=hopT(l,l.st[i],l.st[j]);
+    g.adj[l.id+'|'+i].push([l.id+'|'+j,t,'r']);g.adj[l.id+'|'+j].push([l.id+'|'+i,t,'r']);
+  }
+}
+for(const c in G){const g=G[c];for(const sid in g.at){const ks=g.at[sid];for(const a of ks)for(const b of ks)if(a!==b)g.adj[a].push([b,XFER,'x'])}}
+function dijkstra(city,src,xpen){
+  const g=G[city],dist={},prev={},done=new Set();
+  const heap=[];const push=(k,d)=>{heap.push([d,k]);let i=heap.length-1;while(i>0){const p=(i-1)>>1;if(heap[p][0]<=heap[i][0])break;[heap[p],heap[i]]=[heap[i],heap[p]];i=p}};
+  const pop=()=>{const top=heap[0],last=heap.pop();if(heap.length){heap[0]=last;let i=0;for(;;){const l=2*i+1,r=l+1;let m=i;if(l<heap.length&&heap[l][0]<heap[m][0])m=l;if(r<heap.length&&heap[r][0]<heap[m][0])m=r;if(m===i)break;[heap[m],heap[i]]=[heap[i],heap[m]];i=m}}return top};
+  for(const k of g.at[src]||[]){dist[k]=WAIT;push(k,WAIT)}
+  while(heap.length){const [d,k]=pop();if(done.has(k))continue;done.add(k);
+    for(const [n,w,ty] of g.adj[k]){const nd=d+w+(ty==='x'?xpen:0);if(dist[n]===undefined||nd<dist[n]-1e-9){dist[n]=nd;prev[n]=k;push(n,nd)}}}
+  return {dist,prev};
+}
+function bestAt(city,R,sid){let b=null;for(const k of G[city].at[sid]||[])if(R.dist[k]!==undefined&&(!b||R.dist[k]<R.dist[b]))b=k;return b}
+function legsFrom(R,end){
+  const path=[];for(let k=end;k;k=R.prev[k])path.push(k);path.reverse();
+  const legs=[];let cur=null;
+  for(const k of path){const [lid,i]=k.split('|');const idx=+i;
+    if(cur&&cur.line===lid&&cur.idx[cur.idx.length-1]!==idx){cur.idx.push(idx)}
+    else if(!cur||cur.line!==lid){cur={line:lid,idx:[idx]};legs.push(cur)}}
+  return legs.filter(l=>l.idx.length>1).map(l=>{const L=LN[l.line];let t=0;for(let i=1;i<l.idx.length;i++)t+=hopT(L,L.st[l.idx[i-1]],L.st[l.idx[i]]);return {...l,t}});
+}
+function dirOf(leg){
+  const L=LN[leg.line],n=L.st.length,a=leg.idx[0],b=leg.idx[1];
+  const fwd=L.loop?((b-a+n)%n===1):b>a;
+  if(L.loop){const ccw=fwd===L.fwdCCW;return {loop:true,en:ccw?'Outer circle (anticlockwise)':'Inner circle (clockwise)',zh:ccw?'外环':'内环'}}
+  const term=ST[fwd?L.st[n-1]:L.st[0]];return {en:term.en,zh:term.zh,id:term.id};
+}
+function metroTrip(city,a,b,xpen){
+  if(a===b)return {t:0,legs:[],xf:0};
+  const R=dijkstra(city,a,xpen);const e=bestAt(city,R,b);if(!e)return null;
+  const legs=legsFrom(R,e);const t=legs.reduce((s,l)=>s+l.t,0)+WAIT+(legs.length-1)*XFER;
+  return {t,legs,xf:legs.length-1};
+}
+/* ---------- intercity rail options ---------- */
+const RAIL=[
+ {id:'hsr',name:'High-speed rail (Guangzhou–Shenzhen–Hong Kong line)',gz:'GZ:广州南站',sz:'SZ:深圳北站',gzRail:['Guangzhou South','广州南'],szRail:['Shenzhen North','深圳北'],ride:32,every:6,fare:'about ¥75 (2nd class)',trains:'G and D trains',note:'The busiest, fastest link: trains roughly every 5–10 minutes from early morning to late evening. Many trains continue to Futian or Hong Kong West Kowloon.'},
+ {id:'futian',name:'High-speed rail to central Shenzhen (Futian)',gz:'GZ:广州南站',sz:'SZ:福田',gzRail:['Guangzhou South','广州南'],szRail:['Futian','福田'],ride:45,every:40,fare:'about ¥80 (2nd class)',trains:'G trains (fewer than to Shenzhen North)',note:'Arrives underground beneath Futian metro station (Lines 2/8, 3, 11) in the CBD. Worth it if a direct train fits your time.'},
+ {id:'gmc',name:'High-speed rail to Guangmingcheng (NW Shenzhen)',gz:'GZ:广州南站',sz:'SZ:光明城',gzRail:['Guangzhou South','广州南'],szRail:['Guangmingcheng','光明城'],ride:25,every:75,fare:'about ¥60 (2nd class)',trains:'Some G / D trains stop here',note:'Only some trains stop. Useful for Guangming and the north-west of Shenzhen (Lines 6 Branch, 13).'},
+ {id:'nansha',name:'High-speed rail from Nansha North (former Qingsheng)',gz:'GZ:庆盛',sz:'SZ:深圳北站',gzRail:['Nansha North (Qingsheng)','南沙北（庆盛）'],szRail:['Shenzhen North','深圳北'],ride:22,every:60,fare:'about ¥40 (2nd class)',trains:'Some G / D trains stop here',note:'Handy from Nansha and south Panyu (Guangzhou Line 4, Qingsheng 庆盛 station).'},
+ {id:'gsr',name:'Guangzhou–Shenzhen railway (old line)',gz:'GZ:广州东站',sz:'SZ:罗湖',gzRail:['Guangzhou East','广州东'],szRail:['Shenzhen (Luohu)','深圳'],ride:75,every:20,fare:'about ¥80 (2nd class)',trains:'D and C trains',note:'From the city-centre Guangzhou East station to Shenzhen station at Luohu (next to the Luohu border crossing). Good for Tianhe / east Guangzhou to Luohu.'},
+ {id:'suishen',name:'Suishen intercity railway (to Shenzhen Airport)',gz:'GZ:新塘',sz:'SZ:机场',gzRail:['Xintang South','新塘南'],szRail:['Shenzhen Airport','深圳机场'],ride:60,every:45,fare:'about ¥55 (2nd class)',trains:'C (intercity) trains',walkA:8,note:'Runs from north-east Guangzhou (Zhuliao, Zhenlong, Xintang South — a short walk from Line 13 Xintang 新塘) through Dongguan to Shenzhen Airport T3, about 80 minutes end to end. Time shown is from Xintang South.'}
+];
+const DEP=22,ARR=10;
+function crossTrip(a,b,xpen){
+  const A=ST[a],B=ST[b];const out=[];
+  const RA=dijkstra(A.city,a,xpen),RB=dijkstra(B.city,b,xpen);
+  for(const r of RAIL){
+    const gzS=A.city==='GZ'?r.gz:r.sz,szS=A.city==='GZ'?r.sz:r.gz;
+    const m1=metroTrip(A.city,a,gzS,xpen),m2=metroTrip(B.city,szS,b,xpen);
+    if(!m1||!m2)continue;
+    const t=m1.t+DEP+r.every/2+r.ride+ARR+(r.walkA||0)+m2.t;
+    out.push({r,m1,m2,t,xf:m1.xf+m2.xf+2,from:gzS,to:szS});
+  }
+  out.sort((x,y)=>x.t-y.t);return out;
+}
+/* ---------- rendering of results ---------- */
+const fmt=t=>{t=Math.round(t);return t<60?`${t} min`:`${Math.floor(t/60)} h ${String(t%60).padStart(2,'0')} min`};
+function legHTML(leg,last){
+  const L=LN[leg.line],a=ST[L.st[leg.idx[0]]],b=ST[L.st[leg.idx[leg.idx.length-1]]],d=dirOf(leg);
+  const n=leg.idx.length-1;
+  const mid=leg.idx.slice(1,-1).map(i=>ST[L.st[i]]);
+  const tow=d.loop?`<small>Take the train shown as</small><strong>${esc(d.zh)}</strong> ${esc(d.en)}`:`<small>Board the train toward · 往</small><strong>${esc(d.zh)}</strong> ${esc(d.en)}`;
+  const say=d.loop?`Take <b>${esc(L.name)}</b>, <b>${esc(d.en)} ${esc(d.zh)}</b>`:`Take <b>${esc(L.name)}</b> and get in the train that says <b>toward ${esc(d.en)} (往 ${esc(d.zh)})</b>`;
+  return `<li class="st" style="--c:${L.color}"><div class="rail"><span class="node"></span></div><div>
+   <div class="tt">${sname(a)}</div>
+   <p>${say}.</p>
+   <div class="board"><span class="ln" style="background:${L.color};color:${txtOn(L.color)}">${esc(short(L))}</span><span class="tw">${tow}</span></div>
+   <p>Ride <b>${n} stop${n>1?'s':''}</b> · about ${fmt(leg.t)} · get off at <b>${esc(b.en)} ${esc(b.zh)}</b>.</p>
+   ${mid.length?`<details class="stops"><summary>Show the ${mid.length} stop${mid.length>1?'s':''} in between</summary><ol>${mid.map(s=>`<li>${esc(s.en)} ${esc(s.zh)}</li>`).join('')}</ol></details>`:''}
+   <div class="check">✔ ${esc(checkText({ids:leg.idx.map(i=>L.st[i])}))}</div>
+   ${L.note?`<div class="note">${esc(L.note)}</div>`:''}${tipHTML(a.id)}
+  </div></li>`;
+}
+function metroHTML(m,endId,transferNote){
+  let h='';m.legs.forEach((lg,i)=>{h+=legHTML(lg);
+    if(i<m.legs.length-1){const s=ST[LN[lg.line].st[lg.idx[lg.idx.length-1]]];const nx=LN[m.legs[i+1].line];
+      h+=`<li class="st walk"><div class="rail"><span class="node" style="--c:var(--mute);border-width:3px;width:16px;height:16px;margin-top:4px"></span></div><div><p style="margin:0">Change at <b>${esc(s.en)} ${esc(s.zh)}</b> — follow signs for ${chip(nx.id)} <b>${esc(nx.name)}</b> (换乘 ${esc(zhName(nx))}).</p></div></li>`}});
+  return h;
+}
+function endHTML(s,label){return `<li class="st"><div class="rail"><span class="node" style="--c:var(--acc);background:var(--acc)"></span></div><div><div class="tt">${sname(s)}</div><p>${label}</p></div></li>`}
+let alts=[],altSel=0;
+/* ---------- extras: tips, fares, steps ---------- */
+const TIPS={
+ 'GZ:体育西路':'Lines 1 and 3 meet here. Line 3 has two separate services on different platforms: the main line (往 天河客运站 / 往 海傍) and the north branch to the airport (往 机场北). Check the 往 sign before you board.',
+ 'GZ:广州南站':'The metro station is under the railway station. For trains, follow signs up to 出发 Departures; arriving by train, follow 出站 Exit then 地铁 Metro.',
+ 'GZ:广州东站':'Metro and railway station share the building. Follow 国铁 / 广州东站 signs for trains.',
+ 'GZ:公园前':'Busy transfer between Lines 1 and 2 — allow a few extra minutes at rush hour.',
+ 'GZ:珠江新城':'Lines 3 and 5 meet here; the APM line is also nearby. Allow extra time to change.',
+ 'SZ:深圳北站':'A very large hub: the metro lines are in different parts of the station, so allow extra time to change or to reach the trains.',
+ 'SZ:福田':'The Futian high-speed railway station is underground, below this metro station — follow 国铁 / 福田站 signs.',
+ 'SZ:车公庙':'Several lines meet here and the walks between them can be long. Allow extra time.',
+ 'SZ:罗湖':'Shenzhen railway station and the Luohu border crossing are right next to this metro station.',
+ 'SZ:岗厦北':'Four lines meet here in a big underground hub. Follow the line number signs and allow extra time.'};
+const tipHTML=id=>TIPS[id]?`<div class="tipbox"><b>Station tip:</b> ${esc(TIPS[id])}</div>`:'';
+const legKm=lg=>{const L=LN[lg.line];let d=0;for(let i=1;i<lg.idx.length;i++)d+=hav(ST[L.st[lg.idx[i-1]]].ll,ST[L.st[lg.idx[i]]].ll)*1.05;return d};
+function fareOf(m){if(!m||!m.legs.length)return 0;const km=m.legs.reduce((s,l)=>s+legKm(l),0);
+  let f=km<=4?2:km<=12?2+Math.ceil((km-4)/4):km<=24?4+Math.ceil((km-12)/6):6+Math.ceil((km-24)/8);return f}
+const fareNote=m=>m.legs.some(l=>l.line==='GZ18'||l.line==='GZ22')?' (Lines 18 and 22 charge more)':'';
+const stZh=s=>/站$/.test(s.zh)?s.zh:s.zh+'站';
+function lateHTML(){const d=new Date(),h=d.getHours()+d.getMinutes()/60;
+  if(h>=22||h<6)return `<div class="warnbox"><b>⚠ It's ${h>=22?'late':'early'}.</b> The metros run roughly from 6:00 until about 23:00–00:00 (last trains leave the ends of each line earlier). Check that trains are still running — 末班车 means “last train”, 首班车 “first train”.</div>`;return ''}
+function metroSteps(m,city){const out=[];m.legs.forEach((lg,i)=>{const L=LN[lg.line];
+  out.push({k:'ride',line:lg.line,ids:lg.idx.map(j=>L.st[j]),dir:dirOf(lg),t:lg.t});
+  if(i<m.legs.length-1)out.push({k:'change',at:L.st[lg.idx[lg.idx.length-1]],to:m.legs[i+1].line})});return out}
+function buildSteps(){
+  const a=sel.from,b=sel.to;if(!a||!b||a===b)return null;const A=ST[a],B=ST[b];const xpen=mode==='few'?14:0;
+  if(A.city===B.city){const m=metroTrip(A.city,a,b,xpen);if(!m)return null;return {t:m.t,xf:m.xf,steps:[...metroSteps(m),{k:'arrive',at:b}],fare:`Metro fare ≈ ¥${fareOf(m)}${fareNote(m)}`}}
+  if(!alts.length)alts=crossTrip(a,b,xpen);const o=alts[Math.min(altSel,alts.length-1)];const r=o.r,gzFirst=A.city==='GZ';
+  const dep=gzFirst?r.gzRail:r.szRail,arr=gzFirst?r.szRail:r.gzRail;
+  return {t:o.t,xf:o.xf,cross:true,steps:[...metroSteps(o.m1),{k:'rail',r,from:o.from,dep,arr},{k:'exitrail',arr,to:o.to},...metroSteps(o.m2),{k:'arrive',at:b}],
+    fare:`Metro ≈ ¥${fareOf(o.m1)} + ¥${fareOf(o.m2)}${fareNote({legs:[...o.m1.legs,...o.m2.legs]})} · train ${r.fare}`};
+}
+function signHTML(step){const L=LN[step.line],d=step.dir;
+  return `<div class="sign"><span class="ln" style="background:${L.color};color:${txtOn(L.color)}">${esc(short(L))}</span><span class="tw"><small>${d.loop?'Train shows':'往 toward'}</small><strong>${esc(d.zh)}</strong><span>${esc(d.en)}</span></span></div>`}
+function checkText(step){const n=step.ids.length-1,f=ST[step.ids[1]];
+  return n===1?`The very next stop is ${f.en} ${f.zh} — get off there.`:`The first stop after you get on should be ${f.en} ${f.zh}. If it is a different station, you are going the wrong way: get off and take the train on the other side of the platform.`}
+function sayText(step){
+  if(step.k==='ride'){const L=LN[step.line],d=step.dir,e=ST[step.ids[step.ids.length-1]],n=step.ids.length-1;
+    return `Take ${L.name}. ${d.loop?'Take the '+d.en+' train':'Get on the train toward '+d.en}. Ride ${n} stop${n>1?'s':''} and get off at ${e.en}.`}
+  if(step.k==='change'){const L=LN[step.to];return `Get off at ${ST[step.at].en}. Change to ${L.name}. Follow the signs that say transfer, line ${short(L)}.`}
+  if(step.k==='rail')return `Go to ${step.dep[0]} railway station. Show your passport or ID and go through security. Take the train to ${step.arr[0]}. The ride is about ${step.r.ride} minutes.`;
+  if(step.k==='exitrail')return `Leave the train at ${step.arr[0]}. Follow the signs for exit, then metro, to ${ST[step.to].en} station.`;
+  return `You have arrived at ${ST[step.at].en}.`}
+function cardHTML(step,i,n){
+  const head=`<div class="num">Step ${i+1} of ${n}</div>`;let h='';
+  if(step.k==='ride'){const L=LN[step.line],a=ST[step.ids[0]],e=ST[step.ids[step.ids.length-1]],k=step.ids.length-1;
+    h=`${head}<h3>At ${esc(a.en)} ${esc(a.zh)}: take ${esc(L.name)}</h3>
+    <div class="look">Look for this sign on the platform:</div>${signHTML(step)}
+    <p>Ride <b>${k} stop${k>1?'s':''}</b> (about ${fmt(step.t)}).</p><p>Get off at:</p><div class="big">${esc(e.zh)} ${esc(e.en)}</div>
+    <div class="check">✔ ${esc(checkText(step))}</div>${L.note?`<div class="warnbox"><b>⚠ Note:</b> ${esc(L.note)}</div>`:''}${tipHTML(a.id)}`}
+  else if(step.k==='change'){const L=LN[step.to],s=ST[step.at];
+    h=`${head}<h3>Get off at ${esc(s.en)} ${esc(s.zh)} and change trains</h3><p>Follow the signs for:</p>
+    <div class="sign"><span class="ln" style="background:${L.color};color:${txtOn(L.color)}">${esc(short(L))}</span><span class="tw"><small>换乘 Transfer</small><strong>${esc(zhName(L))}</strong><span>${esc(L.name)}</span></span></div>${tipHTML(s.id)}`}
+  else if(step.k==='rail'){const r=step.r,S=ST[step.from];
+    h=`${head}<h3>Go to the railway station: ${esc(step.dep[0])} ${esc(step.dep[1])}</h3>
+    <p>${r.walkA?`Leave the metro at ${esc(S.en)} and walk about ${r.walkA} minutes.`:`From the metro, follow the signs <b>国铁 / 火车站</b> (railway) and <b>出发</b> (departures).`}</p>
+    <p>Show your passport or ID and go through security. Be there <b>30 minutes</b> before the train leaves.</p>
+    <div class="look">Take a train going to:</div>
+    <div class="sign"><span class="ln" style="background:#444">${esc(r.trains.split(' ')[0])}</span><span class="tw"><small>Train to</small><strong>${esc(step.arr[1])}</strong><span>${esc(step.arr[0])}</span></span></div>
+    <p>The ride is about <b>${r.ride} minutes</b>. ${esc(r.fare)}.</p>${tipHTML(S.id)}`}
+  else if(step.k==='exitrail'){const S=ST[step.to];
+    h=`${head}<h3>Leave the train at ${esc(step.arr[0])} ${esc(step.arr[1])}</h3><p>Follow the signs:</p><div class="big">出站 Exit → 地铁 Metro</div><p>Go to the metro station <b>${esc(S.en)} ${esc(S.zh)}</b>.</p>${tipHTML(S.id)}`}
+  else{const S=ST[step.at];h=`${head}<h3>You have arrived</h3><div class="big">${esc(S.zh)} ${esc(S.en)}</div><p>到达 — you are at your destination.</p>`}
+  return h+`<div class="eacts">${'speechSynthesis' in window?`<button type="button" class="btn ghost" data-say="${i}">🔊 Read aloud</button>`:''}<button type="button" class="btn ghost" data-staff="${i}">Show to staff</button></div>`;
+}
+let trip=null,eIdx=0;
+function speak(t){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-GB';u.rate=0.9;speechSynthesis.speak(u)}catch(e){}}
+function bindActs(root){root.querySelectorAll('[data-say]').forEach(b=>b.onclick=()=>speak(sayText(trip.steps[+b.dataset.say])));
+  root.querySelectorAll('[data-staff]').forEach(b=>b.onclick=()=>staffCard(trip.steps[+b.dataset.staff]));
+  root.querySelectorAll('[data-guide]').forEach(b=>b.onclick=()=>openGuide(+b.dataset.guide||0));
+  root.querySelectorAll('[data-staffdest]').forEach(b=>b.onclick=()=>staffCard(null))}
+/* staff card */
+function staffCard(step){
+  const dest=ST[sel.to];if(!dest){return}
+  let target=dest,line2='',en2='';
+  if(step&&step.k==='ride'){const L=LN[step.line];target=ST[step.ids[step.ids.length-1]];line2=step.dir.loop?`我要坐 ${zhName(L)}（${step.dir.zh}）。`:`我要坐 ${zhName(L)}，往 ${step.dir.zh} 方向。`;en2=`I need ${L.name}${step.dir.loop?' ('+step.dir.en+')':', toward '+step.dir.en}.`}
+  else if(step&&step.k==='change'){const L=LN[step.to];line2=`我要换乘 ${zhName(L)}。`;en2=`I need to change to ${L.name}.`;target=ST[step.at]}
+  else if(step&&step.k==='rail'){line2=`我要坐火车去 ${step.arr[1]}站。`;en2=`I need the train to ${step.arr[0]}.`;target={zh:step.dep[1]+'站',en:step.dep[0]+' railway station'}}
+  else if(step&&step.k==='exitrail'){target=ST[step.to]}
+  const tz=target.zh&&ST[target.id]?stZh(target):target.zh;
+  const o=document.getElementById('ovl');o.innerHTML=`<div class="ovl staff" role="dialog" aria-label="Card to show staff"><div class="bar"><span class="en">Show this screen</span><button type="button" class="btn close" id="ox">Close</button></div><div class="inner">
+   <div class="zh1">请问，去 ${esc(tz)} 怎么走？</div><div class="en">Excuse me, how do I get to ${esc(target.en)}?</div>
+   ${line2?`<div class="zh2">${esc(line2)}</div><div class="en">${esc(en2)}</div>`:''}
+   <div class="zh2">谢谢！</div><div class="en">Thank you!</div></div></div>`;
+  document.getElementById('ox').onclick=closeOvl;document.getElementById('ox').focus();
+}
+function closeOvl(){document.getElementById('ovl').innerHTML='';try{speechSynthesis.cancel()}catch(e){}}
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&document.getElementById('ovl').innerHTML)closeOvl()});
+/* on-train guide */
+let g={i:0,pos:-1};
+function openGuide(i){g={i,pos:-1};drawGuide()}
+function drawGuide(){
+  const st=trip.steps,step=st[g.i],n=st.length,o=document.getElementById('ovl');let body='';
+  if(step.k==='ride'&&g.pos>=0){const L=LN[step.line],k=step.ids.length-1,left=k-g.pos;
+    const cur=ST[step.ids[g.pos]],nx=ST[step.ids[Math.min(g.pos+1,k)]],goal=ST[step.ids[k]];
+    body=`<div class="num">Step ${g.i+1} of ${n} · on ${esc(L.name)}</div>
+     ${left===0?`<div class="alert">Get off now! 下车<br>${esc(goal.zh)} ${esc(goal.en)}</div>`:left===1?`<div class="alert">Get off at the NEXT stop:<br>${esc(goal.zh)} ${esc(goal.en)}</div>`:`<h3 style="font-size:26px;margin:8px 0">${left} stops to go</h3>`}
+     ${left>0?`<p style="font-size:19px">Next stop: <b>${esc(nx.zh)} ${esc(nx.en)}</b></p>`:''}
+     <ol class="track" style="--c:${L.color}">${step.ids.map((id,j)=>`<li class="${j<g.pos?'done':j===g.pos?'now':''}${j===k?' goal':''}"><i></i>${esc(ST[id].zh)} ${esc(ST[id].en)}${j===k?' — get off':''}${j===g.pos?' ← you are here':''}</li>`).join('')}</ol>
+     <div class="enav"><button type="button" class="btn ghost" id="gb">Back</button>${left>0?`<button type="button" class="btn" id="gn">Train stopped at ${esc(nx.en)}</button>`:`<button type="button" class="btn" id="gn">I got off — next step</button>`}</div>`}
+  else{body=`<div class="ecard">${cardHTML(step,g.i,n)}</div>
+     <div class="enav"><button type="button" class="btn ghost" id="gb" ${g.i===0?'disabled':''}>Back</button>${step.k==='ride'?`<button type="button" class="btn" id="gn">I'm on the train</button>`:g.i<n-1?`<button type="button" class="btn" id="gn">Next step</button>`:`<button type="button" class="btn" id="gn">Finish</button>`}</div>`}
+  o.innerHTML=`<div class="ovl" role="dialog" aria-label="Step-by-step guide"><div class="bar"><b>Step-by-step guide</b><button type="button" class="btn ghost close" id="ox">Close</button></div><div class="inner">${body}<div class="dots">${st.map((_,j)=>`<i class="${j===g.i?'on':''}"></i>`).join('')}</div></div></div>`;
+  bindActs(o);document.getElementById('ox').onclick=closeOvl;
+  document.getElementById('gb').onclick=()=>{if(step.k==='ride'&&g.pos>0)g.pos--;else if(step.k==='ride'&&g.pos===0)g.pos=-1;else if(g.i>0){g.i--;g.pos=-1}drawGuide()};
+  document.getElementById('gn').onclick=()=>{if(step.k==='ride'){const k=step.ids.length-1;if(g.pos<k){g.pos++;if(g.pos===k-1||g.pos===k)try{navigator.vibrate&&navigator.vibrate(200)}catch(e){}}else{g.i++;g.pos=-1}}
+    else if(g.i<n-1){g.i++;g.pos=-1}else{closeOvl();return}
+    if(g.i>=n){closeOvl();return}drawGuide();o.scrollTop=0};
+}
+/* easy results */
+function easyHTML(){const st=trip.steps,n=st.length;eIdx=Math.min(eIdx,n-1);
+  return `<div class="sum"><b>About ${fmt(trip.t)}</b><span>${trip.xf===0?'No changes':trip.xf+' change'+(trip.xf>1?'s':'')} · ${n} steps · ${esc(trip.fare)}</span></div>${lateHTML()}
+  <div class="tools"><button type="button" class="btn" data-guide="0">Start guide (use on the train)</button></div>
+  <div class="ecard">${cardHTML(st[eIdx],eIdx,n)}</div>
+  <div class="enav"><button type="button" class="btn ghost" id="eb" ${eIdx===0?'disabled':''}>← Back</button><button type="button" class="btn" id="en" ${eIdx===n-1?'disabled':''}>Next step →</button></div>
+  <div class="dots">${st.map((_,j)=>`<i class="${j===eIdx?'on':''}"></i>`).join('')}</div>`}
+function altsHTML(gzFirst){return `<div class="alt"><h3>Other ways between the cities</h3>${alts.map((x,i)=>`<button type="button" data-alt="${i}" aria-pressed="${i===altSel}"><b>≈ ${fmt(x.t)}</b> · via ${esc((gzFirst?x.r.gzRail:x.r.szRail)[0])} → ${esc((gzFirst?x.r.szRail:x.r.gzRail)[0])}${i===0?' · fastest':''}</button>`).join('')}</div>`}
+const toolsHTML=()=>`<div class="tools"><button type="button" class="btn" data-guide="0">Start step-by-step guide</button><button type="button" class="btn ghost" data-staffdest="1">Show to staff</button></div>`;
+function bindEasy(box){bindActs(box);const b=box.querySelector('#eb'),n=box.querySelector('#en');
+  if(b)b.onclick=()=>{eIdx--;render();box.querySelector('.ecard').scrollIntoView({block:'nearest'})};if(n)n.onclick=()=>{eIdx++;render();box.querySelector('.ecard').scrollIntoView({block:'nearest'})}}
+function render(){alts=[];trip=null;
+  const a=sel.from,b=sel.to,box=document.getElementById('res');
+  if(!a||!b){box.innerHTML=`<p class="empty">Choose where you are and where you want to go. You can type English or Chinese names, or tap stations on the map.</p>`;highlight(null);return}
+  if(a===b){box.innerHTML='<p class="empty">Start and destination are the same station.</p>';highlight(null);return}
+  const xpen=mode==='few'?14:0;
+  const A=ST[a],B=ST[b];
+  if(A.city===B.city){
+    const m=metroTrip(A.city,a,b,xpen);
+    if(!m){box.innerHTML='<p class="empty">No route found.</p>';return}
+    trip=buildSteps();
+    if(easy){box.innerHTML=easyHTML();bindEasy(box)}else{
+    box.innerHTML=`<div class="sum"><b>≈ ${fmt(m.t)}</b><span>${m.xf===0?'no changes':m.xf+' change'+(m.xf>1?'s':'')} · ${m.legs.reduce((s,l)=>s+l.idx.length-1,0)} stops · ${esc(trip.fare)}</span></div>${lateHTML()}${toolsHTML()}<ol class="steps">${metroHTML(m)}${endHTML(B,'You have arrived. 到达.')}</ol>`;bindActs(box)}
+    highlight(m.legs,A.city);
+    return;
+  }
+  alts=crossTrip(a,b,xpen);altSel=Math.min(altSel,alts.length-1);
+  const o=alts[altSel];
+  const r=o.r,gzFirst=A.city==='GZ';
+  const dep=gzFirst?r.gzRail:r.szRail,arr=gzFirst?r.szRail:r.gzRail;
+  const S1=ST[o.from],S2=ST[o.to];
+  trip=buildSteps();
+  if(easy){box.innerHTML=easyHTML()+altsHTML(gzFirst);bindEasy(box);box.querySelectorAll('[data-alt]').forEach(bt=>bt.onclick=()=>{altSel=+bt.dataset.alt;eIdx=0;render()});const city=mapCity;highlight(city===A.city?o.m1.legs:o.m2.legs,city,city===A.city?[a,o.from]:[o.to,b]);return}
+  box.innerHTML=`<div class="sum"><b>≈ ${fmt(o.t)}</b><span>door to door, including ~${DEP} min at the station before departure and an average wait for the next train · ${esc(trip.fare)}</span></div>${lateHTML()}${toolsHTML()}
+  <ol class="steps">
+   ${o.m1.legs.length?metroHTML(o.m1):''}
+   <li class="st" style="--c:#555"><div class="rail"><span class="node" style="--c:#555"></span></div><div>
+     <div class="tt">${esc(S1.en)} ${esc(S1.zh)} → ${esc(dep[0])} railway station ${esc(dep[1])}站</div>
+     <p>${r.walkA?`Walk about ${r.walkA} minutes to ${esc(dep[0])} railway station. `:'Follow signs for the railway station (国铁 / 火车站) and Departures (出发). '}Go through ticket and ID check and security.</p>
+     <div class="board"><span class="ln" style="background:#444">🚄</span><span class="tw"><small>${esc(r.trains)} · ${esc(r.name)}</small><strong>${esc(arr[1])}</strong> ${esc(arr[0])}</span></div>
+     <p>Ride about <b>${r.ride} min</b> to <b>${esc(arr[0])} ${esc(arr[1])}</b>. Trains about every ${r.every<10?'5–10':r.every} min · ${esc(r.fare)}.</p>
+     <div class="note">${esc(r.note)}</div>
+   </div></li>
+   <li class="st walk"><div class="rail"><span class="node" style="--c:var(--mute);border-width:3px;width:16px;height:16px;margin-top:4px"></span></div><div><p style="margin:0">At ${esc(arr[0])}, follow signs for <b>出站 Exit</b> then <b>地铁 Metro</b> to <b>${esc(S2.en)} ${esc(S2.zh)}</b> station (${CITY[S2.city]} Metro).</p></div></li>
+   ${o.m2.legs.length?metroHTML(o.m2):''}
+   ${endHTML(B,`You have arrived in ${CITY[B.city]}. 到达.`)}
+  </ol>
+  ${altsHTML(gzFirst)}`;bindActs(box);
+  box.querySelectorAll('[data-alt]').forEach(bt=>bt.onclick=()=>{altSel=+bt.dataset.alt;render()});
+  const city=mapCity;highlight(city===A.city?o.m1.legs:o.m2.legs,city,city===A.city?[a,o.from]:[o.to,b]);
+}
+/* ---------- station inputs ---------- */
+const sel={from:null,to:null};let mode='fast';
+function search(q){
+  const n=norm(q);if(!n)return [];
+  const qt=q.trim();const res=[];for(const s of D.stations){let sc=-1;
+    if(s.zh===qt||s.k.some(k=>k===n))sc=0;else if(s.zh.startsWith(qt)||s.k.some(k=>k.startsWith(n)))sc=1;else if(s.zh.includes(qt)||s.k.some(k=>k.includes(n)))sc=2;
+    if(sc>=0)res.push([sc,s.en.length,s])}
+  res.sort((x,y)=>x[0]-y[0]||x[1]-y[1]);return res.slice(0,14).map(x=>x[2]);
+}
+function setupField(f){
+  const inp=document.getElementById(f),wrap=inp.parentElement;let box=null,list=[],act=-1;
+  const close=()=>{box?.remove();box=null;act=-1};
+  const show=()=>{list=search(inp.value);close();if(!list.length)return;box=document.createElement('div');box.className='sug';box.setAttribute('role','listbox');
+    box.innerHTML=list.map((s,i)=>`<button type="button" role="option" data-i="${i}"><span class="nm">${esc(s.en)} <b>${esc(s.zh)}</b><br><span class="city">${CITY[s.city]} ${CZ[s.city]}</span></span>${chipsFor(s)}</button>`).join('');
+    box.addEventListener('mousedown',e=>e.preventDefault());
+    box.querySelectorAll('button').forEach(b=>b.onclick=()=>{pick(f,list[+b.dataset.i].id);close()});wrap.appendChild(box)};
+  inp.addEventListener('input',()=>{sel[f]=null;show()});
+  inp.addEventListener('focus',()=>{if(!sel[f]&&inp.value)show()});
+  inp.addEventListener('blur',()=>setTimeout(close,120));
+  inp.addEventListener('keydown',e=>{if(!box)return;const bs=box.querySelectorAll('button');
+    if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();act=(act+(e.key==='ArrowDown'?1:-1)+bs.length)%bs.length;bs.forEach((b,i)=>b.classList.toggle('on',i===act));bs[act].scrollIntoView({block:'nearest'})}
+    else if(e.key==='Enter'){e.preventDefault();pick(f,list[Math.max(act,0)].id);close()}else if(e.key==='Escape')close()});
+}
+function pick(f,id,silent){
+  sel[f]=id;const s=ST[id];document.getElementById(f).value=id?`${s.en} ${s.zh}`:'';
+  if(id&&ST[id].city!==mapCity&&f==='from'||(id&&!sel.from&&f==='to'))setCity(ST[id].city,true);
+  altSel=0;eIdx=0;save();render();
+  if(f==='from'&&!sel.to&&!silent)document.getElementById('to').focus();
+}
+setupField('from');setupField('to');
+document.getElementById('f').onsubmit=e=>e.preventDefault();
+document.querySelectorAll('[data-clr]').forEach(b=>b.onclick=()=>{pick(b.dataset.clr,null,true);document.getElementById(b.dataset.clr).focus()});
+document.getElementById('swap').onclick=()=>{const a=sel.from,b=sel.to;pick('from',b,true);pick('to',a,true)};
+const mb={fast:document.getElementById('m-fast'),few:document.getElementById('m-few')};
+for(const k in mb)mb[k].onclick=()=>{mode=k;for(const j in mb)mb[j].setAttribute('aria-pressed',j===k);save();render()};
+/* ---------- easy view ---------- */
+let easy=false;
+function setEasy(v){easy=v;document.body.classList.toggle('easy',v);const b=document.getElementById('easybtn');b.setAttribute('aria-pressed',v);b.textContent='Easy view: '+(v?'On':'Off');
+  document.getElementById('mapbtn').hidden=!v;try{localStorage.setItem('lin-easy',v?'1':'0')}catch(e){}if(sel.from)render();if(!v)document.body.classList.remove('showmap')}
+document.getElementById('easybtn').onclick=()=>setEasy(!easy);
+document.getElementById('mapbtn').onclick=()=>{const on=document.body.classList.toggle('showmap');document.getElementById('mapbtn').textContent=on?'Hide map':'Show map';if(on&&vb)setVB(vb)};
+/* ---------- favourites ---------- */
+let favs=[];
+function saveFavs(){try{localStorage.setItem('lin-favs',JSON.stringify(favs))}catch(e){}showFavs()}
+function showFavs(){const el=document.getElementById('favs');
+  el.innerHTML='<span>Favourites</span>'+favs.filter(f=>ST[f.id]).map((f,i)=>`<button type="button" data-f="${i}">★ ${esc(f.label)}: ${esc(ST[f.id].en)}</button>`).join('')+`<button type="button" class="add" id="fadd">+ Save a place</button>`;
+  el.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>favMenu(+b.dataset.f));document.getElementById('fadd').onclick=favAdd}
+function favMenu(i){const f=favs[i],p=document.getElementById('favpanel');
+  p.innerHTML=`<div class="panel"><b>★ ${esc(f.label)}: ${esc(ST[f.id].en)} ${esc(ST[f.id].zh)}</b><div class="row"><button type="button" class="btn ghost" data-fp="from">Start here</button><button type="button" class="btn" data-fp="to">Go here</button><button type="button" class="btn ghost" data-fp="del">Remove</button><button type="button" class="btn ghost" data-fp="x">Cancel</button></div></div>`;
+  p.querySelectorAll('[data-fp]').forEach(b=>b.onclick=()=>{const k=b.dataset.fp;p.innerHTML='';if(k==='del'){favs.splice(i,1);saveFavs()}else if(k!=='x')pick(k,f.id,true)})}
+function favAdd(){const p=document.getElementById('favpanel');const opts=[['from',sel.from],['to',sel.to]].filter(x=>x[1]);
+  if(!opts.length){p.innerHTML='<div class="panel">Choose a station in From or To first, then save it.</div>';return}
+  let lab='Home',which=opts[opts.length-1][0];
+  const draw=()=>{p.innerHTML=`<div class="panel"><b>Save a place</b><div class="row">${['Home','Hotel','Work','Other'].map(l=>`<button type="button" class="btn ${l===lab?'':'ghost'}" data-l="${l}">${l}</button>`).join('')}</div>
+   <div class="row">${opts.map(([k,id])=>`<button type="button" class="btn ${k===which?'':'ghost'}" data-w="${k}">${esc(ST[id].en)}</button>`).join('')}</div>
+   <div class="row"><button type="button" class="btn" id="fsv">Save</button><button type="button" class="btn ghost" id="fcx">Cancel</button></div></div>`;
+   p.querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>{lab=b.dataset.l;draw()});p.querySelectorAll('[data-w]').forEach(b=>b.onclick=()=>{which=b.dataset.w;draw()});
+   document.getElementById('fcx').onclick=()=>p.innerHTML='';
+   document.getElementById('fsv').onclick=()=>{const id=sel[which];favs=favs.filter(f=>!(f.label===lab&&lab!=='Other'));favs.push({label:lab,id});p.innerHTML='';saveFavs()}};draw()}
+/* ---------- nearest station ---------- */
+document.getElementById('near').onclick=()=>{const m=document.getElementById('nearmsg');m.textContent='Finding your location…';
+  if(!navigator.geolocation){m.textContent='Location is not available on this device.';return}
+  try{navigator.geolocation.getCurrentPosition(pos=>{const me=[pos.coords.latitude,pos.coords.longitude];let best=null,bd=1e9;
+    for(const s of D.stations){if(s.est)continue;const d=hav(me,s.ll);if(d<bd){bd=d;best=s}}
+    if(!best||bd>40){m.textContent='You seem to be outside Guangzhou and Shenzhen.';return}
+    m.textContent=`Nearest station: ${best.en} ${best.zh} — about ${bd<1?Math.round(bd*1000)+' m':bd.toFixed(1)+' km'} in a straight line.`;pick('from',best.id)},
+   ()=>{m.textContent='Location was blocked or unavailable. Allow location for this page, or type your station.'},{enableHighAccuracy:true,timeout:15000,maximumAge:60000})}catch(e){m.textContent='Location is blocked in this viewer. It works when you open the saved file in a browser.'}};
+/* ---------- help tab ---------- */
+const PHR=[['出口','chūkǒu','Exit'],['入口','rùkǒu','Entrance'],['进站','jìnzhàn','Enter the station'],['出站','chūzhàn','Leave the station'],['换乘','huànchéng','Transfer / change lines'],['往','wǎng','Toward (train direction)'],['下一站','xià yí zhàn','Next station'],['终点站','zhōngdiǎnzhàn','Last stop of the line'],['首班车','shǒubānchē','First train'],['末班车','mòbānchē','Last train'],['安检','ānjiǎn','Security check'],['售票','shòupiào','Tickets'],['地铁','dìtiě','Metro'],['国铁 / 火车站','guótiě / huǒchēzhàn','Railway station'],['高铁','gāotiě','High-speed rail'],['出发','chūfā','Departures'],['到达','dàodá','Arrivals'],['检票口','jiǎnpiàokǒu','Ticket gate (trains)'],['候车室','hòuchēshì','Waiting hall'],['洗手间','xǐshǒujiān','Toilets'],['请问','qǐngwèn','Excuse me (to ask)'],['谢谢','xièxie','Thank you']];
+document.getElementById('phr').innerHTML=PHR.map(([z,p,e])=>`<div><b>${z}</b><span>${p}</span><br>${e}</div>`).join('');
+document.getElementById('staffbtn2').onclick=()=>{if(!sel.to){document.getElementById('staffhint').textContent='First choose a destination in the Route planner.';return}staffCard(null)};
+/* ---------- persistence ---------- */
+let recent=[];
+function save(){try{if(sel.from&&sel.to&&sel.from!==sel.to){recent=[[sel.from,sel.to],...recent.filter(r=>!(r[0]===sel.from&&r[1]===sel.to))].slice(0,4)}localStorage.setItem('gzsz-metro',JSON.stringify({from:sel.from,to:sel.to,mode,recent}))}catch(e){}showRecent()}
+function showRecent(){const el=document.getElementById('recent');const rs=recent.filter(r=>ST[r[0]]&&ST[r[1]]&&!(r[0]===sel.from&&r[1]===sel.to));
+  el.innerHTML=rs.length?'<span>Recent</span>'+rs.map((r,i)=>`<button type="button" data-r="${i}">${esc(ST[r[0]].en)} → ${esc(ST[r[1]].en)}</button>`).join(''):'';
+  el.querySelectorAll('[data-r]').forEach(b=>b.onclick=()=>{const r=rs[+b.dataset.r];pick('from',r[0],true);pick('to',r[1],true)})}
+/* ---------- map ---------- */
+const svg=document.getElementById('map'),wrapM=document.getElementById('mapwrap');
+let mapCity='GZ',vb=null,full=null,routeG=null;
+const proj={};
+function build(city){
+  const ss=D.stations.filter(s=>s.city===city);
+  const lat0=ss.reduce((a,s)=>a+s.ll[0],0)/ss.length,c=Math.cos(lat0*Math.PI/180);
+  const P=s=>[(s.ll[1])*c*1000,-(s.ll[0])*1000];proj[city]=P;
+  const xs=ss.map(s=>P(s)[0]),ys=ss.map(s=>P(s)[1]);
+  full=[Math.min(...xs)-8,Math.min(...ys)-8,Math.max(...xs)-Math.min(...xs)+16,Math.max(...ys)-Math.min(...ys)+16];
+  const lines=D.lines.filter(l=>l.city===city);
+  let h='<g id="net">';
+  for(const l of lines){const pts=l.st.map(id=>P(ST[id]).map(v=>v.toFixed(2)).join(','));if(l.loop)pts.push(pts[0]);
+    h+=`<polyline class="ln-path" points="${pts.join(' ')}" fill="none" stroke="${l.color}" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>`}
+  const termini=new Set(lines.flatMap(l=>l.loop?[]:[l.st[0],l.st[l.st.length-1]]));
+  for(const s of ss){const [x,y]=P(s);const big=s.lines.length>1;
+    h+=`<circle class="stn" data-s="${esc(s.id)}" cx="${x.toFixed(2)}" cy="${y.toFixed(2)}" r="${big?1.25:0.75}" fill="${big?'var(--bg)':LN[s.lines[0]].color}" stroke="${big?'var(--ink)':'var(--bg)'}" stroke-width="${big?0.45:0.3}" style="cursor:pointer"/>`}
+  for(const s of ss){const [x,y]=P(s);const major=s.lines.length>1||termini.has(s.id);
+    h+=`<text class="lbl ${major?'major':'minor'}" x="${(x+1.8).toFixed(2)}" y="${(y+0.9).toFixed(2)}">${esc(s.zh)} ${esc(s.en)}</text>`}
+  h+='</g><g id="route"></g>';
+  svg.innerHTML=h;routeG=svg.querySelector('#route');
+  setVB(full.slice());
+}
+function setVB(v){
+  const W=wrapM.clientWidth||600,H=wrapM.clientHeight||500;const ar=W/H;
+  // keep aspect: expand smaller dimension
+  let [x,y,w,h]=v;if(w/h>ar){const nh=w/ar;y-=(nh-h)/2;h=nh}else{const nw=h*ar;x-=(nw-w)/2;w=nw}
+  vb=[x,y,w,h];svg.setAttribute('viewBox',vb.join(' '));
+  const px=w/W;// svg units per pixel
+  svg.style.setProperty('--px',px);
+  svg.querySelectorAll('.lbl').forEach(t=>{});
+  const fs=px*12;svg.querySelectorAll('#net text.lbl').forEach(t=>{t.setAttribute('font-size',(t.classList.contains('major')?fs*1.05:fs).toFixed(3));t.setAttribute('stroke-width',(px*3).toFixed(3))});
+  svg.querySelectorAll('.ln-path').forEach(p=>p.setAttribute('stroke-width',Math.max(px*4,0.5).toFixed(3)));
+  svg.querySelectorAll('.stn').forEach(c=>{const big=ST[c.dataset.s].lines.length>1;c.setAttribute('r',(px*(big?6:3.6)).toFixed(3));c.setAttribute('stroke-width',(px*(big?2:1.2)).toFixed(3))});
+  routeG.querySelectorAll('[data-w]').forEach(p=>p.setAttribute('stroke-width',(px*+p.dataset.w).toFixed(3)));
+  routeG.querySelectorAll('[data-r]').forEach(c=>c.setAttribute('r',(px*+c.dataset.r).toFixed(3)));
+  routeG.querySelectorAll('[data-rt]').forEach(t=>{t.setAttribute('x',+t.dataset.x+px*8);t.setAttribute('y',+t.dataset.y+px*4);t.setAttribute('font-size',px*13);t.setAttribute('stroke-width',px*3)});
+  declutter(px);
+}
+function declutter(px){
+  const fs=px*12,placed=[],[vx,vy,vw,vh]=vb;
+  const box=(x,y,t,f)=>{let w=0;for(const ch of t)w+=ch.charCodeAt(0)>0x2e80?f:f*0.56;return [x-px*2,y-f,x+w+px*2,y+f*0.3]};
+  const hit=b=>placed.some(q=>b[0]<q[2]&&b[2]>q[0]&&b[1]<q[3]&&b[3]>q[1]);
+  routeG.querySelectorAll('text').forEach(t=>placed.push(box(+t.getAttribute('x'),+t.getAttribute('y'),t.textContent,px*13)));
+  routeG.querySelectorAll('circle').forEach(c=>{const x=+c.getAttribute('cx'),y=+c.getAttribute('cy'),r=+c.getAttribute('r');placed.push([x-r,y-r,x+r,y+r])});
+  const labs=[...svg.querySelectorAll('#net text.lbl')];
+  labs.sort((a,b)=>(b.classList.contains('major')-a.classList.contains('major')));
+  for(const t of labs){const x=+t.getAttribute('x'),y=+t.getAttribute('y');
+    if(x>vx+vw||y<vy||y>vy+vh+fs||x<vx-vw*0.6){t.classList.add('hid');continue}
+    const b=box(x,y,t.textContent,t.classList.contains('major')?fs*1.05:fs);
+    if(hit(b))t.classList.add('hid');else{t.classList.remove('hid');placed.push(b)}}
+}
+let dcT=0;
+function zoomAt(f,cx,cy){const [x,y,w,h]=vb;const nw=Math.min(Math.max(w*f,6),full[2]*2.2);const k=nw/w;setVB([cx-(cx-x)*k,cy-(cy-y)*k,w*k,h*k])}
+function toSvg(e){const r=svg.getBoundingClientRect();return [vb[0]+(e.clientX-r.left)/r.width*vb[2],vb[1]+(e.clientY-r.top)/r.height*vb[3]]}
+svg.addEventListener('wheel',e=>{e.preventDefault();const [cx,cy]=toSvg(e);zoomAt(Math.exp(e.deltaY*0.0015),cx,cy)},{passive:false});
+const ptrs=new Map();let drag=null,moved=0;
+svg.addEventListener('pointerdown',e=>{svg.setPointerCapture(e.pointerId);ptrs.set(e.pointerId,[e.clientX,e.clientY]);moved=0;drag={vb:vb.slice(),x:e.clientX,y:e.clientY,d:null,mid:null};
+  if(ptrs.size===2){const [p,q]=[...ptrs.values()];drag.d=Math.hypot(p[0]-q[0],p[1]-q[1]);drag.mid=toSvg({clientX:(p[0]+q[0])/2,clientY:(p[1]+q[1])/2})}});
+svg.addEventListener('pointermove',e=>{if(!drag||!ptrs.has(e.pointerId))return;ptrs.set(e.pointerId,[e.clientX,e.clientY]);const r=svg.getBoundingClientRect();
+  if(ptrs.size===2&&drag.d){const [p,q]=[...ptrs.values()];const d=Math.hypot(p[0]-q[0],p[1]-q[1]);const k=drag.d/d;const [x,y,w,h]=drag.vb;const [cx,cy]=drag.mid;setVB([cx-(cx-x)*k,cy-(cy-y)*k,w*k,h*k]);moved=99;return}
+  const dx=e.clientX-drag.x,dy=e.clientY-drag.y;moved=Math.max(moved,Math.abs(dx)+Math.abs(dy));
+  setVB([drag.vb[0]-dx/r.width*drag.vb[2],drag.vb[1]-dy/r.height*drag.vb[3],drag.vb[2],drag.vb[3]])});
+const up=e=>{ptrs.delete(e.pointerId);if(ptrs.size===0){if(moved<6&&e.type==='pointerup')tap(e);drag=null}else{drag={vb:vb.slice(),x:[...ptrs.values()][0][0],y:[...ptrs.values()][0][1]}}};
+svg.addEventListener('pointerup',up);svg.addEventListener('pointercancel',up);
+function tap(e){
+  const [x,y]=toSvg(e);const P=proj[mapCity];let best=null,bd=1e9;
+  for(const s of D.stations){if(s.city!==mapCity)continue;const [sx,sy]=P(s);const d=Math.hypot(sx-x,sy-y);if(d<bd){bd=d;best=s}}
+  const px=vb[2]/svg.getBoundingClientRect().width;if(!best||bd>px*22){closePop();return}
+  openPop(best,e.clientX,e.clientY);
+}
+let pop=null;
+function closePop(){pop?.remove();pop=null}
+function openPop(s,cx,cy){
+  closePop();const r=wrapM.getBoundingClientRect();pop=document.createElement('div');pop.className='pop';
+  pop.innerHTML=`<h4>${esc(s.en)} ${esc(s.zh)}</h4>${chipsFor(s)}<div class="r"><button type="button" class="btn ghost" data-p="from">Start here</button><button type="button" class="btn" data-p="to">Go here</button></div>`;
+  wrapM.appendChild(pop);
+  const x=Math.min(Math.max(cx-r.left-120,8),r.width-248),y=Math.min(cy-r.top+14,r.height-pop.offsetHeight-8);
+  pop.style.left=x+'px';pop.style.top=Math.max(y,56)+'px';
+  pop.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{pick(b.dataset.p,s.id,true);closePop()});
+}
+function openStationAction(s,anchor){
+  switchTab('route');setCity(s.city,true);
+  const P=proj[s.city];const [x,y]=P(s);setVB([x-14,y-10,28,20]);
+  const r=svg.getBoundingClientRect();openPop(s,r.left+(x-vb[0])/vb[2]*r.width,r.top+(y-vb[1])/vb[3]*r.height);
+  wrapM.scrollIntoView({block:'nearest'});
+}
+function highlight(legs,city,endpoints){
+  svg.querySelector('#net')?.parentNode&&svg.classList.toggle('dim',!!(legs&&legs.length));
+  if(!routeG)return;routeG.innerHTML='';
+  const ids=[sel.from,sel.to].filter(Boolean).filter(id=>ST[id].city===mapCity);
+  if(!legs||!legs.length||city!==mapCity){svg.classList.remove('dim');markEnds(ids);return}
+  const P=proj[mapCity];let h='';const pts=[];
+  for(const lg of legs){const L=LN[lg.line];const ps=lg.idx.map(i=>P(ST[L.st[i]]));pts.push(...ps);
+    h+=`<polyline points="${ps.map(p=>p.join(',')).join(' ')}" fill="none" stroke="var(--bg)" data-w="11" stroke-linejoin="round" stroke-linecap="round"/><polyline points="${ps.map(p=>p.join(',')).join(' ')}" fill="none" stroke="${L.color}" data-w="7" stroke-linejoin="round" stroke-linecap="round"/>`;
+    for(const i of lg.idx){const s=ST[L.st[i]];const [x,y]=P(s);h+=`<circle cx="${x}" cy="${y}" data-r="3.2" fill="var(--bg)" stroke="${L.color}" data-w="1.6"/>`}}
+  legs.forEach((lg,i)=>{const L=LN[lg.line];const s=ST[L.st[lg.idx[0]]],e=ST[L.st[lg.idx[lg.idx.length-1]]];for(const t of [s,e]){const [x,y]=P(t);h+=`<text class="lbl major" data-x="${x}" data-y="${y}" data-rt="1">${esc(t.zh)} ${esc(t.en)}</text>`}});
+  routeG.innerHTML=h;markEnds(endpoints||ids,true);
+  const xs=pts.map(p=>p[0]),ys=pts.map(p=>p[1]);const pad=Math.max((Math.max(...xs)-Math.min(...xs)),(Math.max(...ys)-Math.min(...ys)))*0.18+3;
+  setVB([Math.min(...xs)-pad,Math.min(...ys)-pad,Math.max(...xs)-Math.min(...xs)+pad*2,Math.max(...ys)-Math.min(...ys)+pad*2]);
+}
+function markEnds(ids,keep){
+  const P=proj[mapCity];if(!P||!routeG)return;let h='';
+  for(const id of ids){if(!id||ST[id].city!==mapCity)continue;const [x,y]=P(ST[id]);const isTo=id===sel.to||ids.indexOf(id)===1;h+=`<circle cx="${x}" cy="${y}" data-r="7" fill="${isTo?'var(--acc)':'var(--ink)'}" stroke="var(--bg)" data-w="2.5"/>`}
+  routeG.insertAdjacentHTML('beforeend',h);setVB(vb);
+}
+function setCity(c,noRender){
+  if(c===mapCity&&svg.firstChild){return}
+  mapCity=c;document.querySelectorAll('.citysel button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.city===c));closePop();build(c);if(!noRender)render();
+}
+document.querySelectorAll('.citysel button').forEach(b=>b.onclick=()=>{setCity(b.dataset.city);render()});
+document.getElementById('zin').onclick=()=>zoomAt(0.6,vb[0]+vb[2]/2,vb[1]+vb[3]/2);
+document.getElementById('zout').onclick=()=>zoomAt(1.6,vb[0]+vb[2]/2,vb[1]+vb[3]/2);
+document.getElementById('zfit').onclick=()=>setVB(full.slice());
+const mapRO=new ResizeObserver(()=>vb&&setVB(vb));mapRO.observe(wrapM);
+/* ---------- lines tab ---------- */
+let lineCity='GZ';
+function renderLines(){
+  const el=document.getElementById('linelist');
+  el.innerHTML=D.lines.filter(l=>l.city===lineCity).map(l=>{const a=ST[l.st[0]],b=ST[l.st[l.st.length-1]];
+    const ends=l.loop?`Loop line: Inner circle 内环 (clockwise) / Outer circle 外环 (anticlockwise)`:`${esc(a.en)} ${esc(a.zh)} ⇄ ${esc(b.en)} ${esc(b.zh)}`;
+    return `<details class="lcard" style="--c:${l.color}"><summary><span class="badge" style="background:${l.color};color:${txtOn(l.color)}">${esc(short(l))}</span><span class="ends">${ends}</span><span class="meta">${esc(l.name)} · ${l.st.length} stations${l.loop?'':' · signs say 往 '+esc(b.zh)+' or 往 '+esc(a.zh)}</span></summary>
+    ${l.note?`<div class="note" style="margin:0 14px 6px">${esc(l.note)}</div>`:''}
+    <ol class="strip">${l.st.map(id=>{const s=ST[id];return `<li><button type="button" data-st="${esc(id)}">${esc(s.en)} <b>${esc(s.zh)}</b> ${s.lines.length>1?chipsFor({lines:s.lines.filter(x=>x!==l.id)}):''}</button></li>`}).join('')}</ol></details>`}).join('');
+  el.querySelectorAll('[data-st]').forEach(b=>b.onclick=()=>openStationAction(ST[b.dataset.st]));
+}
+document.querySelectorAll('.citysel2 button').forEach(b=>b.onclick=()=>{lineCity=b.dataset.c;document.querySelectorAll('.citysel2 button').forEach(x=>x.setAttribute('aria-pressed',x===b));renderLines()});
+/* ---------- rail tab ---------- */
+function renderRail(){
+  document.getElementById('raillist').innerHTML=RAIL.map(r=>{const g=ST[r.gz],s=ST[r.sz];return `<div class="rc"><h3>${esc(r.gzRail[0])} ${esc(r.gzRail[1])} ⇄ ${esc(r.szRail[0])} ${esc(r.szRail[1])}</h3>
+  <div class="big">≈ ${r.ride} min</div>
+  <dl><dt>Line</dt><dd>${esc(r.name)}</dd><dt>Trains</dt><dd>${esc(r.trains)}, about every ${r.every<10?'5–10':r.every} min</dd><dt>Fare</dt><dd>${esc(r.fare)}</dd>
+  <dt>GZ metro</dt><dd>${esc(g.en)} ${esc(g.zh)} ${chipsFor(g)}</dd><dt>SZ metro</dt><dd>${esc(s.en)} ${esc(s.zh)} ${chipsFor(s)}</dd></dl>
+  <div class="note">${esc(r.note)}</div></div>`}).join('');
+}
+/* ---------- official maps ---------- */
+const OM={GZ:{src:'/*GZIMG*/',note:'Guangzhou Metro official map (as supplied). This image is low-resolution, so small labels blur when zoomed: use the Lines tab or the route planner for exact station names.'},SZ:{src:'/*SZIMG*/',note:'Shenzhen Metro official system map. Stations in the yellow box (Xili High-speed Railway Station, Tide Park to Dongjiaotou on Line 13) are not open yet.'}};
+const ov=document.getElementById('ov'),oimg=document.getElementById('oimg');let omCity='GZ',ot={x:0,y:0,s:1},onat=[1,1],omMin=1;
+function oApply(){oimg.style.transform=`translate(${ot.x}px,${ot.y}px) scale(${ot.s})`}
+function oFit(){const W=ov.clientWidth,H=ov.clientHeight;omMin=Math.min(W/onat[0],H/onat[1]);ot={s:omMin,x:(W-onat[0]*omMin)/2,y:(H-onat[1]*omMin)/2};oApply()}
+function oZoom(f,cx,cy){const s=Math.min(Math.max(ot.s*f,omMin*0.8),Math.max(omMin*14,1.5));const k=s/ot.s;ot={s,x:cx-(cx-ot.x)*k,y:cy-(cy-ot.y)*k};oApply()}
+function omShow(c,keep){const changed=c!==omCity||!oimg.src;omCity=c;document.querySelectorAll('#omsel button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.om===c));document.getElementById('onote').textContent=OM[c].note;
+  if(changed){oimg.onload=()=>{onat=[oimg.naturalWidth,oimg.naturalHeight];oFit()};oimg.src=OM[c].src}else if(!keep)oFit()}
+document.querySelectorAll('#omsel button').forEach(b=>b.onclick=()=>omShow(b.dataset.om));
+ov.addEventListener('wheel',e=>{e.preventDefault();const r=ov.getBoundingClientRect();oZoom(Math.exp(-e.deltaY*0.0015),e.clientX-r.left,e.clientY-r.top)},{passive:false});
+const optr=new Map();let od=null,olast=0;
+ov.addEventListener('pointerdown',e=>{if(e.target.closest('button'))return;ov.setPointerCapture(e.pointerId);optr.set(e.pointerId,[e.clientX,e.clientY]);od={t:{...ot},p:[e.clientX,e.clientY]};
+  if(optr.size===2){const [a,b]=[...optr.values()];od.d=Math.hypot(a[0]-b[0],a[1]-b[1]);const r=ov.getBoundingClientRect();od.m=[(a[0]+b[0])/2-r.left,(a[1]+b[1])/2-r.top]}
+  const now=Date.now();if(optr.size===1&&now-olast<300){const r=ov.getBoundingClientRect();oZoom(2,e.clientX-r.left,e.clientY-r.top);od={t:{...ot},p:[e.clientX,e.clientY]}}olast=now});
+ov.addEventListener('pointermove',e=>{if(!od||!optr.has(e.pointerId))return;optr.set(e.pointerId,[e.clientX,e.clientY]);
+  if(optr.size===2&&od.d){const [a,b]=[...optr.values()];const k=Math.hypot(a[0]-b[0],a[1]-b[1])/od.d;const s=Math.min(Math.max(od.t.s*k,omMin*0.8),Math.max(omMin*14,1.5));const kk=s/od.t.s;ot={s,x:od.m[0]-(od.m[0]-od.t.x)*kk,y:od.m[1]-(od.m[1]-od.t.y)*kk};oApply();return}
+  ot={s:od.t.s,x:od.t.x+e.clientX-od.p[0],y:od.t.y+e.clientY-od.p[1]};oApply()});
+const oup=e=>{optr.delete(e.pointerId);if(optr.size===1){const v=[...optr.values()][0];od={t:{...ot},p:v}}else if(!optr.size)od=null};
+ov.addEventListener('pointerup',oup);ov.addEventListener('pointercancel',oup);
+const oc=()=>[ov.clientWidth/2,ov.clientHeight/2];
+document.getElementById('oin').onclick=()=>oZoom(1.6,...oc());document.getElementById('oout').onclick=()=>oZoom(1/1.6,...oc());document.getElementById('ofit').onclick=oFit;
+/* ---------- tabs ---------- */
+const tabs=['route','lines','maps','help','rail'];
+function switchTab(t){tabs.forEach(x=>{document.getElementById(x).hidden=x!==t;document.getElementById('t-'+x).setAttribute('aria-selected',x===t)});
+  if(t==='route'&&vb)setVB(vb);if(t==='maps')omShow(omCity,true);if(location.hash.slice(1)!==t)history.replaceState(null,'',t==='route'?location.pathname+location.search:'#'+t)}
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>switchTab(b.dataset.tab));
+window.addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(tabs.includes(h))switchTab(h)});
+/* ---------- boot ---------- */
+let saved={};try{saved=JSON.parse(localStorage.getItem('gzsz-metro')||'{}')||{}}catch(e){}
+recent=(Array.isArray(saved.recent)?saved.recent:[]).filter(r=>Array.isArray(r)&&r[0]!==r[1]);
+if(saved.mode==='few'){mode='few';mb.few.setAttribute('aria-pressed','true');mb.fast.setAttribute('aria-pressed','false')}
+renderLines();renderRail();
+const f0=ST[saved.from]?saved.from:'GZ:体育西路',t0=ST[saved.to]?saved.to:'SZ:福田';
+build(ST[f0].city);mapCity=ST[f0].city;document.querySelectorAll('.citysel button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.city===mapCity));
+sel.from=f0;sel.to=t0;document.getElementById('from').value=`${ST[f0].en} ${ST[f0].zh}`;document.getElementById('to').value=`${ST[t0].en} ${ST[t0].zh}`;
+try{favs=JSON.parse(localStorage.getItem('lin-favs')||'[]')||[]}catch(e){}showFavs();
+try{if(localStorage.getItem('lin-easy')==='1'){easy=true;document.body.classList.add('easy');const eb=document.getElementById('easybtn');eb.setAttribute('aria-pressed','true');eb.textContent='Easy view: On';document.getElementById('mapbtn').hidden=false}}catch(e){}
+showRecent();render();
+const h0=location.hash.slice(1);if(tabs.includes(h0))switchTab(h0);
+}
+</script>
+<div class="updbar" id="updbar" hidden><span>A new version of Lin Express is ready.</span><button type="button" class="btn" id="updgo">Update</button></div>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+var standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
+var ios=/iphone|ipad|ipod/i.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+var hosted=location.protocol==='https:'||location.hostname==='localhost'||location.hostname==='127.0.0.1';
+var canSW=hosted&&('serviceWorker' in navigator);
+var deferred=null;
+function st(msg,ok){var e=$('offst');e.textContent=msg;e.className='offst'+(ok?' ok':'')}
+var IOSTXT='On iPhone or iPad: open this page in Safari, tap the Share button (square with an arrow), then “Add to Home Screen”.';
+function installUI(){
+  var box=$('instbox'),bar=$('instbar');box.innerHTML='';bar.hidden=true;
+  if(standalone||!canSW)return;
+  var hide=localStorage.getItem('lin-insthide')==='1';
+  if(deferred){
+    box.innerHTML='<button type="button" class="btn" id="instgo2">Install Lin Express</button>';
+    $('instgo2').onclick=go;
+    if(!hide){bar.innerHTML='<b>Install Lin Express so it works with no internet.</b><button type="button" class="btn" id="instgo">Install</button><button type="button" class="x" id="instx" aria-label="Hide">×</button>';bar.hidden=false;$('instgo').onclick=go;$('instx').onclick=dismiss}
+  }else if(ios){
+    box.innerHTML='<p class="note">'+IOSTXT+'</p>';
+    if(!hide){bar.innerHTML='<b>Use it offline: tap Share, then “Add to Home Screen”.</b><button type="button" class="x" id="instx" aria-label="Hide">×</button>';bar.hidden=false;$('instx').onclick=dismiss}
+  }else{
+    box.innerHTML='<p class="note">To install: open your browser menu (⋮) and choose “Install app” or “Add to Home screen”. '+IOSTXT+'</p>';
+  }
+}
+function dismiss(){localStorage.setItem('lin-insthide','1');$('instbar').hidden=true}
+function go(){if(!deferred)return;deferred.prompt();deferred.userChoice.finally(function(){deferred=null;installUI()})}
+window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();deferred=e;installUI()});
+window.addEventListener('appinstalled',function(){deferred=null;$('instbar').hidden=true;$('instbox').innerHTML='<p class="note">Installed. Open Lin Express from your home screen.</p>'});
+function check(){
+  if(!('caches' in window))return;
+  caches.match(new URL('index.html',location.href).href).then(function(r){
+    if(r)st('✓ Saved on this device. Lin Express works with no internet'+(standalone?'.':', including from your home screen once installed.'),true);
+    else st('Saving for offline use… keep this page open for a moment while online.',false);
+  });
+}
+installUI();
+if(!canSW){
+  st(location.protocol==='file:'?'You opened a saved copy of the file. It works offline in this browser; for a home-screen app, use the hosted version.':'Offline saving is not available in this viewer. Open the hosted version of Lin Express to install it.',false);
+  return;
+}
+var asked=false;
+function offer(w){$('updbar').hidden=false;$('updgo').onclick=function(){asked=true;w.postMessage('skip')}}
+navigator.serviceWorker.addEventListener('controllerchange',function(){if(asked)location.reload();else check()});
+navigator.serviceWorker.register('sw.js').then(function(reg){
+  if(reg.waiting&&navigator.serviceWorker.controller)offer(reg.waiting);
+  reg.addEventListener('updatefound',function(){var w=reg.installing;if(!w)return;
+    w.addEventListener('statechange',function(){if(w.state==='installed'){if(navigator.serviceWorker.controller)offer(w);check()}})});
+  return navigator.serviceWorker.ready;
+}).then(check).catch(function(){st('Offline saving is not available in this viewer. Open the hosted version of Lin Express to install it.',false)});
+})();
+</script>
+</body>
+</html>

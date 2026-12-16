@@ -1,0 +1,84 @@
+{{Short description|Future Shenzhen Metro line}}
+{{Infobox rail line
+| name        =
+| other_name  = 
+| logo        = {{huge|{{rint|shenzhen|32}}}}
+| logo_width  = 
+| color       = {{rcr|SZM|32}}
+| image       = 
+| caption     =
+| type        = [[Rapid transit]]
+| system      = [[Shenzhen Metro]]
+| status      = Under construction
+| locale      = [[Shenzhen]], [[Guangdong]]
+| start       = {{stl|SZM|Xichong}}
+| end         = {{stl|SZM|Kuichong East}}
+| stations    = 5
+| routes      = 1
+| planopen    = {{start date and age|2028}}
+| owner       = 
+| operator    = SZMC (Shenzhen Metro Group)
+| character   = Underground
+| depot       = 
+| stock       = 
+| linelength  = 9.5km
+| speed       = 80km/h
+| website     =
+| map         = 
+| map_state   = 
+}}
+
+'''Line 32''' of the [[Shenzhen Metro]] is a line under construction, which will run entirely in [[Dapeng New District]] from {{stl|SZM|Xichong}} at the terminus of [[Line 8 (Shenzhen Metro)|Line 8]] to {{stl|SZM|Kuichong East}} for approximately 9.5 kilometers.<ref>{{cite web |script-title=zh:多条地铁规划涉及宝安！深圳市城市轨道交通第五期建设规划公示|url=https://www.sznews.com/news/content/2022-08/27/content_25335361.htm|website=www.sznews.com|date=2022-08-27}}</ref><ref>{{cite web |script-title=zh:深圳地铁五期规划建设13条线路 年底运营里程将破500公里|url=https://new.qq.com/rain/a/20220907A09SOY00.html|website=www.weixin.qq.com|date=2022-09-07}}</ref> Construction began on 8 May 2024, and the line is expected to open in 2028.
+
+==Stations (Phase 1)==
+{| class="wikitable"
+! colspan="2" | Station name
+! rowspan="2" | Connections
+! rowspan="2" | Location
+|-
+! {{small|English}}
+! {{small|Chinese}}
+|- style = "background:#{{rcr|SZM|32}}; height: 2pt"
+| colspan = "7" |
+|-bgcolor="lightgrey"
+| colspan="9" |'''{{rmri|U}} through train to {{stl|SHM|Shenwai Senior Campus}} via Line {{rint|shenzhen|8}}'''
+|-bgcolor="lightgrey"
+|{{stl|SZM|Xichong}}
+|{{large|{{lang|zh-cn|溪涌}}}}
+|{{rint|shenzhen|8}} (through service)
+|rowspan=5|[[Dapeng New District]]
+|-bgcolor="lightgrey"
+|{{stl|SZM|Shandong}}
+|{{large|{{lang|zh-cn|上洞}}}}
+|
+|-bgcolor="lightgrey"
+|{{stl|SZM|Tuyang}}
+|{{large|{{lang|zh-cn|土洋}}}}
+|
+|-bgcolor="lightgrey"
+|{{stl|SZM|Kuichong}}
+|{{large|{{lang|zh-cn|葵涌}}}}
+|
+|-bgcolor="lightgrey"
+|{{stl|SZM|Kuichong East}}
+|{{large|{{lang|zh-cn|葵涌东}}}}
+|
+|- style = "background:#{{rcr|SZM|32}}; height: 2pt"
+| colspan = "7" |
+|}
+
+==History & Route Alignment Schemes==
+Line 32 first appeared in the "Shenzhen Metro Masterplan (2016-2030)" announced on 29 December 2016. In the plan, the line starts from Xiaomeisha station, turns south at Kuichong, passes through Dapeng, Nan'ao and other places before ending at Xinda station, with a total length of 29.4 kilometers. The initial plan is expected to use BYD cloud rail technology to build a straddle monorail line.<ref>{{cite web |script-title=zh:深深圳地铁32号线规划调整 重新增设土洋站|url=http://jt.sz.bendibao.com/news/201787/795549.htm|website=www.jt.sz.bendibao.com|date=2018-07-14|access-date=2022-12-24}}</ref>
+
+On 6 April 2021, construction of the third phase of Line 8 was implemented, extending from Xiaomeisha eastward to Xichong. The starting point of Line 32 was also changed to Xichong station. At the same time, the [[Shenzhen-Huizhou Intercity Railway]] has also added a Dapeng branch line with its terminal at Xinda station, which to a certain extent replaced the Kuichong-Xinda section of the line; this line has also been changed to a horizontal connection line and the distance has been greatly reduced.<ref>{{cite web |script-title=zh:深惠城际大鹏支线铁路工程环境影响报告书征求意见稿信息公开|url=https://www.szmc.net/home/xinwenzhongxin/gongsigonggao/202011/85246.html|website=www.szmc.net|date=2020-11-02|access-date=2022-12-24}}</ref>
+
+On 26 August 2022, the "Shenzhen Metro Phase V Expansion Plan (2023-2028)" was officially announced, and Line 32 has been included in it.<ref>{{cite web |script-title=zh:新增13条地铁！深圳轨道交通第五期规划环评首次公示，速看 |url=http://view.inews.qq.com/a/20220827A031WT00|website=mp.weixin.qq.com|date=2022-08-28}}</ref> There are 2 schemes. Both schemes will start at Xichong and end at Kuichong East. The full underground scheme has a total length of about 9.4 kilometers and 3 stations. The total length of the elevated scheme is about 9.5 kilometers, and there are 5 stations. Except for Xichong station, the others are elevated stations.<ref>{{cite web |script-title=zh:深圳地铁五期规划建设13条线路 年底运营里程将破500公里|url=https://new.qq.com/rain/a/20220907A09SOY00.html|website=www.weixin.qq.com|date=2022-09-07}}</ref>
+
+On 31 October 2023, the Shenzhen Municipal Bureau of Planning and Natural Resources announced the final announcement of the "Shenzhen Rail Transit Line 32 Transportation Detailed Plan (Xichong to Kwai Chung East Section)" (draft). From west to east, it is laid along the main roads such as Yanba Expressway, Kuichong Road and Yan'an Road, with a length of about 9.5 kilometers and 3 stations: Shandong Station, Kuichong Station and Kuichong East Station. The whole line is underground. It shares the Xichong depot, which is under construction with Line 8. The address of the depot is located in the Xichong area, on the north side of the Yanba Expressway, with a land area of about 16 hectares.<ref>{{cite web|title=深圳地铁32号线规划公示，详细站点来了！与深惠、深汕城际线换乘_搜狐网|website=[[Sohu]] |url=https://m.sohu.com/coo/sg/732831313_124752|url-status=live|access-date=2024-06-17|archive-url=https://web.archive.org/web/20231121123957/https://m.sohu.com/coo/sg/732831313_124752|archive-date=2023-11-21}}</ref> On 13 March 2024, Tuyang Station was added between Shandong and Kuichong stations.
+
+==References==
+{{Reflist}}
+{{Shenzhen Metro}}
+
+[[Category:Shenzhen Metro lines]]
+[[Category:Transport infrastructure under construction in China]]

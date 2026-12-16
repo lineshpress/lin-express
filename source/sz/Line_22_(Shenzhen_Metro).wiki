@@ -1,0 +1,142 @@
+{{Short description|Future Shenzhen Metro line}}
+{{Infobox rail line
+| name        =
+| other_name  = 
+| logo        = {{huge|{{rint|shenzhen|22}}}}
+| logo_width  = 
+| color       = {{rcr|SZM|22}}
+| image       = 
+| image_width = 
+| caption     =
+| type        = [[Rapid transit]]
+| system      = [[Shenzhen Metro]]
+| status      = Under construction
+| locale      = [[Shenzhen]], [[Guangdong]]
+| start       = {{stl|SZM|Shangsha}} (Phase 1)<br>Future: {{stl|SZM|Futian Bonded Area South}}
+| end         = {{stl|SZM|Liguang}}
+| stations    = 21 (Phase 1)
+| routes      = 1
+| planopen    = {{start date and age|2028}}
+| operator    = SZMC (Shenzhen Metro Group)
+| character   = Underground
+| depot       = 
+| stock       = 
+| linelength  = 34.2km (Phase 1)
+| speed       = 100km/h
+| website     =
+| map         = 
+| map_state   = 
+}}
+
+'''Line 22''' of the [[Shenzhen Metro]] is an express line under construction, which will connect the districts of [[Futian District|Futian]], [[Longhua District, Shenzhen|Longhua]] and [[Longgang District, Shenzhen|Longgang]] for 38 kilometers and 23 stations.<ref>{{cite web |script-title=zh:多条地铁规划涉及宝安！深圳市城市轨道交通第五期建设规划公示 |url=https://www.sznews.com/news/content/2022-08/27/content_25335361.htm|website=www.sznews.com|date=2022-08-27}}</ref> Construction began on 2 January 2024,<ref>{{cite web|title=深圳轨道交通22号线一期在龙华开工|url=http://www.szlhq.gov.cn/xxgk/xwzx/gzdt/content/post_11083607.html|author=龙华区|website=www.szlhq.gov.cn|date=2024-01-03}}</ref> and the line is expected to open in 2028. The first phase of Line 22 will run from [[Shangsha station|Shangsha]] in [[Futian District]] to Liguang in [[Longhua District, Shenzhen|Longhua District]], with 21 stations and 34.2 kilometers of track.<ref>{{cite web |script-title=zh:新增13条地铁！深圳轨道交通第五期规划环评首次公示，速看|url=http://view.inews.qq.com/a/20220827A031WT00|website=mp.weixin.qq.com|date=2022-08-28}}</ref><ref>{{cite web |script-title=zh:深圳地铁五期规划建设13条线路 年底运营里程将破500公里|url=https://new.qq.com/rain/a/20220907A09SOY00.html|website=new.qq.com|date=2022-09-07}}</ref> The line is proposed to use 6 car type A trains.<ref>{{cite web |script-title=zh:地铁五期13条线路规划公布|url=http://www.sz.gov.cn/cn/ydmh/zwdt/content/post_10089697.html|website=www.sz.gov.cn|date=2022-09-07}}</ref> It is proposed to extend into [[Dongguan]] in long term planning.
+
+[[File:深圳市城市轨道22号线规划方案图.jpg|thumb|Line 22 full alignment (in Chinese)]]
+
+==Stations (Phase 1)==
+{| class="wikitable"
+! colspan="2" | Station name
+! rowspan="2" | Connections
+! rowspan="2" | Location
+|-
+! {{small|English}}
+! {{small|Chinese}}
+|- style = "background:#{{rcr|SZM|22}}; height: 2pt"
+| colspan = "7" |
+|-bgcolor="lightgrey"
+|{{stl|SZM|Shangsha}}
+|{{large|{{lang|zh-cn|上沙}}}}
+|{{rint|shenzhen|7}}
+|rowspan=6|[[Futian District|Futian]]
+|-bgcolor="lightgrey"
+|{{stl|SZM|Xiangmi West}}
+|{{large|{{lang|zh-cn|香蜜西}}}}
+|{{rint|Shenzhen|14|na}} {{rint|Shenzhen|20|na}} 
+|-bgcolor="lightgrey"
+|{{stl|SZM|Hongli West}}
+|{{large|{{lang|zh-cn|红荔西}}}}
+|
+|-bgcolor="lightgrey"
+|{{stl|SZM|Xiangmei North}}
+|{{large|{{lang|zh-cn|香梅北}}}}
+|{{rint|shenzhen|2}} {{rint|shenzhen|8|}}
+|-bgcolor="lightgrey"
+|{{stl|SZM|Meifeng}}
+|{{large|{{lang|zh-cn|梅丰}}}}
+|
+|-bgcolor="lightgrey"
+|{{stl|SZM|Kaifeng}}
+|{{large|{{lang|zh-cn|凯丰}}}}
+|
+|-bgcolor="lightgrey"
+|{{stl|SZM|Minle}}
+|{{large|{{lang|zh-cn|民乐}}}}
+|{{rint|shenzhen|4}}
+|rowspan=6|[[Longhua, Shenzhen|Longhua]]
+|-bgcolor="lightgrey"
+|{{stl|SZM|Hengling}}
+|{{large|{{lang|zh-cn|横岭}}}}
+|
+|-bgcolor="lightgrey"
+|{{stl|SZM|Minzhi}}
+|{{large|{{lang|zh-cn|民治}}}}
+|{{rint|shenzhen|5}}
+|-bgcolor="lightgrey"
+|{{stl|SZM|Minzhi North}}
+|{{large|{{lang|zh-cn|民治北}}}}
+|{{rint|shenzhen|Shenda}}
+|-bgcolor="lightgrey"
+|{{stl|SZM|Yousong}}
+|{{large|{{lang|zh-cn|油松}}}}
+|{{rint|shenzhen|25|na}}
+|-bgcolor="lightgrey"
+|{{stl|SZM|Songhe}}
+|{{large|{{lang|zh-cn|松和}}}}
+|{{rint|shenzhen|27|na}}
+|-bgcolor="lightgrey"
+|{{stl|SZM|Gangtou North}}
+|{{large|{{lang|zh-cn|岗头北}}}}
+|
+|rowspan=2|[[Longgang, Shenzhen|Longgang]]
+|-bgcolor="lightgrey"
+|{{stl|SZM|Fengmen'ao}}
+|{{large|{{lang|zh-cn|风门坳}}}}
+|
+|-bgcolor="lightgrey"
+|[[Guanhu station (Shenzhen Metro)|Guanhu]]
+|{{large|{{lang|zh-cn|观湖}}}}
+|
+|rowspan=7|[[Longhua, Shenzhen|Longhua]]
+|-bgcolor="lightgrey"
+|{{stl|SZM|Luhu}}
+|{{large|{{lang|zh-cn|鹭湖}}}}
+|
+|-bgcolor="lightgrey"
+|{{stl|SZM|Luhu North}}
+|{{large|{{lang|zh-cn|鹭湖北}}}}
+|
+|-bgcolor="lightgrey"
+|{{stl|SZM|Songyuanxia}}
+|{{large|{{lang|zh-cn|松元厦}}}}
+|{{rint|shenzhen|4}}
+|-bgcolor="lightgrey"
+|{{stl|SZM|Guihua}}
+|{{large|{{lang|zh-cn|桂花}}}}
+|
+|-bgcolor="lightgrey"
+|{{stl|SZM|Kukeng}}
+|{{large|{{lang|zh-cn|库坑}}}}
+|
+|-bgcolor="lightgrey"
+|{{stl|SZM|Liguang}}
+|{{large|{{lang|zh-cn|黎光}}}}
+|
+|- style = "background:#{{rcr|SZM|22}}; height: 2pt"
+| colspan = "7" |
+|}
+
+==References==
+{{Reflist}}
+{{Shenzhen Metro}}
+
+[[Category:Shenzhen Metro lines]]
+[[Category:Transport infrastructure under construction in China]]

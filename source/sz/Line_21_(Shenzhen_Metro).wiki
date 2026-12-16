@@ -1,0 +1,86 @@
+{{Short description|Future Shenzhen Metro line}}
+{{Infobox rail line
+| name        = Line 21
+| other_name  = 
+| logo        = <!--{{huge|{{rint|shenzhen|21}}}}-->
+| logo_width  = 
+| color       = {{rcr|SZM|21}}
+| image       =
+| image_width =
+| image_alt   =
+| caption     =
+| type        = [[Rapid transit]]
+| system      = [[Shenzhen Metro]]
+| status      = Under planning
+| locale      = [[Shenzhen]], [[Guangdong]]
+| start       = {{stl|SZM|Aobei}} (Phase 1)<br>Future: {{stl|SZM|Qianbao}}
+| end         = {{stl|SZM|Longyuan}} (Phase 1)<br>Future: {{stl|SZM|Jikeng}}
+| stations    = 6 (Phase 1)
+| routes      = 1
+| daily_ridership   = 
+| open        = 
+| close       = 
+| owner       = 
+| operator    = SZMC (Shenzhen Metro Group)
+| character   = Underground
+| depot       = 
+| stock       = 
+| linelength  = 12.5km (Phase 1)
+| tracklength = 
+| tracks     = 
+| gauge       = 
+| electrification          = 
+| elevation   = 
+| speed       = 120km/h
+| website     =
+| map         = 
+| map_state   = 
+}}
+
+'''Line 21''' of the [[Shenzhen Metro]] is an express line under planning, which will connect across [[Shenzhen]] through the districts of [[Nanshan District, Shenzhen|Nanshan]], [[Longhua District, Shenzhen|Longhua]] and [[Longgang District, Shenzhen|Longgang]] for 66 kilometers and 26 stations.<ref>{{cite web |script-title=zh:多条地铁规划涉及宝安！深圳市城市轨道交通第五期建设规划公示 |url=https://www.sznews.com/news/content/2022-08/27/content_25335361.htm|website=www.sznews.com|date=2022-08-27}}</ref> The first phase of Line 21 originally entered Phase V planning in September 2022, and will run from {{stl|SZM|Aobei}} to Longyuan in [[Longgang District, Shenzhen|Longgang District]], with 6 stations and 12.5 kilometers of track,<ref>{{cite web |script-title=zh:新增13条地铁！深圳轨道交通第五期规划环评首次公示，速看 |url=http://view.inews.qq.com/a/20220827A031WT00|website=mp.weixin.qq.com|date=2022-08-28}}</ref><ref>{{cite web |script-title=zh:深圳地铁五期规划建设13条线路 年底运营里程将破500公里|url=https://new.qq.com/rain/a/20220907A09SOY00.html|website=new.qq.com|date=2022-09-07}}</ref> however planning has been put on hold since 31 March 2023. The line is proposed to use 8 car type A trains.<ref>{{cite web |script-title=zh:地铁五期13条线路规划公布|url=http://www.sz.gov.cn/cn/ydmh/zwdt/content/post_10089697.html|website=www.sz.gov.cn|date=2022-09-07}}</ref>
+
+==Stations (Phase 1)==
+{| class="wikitable"
+! colspan="2" | Station name
+! rowspan="2" | Connections
+! rowspan="2" | Location
+|-
+! {{small|English}}
+! {{small|Chinese}}
+|- style = "background:#{{rcr|SZM|21}}; height: 2pt"
+| colspan = "7" |
+|-bgcolor="lightgrey"
+|{{stl|SZM|Aobei}}
+|{{large|{{lang|zh-cn|坳背}}}}
+|{{rint|shenzhen|14}}
+|rowspan=6|[[Longgang District, Shenzhen|Longgang]]
+|-bgcolor="lightgrey"
+|{{stl|SZM|Universiade University Town}}
+|{{large|{{lang|zh-cn|大运大学城}}}}
+|
+|-bgcolor="lightgrey"
+|{{stl|SZM|Universiade North}}
+|{{large|{{lang|zh-cn|大运北}}}}
+|
+|-bgcolor="lightgrey"
+|{{stl|SZM|Huanggekeng}}
+|{{large|{{lang|zh-cn|黄阁坑}}}}
+|{{rint|shenzhen|10|na}} {{rint|shenzhen|16}}
+|-bgcolor="lightgrey"
+|{{stl|SZM|Longcheng}}
+|{{large|{{lang|zh-cn|龙城}}}}
+|
+|-bgcolor="lightgrey"
+|{{stl|SZM|Longyuan}}
+|{{large|{{lang|zh-cn|龙园}}}}
+|{{rint|shenzhen|16}}
+|- style = "background:#{{rcr|SZM|21}}; height: 2pt"
+| colspan = "7" |
+|}
+
+==References==
+{{Reflist}}
+{{Shenzhen Metro}}
+
+[[Category:Shenzhen Metro lines]]
+[[Category:Transport infrastructure under construction in China]]
