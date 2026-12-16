@@ -123,9 +123,24 @@ for s in RL.RAIL:
     fill_missing(ids)
     LINES.append(dict(id=s['id'], city='R', name=s['name'], color=RAILCOL.get(s['trains'], '#555'), st=ids, kind='rail',
                       trains=s['trains'], every=s['every'], speed=s['speed'], rate=s['rate'], **({'note': s['note']} if s.get('note') else {})))
+# ---------- ferries, bridge buses, Macau peninsula bus/taxi ----------
+MODECOL = {'ferry': '#1d6fb8', 'bus': '#c99a00'}
+for sid, (en, zh, city, ll, bd, al) in RL.TERM.items():
+    ST[sid] = dict(id=sid, en=en, zh=zh, ll=ll, lines=[], city=city, kind='rail', board=bd, alight=al)
+for id_, name, mode, every, mins, fare, ids, note in RL.BOATBUS:
+    for i in ids: ST[i]['lines'].append(id_); ST[i].setdefault('term', mode)
+    LINES.append(dict(id=id_, city='R', name=name, color=MODECOL[mode], st=ids, kind='rail', mode=mode,
+                      trains='Ferry' if mode == 'ferry' else 'Bus', every=every, mins=mins, speed=40, rate=0, fare=fare, note=note))
+mc = []
+for sid, en, zh, ll in RL.MOCITY:
+    if sid not in ST: ST[sid] = dict(id=sid, en=en, zh=zh, ll=ll, lines=[], city='MO')
+    ST[sid]['lines'].append('MOCITY'); mc.append(sid)
+LINES.append(dict(id='MOCITY', city='MO', name='Macau bus or taxi', color='#8a8f9c', st=mc, kind='bus',
+                  note='The light rail does not reach the Macau peninsula yet. Buses cost MOP 6 (Macau Pass or exact cash); a taxi across the peninsula is about MOP 40–80.'))
+
 # board / alight times (security, ticket and ID checks; immigration at West Kowloon)
 for sid, s in ST.items():
-    if s.get('kind') == 'rail':
+    if s.get('kind') == 'rail' and 'board' not in s:
         s['board'], s['alight'] = (40, 25) if sid == 'R:香港西九龍' else (22, 10) if s.get('big') else (15, 7)
 
 # ---------- links ----------
@@ -140,7 +155,7 @@ MANUAL = [('R:深圳', 'SZ:罗湖', 4), ('R:深圳机场', 'SZ:机场', 8), ('R:
 for a, b, m in MANUAL:
     if a != b: link(a, b, m, 'rail')
 metro = [s for s in ST.values() if s.get('kind') != 'rail']
-for r in [s for s in ST.values() if s.get('kind') == 'rail']:
+for r in [s for s in ST.values() if s.get('kind') == 'rail' and not s.get('term')]:
     z = r['zh']
     for s in metro:
         names = {z, z + '站', z + '火车站', z + '站站'}
@@ -167,7 +182,11 @@ for s in ST.values():
     s.setdefault('al', [])
     if s.get('kind') == 'rail': s['al'] = s['al'] + [s['en'] + ' railway', s['en'] + ' station']
 for sid, al in {'HK:機場': ['hong kong airport', 'hkia', 'chek lap kok'], 'MO:機場': ['macau airport'], 'R:珠海机场': ['zhuhai airport'],
-                'HK:中環': ['central hk'], 'R:香港西九龍': ['west kowloon', 'hong kong high speed rail', 'xrl'],
+                'HK:中環': ['central hk'], 'T:港澳碼頭': ['macau ferry', 'turbojet', 'shun tak', 'hong kong macau ferry'], 'T:外港碼頭': ['outer harbour', 'macau ferry terminal'],
+                'T:氹仔客運碼頭': ['taipa ferry', 'cotai water jet'], 'T:蛇口邮轮中心': ['shekou ferry', 'shekou port', 'shekou cruise'],
+                'T:香港口岸': ['hzmb', 'bridge bus', 'hong kong port', 'hzmb hong kong'], 'T:珠海口岸': ['hzmb zhuhai', 'zhuhai port'],
+                'T:澳門口岸': ['hzmb macau', 'macau port'], 'MO:關閘': ['barrier gate', 'portas do cerco', 'gongbei', 'border gate'],
+                'MO:新馬路': ['senado square', 'largo do senado', 'macau city centre', 'ruins of st pauls'], 'R:香港西九龍': ['west kowloon', 'hong kong high speed rail', 'xrl'],
                 'HK:羅湖': ['lo wu border', 'luohu border'], 'HK:落馬洲': ['lok ma chau border', 'futian border'],
                 'R:珠海': ['gongbei', 'gongbei border', 'zhuhai station'], 'MO:橫琴': ['hengqin port', 'hengqin border'],
                 'HK:迪士尼': ['disneyland'], 'HK:海洋公園': ['ocean park']}.items():
@@ -189,7 +208,16 @@ for l in LINES:
         if hav(p[k - 1], p[k + 1]) + 3 < max(hav(p[k - 1], p[k]), hav(p[k], p[k + 1])):
             warn.append(f"{l['id']}: {l['st'][k]} looks out of order")
 est = [s['id'] for s in ST.values() if s.get('est')]
-out = dict(stations=list(ST.values()), lines=LINES, links=LINKS, cities=CITIES)
+import places as PL
+PLACES = [list(p) for p in PL.PLACES if p[2] in ST]
+assert len(PLACES) == len(PL.PLACES), [p for p in PL.PLACES if p[2] not in ST]
+EX = json.load(open(B + 'exits_cache.json')) if os.path.exists(B + 'exits_cache.json') else {}
+def _cx(t):
+    t = re.sub(r'\(\s*\)', '', t); t = re.sub(r'(\s*,\s*)+', ', ', t); t = re.sub(r'\s+', ' ', t)
+    return t.strip(' ,;')
+EXITS = {k: [[c, _cx(t)] for c, t in v if len(_cx(t)) >= 3 and not re.match(r'^(\d+px)+$|^reserved$', _cx(t), re.I)] for k, v in EX.items() if v and k in ST}
+EXITS = {k: v for k, v in EXITS.items() if v}
+out = dict(stations=list(ST.values()), lines=LINES, links=LINKS, cities=CITIES, places=PLACES, exits=EXITS)
 json.dump(out, open(B + 'data_region.json', 'w'), ensure_ascii=False, separators=(',', ':'))
 print(f"{len(ST)} stations, {len(LINES)} lines, {len(LINKS)} links, {len(est)} estimated positions")
 print('estimated:', ' '.join(est))

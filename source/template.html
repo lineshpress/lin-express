@@ -11,6 +11,7 @@
 <meta name="apple-mobile-web-app-title" content="Lin Express">
 <!--PWA--><link rel="apple-touch-icon" href="/*ICON*/">
 <link rel="icon" href="/*ICON*/">
+<script>try{document.documentElement.dataset.look=localStorage.getItem('lin-look')||'mix'}catch(e){document.documentElement.dataset.look='mix'}</script>
 <style>
 :root{--ld0:#ffffff;--ld1:#15171c;--ld2:#5b616e;--ld3:#e3e5ea;--ld4:#f4f5f7;--ld5:#1a73e8;--ld6:transparent;--ld7:#f7f7f5;--ld8:#9a5b00}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]){--ld0:#121418;--ld1:#eceef2;--ld2:#9aa1ad;--ld3:#2a2e36;--ld4:#1b1e24;--ld5:#7ab4ff;--ld6:#3a3e47;--ld7:#0e1014;--ld8:#f0b357}}
@@ -100,7 +101,7 @@ details.stops ol{margin:4px 0 0;padding-left:20px;color:var(--mute)}
 .lbl{fill:var(--ink);paint-order:stroke;stroke:var(--ld7);stroke-linejoin:round;pointer-events:none}
 .lbl.major{font-weight:700}
 .lbl.hid{display:none}
-.far .stn.m{display:none}.ln-path.rl{stroke-dasharray:none;opacity:.9}.lbl.r{font-style:italic}
+.far .stn.m{display:none}.ln-path.dash{stroke-dasharray:4 3;stroke-linecap:butt}.ln-path.rl{stroke-dasharray:none;opacity:.9}.lbl.r{font-style:italic}
 .chip.rail{background:var(--ink);color:var(--bg)}
 .mapbar .citysel{max-width:calc(100% - 4px);overflow-x:auto;scrollbar-width:none}.mapbar .citysel::-webkit-scrollbar{display:none}
 .citytabs{max-width:100%;overflow-x:auto;scrollbar-width:thin}
@@ -115,6 +116,16 @@ details.stops ol{margin:4px 0 0;padding-left:20px;color:var(--mute)}
 .viewer{background:#fff;cursor:grab}.viewer img{position:absolute;left:0;top:0;transform-origin:0 0;user-select:none;-webkit-user-drag:none;max-width:none;pointer-events:none}
 .tools{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
 .tools .btn{min-height:44px}
+.when{gap:8px;align-items:center}.when input{font:inherit;font-size:17px;padding:6px 10px;border:2px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);min-height:40px}
+.times{margin:0 0 12px;font-size:15px}.times summary{cursor:pointer;color:var(--focus);padding:4px 0;min-height:32px}.times ol{list-style:none;margin:4px 0 0;padding:0}.times li{display:flex;gap:10px;padding:3px 0}.times li b{min-width:48px;font-variant-numeric:tabular-nums}
+.clock{font-size:17px;margin:2px 0 10px}.clock b{font-variant-numeric:tabular-nums}
+details.exits{margin-top:8px;font-size:15px}details.exits summary{cursor:pointer;color:var(--focus);padding:6px 0;min-height:36px;font-weight:600}
+details.exits ul{list-style:none;margin:4px 0 0;padding:0}details.exits li{display:flex;gap:10px;padding:4px 0;border-top:1px solid var(--line)}details.exits li b{min-width:34px;text-align:center;background:#f3d03e;color:#111;border-radius:6px;padding:0 4px;height:fit-content}details.exits li.hit{font-weight:700}
+.placehit{font-size:16px;margin:6px 0}.placehit b.ex{background:#f3d03e;color:#111;border-radius:6px;padding:0 6px}
+.sug .pl{color:var(--mute);font-size:14px}
+.pay{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));margin:0 0 10px}.pay>div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px}.pay h3{margin:4px 0 6px;font-size:17px}.pay h3 .zh{color:var(--mute);font-weight:500}.pay p{margin:0 0 6px;font-size:15px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#1d2330;color:#fff;padding:10px 18px;border-radius:999px;z-index:99;font-size:16px}
+.sharebox textarea{width:100%;min-height:220px;font:inherit;font-size:15px;padding:10px;border-radius:10px;border:2px solid var(--line);background:var(--card);color:var(--ink)}
 .warnbox{border:2px solid #e0a000;background:var(--card);border-radius:10px;padding:10px 12px;margin:10px 0;font-size:15px}
 .warnbox b:first-child{color:#c07a00}
 .instbar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;margin:0 0 12px;font-size:15px}
@@ -132,6 +143,11 @@ details.stops ol{margin:4px 0 0;padding-left:20px;color:var(--mute)}
 .panel{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px;display:grid;gap:8px;font-size:14px}
 .panel .row button{min-height:40px}
 .linkbtn{border:0;background:none;color:var(--focus);cursor:pointer;padding:6px 0;min-height:36px;font-size:14px;text-align:left}
+.looks{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:10px;margin-bottom:26px}
+.looks button{text-align:left;border:1.5px solid var(--line);background:var(--bg);border-radius:14px;padding:12px;cursor:pointer;display:grid;gap:4px;color:var(--ink)}
+.looks button[aria-pressed=true]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.looks b{font-size:17px}.looks button>span:last-child{font-size:14px;color:var(--mute)}
+.looks .sw{display:flex;height:34px;border-radius:9px;overflow:hidden;margin-bottom:4px;border:1px solid var(--line)}.looks .sw i{flex:1}
 /* easy cards */
 .ecard{border:2px solid var(--line);border-radius:16px;padding:18px;background:var(--bg)}
 .ecard .num{font-size:15px;color:var(--mute);font-weight:700}
@@ -210,6 +226,8 @@ h2{font-size:clamp(22px,2.6vw,30px);line-height:1.1;margin:4px 0 6px}
 footer{border-top:1px solid var(--line);color:var(--mute);font-size:13px;padding:16px max(16px,4vw) 30px;max-width:1400px;margin:0 auto}
 .empty{color:var(--mute);padding:18px 4px}
 .warn{color:var(--ld8)}
+/*FONTS*/
+/*LOOKS*/
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
@@ -235,12 +253,13 @@ footer{border-top:1px solid var(--line);color:var(--mute);font-size:13px;padding
     <div>
       <form class="form" id="f" autocomplete="off">
         <div class="pair"><div class="fields">
-        <div class="field from"><label for="from">From — your station <button type="button" class="linkbtn" id="near" style="float:right;padding:0;min-height:0">Nearest station to me</button></label><span class="dot"></span><input id="from" placeholder="Station name, e.g. Tiyu Xilu or 体育西路" enterkeyhint="next"><button type="button" class="clr" data-clr="from" aria-label="Clear start">×</button></div>
-        <div class="field to"><label for="to">To — destination</label><span class="dot"></span><input id="to" placeholder="Station or city, e.g. Shenzhen North, Zhuhai, 中環" enterkeyhint="go"><button type="button" class="clr" data-clr="to" aria-label="Clear destination">×</button></div>
+        <div class="field from"><label for="from">From — your station <button type="button" class="linkbtn" id="near" style="float:right;padding:0;min-height:0">Nearest station to me</button></label><span class="dot"></span><input id="from" placeholder="Station or place, e.g. Tiyu Xilu, 体育西路, Canton Tower" enterkeyhint="next"><button type="button" class="clr" data-clr="from" aria-label="Clear start">×</button></div>
+        <div class="field to"><label for="to">To — destination</label><span class="dot"></span><input id="to" placeholder="Station, place or city, e.g. Disneyland, Zhuhai, 中環" enterkeyhint="go"><button type="button" class="clr" data-clr="to" aria-label="Clear destination">×</button></div>
         </div><button type="button" class="swap" id="swap" aria-label="Swap start and destination" title="Swap">⇅</button></div>
         <div class="row">
           <div class="seg" role="group" aria-label="Route preference"><button type="button" id="m-fast" aria-pressed="true">Fastest</button><button type="button" id="m-few" aria-pressed="false">Fewer changes</button></div>
         </div>
+        <div class="row when"><div class="seg" role="group" aria-label="When" id="whenseg"><button type="button" data-w="now" aria-pressed="true">Leave now</button><button type="button" data-w="dep" aria-pressed="false">Leave at</button><button type="button" data-w="arr" aria-pressed="false">Arrive by</button></div><input type="time" id="wt" aria-label="Time" hidden></div>
         <div class="favs" id="favs"></div>
         <div id="favpanel"></div>
         <div class="recent" id="recent"></div>
@@ -276,6 +295,21 @@ footer{border-top:1px solid var(--line);color:var(--mute);font-size:13px;padding
 </section>
 
 <section id="help" hidden>
+  <h2>Appearance</h2>
+  <p class="lead">Choose the look you find most comfortable. Light and dark follow the buttons at the top.</p>
+  <div class="looks" id="looks" role="group" aria-label="Look"></div>
+  <h2>Paying for the metro, trains and ferries</h2>
+  <p class="lead">Each city has its own system. Set up Alipay or WeChat Pay with your bank card before you travel: the mainland ride codes live inside them.</p>
+  <div class="pay" id="pay">
+    <div><h3>Guangzhou · Foshan <span class="zh">广州 · 佛山</span></h3><p>In Alipay or WeChat, search <b>广州地铁</b> and open the <b>乘车码</b> (ride code). Scan it at the gate going in and coming out. One code covers the Guangzhou and Foshan metros and the Guangfo line. Ticket machines sell single tickets (cash or QR payment). The 岭南通 Lingnan Pass card also works.</p></div>
+    <div><h3>Shenzhen <span class="zh">深圳</span></h3><p>Search <b>深圳地铁</b> or <b>深圳通</b> in Alipay or WeChat for the Shenzhen ride code. It is a different code from Guangzhou's. Many gates also take tap-to-pay bank cards: look for the card symbol on the gate.</p></div>
+    <div><h3>Dongguan <span class="zh">东莞</span></h3><p>Search <b>东莞通</b> in Alipay or WeChat for the Dongguan ride code, or buy a single ticket from a machine.</p></div>
+    <div><h3>Hong Kong <span class="zh">香港</span></h3><p>Tap an <b>Octopus</b> card (sold at MTR customer service; also available in Apple Wallet), or tap a contactless Visa, Mastercard or UnionPay card at the gates. Single tickets are sold at machines. Trips to Lo Wu and Lok Ma Chau cost more.</p></div>
+    <div><h3>Macau <span class="zh">澳門</span></h3><p>Light rail: tap a <b>Macau Pass</b> card or buy a single ticket at the machines. Buses cost MOP 6: pay with Macau Pass or exact coins (no change given). Hong Kong dollars are accepted almost everywhere at about 1:1.</p></div>
+    <div><h3>Trains <span class="zh">火车</span></h3><p>Book in the <b>Railway 12306</b> app (English available). Register with your passport: the passport is your ticket at the gate. For West Kowloon you can also buy at the MTR high-speed rail counters or website.</p></div>
+    <div><h3>Ferries and the bridge bus <span class="zh">船 · 巴士</span></h3><p>Buy ferry tickets at the terminal counters or the ferry company's website. Bridge shuttle bus tickets (港珠澳大桥穿梭巴士) are sold at the bridge port, by card or cash.</p></div>
+  </div>
+  <ul class="tips"><li>Open the ride code before you go underground: it needs a signal for a few seconds to load.</li><li>You pay again for each city's metro and at each border: there is no single ticket for the whole region.</li></ul>
   <h2>Ask for help</h2>
   <p class="lead">Show the screen to station staff or anyone nearby. It asks, in Chinese, how to get to your destination.</p>
   <div class="tools"><button type="button" class="btn" id="staffbtn2">Show “How do I get to …?” card</button></div>
@@ -342,13 +376,15 @@ const chip=id=>{const l=LN[id];return `<span class="chip" style="background:${l.
 const chipsFor=s=>{const seen=new Set();return '<span class="chips">'+s.lines.filter(id=>{const k=short(LN[id]);if(seen.has(k))return false;seen.add(k);return true}).map(chip).join('')+'</span>'};
 const sname=s=>`${esc(s.en)} <span class="zh">${esc(s.zh)}</span>`;
 const placeOf=s=>`${CITY[s.city]||''} ${CZ[s.city]||''}`;
-const rname=s=>s.kind==='rail'?`${s.en} railway station`:s.en;
+const rname=s=>s.kind==='rail'&&!s.term?`${s.en} railway station`:s.en;
 for(const s of D.stations){s.k=[norm(s.en),s.py||'',...(s.al||[]).map(norm)]}
+const PLACES=(D.places||[]).map(([en,zh,id,w,ex])=>({en,zh,id,ex,k:[norm(en),...String(w||'').split(/\s+/).filter(Boolean).map(norm)].filter(Boolean)}));
+const EXITS=D.exits||{};
 /* ---------- timing model ---------- */
 const SPEED={GZ3:58,GZ3N:60,GZ14:66,GZ14B:66,GZ21:66,GZ18:110,GZ22:105,SZ11:66,SZ14:70,GZAPM:24,GZ9:48,GZ4:52,GZ13:50,SZ13:50,SZ16:48,SZ20:50,SZ10:48,SZ6:50,
-  HKAEL:85,HKEAL:52,HKEALB:52,HKTML:45,HKTCL:55,HKDRL:40,MOTPL:32,MOSPV:28,MOHQL:30,DG1:60,DG2:55,FS2:45,FS3:50};
+  HKAEL:85,HKEAL:52,HKEALB:52,HKTML:45,HKTCL:55,HKDRL:40,MOTPL:32,MOSPV:28,MOHQL:30,MOCITY:16,DG1:60,DG2:55,FS2:45,FS3:50};
 const hav=(a,b)=>{const R=6371,t=Math.PI/180,dl=(b[0]-a[0])*t,dn=(b[1]-a[1])*t;const h=Math.sin(dl/2)**2+Math.cos(a[0]*t)*Math.cos(b[0]*t)*Math.sin(dn/2)**2;return 2*R*Math.asin(Math.sqrt(h))};
-const hopT=(l,a,b)=>{const d=hav(ST[a].ll,ST[b].ll);if(isRail(l))return d*1.15/l.speed*60+1.5;const dd=Math.min(Math.max(d*1.05,0.6),30);return dd/(SPEED[l.id]||(l.kind==='tram'?20:45))*60+0.5};
+const hopT=(l,a,b)=>{if(l.mins)return l.mins;const d=hav(ST[a].ll,ST[b].ll);if(isRail(l))return d*1.15/l.speed*60+1.5;const dd=Math.min(Math.max(d*1.05,0.6),30);return dd/(SPEED[l.id]||(l.kind==='tram'?20:45))*60+0.5};
 const WAIT=3.5,XFER=4.5,RAILX=12;
 const waitOf=l=>isRail(l)?l.every/2:2.5;
 /* ---------- one graph for every line, train and walking link ---------- */
@@ -409,17 +445,20 @@ const viaText=t=>{const r=railLegs(t);if(r.length){const L=LN[r[0].line],a=ST[L.
 const fmt=t=>{t=Math.round(t);return t<60?`${t} min`:`${Math.floor(t/60)} h ${String(t%60).padStart(2,'0')} min`};
 const legKm=lg=>{const L=LN[lg.line];let d=0;for(let i=1;i<lg.idx.length;i++)d+=hav(ST[L.st[lg.idx[i-1]]].ll,ST[L.st[lg.idx[i]]].ll)*1.05;return d};
 const mscale=km=>km<=4?2:km<=12?2+Math.ceil((km-4)/4):km<=24?4+Math.ceil((km-12)/6):6+Math.ceil((km-24)/8);
-const FSYS=l=>isRail(l)?'rail':l.kind==='tram'?'tram':({GZ:'GZ',FS:'GZ',SZ:'SZ',DG:'DG',HK:'HK',MO:'MO'})[l.city];
-const railFare=lg=>{const L=LN[lg.line],hk=[L.st[lg.idx[0]],L.st[lg.idx[lg.idx.length-1]]].includes('R:香港西九龍');return Math.max(10,Math.round(legKm(lg)*1.1*(hk?L.rate:Math.min(L.rate,0.7))/5)*5)};
+const FSYS=l=>isRail(l)?(l.mode||'rail'):l.kind==='bus'?'mobus':l.kind==='tram'?'tram':({GZ:'GZ',FS:'GZ',SZ:'SZ',DG:'DG',HK:'HK',MO:'MO'})[l.city];
+const railFare=lg=>{const L=LN[lg.line];if(L.fare)return L.fare;const hk=[L.st[lg.idx[0]],L.st[lg.idx[lg.idx.length-1]]].includes('R:香港西九龍');return '¥'+Math.max(10,Math.round(legKm(lg)*1.1*(hk?L.rate:Math.min(L.rate,0.7))/5)*5)+' (2nd class)'};
+const MODE={train:{n:'train',N:'Train',ic:'🚄',to:'Train that stops at · 到',zh:'火车'},ferry:{n:'ferry',N:'Ferry',ic:'⛴',to:'Ferry to · 往',zh:'船'},bus:{n:'bridge shuttle bus',N:'Bridge bus',ic:'🚌',to:'Shuttle bus to · 往',zh:'港珠澳大桥穿梭巴士'}};
+const MD=L=>MODE[L.mode||'train'];
 function fareText(tr){
   const parts=[];let g=null;
   for(const lg of tr.legs){if(!lg.line){if(lg.kind!=='walk')g=null;continue}const L=LN[lg.line],sys=FSYS(L);
-    if(sys==='rail'){parts.push({sys,v:railFare(lg)});g=null;continue}
+    if(isRail(L)){parts.push({sys,v:railFare(lg)});g=null;continue}
+    if(sys==='mobus'){parts.push({sys,v:'MOP 6'});g=null;continue}
     if(g&&g.sys===sys){g.km+=legKm(lg);g.stops+=lg.idx.length-1;g.ids.push(L.id);g.end=L.st[lg.idx[lg.idx.length-1]]}
     else{g={sys,km:legKm(lg),stops:lg.idx.length-1,ids:[L.id],start:L.st[lg.idx[0]],end:L.st[lg.idx[lg.idx.length-1]]};parts.push(g)}}
-  const NM={GZ:'Guangzhou/Foshan metro',SZ:'Shenzhen metro',DG:'Dongguan metro',HK:'MTR',MO:'Macau LRT',tram:'tram',rail:'train'};
+  const NM={GZ:'Guangzhou/Foshan metro',SZ:'Shenzhen metro',DG:'Dongguan metro',HK:'MTR',MO:'Macau LRT',tram:'tram',rail:'train',ferry:'ferry',bus:'bridge bus',mobus:'Macau bus'};
   return parts.map(p=>{let v;
-    if(p.sys==='rail')v=`¥${p.v} (2nd class)`;else if(p.sys==='tram')v='¥2';
+    if(['rail','ferry','bus','mobus'].includes(p.sys))v=p.v;else if(p.sys==='tram')v='¥2';
     else if(p.sys==='HK'){const border=['HK:羅湖','HK:落馬洲'].includes(p.start)||['HK:羅湖','HK:落馬洲'].includes(p.end);let h=p.ids.includes('HKAEL')?(p.km>20?115:70):Math.round(5+0.7*p.km);if(border)h=Math.max(h,40);v=`HK$${h}`}
     else if(p.sys==='MO')v=`MOP ${p.stops<=3?6:p.stops<=6?8:10}`;
     else v=`¥${mscale(p.km)}${p.ids.some(x=>x==='GZ18'||x==='GZ22')?' (Lines 18/22 cost more)':''}`;
@@ -427,8 +466,45 @@ function fareText(tr){
 }
 const metroSign=s=>s.city==='HK'?'港鐵 MTR':s.city==='MO'?'輕軌 LRT':s.lines.some(id=>LN[id]&&LN[id].kind==='tram')&&!s.lines.some(id=>LN[id]&&LN[id].kind==='metro')?'有轨电车 Tram':'地铁 Metro';
 const stZh=s=>/站$/.test(s.zh)?s.zh:s.zh+'站';
-function lateHTML(){const d=new Date(),h=d.getHours()+d.getMinutes()/60;
-  if(h>=22||h<6)return `<div class="warnbox"><b>⚠ It's ${h>=22?'late':'early'}.</b> Metros run roughly from 6:00 until about 23:00–00:00 (last trains leave the ends of each line earlier), and most trains stop running before midnight. 末班车 means “last train”, 首班车 “first train”.</div>`;return ''}
+/* ---------- station exits ---------- */
+function placeExit(id,place){const ex=EXITS[id];if(!ex||!place)return null;if(place.ex&&place.id===id){const h=ex.find(e=>e[0]===place.ex);if(h)return h}
+  const keys=[place.en.split(/[\/(]/)[0],...place.en.split(/\s*\/\s*/)].map(norm).filter(k=>k.length>3);
+  return ex.find(([c,t])=>keys.some(k=>norm(t).includes(k)))||null}
+function exitsHTML(id,place){const ex=EXITS[id];const hit=placeExit(id,place);
+  const ph=place?`<p class="placehit">📍 For <b>${esc(place.en)} ${esc(place.zh)}</b>${hit?`: use exit <b class="ex">${esc(hit[0])}</b>.`:': ask at the exit map in the station (出口 Exit).'}</p>`:'';
+  if(!ex)return ph;
+  return ph+`<details class="exits"${hit?' open':''}><summary>Which exit? 出口 (${ex.length})</summary><ul>${ex.map(([c,t])=>`<li class="${hit&&hit[0]===c?'hit':''}"><b>${esc(c)}</b><span>${esc(t)}</span></li>`).join('')}</ul></details>`}
+/* ---------- service hours (typical first and last departures) ---------- */
+const SVC={GZ:[6,23],FS:[6,23],SZ:[6.5,23],DG:[6.5,23],HK:[6,24.75],MO:[6.5,23.25],tram:[7,22],rail:[6.5,23],mobus:[6,24],
+  HZMBZ:[0,24],HZMBM:[0,24],FHKMO:[7,24],FHKTP:[7.5,22.5],FSKMO:[9.5,19.5]};
+const BSVC={'HK:羅湖|SZ:罗湖':[6.5,24,'Lo Wu / Luohu'],'HK:落馬洲|SZ:福田口岸':[6.5,22.5,'Lok Ma Chau / Futian'],'R:珠海|MO:關閘':[6,25,'Gongbei / Barrier Gate'],'R:横琴|MO:橫琴':[0,24,'Hengqin']};
+const svcOf=L=>SVC[L.id]||(isRail(L)?SVC.rail:L.kind==='bus'?SVC.mobus:L.kind==='tram'?SVC.tram:SVC[L.city]||[6,23]);
+const hh=h=>{const m=Math.round(h*60)%1440;return `${Math.floor(m/60)}:${String(m%60).padStart(2,'0')}`};
+const svcTxt=w=>w[0]===0&&w[1]>=24?'runs all day and night':`first about ${hh(w[0])}, last about ${hh(w[1])}`;
+const inWin=(m,w)=>{if(w[0]===0&&w[1]>=24)return true;m=((m%1440)+1440)%1440;return (m>=w[0]*60&&m<=w[1]*60)||(m+1440<=w[1]*60)};
+const clk=m=>{m=((Math.round(m)%1440)+1440)%1440;return `${String(Math.floor(m/60)).padStart(2,'0')}:${String(m%60).padStart(2,'0')}`};
+/* when each leg starts, spreading waits and station time over the trip estimate */
+function timeline(tr){const pre=[],post=[];let prevRide=false;
+  tr.legs.forEach((l,i)=>{let p=0,q=0;
+    if(l.line){const L=LN[l.line];if(isRail(L)){const a=ST[L.st[l.idx[0]]];p=(a.board||20)+L.every/2;q=ST[L.st[l.idx[l.idx.length-1]]].alight||5}else p=prevRide?4.5:2.5;prevRide=true}
+    else prevRide=false;pre.push(p);post.push(q)});
+  const rides=tr.legs.reduce((s,l)=>s+l.t,0),extra=pre.reduce((a,b)=>a+b,0)+post.reduce((a,b)=>a+b,0),k=extra>0?Math.max(tr.t-rides,0)/extra:0;
+  let t=0;return tr.legs.map((l,i)=>{t+=pre[i]*k;const at=t;t+=l.t;const end=t;t+=post[i]*k;return {leg:l,at,end}})}
+let whenMode='now',whenT='';
+function startMin(tr){const d=new Date(),now=d.getHours()*60+d.getMinutes();if(whenMode==='now'||!whenT)return now;
+  const [h,m]=whenT.split(':').map(Number),t=h*60+m;return whenMode==='dep'?t:t-tr.t-Math.max(5,Math.round(tr.t*0.1))}
+function svcWarn(tr,t0){const out=[];
+  for(const x of timeline(tr)){const l=x.leg,m=t0+x.at;
+    if(l.line){const L=LN[l.line],w=svcOf(L);if(!inWin(m,w)){const mm=((m%1440)+1440)%1440,late=mm>=w[0]*60||mm<4*60;
+      const nm=isRail(L)?(L.mode?MD(L).n:'train')+' from '+ST[L.st[l.idx[0]]].en:L.name+(L.kind==='bus'?'':' at '+ST[L.st[l.idx[0]]].en);
+      out.push(`You would reach ${isRail(L)?'the ':''}<b>${esc(nm)}</b> at about <b>${clk(m)}</b>, ${late?'after the last':'before the first'} departure (${svcTxt(w)}).`)}}
+    else if(l.kind==='border'){const b=BSVC[l.from+'|'+l.to]||BSVC[l.to+'|'+l.from];if(b&&!inWin(m,b))out.push(`The <b>${esc(b[2])}</b> border crossing is open about ${hh(b[0])}–${hh(b[1])}; you would get there at about <b>${clk(m)}</b>.`)}}
+  return out}
+function timesHTML(tr){const t0=startMin(tr),arr=t0+tr.t,tl=timeline(tr),w=svcWarn(tr,t0);
+  const head=whenMode==='arr'&&whenT?`Leave by <b>${clk(t0)}</b> to arrive by <b>${whenT}</b> <span style="color:var(--mute)">(includes ${Math.max(5,Math.round(tr.t*0.1))} min spare)</span>`:`${whenMode==='dep'&&whenT?'Leave at':'Leave now,'} <b>${clk(t0)}</b> → arrive about <b>${clk(arr)}</b>`;
+  const items=tl.filter(x=>x.leg.line||x.leg.kind==='border').map(x=>{const l=x.leg;if(!l.line)return `<li><b>${clk(t0+x.at)}</b><span>🛂 Border: ${esc(ST[l.from].en)} → ${esc(ST[l.to].en)}</span></li>`;
+    const L=LN[l.line],a=ST[L.st[l.idx[0]]];return `<li><b>${clk(t0+x.at)}</b><span>${isRail(L)?MD(L).ic+' '+(L.mode?esc(L.name):'Train'):(L.name.includes(short(L))?'':esc(short(L))+' ')+esc(L.name)} from ${esc(a.en)}</span></li>`}).join('');
+  return `<div class="clock">🕒 ${head}</div>${w.length?`<div class="warnbox"><b>⚠ Check the time.</b> ${w.join(' ')} Times are typical: check the posted first and last trains (首班车 / 末班车) at the station.</div>`:''}${items?`<details class="times"><summary>Times along the way</summary><ol>${items}<li><b>${clk(arr)}</b><span>Arrive at ${esc(ST[sel.to].en)}</span></li></ol></details>`:''}`}
 /* ---------- station tips ---------- */
 const TIPS={
  'GZ:体育西路':'Lines 1 and 3 meet here. Line 3 has two separate services on different platforms: the main line (往 天河客运站 / 往 海傍) and the north branch to the airport (往 机场北). Check the 往 sign before you board.',
@@ -445,7 +521,10 @@ const TIPS={
  'HK:羅湖':'Lo Wu is a border station: you can only use it if you are crossing to or from Shenzhen (Luohu).',
  'HK:落馬洲':'Lok Ma Chau is a border station: you can only use it if you are crossing to or from Shenzhen (Futian).',
  'R:香港西九龍':'Mainland immigration is inside West Kowloon station (co-location): you clear Hong Kong and mainland checks before boarding. Arrive 45 minutes early.',
- 'R:珠海':'Zhuhai station is a 5-minute walk from the Gongbei border crossing to Macau (Portas do Cerco). From there, buses and taxis go into central Macau.',
+ 'R:珠海':'Zhuhai station is a 5-minute walk from the Gongbei border crossing to Macau (Barrier Gate / Portas do Cerco). From there, buses and taxis go into central Macau.',
+ 'MO:關閘':'Barrier Gate (關閘 / Portas do Cerco) is the busiest crossing into Macau. Buses to the city centre leave from the bus terminus under the plaza; taxis queue outside.',
+ 'T:港澳碼頭':'Ferries to Macau leave from the 3rd floor of Shun Tak Centre. Have your passport ready for Hong Kong departure immigration.',
+ 'T:香港口岸':'Buy shuttle bus tickets at the port, then clear Hong Kong immigration. Buses leave every few minutes, day and night.',
  'MO:橫琴':'Hengqin LRT station is inside the Hengqin border crossing building, next to the Hengqin intercity railway station.',
  'R:广州':'Guangzhou railway station is in the city centre (metro Lines 2 and 5, 广州火车站). Trains to Zhanjiang and Qingyuan leave from here.'};
 const tipHTML=id=>TIPS[id]?`<div class="tipbox"><b>Station tip:</b> ${esc(TIPS[id])}</div>`:'';
@@ -453,16 +532,16 @@ const tipHTML=id=>TIPS[id]?`<div class="tipbox"><b>Station tip:</b> ${esc(TIPS[i
 function stepsOf(tr,b){const out=[],L=tr.legs;
   L.forEach((lg,i)=>{const nx=L[i+1];
     if(lg.line){const l=LN[lg.line],ids=lg.idx.map(j=>l.st[j]);
-      if(isRail(l))out.push({k:'rail',line:lg.line,ids,t:lg.t,first:i===0,fare:railFare(lg)});else out.push({k:'ride',line:lg.line,ids,dir:dirOf(lg),t:lg.t});
-      if(nx&&nx.line){const nl=LN[nx.line];out.push({k:'change',at:ids[ids.length-1],to:nx.line,toEnd:isRail(nl)?nl.st[nx.idx[nx.idx.length-1]]:null})}}
+      if(isRail(l))out.push({k:'rail',line:lg.line,ids,t:lg.t,first:i===0,fare:railFare(lg)});else if(l.kind==='bus')out.push({k:'city',line:lg.line,ids,t:lg.t});else out.push({k:'ride',line:lg.line,ids,dir:dirOf(lg),t:lg.t});
+      if(nx&&nx.line&&l.kind!=='bus'&&LN[nx.line].kind!=='bus'){const nl=LN[nx.line];out.push({k:'change',at:ids[ids.length-1],to:nx.line,toEnd:isRail(nl)?nl.st[nx.idx[nx.idx.length-1]]:null})}}
     else{const fr=ST[lg.from],to=ST[lg.to];let k='walk';
-      if(lg.kind==='border')k='border';else if(to.kind==='rail'&&fr.kind!=='rail')k='enter';else if(fr.kind==='rail'&&to.kind!=='rail')k='exit';
+      if(lg.kind==='border')k='border';else if(lg.kind==='bus')k='bus';else if(to.kind==='rail'&&fr.kind!=='rail')k='enter';else if(fr.kind==='rail'&&to.kind!=='rail')k='exit';
       out.push({k,from:lg.from,to:lg.to,t:lg.t,note:lg.note})}});
   out.push({k:'arrive',at:b});return out}
 function signHTML(step){const L=LN[step.line],d=step.dir;
   return `<div class="sign"><span class="ln" style="background:${L.color};color:${txtOn(L.color)}">${esc(short(L))}</span><span class="tw"><small>${d.loop?'Train shows':'往 toward'}</small><strong>${esc(d.zh)}</strong><span>${esc(d.en)}</span></span></div>`}
 function trainSign(step){const L=LN[step.line],e=ST[step.ids[step.ids.length-1]];
-  return `<div class="sign"><span class="ln" style="background:${L.color};color:${txtOn(L.color)}">🚄 ${esc(L.trains)}</span><span class="tw"><small>Train that stops at · 到</small><strong>${esc(e.zh)}</strong><span>${esc(e.en)}</span></span></div>`}
+  return `<div class="sign"><span class="ln" style="background:${L.color};color:${txtOn(L.color)}">${MD(L).ic} ${esc(L.mode?'':L.trains)}</span><span class="tw"><small>${MD(L).to}</small><strong>${esc(e.zh)}</strong><span>${esc(e.en)}</span></span></div>`}
 function checkText(step){const n=step.ids.length-1,f=ST[step.ids[1]];
   return n===1?`The very next stop is ${f.en} ${f.zh} — get off there.`:`The first stop after you get on should be ${f.en} ${f.zh}. If it is a different station, you are going the wrong way: get off and take the train on the other side of the platform.`}
 const everyTxt=l=>l.every<10?'5–10':l.every;
@@ -471,6 +550,9 @@ function sayText(step){
     return `Take ${L.name}. ${d.loop?'Take the '+d.en+' train':'Get on the train toward '+d.en}. Ride ${n} stop${n>1?'s':''} and get off at ${e.en}.`}
   if(step.k==='change'){const L=LN[step.to];if(isRail(L))return `Stay in the station at ${ST[step.at].en}. Change to a train to ${ST[step.toEnd].en}. Check the departures board for the platform.`;
     return `Get off at ${ST[step.at].en}. Change to ${L.name}. Follow the signs that say transfer, line ${short(L)}.`}
+  if(step.k==='city'){const e=ST[step.ids[step.ids.length-1]];return `Take a bus or taxi to ${e.en}, about ${Math.round(step.t)} minutes.`}
+  if(step.k==='bus')return `Take the bus to ${ST[step.to].en}, about ${Math.round(step.t)} minutes. ${step.note}`;
+  if(step.k==='rail'&&LN[step.line].mode){const L=LN[step.line],e=ST[step.ids[step.ids.length-1]];return `Check in and go through immigration. Take the ${MD(L).n} to ${e.en}. The ride is about ${Math.round(step.t)} minutes.`}
   if(step.k==='rail'){const e=ST[step.ids[step.ids.length-1]];return `${step.first?'Go through the ticket and ID check and security. ':''}Take a train that stops at ${e.en}. The ride is about ${Math.round(step.t)} minutes. Check the departures board for your train number and platform.`}
   if(step.k==='enter')return `Follow the signs for the railway station to ${ST[step.to].en} railway station. Show your passport or ID and go through security. Be there 30 minutes before your train.`;
   if(step.k==='exit')return `Leave the train at ${ST[step.from].en}. Follow the signs for exit, then metro, to ${ST[step.to].en} station.`;
@@ -488,20 +570,29 @@ function cardHTML(step,i,n){
     h=isRail(L)?`${head}<h3>Change trains at ${esc(s.en)} ${esc(s.zh)}</h3><p>Stay inside the station. Find your next train on the departures board (出发):</p>${trainSign({line:step.to,ids:[step.at,step.toEnd]})}<p>If you need a new ticket, buy it before you travel in the 12306 app.</p>${tipHTML(s.id)}`
     :`${head}<h3>Get off at ${esc(s.en)} ${esc(s.zh)} and change trains</h3><p>Follow the signs for:</p>
     <div class="sign"><span class="ln" style="background:${L.color};color:${txtOn(L.color)}">${esc(short(L))}</span><span class="tw"><small>换乘 Transfer</small><strong>${esc(zhName(L))}</strong><span>${esc(L.name)}</span></span></div>${tipHTML(s.id)}`}
+  else if(step.k==='rail'&&LN[step.line].mode){const L=LN[step.line],a=ST[step.ids[0]],e=ST[step.ids[step.ids.length-1]];
+    h=`${head}<h3>Take the ${MD(L).n} from ${esc(a.en)}</h3><p>Check in, then go through immigration and security. Be there <b>${a.board} minutes</b> before it leaves.</p>
+    ${trainSign(step)}<p>The ride is about <b>${fmt(step.t)}</b>. Departures about every ${L.every} min · about ${esc(step.fare)}.</p><p>Get off at:</p><div class="big">${esc(e.zh)} ${esc(e.en)}</div>
+    <div class="note">${esc(L.note||'')}</div>${tipHTML(a.id)}`}
+  else if(step.k==='city'){const e=ST[step.ids[step.ids.length-1]];
+    h=`${head}<h3>Take a bus or taxi to ${esc(e.en)}</h3><p>About <b>${fmt(step.t)}</b>. Show the driver:</p><div class="big">${esc(e.zh)}</div><div class="note">${esc(LN[step.line].note)}</div>`}
+  else if(step.k==='bus'){const S=ST[step.to];h=`${head}<h3>Take the bus to ${esc(S.en)} ${esc(S.zh)}</h3><p>About ${Math.round(step.t)} minutes.</p><div class="note">${esc(step.note)}</div>`}
   else if(step.k==='rail'){const L=LN[step.line],a=ST[step.ids[0]],e=ST[step.ids[step.ids.length-1]];
     h=`${head}<h3>Take a train from ${esc(a.en)} ${esc(a.zh)}</h3>${step.first?'<p>Show your passport or ID at the ticket gate and go through security. Be there <b>30 minutes</b> before the train leaves.</p>':''}
     <div class="look">On the departures board, find a train that stops at:</div>${trainSign(step)}
-    <p>The ride is about <b>${fmt(step.t)}</b>. Trains about every ${everyTxt(L)} min · about ¥${step.fare} (2nd class).</p><p>Get off at:</p><div class="big">${esc(e.zh)} ${esc(e.en)}</div>
+    <p>The ride is about <b>${fmt(step.t)}</b>. Trains about every ${everyTxt(L)} min · about ${esc(step.fare)}.</p><p>Get off at:</p><div class="big">${esc(e.zh)} ${esc(e.en)}</div>
     <div class="note">${esc(L.name)}. Trains do not stop at every station: check that yours stops at ${esc(e.en)} (it is printed on your ticket in the 12306 app).</div>${tipHTML(a.id)}`}
+  else if(step.k==='enter'&&ST[step.to].term){const S=ST[step.to];
+    h=`${head}<h3>Go to ${esc(S.en)}</h3><p>Follow the signs:</p><div class="big">${S.term==='ferry'?'碼頭 / 码头 Ferry':'口岸 / 巴士 Bridge port'}</div><p>Allow <b>${S.board} minutes</b> for tickets and immigration.</p>${tipHTML(S.id)}`}
   else if(step.k==='enter'){const S=ST[step.to];
     h=`${head}<h3>Go to the railway station: ${esc(S.en)} ${esc(S.zh)}站</h3><p>Follow the signs:</p><div class="big">国铁 / 火车站 → 出发</div><p>(Railway → Departures)</p>
     <p>Show your passport or ID and go through security. Be there <b>30 minutes</b> before the train leaves${S.id==='R:香港西九龍'?' — 45 minutes at West Kowloon, where you also clear immigration':''}.</p>${tipHTML(S.id)}`}
   else if(step.k==='exit'){const F=ST[step.from],S=ST[step.to];
-    h=`${head}<h3>Leave the train at ${esc(F.en)} ${esc(F.zh)}</h3><p>Follow the signs:</p><div class="big">出站 Exit → ${metroSign(S)}</div><p>Go to <b>${esc(S.en)} ${esc(S.zh)}</b> (${esc(placeOf(S))}).</p>${tipHTML(S.id)}`}
+    h=`${head}<h3>${F.term?'Go through immigration at':'Leave the train at'} ${esc(F.en)} ${esc(F.zh)}</h3><p>Follow the signs:</p><div class="big">出站 Exit → ${metroSign(S)}</div><p>Go to <b>${esc(S.en)} ${esc(S.zh)}</b> (${esc(placeOf(S))}).</p>${tipHTML(S.id)}`}
   else if(step.k==='border'){const F=ST[step.from],S=ST[step.to];
     h=`${head}<h3>Cross the border: ${esc(F.en)} → ${esc(S.en)}</h3><div class="big">口岸 / 出境 → 入境</div><p>${esc(step.note)}</p><p>Have your <b>passport or permit</b> ready, and the arrival card if asked.</p>${tipHTML(F.id)}`}
   else if(step.k==='walk'){const S=ST[step.to];h=`${head}<h3>Walk to ${esc(S.en)} ${esc(S.zh)}</h3><p>About ${Math.round(step.t)} minutes on foot.${step.note?' '+esc(step.note):''}</p>`}
-  else{const S=ST[step.at];h=`${head}<h3>You have arrived</h3><div class="big">${esc(S.zh)} ${esc(S.en)}</div><p>到达 — you are at your destination.</p>`}
+  else{const S=ST[step.at];h=`${head}<h3>You have arrived</h3><div class="big">${esc(S.zh)} ${esc(S.en)}</div><p>到达 — you are at your destination.</p>${exitsHTML(S.id,selPlace.to)}`}
   return h+`<div class="eacts">${'speechSynthesis' in window?`<button type="button" class="btn ghost" data-say="${i}">🔊 Read aloud</button>`:''}<button type="button" class="btn ghost" data-staff="${i}">Show to staff</button></div>`;
 }
 let trip0=null,tripSt=null,eIdx=0,alts=[],altSel=0;
@@ -509,14 +600,19 @@ function speak(t){try{speechSynthesis.cancel();const u=new SpeechSynthesisUttera
 function bindActs(root){root.querySelectorAll('[data-say]').forEach(b=>b.onclick=()=>speak(sayText(tripSt.steps[+b.dataset.say])));
   root.querySelectorAll('[data-staff]').forEach(b=>b.onclick=()=>staffCard(tripSt.steps[+b.dataset.staff]));
   root.querySelectorAll('[data-guide]').forEach(b=>b.onclick=()=>openGuide(+b.dataset.guide||0));
-  root.querySelectorAll('[data-staffdest]').forEach(b=>b.onclick=()=>staffCard(null))}
+  root.querySelectorAll('[data-staffdest]').forEach(b=>b.onclick=()=>staffCard(null));
+  root.querySelectorAll('[data-share]').forEach(b=>b.onclick=shareTrip)}
 /* staff card */
 function staffCard(step){
   const dest=ST[sel.to];if(!dest)return;
   let target={zh:stZh(dest),en:rname(dest)},line2='',en2='';
   if(step&&step.k==='ride'){const L=LN[step.line],e=ST[step.ids[step.ids.length-1]];target={zh:stZh(e),en:e.en};line2=step.dir.loop?`我要坐 ${zhName(L)}（${step.dir.zh}）。`:`我要坐 ${zhName(L)}，往 ${step.dir.zh} 方向。`;en2=`I need ${L.name}${step.dir.loop?' ('+step.dir.en+')':', toward '+step.dir.en}.`}
   else if(step&&step.k==='change'){const L=LN[step.to],s=ST[step.at];target={zh:stZh(s),en:s.en};if(isRail(L)){const e=ST[step.toEnd];line2=`我要换乘去 ${e.zh}站 的火车。`;en2=`I need to change to a train to ${e.en}.`}else{line2=`我要换乘 ${zhName(L)}。`;en2=`I need to change to ${L.name}.`}}
+  else if(step&&step.k==='rail'&&LN[step.line].mode){const L=LN[step.line],e=ST[step.ids[step.ids.length-1]],a=ST[step.ids[0]];target={zh:a.zh,en:a.en};line2=`我要坐${MD(L).zh}去 ${e.zh}。`;en2=`I need the ${MD(L).n} to ${e.en}.`}
+  else if(step&&step.k==='city'){const e=ST[step.ids[step.ids.length-1]];target={zh:e.zh,en:e.en}}
+  else if(step&&step.k==='bus'){const S=ST[step.to];target={zh:S.zh,en:S.en}}
   else if(step&&step.k==='rail'){const e=ST[step.ids[step.ids.length-1]],a=ST[step.ids[0]];target={zh:a.zh+'站',en:a.en+' railway station'};line2=`我要坐火车去 ${e.zh}站。`;en2=`I need the train to ${e.en}.`}
+  else if(step&&step.k==='enter'&&ST[step.to].term){const S=ST[step.to];target={zh:S.zh,en:S.en}}
   else if(step&&step.k==='enter'){const S=ST[step.to];target={zh:S.zh+'站（火车站）',en:S.en+' railway station'};line2='我要坐火车。';en2='I am taking a train.'}
   else if(step&&step.k==='exit'){const S=ST[step.to];target={zh:'地铁 '+stZh(S),en:S.en+' metro station'}}
   else if(step&&step.k==='border'){const F=ST[step.from],S=ST[step.to];target={zh:F.zh+'口岸',en:F.en+' border crossing'};line2=`我要过关去 ${S.zh}。`;en2=`I am crossing the border to ${S.en}.`}
@@ -542,8 +638,8 @@ function drawGuide(){
      <ol class="track" style="--c:${L.color}">${step.ids.map((id,j)=>`<li class="${j<g.pos?'done':j===g.pos?'now':''}${j===k?' goal':''}"><i></i>${esc(ST[id].zh)} ${esc(ST[id].en)}${j===k?' — get off':''}${j===g.pos?' ← you are here':''}</li>`).join('')}</ol>
      <div class="enav"><button type="button" class="btn ghost" id="gb">Back</button>${left>0?`<button type="button" class="btn" id="gn">Train stopped at ${esc(nx.en)}</button>`:`<button type="button" class="btn" id="gn">I got off — next step</button>`}</div>`}
   else if(step.k==='rail'&&g.pos>=0){const goal=ST[step.ids[step.ids.length-1]];
-    body=`<div class="num">Step ${g.i+1} of ${n} · on the train</div><h3 style="font-size:24px;margin:8px 0">Your stop:</h3><div class="alert">${esc(goal.zh)} ${esc(goal.en)}</div>
-     <p style="font-size:19px">About <b>${fmt(step.t)}</b>. Trains skip some stations, so watch the screens and listen for <b>${esc(goal.zh)}</b> (${esc(goal.en)}). The doors open shortly before; be ready with your bags.</p>
+    body=`<div class="num">Step ${g.i+1} of ${n} · on the ${MD(LN[step.line]).n}</div><h3 style="font-size:24px;margin:8px 0">Your stop:</h3><div class="alert">${esc(goal.zh)} ${esc(goal.en)}</div>
+     <p style="font-size:19px">About <b>${fmt(step.t)}</b>. ${LN[step.line].mode?'Watch for':'Trains skip some stations, so watch the screens and listen for'} <b>${esc(goal.zh)}</b> (${esc(goal.en)}). The doors open shortly before; be ready with your bags.</p>
      <div class="enav"><button type="button" class="btn ghost" id="gb">Back</button><button type="button" class="btn" id="gn">I got off — next step</button></div>`}
   else{body=`<div class="ecard">${cardHTML(step,g.i,n)}</div>
      <div class="enav"><button type="button" class="btn ghost" id="gb" ${g.i===0?'disabled':''}>Back</button>${step.k==='ride'||step.k==='rail'?`<button type="button" class="btn" id="gn">I'm on the train</button>`:g.i<n-1?`<button type="button" class="btn" id="gn">Next step</button>`:`<button type="button" class="btn" id="gn">Finish</button>`}</div>`}
@@ -571,33 +667,56 @@ function rideHTML(step){
    <div class="check">✔ ${esc(checkText(step))}</div>${L.note?`<div class="note">${esc(L.note)}</div>`:''}${tipHTML(a.id)}</div></li>`}
 function trainHTML(step){
   const L=LN[step.line],a=ST[step.ids[0]],b=ST[step.ids[step.ids.length-1]];
+  if(L.mode)return `<li class="st" style="--c:${L.color}"><div class="rail"><span class="node"></span></div><div>
+   <div class="tt">${sname(a)} → ${sname(b)}</div><p>Check in, then immigration and security (allow ${a.board} minutes).</p>
+   <div class="board"><span class="ln" style="background:${L.color};color:${txtOn(L.color)}">${MD(L).ic}</span><span class="tw"><small>${esc(L.name)}</small><strong>${esc(b.zh)}</strong> ${esc(b.en)}</span></div>
+   <p>Ride about <b>${fmt(step.t)}</b> · departures about every ${L.every} min · about ${esc(step.fare)}.</p><div class="note">${esc(L.note||'')}</div>${tipHTML(a.id)}</div></li>`;
   return `<li class="st" style="--c:${L.color}"><div class="rail"><span class="node"></span></div><div>
    <div class="tt">${sname(a)} → ${sname(b)}</div>
    ${step.first?'<p>Go through the ticket and ID check and security (be there 30 minutes before departure).</p>':''}
    <div class="board"><span class="ln" style="background:${L.color};color:${txtOn(L.color)}">🚄</span><span class="tw"><small>${esc(L.trains)} trains · ${esc(L.name)}</small><strong>${esc(b.zh)}</strong> ${esc(b.en)}</span></div>
-   <p>Take a train that stops at <b>${esc(b.en)} ${esc(b.zh)}</b> · ride about <b>${fmt(step.t)}</b> · trains about every ${everyTxt(L)} min · about ¥${step.fare} (2nd class).</p>
+   <p>Take a train that stops at <b>${esc(b.en)} ${esc(b.zh)}</b> · ride about <b>${fmt(step.t)}</b> · trains about every ${everyTxt(L)} min · about ${esc(step.fare)}.</p>
    <div class="note">${L.note?esc(L.note)+' ':''}Trains do not all stop at every station: book in the Railway 12306 app and check your ticket.</div>${tipHTML(a.id)}</div></li>`}
 const walkLi=h=>`<li class="st walk"><div class="rail"><span class="node" style="--c:var(--mute);border-width:3px;width:16px;height:16px;margin-top:4px"></span></div><div><p style="margin:0">${h}</p></div></li>`;
 function stepLi(step){
   if(step.k==='ride')return rideHTML(step);
   if(step.k==='rail')return trainHTML(step);
+  if(step.k==='city'){const e=ST[step.ids[step.ids.length-1]],L=LN[step.line];return walkLi(`🚌 Take a <b>bus or taxi</b> to <b>${esc(e.en)} ${esc(e.zh)}</b> (about ${Math.round(step.t)} min). ${esc(L.note)}`)}
+  if(step.k==='bus'){const S=ST[step.to];return walkLi(`🚌 Take the bus to <b>${esc(S.en)} ${esc(S.zh)}</b> (about ${Math.round(step.t)} min). ${esc(step.note)}`)}
   if(step.k==='change'){const s=ST[step.at],nx=LN[step.to];
     return walkLi(isRail(nx)?`Change trains at <b>${esc(s.en)} ${esc(s.zh)}</b> — stay inside the station and check the departures board (出发) for your next train.`
       :`Change at <b>${esc(s.en)} ${esc(s.zh)}</b> — follow signs for ${chip(nx.id)} <b>${esc(nx.name)}</b> (换乘 ${esc(zhName(nx))}).`)}
+  if(step.k==='enter'&&ST[step.to].term){const S=ST[step.to];return walkLi(`Go to <b>${esc(S.en)} ${esc(S.zh)}</b>${step.note?' — '+esc(step.note):'.'}`)}
   if(step.k==='enter'){const S=ST[step.to];return walkLi(`Follow signs for <b>国铁 / 火车站</b> (railway) and <b>出发</b> (departures) to <b>${esc(S.en)} railway station ${esc(S.zh)}站</b>. Ticket and ID check, then security${S.id==='R:香港西九龍'?', then Hong Kong and mainland immigration (allow 45 minutes)':''}.`)}
+  if(step.k==='exit'&&ST[step.from].term){const F=ST[step.from],S=ST[step.to];return walkLi(`Through immigration at ${esc(F.en)}, then to <b>${esc(S.en)} ${esc(S.zh)}</b>${step.note?' — '+esc(step.note):'.'}`)}
   if(step.k==='exit'){const F=ST[step.from],S=ST[step.to];return walkLi(`At ${esc(F.en)}, follow signs for <b>出站 Exit</b> then <b>${metroSign(S)}</b> to <b>${esc(S.en)} ${esc(S.zh)}</b> (${esc(placeOf(S))}).`)}
   if(step.k==='border'){const F=ST[step.from],S=ST[step.to];return walkLi(`🛂 <b>Cross the border</b> from ${esc(F.en)} ${esc(F.zh)} to <b>${esc(S.en)} ${esc(S.zh)}</b>. ${esc(step.note)}`)}
   if(step.k==='walk'){const S=ST[step.to];return walkLi(`Walk to <b>${esc(S.en)} ${esc(S.zh)}</b> (about ${Math.round(step.t)} min).${step.note?' '+esc(step.note):''}`)}
-  const S=ST[step.at];return `<li class="st"><div class="rail"><span class="node" style="--c:var(--acc);background:var(--acc)"></span></div><div><div class="tt">${sname(S)}</div><p>You have arrived${ST[sel.from]&&ST[sel.from].city!==S.city?' in '+esc(CITY[S.city]):''}. 到达.</p></div></li>`;
+  const S=ST[step.at];return `<li class="st"><div class="rail"><span class="node" style="--c:var(--acc);background:var(--acc)"></span></div><div><div class="tt">${sname(S)}</div><p>You have arrived${ST[sel.from]&&ST[sel.from].city!==S.city?' in '+esc(CITY[S.city]):''}. 到达.</p>${exitsHTML(S.id,selPlace.to)}</div></li>`;
 }
+const ribHTML=legs=>`<div class="rib" aria-hidden="true">${legs.map(l=>`<i style="flex:${Math.max(l.t,2).toFixed(1)};background:${l.line?LN[l.line].color:'var(--mute)'}"></i>`).join('')}</div>`;
 function easyHTML(){const st=tripSt.steps,n=st.length;eIdx=Math.min(eIdx,n-1);
-  return `<div class="sum"><b>About ${fmt(tripSt.t)}</b><span>${tripSt.xf===0?'No changes':tripSt.xf+' change'+(tripSt.xf>1?'s':'')} · ${n} steps · ${esc(tripSt.fare)}</span></div>${lateHTML()}
-  <div class="tools"><button type="button" class="btn" data-guide="0">Start guide (use on the train)</button></div>
+  return `<div class="sum"><b>About ${fmt(tripSt.t)}</b><span>${tripSt.xf===0?'No changes':tripSt.xf+' change'+(tripSt.xf>1?'s':'')} · ${n} steps · ${esc(tripSt.fare)}</span>${ribHTML(tripSt.legs)}</div>${timesHTML(alts[altSel])}
+  <div class="tools"><button type="button" class="btn" data-guide="0">Start guide (use on the train)</button><button type="button" class="btn ghost" data-share="1">Share trip</button></div>
   <div class="ecard">${cardHTML(st[eIdx],eIdx,n)}</div>
   <div class="enav"><button type="button" class="btn ghost" id="eb" ${eIdx===0?'disabled':''}>← Back</button><button type="button" class="btn" id="en" ${eIdx===n-1?'disabled':''}>Next step →</button></div>
   <div class="dots">${st.map((_,j)=>`<i class="${j===eIdx?'on':''}"></i>`).join('')}</div>`}
 function altsHTML(){return alts.length>1?`<div class="alt"><h3>Other ways to go</h3>${alts.map((x,i)=>`<button type="button" data-alt="${i}" aria-pressed="${i===altSel}"><b>≈ ${fmt(x.t)}</b> · ${esc(viaText(x))}${i===0?' · fastest':''}</button>`).join('')}</div>`:''}
-const toolsHTML=()=>`<div class="tools"><button type="button" class="btn" data-guide="0">Start step-by-step guide</button><button type="button" class="btn ghost" data-staffdest="1">Show to staff</button></div>`;
+const toolsHTML=()=>`<div class="tools"><button type="button" class="btn" data-guide="0">Start step-by-step guide</button><button type="button" class="btn ghost" data-staffdest="1">Show to staff</button><button type="button" class="btn ghost" data-share="1">Share trip</button></div>`;
+function shareLine(step){const z=id=>`${ST[id].en} ${ST[id].zh}`;
+  if(step.k==='ride'){const L=LN[step.line],d=step.dir,n=step.ids.length-1;return `Take ${L.name} (${zhName(L)}) ${d.loop?d.en+' '+d.zh:'toward '+d.en+' 往'+d.zh}. Ride ${n} stop${n>1?'s':''}, get off at ${z(step.ids[n])}.`}
+  if(step.k==='rail'){const L=LN[step.line],e=step.ids[step.ids.length-1];return `${L.mode?'Take the '+MD(L).n:'Take a train'} from ${z(step.ids[0])} to ${z(e)} (about ${fmt(step.t)}, ${step.fare}).`}
+  if(step.k==='change'){const L=LN[step.to];return isRail(L)?`Change trains at ${z(step.at)}.`:`Change at ${z(step.at)} to ${L.name} (换乘 ${zhName(L)}).`}
+  if(step.k==='arrive'){const p=selPlace.to,h=placeExit(step.at,p);return `Arrive at ${z(step.at)}.${p?' For '+p.en+' '+p.zh+(h?', use exit '+h[0]+'.':'.'):''}`}
+  const t=step.to||step.at;return sayText(step).replace(/\s+$/,'')+(t&&ST[t]?` (${ST[t].zh})`:'')}
+function shareText(){const a=ST[sel.from],b=ST[sel.to],tr=alts[altSel],t0=startMin(tr);
+  return [`Lin Express: ${a.en} ${a.zh} → ${b.en} ${b.zh}`,`About ${fmt(tr.t)}${whenMode!=='now'&&whenT?` · leave ${clk(t0)}, arrive about ${clk(t0+tr.t)}`:''} · ${tripSt.fare}`,'',...tripSt.steps.map((s,i)=>`${i+1}. ${shareLine(s)}`)].join('\n')}
+function toast(m){const t=document.createElement('div');t.className='toast';t.textContent=m;document.body.appendChild(t);setTimeout(()=>t.remove(),2200)}
+async function shareTrip(){const txt=shareText();
+  try{if(navigator.share){await navigator.share({title:'Lin Express trip',text:txt});return}}catch(e){if(e&&e.name==='AbortError')return}
+  try{await navigator.clipboard.writeText(txt);toast('Trip copied — paste it into any chat');return}catch(e){}
+  const o=document.getElementById('ovl');o.innerHTML=`<div class="ovl" role="dialog" aria-label="Share trip"><div class="bar"><b>Share trip</b><button type="button" class="btn ghost close" id="ox">Close</button></div><div class="inner sharebox"><p>Select the text and copy it:</p><textarea readonly>${esc(txt)}</textarea></div></div>`;
+  document.getElementById('ox').onclick=closeOvl;const ta=o.querySelector('textarea');ta.focus();ta.select()}
 function bindEasy(box){bindActs(box);const b=box.querySelector('#eb'),n=box.querySelector('#en');
   if(b)b.onclick=()=>{eIdx--;render(true);box.querySelector('.ecard').scrollIntoView({block:'nearest'})};if(n)n.onclick=()=>{eIdx++;render(true);box.querySelector('.ecard').scrollIntoView({block:'nearest'})}}
 function buildSteps(){return tripSt}
@@ -614,7 +733,7 @@ function render(keepMap){
   tripSt={t:tr.t,xf:tr.xf,steps,fare:fareText(tr),legs:tr.legs};
   if(easy){box.innerHTML=easyHTML()+altsHTML();bindEasy(box)}
   else{const nst=tr.legs.filter(l=>l.line&&!isRail(LN[l.line])).reduce((s,l)=>s+l.idx.length-1,0);
-    box.innerHTML=`<div class="sum"><b>≈ ${fmt(tr.t)}</b><span>${hasRail?'door to door, including time at the station before departure and an average wait for the train':tr.xf===0?'no changes':tr.xf+' change'+(tr.xf>1?'s':'')}${!hasRail&&nst?' · '+nst+' stops':''} · ${esc(tripSt.fare)}</span></div>${lateHTML()}${hasRail?'<div class="note">🚄 Train times are typical. Check exact departures and buy tickets in the <b>Railway 12306</b> app (works in English). Popular trains sell out on holidays.</div>':''}${toolsHTML()}
+    box.innerHTML=`<div class="sum"><b>≈ ${fmt(tr.t)}</b><span>${hasRail?'door to door, including time at the station before departure and an average wait for the train':tr.xf===0?'no changes':tr.xf+' change'+(tr.xf>1?'s':'')}${!hasRail&&nst?' · '+nst+' stops':''} · ${esc(tripSt.fare)}</span>${ribHTML(tr.legs)}</div>${timesHTML(tr)}${hasRail?'<div class="note">🚄 Train times are typical. Check exact departures and buy tickets in the <b>Railway 12306</b> app (works in English). Popular trains sell out on holidays.</div>':''}${toolsHTML()}
     <ol class="steps">${steps.map(stepLi).join('')}</ol>${altsHTML()}`;bindActs(box)}
   box.querySelectorAll('[data-alt]').forEach(bt=>bt.onclick=()=>{altSel=+bt.dataset.alt;eIdx=0;render()});
   highlight(tr.legs,keepMap);
@@ -626,24 +745,32 @@ function search(q){
   const qt=q.trim();const res=[];for(const s of D.stations){if(s.hide)continue;let sc=-1;
     if(s.zh===qt||s.k.some(k=>k===n))sc=0;else if(s.zh.startsWith(qt)||s.k.some(k=>k.startsWith(n)))sc=1;else if(s.zh.includes(qt)||s.k.some(k=>k.includes(n)))sc=2;
     if(sc>=0)res.push([sc,s.en.length,s])}
-  res.sort((x,y)=>x[0]-y[0]||(x[2].kind==='rail')-(y[2].kind==='rail')||x[1]-y[1]);return res.slice(0,14).map(x=>x[2]);
+  res.sort((x,y)=>x[0]-y[0]||(x[2].kind==='rail')-(y[2].kind==='rail')||x[1]-y[1]);
+  const st=res.slice(0,12).map(x=>({sc:x[0],s:x[2],id:x[2].id}));
+  const pl=[];if(n.length>=2||/[^\x00-\x7f]/.test(qt))for(const p of PLACES){let sc=-1;
+    if(p.zh===qt||p.k[0]===n)sc=0;else if(p.zh.startsWith(qt)||p.k.some(k=>k.startsWith(n)))sc=1;else if(p.zh.includes(qt)||p.k.some(k=>k.includes(n)))sc=2;
+    if(sc>=0&&ST[p.id]&&!(st.some(x=>x.id===p.id)&&norm(ST[p.id].en)===p.k[0]))pl.push({sc:sc+0.5,s:ST[p.id],id:p.id,place:p})}
+  pl.sort((x,y)=>x.sc-y.sc);
+  return [...st,...pl.slice(0,5)].sort((x,y)=>x.sc-y.sc).slice(0,14);
 }
 function setupField(f){
   const inp=document.getElementById(f),wrap=inp.parentElement;let box=null,list=[],act=-1;
   const close=()=>{box?.remove();box=null;act=-1};
   const show=()=>{list=search(inp.value);close();if(!list.length)return;box=document.createElement('div');box.className='sug';box.setAttribute('role','listbox');
-    box.innerHTML=list.map((s,i)=>`<button type="button" role="option" data-i="${i}"><span class="nm">${s.kind==='rail'?'🚄 ':''}${esc(rname(s))} <b>${esc(s.zh)}</b><br><span class="city">${esc(placeOf(s))}</span></span>${s.kind==='rail'?'<span class="chips"><span class="chip rail">Train</span></span>':chipsFor(s)}</button>`).join('');
+    box.innerHTML=list.map((it,i)=>{const s=it.s;if(it.place)return `<button type="button" role="option" data-i="${i}"><span class="nm">📍 ${esc(it.place.en)} <b>${esc(it.place.zh)}</b><br><span class="pl">Nearest station: ${esc(rname(s))} ${esc(s.zh)} · ${esc(placeOf(s))}</span></span></button>`;
+      return `<button type="button" role="option" data-i="${i}"><span class="nm">${s.kind==='rail'?(s.term==='ferry'?'⛴ ':s.term==='bus'?'🚌 ':'🚄 '):''}${esc(rname(s))} <b>${esc(s.zh)}</b><br><span class="city">${esc(placeOf(s))}</span></span>${s.kind==='rail'?`<span class="chips"><span class="chip rail">${s.term==='ferry'?'Ferry':s.term==='bus'?'Bus':'Train'}</span></span>`:chipsFor(s)}</button>`}).join('');
     box.addEventListener('mousedown',e=>e.preventDefault());
-    box.querySelectorAll('button').forEach(b=>b.onclick=()=>{pick(f,list[+b.dataset.i].id);close()});wrap.appendChild(box)};
+    box.querySelectorAll('button').forEach(b=>b.onclick=()=>{const it=list[+b.dataset.i];pick(f,it.id,false,it.place);close()});wrap.appendChild(box)};
   inp.addEventListener('input',()=>{sel[f]=null;show()});
   inp.addEventListener('focus',()=>{if(!sel[f]&&inp.value)show()});
   inp.addEventListener('blur',()=>setTimeout(close,120));
   inp.addEventListener('keydown',e=>{if(!box)return;const bs=box.querySelectorAll('button');
     if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();act=(act+(e.key==='ArrowDown'?1:-1)+bs.length)%bs.length;bs.forEach((b,i)=>b.classList.toggle('on',i===act));bs[act].scrollIntoView({block:'nearest'})}
-    else if(e.key==='Enter'){e.preventDefault();pick(f,list[Math.max(act,0)].id);close()}else if(e.key==='Escape')close()});
+    else if(e.key==='Enter'){e.preventDefault();const it=list[Math.max(act,0)];pick(f,it.id,false,it.place);close()}else if(e.key==='Escape')close()});
 }
-function pick(f,id,silent){
-  sel[f]=id;const s=ST[id];document.getElementById(f).value=id?`${rname(s)} ${s.zh}`:'';
+const selPlace={from:null,to:null};
+function pick(f,id,silent,place){
+  sel[f]=id;selPlace[f]=place&&id?place:null;const s=ST[id];document.getElementById(f).value=id?(place?`📍 ${place.en} (${rname(s)})`:`${rname(s)} ${s.zh}`):'';
   altSel=0;eIdx=0;save();render();
   if(f==='from'&&!sel.to&&!silent)document.getElementById('to').focus();
 }
@@ -653,6 +780,12 @@ document.querySelectorAll('[data-clr]').forEach(b=>b.onclick=()=>{pick(b.dataset
 document.getElementById('swap').onclick=()=>{const a=sel.from,b=sel.to;pick('from',b,true);pick('to',a,true)};
 const mb={fast:document.getElementById('m-fast'),few:document.getElementById('m-few')};
 for(const k in mb)mb[k].onclick=()=>{mode=k;for(const j in mb)mb[j].setAttribute('aria-pressed',j===k);save();render()};
+const wseg=document.getElementById('whenseg'),wt=document.getElementById('wt');
+function setWhen(k){whenMode=k;wseg.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.w===k));wt.hidden=k==='now';
+  if(k!=='now'&&!wt.value){const d=new Date(Date.now()+(k==='arr'?60:0)*60000);wt.value=`${String(d.getHours()).padStart(2,'0')}:${String(Math.floor(d.getMinutes()/5)*5).padStart(2,'0')}`}
+  whenT=k==='now'?'':wt.value;if(sel.from&&sel.to)render(true)}
+wseg.querySelectorAll('button').forEach(b=>b.onclick=()=>setWhen(b.dataset.w));
+wt.addEventListener('change',()=>{whenT=wt.value;if(sel.from&&sel.to)render(true)});
 /* ---------- easy view ---------- */
 let easy=false;
 function setEasy(v){easy=v;document.body.classList.toggle('easy',v);const b=document.getElementById('easybtn');b.setAttribute('aria-pressed',v);b.textContent='Easy view: '+(v?'On':'Off');
@@ -689,6 +822,16 @@ document.getElementById('near').onclick=()=>{const m=document.getElementById('ne
 const PHR=[['出口','chūkǒu','Exit'],['入口','rùkǒu','Entrance'],['进站','jìnzhàn','Enter the station'],['出站','chūzhàn','Leave the station'],['换乘','huànchéng','Transfer / change lines'],['往','wǎng','Toward (train direction)'],['下一站','xià yí zhàn','Next station'],['终点站','zhōngdiǎnzhàn','Last stop of the line'],['首班车','shǒubānchē','First train'],['末班车','mòbānchē','Last train'],['安检','ānjiǎn','Security check'],['售票','shòupiào','Tickets'],['地铁','dìtiě','Metro'],['国铁 / 火车站','guótiě / huǒchēzhàn','Railway station'],['高铁','gāotiě','High-speed rail'],['出发','chūfā','Departures'],['到达','dàodá','Arrivals'],['检票口','jiǎnpiàokǒu','Ticket gate (trains)'],['候车室','hòuchēshì','Waiting hall'],['洗手间','xǐshǒujiān','Toilets'],['请问','qǐngwèn','Excuse me (to ask)'],['谢谢','xièxie','Thank you']];
 document.getElementById('phr').innerHTML=PHR.map(([z,p,e])=>`<div><b>${z}</b><span>${p}</span><br>${e}</div>`).join('');
 document.getElementById('staffbtn2').onclick=()=>{if(!sel.to){document.getElementById('staffhint').textContent='First choose a destination in the Route planner.';return}staffCard(null)};
+/* ---------- appearance ---------- */
+const LOOKS=[['sign','Station signage','Black direction boards in the line colour, like the signs in the stations.',['#111418','#f3d03e','#eceef1']],
+ ['calm','Calm','Soft rounded cards on a warm light background. Quiet and easy on the eyes.',['#f5f3ef','#1d2330','#ffffff']],
+ ['line','Route line','Your trip drawn as a metro line under a bold red header.',['#c8102e','#ffffff','#0f1115']],
+ ['mix','Mixed','The route line drawing with the calm, soft cards.',['#f5f3ef','#c8102e','#1d2330']]];
+function setLook(k){document.documentElement.dataset.look=k;try{localStorage.setItem('lin-look',k)}catch(e){}
+  document.querySelectorAll('#looks button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.look===k))}
+document.getElementById('looks').innerHTML=LOOKS.map(([k,n,d,c])=>`<button type="button" data-look="${k}" aria-pressed="false"><span class="sw">${c.map(x=>`<i style="background:${x}"></i>`).join('')}</span><b>${n}</b><span>${d}</span></button>`).join('');
+document.querySelectorAll('#looks button').forEach(b=>b.onclick=()=>setLook(b.dataset.look));
+setLook(document.documentElement.dataset.look||'mix');
 /* ---------- persistence ---------- */
 let recent=[];
 function save(){try{if(sel.from&&sel.to&&sel.from!==sel.to){recent=[[sel.from,sel.to],...recent.filter(r=>!(r[0]===sel.from&&r[1]===sel.to))].slice(0,4)}localStorage.setItem('gzsz-metro',JSON.stringify({from:sel.from,to:sel.to,mode,recent}))}catch(e){}showRecent()}
@@ -711,7 +854,7 @@ function build(){
   let h='<g id="net">';
   const order=[...D.lines].sort((a,b)=>isRail(b)-isRail(a));
   for(const l of order){const pts=l.st.map(id=>P(ST[id]).map(v=>v.toFixed(2)).join(','));if(l.loop)pts.push(pts[0]);
-    h+=`<polyline class="ln-path${isRail(l)?' rl':''}" points="${pts.join(' ')}" fill="none" stroke="${l.color}" stroke-linejoin="round" stroke-linecap="round"/>`}
+    h+=`<polyline class="ln-path${isRail(l)?' rl':''}${l.mode==='ferry'||l.kind==='bus'?' dash':''}" points="${pts.join(' ')}" fill="none" stroke="${l.color}" stroke-linejoin="round" stroke-linecap="round"/>`}
   const termini=new Set(D.lines.flatMap(l=>l.loop||isRail(l)?[]:[l.st[0],l.st[l.st.length-1]]));
   for(const s of D.stations){const [x,y]=P(s);const r=s.kind==='rail',big=!r&&s.lines.length>1;
     h+=`<circle class="stn ${r?'r':'m'}${big?' big':''}" data-s="${esc(s.id)}" cx="${x.toFixed(2)}" cy="${y.toFixed(2)}" fill="${big||r?'var(--bg)':LN[s.lines[0]].color}" stroke="${r?'#555':big?'var(--ink)':'var(--bg)'}"/>`}
@@ -770,7 +913,7 @@ let pop=null;
 function closePop(){pop?.remove();pop=null}
 function openPop(s,cx,cy){
   closePop();const r=wrapM.getBoundingClientRect();pop=document.createElement('div');pop.className='pop';
-  pop.innerHTML=`<h4>${s.kind==='rail'?'🚄 ':''}${esc(rname(s))} ${esc(s.zh)}</h4><div class="city">${esc(placeOf(s))}</div>${s.kind==='rail'?'':chipsFor(s)}<div class="r"><button type="button" class="btn ghost" data-p="from">Start here</button><button type="button" class="btn" data-p="to">Go here</button></div>`;
+  pop.innerHTML=`<h4>${s.kind==='rail'?(s.term==='ferry'?'⛴ ':s.term==='bus'?'🚌 ':'🚄 '):''}${esc(rname(s))} ${esc(s.zh)}</h4><div class="city">${esc(placeOf(s))}</div>${s.kind==='rail'?'':chipsFor(s)}<div class="r"><button type="button" class="btn ghost" data-p="from">Start here</button><button type="button" class="btn" data-p="to">Go here</button></div>`;
   wrapM.appendChild(pop);
   const x=Math.min(Math.max(cx-r.left-120,8),r.width-248),y=Math.min(cy-r.top+14,r.height-pop.offsetHeight-8);
   pop.style.left=x+'px';pop.style.top=Math.max(y,56)+'px';
@@ -822,15 +965,15 @@ const mapRO=new ResizeObserver(()=>vb&&setVB(vb));mapRO.observe(wrapM);
 const LCITIES=[['GZ','Guangzhou','广州'],['FS','Foshan','佛山'],['SZ','Shenzhen','深圳'],['DG','Dongguan','东莞'],['HK','Hong Kong','香港'],['MO','Macau','澳門'],['R','Trains','火车']];
 let lineCity='GZ';
 function railCard(l){const a=ST[l.st[0]],b=ST[l.st[l.st.length-1]];
-  return `<details class="lcard" style="--c:${l.color}"><summary><span class="badge" style="background:${l.color};color:${txtOn(l.color)}">🚄 ${esc(l.trains)}</span><span class="ends">${esc(l.name)}</span><span class="meta">${esc(a.en)} ⇄ ${esc(b.en)} · ${l.st.length} stations · trains about every ${everyTxt(l)} min</span></summary>
-   <div class="note" style="margin:0 14px 6px">${l.note?esc(l.note)+' ':''}Not every train stops at every station: check the timetable in the Railway 12306 app.</div>
+  return `<details class="lcard" style="--c:${l.color}"><summary><span class="badge" style="background:${l.color};color:${txtOn(l.color)}">${MD(l).ic} ${esc(l.mode?'':l.trains)}</span><span class="ends">${esc(l.name)}</span><span class="meta">${esc(a.en)} ⇄ ${esc(b.en)} · ${l.mode?'about '+l.mins+' min, every '+l.every+' min · '+esc(l.fare):l.st.length+' stations · trains about every '+everyTxt(l)+' min'} · 🕒 ${svcTxt(svcOf(l))}</span></summary>
+   <div class="note" style="margin:0 14px 6px">${l.note?esc(l.note)+' ':''}${l.mode?'':'Not every train stops at every station: check the timetable in the Railway 12306 app.'}</div>
    <ol class="strip">${l.st.map(id=>{const s=ST[id];return `<li><button type="button" data-st="${esc(id)}">${esc(s.en)} <b>${esc(s.zh)}</b> <span class="city">${esc(CITY[s.city]||'')}</span></button></li>`}).join('')}</ol></details>`}
 function renderLines(){
   const el=document.getElementById('linelist');
   const ls=lineCity==='R'?D.lines.filter(isRail):D.lines.filter(l=>!isRail(l)&&(l.city===lineCity||(lineCity==='FS'&&l.id==='GZGF')));
   el.innerHTML=ls.map(l=>{if(isRail(l))return railCard(l);const a=ST[l.st[0]],b=ST[l.st[l.st.length-1]];
     const ends=l.loop?`Loop line: Inner circle 内环 (clockwise) / Outer circle 外环 (anticlockwise)`:`${esc(a.en)} ${esc(a.zh)} ⇄ ${esc(b.en)} ${esc(b.zh)}`;
-    return `<details class="lcard" style="--c:${l.color}"><summary><span class="badge" style="background:${l.color};color:${txtOn(l.color)}">${esc(short(l))}</span><span class="ends">${ends}</span><span class="meta">${esc(l.name)} · ${l.st.length} stations${l.loop?'':' · signs say 往 '+esc(b.zh)+' or 往 '+esc(a.zh)}</span></summary>
+    return `<details class="lcard" style="--c:${l.color}"><summary><span class="badge" style="background:${l.color};color:${txtOn(l.color)}">${esc(short(l))}</span><span class="ends">${ends}</span><span class="meta">${esc(l.name)} · ${l.st.length} stations${l.loop?'':' · signs say 往 '+esc(b.zh)+' or 往 '+esc(a.zh)} · 🕒 ${svcTxt(svcOf(l))}</span></summary>
     ${l.note?`<div class="note" style="margin:0 14px 6px">${esc(l.note)}</div>`:''}
     <ol class="strip">${l.st.map(id=>{const s=ST[id];const oth=s.lines.filter(x=>x!==l.id&&!isRail(LN[x]));return `<li><button type="button" data-st="${esc(id)}">${esc(s.en)} <b>${esc(s.zh)}</b> ${oth.length?chipsFor({lines:oth}):''}</button></li>`}).join('')}</ol></details>`}).join('');
   el.querySelectorAll('[data-st]').forEach(b=>b.onclick=()=>openStationAction(ST[b.dataset.st]));
@@ -894,7 +1037,7 @@ try{favs=JSON.parse(localStorage.getItem('lin-favs')||'[]')||[]}catch(e){}showFa
 try{if(localStorage.getItem('lin-easy')==='1'){easy=true;document.body.classList.add('easy');const eb=document.getElementById('easybtn');eb.setAttribute('aria-pressed','true');eb.textContent='Easy view: On';document.getElementById('mapbtn').hidden=false}}catch(e){}
 showRecent();render();
 const h0=location.hash.slice(1);if(tabs.includes(h0))switchTab(h0);
-window.LX={trip,trips,ST,LN,G,stepsOf,fareText,viaText,D};
+window.LX={trip,trips,ST,LN,G,stepsOf,fareText,viaText,D,PLACES,EXITS,placeExit,timeline,svcWarn};
 }
 </script>
 <div class="updbar" id="updbar" hidden><span>A new version of Lin Express is ready.</span><button type="button" class="btn" id="updgo">Update</button></div>

@@ -18,6 +18,9 @@ def b64(p, mime): return 'data:%s;base64,%s' % (mime, base64.b64encode(open(src(
 MAPS = ['gz', 'fs', 'sz', 'dg', 'hk', 'mo']
 data = open(src('data_region.json')).read().replace('</', '<\\/')
 tpl = open(src('template.html')).read().replace('/*DATA*/', data)
+FONTS = [('Inter Tight', 'InterTight'), ('Figtree', 'Figtree'), ('Archivo', 'Archivo')]
+tpl = tpl.replace('/*FONTS*/', ''.join("@font-face{font-family:'%s';font-style:normal;font-weight:400 800;font-display:swap;src:url(%s) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}\n" % (n, b64('fonts/%s.woff2' % f, 'font/woff2')) for n, f in FONTS))
+tpl = tpl.replace('/*LOOKS*/', open(src('looks.css')).read())
 icon_inline = b64('icon.png', 'image/png')
 def page(inline):
     t = tpl

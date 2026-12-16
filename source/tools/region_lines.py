@@ -204,3 +204,44 @@ LINKS = [
     ('R:香港西九龍', 'HK:九龍', 12, 'walk', 'Walk through Elements mall / the footbridges to Kowloon station.'),
     ('R:横琴', 'MO:橫琴', 20, 'border', 'Hengqin port: one joint inspection for leaving the mainland and entering Macau, about 15–30 minutes. Passport or permit needed.'),
 ]
+
+# ---------- Ferries and the Hong Kong–Zhuhai–Macao Bridge shuttle bus ----------
+# Terminals: id -> en, zh, city, [lat, lon], board minutes (check-in, immigration), alight minutes (immigration)
+TERM = {
+    'T:港澳碼頭': ('Hong Kong–Macau Ferry Terminal (Sheung Wan)', '港澳碼頭', 'HK', [22.2887, 114.1517], 30, 10),
+    'T:外港碼頭': ('Macau Outer Harbour Ferry Terminal', '外港碼頭', 'MO', [22.1972, 113.5591], 25, 15),
+    'T:氹仔客運碼頭': ('Taipa Ferry Terminal', '氹仔客運碼頭', 'MO', [22.1646, 113.5762], 25, 15),
+    'T:蛇口邮轮中心': ('Shekou Cruise Centre (ferry terminal)', '蛇口邮轮中心', 'SZ', [22.4836, 113.9128], 35, 15),
+    'T:香港口岸': ('HZMB Hong Kong Port', '港珠澳大橋香港口岸', 'HK', [22.3206, 113.9468], 20, 10),
+    'T:珠海口岸': ('HZMB Zhuhai Port', '港珠澳大桥珠海口岸', 'ZH', [22.2115, 113.5778], 20, 20),
+    'T:澳門口岸': ('HZMB Macau Port', '港珠澳大橋澳門口岸', 'MO', [22.2074, 113.5806], 20, 20),
+}
+# id, name, mode, minutes between departures, ride minutes, fare text, terminals, note
+BOATBUS = [
+    ('HZMBZ', 'Bridge shuttle bus: Hong Kong ⇄ Zhuhai', 'bus', 10, 45, 'HK$65 / ¥60', ['T:香港口岸', 'T:珠海口岸'],
+     'The gold shuttle buses (金巴) cross the Hong Kong–Zhuhai–Macao Bridge around the clock, every 5–15 minutes. Immigration at both ends. Passport or permit needed.'),
+    ('HZMBM', 'Bridge shuttle bus: Hong Kong ⇄ Macau', 'bus', 10, 45, 'HK$65 / MOP 65', ['T:香港口岸', 'T:澳門口岸'],
+     'The gold shuttle buses (金巴) cross the Hong Kong–Zhuhai–Macao Bridge around the clock, every 5–15 minutes. Immigration at both ends. Passport or permit needed.'),
+    ('FHKMO', 'Ferry: Hong Kong (Sheung Wan) ⇄ Macau Outer Harbour', 'ferry', 30, 60, 'HK$175', ['T:港澳碼頭', 'T:外港碼頭'],
+     'TurboJET ferries, about every 30–60 minutes in the daytime; fewer at night. Buy at the terminal or online; immigration before boarding and on arrival.'),
+    ('FHKTP', 'Ferry: Hong Kong (Sheung Wan) ⇄ Taipa', 'ferry', 60, 60, 'HK$175', ['T:港澳碼頭', 'T:氹仔客運碼頭'],
+     'Cotai Water Jet ferries, roughly hourly. Taipa Ferry Terminal is next to the Taipa Ferry Terminal light-rail stop.'),
+    ('FSKMO', 'Ferry: Shekou ⇄ Macau Outer Harbour', 'ferry', 120, 60, '¥220', ['T:蛇口邮轮中心', 'T:外港碼頭'],
+     'A few sailings a day: check the timetable. Shekou also has ferries to Hong Kong Airport, for flying passengers only.'),
+]
+# Bus or taxi on the Macau peninsula (the light rail does not reach it yet)
+MOCITY = [('MO:關閘', 'Barrier Gate (Portas do Cerco)', '關閘', [22.2153, 113.5493]),
+          ('MO:澳門口岸', 'HZMB Macau Port bus terminus', '澳門口岸巴士站', [22.2081, 113.5796]),
+          ('MO:外港碼頭', 'Outer Harbour Ferry Terminal bus stop', '外港碼頭巴士站', [22.1965, 113.5585]),
+          ('MO:新馬路', 'Senado Square (city centre)', '新馬路', [22.1937, 113.5398]),
+          ('MO:媽閣', None, None, None)]
+LINKS += [
+    ('T:港澳碼頭', 'HK:上環', 6, 'walk', 'The ferry terminal is in Shun Tak Centre, above Sheung Wan station (exit D).'),
+    ('T:氹仔客運碼頭', 'MO:氹仔碼頭', 3, 'walk', 'The light-rail stop is next to the ferry terminal.'),
+    ('T:外港碼頭', 'MO:外港碼頭', 2, 'walk', ''),
+    ('T:澳門口岸', 'MO:澳門口岸', 3, 'walk', ''),
+    ('T:蛇口邮轮中心', 'SZ:太子湾', 8, 'walk', 'Walk from Taiziwan station to the Shekou Cruise Centre.'),
+    ('T:香港口岸', 'HK:東涌', 15, 'bus', 'Bus B6 between Tung Chung station and the bridge’s Hong Kong Port, about 15 minutes; bus B4 goes to the airport.'),
+    ('T:珠海口岸', 'R:珠海', 25, 'bus', 'Bus or taxi between the bridge’s Zhuhai Port and Gongbei / Zhuhai station, about 20–30 minutes.'),
+    ('R:珠海', 'MO:關閘', 30, 'border', 'Gongbei / Barrier Gate (拱北 / 關閘) border crossing, a short walk from Zhuhai station: mainland and Macau immigration, about 20–40 minutes (busy at weekends). Passport or permit needed.'),
+]
