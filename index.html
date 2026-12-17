@@ -118,7 +118,7 @@ details.stops ol{margin:4px 0 0;padding-left:20px;color:var(--mute)}
 .pop h4{margin:0 0 2px;font-size:17px}
 .pop .r{display:flex;gap:6px;margin-top:10px}
 .pop .r button{flex:1}
-.viewer{background:#fff;cursor:grab}.viewer img{position:absolute;left:0;top:0;transform-origin:0 0;user-select:none;-webkit-user-drag:none;max-width:none;pointer-events:none}
+.viewer{background:#fff;cursor:grab}.oload{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:15px;box-shadow:0 4px 14px rgba(0,0,0,.15);z-index:2;pointer-events:none;text-align:center;max-width:80%}.viewer.loading img{opacity:.35}.viewer img{position:absolute;left:0;top:0;transform-origin:0 0;user-select:none;-webkit-user-drag:none;max-width:none;pointer-events:none}
 .tools{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
 .tools .btn{min-height:44px}
 .when{gap:8px;align-items:center}.when input{font:inherit;font-size:17px;padding:6px 10px;border:2px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);min-height:40px}
@@ -458,7 +458,7 @@ el.addEventListener('click',end);window.LXintro=play;if(h.dataset.intro)play(h.d
   <h2>System maps</h2>
   <p class="lead">Detailed network maps for each city. Drag to move, pinch or scroll to zoom, double-tap to zoom in. The map in the Route planner covers everything, including the trains.</p>
   <div class="row" style="margin-bottom:12px"><div class="seg citytabs" role="group" aria-label="Map" id="omsel"></div></div>
-  <div class="mapwrap viewer" id="ov"><img id="oimg" alt="Official metro system map" draggable="false"><div class="zoom"><button type="button" id="oin" aria-label="Zoom in">+</button><button type="button" id="oout" aria-label="Zoom out">−</button><button type="button" id="ofit" aria-label="Fit map">⤢</button></div></div>
+  <div class="mapwrap viewer" id="ov"><img id="oimg" alt="Official metro system map" draggable="false" decoding="async"><div class="oload" id="oload" hidden>Loading map…</div><div class="zoom"><button type="button" id="oin" aria-label="Zoom in">+</button><button type="button" id="oout" aria-label="Zoom out">−</button><button type="button" id="ofit" aria-label="Fit map">⤢</button></div></div>
   <p class="legend" id="onote"></p>
 </section>
 
@@ -1198,11 +1198,15 @@ const OM=[['GZ','Guangzhou 广州','maps/gz.jpg','Guangzhou Metro network (inclu
  ['MO','Macau 澳門','maps/mo.jpg','Macau Light Rapid Transit: Taipa, Seac Pai Van and Hengqin lines. Map by Fei0316, Wikimedia Commons, CC BY-SA 4.0 — updated July 2025.']].filter(m=>!m[2].startsWith('/*'));
 const OMI={};OM.forEach(m=>OMI[m[0]]=m);
 const ov=document.getElementById('ov'),oimg=document.getElementById('oimg');let omCity='GZ',ot={x:0,y:0,s:1},onat=[1,1],omMin=1;
-function oApply(){oimg.style.transform=`translate(${ot.x}px,${ot.y}px) scale(${ot.s})`}
-function oFit(){const W=ov.clientWidth,H=ov.clientHeight;omMin=Math.min(W/onat[0],H/onat[1]);ot={s:omMin,x:(W-onat[0]*omMin)/2,y:(H-onat[1]*omMin)/2};oApply()}
+function oApply(){oimg.style.width=onat[0]*ot.s+'px';oimg.style.height=onat[1]*ot.s+'px';oimg.style.transform=`translate(${ot.x}px,${ot.y}px)`}
+function oFit(){const W=ov.clientWidth,H=ov.clientHeight;if(!W||!H||!onat[0]){requestAnimationFrame(()=>{if(!ov.closest('[hidden]'))oFit()});return}omMin=Math.min(W/onat[0],H/onat[1]);ot={s:omMin,x:(W-onat[0]*omMin)/2,y:(H-onat[1]*omMin)/2};oApply()}
 function oZoom(f,cx,cy){const s=Math.min(Math.max(ot.s*f,omMin*0.8),Math.max(omMin*14,1.5));const k=s/ot.s;ot={s,x:cx-(cx-ot.x)*k,y:cy-(cy-ot.y)*k};oApply()}
 function omShow(c,keep){const changed=c!==omCity||!oimg.src;omCity=c;document.querySelectorAll('#omsel button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.om===c));document.getElementById('onote').textContent=OMI[c][3];
-  if(changed){oimg.onload=()=>{onat=[oimg.naturalWidth,oimg.naturalHeight];oFit()};oimg.src=OMI[c][2]}else if(!keep)oFit()}
+  if(changed){const want=OMI[c][2],ld=document.getElementById('oload');ld.textContent='Loading map…';ld.hidden=false;ov.classList.add('loading');
+    const im=new Image();im.decoding='async';im.src=want;
+    const show=()=>{if(omCity!==c)return;onat=[im.naturalWidth||1,im.naturalHeight||1];oimg.src=want;ld.hidden=true;ov.classList.remove('loading');oFit()};
+    (im.decode?im.decode():new Promise((r,j)=>{im.onload=r;im.onerror=j})).then(show,()=>{if(omCity!==c)return;ld.textContent='Could not load this map. Try again with internet, or reopen the app.'})}
+  else if(!keep)oFit()}
 document.getElementById('omsel').innerHTML=OM.map(m=>`<button type="button" data-om="${m[0]}" aria-pressed="false">${m[1].replace(/ (\S+)$/,' <span class="zh">$1</span>')}</button>`).join('');
 document.querySelectorAll('#omsel button').forEach(b=>b.onclick=()=>omShow(b.dataset.om));
 ov.addEventListener('wheel',e=>{e.preventDefault();const r=ov.getBoundingClientRect();oZoom(Math.exp(-e.deltaY*0.0015),e.clientX-r.left,e.clientY-r.top)},{passive:false});
