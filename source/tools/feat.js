@@ -1,5 +1,5 @@
 const {chromium,devices}=require('playwright');
-(async()=>{const b=await chromium.launch();const c=await b.newContext({...devices['iPhone 13'],colorScheme:'light',geolocation:{latitude:23.1376,longitude:113.3215},permissions:['geolocation']});const p=await c.newPage();
+(async()=>{const b=await chromium.launch();const c=await b.newContext({...devices['iPhone 13'],colorScheme:'light',geolocation:{latitude:23.1376,longitude:113.3215},permissions:['geolocation']});const p=await c.newPage();await p.addInitScript(()=>{try{if(!localStorage.getItem("lin-setup")){localStorage.setItem("lin-setup","1");localStorage.setItem("lin-intro","none")}}catch(e){}});
 const errs=[];p.on('pageerror',e=>errs.push(e.message));p.on('console',m=>{if(m.type()==='error')errs.push(m.text())});
 const D=process.argv[2];
 await p.goto('file://'+require('path').resolve(__dirname,'../build/lin-express.html'));await p.waitForTimeout(400);

@@ -11,7 +11,12 @@
 <meta name="apple-mobile-web-app-title" content="Lin Express">
 <!--PWA--><link rel="apple-touch-icon" href="/*ICON*/">
 <link rel="icon" href="/*ICON*/">
-<script>try{document.documentElement.dataset.look=localStorage.getItem('lin-look')||'mix'}catch(e){document.documentElement.dataset.look='mix'}</script>
+<script>(function(){var h=document.documentElement,ok=true;function g(k,d){try{return localStorage.getItem(k)||d}catch(e){return d}}
+try{localStorage.setItem('lin-t','1');localStorage.removeItem('lin-t')}catch(e){ok=false}
+h.dataset.look=g('lin-look','mix');var t=g('lin-theme','auto');if(t==='light'||t==='dark')h.dataset.theme=t;
+var skip=false;try{skip=sessionStorage.getItem('lin-nointro')==='1';sessionStorage.removeItem('lin-nointro')}catch(e){}
+if(ok&&!g('lin-setup',''))h.dataset.setup='1';
+else{var ix=g('lin-intro','M'),rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;if(ok&&!skip&&!rm&&/^[ABCDM]$/.test(ix))h.dataset.intro=ix}})()</script>
 <style>
 :root{--ld0:#ffffff;--ld1:#15171c;--ld2:#5b616e;--ld3:#e3e5ea;--ld4:#f4f5f7;--ld5:#1a73e8;--ld6:transparent;--ld7:#f7f7f5;--ld8:#9a5b00}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]){--ld0:#121418;--ld1:#eceef2;--ld2:#9aa1ad;--ld3:#2a2e36;--ld4:#1b1e24;--ld5:#7ab4ff;--ld6:#3a3e47;--ld7:#0e1014;--ld8:#f0b357}}
@@ -228,10 +233,23 @@ footer{border-top:1px solid var(--line);color:var(--mute);font-size:13px;padding
 .warn{color:var(--ld8)}
 /*FONTS*/
 /*LOOKS*/
+/*INTRO*/
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
+<div id="intro" aria-hidden="true">
+<div class="iv A"><div class="lg"><i></i><i></i><i></i><i></i></div><div class="wd">Lin Express</div><div class="by"><span class="sl"></span><span class="nm">by <b>Raymond Lim</b> <span class="zh">林福</span></span></div></div>
+<div class="iv B"><div class="ln"><svg viewBox="0 0 340 26" preserveAspectRatio="none"><path d="M8 13H332"/><circle class="c1" cx="8" cy="13" r="7"/><circle class="c2" cx="170" cy="13" r="7"/><circle class="c3" cx="332" cy="13" r="7"/></svg></div><div class="wd">Lin Express</div><div class="by"><span class="sl"></span><span class="nm">by <b>Raymond Lim</b> <span class="zh">林福</span></span></div></div>
+<div class="iv C"><div class="core"><div class="lg"><i></i><i></i><i></i><i></i></div><div class="wd">Lin Express</div></div><div class="by"><span class="sl"></span><span class="nm">by <b>Raymond Lim</b> <span class="zh">林福</span></span></div></div>
+<div class="iv D"><span class="sl"></span><div class="rest"><div class="wd">Lin Express</div><div class="by"><span>by <b>Raymond Lim</b></span><span class="zh">林福</span></div></div></div>
+<div class="iv M"><div class="ln"><svg viewBox="0 0 300 26"><path class="sg s1" d="M10 13H82"/><path class="sg s2" d="M80 13H152"/><path class="sg s3" d="M150 13H222"/><path class="sg s4" d="M220 13H290"/><circle class="c1" cx="10" cy="13" r="6"/><circle class="c2" cx="80" cy="13" r="6"/><circle class="c3" cx="150" cy="13" r="6"/><circle class="c4" cx="220" cy="13" r="6"/><circle class="c5" cx="290" cy="13" r="6"/></svg></div><div class="wd">Lin Express</div><div class="by"><div class="sb"><div class="ink"></div><span class="sl"></span></div><div class="nm"><small>by</small><b>Raymond Lim</b><span class="zh">林福</span></div></div></div>
+</div>
+<script>(function(){var h=document.documentElement,el=document.getElementById('intro'),tm=0,done=true;
+function end(){if(done)return;done=true;clearTimeout(tm);el.classList.add('out');setTimeout(function(){if(done){delete h.dataset.intro;el.classList.remove('out')}},600)}
+function play(k){if(!/^[ABCDM]$/.test(k))return;el.classList.remove('out');delete h.dataset.intro;void el.offsetWidth;h.dataset.intro=k;done=false;clearTimeout(tm);tm=setTimeout(end,k==='C'?2300:2600)}
+el.addEventListener('click',end);window.LXintro=play;if(h.dataset.intro)play(h.dataset.intro)})()</script>
+<div id="setup"></div>
 <header>
   <div class="top">
     <div class="logo" aria-hidden="true"><i style="background:#f3d03e"></i><i style="background:#c5003e"></i><i style="background:#00ab39"></i><i style="background:#db6d1c"></i></div>
@@ -298,6 +316,10 @@ footer{border-top:1px solid var(--line);color:var(--mute);font-size:13px;padding
   <h2>Appearance</h2>
   <p class="lead">Choose the look you find most comfortable. Light and dark follow the buttons at the top.</p>
   <div class="looks" id="looks" role="group" aria-label="Look"></div>
+  <h3>Start-up animation</h3>
+  <p class="lead">Plays when the app opens. Tap the animation to skip it.</p>
+  <div id="ixhelp"></div>
+  <div class="tools"><button type="button" class="btn ghost" id="resetup">Show the welcome setup again</button></div>
   <h2>Paying for the metro, trains and ferries</h2>
   <p class="lead">Each city has its own system. Set up Alipay or WeChat Pay with your bank card before you travel: the mainland ride codes live inside them.</p>
   <div class="pay" id="pay">
@@ -828,10 +850,36 @@ const LOOKS=[['sign','Station signage','Black direction boards in the line colou
  ['line','Route line','Your trip drawn as a metro line under a bold red header.',['#c8102e','#ffffff','#0f1115']],
  ['mix','Mixed','The route line drawing with the calm, soft cards.',['#f5f3ef','#c8102e','#1d2330']]];
 function setLook(k){document.documentElement.dataset.look=k;try{localStorage.setItem('lin-look',k)}catch(e){}
-  document.querySelectorAll('#looks button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.look===k))}
-document.getElementById('looks').innerHTML=LOOKS.map(([k,n,d,c])=>`<button type="button" data-look="${k}" aria-pressed="false"><span class="sw">${c.map(x=>`<i style="background:${x}"></i>`).join('')}</span><b>${n}</b><span>${d}</span></button>`).join('');
-document.querySelectorAll('#looks button').forEach(b=>b.onclick=()=>setLook(b.dataset.look));
+  document.querySelectorAll('.looks button[data-look]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.look===k))}
+const looksHTML=()=>LOOKS.map(([k,n,d,c])=>`<button type="button" data-look="${k}" aria-pressed="false"><span class="sw">${c.map(x=>`<i style="background:${x}"></i>`).join('')}</span><b>${n}</b><span>${d}</span></button>`).join('');
+function lookPicker(el){el.innerHTML=looksHTML();el.querySelectorAll('button').forEach(b=>b.onclick=()=>setLook(b.dataset.look))}
+lookPicker(document.getElementById('looks'));
 setLook(document.documentElement.dataset.look||'mix');
+/* ---------- start-up animation + first-run setup ---------- */
+const INTROS=[['M','Mixed','Route line, soft focus and the seal stamp'],['A','Seal stamp','Logo grows, then the seal is pressed down'],['B','Route line','A red metro line draws across'],['C','Quiet fade','Everything comes softly into focus'],['D','Seal first','The seal, then the name'],['none','None','Open straight to the app']];
+const curIntro=()=>{try{return localStorage.getItem('lin-intro')||'M'}catch(e){return 'M'}};
+function setIntro(k){try{localStorage.setItem('lin-intro',k)}catch(e){}document.querySelectorAll('.ixopts button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.ix===k))}
+function ixPreview(box,k){box.innerHTML='';if(k==='none'){box.innerHTML='<span class="ixnone">No animation: the app opens straight away.</span>';return}
+  const src=document.querySelector('#intro>.iv.'+k);if(!src)return;box.appendChild(src.cloneNode(true));
+  const r=document.createElement('button');r.type='button';r.className='ixre';r.textContent='↻ Replay';r.onclick=()=>ixPreview(box,k);box.appendChild(r)}
+function introPicker(el){const cur=curIntro();
+  el.innerHTML=`<div class="ixopts" role="group" aria-label="Start-up animation">${INTROS.map(([k,n,d])=>`<button type="button" data-ix="${k}" aria-pressed="${k===cur}"><b>${n}</b><span>${d}</span></button>`).join('')}</div><div class="ixbox" aria-hidden="true"></div>`;
+  const box=el.querySelector('.ixbox');el.querySelectorAll('[data-ix]').forEach(b=>b.onclick=()=>{setIntro(b.dataset.ix);ixPreview(box,b.dataset.ix)});ixPreview(box,cur)}
+introPicker(document.getElementById('ixhelp'));
+function openSetup(){const h=document.documentElement,el=document.getElementById('setup');let th='auto';try{th=localStorage.getItem('lin-theme')||'auto'}catch(e){}
+  el.innerHTML=`<div class="su" role="dialog" aria-modal="true" aria-labelledby="suh"><div class="lg" aria-hidden="true"><i style="background:#f3d03e"></i><i style="background:#c5003e"></i><i style="background:#00ab39"></i><i style="background:#db6d1c"></i></div>
+   <h1 id="suh">Welcome to Lin Express</h1><p class="lead">The offline metro and train guide for Guangdong, Hong Kong and Macau. Choose how it looks. You can change all of this later in <b>Help → Appearance</b>.</p>
+   <section><h2>Light or dark</h2><p>Auto follows your phone's setting.</p><div class="seg" role="group" aria-label="Light or dark">${['auto','light','dark'].map(t=>`<button type="button" data-th="${t}" aria-pressed="${t===th}">${t[0].toUpperCase()+t.slice(1)}</button>`).join('')}</div></section>
+   <section><h2>Look</h2><p>Changes the colours, the font and how your directions are drawn.</p><div class="looks" id="sulooks" role="group" aria-label="Look"></div></section>
+   <section><h2>Start-up animation</h2><p>Plays each time the app opens. Tap it to skip.</p><div id="suix"></div></section>
+   <button type="button" class="btn go" id="sugo">Start using Lin Express</button></div>`;
+  el.querySelectorAll('[data-th]').forEach(b=>b.onclick=()=>setTheme(b.dataset.th));
+  lookPicker(el.querySelector('#sulooks'));setLook(h.dataset.look||'mix');introPicker(el.querySelector('#suix'));
+  h.dataset.setup='1';el.scrollTop=0;
+  el.querySelector('#sugo').onclick=()=>{try{localStorage.setItem('lin-setup','1')}catch(e){}delete h.dataset.setup;el.innerHTML='';window.scrollTo(0,0);
+    const k=curIntro(),rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;if(k!=='none'&&!rm&&window.LXintro)window.LXintro(k)}}
+document.getElementById('resetup').onclick=openSetup;
+if(document.documentElement.dataset.setup)openSetup();
 /* ---------- persistence ---------- */
 let recent=[];
 function save(){try{if(sel.from&&sel.to&&sel.from!==sel.to){recent=[[sel.from,sel.to],...recent.filter(r=>!(r[0]===sel.from&&r[1]===sel.to))].slice(0,4)}localStorage.setItem('gzsz-metro',JSON.stringify({from:sel.from,to:sel.to,mode,recent}))}catch(e){}showRecent()}
@@ -1084,7 +1132,7 @@ if(!canSW){
 }
 var asked=false;
 function offer(w){$('updbar').hidden=false;$('updgo').onclick=function(){asked=true;w.postMessage('skip')}}
-navigator.serviceWorker.addEventListener('controllerchange',function(){if(asked)location.reload();else check()});
+navigator.serviceWorker.addEventListener('controllerchange',function(){if(asked){try{sessionStorage.setItem('lin-nointro','1')}catch(e){}location.reload()}else check()});
 navigator.serviceWorker.register('sw.js').then(function(reg){
   if(reg.waiting&&navigator.serviceWorker.controller)offer(reg.waiting);
   reg.addEventListener('updatefound',function(){var w=reg.installing;if(!w)return;

@@ -11,7 +11,12 @@
 <meta name="apple-mobile-web-app-title" content="Lin Express">
 <link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="icon" href="icon-192.png">
-<script>try{document.documentElement.dataset.look=localStorage.getItem('lin-look')||'mix'}catch(e){document.documentElement.dataset.look='mix'}</script>
+<script>(function(){var h=document.documentElement,ok=true;function g(k,d){try{return localStorage.getItem(k)||d}catch(e){return d}}
+try{localStorage.setItem('lin-t','1');localStorage.removeItem('lin-t')}catch(e){ok=false}
+h.dataset.look=g('lin-look','mix');var t=g('lin-theme','auto');if(t==='light'||t==='dark')h.dataset.theme=t;
+var skip=false;try{skip=sessionStorage.getItem('lin-nointro')==='1';sessionStorage.removeItem('lin-nointro')}catch(e){}
+if(ok&&!g('lin-setup',''))h.dataset.setup='1';
+else{var ix=g('lin-intro','M'),rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;if(ok&&!skip&&!rm&&/^[ABCDM]$/.test(ix))h.dataset.intro=ix}})()</script>
 <style>
 :root{--ld0:#ffffff;--ld1:#15171c;--ld2:#5b616e;--ld3:#e3e5ea;--ld4:#f4f5f7;--ld5:#1a73e8;--ld6:transparent;--ld7:#f7f7f5;--ld8:#9a5b00}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]){--ld0:#121418;--ld1:#eceef2;--ld2:#9aa1ad;--ld3:#2a2e36;--ld4:#1b1e24;--ld5:#7ab4ff;--ld6:#3a3e47;--ld7:#0e1014;--ld8:#f0b357}}
@@ -302,10 +307,99 @@ html[data-look=line] .logo i{box-shadow:0 0 0 2px rgba(255,255,255,.7)}
 html[data-look=line] .lcard,html[data-look=line] .rc{border-width:2px}
 html[data-look=mix] .steps{background:var(--bg);border-radius:22px;box-shadow:var(--sh);padding:18px 14px 4px}
 
+/* ---------- start-up animations (Help → Appearance, first-run setup) ---------- */
+#intro{position:fixed;inset:0;z-index:200;display:none;align-items:center;justify-content:center;background:var(--page,var(--ld7));color:var(--ld1);cursor:pointer;-webkit-tap-highlight-color:transparent}
+html[data-intro] #intro{display:flex;animation:ixgone .4s 4.5s forwards}
+@keyframes ixgone{to{opacity:0;visibility:hidden;pointer-events:none}}
+#intro.out{animation:ixout .6s cubic-bezier(.4,0,.2,1) forwards}
+@keyframes ixout{to{opacity:0;filter:blur(6px);transform:scale(1.03)}}
+.iv{display:none;flex-direction:column;align-items:center;justify-content:center;width:100%;font-family:var(--ff,'Figtree'),system-ui,sans-serif;color:var(--ld1)}
+html[data-intro=A] #intro>.iv.A,html[data-intro=B] #intro>.iv.B,html[data-intro=C] #intro>.iv.C,html[data-intro=D] #intro>.iv.D,html[data-intro=M] #intro>.iv.M,.ixbox>.iv{display:flex}
+.iv .lg{display:flex;gap:6px}.iv .lg i{width:12px;height:38px;border-radius:6px;display:block}
+.iv .lg i:nth-child(1){background:#f3d03e}.iv .lg i:nth-child(2){background:#c5003e}.iv .lg i:nth-child(3){background:#00ab39}.iv .lg i:nth-child(4){background:#db6d1c}
+.iv .wd{font-size:40px;font-weight:800;letter-spacing:-.5px;line-height:1.1}
+.iv .by{display:flex;align-items:center;gap:12px;color:var(--ld2);font-size:17px}
+.iv .by b{color:var(--ld1);font-weight:600}.iv .zh{font-size:20px;color:var(--ld1);letter-spacing:2px}
+.iv .sl{display:block;width:56px;height:56px;background:url(data:image/png;base64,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) center/contain no-repeat;flex:none}
+.iv>*+*{margin-top:18px}
+@keyframes ixup{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes ixfade{from{opacity:0}to{opacity:1}}
+@keyframes ixgrow{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@keyframes ixstamp{0%{opacity:0;transform:scale(1.85) rotate(-9deg)}55%{opacity:1}100%{opacity:1;transform:scale(1) rotate(-3deg)}}
+@keyframes ixdraw{to{stroke-dashoffset:0}}
+@keyframes ixpop{from{opacity:0;transform:scale(.3)}to{opacity:1;transform:none}}
+@keyframes ixwipe{from{clip-path:inset(0 100% 0 0);filter:blur(5px)}60%{filter:blur(1px)}to{clip-path:inset(0 -5% 0 0);filter:none}}
+@keyframes ixsoft{from{opacity:0;filter:blur(8px);transform:scale(.97)}to{opacity:1;filter:none;transform:none}}
+@keyframes ixink{0%{opacity:0}30%{opacity:1}to{opacity:0;transform:scale(1.5)}}
+@keyframes ixslide{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:none}}
+/* A · Seal stamp */
+.A .lg i{transform-origin:bottom;animation:ixgrow .55s cubic-bezier(.2,.8,.2,1) both}
+.A .lg i:nth-child(2){animation-delay:.08s}.A .lg i:nth-child(3){animation-delay:.16s}.A .lg i:nth-child(4){animation-delay:.24s}
+.A .wd{animation:ixup .7s .35s cubic-bezier(.2,.8,.2,1) both}
+.A .sl{animation:ixstamp .45s 1.05s cubic-bezier(.3,1.4,.5,1) both}
+.A .nm{animation:ixfade .7s 1.25s ease both}
+/* B · Route line */
+.iv .ln{width:min(72%,340px);height:26px}.iv .ln svg{width:100%;height:100%;overflow:visible;display:block}
+.B .ln path{fill:none;stroke:#c5003e;stroke-width:8;stroke-linecap:round;stroke-dasharray:400;stroke-dashoffset:400;animation:ixdraw 1s cubic-bezier(.6,0,.2,1) both}
+.iv .ln circle{fill:var(--page,var(--ld7));stroke-width:3.5;transform-box:fill-box;transform-origin:center;animation:ixpop .3s cubic-bezier(.3,1.6,.5,1) both}
+.B .ln circle{stroke:#c5003e}.B .ln .c1{animation-delay:.05s}.B .ln .c2{animation-delay:.45s}.B .ln .c3{animation-delay:.85s}
+.B .wd{animation:ixwipe .8s .55s cubic-bezier(.6,0,.2,1) both}
+.B .by{animation:ixup .6s 1.3s ease both}
+/* C · Quiet fade */
+.C .core{display:flex;flex-direction:column;align-items:center;gap:18px;animation:ixsoft 1.2s .1s cubic-bezier(.2,.7,.2,1) both}
+.C .wd{font-weight:700;letter-spacing:.3px}
+.C .by{animation:ixfade 1s .9s ease both}
+/* D · Seal first */
+.D .sl{width:96px;height:96px;animation:ixsoft .9s cubic-bezier(.2,.8,.2,1) both}
+.D .rest{display:flex;flex-direction:column;align-items:center;gap:6px;animation:ixup .8s .7s cubic-bezier(.2,.8,.2,1) both}
+.D .by{gap:8px}
+/* M · Mixed */
+.M .ln{margin-bottom:4px}
+.M .sg{fill:none;stroke-width:7;stroke-linecap:round;stroke-dasharray:80;stroke-dashoffset:80;animation:ixdraw .32s cubic-bezier(.55,0,.35,1) both}
+.M .s1{stroke:#f3d03e;animation-delay:.05s}.M .s2{stroke:#c5003e;animation-delay:.3s}.M .s3{stroke:#00ab39;animation-delay:.55s}.M .s4{stroke:#db6d1c;animation-delay:.8s}
+.M .ln circle{stroke:var(--ld1);stroke-width:3.2}.M .c1{animation-delay:0s}.M .c2{animation-delay:.3s}.M .c3{animation-delay:.55s}.M .c4{animation-delay:.8s}.M .c5{animation-delay:1.05s}
+.M .wd{animation:ixwipe .9s .45s cubic-bezier(.6,0,.2,1) both}
+.M .by{gap:14px;margin-top:24px}
+.M .sb{position:relative}.M .sl{width:60px;height:60px;animation:ixstamp .5s 1.3s cubic-bezier(.3,1.35,.5,1) both}
+.M .ink{position:absolute;inset:-6px;border-radius:10px;background:radial-gradient(#c5003e33,transparent 70%);animation:ixink .7s 1.6s both}
+.M .nm{display:flex;flex-direction:column;line-height:1.25;animation:ixslide .6s 1.6s cubic-bezier(.2,.8,.2,1) both}
+.M .nm small{font-size:14px}.M .nm b{font-size:18px}
+/* preview boxes in setup and Help */
+.ixbox{position:relative;height:270px;border-radius:18px;overflow:hidden;background:var(--page,var(--ld7));border:1.5px solid var(--line);display:flex;align-items:center;justify-content:center;margin:10px 0}
+.ixbox .iv .wd{font-size:32px}.ixbox .ixnone{color:var(--mute);font-size:16px}
+.ixbox .ixre{position:absolute;right:10px;bottom:10px;font:inherit;font-size:14px;border:1.5px solid var(--line);border-radius:999px;padding:6px 12px;background:var(--bg);color:var(--ink);cursor:pointer}
+.ixopts{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.ixopts button{text-align:left;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:12px;padding:10px 12px;cursor:pointer;min-height:44px;font:inherit}
+.ixopts button b{display:block;font-size:16px}.ixopts button span{display:block;color:var(--mute);font-size:13px;margin-top:2px}
+.ixopts button[aria-pressed=true]{border-color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+/* first-run setup */
+#setup{position:fixed;inset:0;z-index:150;overflow:auto;background:var(--page,var(--ld7));color:var(--ink);display:none;-webkit-overflow-scrolling:touch}
+html[data-setup] #setup{display:block}html[data-setup] body{overflow:hidden}
+.su{max-width:640px;margin:0 auto;padding:calc(env(safe-area-inset-top) + 28px) 18px calc(env(safe-area-inset-bottom) + 40px)}
+.su .lg{display:flex;gap:6px}.su .lg i{width:10px;height:30px;border-radius:5px;display:block}
+.su h1{font-size:30px;margin:14px 0 6px;letter-spacing:-.3px}.su .lead{color:var(--mute);margin:0 0 18px;font-size:16px}
+.su section{background:var(--ld0);border:1px solid var(--line);border-radius:18px;padding:14px 16px 16px;margin:0 0 14px;box-shadow:var(--sh,none)}
+.su h2{font-size:18px;margin:0 0 4px}.su h2 small{color:var(--mute);font-weight:500;font-size:14px;margin-left:6px}.su section>p{color:var(--mute);margin:0 0 10px;font-size:15px}
+.su .go{width:100%;font-size:18px;min-height:54px;border-radius:14px;margin-top:6px}
+.su .seg{display:flex}.su .seg button{flex:1}
+@media (prefers-reduced-motion:reduce){.iv *{animation-duration:.01s!important;animation-delay:0s!important}}
+
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
+<div id="intro" aria-hidden="true">
+<div class="iv A"><div class="lg"><i></i><i></i><i></i><i></i></div><div class="wd">Lin Express</div><div class="by"><span class="sl"></span><span class="nm">by <b>Raymond Lim</b> <span class="zh">林福</span></span></div></div>
+<div class="iv B"><div class="ln"><svg viewBox="0 0 340 26" preserveAspectRatio="none"><path d="M8 13H332"/><circle class="c1" cx="8" cy="13" r="7"/><circle class="c2" cx="170" cy="13" r="7"/><circle class="c3" cx="332" cy="13" r="7"/></svg></div><div class="wd">Lin Express</div><div class="by"><span class="sl"></span><span class="nm">by <b>Raymond Lim</b> <span class="zh">林福</span></span></div></div>
+<div class="iv C"><div class="core"><div class="lg"><i></i><i></i><i></i><i></i></div><div class="wd">Lin Express</div></div><div class="by"><span class="sl"></span><span class="nm">by <b>Raymond Lim</b> <span class="zh">林福</span></span></div></div>
+<div class="iv D"><span class="sl"></span><div class="rest"><div class="wd">Lin Express</div><div class="by"><span>by <b>Raymond Lim</b></span><span class="zh">林福</span></div></div></div>
+<div class="iv M"><div class="ln"><svg viewBox="0 0 300 26"><path class="sg s1" d="M10 13H82"/><path class="sg s2" d="M80 13H152"/><path class="sg s3" d="M150 13H222"/><path class="sg s4" d="M220 13H290"/><circle class="c1" cx="10" cy="13" r="6"/><circle class="c2" cx="80" cy="13" r="6"/><circle class="c3" cx="150" cy="13" r="6"/><circle class="c4" cx="220" cy="13" r="6"/><circle class="c5" cx="290" cy="13" r="6"/></svg></div><div class="wd">Lin Express</div><div class="by"><div class="sb"><div class="ink"></div><span class="sl"></span></div><div class="nm"><small>by</small><b>Raymond Lim</b><span class="zh">林福</span></div></div></div>
+</div>
+<script>(function(){var h=document.documentElement,el=document.getElementById('intro'),tm=0,done=true;
+function end(){if(done)return;done=true;clearTimeout(tm);el.classList.add('out');setTimeout(function(){if(done){delete h.dataset.intro;el.classList.remove('out')}},600)}
+function play(k){if(!/^[ABCDM]$/.test(k))return;el.classList.remove('out');delete h.dataset.intro;void el.offsetWidth;h.dataset.intro=k;done=false;clearTimeout(tm);tm=setTimeout(end,k==='C'?2300:2600)}
+el.addEventListener('click',end);window.LXintro=play;if(h.dataset.intro)play(h.dataset.intro)})()</script>
+<div id="setup"></div>
 <header>
   <div class="top">
     <div class="logo" aria-hidden="true"><i style="background:#f3d03e"></i><i style="background:#c5003e"></i><i style="background:#00ab39"></i><i style="background:#db6d1c"></i></div>
@@ -372,6 +466,10 @@ html[data-look=mix] .steps{background:var(--bg);border-radius:22px;box-shadow:va
   <h2>Appearance</h2>
   <p class="lead">Choose the look you find most comfortable. Light and dark follow the buttons at the top.</p>
   <div class="looks" id="looks" role="group" aria-label="Look"></div>
+  <h3>Start-up animation</h3>
+  <p class="lead">Plays when the app opens. Tap the animation to skip it.</p>
+  <div id="ixhelp"></div>
+  <div class="tools"><button type="button" class="btn ghost" id="resetup">Show the welcome setup again</button></div>
   <h2>Paying for the metro, trains and ferries</h2>
   <p class="lead">Each city has its own system. Set up Alipay or WeChat Pay with your bank card before you travel: the mainland ride codes live inside them.</p>
   <div class="pay" id="pay">
@@ -902,10 +1000,36 @@ const LOOKS=[['sign','Station signage','Black direction boards in the line colou
  ['line','Route line','Your trip drawn as a metro line under a bold red header.',['#c8102e','#ffffff','#0f1115']],
  ['mix','Mixed','The route line drawing with the calm, soft cards.',['#f5f3ef','#c8102e','#1d2330']]];
 function setLook(k){document.documentElement.dataset.look=k;try{localStorage.setItem('lin-look',k)}catch(e){}
-  document.querySelectorAll('#looks button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.look===k))}
-document.getElementById('looks').innerHTML=LOOKS.map(([k,n,d,c])=>`<button type="button" data-look="${k}" aria-pressed="false"><span class="sw">${c.map(x=>`<i style="background:${x}"></i>`).join('')}</span><b>${n}</b><span>${d}</span></button>`).join('');
-document.querySelectorAll('#looks button').forEach(b=>b.onclick=()=>setLook(b.dataset.look));
+  document.querySelectorAll('.looks button[data-look]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.look===k))}
+const looksHTML=()=>LOOKS.map(([k,n,d,c])=>`<button type="button" data-look="${k}" aria-pressed="false"><span class="sw">${c.map(x=>`<i style="background:${x}"></i>`).join('')}</span><b>${n}</b><span>${d}</span></button>`).join('');
+function lookPicker(el){el.innerHTML=looksHTML();el.querySelectorAll('button').forEach(b=>b.onclick=()=>setLook(b.dataset.look))}
+lookPicker(document.getElementById('looks'));
 setLook(document.documentElement.dataset.look||'mix');
+/* ---------- start-up animation + first-run setup ---------- */
+const INTROS=[['M','Mixed','Route line, soft focus and the seal stamp'],['A','Seal stamp','Logo grows, then the seal is pressed down'],['B','Route line','A red metro line draws across'],['C','Quiet fade','Everything comes softly into focus'],['D','Seal first','The seal, then the name'],['none','None','Open straight to the app']];
+const curIntro=()=>{try{return localStorage.getItem('lin-intro')||'M'}catch(e){return 'M'}};
+function setIntro(k){try{localStorage.setItem('lin-intro',k)}catch(e){}document.querySelectorAll('.ixopts button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.ix===k))}
+function ixPreview(box,k){box.innerHTML='';if(k==='none'){box.innerHTML='<span class="ixnone">No animation: the app opens straight away.</span>';return}
+  const src=document.querySelector('#intro>.iv.'+k);if(!src)return;box.appendChild(src.cloneNode(true));
+  const r=document.createElement('button');r.type='button';r.className='ixre';r.textContent='↻ Replay';r.onclick=()=>ixPreview(box,k);box.appendChild(r)}
+function introPicker(el){const cur=curIntro();
+  el.innerHTML=`<div class="ixopts" role="group" aria-label="Start-up animation">${INTROS.map(([k,n,d])=>`<button type="button" data-ix="${k}" aria-pressed="${k===cur}"><b>${n}</b><span>${d}</span></button>`).join('')}</div><div class="ixbox" aria-hidden="true"></div>`;
+  const box=el.querySelector('.ixbox');el.querySelectorAll('[data-ix]').forEach(b=>b.onclick=()=>{setIntro(b.dataset.ix);ixPreview(box,b.dataset.ix)});ixPreview(box,cur)}
+introPicker(document.getElementById('ixhelp'));
+function openSetup(){const h=document.documentElement,el=document.getElementById('setup');let th='auto';try{th=localStorage.getItem('lin-theme')||'auto'}catch(e){}
+  el.innerHTML=`<div class="su" role="dialog" aria-modal="true" aria-labelledby="suh"><div class="lg" aria-hidden="true"><i style="background:#f3d03e"></i><i style="background:#c5003e"></i><i style="background:#00ab39"></i><i style="background:#db6d1c"></i></div>
+   <h1 id="suh">Welcome to Lin Express</h1><p class="lead">The offline metro and train guide for Guangdong, Hong Kong and Macau. Choose how it looks. You can change all of this later in <b>Help → Appearance</b>.</p>
+   <section><h2>Light or dark</h2><p>Auto follows your phone's setting.</p><div class="seg" role="group" aria-label="Light or dark">${['auto','light','dark'].map(t=>`<button type="button" data-th="${t}" aria-pressed="${t===th}">${t[0].toUpperCase()+t.slice(1)}</button>`).join('')}</div></section>
+   <section><h2>Look</h2><p>Changes the colours, the font and how your directions are drawn.</p><div class="looks" id="sulooks" role="group" aria-label="Look"></div></section>
+   <section><h2>Start-up animation</h2><p>Plays each time the app opens. Tap it to skip.</p><div id="suix"></div></section>
+   <button type="button" class="btn go" id="sugo">Start using Lin Express</button></div>`;
+  el.querySelectorAll('[data-th]').forEach(b=>b.onclick=()=>setTheme(b.dataset.th));
+  lookPicker(el.querySelector('#sulooks'));setLook(h.dataset.look||'mix');introPicker(el.querySelector('#suix'));
+  h.dataset.setup='1';el.scrollTop=0;
+  el.querySelector('#sugo').onclick=()=>{try{localStorage.setItem('lin-setup','1')}catch(e){}delete h.dataset.setup;el.innerHTML='';window.scrollTo(0,0);
+    const k=curIntro(),rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;if(k!=='none'&&!rm&&window.LXintro)window.LXintro(k)}}
+document.getElementById('resetup').onclick=openSetup;
+if(document.documentElement.dataset.setup)openSetup();
 /* ---------- persistence ---------- */
 let recent=[];
 function save(){try{if(sel.from&&sel.to&&sel.from!==sel.to){recent=[[sel.from,sel.to],...recent.filter(r=>!(r[0]===sel.from&&r[1]===sel.to))].slice(0,4)}localStorage.setItem('gzsz-metro',JSON.stringify({from:sel.from,to:sel.to,mode,recent}))}catch(e){}showRecent()}
@@ -1158,7 +1282,7 @@ if(!canSW){
 }
 var asked=false;
 function offer(w){$('updbar').hidden=false;$('updgo').onclick=function(){asked=true;w.postMessage('skip')}}
-navigator.serviceWorker.addEventListener('controllerchange',function(){if(asked)location.reload();else check()});
+navigator.serviceWorker.addEventListener('controllerchange',function(){if(asked){try{sessionStorage.setItem('lin-nointro','1')}catch(e){}location.reload()}else check()});
 navigator.serviceWorker.register('sw.js').then(function(reg){
   if(reg.waiting&&navigator.serviceWorker.controller)offer(reg.waiting);
   reg.addEventListener('updatefound',function(){var w=reg.installing;if(!w)return;
