@@ -1,0 +1,77 @@
+{
+ "BJ": {
+  "qid": "Q235319",
+  "label": "Beijing Subway",
+  "desc": "rapid transit system for Beijing Municipality"
+ },
+ "SH": {
+  "qid": "Q462201",
+  "label": "Shanghai Metro",
+  "desc": "metro system in Shanghai, China"
+ },
+ "TJ": {
+  "qid": "Q515817",
+  "label": "Tianjin Metro",
+  "desc": "rapid-transit system in Tianjin, China"
+ },
+ "CQ": {
+  "qid": "Q1190894",
+  "label": "Chongqing Rail Transit",
+  "desc": "urban rail system of Chongqing, China consisting of rapid transit and monorail lines"
+ },
+ "WH": {
+  "qid": "Q1660441",
+  "label": "Wuhan Metro",
+  "desc": "public transport system in China"
+ },
+ "CD": {
+  "qid": "Q1660063",
+  "label": "Chengdu Metro",
+  "desc": "rapid transit system of Chengdu, China"
+ },
+ "HGH": {
+  "qid": "Q2419742",
+  "label": "Hangzhou Metro",
+  "desc": "metro system in Hangzhou, Zhejiang , China"
+ },
+ "NB": {
+  "qid": "Q1000022",
+  "label": "Ningbo Rail Transit",
+  "desc": "rapid transit system in Ningbo, China"
+ },
+ "WZ": {
+  "qid": "Q15906197",
+  "label": "Wenzhou rail transit",
+  "desc": "public transportation serving Wenzhou, China"
+ },
+ "SX": {
+  "qid": "Q20063952",
+  "label": "Shaoxing Metro",
+  "desc": "urban rail transit system in Shaoxing"
+ },
+ "JH": {
+  "qid": "Q17028075",
+  "label": "Jinhua Rail Transit",
+  "desc": "rail transit system in Jinhua City, Zhejiang, China"
+ },
+ "TZ": {
+  "qid": "Q19852068",
+  "label": "Taizhou Rail Transit",
+  "desc": "metro system in Taizhou, Zhejianig, China"
+ },
+ "NJ": {
+  "qid": "Q429366",
+  "label": "Nanjing Metro",
+  "desc": "rapid transit system in Nanjing, China"
+ },
+ "SUZ": {
+  "qid": "Q914748",
+  "label": "Suzhou Metro",
+  "desc": "rapid transit system in Suzhou, China"
+ },
+ "WX": {
+  "qid": "Q2620237",
+  "label": "Wuxi Metro",
+  "desc": "metro system in Wuxi, China"
+ }
+}

@@ -80,7 +80,7 @@ def search(text):
             if 'search' in r: return r['search']
         except Exception as e:
             r = e
-        time.sleep(30 * (i + 1))
+        time.sleep(90 * (i + 1))
     raise RuntimeError(r)
 
 
@@ -88,7 +88,7 @@ def main():
     cat = json.load(open(OUT)) if os.path.exists(OUT) else {}
     if '--lookup' in sys.argv:
         for code, en, zh, pv, text in CATALOG:
-            if cat.get(code, {}).get('qid') and code != 'TJ' and '--refresh' not in sys.argv: continue
+            if cat.get(code, {}).get('qid') and '--refresh' not in sys.argv: continue
             hits = search(text)
             good = [h for h in hits if any(w in h.get('description', '').lower() for w in ('rapid transit', 'metro', 'subway', 'rail transit', 'urban rail'))
                     and 'line' not in h.get('description', '').lower()[:12] and 'rolling stock' not in h.get('description', '').lower()]
@@ -97,7 +97,7 @@ def main():
             print(f"{code:4} {text:28} -> {h.get('id')} {h.get('description', '')}")
             os.makedirs(os.path.dirname(OUT), exist_ok=True)
             json.dump(cat, open(OUT, 'w'), ensure_ascii=False, indent=1)
-            time.sleep(8)
+            time.sleep(30)
     else:
         for code, en, zh, pv, text in CATALOG:
             built = os.path.exists(os.path.join(SRC, 'cities', code + '.json')) or code == 'WH'
