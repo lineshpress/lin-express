@@ -40,6 +40,7 @@ def ok(c): return c and ((20.0 < c[0] < 25.6 and 109.5 < c[1] < 117.5) or (25.0 
 def candidates():
     out = []
     for l in RL.METRO:
+        if l['city'] not in RL.SYSTEM: continue          # cities from Wikidata carry their own positions
         sysn = RL.SYSTEM[l['city']]
         for s in l['st']:
             en = s['en']

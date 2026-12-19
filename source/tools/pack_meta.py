@@ -10,6 +10,7 @@ hours: typical first and last departures, as decimal hours (24.5 = 00:30).
 """
 
 PROVINCES = {
+    'BJ': ('Beijing', '北京'),          # municipalities are their own region
     'HB': ('Hubei', '湖北'),
 }
 
@@ -33,6 +34,25 @@ CITIES = {
         map=None,   # e.g. dict(file='wh.jpg', note='… Map by …, Wikimedia Commons, CC BY-SA 4.0')
     ),
 }
+
+CITIES['BJ'] = dict(
+    prov='BJ', en='Beijing', zh='北京', sys='Beijing Subway', source='wikidata:Q235319', bbox=[115.7, 39.4, 117.2, 40.6],
+    fare=dict(tiers=[[6, 3], [12, 4], [22, 5], [32, 6]], top=7, step=[20, 1]),
+    farenote={'BJSDJ': 'Capital Airport Express ¥25', 'BJDXJ': 'Daxing Airport Express ¥10–35'},
+    hours=[5, 23],
+    speed={'BJSDJ': 80, 'BJDXJ': 110, 'BJCP': 55, 'BJFS': 55, 'BJDX': 55, 'BJYZ': 55, 'BJ17': 65, 'BJ19': 70, 'BJ16': 50,
+           'BJS1': 40, 'BJT1': 20, 'BJXJ': 20, 'BJYF': 45, 'BJ18': 55},
+    ab={'BJSDJ': 'CAE', 'BJDXJ': 'DAE', 'BJCP': 'CP', 'BJFS': 'FS', 'BJDX': 'DX', 'BJYZ': 'YZ', 'BJXJ': 'XJ', 'BJYF': 'YF'},
+    zhn={'BJSDJ': '首都机场线', 'BJDXJ': '大兴机场线', 'BJCP': '昌平线', 'BJFS': '房山线', 'BJDX': '大兴线', 'BJYZ': '亦庄线',
+         'BJXJ': '西郊线', 'BJYF': '燕房线', 'BJS1': 'S1线', 'BJT1': '亦庄T1线'},
+    pay='In Alipay or WeChat, search <b>北京地铁</b> or open the <b>亿通行</b> mini-program for the Beijing ride code (乘车码). '
+        'Ticket machines sell single tickets, and the 北京一卡通 Yikatong card works too. Airport express lines have their own fares.',
+    tips={'BJ:3号航站楼': 'Capital Airport Express trains run Terminal 3 → Terminal 2 → Sanyuanqiao → Dongzhimen → Beixinqiao, then back.'},
+    pop=[],
+    fix={'BJ1': {'drop': ['53号']}, 'BJBT': {'skip': True}, 'BJ3': {'drop': ['甘家口']},
+         'BJT1': {'kind': 'tram'}, 'BJXJ': {'kind': 'tram'}},
+    map=None,
+)
 
 # Train services between regions (not needed for trips inside one region)
 RAIL = dict(id='CNR', en='China high-speed rail', zh='全国高铁',

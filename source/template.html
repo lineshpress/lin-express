@@ -554,7 +554,7 @@ function fareText(tr){
     if(['rail','ferry','bus','mobus'].includes(p.sys))v=p.v;else if(p.sys==='tram')v='¥2';
     else if(p.sys==='HK'){const border=['HK:羅湖','HK:落馬洲'].includes(p.start)||['HK:羅湖','HK:落馬洲'].includes(p.end);let h=p.ids.includes('HKAEL')?(p.km>20?115:70):Math.round(5+0.7*p.km);if(border)h=Math.max(h,40);v=`HK$${h}`}
     else if(p.sys==='MO')v=`MOP ${p.stops<=3?6:p.stops<=6?8:10}`;
-    else if(CM[p.sys]&&CM[p.sys].fare)v='¥'+tierFare(CM[p.sys].fare,p.km);
+    else if(CM[p.sys]&&CM[p.sys].fare){const fn=CM[p.sys].farenote||{},ns=[...new Set(p.ids.filter(x=>fn[x]).map(x=>fn[x]))];v='¥'+tierFare(CM[p.sys].fare,p.km)+(ns.length?` (${ns.join('; ')})`:'')}
     else v=`¥${mscale(p.km)}${p.ids.some(x=>x==='GZ18'||x==='GZ22')?' (Lines 18/22 cost more)':''}`;
     return `${NM[p.sys]} ≈ ${v}`}).join(' · ')||'—';
 }
@@ -823,7 +823,7 @@ function render(keepMap){
   const xpen=mode==='few'?14:0,key=a+'>'+b+'>'+mode;
   if(key!==lastKey||!alts.length){alts=trips(a,b,xpen);lastKey=key;altSel=Math.min(altSel,Math.max(alts.length-1,0))}
   const tr=alts[altSel];
-  if(!tr){const R0=PKX.rail.CNR,need=R0&&!HAVE.CNR&&ST[a].city!==ST[b].city;box.innerHTML=need?`<div class="empty"><p>No route found. Trips between regions (for example Guangzhou → ${esc(CITY[ST[b].city]||ST[b].en)}) need the <b>trains between regions</b> download (${esc(R0.en)}, ${fmtKB(R0.kb)}).</p><button type="button" class="btn" id="getcnr">Download trains between regions</button></div>`:'<p class="empty">No route found between these stations.</p>';
+  if(!tr){const R0=PKX.rail.CNR,ca=ST[a].city,cb=ST[b].city,rc=(R0&&R0.cities)||[],need=R0&&!HAVE.CNR&&ca!==cb&&(CM[ca]||CM[cb])&&rc.includes(ca)&&rc.includes(cb),far=ca!==cb&&(CM[ca]||CM[cb])&&!(rc.includes(ca)&&rc.includes(cb));box.innerHTML=need?`<div class="empty"><p>No route found. Trips between regions (for example Guangzhou → ${esc(CITY[ST[b].city]||ST[b].en)}) need the <b>trains between regions</b> download (${esc(R0.en)}, ${fmtKB(R0.kb)}).</p><button type="button" class="btn" id="getcnr">Download trains between regions</button></div>`:far?`<p class="empty">No route found. Trains between ${esc(CITY[ca]||ca)} and ${esc(CITY[cb]||cb)} aren't in Lin Express yet: plan the train in the Railway 12306 app, then use Lin Express for the metro at each end.</p>`:'<p class="empty">No route found between these stations.</p>';
     const gb=box.querySelector('#getcnr');if(gb)gb.onclick=()=>openGet(null,{});highlight(null);return}
   const steps=stepsOf(tr,b),hasRail=railLegs(tr).length>0;
   tripSt={t:tr.t,xf:tr.xf,steps,fare:fareText(tr),legs:tr.legs};
@@ -883,8 +883,8 @@ function openGet(c,ctx){const o=document.getElementById('ovl'),m=c&&PKX.cities[c
    <div class="getopts">${m?`<button type="button" class="btn" data-get="${c}">Download ${esc(m.en)} · ${fmtKB(m.kb)}</button>`:''}
     ${m&&sib.length>1?`<button type="button" class="btn ghost" data-get="${sib.join(',')}">Download all of ${esc(pv[0])} ${esc(pv[1])} · ${sib.length} cities · ${fmtKB(kb)}</button>`:''}
     ${!m&&R0?`<button type="button" class="btn" data-get="CNR">Download ${esc(R0.en)} · ${fmtKB(R0.kb)}</button>`:''}</div>
-   ${m&&R0&&!HAVE.CNR?`<label class="getr"><input type="checkbox" id="getr" checked> <span>Also download <b>trains between regions</b> (${fmtKB(R0.kb)}). Needed for trips such as Guangzhou → ${esc(m.en)}.</span></label>`:''}
-   ${m&&sib.length===1&&pv?`<p class="mute">${esc(m.en)} is the only city with a metro in ${esc(pv[0])} ${esc(pv[1])} so far.</p>`:''}
+   ${m&&R0&&!HAVE.CNR&&(R0.cities||[]).includes(c)?`<label class="getr"><input type="checkbox" id="getr" checked> <span>Also download <b>trains between regions</b> (${fmtKB(R0.kb)}). Needed for trips such as Guangzhou → ${esc(m.en)}.</span></label>`:''}
+   ${m&&sib.length===1&&pv&&pv[0]!==m.en?`<p class="mute">${esc(m.en)} is the only city with a metro in ${esc(pv[0])} ${esc(pv[1])} so far.</p>`:''}
    <p class="mute" id="getst">Needs internet for the download. Manage downloads any time in Help → Downloads.</p></div></div>`;
   document.getElementById('ox').onclick=closeOvl;
   const bs=o.querySelectorAll('[data-get]');bs.forEach(b=>b.onclick=()=>{const ids=b.dataset.get.split(','),r=o.querySelector('#getr');if(r&&r.checked)ids.push('CNR');getPacks(ids,ctx,o.querySelector('#getst'),[...bs])});
@@ -893,9 +893,9 @@ function regionPicker(el){const pvs=Object.keys(PKX.provinces).filter(pv=>provCi
   const R0=PKX.rail.CNR;if(!pvs.length&&!R0){el.innerHTML='<p class="mute">No extra regions yet.</p>';return}
   el.innerHTML=pvs.map(pv=>{const cs=provCities(pv),P0=PKX.provinces[pv];return `<div class="rgp"><label class="rgrow"><input type="checkbox" data-pv="${pv}"${cs.every(c=>HAVE[c])?' checked disabled':''}> <span><b>${esc(P0[0])} ${esc(P0[1])}</b><small>${cs.map(c=>esc(PKX.cities[c].en)).join(', ')} · ${fmtKB(cs.reduce((t,c)=>t+PKX.cities[c].kb,0))}</small></span></label>
     ${cs.length>1?`<div class="rgcs">${cs.map(c=>`<label class="rgrow"><input type="checkbox" data-c="${c}"${HAVE[c]?' checked disabled':''}> <span>${esc(PKX.cities[c].en)} ${esc(PKX.cities[c].zh)}<small>${fmtKB(PKX.cities[c].kb)}</small></span></label>`).join('')}</div>`:''}</div>`}).join('')
-   +(R0?`<div class="rgp"><label class="rgrow"><input type="checkbox" data-c="CNR"${HAVE.CNR?' checked disabled':''}> <span><b>Trains between regions</b><small>${esc(R0.en)} · ${fmtKB(R0.kb)}. Guangzhou or Shenzhen to Wuhan and other regions.</small></span></label></div>`:'');
-  el.querySelectorAll('[data-pv]').forEach(x=>x.onchange=()=>{el.querySelectorAll('.rgp').forEach(g=>{if(g.contains(x))g.querySelectorAll('[data-c]').forEach(y=>{if(!y.disabled)y.checked=x.checked})});const r=el.querySelector('[data-c=CNR]');if(x.checked&&r&&!r.disabled)r.checked=true});
-  el.querySelectorAll('[data-c]').forEach(x=>x.onchange=()=>{const g=x.closest('.rgp'),pb=g.querySelector('[data-pv]');if(pb&&x.dataset.c!=='CNR'){pb.checked=[...g.querySelectorAll('[data-c]')].every(y=>y.checked);const r=el.querySelector('[data-c=CNR]');if(x.checked&&r&&!r.disabled)r.checked=true}})}
+   +(R0?`<div class="rgp"><label class="rgrow"><input type="checkbox" data-c="CNR"${HAVE.CNR?' checked disabled':''}> <span><b>Trains between regions</b><small>${esc(R0.en)} · ${fmtKB(R0.kb)}. ${esc(R0.note)}</small></span></label></div>`:'');
+  el.querySelectorAll('[data-pv]').forEach(x=>x.onchange=()=>{el.querySelectorAll('.rgp').forEach(g=>{if(g.contains(x))g.querySelectorAll('[data-c]').forEach(y=>{if(!y.disabled)y.checked=x.checked})});const r=el.querySelector('[data-c=CNR]');if(x.checked&&r&&!r.disabled&&provCities(x.dataset.pv).some(c=>(R0.cities||[]).includes(c)))r.checked=true});
+  el.querySelectorAll('[data-c]').forEach(x=>x.onchange=()=>{const g=x.closest('.rgp'),pb=g.querySelector('[data-pv]');if(pb&&x.dataset.c!=='CNR'){pb.checked=[...g.querySelectorAll('[data-c]')].every(y=>y.checked);const r=el.querySelector('[data-c=CNR]');if(x.checked&&r&&!r.disabled&&(R0.cities||[]).includes(x.dataset.c))r.checked=true}})}
 function pickedRegions(el){const ids=[];el.querySelectorAll('[data-pv]:checked:not(:disabled)').forEach(x=>ids.push(...provCities(x.dataset.pv).filter(c=>!HAVE[c])));
   el.querySelectorAll('[data-c]:checked:not(:disabled)').forEach(x=>ids.push(x.dataset.c));return [...new Set(ids)]}
 function renderDL(){const el=document.getElementById('dlbox');if(!el)return;

@@ -275,3 +275,25 @@ LINKS += [
     ('T:珠海口岸', 'R:珠海', 25, 'bus', 'Bus or taxi between the bridge’s Zhuhai Port and Gongbei / Zhuhai station, about 20–30 minutes.'),
     ('R:珠海', 'MO:關閘', 30, 'border', 'Gongbei / Barrier Gate (拱北 / 關閘) border crossing, a short walk from Zhuhai station: mainland and Macau immigration, about 20–40 minutes (busy at weekends). Passport or permit needed.'),
 ]
+
+
+# ---------- cities made by tools/city_wikidata.py (source/cities/<CODE>.json) ----------
+# Fixes that must survive a fresh download live in pack_meta.CITIES[code]['fix']:
+#   {'LINE_ID': {'drop': [zh, …], 'add': [[after_zh, {'zh', 'en', 'll'}], …], 'rename': {zh: [new_zh, new_en]}, 'skip': True}}
+import glob, json as _json, pack_meta as _PM
+_have = {m['city'] for m in METRO}
+for _f in sorted(glob.glob(B + 'cities/*.json')):
+    _C = _json.load(open(_f)); _code = _C['code']
+    if _code in _have or _code not in _PM.CITIES: continue
+    _fix = _PM.CITIES[_code].get('fix', {})
+    for _l in _C['lines']:
+        _x = _fix.get(_l['id'], {})
+        if _x.get('skip'): continue
+        _st = [dict(s) for s in _l['st'] if s['zh'] not in _x.get('drop', ())]
+        for _old, (_nz, _ne) in _x.get('rename', {}).items():
+            for s in _st:
+                if s['zh'] == _old: s['zh'], s['en'] = _nz, _ne
+        for _after, _new in _x.get('add', []):
+            _st.insert([s['zh'] for s in _st].index(_after) + 1, dict(_new))
+        add(_code, _l['id'], _x.get('name', _l['name']), _x.get('color', _l['color']).lstrip('#'), _st,
+            **{**{k: _l[k] for k in ('loop', 'note', 'kind') if k in _l}, **{k: _x[k] for k in ('note', 'kind') if k in _x}})

@@ -9,6 +9,7 @@ Links join stations of different systems: metro <-> railway station, border cros
 import json, math, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import region_lines as RL
+import pack_meta as PM
 import coords_region as CR
 from pypinyin import lazy_pinyin
 
@@ -71,9 +72,9 @@ def fill_missing(ids):
 for l in RL.METRO:
     city = l['city']; ids = []
     for s in l['st']:
-        zh = s['zh']; c = coord(city + ':' + zh, s['en'])
+        zh = s['zh']; c = s.get('ll') or coord(city + ':' + zh, s['en'])
         if not c: c = MAPLL.get(city + ':' + zh)   # read off a georeferenced line map (Dongguan Line 1)
-        if c and hav(c, CENTRE[city]) > 70: c = None          # wrong article
+        if c and city in CENTRE and hav(c, CENTRE[city]) > 70: c = None          # wrong article
         match = None
         for pref in [city] + (['GZ'] if city == 'FS' else []) + (['FS'] if city == 'GZ' else []):
             sid = f'{pref}:{zh}'
@@ -208,7 +209,7 @@ CITIES = {'GZ': ['Guangzhou', '广州'], 'FS': ['Foshan', '佛山'], 'SZ': ['She
           'HZ': ['Huizhou', '惠州'], 'SW': ['Shanwei', '汕尾'], 'ST': ['Shantou', '汕头'], 'CZ': ['Chaozhou', '潮州'],
           'JY': ['Jieyang', '揭阳'], 'MZ': ['Meizhou', '梅州'], 'HY': ['Heyuan', '河源'], 'YJ': ['Yangjiang', '阳江'],
           'MM': ['Maoming', '茂名'], 'ZJ': ['Zhanjiang', '湛江'], 'YF': ['Yunfu', '云浮'],
-          'WH': ['Wuhan', '武汉'], 'CS': ['Changsha', '长沙'], 'CZW': ['Chenzhou', '郴州'], 'HYS': ['Hengyang', '衡阳'], 'YYE': ['Yueyang', '岳阳']}
+          **{k: [v['en'], v['zh']] for k, v in PM.CITIES.items()}, 'CS': ['Changsha', '长沙'], 'CZW': ['Chenzhou', '郴州'], 'HYS': ['Hengyang', '衡阳'], 'YYE': ['Yueyang', '岳阳']}
 
 # ---------- checks ----------
 warn = []

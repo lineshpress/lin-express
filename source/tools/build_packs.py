@@ -71,7 +71,7 @@ def names(pack, meta):
 for c, meta in PM.CITIES.items():
     ids = [s['id'] for s in D['stations'] if s['city'] == c]
     pack = subset(ids, city_lines[c])
-    m = {k: v for k, v in meta.items() if k != 'map'}
+    m = {k: v for k, v in meta.items() if k not in ('map', 'fix', 'source', 'bbox')}
     if meta.get('map'):
         shutil.copy(os.path.join(SRC, 'maps', meta['map']['file']), os.path.join(ROOT, 'packs', 'maps', meta['map']['file']))
         m['map'] = meta['map']

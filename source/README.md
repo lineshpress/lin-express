@@ -57,6 +57,26 @@ app offers the download when someone searches for one of its stations or places,
 first-run setup and in Help → Downloads. Changing a pack changes its version, and installed
 apps fetch the new copy in the background.
 
+## Adding a city (step by step)
+
+1. `python3 source/tools/city_catalog.py --lookup` (once): finds each system's Wikidata item and
+   stores it in `cities/catalog.json`. `city_catalog.py` lists every mainland city with a metro.
+2. `python3 source/tools/add_city.py CODE`: downloads the lines and stations from Wikidata into
+   `cities/CODE.json` (stations in order, loops and branches found, depots and unopened stations
+   left out), fills missing positions from OpenStreetMap, and prints a report of anything doubtful:
+   long hops, stations placed by position, stations left out. Wikidata allows about one big query
+   a minute, so this takes a few minutes; `--cached` re-runs from the saved answers.
+3. Check the report against the official map. Corrections go in `pack_meta.CITIES[CODE]['fix']`
+   so they survive the next refresh.
+4. Add the city's settings to `pack_meta.CITIES` and its landmarks to `tools/places.py`.
+5. `python3 source/tools/build_region.py && python3 source/tools/build.py`, then
+   `node source/tools/packs.js` with the site served locally.
+
+| File | What it is |
+|---|---|
+| `cities/<CODE>.json` | A city's lines from Wikidata (CC0), with the fetch report. |
+| `tools/city_wikidata.py`, `tools/osm_extract.py`, `tools/add_city.py`, `tools/city_catalog.py` | The steps above. |
+
 ## Updating the network
 
 1. Guangzhou/Shenzhen metro: edit `tools/build_lines.py`, then
