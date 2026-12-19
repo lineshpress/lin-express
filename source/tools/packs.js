@@ -1,7 +1,7 @@
 // Region packs, end to end: search a city that isn't downloaded, download it, plan, remove it, first-run setup, offline.
 // Needs the site served from the repository root:  python3 -m http.server 8765   then   node source/tools/packs.js [shots-folder]
 const {chromium,devices}=require('playwright');
-const U='http://localhost:8765/',D=process.argv[2]||'.';
+const U=process.env.U||'http://localhost:8765/',D=process.argv[2]||'.';
 (async()=>{const b=await chromium.launch();const errs=[];const ok=(c,m)=>{console.log((c?'✓ ':'✗ ')+m);if(!c)errs.push(m)};
  let c=await b.newContext({...devices['iPhone 13'],deviceScaleFactor:1});let p=await c.newPage();
  p.on('pageerror',e=>errs.push(e.message));
