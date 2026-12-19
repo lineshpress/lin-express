@@ -1,0 +1,259 @@
+{{short description|Line of Wuhan Metro}}
+{{Infobox rail line
+| type        = [[Rapid transit]]
+| logo        = WHM Line 8 icon.svg
+| logo_width  = 100px
+| color       = {{rcr|WHM|8}}
+| image       = Rolling stock of Wuhan Metro Line 8 (1).jpg
+| image_width = 300px
+| image_alt   =
+| caption     = 
+| system      = [[Wuhan Metro]]
+| status      = Operational
+| locale      = [[Wuhan]], [[Hubei]]
+| start       = {{stl|WHM|Jintan Road}}<br>{{stl|WHM|Military Athletes' Village}}
+| end         = 
+| stations    = 26
+| routes      = 1
+| daily_ridership   = 
+| open        = {{Start date and age|2017|12|26|df=yes}}
+| close       = 
+| owner       = [[Wuhan]]
+| operator    = [[Wuhan Metro|Wuhan Metro Group Co., Ltd.]]
+| character   = Underground
+| depot       = 
+| stock       = [[CRRC Zhuzhou Locomotive]] Chinese Type A
+| linelength  = {{convert|38.197|km|mi|2|abbr=on}}
+| tracklength = 
+| tracks     = 2
+| gauge       = {{RailGauge|sg}}
+| electrification          = 
+| speed       = 
+| elevation   = 
+| website     =
+| map         = 
+| map_state   = 
+}}
+[[File:Route Map of Wuhan Metro Line 8.svg|thumb|Map of Line 8]]
+'''Line 8''' of the [[Wuhan Metro]] was opened on 26 December 2017 as the sixth line in the Wuhan Metro network and the third line (after [[Line 2, Wuhan Metro|Line 2]] and [[Line 4, Wuhan Metro|Line 4]]) in the system to cross the [[Yangtze River]].
+
+==History==
+[[File:Train LCD of Wuhan Metro Line 8.jpg|thumb|Line 8 train interior LCD]]
+Line 8 is 38.197 kilometers in length and is completed in three phases.
+
+The first phase of Line 8, running from Jintan Road station in [[Hankou]] to Liyuan station in [[Wuchang]], was opened on 26 December 2017.
+
+The second phase takes a north-south alignment in Wuchang from Liyuan station to Yezhihu station opened on 2 January 2021.
+
+The third phase, an extension lately added to previous Line 8 plans, runs from Yezhihu station to Military Athletes' Village station, intending to serve the athlete village and audiences of [[2019 Military World Games]]. Therefore, the third phase was opened on 6 November 2019,<ref name=Wuhan8-3 /> prior to the scheduled open date of the second phase.
+
+{| class="wikitable" style="border-collapse: collapse; text-align: right;"
+!Segment!!Commencement!!Length!!Station(s)!!Name
+|-
+|style="text-align: left;"| Jintan Road — Liyuan
+| 26 December 2017
+| {{convert|16.204|km|mi|2|abbr=on}}<ref>{{cite web|url=https://www.railjournal.com/regions/asia/wuhan-adds-55km-to-metro-network/ |title=Wuhan opens 55km of new metro lines |publisher=[[International Railway Journal]] |date=2017-12-28 |access-date= 2020-09-23 }}</ref>
+| 12
+|style="text-align: left;"| Phase 1
+|-
+|style="text-align: left;"| Yezhihu — Military Athletes' Village
+| 6 November 2019<ref name=Wuhan8-3 />
+| {{convert|4.84|km|mi|2|abbr=on}}<ref name=Wuhan8-3>{{cite web|url=https://mp.weixin.qq.com/s/3LnB6Rl_lBp71IWU5fBITA|title=明日9点，武汉轨道交通8号线三期工程开通试运营|work=Wuhan Metro Operation|date=2019-11-05}}</ref>
+| 3
+|style="text-align: left;"| Phase 3
+|-
+|style="text-align: left;"| Liyuan — Yezhihu
+| 2 January 2021<ref>{{Cite web|title=武汉地铁两条新线1月2日开通-荆楚网-湖北日报网|url=http://news.cnhubei.com/content/2021-01/01/content_13537196.html?spm=zm1033-001.0.0.1.SP50YB|access-date=2021-01-01|website=news.cnhubei.com}}</ref>
+| {{convert|17.6|km|mi|2|abbr=on}}
+| 11
+|style="text-align: left;"| Phase 2
+|-
+|}
+
+==Stations==
+{| class="wikitable"
+!colspan="2"|Station name
+!rowspan="2"|Connections
+!colspan="2" rowspan="2"|Distance<br>{{small|km}}
+!rowspan="2"|Location
+|-
+!{{small|English}}
+!{{small|Chinese}}
+|- style = "background:#{{rcr|WHM|8}}; height: 2pt"
+|colspan = "6"|
+|-
+|{{stl|WHM|Jintan Road}}
+|{{large|{{lang|zh-cn|金潭路}}}}
+|
+|0.000
+|0.000
+|rowspan="2"|[[Dongxihu District|Dongxihu]]
+|-
+|{{stl|WHM|Hongtu Boulevard}}
+|{{large|{{lang|zh-cn|宏图大道}}}}
+|{{rint|wuhan|2}} {{rint|wuhan|3}}
+|0.855
+|0.855
+|-
+|{{stl|WHM|Tazihu}}
+|{{large|{{lang|zh-cn|塔子湖}}}}
+|
+|1.890
+|2.745
+|rowspan="5"|[[Jiang'an District|Jiang'an]]
+|-
+|{{stl|WHM|Zhongyi Road}}
+|{{large|{{lang|zh-cn|中一路}}}}
+|{{rint|wuhan|12}} {{rint|wuhan|yangluo}}
+|1.648
+|4.393
+|-
+|{{stl|WHM|Zhuyeshan}}
+|{{large|{{lang|zh-cn|竹叶山}}}}
+|{{rint|wuhan|10|na}}
+|1.574
+|5.967
+|-
+|{{stl|WHM|Zhaojiatiao}}
+|{{large|{{lang|zh-cn|赵家条}}}}
+|{{rint|wuhan|3}}
+|1.394
+|7.361
+|-
+|{{stl|WHM|Huangpu Road}}
+|{{large|{{lang|zh-cn|黄浦路}}}}
+|{{rint|wuhan|1}}
+|1.419
+|8.780
+|-
+|{{stl|WHM|Xujiapeng}}
+|{{large|{{lang|zh-cn|徐家棚}}}}
+|{{rint|wuhan|5}} {{rint|wuhan|7}}
+|3.494
+|12.274
+|[[Wuchang District|Wuchang]]
+|-
+|{{stl|WHM|Xudong}}
+|{{large|{{lang|zh-cn|徐东}}}}
+|
+|0.992
+|13.266
+|rowspan="4"|[[Wuchang District|Wuchang]] / [[Hongshan District, Wuhan|Hongshan]]
+|-
+|{{stl|WHM|Wangjiadun}}
+|{{large|{{lang|zh-cn|汪家墩}}}}
+|{{rint|wuhan|12}}
+|0.747
+|14.013
+|-
+|{{stl|WHM|Yuejiazui}}
+|{{large|{{lang|zh-cn|岳家嘴}}}}
+|{{rint|wuhan|4}}
+|1.318
+|15.331
+|-
+|{{stl|WHM|Liyuan}}
+|{{large|{{lang|zh-cn|梨园}}}}
+|
+|0.873
+|16.204
+|-
+|{{stl|WHM|Hubei Provincial Museum & Hubei Daily}}
+|{{large|{{lang|zh-cn|省博湖北日报}}}}
+|
+|
+|
+|rowspan="5"|[[Wuchang District|Wuchang]]
+|-
+|{{stl|WHM|Zhongnan Hospital}}
+|{{large|{{lang|zh-cn|中南医院}}}}
+|
+|
+|
+|-
+|{{stl|WHM|Shuiguohu}}
+|{{large|{{lang|zh-cn|水果湖}}}}
+|
+|
+|
+|-
+|{{stl|WHM|Hongshan Road}}
+|{{large|{{lang|zh-cn|洪山路}}}}
+|
+|
+|
+|-
+|{{stl|WHM|Xiaohongshan}}
+|{{large|{{lang|zh-cn|小洪山}}}}
+|
+|
+|
+|-
+|{{stl|WHM|Jiedaokou}}
+|{{large|{{lang|zh-cn|街道口}}}}
+|{{rint|wuhan|2}}
+|
+|
+|rowspan="7"|[[Hongshan District, Wuhan|Hongshan]]
+|-
+|{{stl|WHM|Mafangshan}}
+|{{large|{{lang|zh-cn|马房山}}}}
+|{{rint|wuhan|11}}
+|
+|
+|-
+|{{stl|WHM|Wenzhi Street}}
+|{{large|{{lang|zh-cn|文治街}}}}
+| 
+|
+|
+|-
+|{{stl|WHM|Wenchang Road}}
+|{{large|{{lang|zh-cn|文昌路}}}}
+|
+|
+|
+|-
+|{{stl|WHM|Hubei Academy of Agricultural Sciences}}
+|{{large|{{lang|zh-cn|省农科院}}}}
+|
+|
+|
+|-
+|{{stl|WHM|Mahu}}
+|{{large|{{lang|zh-cn|马湖}}}}
+|
+|
+|
+|-
+|{{stl|WHM|Yezhihu}}
+|{{large|{{lang|zh-cn|野芷湖}}}}
+|{{rint|wuhan|7}}
+|
+|
+|-
+|{{stl|WHM|Huangjiahu Ditiexiaozhen}}
+|{{large|{{lang|zh-cn|黄家湖地铁小镇}}}}
+|
+|
+|
+|rowspan="2"|[[Jiangxia District|Jiangxia]]
+|-
+|{{stl|WHM|Military Athletes' Village}}
+|{{large|{{lang|zh-cn|军运村}}}}
+|
+|
+|
+|- style = "background:#{{rcr|WHM|8}}; height: 2pt"
+|colspan = "6"|
+|}
+
+==References==
+{{reflist}}
+
+{{Hubei transit}}
+{{Wuhan Metro|line8=yes}}
+
+[[Category:Line 8 (Wuhan Metro)| ]]
+[[Category:Railway lines opened in 2017]]
+[[Category:2017 establishments in China]]

@@ -29,12 +29,13 @@ worker's version is a hash of the app files.
 | `data.json`, `lines_raw.json` | Guangzhou and Shenzhen metro data, the starting point for `build_region.py` (built by `build_lines.py` and `build_data.py`). |
 | `maps/*.jpg` | System maps for the Maps tab (sources and licences below). The installable app loads them as separate files; the single-file build inlines them. |
 | `icon.png` | Small icon embedded in the single-file version. |
-| `gz/`, `sz/`, `fs/`, `dg/`, `hk/`, `mo/`, `tram/`, `rail/`, `mod/` | Wikipedia articles (wikitext) the station lists were parsed from. |
+| `gz/`, `sz/`, `fs/`, `dg/`, `hk/`, `mo/`, `wh/`, `tram/`, `rail/`, `mod/` | Wikipedia articles (wikitext) the station lists were parsed from. |
 | `coords_cache*.json`, `coords_links.json` | Station coordinates fetched from Wikipedia. |
+| `coords_osm.json` | Positions from OpenStreetMap (via the Overture Maps transit extract) for stations Wikipedia has no or wrong coordinates for; preferred for Wuhan. Made by `tools/coords_osm.py`; © OpenStreetMap contributors, ODbL. |
 | `coords_dg_map.json` | Dongguan Line 1 positions read off the georeferenced Dongguan map (their articles have no coordinates yet). |
 | `tools/build_lines.py` | Guangzhou/Shenzhen line definitions → `lines_raw.json`. |
 | `tools/build_data.py` | Cleans coordinates, estimates missing ones, adds pinyin and nicknames → `data.json`. |
-| `tools/region_lines.py` | Foshan, Dongguan, trams, Hong Kong, Macau, rail services (stations, frequency, speed, fare rate), ferries and the bridge shuttle bus (`TERM`, `BOATBUS`), Macau buses (`MOCITY`) and border/walking links. |
+| `tools/region_lines.py` | Foshan, Dongguan, trams, Hong Kong, Macau, Wuhan, rail services (stations, frequency, speed, fare rate), ferries and the bridge shuttle bus (`TERM`, `BOATBUS`), Macau buses (`MOCITY`) and border/walking links. |
 | `tools/places.py` | Landmarks, airports, malls and border ports people search for, each tied to its nearest station. |
 | `tools/looks.py` | Generates `looks.css`. |
 | `tools/exits_fetch.py` | Downloads station exits from Wikipedia into `exits_cache.json` (Hong Kong stations and Guangzhou/Foshan/Shenzhen interchanges). |
@@ -58,7 +59,8 @@ drive the "Check the time" warnings for Leave at / Arrive by.
 ## Credits
 
 Station lists, line colours and coordinates come from English Wikipedia articles, available
-under CC BY-SA 4.0; the wikitext copies in this folder are under the same licence.
+under CC BY-SA 4.0; the wikitext copies in this folder are under the same licence. Some station
+positions (`coords_osm.json`) come from OpenStreetMap, © OpenStreetMap contributors, ODbL 1.0.
 
 System maps (`maps/`):
 

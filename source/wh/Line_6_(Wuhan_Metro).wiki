@@ -1,0 +1,293 @@
+{{short description|Line of Wuhan Metro}}
+{{Infobox rail line
+| type        = [[Rapid transit]]
+| logo        = WHM_Line_6_icon.svg
+| logo_width  = 100px
+| image       = Rolling stock of Wuhan Metro Line 6.jpg
+| image_width = 300px
+| color       = {{rcr|WHM|6}}
+| system      = [[Wuhan Metro]]
+| status      = Operational
+| locale      = [[Wuhan]], [[Hubei]]
+| start       = {{stl|WHM|Xincheng 11th Road}}
+| end         = {{stl|WHM|Dongfeng Motor Corporation}}
+| stations    = 32
+| routes      = 1
+| daily_ridership   = 
+| open        = {{Start date and age|2016|12|28|df=yes}}
+| close       = 
+| owner       = Wuhan
+| operator    = [[Wuhan Metro|Wuhan Metro Group Co., Ltd.]]
+| character   = Underground
+| depot       = 
+| stock       = [[CRRC Zhuzhou Locomotive]] Chinese Type A
+| linelength  = {{convert|42.537|km|mi|2|abbr=on}}
+| tracklength = 
+| tracks      = 2
+| gauge       = {{RailGauge|sg}}
+| electrification          = {{1500 V DC|conductor=overhead}}
+| speed       = 
+| elevation   = 
+| website     =
+| map         = [[File:Route Map of Wuhan Metro Line 6.svg|270px]]
+| map_state   = collapsed
+}}
+
+'''Line 6''' of the [[Wuhan Metro]] was opened on 28 December 2016. It is the fifth line to be opened in the system.<ref>{{cite web|url=http://hb.qq.com/a/20161228/012175.htm?t=1482891182522 |script-title=zh:武汉两条地铁线今日开门迎客 6号线堪称超级换乘线_大楚网_腾讯网|publisher=[[Tencent]] (QQ) Hubei}}</ref> A 7-km extension to the line opened on 26 December 2021.<ref name=cjw>{{Cite web|url=https://mp.weixin.qq.com/s/tz1L4f4lEwjk5266KBdiug|title=官宣 三线齐发，开通时间定了！|date=2021-12-25}}</ref>
+
+The northern end of the line is {{stl|WHM|Xincheng 11th Road}} station in [[Dongxihu District]]. The southern end of the line is {{stl|WHM|Dongfeng Motor Corporation}} station in [[Caidian District]].
+
+Line 6 is the first Wuhan Metro line to utilize overhead catenary instead of third rail for electrification.
+
+==History==
+{| class="wikitable" style="border-collapse: collapse; text-align: right;"
+!Segment!!Commencement!!Length!!Station(s)!!Name
+|-
+|style="text-align: left;"| Jinyinhu Park — Dongfeng Motor Corporation
+| 28 December 2016
+| {{convert|35.512|km|mi|2|abbr=on}}
+| 27
+|style="text-align: left;"| Phase 1
+|-
+|style="text-align: left;"| Jinyinhu Park — Xincheng 11th Road
+| 26 December 2021<ref name=cjw />
+| {{convert|7.025|km|mi|2|abbr=on}}
+| 5
+|style="text-align: left;"| Phase 2
+|}
+
+==Stations==
+{| class="wikitable"
+!colspan="2"|Station name
+!rowspan="2"|Connections
+!colspan="2" rowspan="2"|Distance<br>{{small|km}}
+!rowspan="2"|Location
+|-
+!{{small|English}}
+!{{small|Chinese}}
+|- style = "background:#{{rcr|WHM|6}}; height: 2pt"
+|colspan = "6"|
+|-
+|{{stl|WHM|Xincheng 11th Road}}
+|{{large|{{lang|zh-cn|新城十一路}}}}
+|
+|
+|
+|rowspan="10"|[[Dongxihu District|Dongxihu]]
+|-
+|{{stl|WHM|Matoutan Park}}
+|{{large|{{lang|zh-cn|码头潭公园}}}}
+|{{rint|wuhan|1}}
+|
+|
+|-
+|{{stl|WHM|Five Rings Sports Center}}
+|{{large|{{lang|zh-cn|五环体育中心}}}}
+|
+|
+|
+|-
+|{{stl|WHM|Erya Road}}
+|{{large|{{lang|zh-cn|二雅路}}}}
+|
+|
+|
+|-
+|{{stl|WHM|Haikou 3rd Road}}
+|{{large|{{lang|zh-cn|海口三路}}}}
+|
+|
+|
+|-
+|{{stl|WHM|Jinyinhu Park}}
+|{{large|{{lang|zh-cn|金银湖公园}}}}
+|
+|0.000
+|0.000
+|-
+|{{stl|WHM|Jinyinhu}}
+|{{large|{{lang|zh-cn|金银湖}}}}
+|
+|2.391
+|2.391
+|-
+|{{stl|WHM|Garden Expo North}}
+|{{large|{{lang|zh-cn|园博园北}}}}
+|{{rint|wuhan|7}}
+|1.748
+|4.139
+|-
+|{{stl|WHM|Polytechnic University}}
+|{{large|{{lang|zh-cn|轻工大学}}}}
+|
+|1.202
+|5.341
+|-
+|{{stl|WHM|Changqing Huayuan}}
+|{{large|{{lang|zh-cn|常青花园}}}}
+|{{rint|wuhan|2}}
+|0.961
+|6.302
+|-
+|{{stl|WHM|Yangchahu}}
+|{{large|{{lang|zh-cn|杨汊湖}}}}
+|
+|2.110
+|8.412
+|rowspan="4"|[[Jianghan District|Jianghan]]
+|-
+|{{stl|WHM|Shiqiao}}
+|{{large|{{lang|zh-cn|石桥}}}}
+|{{rint|wuhan|12}}
+|0.844
+|9.256
+|-
+|{{stl|WHM|Tangjiadun}}
+|{{large|{{lang|zh-cn|唐家墩}}}}
+|
+|1.477
+|10.733
+|-
+|{{stl|WHM|Sanyanqiao}}
+|{{large|{{lang|zh-cn|三眼桥}}}}
+|
+|0.953
+|11.686
+|-
+|{{stl|WHM|Xianggang Road}}
+|{{large|{{lang|zh-cn|香港路}}}}
+|{{rint|wuhan|3}} {{rint|wuhan|7}}
+|1.024
+|12.710
+|rowspan="1"|[[Jianghan District|Jianghan]] / [[Jiang'an District|Jiang'an]]
+|-
+|{{stl|WHM|Miaoli Road}}
+|{{large|{{lang|zh-cn|苗栗路}}}}
+|
+|0.864
+|13.574
+|rowspan="2"|[[Jiang'an District|Jiang'an]]
+|-
+|{{stl|WHM|Dazhi Road}}
+|{{large|{{lang|zh-cn|大智路}}}}
+|{{rint|wuhan|1}}
+|0.804
+|14.378
+|-
+|{{stl|WHM|Jianghan Road}}
+|{{large|{{lang|zh-cn|江汉路}}}}
+|{{rint|wuhan|2}}
+|1.553
+|15.931
+|rowspan="2"|[[Jianghan District|Jianghan]]
+|-
+|{{stl|WHM|Liuduqiao}}
+|{{large|{{lang|zh-cn|六渡桥}}}}
+|
+|0.851
+|16.782
+|-
+|{{stl|WHM|Hanzheng Street}}
+|{{large|{{lang|zh-cn|汉正街}}}}
+|
+|0.977
+|17.759
+|rowspan="2"|[[Qiaokou District|Qiaokou]]
+|-
+|{{stl|WHM|Wusheng Road}}
+|{{large|{{lang|zh-cn|武胜路}}}}
+|
+|0.762
+|18.521
+|-
+|{{stl|WHM|Qintai}}
+|{{large|{{lang|zh-cn|琴台}}}}
+|
+|1.857
+|20.378
+|rowspan="8"|[[Hanyang District|Hanyang]]
+|-
+|{{stl|WHM|Zhongjiacun}}
+|{{large|{{lang|zh-cn|钟家村}}}}
+|{{rint|wuhan|4}}
+|0.933
+|21.311
+|-
+|{{stl|WHM|Maying Road}}
+|{{large|{{lang|zh-cn|马鹦路}}}}
+|
+|1.282
+|22.593
+|-
+|{{stl|WHM|Jiangang}}
+|{{large|{{lang|zh-cn|建港}}}}
+|
+|1.478
+|24.071
+|-
+|{{stl|WHM|Qianjincun}}
+|{{large|{{lang|zh-cn|前进村}}}}
+|
+|0.953
+|25.024
+|-
+|{{stl|WHM|North International Expo Center}}
+|{{large|{{lang|zh-cn|国博中心北}}}}
+|
+|1.525
+|26.549
+|-
+|{{stl|WHM|South International Expo Center}}
+|{{large|{{lang|zh-cn|国博中心南}}}}
+|{{rint|wuhan|12}} {{rint|wuhan|16}}
+|0.756
+|27.305
+|-
+|{{stl|WHM|Laoguancun}}
+|{{large|{{lang|zh-cn|老关村}}}}
+|{{rint|wuhan|16}}
+|1.826
+|29.131
+|-
+|{{stl|WHM|Jiangcheng Boulevard}}
+|{{large|{{lang|zh-cn|江城大道}}}}
+|
+|2.805
+|31.936
+|rowspan="3"|[[Caidian District|Caidian]]
+|-
+|{{stl|WHM|Checheng East Road}}
+|{{large|{{lang|zh-cn|车城东路}}}}
+|
+|2.279
+|34.215
+|-
+|{{stl|WHM|Dongfeng Motor Corporation}}
+|{{large|{{lang|zh-cn|东风公司}}}}
+|{{rint|wuhan|3}}
+|1.297
+|35.512
+|- style = "background:#{{rcr|WHM|6}}; height: 2pt"
+|colspan = "6"|
+|}
+
+==Rolling Stock==
+
+{| border=0 style="border: 1px solid #999; background-color:white; text-align:right;font-size:90%"
+|- align="center" bgcolor=#cccccc
+!Type !!Time of manufacturing !!Lines operated !!Cars !!Assembly !!Notes
+|-
+| '''Type A''' || || Line 6 || 40 train sets|| || Manufactured by [[CRRC Zhuzhou Locomotive]]. First 16 6-car train sets delivered in 2016.<ref>{{Cite web|url=https://www.crrcgc.cc/zjen/g1733/s4283/t277839.aspx|title=The first "Wuhan a metro made in local" rolled out for Wuhan metro line 6_News Center_Corporate News_CRRC ZHUZHOU LOCOMOTIVE CO., Ltd}}</ref>
+|}
+
+==References==
+{{reflist}}
+
+{{Hubei transit}}
+{{Wuhan Metro|line6=yes}}
+
+[[Category:Line 6 (Wuhan Metro)| ]]
+[[Category:Railway lines opened in 2016]]
+[[Category:2016 establishments in China]]
+
+{{China-rail-transport-stub}}

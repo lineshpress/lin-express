@@ -1,0 +1,469 @@
+{{short description|Line of Wuhan Metro}}
+{{Infobox rail line
+| name        =
+| logo        = WHM_Line_7_icon.svg
+| logo_width  = 100px
+| color       = {{rcr|WHM|7}}
+| image       = 武汉轨道交通7号线一期车辆G20.jpg
+| image_width = 300px
+| image_alt   =
+| caption     = 
+| other_name  = Qianchuan line ({{lang|zh-hans|前川线}}) (North extension)<br>Zhifang line ({{lang|zh-hans|纸坊线}}) (South extension)
+| type        = [[Rapid transit]]
+| system      = [[Wuhan Metro]]
+| status      = Operating
+| locale      = [[Wuhan]], [[Hubei]]
+| start       = {{stl|WHM|Huangpi Square}}
+| end         = {{stl|WHM|Qinglongshan Ditiexiaozhen}}
+| stations    = 36
+| routes      = 1
+| daily_ridership   = 
+| open        = {{Start date and age|2018|10|1|df=yes}}
+| close       = 
+| owner       = Government of [[Wuhan]]
+| operator    = [[Wuhan Metro|Wuhan Metro Group Co., Ltd.]]
+| character   = Underground and elevated
+| depot       = 
+| stock       = [[CRRC Zhuzhou Locomotive]] Chinese Type A<ref>{{cite web |url=http://en.hubei.gov.cn/news/newslist/201608/t20160812_881297.shtml |title=First Wuhan-made A-type metro train rolls off the production line |date=2016-12-08 }}{{Dead link|date=December 2025 |bot=InternetArchiveBot }}</ref>
+| linelength  = {{convert|83.6|km|mi||abbr=on}}
+| tracklength = 
+| tracks      = 2
+| gauge       = {{track gauge|sg}}
+| electrification          = 
+| speed       = 
+| elevation   = 
+| website     =
+| map         =
+| map_state   = collapsed
+}}
+'''Line 7''' of Wuhan Metro ({{zh|武汉地铁7号线}}) is a [[rapid transit|metro]] line in [[Wuhan]]. The line runs from {{stl|WHM|Huangpi Square}} station in Huangpi District to {{stl|WHM|Qinglongshan Ditiexiaozhen}} station in Jiangxia District.
+
+==Opening timeline==
+{| class="wikitable" style="border-collapse: collapse; text-align: right;"
+!Segment!!Commencement!!Length!!Station(s)!!Name
+|-
+|style="text-align: left;"| Garden Expo North — Yezhihu
+| 1 October 2018<ref>{{cite web|url=https://www.railjournal.com/regions/asia/wuhan-opens-two-more-metro-lines/ |title=Wuhan opens two more metro lines |publisher=[[International Railway Journal]] |date=2018-10-01 |access-date= 2020-09-23 }}</ref>
+| {{convert|30.413|km|mi|2|abbr=on}}
+| 19
+|style="text-align: left;"| Phase 1
+|-
+|style="text-align: left;"| Yezhihu — Qinglongshan Ditiexiaozhen
+| 28 December 2018
+| {{convert|16.97|km|mi|2|abbr=on}}<ref>{{cite web|url=http://www.cnr.cn/hubei/yuanchuang/20181228/t20181228_524464709.shtml |title=武汉地铁纸坊线今日开通 地铁总运营里程达到305公里 |publisher=[[China National Radio]] |date=2018-12-28 |access-date= 2020-09-21 }}</ref>
+| 7
+|style="text-align: left;"| Zhifang line (Southern Extension)
+|-
+|style="text-align: left;"| Garden Expo North — Hengdian
+| 30 December 2022<ref name=wh202212>{{cite web|url=http://news.cnhubei.com/content/2022-12/29/content_15345950.html|date=2022-12-29|title=明日，武汉这两条地铁开通初期运营！}}</ref>
+| {{convert|21.12|km|mi|2|abbr=on}}<ref>{{cite web|url=http://news.cnhubei.com/content/2022-12/10/content_15307788.html |title=武汉地铁站陆续更新线网图，两条新线开通进入倒计时 |date=2022-12-10 |archive-url=https://web.archive.org/web/20221211034340/http://news.cnhubei.com/content/2022-12/10/content_15307788.html|archive-date=2022-12-11}}</ref>
+| 7
+|rowspan="2" style="text-align: left;"| Qianchuan line (Northern Extension)
+|-
+|style="text-align: left;"| Hengdian — Huangpi Square
+| 1 October 2024<ref name=":0">{{Cite web |date=2024-09-30 |title=明天，武汉地铁7号线北延线（前川线）二期工程开通初期运营 |url=https://news.hbtv.com.cn/p/4473249.html |website=[[湖北广播电视台|长江云]]}}</ref><ref name=whm202410 />
+|{{convert|15.11|km|mi|2|abbr=on}}<ref name=whm202410>{{cite web|url=https://mp.weixin.qq.com/s/UcXFjuxZL3UOOuJxNkRPdw|title=今天，新线开通！武汉地铁线网里程突破500公里|date=2024-10-01}}</ref>
+| 3
+|}
+
+==Stations==
+{{multiple image
+ | align = right
+ | direction = vertical
+ | width = 200
+ | header =
+ | image1 = Route Map of Wuhan Metro Line 7.svg
+ | alt1 = 
+ | caption1 = Route Map of Line 7
+}}
+{| class="wikitable"
+!●
+|All trains stop
+|-
+|
+|No service at this section
+|-
+!△
+|Last train bound for {{stl|WHM|Huangpi Square}}
+|-
+!▲
+|Last train bound for {{stl|WHM|Garden Expo North}}
+|}
+
+{| class="wikitable"
+! rowspan="2" | Section
+! colspan="3" | Service pattern
+! colspan="2" | Station name
+! rowspan="2" | Connections
+! colspan="2" rowspan="2" | Distance<br>{{small|km}}
+! rowspan="2" | Location
+|-
+! Local
+! LT1
+! LT2
+! {{small|English}}
+! {{small|Chinese}}
+|- style = "background:#{{rcr|WHM|7}}; height: 2pt"
+| colspan = "9" |
+|-
+| bgcolor=#F8F9FA rowspan="11"| Qianchuan line<br>(Northern extension)
+| align="center" | ●
+| align="center" | △
+|
+|{{stl|WHM|Huangpi Square}}
+|{{large|{{lang|zh-cn|黄陂广场}}}}
+|
+|
+|
+|bgcolor=#F8F9FA rowspan="10"|[[Huangpi District|Huangpi]]
+|-
+| align="center" | ●
+| align="center" | △
+|
+|{{stl|WHM|Baitai Road}}
+|{{large|{{lang|zh-cn|百泰路}}}}
+|
+|
+|
+|-
+| align="center" | ●
+| align="center" | △
+|
+|{{stl|WHM|Qingzicun (Rail Transit Industry Innovation Base)}}
+|{{large|{{lang|zh-cn|青仔村（轨道产业基地）}}}}
+|
+|
+|
+|-bgcolor="lightgrey"
+| align="center" | <nowiki>|</nowiki>
+| align="center" | <nowiki>|</nowiki>
+|
+|''{{stl|WHM|Yupengwan}} {{small|(reserved)}}''
+|{{large|{{lang|zh-cn|余彭塆}}}}
+|
+|
+|
+|-
+| align="center" | ●
+| align="center" | △
+|
+|{{stl|WHM|Hengdian}}
+|{{large|{{lang|zh-cn|横店}}}}
+|
+|
+|
+|-
+| align="center" | ●
+| align="center" | △
+|
+|{{stl|WHM|Yufu Road}}
+|{{large|{{lang|zh-cn|裕福路}}}}
+|
+|
+|
+|-
+| align="center" | ●
+| align="center" | △
+|
+|{{stl|WHM|Tianyang Boulevard}}
+|{{large|{{lang|zh-cn|天阳大道}}}}
+|
+|
+|
+|-
+| align="center" | ●
+| align="center" | △
+|
+|{{stl|WHM|Tenglong Boulevard}}
+|{{large|{{lang|zh-cn|腾龙大道}}}}
+|
+|
+|
+|-
+| align="center" | ●
+| align="center" | △
+|
+|{{stl|WHM|Julong Boulevard}}
+|{{large|{{lang|zh-cn|巨龙大道}}}}
+|{{rint|wuhan|2}}
+|
+|
+|-
+| align="center" | ●
+| align="center" | △
+|
+|{{stl|WHM|Tangyunhai Road}}
+|{{large|{{lang|zh-cn|汤云海路}}}}
+|
+|
+|
+|-
+| align="center" | ●
+| align="center" | △
+|
+|{{stl|WHM|Machi}}
+|{{large|{{lang|zh-cn|马池}}}}
+|
+|
+|
+|rowspan="2"|[[Dongxihu District|Dongxihu]]
+|-
+| rowspan="19"| Phase 1
+| align="center" | ●
+| align="center" | △
+| align="center" | ▲
+|{{stl|WHM|Garden Expo North}}
+|{{large|{{lang|zh-cn|园博园北}}}}
+|{{rint|wuhan|6}}
+|0.000
+|0.000
+|-
+| align="center" | ●
+| align="center" | △
+| align="center" | ▲
+|{{stl|WHM|Garden Expo}} {{small|(Hankouli)}}
+|{{large|{{lang|zh-cn|园博园}}}}{{lang|zh-cn|（汉口里）}}
+|
+|2.137
+|2.137
+|rowspan="1"|[[Jianghan District|Jianghan]] / [[Qiaokou District|Qiaokou]]
+|-
+| align="center" | ●
+| align="center" | △
+| align="center" | ▲
+|{{stl|WHM|Changmatou}}
+|{{large|{{lang|zh-cn|常码头}}}}
+|
+|1.885
+|4.022
+|rowspan="1"|[[Qiaokou District|Qiaokou]]
+|-
+| align="center" | ●
+| align="center" | △
+| align="center" | ▲
+|{{stl|WHM|Wuhan Business District}}
+|{{large|{{lang|zh-cn|武汉商务区}}}}
+|{{rint|wuhan|3}}
+|1.586
+|5.608
+|rowspan="3"|[[Jianghan District|Jianghan]]
+|-
+| align="center" | ●
+| align="center" | △
+| align="center" | ▲
+|{{stl|WHM|Wangjiadun East}}
+|{{large|{{lang|zh-cn|王家墩东}}}}
+|{{rint|wuhan|2}}
+|1.482
+|7.090
+|-
+| align="center" | ●
+| align="center" | △
+| align="center" | ▲
+|{{stl|WHM|Qushuilou}}
+|{{large|{{lang|zh-cn|取水楼}}}}
+|
+|1.164
+|8.254
+|-
+| align="center" | ●
+| align="center" | △
+| align="center" | ▲
+|{{stl|WHM|Xianggang Road}}
+|{{large|{{lang|zh-cn|香港路}}}}
+|{{rint|wuhan|3}} {{rint|wuhan|6}}
+|1.458
+|9.712
+|rowspan="1"|[[Jianghan District|Jianghan]] / [[Jiang'an District|Jiang'an]]
+|-
+| align="center" | ●
+| align="center" | △
+| align="center" | ▲
+|{{stl|WHM|Sanyang Road}}
+|{{large|{{lang|zh-cn|三阳路}}}}
+|{{rint|wuhan|1}}
+|1.846
+|11.558
+|rowspan="1"|[[Jiang'an District|Jiang'an]]
+|-
+| align="center" | ●
+| align="center" | △
+| align="center" | ▲
+|{{stl|WHM|Xujiapeng}}
+|{{large|{{lang|zh-cn|徐家棚}}}}
+|{{rint|wuhan|5}} {{rint|wuhan|8}}
+|3.502
+|15.060
+|rowspan="7"|[[Wuchang District|Wuchang]]
+|-
+| align="center" | ●
+| align="center" | △
+| align="center" | ▲
+|{{stl|WHM|Hubei University}}
+|{{large|{{lang|zh-cn|湖北大学}}}}
+|
+|1.591
+|16.651
+|-
+| align="center" | ●
+| align="center" | △
+| align="center" | ▲
+|{{stl|WHM|Xinhe Street}}
+|{{large|{{lang|zh-cn|新河街}}}}
+|
+|2.067
+|18.718
+|-
+| align="center" | ●
+| align="center" | △
+| align="center" | ▲
+|{{stl|WHM|Pangxiejia}}
+|{{large|{{lang|zh-cn|螃蟹岬}}}}
+|{{rint|wuhan|2}}
+|1.141
+|19.859
+|-
+| align="center" | ●
+| align="center" | △
+| align="center" | ▲
+|{{stl|WHM|Xiaodongmen}}
+|{{large|{{lang|zh-cn|小东门}}}}
+|
+|0.859
+|20.718
+|-
+| align="center" | ●
+| align="center" | △
+| align="center" | ▲
+|{{stl|WHM|Wuchang}}
+|{{large|{{lang|zh-cn|武昌火车站}}}}
+|{{rint|wuhan|4}}<br>{{rint|wuhan|11}} {{rint|wuhan|12}}{{efn|Out of system transfer at {{stn|East Square of Wuchang Railway Station}}}}<br>{{rint|cn|rail|link=Wuchang railway station}} [[Wuchang railway station|WCN]]: {{RouteBox|WXN|Wuhan-Xianning intercity railway|#{{rcr|CRH|intercity}}}}
+|1.374
+|22.092
+|-
+| align="center" | ●
+| align="center" | △
+| align="center" | ▲
+|{{stl|WHM|Rui'an Street}}
+|{{large|{{lang|zh-cn|瑞安街}}}}
+|
+|1.860
+|23.952
+|-
+| align="center" | ●
+| align="center" | △
+| align="center" | ▲
+|{{stl|WHM|Jian'an Street}}
+|{{large|{{lang|zh-cn|建安街}}}}
+|
+|1.383
+|25.335
+|rowspan="5"|[[Hongshan District, Wuhan|Hongshan]]
+|-
+| align="center" | ●
+| align="center" | △
+| align="center" | ▲
+|{{stl|WHM|Hubei University of Technology}}
+|{{large|{{lang|zh-cn|湖工大}}}}
+|
+|2.294
+|27.629
+|-
+| align="center" | ●
+| align="center" | △
+| align="center" | ▲
+|{{stl|WHM|Banqiao}}
+|{{large|{{lang|zh-cn|板桥}}}}
+|
+|1.067
+|28.696
+|-
+| align="center" | ●
+| align="center" | △
+| align="center" | ▲
+|{{stl|WHM|Yezhihu}}
+|{{large|{{lang|zh-cn|野芷湖}}}}
+|{{rint|wuhan|8}}
+|1.717
+|30.413
+|-
+| rowspan="7"| Zhifang line<br>(Southern extension)
+| align="center" | ●
+| align="center" | △
+| align="center" | ▲
+|{{stl|WHM|Xinlucun}}
+|{{large|{{lang|zh-cn|新路村}}}}
+|
+|2.391
+|32.804
+|-
+| align="center" | ●
+| align="center" | △
+| align="center" | ▲
+|{{stl|WHM|Dahualing}}
+|{{large|{{lang|zh-cn|大花岭}}}}
+|
+|3.438
+|36.242
+|rowspan="6"|[[Jiangxia District|Jiangxia]]
+|-
+| align="center" | ●
+| align="center" | △
+| align="center" | ▲
+|{{stl|WHM|Jiangxiaketing}}
+|{{large|{{lang|zh-cn|江夏客厅}}}}
+|
+|2.507
+|38.749
+|-
+| align="center" | ●
+| align="center" | △
+| align="center" | ▲
+|{{stl|WHM|Tanxinpei Park}}
+|{{large|{{lang|zh-cn|谭鑫培公园}}}}
+|
+|2.000
+|40.749
+|-
+| align="center" | ●
+| align="center" | △
+| align="center" | ▲
+|{{stl|WHM|Beihua Street}}
+|{{large|{{lang|zh-cn|北华街}}}}
+|
+|1.610
+|42.359
+|-
+| align="center" | ●
+| align="center" | △
+| align="center" | ▲
+|{{stl|WHM|Zhifang Avenue}}
+|{{large|{{lang|zh-cn|纸坊大街}}}}
+|
+|1.361
+|43.720
+|-
+| align="center" | ●
+| align="center" | △
+| align="center" | ▲
+|{{stl|WHM|Qinglongshan Ditiexiaozhen}}
+|{{large|{{lang|zh-cn|青龙山地铁小镇}}}}
+|
+|3.243
+|46.963
+|- style = "background:#{{rcr|WHM|7}}; height: 2pt"
+| colspan = "9" |
+|}
+===Notes===
+{{notelist}}
+
+==References==
+{{reflist}}
+
+{{commonscat|Wuhan Metro Line 7}}
+{{Hubei transit}}
+{{Wuhan Metro|line7=yes}}
+
+[[Category:Line 7 (Wuhan Metro)| ]]
+[[Category:2018 establishments in China]]
+[[Category:Railway lines opened in 2018]]

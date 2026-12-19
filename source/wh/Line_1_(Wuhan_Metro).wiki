@@ -1,0 +1,336 @@
+{{short description|Line of Wuhan Metro}}
+{{Infobox rail line
+| name        =
+| other_name  = Wuhan LRT Line 1<ref>{{cite web |title=武汉轻轨一号线全线贯通 月底投入试运营(图) |url=https://www.chinanews.com/df/2010/07-23/2422841.shtml |date=23 July 2010}}</ref>
+| logo        = WHM_Line_1_icon.svg
+| logo_width  = 100px
+| color       = {{rcr|WHM|1}}
+| image       = 武汉轨道交通1号线一期车辆A01（2）.jpg
+| image_width = 300px
+| image_alt   =
+| caption     = 
+| type        = [[Rapid transit]]
+| system      = [[Wuhan Metro]]
+| status      = Operational
+| locale      = [[Wuhan]], [[China]]
+| start       = {{stl|WHM|Hankou North}}
+| end         = {{stl|WHM|Jinghe}}
+| stations    = 32
+| routes      = 1
+| daily_ridership   = 404,100 (Nov. 2018 daily average)
+| open        = {{Start date and age|2004|7|28|df=yes}}
+| close       = 
+| owner       = [[Wuhan]]
+| operator    = [[Wuhan Metro|Wuhan Metro Group Co., Ltd.]]
+| character   = Elevated
+| depot       = 
+| stock       = [[CRRC Changchun Railway Vehicles]] Chinese Type B <br> [[CRRC Zhuzhou Locomotive]] Chinese Type B
+| linelength  = {{convert|38|km|mi|2|abbr=on}}
+| tracklength = 
+| tracks     = 2
+| gauge       = {{RailGauge|sg}}
+| electrification          = [[Third rail]] 750 V DC
+| speed       = 
+| elevation   = 
+| website     =
+| map         = [[File:Route Map of Wuhan Metro Line 1.svg|250px]]
+| map_state   = collapsed
+}}
+
+'''Line 1''' of the [[Wuhan Metro]] ({{lang-zh|武汉轨道交通一号线|s=|t=|p=}}) is an elevated [[rapid transit|metro]] line in the city of [[Wuhan]], [[Hubei]]. It is the [[List of longest bridges|longest continuous metro viaduct]] in the world. Line 1 opened on 28 July 2004,<ref>{{cite web |language=zh-hans |url=http://ctdsb.cnhubei.com/html/ctdsb/20110409/ctdsb1348512.html |script-title=zh:武汉轻轨今迎第1亿名乘客 |publisher=荆楚网-楚天都市报 |date=2011-04-09 |access-date=2012-01-11 |archive-url=https://web.archive.org/web/20160304042612/http://ctdsb.cnhubei.com/html/ctdsb/20110409/ctdsb1348512.html# |archive-date=2016-03-04 |url-status=dead }}</ref> making Wuhan the fifth city in [[mainland China]] to have a metro system after [[Beijing Subway|Beijing]], [[Tianjin Metro|Tianjin]], [[Shanghai Metro|Shanghai]] and [[Guangzhou Metro|Guangzhou]].<ref>(English) [http://urbanrail.net/as/wuha/wuhan.htm "Urbanrail.net | Wuhan"] {{Webarchive|url=https://web.archive.org/web/20100409135157/http://www.urbanrail.net/as/wuha/wuhan.htm# |date=2010-04-09 }} Apr. 9, 2011</ref> This is the first Metro line in China incorrectly referred to as a light rail ({{lang-zh|labels=no|s=轻轨|p=qīngguǐ|c=|t=}}) line in Chinese terminology because it is elevated.{{efn|Wuhan, along with other three Chinese cities, has been the first batch to be approved to build so-called "light rail" system in China since 2000, see {{cite web |url=http://news.huochepiao.com/2012-7/20127177020183.htm |script-title=zh:2000年，国家批准长春、大连、武汉和重庆4个城市为首批轻轨建设示范城市 |access-date=2012-11-16 |archive-date=2014-01-08 |archive-url=https://web.archive.org/web/20140108153839/http://news.huochepiao.com/2012-7/20127177020183.htm |url-status=dead }}. However, [[Changchun]] built a true light-rail system, [[Dalian]] built a metro-style commuter rail system (and is referred to as {{lang-zh|labels=no |s=快轨 |p=kuàiguǐ}}, not "{{lang|zh-hans|轻轨}} {{lang|zh-Latn|qīngguǐ}}"), and [[Chongqing]] opted for a monorail system, whereas Wuhan was the only one to build an elevated metro system. See [http://urbanrail.net/as/wuha/wuhan.htm "Urbanrail—Wuhan"] {{Webarchive|url=https://web.archive.org/web/20100409135157/http://www.urbanrail.net/as/wuha/wuhan.htm |date=2010-04-09 }} and affiliated Wikipedia pages. See also a comment from He Jibin, an Urban Planning official from Wuhan Municipality: "Do not assume only underground lines are metro, Line 1 is also a type of metro..." ({{lang|zh-hans|“不要认为地下的才是地铁，1号线也是地铁的一种方式……”何继斌开门见山地纠正概念，他是武汉市国土规划局交通市政处处长……}}) {{cite journal |url=http://dawuhan.cnhubei.com/ |script-title=zh:那些年，我们一起追的地铁 |author=Li Fei (李斐) |journal=大武汉 |date=March 2012 |volume=148 |pages=33 |url-status=dead |archive-url=https://web.archive.org/web/20121014025618/http://dawuhan.cnhubei.com/ |archive-date=2012-10-14 }}}} Originally a branch line was planned to cross the [[Yangtze]] to [[Wuchang District]] via the [[Second Wuhan Yangtze River Bridge]].<ref>{{Cite web|url=http://www.whplan.cn/03research/research_list03_05.asp |script-title=zh:武汉规划网－武汉市规划研究院|website=www.whplan.cn|access-date=2017-12-10}}</ref> The Second Wuhan River Bridge even had a provision in the central median where Line 1 trains would run in anticipation for the branch line when it opened in 1995. However, by 2003 the reservation was removed to allow for more traffic lanes when the bridge was undergoing renovation.<ref>{{Cite web|url=http://www.cnhubei.com/200306/ca288419.htm |script-title=zh:长江二桥：二千万元做“美容”|website=www.cnhubei.com|access-date=2017-12-10}}</ref>
+{{Line 1, Wuhan Metro}}
+
+==History==
+*July 28, 2004: phase 1 from {{stl|WHM|Huangpu Road}} to {{stl|WHM|Zongguan}} opened.
+*July 29, 2010: phase 2 from {{stl|WHM|Dijiao}} to {{stl|WHM|Huangpu Road}} and from {{stl|WHM|Zongguan}} to {{stl|WHM|Dongwu Boulevard}} opened. {{stl|WHM|Jianghan Road}} changed its name into {{stl|WHM|Xunlimen}}.<ref>{{cite web | publisher = China Daily | title = Wuhan light rail starts test run | url =http://www.chinadaily.com.cn/m/hubei/2010-07/29/content_11068675.htm | access-date =2010-07-31 }}</ref><ref name="武汉轻轨1号线开通">{{cite web | publisher = Wuhan Metro | script-title = zh:武汉轻轨1号线开通 | url = http://www.whrt.gov.cn/whqg/ | access-date = 2010-08-05 | language = zh | archive-url = https://web.archive.org/web/20100728092719/http://www.whrt.gov.cn/whqg/ | archive-date = 2010-07-28 | url-status = dead }}</ref>
+*May 28, 2014: Hankou North extension opened.<ref>{{cite web |url=http://news.ycwb.com/2014-05/27/content_6835502.htm |script-title=zh:武汉地铁1号线汉口北延长线明日开通 |website=ycwb.com news |date=2014-05-27 |access-date=2014-05-31 |archive-url=https://web.archive.org/web/20160105162940/http://news.ycwb.com/2014-05/27/content_6835502.htm# |archive-date=2016-01-05 |url-status=dead }}</ref>
+*Sept 17, 2014: {{stl|WHM|Zhuyehai}} opened.<ref name="qkq">{{cite web |url=http://qzgh.qiaokou.gov.cn/qkxw/bmdt/201409/t20140917_139172.shtml |script-title=zh:竹叶海站宜家联廊桥投入使用 |trans-title=Zhuyehai Station opened |publisher=Qiaokou District People's Government |date=2014-09-17 |access-date=2014-09-18 |archive-date=2014-11-06 |archive-url=https://web.archive.org/web/20141106182052/http://qzgh.qiaokou.gov.cn/qkxw/bmdt/201409/t20140917_139172.shtml |url-status=dead }}</ref>
+*Dec 26, 2017: Extension to Jinghe opened.<ref>{{Cite web |url=http://news.163.com/11/0528/07/754FLHR400014AEE.html |script-title=zh:武汉轻轨1号线向西延伸4公里 今年开工2013年通车_网易新闻 |website=news.163.com |access-date=2018-07-08 |archive-url=https://web.archive.org/web/20140527220637/http://news.163.com/11/0528/07/754FLHR400014AEE.html |archive-date=2014-05-27 |url-status=dead }}</ref>
+
+{| class="wikitable" style="border-collapse: collapse; text-align: right;"
+!Segment!!Commencement!!Length!!Station(s)!!Name
+|-
+|style="text-align: left;"| Huangpu Road — Zongguan
+| 28 July 2004
+| {{convert|9.769|km|mi|2|abbr=on}}
+| 10
+|style="text-align: left;"| Phase 1
+|-
+|style="text-align: left;"| Dijiao — Huangpu Road
+|rowspan="2"| 29 July 2010
+| {{convert|7.040|km|mi|2|abbr=on}}
+| 6
+|rowspan="2" style="text-align: left;"| Phase 2
+|-
+|style="text-align: left;"| Zongguan — Dongwu Boulevard
+| {{convert|11.454|km|mi|2|abbr=on}}
+| 9
+|-
+|style="text-align: left;"| Hankou North — Dijiao
+| 28 May 2014
+| {{convert|5.555|km|mi|2|abbr=on}}
+| 3
+|style="text-align: left;"| Hankou North extension
+|-
+|style="text-align: left;"| Zhuyehai
+| 17 September 2014
+| Infill station
+| 1
+|style="text-align: left;"| 
+|-
+|style="text-align: left;"| Dongwu Boulevard — Jinghe
+| 26 December 2017
+| {{convert|4.118|km|mi|2|abbr=on}}
+| 3
+|style="text-align: left;"| Jinghe North extension
+|}
+
+==Stations==
+Phase 1 stations are (from west to east): Zongguan, Taipingyang, Qiaokoulu, Chongrenlu, Lijibeilu, Youyilu, Xunlimen (originally Jianghanlu, connection with future Line 2; not to confuse with the future Jianghanlu station of Line 2), Dazhilu, Sanyanglu, Huangpulu.
+
+Line 1, Phase 2 stations from west to east are Jinshandadao (not open yet), Dongwudadao, Wuhuandadao, Etouwan, Zhuyehai, Duoluokou, Gutianyilu, Gutianerlu, Gutiansanlu, Gutiansilu and Hanxiyilu to the West of Zongguan and Toudaojie, Erqilu, Xuzhouxincun, Danshuichi, Xinrong (originally Chalukou) and Dijiao to the East of Huangpulu (station names changed according to official system map and schedule<ref name="武汉轻轨1号线开通"/>).
+
+Stations on Line 1 were originally without platform barriers of any type, contrary to most other metro lines in China today. However, at an unspecified interval, half height platform gates are now being installed gradually.
+
+{| class="wikitable"
+! colspan="2" | Station name
+! rowspan="2" | Connections
+! colspan="2" rowspan="2" | Distance<br>{{small|km}}
+! rowspan="2" | Location
+|-
+! {{small|English}}
+! {{small|Chinese}}
+|- style = "background:#00457C;color:white; height: 2pt"
+| colspan = "7" |
+|-
+|{{stl|WHM|Hankou North}}
+| {{large|{{lang|zh-cn|汉口北}}}}
+| 
+| 0.000
+| 0.000
+| rowspan = "2" width = "75pt" | [[Huangpi District|Huangpi]]
+|-
+|{{stl|WHM|Shekouxincheng}}
+| {{large|{{lang|zh-cn|滠口新城}}}}
+| 
+| 3.410
+| 3.410
+|-
+|{{stl|WHM|Tengzigang}}
+| {{large|{{lang|zh-cn|滕子岗}}}}
+| 
+| 1.120
+| 4.530
+| rowspan = "11" width = "75pt" | [[Jiang'an District|Jiang'an]]
+|-
+|{{stl|WHM|Dijiao}}
+| {{large|{{lang|zh-cn|堤角}}}}
+|
+| 1.025
+| 5.555
+|-
+|{{stl|WHM|Xinrong}}
+| {{large|{{lang|zh-cn|新荣}}}}
+|{{rint|wuhan|yangluo}}
+| 1.165
+| 6.720
+|-
+|{{stl|WHM|Danshuichi}}
+| {{large|{{lang|zh-cn|丹水池}}}}
+| {{rint|wuhan|12}} (OSI)
+| 1.437
+| 8.157
+|-
+|{{stl|WHM|Xuzhouxincun}}
+| {{large|{{lang|zh-cn|徐州新村}}}}
+| 
+| 1.525
+| 9.682
+|-
+|{{stl|WHM|Erqi Road}}
+| {{large|{{lang|zh-cn|二七路}}}}
+| 
+| 0.795
+| 10.477
+|-
+|{{stl|WHM|Toudao Street}}
+| {{large|{{lang|zh-cn|头道街}}}}
+| 
+| 0.915
+| 11.392
+|-
+|{{stl|WHM|Huangpu Road}}
+| {{large|{{lang|zh-cn|黄浦路}}}}
+| {{rint|wuhan|8}}
+| 1.203
+| 12.595
+|-
+|{{stl|WHM|Sanyang Road}}
+| {{large|{{lang|zh-cn|三阳路}}}}
+| {{rint|wuhan|7}}
+| 1.155
+| 13.750
+|-
+|{{stl|WHM|Dazhi Road}}
+| {{large|{{lang|zh-cn|大智路}}}}
+| {{rint|wuhan|6}}
+| 1.010
+| 14.760
+|-
+|{{stl|WHM|Xunlimen}}
+| {{large|{{lang|zh-cn|循礼门}}}}
+| {{rint|wuhan|2}}
+| 1.083
+| 15.843
+|-
+|{{stl|WHM|Youyi Road}}
+| {{large|{{lang|zh-cn|友谊路}}}}
+| 
+| 0.986
+| 16.829
+| rowspan = "1" width = "75pt" | [[Jianghan District|Jianghan]]
+|-
+|{{stl|WHM|Liji North Road}}
+| {{large|{{lang|zh-cn|利济北路}}}}
+| 
+| 0.888
+| 17.717
+| rowspan = "13" width = "75pt" | [[Qiaokou District|Qiaokou]]
+|-
+|{{stl|WHM|Chongren Road}}
+| {{large|{{lang|zh-cn|崇仁路}}}}
+| 
+| 0.880
+| 18.597
+|-
+|{{stl|WHM|Qiaokou Road}}
+| {{large|{{lang|zh-cn|硚口路}}}}
+| 
+| 1.142
+| 19.739
+|-
+|{{stl|WHM|Taipingyang}}
+| {{large|{{lang|zh-cn|太平洋}}}}
+| 
+| 1.045
+| 20.784
+|-
+|{{stl|WHM|Zongguan}}
+| {{large|{{lang|zh-cn|宗关}}}}
+| {{rint|wuhan|3}}
+| 1.580
+| 22.364
+|-
+|{{stl|WHM|Hanxi 1st Road}}
+| {{large|{{lang|zh-cn|汉西一路}}}}
+| 
+| 0.921
+| 23.285
+|-
+|{{stl|WHM|Gutian 4th Road}}
+| {{large|{{lang|zh-cn|古田四路}}}}
+| 
+| 0.820
+| 24.105
+|-
+|{{stl|WHM|Gutian 3rd Road}}
+| {{large|{{lang|zh-cn|古田三路}}}}
+| 
+| 0.795
+| 24.900
+|-
+|{{stl|WHM|Gutian 2nd Road}}
+| {{large|{{lang|zh-cn|古田二路}}}}
+| 
+| 0.907
+| 25.807
+|-
+|{{stl|WHM|Gutian 1st Road}}
+| {{large|{{lang|zh-cn|古田一路}}}}
+| 
+| 1.518
+| 27.325
+|-
+|{{stl|WHM|Duoluokou}}
+| {{large|{{lang|zh-cn|舵落口}}}}
+| 
+| 1.435
+| 28.760
+|-
+|{{stl|WHM|Zhuyehai}}
+| {{large|{{lang|zh-cn|竹叶海}}}}
+| 
+| 0.807
+| 29.567
+|-
+|{{stl|WHM|Etouwan}}
+| {{large|{{lang|zh-cn|额头湾}}}}
+| 
+| 0.944
+| 30.511
+|-
+|{{stl|WHM|Wuhuan Boulevard}}
+| {{large|{{lang|zh-cn|五环大道}}}}
+| 
+| 1.655
+| 32.166
+| rowspan = "5" width = "75pt" | [[Dongxihu District|Dongxihu]]
+|-
+|{{stl|WHM|Dongwu Boulevard}}
+| {{large|{{lang|zh-cn|东吴大道}}}}
+| 
+| 1.652
+| 33.818
+|-
+|{{stl|WHM|Matoutan Park}}
+| {{large|{{lang|zh-cn|码头潭公园}}}}
+| {{rint|wuhan|6}}
+| 1.037
+| 34.855
+|-
+|{{stl|WHM|Sandian}}
+| {{large|{{lang|zh-cn|三店}}}}
+| 
+| 1.971
+| 36.826
+|-
+|{{stl|WHM|Jinghe}}
+| {{large|{{lang|zh-cn|径河}}}}
+| 
+| 1.110
+| 37.936
+|-
+|- style = "background:#00457C;color:white; height: 2pt"
+| colspan = "7" |
+|}
+{{notelist}}
+All translation of station names are according to official translation.<ref>{{Cite web |url=http://www.whrt.gov.cn/images/dtyy/02.jpg |title=Official Map of Operation |access-date=2012-12-27 |archive-url=https://web.archive.org/web/20130121134531/http://whrt.gov.cn/images/dtyy/02.jpg |archive-date=2013-01-21 |url-status=dead }}</ref>
+
+==Operation==
+Beginning May 28, 2014, every other train will reach [[Hankou North Station]] as the northern terminus; others will terminate at [[Dijiao Station]].<ref>[http://news.cnhubei.com/xw/wuhan/201405/t2937829.shtml 记者体验轻轨汉口北延长线 半小时可达循礼门]</ref>
+
+== Rolling stock ==
+[[File:武汉地铁1号线用车.JPG|thumb|Left: Phase 2 rolling stock. <br />Right: Phase 1 rolling stock.]]
+{| border=0 style="border: 1px solid #999; background-color:white;color:black; text-align:right;font-size:90%"
+|- align="center" bgcolor=#cccccc
+!Type !!Time of manufacturing !!Lines operated !!Cars !!Assembly !!Notes
+|-
+|'''Type B''' ||200?–2004 ||Line 1, Wuhan Metro ||48 ||Tc+M+M+Tc ||Manufactured by [[Changchun Railway Vehicles]].<ref name="whdtkg20100131">{{cite web | publisher = 武汉地铁 | script-title = zh:一号线一期工程车辆车体外表油漆涂装改造工程二次招标公告 | url = http://www.whrt.gov.cn/zbxx/200910/t20091027_2862.htm | author = changj | date = 2009-10-27 | access-date = 2010-01-31 | language = zh }}{{dead link|date=December 2017 |bot=InternetArchiveBot |fix-attempted=yes }}</ref>
+|-bgcolor="#EFEFEF"
+|'''Type B''' ||2010–2011 ||Line 1, Wuhan Metro ||84 ||Tc+M+M+Tc ||Manufactured by [[Zhuzhou Electric Locomotive Co., Ltd.]]<ref name="whdtkg20100132">{{cite web| publisher =中国南车| script-title =zh:中国南车进入武汉地铁市场 株机公司中标84辆地铁| url =http://www.whrt.gov.cn/zbxx/200910/t20091027_2862.htm| date =2008-11-17| access-date =2010-01-31| language =zh}}{{dead link|date=December 2017 |bot=InternetArchiveBot |fix-attempted=yes }}</ref>
+|}
+
+The rolling stock for Line 1 is a uses 4 car Type B trains, with {{convert|100|km/h|0|abbr=on}} of max speed, {{convert|80|km/h|0|abbr=on}} of operation max speed, and {{convert|36.6|km/h|0|abbr=on}} average speed. Traction power is provided by a [[third rail]] collected by bottom contact [[contact shoe]]s on the train. A full train provides 176 seats, and can carry 1,276 passengers by Chinese regulation of 9 people per square meter.<ref name="whdtkg20100704">{{cite web| publisher =长客轨道| script-title =zh:武汉市轨道交通一号线车辆| url =http://www.crc.chinacnr.com/product_para.asp?nlid=65| date =2010-02-04| access-date =2010-07-04| language =zh}}{{dead link|date=December 2017 |bot=InternetArchiveBot |fix-attempted=yes }}</ref>
+
+== Notes ==
+{{Notelist}}
+
+==References==
+{{Reflist}}
+
+{{Hubei transit}}
+{{Wuhan Metro|line1=yes}}
+
+[[Category:Railway lines opened in 2004]]
+[[Category:Line 1 (Wuhan Metro)| ]]
+[[Category:2004 establishments in China]]

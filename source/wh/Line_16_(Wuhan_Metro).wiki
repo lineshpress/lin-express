@@ -1,0 +1,176 @@
+{{short description|Line of Wuhan Metro}}
+{{Infobox rail line
+| name        =
+| other_name  = Hannan line<ref>{{cite web|url=https://www.seetaoe.com/details/130644.html|title=Five major subway projects in Wuhan started|date=27 December 2021}}</ref>
+| logo        = {{huge|{{rint|wuhan|16}}}}
+| logo_width  = 
+| color       = {{rcr|WHM|16}}
+| image       = Rolling_stock_of_Wuhan_Metro_Line_16.jpg
+| image_width = 300px
+| image_alt   =
+| caption     = 
+| type        = [[Rapid transit]]
+| system      = [[Wuhan Metro]]
+| status      = Operational
+| locale      = [[Wuhan]], [[Hubei]], [[China]]
+| start       = {{stl|WHM|South International Expo Center}}
+| end         = {{stl|WHM|Hannan General Airport}}
+| stations    = 14
+| routes      = 1
+| daily_ridership   = 
+| open        = {{Start date and age|2021|12|26|df=yes}}<ref name=cjw />
+| close       = 
+| owner       = [[Wuhan]]
+| operator    = [[Wuhan Metro|Wuhan Metro Group Co., Ltd.]]
+| character   = Underground and elevated
+| depot       = 
+| stock       = 
+| linelength  = {{convert|36.5|km|mi||abbr=on}} (Phase 1 & 2)
+| tracklength = 
+| tracks     = 2
+| gauge       = {{RailGauge|sg}}
+| electrification          = 
+| speed       = {{convert|120|km/h|mph|abbr=on}} (maximum)
+| elevation   = 
+| website     =
+| map         = 
+| map_state   = collapsed
+}}
+
+'''Line 16''' of [[Wuhan Metro]] ({{zh|s=武汉轨道交通16号线|t=|p=}}) is a [[rapid transit|metro]] line in [[Wuhan]], [[Hubei]], China. It has a maximum speed of {{convert|120|km/h|mph}}. It runs from {{stl|WHM|South International Expo Center}} station in Hanyang District to {{stl|WHM|Hannan General Airport}} station in Hannan District.
+
+==History==
+===Phase 1===
+Phase 1 of the line (from South International Expo Center to Zhoujiahe) has 7 underground stations and 5 elevated stations.<ref>{{Cite web|last=|first=|date=17 June 2019|title=武汉地铁16号线预计2021年通车试运营，你关心的有官方回复了|url=http://news.cjn.cn/sywh/201906/t3414504.htm|archive-url=|archive-date=|access-date=14 January 2021|website=www.cjn.cn|language=zh}}</ref> Phase 1 of the line started operation on 26 December 2021.<ref name=cjw>{{Cite web|url=https://mp.weixin.qq.com/s/tz1L4f4lEwjk5266KBdiug|title=官宣 三线齐发，开通时间定了！|date=2021-12-25}}</ref>
+
+===Phase 2===
+Phase 2 of the line is 4.22 km in length with 2 stations.<ref name=cnhubei202212>{{cite web|url=http://news.cnhubei.com/content/2022-12/10/content_15307788.html |title=武汉地铁站陆续更新线网图，两条新线开通进入倒计时 |date=2022-12-10 |archive-url=https://web.archive.org/web/20221211034340/http://news.cnhubei.com/content/2022-12/10/content_15307788.html|archive-date=2022-12-11}}</ref> The extension opened on 30 December 2022.<ref name=wh202212 />
+
+{| class="wikitable" style="border-collapse: collapse; text-align: right;"
+!Segment!!Commencement!!Length!!Station(s)!!Name
+|-
+|style="text-align: left;"| South International Expo Center — Zhoujiahe
+| 26 December 2021<ref name=cjw />
+| {{convert|32.3|km|mi||abbr=on}}<ref name=c202108 />
+| 12
+|style="text-align: left;"| Phase 1
+|-
+|style="text-align: left;"| Zhoujiahe — Hannan General Airport
+| 30 December 2022<ref name=wh202212>{{cite web|url=http://news.cnhubei.com/content/2022-12/29/content_15345950.html|date=2022-12-29|title=明日，武汉这两条地铁开通初期运营！}}</ref>
+| {{convert|4.22|km|mi||abbr=on}}<ref name=cnhubei202212>{{cite web|url=http://news.cnhubei.com/content/2022-12/10/content_15307788.html |title=武汉地铁站陆续更新线网图，两条新线开通进入倒计时 |date=2022-12-10 |archive-url=https://web.archive.org/web/20221211034340/http://news.cnhubei.com/content/2022-12/10/content_15307788.html|archive-date=2022-12-11}}</ref>
+| 2
+|style="text-align: left;"| Phase 2
+|}
+
+==Stations==
+{| class="wikitable"
+! colspan="2" | Station name
+! rowspan="2" | Connections
+! colspan="2" rowspan="2" | Distance<br>{{small|km}}
+! rowspan="2" | Location
+|-
+! {{small|English}}
+! {{small|Chinese}}<ref name=c202108>{{cite web|url=http://news.cnhubei.com/content/2021-08/25/content_14045695.html|date=2021-08-25|title=武汉地铁16号线最新车站名曝光，全部车站主体结构完工}}</ref>
+|- style = "background:#{{rcr|WHM|16}}; height: 2pt"
+| colspan = "6" |
+|-
+|{{stl|WHM|South International Expo Center}}
+| {{large|{{lang|zh-cn|国博中心南}}}}
+|{{rint|wuhan|6}} {{rint|wuhan|12}}
+|0
+|0
+| rowspan="2" |[[Hanyang District|Hanyang]]
+|-
+|{{stl|WHM|Laoguancun}}
+| {{large|{{lang|zh-cn|老关村}}}}
+|{{rint|wuhan|6}}
+|
+|
+|-
+|{{stl|WHM|South Taizihu}}
+| {{large|{{lang|zh-cn|南太子湖}}}}
+|
+|
+|
+| rowspan="5" |[[Caidian District|Caidian]]
+|-
+|{{stl|WHM|Zhuankou}}
+| {{large|{{lang|zh-cn|沌口}}}}
+| 
+|
+|
+|-
+|{{stl|WHM|Xiaojunshan}}
+| {{large|{{lang|zh-cn|小军山}}}}
+|
+|
+|
+|-
+|{{stl|WHM|Fenglin}}
+| {{large|{{lang|zh-cn|枫林}}}}
+| 
+|
+|
+|-
+|{{stl|WHM|Dajunshan}}
+| {{large|{{lang|zh-cn|大军山}}}}
+| 
+|
+|
+|-
+|{{stl|WHM|Guizihu}}
+| {{large|{{lang|zh-cn|桂子湖}}}}
+| 
+|
+|
+| rowspan="7" |[[Hannan District|Hannan]]
+|-
+|{{stl|WHM|Mayinghe}}
+| {{large|{{lang|zh-cn|马影河}}}}
+| 
+|
+|
+|-
+|{{stl|WHM|Xiezihe}}
+| {{large|{{lang|zh-cn|协子河}}}}
+|
+|
+|
+|-
+|{{stl|WHM|Wanhu}}
+| {{large|{{lang|zh-cn|湾湖}}}}
+|
+|
+|
+|-
+|{{stl|WHM|Zhoujiahe}}
+| {{large|{{lang|zh-cn|周家河}}}}
+|
+|
+|
+|-
+|{{stl|WHM|Shamao}}
+| {{large|{{lang|zh-cn|纱帽}}}}
+|
+|
+|
+|-
+|{{stl|WHM|Hannan General Airport}}
+| {{large|{{lang|zh-cn|通航机场}}}}
+|{{rint|air|link=Wuhan Hannan General Airport}} [[Wuhan Hannan General Airport|Wuhan Hannan]]
+|
+|
+|-
+|- style = "background:#{{rcr|WHM|16}}; height: 2pt"
+| colspan = "6" |
+|}
+
+==References==
+{{Reflist}}
+
+{{Hubei transit}}
+{{Wuhan Metro|line16=yes}}
+
+[[Category:Line 16 (Wuhan Metro)| ]]
+[[Category:Railway lines opened in 2021]]
+[[Category:2021 in Wuhan]]

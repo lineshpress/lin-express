@@ -1,0 +1,401 @@
+{{short description|Line of Wuhan Metro}}
+{{Infobox rail line
+| name        =
+| logo        = WHM_Line_4_icon.svg
+| logo_width  = 100px
+| color       = {{rcr|WHM|4}}
+| image       = Wangjiawan Station.JPG
+| image_width = 300px
+| image_alt   =
+| caption     = Wangjiawan Station
+| other_name  = Caidian line ({{lang|zh-hans|蔡甸线}}) (Western extension)
+| type        = [[Rapid transit]]
+| system      = [[Wuhan Metro]]
+| status      = 
+| locale      = [[Wuhan]], [[Hubei]]
+| start       = {{stl|WHM|Bailin}}<ref name=sina1004>{{cite web|url=https://news.sina.com.cn/c/2019-10-04/doc-iicezuev0052697.shtml|date=2019-10-04|title=被调侃开往德国 武汉地铁柏林站注音改为"bailin"}}</ref>
+| end         = {{stl|WHM|Wuhan}}
+| stations    = 37
+| routes      = 1
+| daily_ridership   = 750,000 (2017 Daily)<ref name="武汉轨道交通最高客流">{{cite web | url=http://ctjb.cnhubei.com/html/ctjb/20170405/ctjb3089625.html | title=武汉地铁客流爆棚连续两天刷新纪录 | access-date=2017-04-03 | archive-url=https://web.archive.org/web/20170825184909/http://ctjb.cnhubei.com/html/ctjb/20170405/ctjb3089625.html | archive-date=2017-08-25 | url-status=dead }}</ref>
+| open        = {{Start date and age|2013|12|28}}<ref name="开通"/>
+| close       = 
+| owner       = [[Wuhan]]
+| operator    = [[Wuhan Metro|Wuhan Metro Group Co., Ltd.]]
+| character   = Underground and elevated
+| depot       = 
+| stock       = [[CRRC Zhuzhou Locomotive]] Chinese Type B
+| linelength  = {{convert|49.693|km|mi|2|abbr=on}}
+| tracklength = 
+| tracks     = 2
+| gauge       = {{track gauge|sg}}
+| electrification          = 
+| speed       = 
+| elevation   = 
+| website     =
+| map         = {{Line 4, Wuhan Metro}}
+| map_state   = collapsed
+}}
+The '''Line 4 of Wuhan Metro''' ({{zh|武汉地铁4号线}}) is the third line in [[Wuhan Metro]] system and the second to cross the [[Yangtze river]] in [[Wuhan]]. It is colored grass-green.
+
+The whole construction was divided into two parts, being phase 1 and 2, which opened in 2013 and 2014, respectively. Phase 1, opened on December 28, 2013, runs through [[Wuchang District|Wuchang]] in a northeast-southwest direction, connecting {{stl|WHM|Wuhan}}, {{stl|WHM|Wuchang}} and major commercial districts.<ref name="开通">{{cite web | url=http://news.cjn.cn/sywh/201312/t2406280.htm | title=地铁4号线昨日开通 武汉地铁网络时代开启 | access-date=2013-12-28}}</ref> Phase 2 opened a year later and runs in an east-west direction, linking [[Hanyang District|Hanyang]] and Wuchang, tunneling through the Yangtze river in the proximity of the [[Wuhan Yangtze River Bridge|first Yangtze river bridge]] and connecting with phase 1 at Wuchang railway station.<ref name="whdtkg200812">{{cite web | publisher =荆楚网 | script-title=zh:武汉步入立体交通时代 2015年建成六桥一隧三地铁 | url =http://news.cnhubei.com/ctjb/ctjbsgk/ctjb47/200812/t532735_1.shtml | date = 2008-12-22 | access-date =2010-01-23 | language =zh }}</ref>
+
+The opening of phase 1 of Line 4 will form the skeleton of Wuhan's metro system. Right after its opening, the system (including [[Line 1, Wuhan Metro|Line 1]], [[Line 2, Wuhan Metro|2]], and 4) will be able to accommodate millions of passengers a day, where a large proportion of them will be the cross-Yangtze passengers. But all stations on line 4 have been designed only to accommodate a six-car train (type B) in length and have no possibility to extend for future upgrading.
+
+==Overview==
+[[File:Route Map of Wuhan Metro Line 4.svg|thumb|center|1000px|Map of Line 4]]
+[[File:Wuhan metro line4's tunnel.JPG|thumbnail|Tunnels under construction]]
+
+==History==
+*Phase 1 opened on December 28, 2013.<ref>[http://news.cnhubei.com/xw/wuhan/201312/t2800904.shtml 武汉地铁4号线通车首日迎送七万市民]</ref>
+*Phase 2 opened on December 28, 2014.<ref name="二期開通">{{cite web | publisher = 荊楚網 | url = http://news.cnhubei.com/xw/wuhan/201411/t3108485.shtml | script-title=zh:地鐵4號綫二期12月28日試運營 結束漢陽無地鐵歷史 | access-date=2014-12-11 | language =zh }}</ref>
+*Caidian line (Western extension) opened on 25 September 2019.<ref name=cjn201909>{{cite web|url=http://news.cjn.cn/sywh/201909/t3460424.htm|title=定了！地铁蔡甸线25日上午9时开通|date=2019-09-23}}</ref>
+
+{| class="wikitable" style="border-collapse: collapse; text-align: right;"
+!Segment!!Commencement!!Length!!Station(s)!!Name
+|-
+|style="text-align: left;"| Wuchang Railway Station — Wuhan Railway Station
+| 28 December 2013
+| {{convert|15.429|km|mi|2|abbr=on}}
+| 15
+|style="text-align: left;"| Phase 1
+|-
+|style="text-align: left;"| Huangjinkou — Wuchang Railway Station
+| 28 December 2014
+| {{convert|17.974|km|mi|2|abbr=on}}
+| 13
+|style="text-align: left;"| Phase 2
+|-
+|style="text-align: left;"| Huangjinkou — Bailin<ref name=sina1004>{{cite web|url=https://news.sina.com.cn/c/2019-10-04/doc-iicezuev0052697.shtml|date=2019-10-04|title=被调侃开往德国 武汉地铁柏林站注音改为"bailin"}}</ref>
+| 25 September 2019
+| {{convert|16.068|km|mi|2|abbr=on}}<ref>{{cite web|title=蔡甸线三大特色站亮相|url=http://cjrb.cjn.cn/html/2019-09/20/content_149059.htm|date=2019-09-20|access-date=2019-09-20|archive-date=2019-09-20|archive-url=https://web.archive.org/web/20190920082511/http://cjrb.cjn.cn/html/2019-09/20/content_149059.htm|url-status=dead}}</ref>
+| 9
+|style="text-align: left;"| Caidian line (Western extension)
+|}
+
+==Stations==
+[[File:Entrance A of ChuheHanjie Station.jpg|thumb|Entrance of [[Chuhehanjie station]].]]
+<!--Phase 1 stations are (from south to north): Wuchang railway station, Meiyuanxiaoqu, Zhongnanlu, Hongshan Guangchang, Zhoujiadawan, Qingyuzui, Dongting, Yuejiazui, Tiejicun, Luojiagang, Yuanlilu, Gongye Dadao, Gongyesilu, Yangchunhu, Wuhan railway station.
+
+Phase 2 stations are (from west to east): Huangjinkou, Mengjiapu, Yong'antang, Meiguiyuan, Wangjiawan, Shilipu, Qilimiao, Wulidun, Hangyang railway station, Zhongjiacun, Lanjianglu, Fuxinglu, Shouyilu. (Connect Wuchang railway station of phase 1.)-->
+
+{| class="wikitable"
+! rowspan="2" colspan="2" | Service<br>routes
+! colspan="2" | Station name
+! rowspan="2" | Connections
+! colspan="2" rowspan="2" | Distance<br>{{small|km}}
+! rowspan="2" | Location
+|-
+! {{small|English}}
+! {{small|Chinese}}
+|- style = "background:#{{rcr|WHM|4}}; height: 2pt"
+| colspan="8" |
+|-
+|align="center"|●||align="center"|
+|{{stl|WHM|Bailin}}<ref name=sina1004/>
+|{{large|{{lang|zh-cn|柏林}}}}
+|
+|0.000
+|0.000
+| rowspan = "9" | [[Caidian District|Caidian]]
+|-
+|align="center"|●||align="center"|
+|{{stl|WHM|Xinmiaocun}}
+|{{large|{{lang|zh-cn|新庙村}}}}
+|
+|1.417
+|1.417
+|-
+|align="center"|●||align="center"|
+|{{stl|WHM|Linzhang Boulevard}}
+|{{large|{{lang|zh-cn|临嶂大道}}}}
+|
+|2.081
+|3.498
+|-
+|align="center"|●||align="center"|
+|{{stl|WHM|Caidian Square}}
+|{{large|{{lang|zh-cn|蔡甸广场}}}}
+|
+|1.241
+|4.739
+|-
+|align="center"|●||align="center"|
+|{{stl|WHM|Fenghuang Road}}
+|{{large|{{lang|zh-cn|凤凰路}}}}
+|
+|2.148
+|6.887
+|-
+|align="center"|●||align="center"|
+|{{stl|WHM|Xinnong}}
+|{{large|{{lang|zh-cn|新农}}}}
+|
+|1.453
+|8.340
+|-
+|align="center"|●||align="center"|
+|{{stl|WHM|Zhiyin}}
+|{{large|{{lang|zh-cn|知音}}}}
+|
+|1.820
+|10.160
+|-
+|align="center"|●||align="center"|
+|{{stl|WHM|Jixian}}
+|{{large|{{lang|zh-cn|集贤}}}}
+|
+|2.011
+|12.171
+|-
+|align="center"|●||align="center"|
+|{{stl|WHM|Xintian}}
+|{{large|{{lang|zh-cn|新天}}}}
+|
+|1.367
+|13.538
+|-
+|align="center"|●||align="center"|
+|{{stl|WHM|Huangjinkou}}
+| {{large|{{lang|zh-cn|黄金口}}}}
+| <!--{{rint|wuhan|11}}-->
+|2.750
+|16.288
+| rowspan = "11" width = "75pt" | [[Hanyang District|Hanyang]]
+|-
+|align="center"|●||align="center"|
+|{{stl|WHM|Mengjiapu}}
+| {{large|{{lang|zh-cn|孟家铺}}}}
+| 
+|2.762
+|19.050
+|-
+|align="center"|●||align="center"|
+|{{stl|WHM|Yong'antang}}
+| {{large|{{lang|zh-cn|永安堂}}}}
+| 
+|1.479
+|20.529
+|-
+|align="center"|●||align="center"|●
+|{{stl|WHM|Yulong Road}}
+| {{large|{{lang|zh-cn|玉龙路}}}}
+| 
+|1.243
+|21.772
+|-
+|align="center"|●||align="center"|●
+|{{stl|WHM|Wangjiawan}}
+| {{large|{{lang|zh-cn|王家湾}}}}
+| {{rint|wuhan|3}}
+|0.901
+|22.673
+|-
+|align="center"|●||align="center"|●
+|{{stl|WHM|Shilipu}}
+| {{large|{{lang|zh-cn|十里铺}}}}
+| {{rint|wuhan|12}}
+|0.950
+|23.623
+|-
+|align="center"|●||align="center"|●
+|{{stl|WHM|Qilimiao}}
+| {{large|{{lang|zh-cn|七里庙}}}}
+| 
+|1.204
+|24.827
+|-
+|align="center"|●||align="center"|●
+|{{stl|WHM|Wulidun}}
+| {{large|{{lang|zh-cn|五里墩}}}}
+| 
+|1.124
+|25.951
+|-
+|align="center"|●||align="center"|●
+|{{stl|WHM|Hanyang}}
+| {{large|{{lang|zh-cn|汉阳火车站}}}}
+| {{nowrap|{{rint|cn|rail|link=Hanyang railway station}} [[Hanyang railway station|HYN]]}}
+|1.012
+|26.963
+|-
+|align="center"|●||align="center"|●
+|{{stl|WHM|Zhongjiacun}}
+| {{large|{{lang|zh-cn|钟家村}}}}
+| {{rint|wuhan|6}}
+|1.574
+|28.537
+|-
+|align="center"|●||align="center"|●
+|{{stl|WHM|Lanjiang Road}}
+| {{large|{{lang|zh-cn|拦江路}}}}
+| 
+|0.834
+|29.371
+|-
+|align="center"|●||align="center"|●
+|{{stl|WHM|Fuxing Road}}
+| {{large|{{lang|zh-cn|复兴路}}}}
+| {{rint|wuhan|5}}<br>{{rint|wuhan|11}}{{efn|Out of system transfer at {{stn|Ziyanghu}}}}
+|3.278
+|32.649
+| rowspan = "9" width = "75pt" | [[Wuchang District|Wuchang]]
+|-
+|align="center"|●||align="center"|●
+|{{stl|WHM|Shouyi Road}}
+| {{large|{{lang|zh-cn|首义路}}}}
+| 
+|0.718
+|33.367
+|-
+|align="center"|●||align="center"|●
+|{{stl|WHM|Wuchang}}
+| {{large|{{lang|zh-cn|武昌火车站}}}}
+| {{rint|wuhan|7}}<br>{{rint|wuhan|11}} {{rint|wuhan|12}}{{efn|Out of system transfer at {{stn|East Square of Wuchang Railway Station}}}}<br>{{rint|cn|rail}} {{rint|cn|crh|link=Wuchang railway station}} [[Wuchang railway station|WCN]]: {{RouteBox|WXN|Wuhan-Xianning intercity railway|#{{rcr|CRH|intercity}}}}
+|0.897
+|34.264
+|-
+|align="center"|●||align="center"|●
+|{{stl|WHM|Meiyuanxiaoqu}}
+| {{large|{{lang|zh-cn|梅苑小区}}}}
+| 
+|0.900
+|35.164
+|-
+|align="center"|●||align="center"|●
+|{{stl|WHM|Zhongnan Road}}
+| {{large|{{lang|zh-cn|中南路}}}}
+| {{rint|wuhan|2}}
+|1.095
+|36.259
+|-
+|align="center"|●||align="center"|●
+|{{stl|WHM|Hongshan Square}}
+| {{large|{{lang|zh-cn|洪山广场}}}}
+| {{rint|wuhan|2}}
+|0.966
+|37.225
+|-
+|align="center"|●||align="center"|●
+|{{stl|WHM|Chuhe Hanjie}}
+| {{large|{{lang|zh-cn|楚河汉街}}}}
+| 
+|1.077
+|38.302
+|-
+|align="center"|●||align="center"|●
+|{{stl|WHM|Qingyuzui}}
+| {{large|{{lang|zh-cn|青鱼嘴}}}}
+| 
+|1.226
+|39.528
+|-
+|align="center"|●||align="center"|●
+|{{stl|WHM|Dongting}}
+| {{large|{{lang|zh-cn|东亭}}}}
+| 
+|1.048
+|40.576
+|-
+|align="center"|●||align="center"|●
+|{{stl|WHM|Yuejiazui}}
+| {{large|{{lang|zh-cn|岳家嘴}}}}
+| {{rint|wuhan|8}}
+|0.928
+|41.504
+| rowspan = "1" width = "75pt" | [[Wuchang District|Wuchang]] / [[Hongshan District, Wuhan|Hongshan]]
+|-
+|align="center"|●||align="center"|●
+|{{stl|WHM|Tieji Road}}
+| {{large|{{lang|zh-cn|铁机路}}}}
+| 
+|1.032
+|42.536
+| rowspan = "7" width = "75pt" | [[Hongshan District, Wuhan|Hongshan]]
+|-
+|align="center"|●||align="center"|●
+|{{stl|WHM|Luojiagang}}
+| {{large|{{lang|zh-cn|罗家港}}}}
+| 
+|1.171
+|43.707
+|-
+|align="center"|●||align="center"|●
+|{{stl|WHM|Yuanlin Road}}
+| {{large|{{lang|zh-cn|园林路}}}}
+|  {{rint|wuhan|12}}
+|1.036
+|44.743
+|-
+|align="center"|●||align="center"|●
+|{{stl|WHM|Renhe Road}}
+| {{large|{{lang|zh-cn|仁和路}}}}
+|
+|1.333
+|46.076
+|-
+|align="center"|●||align="center"|●
+|{{stl|WHM|Gongye 4th Road}}
+| {{large|{{lang|zh-cn|工业四路}}}}
+| 
+|1.634
+|47.710
+|-
+|align="center"|●||align="center"|●
+|{{stl|WHM|Yangchunhu}}
+| {{large|{{lang|zh-cn|杨春湖}}}}
+| 
+|1.173
+|48.883
+|-
+|align="center"|●||align="center"|●
+|{{stl|WHM|Wuhan}}
+| {{large|{{lang|zh-cn|武汉火车站}}}}
+| {{rint|wuhan|5}}{{efn|Out of system transfer at {{stn|East Square of Wuhan Railway Station}}}} {{rint|wuhan|19}}{{efn|Out of system transfer at {{stn|West Square of Wuhan Railway Station}}}}<br>{{nowrap|{{rint|cn|crh|link=Wuhan railway station}} {{rint|cn|rail}} [[Wuhan railway station|WHN]]}}: {{RouteBox|WG|Wuhan-Huanggang intercity railway|#{{rcr|CRH|intercity}}}} {{RouteBox|WS|Wuhan-Huangshi intercity railway|#{{rcr|CRH|intercity}}}}
+|0.810
+|49.693
+|- style = "background:#{{rcr|WHM|4}}; height: 2pt"
+| colspan="8" |
+|}
+===Notes===
+{{notelist}}
+
+== Rolling stock ==
+{{gallery
+|file:Line 4 train.JPG|Line 4 train
+|File:Inside of Wuhan metro line 4' train (1).jpg|Inside the train
+|File:LCD of Wuhan metro line 4' train (2).jpg|Interior LCD
+}}
+{| border=0 style="border: 1px solid #999; background-color:white; text-align:right;font-size:90%"
+|- align="center" bgcolor=#cccccc
+!Type !!Time of manufacturing !!Sets !!Assembly !!Notes
+|-
+|'''Type B''' ||2012–2013 ||15 ||Tc+M+M+M+M+Tc ||Manufactured by [[Zhuzhou Electric Locomotive Co., Ltd.]]<ref name="whdtkg20110820" />
+|-bgcolor="#EFEFEF"
+|'''Type B'''
+|2014
+|24
+|Tc+M+M+M+M+Tc
+|<ref>{{Cite web|title=招标/资格预审公告 - 武汉市轨道交通四号线二期工程车辆系统采购项目|url=https://www.whzbtb.com/V2PRTS/TendererNoticeInfoDetail.do?%69%64=%34%32%30%31%30%36%32%30%30%39%31%30%32%31%30%30%37%31%32%31%31|access-date=2020-08-19|archive-date=2021-05-16|archive-url=https://web.archive.org/web/20210516192930/https://www.whzbtb.com/V2PRTS/TendererNoticeInfoDetail.do?id=420106200910210071211|url-status=dead}}</ref>
+|-
+|'''Type B'''
+|2018
+|31
+|Tc+M+M+M+M+Tc
+|<ref>{{Cite web|title=招标/资格预审公告 - 武汉市轨道交通蔡甸线工程车辆系统采购项目|url=https://www.whzbtb.com/V2PRTS/TendererNoticeInfoDetail.do?%69%64=%32%30%31%37%30%35%32%32%31%35%30%38%32%36%30%32%38%34|access-date=2020-08-19|archive-date=2021-05-16|archive-url=https://web.archive.org/web/20210516190554/https://www.whzbtb.com/V2PRTS/TendererNoticeInfoDetail.do?id=201705221508260284|url-status=dead}}</ref>
+|}
+The rolling stock for Line 4 is a 6-car train, with {{convert|100|km/h|0|abbr=on}} of max speed, {{convert|80|km/h|0|abbr=on}} of operation max speed, and {{convert|36.6|km/h|abbr=on}} average speed. The collection shoe is on the lower part of the vehicle. The third rail is a mix of steel and aluminum. A full train provides 176 seats, and can carry 1276 passengers by Chinese regulation of 9 people per square meter.<ref name="whdtkg20110820">{{cite web| publisher ={{lang|zh-hans|荆楚网}} | script-title =zh:武汉4亿元购买地铁4号线列车| url =http://hbrb.cnhubei.com/html/hbrb/20110819/hbrb1476084.html| archive-url =https://web.archive.org/web/20131214105926/http://hbrb.cnhubei.com/html/hbrb/20110819/hbrb1476084.html| url-status =dead| archive-date =2013-12-14| author =Yan Yuntao ({{lang|zh-hans|严运涛}}) | date =2011-08-19| access-date =2011-08-20| language =zh}}</ref><ref name="whdtkg20110819">{{cite web | publisher = [[Xinhua News]] | script-title = zh:武汉4亿元采购90列车 装备地铁4号线 | url = http://news.cnhan.com/content/2011-08/19/content_1317958.htm | author = Wang Tianming ({{lang|zh|汪天明}}) | date = 2011-08-19 | access-date = 2011-08-20 | language = zh | archive-url = https://web.archive.org/web/20170908202533/http://news.cnhan.com/content/2011-08/19/content_1317958.htm | archive-date = 2017-09-08 | url-status = dead }}</ref>
+
+== See also ==
+{{commons category|Wuhan Metro Line 4}}
+*[[Wuhan Metro]]
+*[[Wuhan]]
+
+==References==
+{{Reflist}}
+
+{{Hubei transit}}
+{{Wuhan Metro|line4=yes}}
+
+[[Category:Line 4 (Wuhan Metro)| ]]
+[[Category:Railway lines opened in 2013]]

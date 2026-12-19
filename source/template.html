@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lin Express</title>
-<meta name="claude:search" content="Lin Express is an offline metro and train route planner for Guangdong, Hong Kong and Macau: the Guangzhou, Foshan, Shenzhen and Dongguan metros, the Hong Kong MTR, the Macau light rail, Pearl River Delta intercity trains and high-speed rail across Guangdong. Pick a start and destination in English or Chinese and it gives step-by-step directions naming each line and the terminus shown on the train (toward ...), which train station to use and where to cross the border, with a zoomable map, line diagrams and city system maps. Light and dark themes, works offline.">
+<meta name="claude:search" content="Lin Express is an offline metro and train route planner for Guangdong, Hong Kong, Macau and Wuhan: the Guangzhou, Foshan, Shenzhen, Dongguan and Wuhan metros, the Hong Kong MTR, the Macau light rail, Pearl River Delta intercity trains and high-speed rail across Guangdong. Pick a start and destination in English or Chinese and it gives step-by-step directions naming each line and the terminus shown on the train (toward ...), which train station to use and where to cross the border, with a zoomable map, line diagrams and city system maps. Light and dark themes, works offline.">
 <meta name="theme-color" content="#16181d">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -253,7 +253,7 @@ el.addEventListener('click',end);window.LXintro=play;if(h.dataset.intro)play(h.d
 <header>
   <div class="top">
     <div class="logo" aria-hidden="true"><i style="background:#f3d03e"></i><i style="background:#c5003e"></i><i style="background:#00ab39"></i><i style="background:#db6d1c"></i></div>
-    <h1>Lin Express<small>Guangdong, Hong Kong &amp; Macau metro and train guide — 广东 · 港澳地铁与火车</small></h1>
+    <h1>Lin Express<small>Guangdong, Hong Kong, Macau &amp; Wuhan metro and train guide — 广东 · 港澳 · 武汉地铁与火车</small></h1>
     <div class="hdr-r"><button type="button" class="easybtn" id="easybtn" aria-pressed="false">Easy view: Off</button><div class="seg theme" role="group" aria-label="Theme"><button type="button" data-th="auto" aria-pressed="true">Auto</button><button type="button" data-th="light" aria-pressed="false">Light</button><button type="button" data-th="dark" aria-pressed="false">Dark</button></div></div>
   </div>
   <nav role="tablist">
@@ -326,6 +326,7 @@ el.addEventListener('click',end);window.LXintro=play;if(h.dataset.intro)play(h.d
     <div><h3>Guangzhou · Foshan <span class="zh">广州 · 佛山</span></h3><p>In Alipay or WeChat, search <b>广州地铁</b> and open the <b>乘车码</b> (ride code). Scan it at the gate going in and coming out. One code covers the Guangzhou and Foshan metros and the Guangfo line. Ticket machines sell single tickets (cash or QR payment). The 岭南通 Lingnan Pass card also works.</p></div>
     <div><h3>Shenzhen <span class="zh">深圳</span></h3><p>Search <b>深圳地铁</b> or <b>深圳通</b> in Alipay or WeChat for the Shenzhen ride code. It is a different code from Guangzhou's. Many gates also take tap-to-pay bank cards: look for the card symbol on the gate.</p></div>
     <div><h3>Dongguan <span class="zh">东莞</span></h3><p>Search <b>东莞通</b> in Alipay or WeChat for the Dongguan ride code, or buy a single ticket from a machine.</p></div>
+    <div><h3>Wuhan <span class="zh">武汉</span></h3><p>Search <b>武汉地铁</b> in Alipay or WeChat for the Wuhan Metro ride code (乘车码). It is separate from the Guangdong codes. Ticket machines sell single tickets, and the 武汉通 Wuhan Tong card also works.</p></div>
     <div><h3>Hong Kong <span class="zh">香港</span></h3><p>Tap an <b>Octopus</b> card (sold at MTR customer service; also available in Apple Wallet), or tap a contactless Visa, Mastercard or UnionPay card at the gates. Single tickets are sold at machines. Trips to Lo Wu and Lok Ma Chau cost more.</p></div>
     <div><h3>Macau <span class="zh">澳門</span></h3><p>Light rail: tap a <b>Macau Pass</b> card or buy a single ticket at the machines. Buses cost MOP 6: pay with Macau Pass or exact coins (no change given). Hong Kong dollars are accepted almost everywhere at about 1:1.</p></div>
     <div><h3>Trains <span class="zh">火车</span></h3><p>Book in the <b>Railway 12306</b> app (English available). Register with your passport: the passport is your ticket at the gate. For West Kowloon you can also buy at the MTR high-speed rail counters or website.</p></div>
@@ -368,7 +369,7 @@ el.addEventListener('click',end);window.LXintro=play;if(h.dataset.intro)play(h.d
 </section>
 </main>
 <footer>
-  Station lists: Wikipedia line and railway articles as of December 2026 — only lines open to passengers are included (lines and stations still under construction are left out). Covers the Guangzhou, Foshan, Shenzhen and Dongguan metros and trams, the Hong Kong MTR (without Light Rail), the Macau light rail, Pearl River Delta intercity trains and the main high-speed lines across Guangdong. Journey times are estimates from station distances: allow a few extra minutes, more at rush hour and at large interchange stations. Train times, frequencies and fares are typical values; check the timetable in the Railway 12306 app before you go. This page works with no internet once it is open or saved to your phone.
+  Station lists: Wikipedia line and railway articles as of December 2026 — only lines open to passengers are included (lines and stations still under construction are left out). Covers the Guangzhou, Foshan, Shenzhen and Dongguan metros and trams, the Hong Kong MTR (without Light Rail), the Macau light rail, the Wuhan Metro, Pearl River Delta intercity trains, the main high-speed lines across Guangdong and high-speed trains from Guangzhou South and Shenzhen North to Wuhan. Some station positions (mostly Wuhan) come from OpenStreetMap, © OpenStreetMap contributors. Journey times are estimates from station distances: allow a few extra minutes, more at rush hour and at large interchange stations. Train times, frequencies and fares are typical values; check the timetable in the Railway 12306 app before you go. This page works with no internet once it is open or saved to your phone.
 </footer>
 
 <div id="ovl"></div>
@@ -388,11 +389,11 @@ D.lines.forEach(l=>LN[l.id]=l);
 const CITY={},CZ={};for(const k in D.cities){CITY[k]=D.cities[k][0];CZ[k]=D.cities[k][1]}
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const norm=s=>s.toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g,'').replace(/[\s'’\-–·.,()（）&]/g,'').replace(/road/g,'lu').replace(/station$/,'').replace(/站$/,'');
-const AB={GZAPM:'APM',GZGF:'GF',SZ6B:'6B',SZ2:'2/8',FS2:'F2',FS3:'F3',FSTNH1:'NH1',DG1:'D1',DG2:'D2',GZTHZ1:'THZ1',GZTHP1:'THP1',HKISL:'ISL',HKTWL:'TWL',HKKTL:'KTL',HKTKL:'TKL',HKTKLB:'TKL',HKTCL:'TCL',HKAEL:'AEL',HKDRL:'DRL',HKEAL:'EAL',HKEALB:'EAL',HKTML:'TML',HKSIL:'SIL',MOTPL:'TPL',MOSPV:'SPV',MOHQL:'HQL'};
+const AB={GZAPM:'APM',GZGF:'GF',SZ6B:'6B',SZ2:'2/8',FS2:'F2',FS3:'F3',FSTNH1:'NH1',DG1:'D1',DG2:'D2',GZTHZ1:'THZ1',GZTHP1:'THP1',HKISL:'ISL',HKTWL:'TWL',HKKTL:'KTL',HKTKL:'TKL',HKTKLB:'TKL',HKTCL:'TCL',HKAEL:'AEL',HKDRL:'DRL',HKEAL:'EAL',HKEALB:'EAL',HKTML:'TML',HKSIL:'SIL',MOTPL:'TPL',MOSPV:'SPV',MOHQL:'HQL',WHYL:'YL'};
 const isRail=l=>l.kind==='rail';
 const short=l=>AB[l.id]||(isRail(l)?l.trains.split('/')[0]:l.name.replace(/^Line /,'').replace(/ \(.*\)$/,''));
 const txtOn=c=>{const h=c.replace('#','');const r=parseInt(h.slice(0,2),16),g=parseInt(h.slice(2,4),16),b=parseInt(h.slice(4,6),16);return (r*299+g*587+b*114)/1000>165?'#15171c':'#fff'};
-const ZHN={GZAPM:'APM线',GZGF:'广佛线',SZ2:'2号线/8号线',SZ6B:'6号线支线',FSTNH1:'南海有轨电车1号线',GZTHZ1:'海珠有轨电车',GZTHP1:'黄埔有轨电车1号线',HKISL:'港島綫',HKTWL:'荃灣綫',HKKTL:'觀塘綫',HKTKL:'將軍澳綫',HKTKLB:'將軍澳綫',HKTCL:'東涌綫',HKAEL:'機場快綫',HKDRL:'迪士尼綫',HKEAL:'東鐵綫',HKEALB:'東鐵綫',HKTML:'屯馬綫',HKSIL:'南港島綫',MOTPL:'氹仔線',MOSPV:'石排灣線',MOHQL:'橫琴線'};
+const ZHN={GZAPM:'APM线',GZGF:'广佛线',SZ2:'2号线/8号线',SZ6B:'6号线支线',FSTNH1:'南海有轨电车1号线',GZTHZ1:'海珠有轨电车',GZTHP1:'黄埔有轨电车1号线',HKISL:'港島綫',HKTWL:'荃灣綫',HKKTL:'觀塘綫',HKTKL:'將軍澳綫',HKTKLB:'將軍澳綫',HKTCL:'東涌綫',HKAEL:'機場快綫',HKDRL:'迪士尼綫',HKEAL:'東鐵綫',HKEALB:'東鐵綫',HKTML:'屯馬綫',HKSIL:'南港島綫',MOTPL:'氹仔線',MOSPV:'石排灣線',MOHQL:'橫琴線',WHYL:'阳逻线'};
 const zhName=l=>ZHN[l.id]||(isRail(l)?'火车':short(l).replace(/^[FD]/,'')+'号线');
 const chip=id=>{const l=LN[id];return `<span class="chip" style="background:${l.color};color:${txtOn(l.color)}" title="${esc(l.name)}">${esc(short(l))}</span>`};
 const chipsFor=s=>{const seen=new Set();return '<span class="chips">'+s.lines.filter(id=>{const k=short(LN[id]);if(seen.has(k))return false;seen.add(k);return true}).map(chip).join('')+'</span>'};
@@ -400,11 +401,11 @@ const sname=s=>`${esc(s.en)} <span class="zh">${esc(s.zh)}</span>`;
 const placeOf=s=>`${CITY[s.city]||''} ${CZ[s.city]||''}`;
 const rname=s=>s.kind==='rail'&&!s.term?`${s.en} railway station`:s.en;
 for(const s of D.stations){s.k=[norm(s.en),s.py||'',...(s.al||[]).map(norm)]}
-const PLACES=(D.places||[]).map(([en,zh,id,w,ex])=>({en,zh,id,ex,k:[norm(en),...String(w||'').split(/\s+/).filter(Boolean).map(norm)].filter(Boolean)}));
+const PLACES=(D.places||[]).map(([en,zh,id,w,ex,tip])=>({en,zh,id,ex,tip,k:[norm(en),...String(w||'').split(/\s+/).filter(Boolean).map(norm)].filter(Boolean)}));
 const EXITS=D.exits||{};
 /* ---------- timing model ---------- */
 const SPEED={GZ3:58,GZ3N:60,GZ14:66,GZ14B:66,GZ21:66,GZ18:110,GZ22:105,SZ11:66,SZ14:70,GZAPM:24,GZ9:48,GZ4:52,GZ13:50,SZ13:50,SZ16:48,SZ20:50,SZ10:48,SZ6:50,
-  HKAEL:85,HKEAL:52,HKEALB:52,HKTML:45,HKTCL:55,HKDRL:40,MOTPL:32,MOSPV:28,MOHQL:30,MOCITY:16,DG1:60,DG2:55,FS2:45,FS3:50};
+  WH7:55,WH11:55,WH16:70,WH19:70,WHYL:55,WH1:40,HKAEL:85,HKEAL:52,HKEALB:52,HKTML:45,HKTCL:55,HKDRL:40,MOTPL:32,MOSPV:28,MOHQL:30,MOCITY:16,DG1:60,DG2:55,FS2:45,FS3:50};
 const hav=(a,b)=>{const R=6371,t=Math.PI/180,dl=(b[0]-a[0])*t,dn=(b[1]-a[1])*t;const h=Math.sin(dl/2)**2+Math.cos(a[0]*t)*Math.cos(b[0]*t)*Math.sin(dn/2)**2;return 2*R*Math.asin(Math.sqrt(h))};
 const hopT=(l,a,b)=>{if(l.mins)return l.mins;const d=hav(ST[a].ll,ST[b].ll);if(isRail(l))return d*1.15/l.speed*60+1.5;const dd=Math.min(Math.max(d*1.05,0.6),30);return dd/(SPEED[l.id]||(l.kind==='tram'?20:45))*60+0.5};
 const WAIT=3.5,XFER=4.5,RAILX=12;
@@ -467,7 +468,7 @@ const viaText=t=>{const r=railLegs(t);if(r.length){const L=LN[r[0].line],a=ST[L.
 const fmt=t=>{t=Math.round(t);return t<60?`${t} min`:`${Math.floor(t/60)} h ${String(t%60).padStart(2,'0')} min`};
 const legKm=lg=>{const L=LN[lg.line];let d=0;for(let i=1;i<lg.idx.length;i++)d+=hav(ST[L.st[lg.idx[i-1]]].ll,ST[L.st[lg.idx[i]]].ll)*1.05;return d};
 const mscale=km=>km<=4?2:km<=12?2+Math.ceil((km-4)/4):km<=24?4+Math.ceil((km-12)/6):6+Math.ceil((km-24)/8);
-const FSYS=l=>isRail(l)?(l.mode||'rail'):l.kind==='bus'?'mobus':l.kind==='tram'?'tram':({GZ:'GZ',FS:'GZ',SZ:'SZ',DG:'DG',HK:'HK',MO:'MO'})[l.city];
+const FSYS=l=>isRail(l)?(l.mode||'rail'):l.kind==='bus'?'mobus':l.kind==='tram'?'tram':({GZ:'GZ',FS:'GZ',SZ:'SZ',DG:'DG',HK:'HK',MO:'MO',WH:'WH'})[l.city];
 const railFare=lg=>{const L=LN[lg.line];if(L.fare)return L.fare;const hk=[L.st[lg.idx[0]],L.st[lg.idx[lg.idx.length-1]]].includes('R:香港西九龍');return '¥'+Math.max(10,Math.round(legKm(lg)*1.1*(hk?L.rate:Math.min(L.rate,0.7))/5)*5)+' (2nd class)'};
 const MODE={train:{n:'train',N:'Train',ic:'🚄',to:'Train that stops at · 到',zh:'火车'},ferry:{n:'ferry',N:'Ferry',ic:'⛴',to:'Ferry to · 往',zh:'船'},bus:{n:'bridge shuttle bus',N:'Bridge bus',ic:'🚌',to:'Shuttle bus to · 往',zh:'港珠澳大桥穿梭巴士'}};
 const MD=L=>MODE[L.mode||'train'];
@@ -478,11 +479,12 @@ function fareText(tr){
     if(sys==='mobus'){parts.push({sys,v:'MOP 6'});g=null;continue}
     if(g&&g.sys===sys){g.km+=legKm(lg);g.stops+=lg.idx.length-1;g.ids.push(L.id);g.end=L.st[lg.idx[lg.idx.length-1]]}
     else{g={sys,km:legKm(lg),stops:lg.idx.length-1,ids:[L.id],start:L.st[lg.idx[0]],end:L.st[lg.idx[lg.idx.length-1]]};parts.push(g)}}
-  const NM={GZ:'Guangzhou/Foshan metro',SZ:'Shenzhen metro',DG:'Dongguan metro',HK:'MTR',MO:'Macau LRT',tram:'tram',rail:'train',ferry:'ferry',bus:'bridge bus',mobus:'Macau bus'};
+  const NM={WH:'Wuhan metro',GZ:'Guangzhou/Foshan metro',SZ:'Shenzhen metro',DG:'Dongguan metro',HK:'MTR',MO:'Macau LRT',tram:'tram',rail:'train',ferry:'ferry',bus:'bridge bus',mobus:'Macau bus'};
   return parts.map(p=>{let v;
     if(['rail','ferry','bus','mobus'].includes(p.sys))v=p.v;else if(p.sys==='tram')v='¥2';
     else if(p.sys==='HK'){const border=['HK:羅湖','HK:落馬洲'].includes(p.start)||['HK:羅湖','HK:落馬洲'].includes(p.end);let h=p.ids.includes('HKAEL')?(p.km>20?115:70):Math.round(5+0.7*p.km);if(border)h=Math.max(h,40);v=`HK$${h}`}
     else if(p.sys==='MO')v=`MOP ${p.stops<=3?6:p.stops<=6?8:10}`;
+    else if(p.sys==='WH')v=`¥${p.km<=9?2:p.km<=14?3:p.km<=21?4:p.km<=30?5:p.km<=42?6:p.km<=56?7:p.km<=72?8:9}`;
     else v=`¥${mscale(p.km)}${p.ids.some(x=>x==='GZ18'||x==='GZ22')?' (Lines 18/22 cost more)':''}`;
     return `${NM[p.sys]} ≈ ${v}`}).join(' · ')||'—';
 }
@@ -493,11 +495,11 @@ function placeExit(id,place){const ex=EXITS[id];if(!ex||!place)return null;if(pl
   const keys=[place.en.split(/[\/(]/)[0],...place.en.split(/\s*\/\s*/)].map(norm).filter(k=>k.length>3);
   return ex.find(([c,t])=>keys.some(k=>norm(t).includes(k)))||null}
 function exitsHTML(id,place){const ex=EXITS[id];const hit=placeExit(id,place);
-  const ph=place?`<p class="placehit">📍 For <b>${esc(place.en)} ${esc(place.zh)}</b>${hit?`: use exit <b class="ex">${esc(hit[0])}</b>.`:': ask at the exit map in the station (出口 Exit).'}</p>`:'';
+  const ph=place?`<p class="placehit">📍 For <b>${esc(place.en)} ${esc(place.zh)}</b>${place.tip&&place.id===id?': '+esc(place.tip):hit?`: use exit <b class="ex">${esc(hit[0])}</b>.`:': ask at the exit map in the station (出口 Exit).'}</p>`:'';
   if(!ex)return ph;
   return ph+`<details class="exits"${hit?' open':''}><summary>Which exit? 出口 (${ex.length})</summary><ul>${ex.map(([c,t])=>`<li class="${hit&&hit[0]===c?'hit':''}"><b>${esc(c)}</b><span>${esc(t)}</span></li>`).join('')}</ul></details>`}
 /* ---------- service hours (typical first and last departures) ---------- */
-const SVC={GZ:[6,23],FS:[6,23],SZ:[6.5,23],DG:[6.5,23],HK:[6,24.75],MO:[6.5,23.25],tram:[7,22],rail:[6.5,23],mobus:[6,24],
+const SVC={WH:[6,23],GZ:[6,23],FS:[6,23],SZ:[6.5,23],DG:[6.5,23],HK:[6,24.75],MO:[6.5,23.25],tram:[7,22],rail:[6.5,23],mobus:[6,24],
   HZMBZ:[0,24],HZMBM:[0,24],FHKMO:[7,24],FHKTP:[7.5,22.5],FSKMO:[9.5,19.5]};
 const BSVC={'HK:羅湖|SZ:罗湖':[6.5,24,'Lo Wu / Luohu'],'HK:落馬洲|SZ:福田口岸':[6.5,22.5,'Lok Ma Chau / Futian'],'R:珠海|MO:關閘':[6,25,'Gongbei / Barrier Gate'],'R:横琴|MO:橫琴':[0,24,'Hengqin']};
 const svcOf=L=>SVC[L.id]||(isRail(L)?SVC.rail:L.kind==='bus'?SVC.mobus:L.kind==='tram'?SVC.tram:SVC[L.city]||[6,23]);
@@ -548,6 +550,8 @@ const TIPS={
  'T:港澳碼頭':'Ferries to Macau leave from the 3rd floor of Shun Tak Centre. Have your passport ready for Hong Kong departure immigration.',
  'T:香港口岸':'Buy shuttle bus tickets at the port, then clear Hong Kong immigration. Buses leave every few minutes, day and night.',
  'MO:橫琴':'Hengqin LRT station is inside the Hengqin border crossing building, next to the Hengqin intercity railway station.',
+ 'R:武汉':'Wuhan station (武汉站) is in the north-east of the city. Metro: Line 4 (武汉火车站) under the station, Line 19 at the west square (武汉站西广场) and Line 5 at the east square (武汉站东广场). Follow 地铁 Metro signs after 出站 Exit.',
+ 'WH:宝通寺':'For Wushang Dream Plaza (武商梦时代): stay inside the station and follow the 武商梦时代 signs. Escalators lead straight into the mall\'s B1 floor.',
  'R:广州':'Guangzhou railway station is in the city centre (metro Lines 2 and 5, 广州火车站). Trains to Zhanjiang and Qingyuan leave from here.'};
 const tipHTML=id=>TIPS[id]?`<div class="tipbox"><b>Station tip:</b> ${esc(TIPS[id])}</div>`:'';
 /* ---------- steps (shared by detailed view, Easy view, guide, staff card) ---------- */
@@ -729,7 +733,7 @@ function shareLine(step){const z=id=>`${ST[id].en} ${ST[id].zh}`;
   if(step.k==='ride'){const L=LN[step.line],d=step.dir,n=step.ids.length-1;return `Take ${L.name} (${zhName(L)}) ${d.loop?d.en+' '+d.zh:'toward '+d.en+' 往'+d.zh}. Ride ${n} stop${n>1?'s':''}, get off at ${z(step.ids[n])}.`}
   if(step.k==='rail'){const L=LN[step.line],e=step.ids[step.ids.length-1];return `${L.mode?'Take the '+MD(L).n:'Take a train'} from ${z(step.ids[0])} to ${z(e)} (about ${fmt(step.t)}, ${step.fare}).`}
   if(step.k==='change'){const L=LN[step.to];return isRail(L)?`Change trains at ${z(step.at)}.`:`Change at ${z(step.at)} to ${L.name} (换乘 ${zhName(L)}).`}
-  if(step.k==='arrive'){const p=selPlace.to,h=placeExit(step.at,p);return `Arrive at ${z(step.at)}.${p?' For '+p.en+' '+p.zh+(h?', use exit '+h[0]+'.':'.'):''}`}
+  if(step.k==='arrive'){const p=selPlace.to,h=placeExit(step.at,p);return `Arrive at ${z(step.at)}.${p?' For '+p.en+' '+p.zh+(p.tip&&p.id===step.at?': '+p.tip:h?', use exit '+h[0]+'.':'.'):''}`}
   const t=step.to||step.at;return sayText(step).replace(/\s+$/,'')+(t&&ST[t]?` (${ST[t].zh})`:'')}
 function shareText(){const a=ST[sel.from],b=ST[sel.to],tr=alts[altSel],t0=startMin(tr);
   return [`Lin Express: ${a.en} ${a.zh} → ${b.en} ${b.zh}`,`About ${fmt(tr.t)}${whenMode!=='now'&&whenT?` · leave ${clk(t0)}, arrive about ${clk(t0+tr.t)}`:''} · ${tripSt.fare}`,'',...tripSt.steps.map((s,i)=>`${i+1}. ${shareLine(s)}`)].join('\n')}
@@ -837,7 +841,7 @@ document.getElementById('near').onclick=()=>{const m=document.getElementById('ne
   if(!navigator.geolocation){m.textContent='Location is not available on this device.';return}
   try{navigator.geolocation.getCurrentPosition(pos=>{const me=[pos.coords.latitude,pos.coords.longitude];let best=null,bd=1e9;
     for(const s of D.stations){if(s.est||s.hide||!s.ll)continue;const d=hav(me,s.ll);if(d<bd){bd=d;best=s}}
-    if(!best||bd>60){m.textContent='You seem to be far from any station in this guide (Guangdong, Hong Kong and Macau).';return}
+    if(!best||bd>60){m.textContent='You seem to be far from any station in this guide (Guangdong, Hong Kong, Macau and Wuhan).';return}
     m.textContent=`Nearest station: ${rname(best)} ${best.zh} — about ${bd<1?Math.round(bd*1000)+' m':bd.toFixed(1)+' km'} in a straight line.`;pick('from',best.id)},
    ()=>{m.textContent='Location was blocked or unavailable. Allow location for this page, or type your station.'},{enableHighAccuracy:true,timeout:15000,maximumAge:60000})}catch(e){m.textContent='Location is blocked in this viewer. It works when you open the saved file in a browser.'}};
 /* ---------- help tab ---------- */
@@ -868,7 +872,7 @@ function introPicker(el){const cur=curIntro();
 introPicker(document.getElementById('ixhelp'));
 function openSetup(){const h=document.documentElement,el=document.getElementById('setup');let th='auto';try{th=localStorage.getItem('lin-theme')||'auto'}catch(e){}
   el.innerHTML=`<div class="su" role="dialog" aria-modal="true" aria-labelledby="suh"><div class="lg" aria-hidden="true"><i style="background:#f3d03e"></i><i style="background:#c5003e"></i><i style="background:#00ab39"></i><i style="background:#db6d1c"></i></div>
-   <h1 id="suh">Welcome to Lin Express</h1><p class="lead">The offline metro and train guide for Guangdong, Hong Kong and Macau. Choose how it looks. You can change all of this later in <b>Help → Appearance</b>.</p>
+   <h1 id="suh">Welcome to Lin Express</h1><p class="lead">The offline metro and train guide for Guangdong, Hong Kong, Macau and Wuhan. Choose how it looks. You can change all of this later in <b>Help → Appearance</b>.</p>
    <section><h2>Light or dark</h2><p>Auto follows your phone's setting.</p><div class="seg" role="group" aria-label="Light or dark">${['auto','light','dark'].map(t=>`<button type="button" data-th="${t}" aria-pressed="${t===th}">${t[0].toUpperCase()+t.slice(1)}</button>`).join('')}</div></section>
    <section><h2>Look</h2><p>Changes the colours, the font and how your directions are drawn.</p><div class="looks" id="sulooks" role="group" aria-label="Look"></div></section>
    <section><h2>Start-up animation</h2><p>Plays each time the app opens. Tap it to skip.</p><div id="suix"></div></section>
@@ -889,7 +893,7 @@ function showRecent(){const el=document.getElementById('recent');const rs=recent
 /* ---------- map (one projection for the whole region) ---------- */
 const svg=document.getElementById('map'),wrapM=document.getElementById('mapwrap');
 let mapArea='GZ',vb=null,full=null,routeG=null;
-const AREAS=[['GZ','Guangzhou · Foshan','广佛',['GZ','FS']],['SZ','Shenzhen','深圳',['SZ']],['DG','Dongguan','东莞',['DG']],['HK','Hong Kong','香港',['HK']],['MO','Macau','澳門',['MO']],['ALL','All','全部',null]];
+const AREAS=[['GZ','Guangzhou · Foshan','广佛',['GZ','FS']],['SZ','Shenzhen','深圳',['SZ']],['DG','Dongguan','东莞',['DG']],['HK','Hong Kong','香港',['HK']],['MO','Macau','澳門',['MO']],['WH','Wuhan','武汉',['WH']],['ALL','All','全部',null]];
 const AR={};AREAS.forEach(a=>AR[a[0]]=a);
 const KC=Math.cos(23*Math.PI/180);
 const P=s=>[s.ll[1]*KC*1000,-s.ll[0]*1000];
@@ -1010,7 +1014,7 @@ document.getElementById('zout').onclick=()=>zoomAt(1.6,vb[0]+vb[2]/2,vb[1]+vb[3]
 document.getElementById('zfit').onclick=()=>setVB(ext[mapArea].slice());
 const mapRO=new ResizeObserver(()=>vb&&setVB(vb));mapRO.observe(wrapM);
 /* ---------- lines tab ---------- */
-const LCITIES=[['GZ','Guangzhou','广州'],['FS','Foshan','佛山'],['SZ','Shenzhen','深圳'],['DG','Dongguan','东莞'],['HK','Hong Kong','香港'],['MO','Macau','澳門'],['R','Trains','火车']];
+const LCITIES=[['GZ','Guangzhou','广州'],['FS','Foshan','佛山'],['SZ','Shenzhen','深圳'],['DG','Dongguan','东莞'],['HK','Hong Kong','香港'],['MO','Macau','澳門'],['WH','Wuhan','武汉'],['R','Trains','火车']];
 let lineCity='GZ';
 function railCard(l){const a=ST[l.st[0]],b=ST[l.st[l.st.length-1]];
   return `<details class="lcard" style="--c:${l.color}"><summary><span class="badge" style="background:${l.color};color:${txtOn(l.color)}">${MD(l).ic} ${esc(l.mode?'':l.trains)}</span><span class="ends">${esc(l.name)}</span><span class="meta">${esc(a.en)} ⇄ ${esc(b.en)} · ${l.mode?'about '+l.mins+' min, every '+l.every+' min · '+esc(l.fare):l.st.length+' stations · trains about every '+everyTxt(l)+' min'} · 🕒 ${svcTxt(svcOf(l))}</span></summary>
@@ -1030,7 +1034,7 @@ const cs2=document.querySelector('.citysel2');
 cs2.innerHTML=LCITIES.map(([k,en,zh])=>`<button type="button" data-c="${k}" aria-pressed="${k===lineCity}">${en} <span class="zh">${zh}</span></button>`).join('');
 cs2.querySelectorAll('button').forEach(b=>b.onclick=()=>{lineCity=b.dataset.c;cs2.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));renderLines()});
 /* ---------- trains tab: popular trips, worked out live ---------- */
-const POP=[['GZ:体育西路','SZ:福田','Guangzhou → Shenzhen'],['GZ:体育西路','HK:中環','Guangzhou → Hong Kong'],['SZ:福田','HK:金鐘','Shenzhen → Hong Kong'],['GZ:体育西路','R:珠海','Guangzhou → Zhuhai'],['GZ:体育西路','MO:蓮花','Guangzhou → Macau'],['GZ:祖庙','SZ:深圳北站','Foshan → Shenzhen'],['DG:市民中心','GZ:体育西路','Dongguan → Guangzhou'],['SZ:深圳北站','R:汕头','Shenzhen → Shantou'],['GZ:体育西路','R:韶关','Guangzhou → Shaoguan'],['GZ:体育西路','R:肇庆东','Guangzhou → Zhaoqing'],['GZ:体育西路','R:湛江西','Guangzhou → Zhanjiang'],['SZ:深圳北站','R:惠州北','Shenzhen → Huizhou'],['GZ:体育西路','R:江门','Guangzhou → Jiangmen'],['SZ:深圳北站','R:梅州西','Shenzhen → Meizhou']].filter(p=>ST[p[0]]&&ST[p[1]]);
+const POP=[['GZ:体育西路','SZ:福田','Guangzhou → Shenzhen'],['GZ:体育西路','WH:宝通寺','Guangzhou → Wuhan'],['SZ:福田','WH:江汉路','Shenzhen → Wuhan'],['GZ:体育西路','HK:中環','Guangzhou → Hong Kong'],['SZ:福田','HK:金鐘','Shenzhen → Hong Kong'],['GZ:体育西路','R:珠海','Guangzhou → Zhuhai'],['GZ:体育西路','MO:蓮花','Guangzhou → Macau'],['GZ:祖庙','SZ:深圳北站','Foshan → Shenzhen'],['DG:市民中心','GZ:体育西路','Dongguan → Guangzhou'],['SZ:深圳北站','R:汕头','Shenzhen → Shantou'],['GZ:体育西路','R:韶关','Guangzhou → Shaoguan'],['GZ:体育西路','R:肇庆东','Guangzhou → Zhaoqing'],['GZ:体育西路','R:湛江西','Guangzhou → Zhanjiang'],['SZ:深圳北站','R:惠州北','Shenzhen → Huizhou'],['GZ:体育西路','R:江门','Guangzhou → Jiangmen'],['SZ:深圳北站','R:梅州西','Shenzhen → Meizhou']].filter(p=>ST[p[0]]&&ST[p[1]]);
 let popDone=false;
 function renderRail(){if(popDone)return;popDone=true;
   const el=document.getElementById('raillist');

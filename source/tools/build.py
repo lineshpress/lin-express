@@ -51,7 +51,7 @@ assert 'manifest.webmanifest' in h
 open(root('index.html'), 'w').write(h)
 
 man = {"name": "Lin Express", "short_name": "Lin Express",
-       "description": "Offline metro and train guide for Guangdong, Hong Kong and Macau",
+       "description": "Offline metro and train guide for Guangdong, Hong Kong, Macau and Wuhan",
        "id": "./", "start_url": "./", "scope": "./", "display": "standalone",
        "background_color": "#16181d", "theme_color": "#16181d",
        "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},

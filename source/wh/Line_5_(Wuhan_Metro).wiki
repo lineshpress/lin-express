@@ -1,0 +1,253 @@
+{{short description|Line of Wuhan Metro}}
+{{Infobox rail line
+| name        =
+| logo        = {{huge|{{rint|wuhan|5}}}}
+| logo_width  = 
+| color       = {{rcr|WHM|5}}
+| image       = Rolling stock (Train No. E08) of Wuhan Metro Line 5.jpg
+| image_width = 300px
+| image_alt   =
+| caption     = 
+| type        = [[Rapid transit]]
+| system      = [[Wuhan Metro]]
+| status      = Operational
+| locale      = [[Wuhan]], [[Hubei]], [[China]]
+| start       = {{stl|WHM|East Square of Wuhan Railway Station}}
+| end         = {{stl|WHM|Hongxia}}
+| stations    = 25
+| routes      = 1
+| daily_ridership   = 
+| open        = {{Start date and age|2021|12|26|df=yes}}<ref name=seetao />
+| close       = 
+| owner       = [[Wuhan]]
+| operator    = [[Wuhan Metro|Wuhan Metro Group Co., Ltd.]]
+| character   = Underground and elevated
+| depot       = 
+| stock       = 
+| linelength  = {{convert|34.6|km|mi||abbr=on}}
+| tracklength = 
+| tracks     = 2
+| gauge       = {{RailGauge|sg}}
+| electrification          = 
+| speed       = {{convert|80|km/h|mph|abbr=on}}
+| elevation   = 
+| website     =
+| map         = 
+| map_state   = collapsed
+}}
+
+'''Line 5''' of the [[Wuhan Metro]] ({{zh|武汉轨道交通5号线|s=|t=|p=}}) is a [[rapid transit|metro]] line in the city of [[Wuhan]], [[Hubei]].
+
+It has a maximum speed of {{convert|80|km/h|mph}} and has driverless trains operating on the line.<ref>{{Cite web|url=https://www.railwaygazette.com/operations-and-services/wuhan-goes-driverless-as-three-more-metro-lines-open/60623.article |title=Wuhan goes driverless as three more metro lines open |publisher=[[Metro Report International]] |date=2021-12-29 |accessdate=2022-03-08}}</ref> The line started operation on 26 December 2021.<ref name=seetao>{{Cite web|url=https://www.seetao.com/details/130644.html|title=Five major subway projects in Wuhan started |publisher=Seetao |date=2021-12-27 |accessdate=2022-03-08}}</ref>
+
+==History==
+{| class="wikitable" style="border-collapse: collapse; text-align: right;"
+!Segment!!Commencement!!Length!!Station(s)!!Name
+|-
+|style="text-align: left;"| East Square of Wuhan Railway Station — Hubei University of Chinese Medicine
+| 26 December 2021
+| {{convert|34.6|km|mi||abbr=on}}
+| 25
+|style="text-align: left;"| Phase 1
+|-
+|style="text-align: left;"| Hubei University of Chinese Medicine — Hongxia
+| 1 December 2023
+| {{convert|2.63|km|mi||abbr=on}}
+| 2
+|style="text-align: left;"| Phase 2<ref name=seetao />
+|}
+
+==Stations==
+{| class="wikitable"
+! colspan="2" | Station name
+! rowspan="2" | Connections
+! colspan="2" rowspan="2" | Distance<br>{{small|km}}
+! rowspan="2" | Location
+|-
+! {{small|English}}
+! {{small|Chinese}}
+|- style = "background:#{{rcr|WHM|5}}; height: 2pt"
+| colspan = "6" |
+|-
+|{{stl|WHM|East Square of Wuhan Railway Station}}
+| {{large|{{lang|zh-cn|武汉站东广场}}}}
+| {{rint|wuhan|4}}{{efn|name=transfer4|Out of system transfer at {{stl|WHM|Wuhan}}}} {{rint|wuhan|19}}{{efn|name=transfer19|Out of system transfer at {{stn|West Square of Wuhan Railway Station}}}} {{RouteBox|WS|Wuhan-Huangshi intercity railway|#{{rcr|CRH|intercity}}}} {{RouteBox|WG|Wuhan-Huanggang intercity railway|#{{rcr|CRH|intercity}}}} {{nowrap|{{rint|cn|crh|link=Wuhan railway station}} {{rint|cn|rail}} [[Wuhan railway station|WHN]]}}
+|0
+|0
+| rowspan="2" |[[Hongshan District, Wuhan|Hongshan]]
+|-
+|{{stl|WHM|Changqian}}
+| {{large|{{lang|zh-cn|厂前}}}}
+|
+|
+|
+|-
+|{{stl|WHM|Wugang}}
+| {{large|{{lang|zh-cn|武钢}}}}
+|
+|
+|
+| rowspan="7" |[[Qingshan District, Wuhan|Qingshan]]
+|-
+|{{stl|WHM|Gongrencun}}
+| {{large|{{lang|zh-cn|工人村}}}}
+| 
+|
+|
+|-
+|{{stl|WHM|Qingyiju}}
+| {{large|{{lang|zh-cn|青宜居}}}}
+|
+|
+|
+|-
+|{{stl|WHM|Honggangcheng}}
+| {{large|{{lang|zh-cn|红钢城}}}}
+| 
+|
+|
+|-
+|{{stl|WHM|Heping Park}}
+| {{large|{{lang|zh-cn|和平公园}}}}
+| 
+|
+|
+|-
+|{{stl|WHM|Jianshe 2nd Road}}
+| {{large|{{lang|zh-cn|建设二路}}}}
+| 
+|
+|
+|-
+|{{stl|WHM|Science Park}}
+| {{large|{{lang|zh-cn|科普公园}}}}
+| {{rint|wuhan|12}}
+|
+|
+|-
+|{{stl|WHM|Yujiatou}}
+| {{large|{{lang|zh-cn|余家头}}}}
+|{{rint|wuhan|10|na}}
+|
+|
+| rowspan="12" |[[Wuchang District|Wuchang]]
+|-
+|{{stl|WHM|Yangyuan & Tiesiyuan}}
+| {{large|{{lang|zh-cn|杨园铁四院}}}}
+|
+|
+|
+|-
+|{{stl|WHM|Xujiapeng}}
+| {{large|{{lang|zh-cn|徐家棚}}}}
+| {{rint|wuhan|7}} {{rint|wuhan|8}}
+|
+|
+|-
+|{{stl|WHM|Sanjiao Road}}
+| {{large|{{lang|zh-cn|三角路}}}}
+|
+|
+|
+|-
+|{{stl|WHM|Sancenglou}}
+| {{large|{{lang|zh-cn|三层楼}}}}
+|
+|
+|
+|-
+|{{stl|WHM|Jiyuqiao}}
+| {{large|{{lang|zh-cn|积玉桥}}}}
+| {{rint|wuhan|2}}
+|
+|
+|-
+|{{stl|WHM|Tanhualin & Wushengmen}}
+| {{large|{{lang|zh-cn|昙华林武胜门}}}}
+|
+|
+|
+|-
+|{{stl|WHM|Simenkou & Yellow Crane Tower}}
+| {{large|{{lang|zh-cn|司门口黄鹤楼}}}}
+|
+|
+|
+|-
+|{{stl|WHM|Pengliuyang}}
+| {{large|{{lang|zh-cn|彭刘杨}}}}
+|
+|
+|
+|-
+|{{stl|WHM|Fuxing Road}}
+| {{large|{{lang|zh-cn|复兴路}}}}
+| {{rint|wuhan|4}}<br>{{rint|wuhan|11}}{{efn|name=transfer11|Out of system transfer at {{stn|Ziyanghu}}}}
+|
+|
+|-
+|{{stl|WHM|Bapu Street}}
+| {{large|{{lang|zh-cn|八铺街}}}}
+|
+|
+|
+|-
+|{{stl|WHM|Fenghuocun}}
+| {{large|{{lang|zh-cn|烽火村}}}}
+|
+|
+|
+|-
+|{{stl|WHM|Zhangjiawan}}
+| {{large|{{lang|zh-cn|张家湾}}}}
+|
+|
+|
+| rowspan="6" |Hongshan
+|-
+|{{stl|WHM|Guangxia}}
+| {{large|{{lang|zh-cn|光霞}}}}
+|{{rint|wuhan|12}}
+|
+|
+|-
+|{{stl|WHM|Baisha 6th Road}}
+| {{large|{{lang|zh-cn|白沙六路}}}}
+|
+|
+|
+|-
+|{{stl|WHM|Hubei University of Chinese Medicine}}
+| {{large|{{lang|zh-cn|中医药大学}}}}
+|
+|
+|
+|-
+|{{stl|WHM|Huangjiahu (Wuhan University of Science and Technology)}}
+|{{large|{{lang|zh-cn|黄家湖（武科大）}}}}
+|
+|
+|
+|-
+|{{stl|WHM|Hongxia}}
+|{{large|{{lang|zh-cn|红霞}}}}
+|
+|
+|
+|- style = "background:#{{rcr|WHM|5}}; height: 2pt"
+| colspan = "6" |
+|}
+===Notes===
+{{notelist}}
+
+==References==
+{{Reflist}}
+
+{{Hubei transit}}
+{{Wuhan Metro|line5=yes}}
+
+[[Category:Line 5 (Wuhan Metro)| ]]
+[[Category:Railway lines opened in 2021]]
+
+
+{{PRChina-metro-stub}}

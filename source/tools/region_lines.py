@@ -61,7 +61,25 @@ add('MO', 'MOTPL', 'Taipa line', '96c93c', P('mo/Taipa_line.wiki'))
 add('MO', 'MOSPV', 'Seac Pai Van line', '8966c3', P('mo/Seac_Pai_Van_line.wiki'))
 add('MO', 'MOHQL', 'Hengqin line', 'b82a3c', P('mo/Hengqin_line.wiki'))
 
-SYSTEM = {'FS': 'Foshan Metro', 'DG': 'Dongguan Rail Transit', 'HK': 'MTR', 'MO': 'Macau LRT', 'GZ': 'Guangzhou'}
+# ---------- Wuhan ----------
+def wh(f, **kw): return P('wh/' + f + '.wiki', **kw)
+add('WH', 'WH1', 'Line 1', '0067a1', wh('Line_1_(Wuhan_Metro)'))
+add('WH', 'WH2', 'Line 2', 'ec9cbb', wh('Line_2_(Wuhan_Metro)'),
+    note='Airport line: Tianhe Airport (天河机场) to Hankou station and across the river to Wuchang and Optics Valley. Some trains turn back before the ends: check the 往 sign.')
+add('WH', 'WH3', 'Line 3', 'd3b466', wh('Line_3_(Wuhan_Metro)'))
+add('WH', 'WH4', 'Line 4', 'a6d30b', wh('Line_4_(Wuhan_Metro)'),
+    note='Links Wuhan station (武汉火车站), Wuchang station and Hanyang. Some trains turn back before the ends: check the 往 sign.')
+add('WH', 'WH5', 'Line 5', 'a43034', wh('Line_5_(Wuhan_Metro)'))
+add('WH', 'WH6', 'Line 6', '007128', wh('Line_6_(Wuhan_Metro)'))
+add('WH', 'WH7', 'Line 7', 'eb7c16', wh('Line_7_(Wuhan_Metro)'))
+add('WH', 'WH8', 'Line 8', '9dabaa', wh('Line_8_(Wuhan_Metro)'))
+add('WH', 'WH11', 'Line 11', 'f6d300', wh('Line_11_(Wuhan_Metro)', start='江安路'))   # Huangjinkou–Jiang'an Road still under construction
+add('WH', 'WH12', 'Line 12', '00a3e9', wh('Line_12_(Wuhan_Metro)'), loop=True)
+add('WH', 'WH16', 'Line 16', 'c24c6d', wh('Line_16_(Wuhan_Metro)'))
+add('WH', 'WH19', 'Line 19', '469c7f', wh('Line_19_(Wuhan_Metro)'))
+add('WH', 'WHYL', 'Yangluo Line', 'b2007b', wh('Yangluo_Line'))
+
+SYSTEM = {'WH': 'Wuhan Metro', 'FS': 'Foshan Metro', 'DG': 'Dongguan Rail Transit', 'HK': 'MTR', 'MO': 'Macau LRT', 'GZ': 'Guangzhou'}
 
 # ---------- Rail stations: zh -> (en, city, wikipedia title or None) ----------
 R = {}
@@ -92,7 +110,10 @@ for zh, en, c, t, big in [
     ('河源东', 'Heyuan East', 'HY', None, False), ('阳江', 'Yangjiang', 'YJ', None, False), ('阳江北', 'Yangjiang North', 'YJ', 'Yangjiang North', False),
     ('茂名', 'Maoming', 'MM', None, False), ('茂名南', 'Maoming South', 'MM', None, False),
     ('湛江西', 'Zhanjiang West', 'ZJ', None, False), ('湛江北', 'Zhanjiang North', 'ZJ', None, False),
-    ('云浮东', 'Yunfu East', 'YF', None, False)]:
+    ('云浮东', 'Yunfu East', 'YF', None, False),
+    ('武汉', 'Wuhan', 'WH', 'Wuhan railway station', True), ('长沙南', 'Changsha South', 'CS', 'Changsha South railway station', True),
+    ('郴州西', 'Chenzhou West', 'CZW', 'Chenzhou West railway station', False), ('衡阳东', 'Hengyang East', 'HYS', 'Hengyang East railway station', False),
+    ('岳阳东', 'Yueyang East', 'YYE', 'Yueyang East railway station', False)]:
     rs(zh, en, c, t, big)
 
 # Rail services: id, name, train types, minutes between trains, effective speed km/h, fare per km (¥), stations
@@ -139,6 +160,12 @@ svc('GZQY', 'Guangzhou–Qingyuan intercity railway', 'C', 30, 120, 0.45,
 svc('WUGUANG', 'Wuhan–Guangzhou high-speed railway (north)', 'G', 15, 230, 0.47,
     ['广州南', '广州北', '清远', '英德西', '韶关', '乐昌东'],
     note='Northbound trains to Shaoguan continue to Changsha, Wuhan and Beijing.')
+svc('GZWH', 'Guangzhou South – Wuhan high-speed rail', 'G', 30, 265, 0.44,
+    ['广州南', '韶关', '郴州西', '衡阳东', '长沙南', '岳阳东', '武汉'],
+    note='Beijing–Guangzhou high-speed line, about 4 to 4½ hours. Trains from the south arrive at Wuhan station (武汉站), not Hankou or Wuchang. Stops vary by train: check yours in 12306.')
+svc('SZWH', 'Shenzhen North – Wuhan high-speed rail', 'G', 60, 260, 0.47,
+    ['深圳北', '虎门', '广州南', '长沙南', '武汉'],
+    note='Direct trains from Shenzhen North via Guangzhou South to Wuhan station, about 4½ to 5 hours.')
 svc('GUIGUANG', 'Guiyang–Guangzhou high-speed railway (west)', 'G/D', 30, 200, 0.4,
     ['广州南', '佛山西', '三水南', '肇庆东', '广宁', '怀集'])
 svc('NANGUANG', 'Nanning–Guangzhou high-speed railway (west)', 'D', 30, 200, 0.4,
@@ -202,6 +229,9 @@ LINKS = [
     ('HK:落馬洲', 'SZ:福田口岸', 30, 'border', 'Lok Ma Chau / Futian border crossing: Hong Kong and mainland immigration, about 20–40 minutes. Passport or permit needed.'),
     ('R:香港西九龍', 'HK:柯士甸', 8, 'walk', 'West Kowloon station is connected to Austin station by an underground walkway.'),
     ('R:香港西九龍', 'HK:九龍', 12, 'walk', 'Walk through Elements mall / the footbridges to Kowloon station.'),
+    ('WH:汉口火车站', 'WH:汉口站北广场', 8, 'walk', 'Line 2 is under the south square of Hankou station, Line 12 under the north square: walk through the station concourse.'),
+    ('WH:武昌火车站', 'WH:武昌站东广场', 7, 'walk', 'Lines 4 and 7 are on the west side of Wuchang station, Lines 11 and 12 on the east side.'),
+    ('WH:武汉站西广场', 'WH:武汉站东广场', 10, 'walk', 'Wuhan station: Line 5 is under the east square, Line 19 under the west square, Line 4 underneath the station.'),
     ('R:横琴', 'MO:橫琴', 20, 'border', 'Hengqin port: one joint inspection for leaving the mainland and entering Macau, about 15–30 minutes. Passport or permit needed.'),
 ]
 

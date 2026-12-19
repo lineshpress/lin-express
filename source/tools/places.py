@@ -1,5 +1,5 @@
 """Places people look for, mapped to the nearest station (Lin Express place search).
-(English name, Chinese name, station id, extra search words[, exit to use])"""
+(English name, Chinese name, station id, extra search words[, exit to use[, tip]])"""
 PLACES = [
  # ---- Guangzhou ----
  ('Canton Tower', '广州塔', 'GZ:广州塔', 'guangzhou tower'),
@@ -86,4 +86,20 @@ PLACES = [
  ('Zhongshan city', '中山', 'R:中山', ''),
  ('Zhaoqing (Seven Star Crags)', '七星岩', 'R:肇庆', ''),
  ('Chaozhou old town', '潮州古城', 'R:潮汕', 'chaozhou'),
+ # ---- Wuhan ----
+ ('Wushang Dream Plaza', '武商梦时代', 'WH:宝通寺', 'wushang mall dream time wushang dream times mengshidai', '', 'stay inside Baotong Temple station and follow the 武商梦时代 signs; escalators lead straight into the mall (B1).'),
+ ('Yellow Crane Tower', '黄鹤楼', 'WH:司门口黄鹤楼', 'huanghelou'),
+ ('Hubu Alley (snack street)', '户部巷', 'WH:司门口黄鹤楼', 'hubuxiang'),
+ ('Chuhe Han Street', '楚河汉街', 'WH:楚河汉街', 'han street wanda'),
+ ('Jianghan Road Pedestrian Street', '江汉路步行街', 'WH:江汉路', 'jianghanlu'),
+ ('Hankou Bund (riverside)', '汉口江滩', 'WH:江汉路', 'hankou jiangtan bund'),
+ ('Hubei Provincial Museum', '湖北省博物馆', 'WH:省博湖北日报', 'hubei museum'),
+ ('East Lake', '东湖', 'WH:省博湖北日报', 'donghu east lake scenic'),
+ ('Wuhan University', '武汉大学', 'WH:街道口', 'whu wuda'),
+ ('Huazhong University of Science and Technology', '华中科技大学', 'WH:华中科技大学', 'hust'),
+ ('Optics Valley Square', '光谷广场', 'WH:光谷广场', 'guanggu optics valley'),
+ ('Wuhan Tianhe Airport', '天河国际机场', 'WH:天河机场', 'wuh airport wuhan airport'),
+ ('Tanhualin', '昙华林', 'WH:昙华林武胜门', ''),
+ ('Guiyuan Temple', '归元寺', 'WH:钟家村', 'guiyuan'),
+ ('Wuhan International Expo Center', '武汉国际博览中心', 'WH:国博中心北', 'expo'),
 ]

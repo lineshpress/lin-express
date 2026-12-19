@@ -1,0 +1,396 @@
+{{short description|Line of Wuhan Metro}}
+{{Infobox rail line
+| name                            = 
+| logo                            = WHM_Line_2_icon.svg
+| logo_width                      = 100px
+| color                           = {{rcr|WHM|2}}
+| image                           = 中山公园.jpg
+| image_width                     = 300px
+| image_alt                       = 
+| caption                         = Platform of [[Zhongshan Park station (Wuhan Metro)|Zhongshan Park]]
+| other_name                      = Line 2n or Airport line ({{lang|zh-hans|机场线}})
+| type                            = [[Rapid transit]],  [[Airport rail link]]
+| system                          = [[Wuhan Metro]]
+| status                          = Operational
+| locale                          = [[Wuhan]], [[Hubei]]
+| start                           = {{stl|WHM|Tianhe International Airport}}
+| end                             = {{stl|WHM|Fozuling}}
+| stations                        = 39
+| routes                          = 1
+| daily_ridership                 = 1,000,000 (2017 Avg.)<ref name = "ridership"/> <br /> 1,165,500 (April 2017 Peak)<ref name="peak ridership">{{cite web | url=http://ctjb.cnhubei.com/html/ctjb/20170405/ctjb3089625.html | title=武汉地铁客流爆棚连续两天刷新纪录 | access-date=2017-04-05 | archive-url=https://web.archive.org/web/20170825184909/http://ctjb.cnhubei.com/html/ctjb/20170405/ctjb3089625.html | archive-date=2017-08-25 | url-status=dead }}</ref>
+| open                            = {{Start date and age|2012|12|28|df=yes}}<ref name="Subway ticket price hearing held">{{cite web | url=http://english.wh.gov.cn/publish/english/2012-11/28/1201211280900060014.html | title=Subway ticket price hearing held | access-date=October 29, 2012 | archive-url=https://web.archive.org/web/20131203001631/http://english.wh.gov.cn/publish/english/2012-11/28/1201211280900060014.html | archive-date=December 3, 2013 | url-status=dead }}</ref>
+| close                           = 
+| owner                           = Wuhan
+| operator                        = [[Wuhan Metro|Wuhan Metro Group Co., Ltd.]]
+| character                       = Underground and elevated
+| depot                           = 
+| stock                           = [[CRRC Zhuzhou Locomotive]] Chinese Type B
+| linelength                      = {{convert|60|km|mi|2|abbr=on}}
+| tracklength                     = 
+| tracks                          = 2
+| gauge                           = {{RailGauge|sg|allk=on}}
+| electrification                 = {{750 V DC|conductor=y}}
+| speed_km/h                      = 80
+| elevation                       = 
+| website                         = 
+| map                             = [[file:Route Map of Wuhan Metro Line 2.svg|300px]]
+| map_state                       = collapsed
+}}
+The '''Line 2 of Wuhan Metro''' ({{zh|{{linktext|武汉|地铁|二|号|线}}}}) is the first underground [[rapid transit|metro]] line crossing [[Yangtze River|the Yangtze River]]. The line started its trial run on September 25, 2012,<ref name="Subway line NO.2 takes 48 minutes for one trip">{{cite web | url=http://english.wh.gov.cn/publish/english/2012-09/27/1201209270904450068.html | title=Subway line NO.2 takes 48 minutes for one trip | access-date=September 27, 2012 | archive-url=https://web.archive.org/web/20160304045738/http://english.wh.gov.cn/publish/english/2012-09/27/1201209270904450068.html | archive-date=March 4, 2016 | url-status=dead }}</ref><ref name="武汉地铁2号线今起空载试运行 全国首个过江地铁">{{cite web | url=http://news.cnhubei.com/xw/wuhan/201209/t2257403.shtml | title=Wuhan Metro Line 2 starts trial run, first cross-Yangtze subway in the country. | access-date=September 25, 2012}}</ref>
+and officially opened on December 28, 2012.<ref name="Subway ticket price hearing held"/><ref>{{cite web |language=zh-hans |url=http://hb.qq.com/a/20120131/000003.htm |script-title=zh:年底确保地铁2号线开通 |date=2012-01-31}}</ref> It is [[Wuhan]]'s second metro line after [[Line 1, Wuhan Metro|Line 1]], and the city's first underground line, since Line 1 is mostly elevated. Line 2 runs in a northwest–southeast direction, connecting [[Hankou]] and [[Wuchang District|Wuchang]], including {{stl|WHM|Hankou}} and major commercial districts.
+
+The number of single day passengers on Line 2 has exceeded 500,000 on January 1, 2013, the first weekday after its opening, excluding elders holding free passes.<ref name="武汉地铁2号线开通首个全工作日，客流量突破50万人次">{{cite web | url=http://news.wuhan.soufun.com/2013-01-01/9293628.htm |script-title=zh:武汉地铁2号线开通首个全工作日，客流量突破50万人次 | access-date=January 6, 2013}}</ref> When more lines interchangeable with Line 2 open around 2015, the passenger volume could reach 1 million per day. And such number was consistently reached by April 2017. To accommodate such huge traffic numbers, all stations on Line 2 have been extended to the length of 8-car trains for future use.<ref name="武汉地铁2号线 范湖地铁站初现雏形（图文）">{{cite web | url=http://news.fdc.com.cn/cjgh/179453.htm | script-title=zh:武汉地铁2号线 范湖地铁站初现雏形（图文） | access-date=March 16, 2012 | archive-date=April 18, 2008 | archive-url=https://web.archive.org/web/20080418082130/http://news.fdc.com.cn/cjgh/179453.htm | url-status=dead }}</ref>
+
+Line 2 is an important metro line in the [[Wuhan Metro]] system for being able to carry the heavy cross-[[Yangtze river|Yangtze]] traffic in Wuhan.
+
+==Overview==
+*Length: {{convert|60|km|mi}}
+*Gauge: {{RailGauge|sg|allk=on}}
+*Stations: 38.
+*Double track: full line.
+*Electrified: full line.
+*Underground: full line.
+*Traffic direction: right-hand side.<ref name="airport line" />
+
+==History==
+Construction initially began on November 16, 2006, at [[Fanhu Station]] under a test-initiative program.<ref name="武汉地铁2号线开建 预计将于2012年建成(组图)">{{cite web | url=http://www.ce.cn/xwzx/shgj/gdxw/200611/17/t20061117_9469783.shtml | title=武汉地铁2号线开建 预计将于2012年建成(组图) | access-date=March 3, 2012 | archive-url=https://web.archive.org/web/20160304044203/http://www.ce.cn/xwzx/shgj/gdxw/200611/17/t20061117_9469783.shtml | archive-date=March 4, 2016 | url-status=dead }}</ref> and the [[National Development and Reform Commission]] approved all construction of the line on September 1, 2007.<ref name="国务院批复22城市地铁建设规划 总投资8820亿">{{cite web | url=http://hunan.voc.com.cn/article/200912/200912091157439991_2.html | title=国务院批复22城市地铁建设规划 总投资8820亿 | access-date=March 16, 2012 | archive-date=May 20, 2019 | archive-url=https://web.archive.org/web/20190520200854/http://hunan.voc.com.cn/article/200912/200912091157439991_2.html | url-status=dead }}</ref>
+The tunnels were completed on February 26, 2012,<ref name="地铁2号线全线贯通">{{cite web| url=http://news.cnxianzai.com/2012/02/384153.html| script-title=zh:2号线地铁隧道贯通| date=February 27, 2012| access-date=February 27, 2012| publisher=长江商报| language=zh| url-status=dead| archive-url=https://archive.today/20130121033650/http://news.cnxianzai.com/2012/02/384153.html| archive-date=21 January 2013}}</ref>
+and the line started revenue service on December 28, 2012.<ref name="chinadaily.com.cn">[http://www.chinadaily.com.cn/china/2012-12/28/content_16064234.htm 1st subway across Yangtze River starts test run]</ref>
+It was extended to [[Wuhan Tianhe International Airport]] on December 28, 2016.<ref name="airport line">{{Cite web |url=http://www.hubei.gov.cn/wsbs/wsbswfw/201612/t20161229_933729.shtml |title=武汉机场地铁线开通 47公里路只花7元钱 |access-date=2017-01-04 |archive-date=2018-01-01 |archive-url=https://web.archive.org/web/20180101154109/http://www.hubei.gov.cn/wsbs/wsbswfw/201612/t20161229_933729.shtml |url-status=dead }}</ref>
+An extension of the line to the south in [[Donghu New Technology Development Zone]] is operating and was opened on February 19, 2019.<ref>{{Cite web | url=http://www.cjrbapp.cjn.cn/p/76299.html | title=定了！武汉地铁2号线南延线元宵节开通试运营_大武汉 }}</ref><ref>{{Cite web |url=http://www.whrt.gov.cn/public_forward.aspx?%3Furl=subway_ehxyq.aspx |title=武汉地铁集团有限公司 |access-date=2022-07-12 |archive-date=2019-02-14 |archive-url=https://web.archive.org/web/20190214174302/http://www.whrt.gov.cn/public_forward.aspx?%3Furl=subway_ehxyq.aspx |url-status=dead }}</ref><ref>{{Cite web | url=http://news.fdc.com.cn/cjgh/963908.shtml | title=2018年武汉地铁或开通这3条线，赶紧看看经过你家吗？-亿媒体 }}</ref>
+
+On the first day of the system's operations, 132,000 passengers were counted entering or exiting the system at the line's last station in Wuchang, {{stl|WHM|Optics Valley Square}} (Guanggu Guangchang). By the early 2013, the weekday daily ridership (entries + exits) at the same station was counted at 95,000.<ref>[http://news.huochepiao.com/2013-1/20131513450376.htm 武汉：地铁新年首个工作日客流锐减三成] (Wuhan: on the first business day of the year, the subway's ridership drops by 30%), 2013-01-05</ref> As of April 2013 the daily ridership of Line 2 averaged 383,600 people per day.<ref name="ridership">[http://www.whrt.gov.cn/jtkx/201304/t20130427_56058.shtml 轨道交通2号线一期共开行列车41288列次，累计运送乘客4181.48万人次，日均运送量达到38.36万人次] {{webarchive|url=https://web.archive.org/web/20130603234924/http://whrt.gov.cn/jtkx/201304/t20130427_56058.shtml |date=June 3, 2013 }} (Wuhan Line 2 average daily ridership of 383,600. 41,814,800 passengers transported so far), April 29, 2013</ref>
+
+{| class="wikitable" style="border-collapse: collapse; text-align: right;"
+!Segment!!Commencement!!Length!!Station(s)!!Name
+|-
+|style="text-align: left;"| Jinyintan — Optics Valley Square
+| 28 December 2012
+| {{convert|27.152|km|mi|2|abbr=on}}
+| 21
+|style="text-align: left;"| Phase 1
+|-
+|style="text-align: left;"| Tianhe International Airport — Jinyintan
+| 28 December 2016
+| {{convert|19.957|km|mi|2|abbr=on}}
+| 7
+|style="text-align: left;"| Airport extension
+|-
+|style="text-align: left;"| Optics Valley Square — Fozuling
+| 19 February 2019
+| {{convert|13.35|km|mi|2|abbr=on}}
+| 10
+|style="text-align: left;"| Southern extension
+|}
+
+==Stations==
+{|class="wikitable"
+! colspan="2" |Station name
+! rowspan="2" |Connections
+! colspan="2" rowspan="2" | Distance<br />{{small|km}}
+! rowspan="2" |Location
+|-
+! {{small|English}}
+! {{small|Chinese}}
+|- style = "background:#{{rcr|WHM|2}}; height: 2pt"
+|colspan = "6" |
+|-
+|{{stl|WHM|Tianhe International Airport}}
+|{{large|{{lang|zh-cn|天河机场}}}}
+|{{RouteBox|WXG|Wuhan-Xiaogan intercity railway|#{{rcr|CRH|intercity}}}} {{rint|air|link=Wuhan Tianhe International Airport}} [[Wuhan Tianhe International Airport|WUH]]
+|0.000
+|0.000
+|rowspan="5"|[[Huangpi District|Huangpi]]
+|-
+|{{stl|WHM|Hangkongzongbu}}
+|{{large|{{lang|zh-cn|航空总部}}}}
+|
+|6.004
+|6.004
+|-
+|{{stl|WHM|Songjiagang}}
+|{{large|{{lang|zh-cn|宋家岗}}}}
+|
+|1.427
+|7.431
+|-
+|{{stl|WHM|Julong Boulevard}}
+|{{large|{{lang|zh-cn|巨龙大道}}}}
+|{{rint|wuhan|7}}
+|2.039
+|9.470
+|-
+|{{stl|WHM|Panlongcheng}}
+|{{large|{{lang|zh-cn|盘龙城}}}}
+|
+|1.643
+|11.113
+|-
+|{{stl|WHM|Hongtu Boulevard}}
+|{{large|{{lang|zh-cn|宏图大道}}}}
+|{{rint|wuhan|3}} {{rint|wuhan|8}}
+|3.946
+|15.059
+|rowspan="4"|[[Dongxihu District|Dongxihu]]
+|-
+|{{stl|WHM|Changqingcheng}}
+|{{large|{{lang|zh-cn|常青城}}}}
+|
+|2.886
+|17.945
+|-
+|{{stl|WHM|Jinyintan}}
+|{{large|{{lang|zh-cn|金银潭}}}}
+|
+|2.012
+|19.957
+|-
+|{{stl|WHM|Changqing Huayuan}}
+|{{large|{{lang|zh-cn|常青花园}}}}
+|{{rint|wuhan|6}}
+|1.092
+|21.049
+|-
+|{{stl|WHM|Changgang Road}}
+|{{large|{{lang|zh-cn|长港路}}}}
+|
+|1.725
+|22.774
+|rowspan="8"|[[Jianghan District|Jianghan]]
+|-
+|{{stl|WHM|Hankou}}
+|{{large|{{lang|zh-cn|汉口火车站}}}}
+|{{rint|wuhan|10|na}} {{rint|wuhan|12|na}} {{RouteBox|WXG|Wuhan-Xiaogan intercity railway|#{{rcr|CRH|intercity}}}} {{nowrap|{{rint|cn|rail}} {{rint|cn|crh|link=Hankou railway station}} [[Hankou railway station|HKN]]}}
+|1.407
+|24.181
+|-
+|{{stl|WHM|Fanhu}}
+|{{large|{{lang|zh-cn|范湖}}}}
+|{{rint|wuhan|3}}
+|1.216
+|25.397
+|-
+|{{stl|WHM|Wangjiadun East}}
+|{{large|{{lang|zh-cn|王家墩东}}}}
+|{{rint|wuhan|7}}
+|1.410
+|26.807
+|-
+|{{stl|WHM|Qingnian Road}}
+|{{large|{{lang|zh-cn|青年路}}}}
+|
+|1.002
+|27.809
+|-
+|{{stl|WHM|Zhongshan Park}}
+|{{large|{{lang|zh-cn|中山公园}}}}
+|
+|0.946
+|28.755
+|-
+|{{stl|WHM|Xunlimen}}
+|{{large|{{lang|zh-cn|循礼门}}}}
+|{{rint|wuhan|1}}
+|1.543
+|30.298
+|-
+|{{stl|WHM|Jianghan Road}}
+|{{large|{{lang|zh-cn|江汉路}}}}
+|{{rint|wuhan|6}}
+|0.897
+|31.195
+|-
+|{{stl|WHM|Jiyuqiao}}
+|{{large|{{lang|zh-cn|积玉桥}}}}
+|{{rint|wuhan|5}}
+|3.292
+|34.487
+|rowspan="6"|[[Wuchang District|Wuchang]]
+|-
+|{{stl|WHM|Pangxiejia}}
+|{{large|{{lang|zh-cn|螃蟹岬}}}}
+|{{rint|wuhan|7}}
+|1.579
+|36.066
+|-
+|{{stl|WHM|Xiaoguishan}}
+|{{large|{{lang|zh-cn|小龟山}}}}
+|
+|0.930
+|36.996
+|-
+|{{stl|WHM|Hongshan Square}}
+|{{large|{{lang|zh-cn|洪山广场}}}}
+|{{rint|wuhan|4}}
+|1.168
+|38.164
+|-
+|{{stl|WHM|Zhongnan Road}}
+|{{large|{{lang|zh-cn|中南路}}}}
+|{{rint|wuhan|4}}
+|0.966
+|39.130
+|-
+|{{stl|WHM|Baotong Temple}}
+|{{large|{{lang|zh-cn|宝通寺}}}}
+|
+|1.418
+|40.548
+|-
+|{{stl|WHM|Jiedaokou}}
+|{{large|{{lang|zh-cn|街道口}}}}
+|{{rint|wuhan|8}}
+|1.238
+|41.786
+|rowspan="9"|[[Hongshan District, Wuhan|Hongshan]]
+|-
+|{{stl|WHM|Guangbutun}}
+|{{large|{{lang|zh-cn|广埠屯}}}}
+|
+|0.951
+|42.737
+|-
+|{{stl|WHM|Huquan}}
+|{{large|{{lang|zh-cn|虎泉}}}}
+|{{rint|wuhan|11}}
+|1.613
+|44.350
+|-
+|{{stl|WHM|Yangjiawan}}
+|{{large|{{lang|zh-cn|杨家湾}}}}
+|{{rint|bus|rapid}} Wuhan BRT
+|1.442
+|45.792
+|-
+|{{stl|WHM|Optics Valley Square}}
+|{{large|{{lang|zh-cn|光谷广场}}}}
+|{{rint|wuhan|11}}
+|1.317
+|47.109
+|-
+|{{stl|WHM|Luoxiong Road}}
+|{{large|{{lang|zh-cn|珞雄路}}}}
+|{{rint|tram|1|link=Trams in Wuhan}} [[Trams in Wuhan|Optics Valley Tram]]<br><small>(via Walking Street and Hospital of Traditional Chinese Medicine Station)</small>
+|0.794
+|47.903
+|-
+|{{stl|WHM|Huazhong University of Science and Technology}}
+|{{large|{{lang|zh-cn|华中科技大学}}}}
+|{{rint|tram|1|link=Trams in Wuhan}} [[Trams in Wuhan|Optics Valley Tram]]
+|1.009
+|48.912
+|-
+|{{stl|WHM|Guanggu Boulevard}}
+|{{large|{{lang|zh-cn|光谷大道}}}}
+|
+|0.817
+|49.729
+|-
+|{{stl|WHM|Jiayuan Road}}
+|{{large|{{lang|zh-cn|佳园路}}}}
+|
+|1.368
+|51.097
+|-
+|{{stl|WHM|Wuhandong Railway Station}}
+|{{large|{{lang|zh-cn|武汉东站}}}}
+|{{rint|wuhan|11}} {{nowrap|{{rint|cn|rail|link=Wuhan East railway station}} [[Wuhan East railway station|LFN]]}}
+|1.487
+|52.584
+|rowspan="2"|[[Jiangxia District|Jiangxia]]
+|-
+|{{stl|WHM|Huanglongshan Road}}
+|{{large|{{lang|zh-cn|黄龙山路}}}}
+|
+|1.059
+|53.643
+|-
+|{{stl|WHM|Jinronggang North}}
+|{{large|{{lang|zh-cn|金融港北}}}}
+|{{rint|tram|1|link=Trams in Wuhan}} [[Trams in Wuhan|Optics Valley Tram]]<br><small>(via Optics Valley Avenue)</small>
+|2.038
+|55.681
+|rowspan="2"|[[Hongshan District, Wuhan|Hongshan]]/[[Jiangxia District|Jiangxia]]
+|-
+|{{stl|WHM|Xiuhu}}
+|{{large|{{lang|zh-cn|秀湖}}}}
+|
+|1.603
+|57.284
+|-
+|{{stl|WHM|Canglong East Street}}
+|{{large|{{lang|zh-cn|藏龙东街}}}}
+|
+|1.999
+|59.283
+|rowspan="2"|[[Jiangxia District|Jiangxia]]
+|-
+|{{stl|WHM|Fozuling}}
+|{{large|{{lang|zh-cn|佛祖岭}}}}
+|{{rint|tram|1|link=Trams in Wuhan}} [[Trams in Wuhan|Optics Valley Tram]]
+|1.021
+|60.304
+|- style = "background:#{{rcr|WHM|2}}; height: 2pt"
+|colspan = "6" |
+|}
+
+=== Change of Names ===
+On August 23, 2012, five stations were renamed according to the result of a poll.
+*Jinse Yayuan and Mingdu Stations were firstly named after nearby real estate development, and was subsequently renamed as "Changgang Road" and "Yangjiawan" respectively to avoid advertising for the development.
+*"Hankou Railway Station Station" has been renamed "Hankou Railway Station" to avoid unnecessary repetition and pronunciation challenges.
+*"Jia" in Pangxiejia has a homophone that tells the story of history as the site of Metro station was once a section of the ancient city walls of [[Wuchang District|Wuchang]] that were built along the Pangxiejia ridge.
+*"Xiaoguishan" replaced Tiyu South Road (Tiyunanlu) to make the historical places more easily recognizable.<ref name="Stations of Metro Line 2 renamed">{{cite web |url=http://english.wh.gov.cn/publish/english/2012-09/06/1201209061048250139.html |title=Stations of Metro Line 2 renamed |access-date=September 26, 2012 |archive-url=https://web.archive.org/web/20160304061817/http://english.wh.gov.cn/publish/english/2012-09/06/1201209061048250139.html |archive-date=March 4, 2016 |url-status=dead }}</ref>
+
+=== Paired Cross-Platform Transfer ===
+{{Gallery
+|title=
+|footer=
+|width=400
+|height=300
+|align=center
+|File:Zhongnan hongguang transfer stations.png|3D map
+|File:English zhongnan & hongguang.svg|2D map
+}}
+[[Hongshan Square station]] and [[Zhongnan Road station]] offer paired [[cross-platform interchange]] for passengers riding between 4 directions of the two lines. The configuration for the two stations is similar to that of [[Mong Kok station|Mong Kok]] and [[Prince Edward station|Prince Edward]] stations in [[Hong Kong]]'s [[MTR|Mass Transit Railway]].<ref name="武汉地铁2号4号线将采取“连续同站台换乘”模式">{{cite web |url=http://www.cnhubei.com/news/ctdsb/ctdsbsgk/ctdsb25/200805/t325004.shtml |title=武汉地铁2号4号线将采取"连续同站台换乘"模式 |access-date=2012-09-26 }}{{dead link|date=December 2017 |bot=InternetArchiveBot |fix-attempted=yes }}</ref>
+
+Passengers riding on Line 2 from [[Hankou]] wishing to reach [[Wuchang railway station]], can transfer at [[Zhongnan Road station]] by crossing the platform. Those who going to [[Wuhan railway station]], can transfer at [[Hongshan Square station]] by crossing the platform, and vice versa.<ref name="同台换乘">{{cite web|publisher =长江日报|script-title =zh:2号线最宽地铁站 4条隧道贯通一半|url =http://cjmp.cnhan.com/cjrb/html/2011-12/17/content_4936326.htm|author =颜波|date =2011-12-17|access-date =2011-12-17|language =zh|url-status =dead|archive-url =https://archive.today/20121206001321/http://cjmp.cnhan.com/cjrb/html/2011-12/17/content_4936326.htm|archive-date =2012-12-06}}</ref>
+
+=== Female Waiting Area ===
+[[File:Female Waiting Area in Zhongshan Park Station.jpg|thumb|Female Waiting Area in Zhongshan Park station]]
+Stations of Line 2 provides female only waiting area during hours of operation, following the example of [[Tokyo]], [[Osaka]], [[Nagoya]], [[Tehran]] and [[Mexico City]], to protect female riders from [[sexual harassment]].<ref name="Female subway waiting areas to open in Wuhan">{{cite web |url=http://www.chinadaily.com.cn/china/2012-09/24/content_15779016.htm |title=Female subway waiting areas to open in Wuhan |access-date=September 26, 2012}}</ref><ref name="武汉地铁设女性专用候车区引热议">{{cite web|url=http://www.china-woman.com/rp/main?fid=open&fun=show_news&from=view&nid=87123&ctype=4|title=武汉地铁设女性专用候车区引热议|access-date=September 26, 2012|url-status=dead|archive-url=https://web.archive.org/web/20131029191359/http://www.china-woman.com/rp/main?fid=open&fun=show_news&from=view&nid=87123&ctype=4|archive-date=October 29, 2013}}</ref> Wuhan became the first city to set up female only waiting area in China.<ref name="New in China: 'Wolf-blocking' subway platforms planned in Wuhan">{{cite web |url=http://travel.cnn.com/shanghai/life/wolf-preventing-subway-platform-wuhan-935046 |title=New in China: 'Wolf-blocking' subway platforms planned in Wuhan |access-date=October 26, 2013}}</ref>
+
+=== Starbucks Metro Store ===
+China's first [[Starbucks]] Metro store is opened in [[Hongshan Square station]].<ref name="The first Starbucks Metro shop in China to open in Wuhan">{{cite web |url=http://gochina.scmp.com/wuhan/lifestyle/first-starbucks-metro-shop-china-open-wuhan |title=The first Starbucks Metro shop in China to open in Wuhan |access-date=September 26, 2012 }}{{Dead link|date=December 2025 |bot=InternetArchiveBot }}</ref>
+
+=== Sale of Partial Naming Rights ===
+Partial naming rights of [[Jianghan Road station (Wuhan Metro)|Jianghan Road station]] of this line was sold to a local snack producer, Zhouheiya (Zhou's dark duck), and has aroused public discontent with the Wuhan Metro Group company.<ref name="Snack maker pays to put name on subway station">{{cite web |url=http://english.peopledaily.com.cn/90882/8021632.html |title=Snack maker pays to put name on subway station |access-date=November 16, 2012}}</ref> Some are upset by the fact that Metro company sold the rights without public input; some are because the product is not of high taste, and might affect the image of the city; some think it is fine, for selling partial naming rights is a good way to attract funding from the private sector, and does not materially affect the quality of the service.{{Citation needed|date=October 2020}}
+
+As of November 23, 2012, all sale of partial naming rights are canceled.<ref name="武汉地铁站点冠名全部取消“周黑鸭”称没办法评论">{{cite web |url=http://news.cnhubei.com/xw/jj/201211/t2337048.shtml |title=武汉地铁站点冠名全部取消"周黑鸭"称没办法评论 |access-date=November 23, 2012}}</ref>
+
+== Rolling stock ==
+{{gallery
+|file:Rolling Stock of Wuhan Metro Line 2 2018-02-05 (1).jpg|Line 2 train
+|File:Wuhan Metro Line 2 Inside.jpg|Inside the train
+|file:Wuhan Metro Line 2 Train LED Screen.jpg|Interior LCD
+}}
+{| border=0 style="border: 1px solid #999; background-color:white; text-align:right;font-size:90%"
+|- align="center" bgcolor=#cccccc
+!Type !!Time of manufacturing !!Lines operated !!Cars !!Assembly !!Notes
+|-
+|'''Type B''' || 2011–2012 || Line 2, Wuhan Metro || 180 || Tc+M+M+M+M+Tc || Manufactured by [[Zhuzhou Electric Locomotive Co., Ltd.]]<ref name="whdtkg20100131">{{cite web | publisher =Wuhan Metro | script-title=zh:武汉地铁2号线"粉色谍照"萌翻网友 实为梅花红 | url = http://hb.qq.com/a/20120222/001136.htm | author = dachu | date =2012-02-22 | access-date = 2012-02-22 | language =zh }}</ref>
+|}
+The rolling stock for Line 2 is currently 6-car trains, with {{convert|100|km/h|0|abbr=on}} max speed, {{convert|80|km/h|abbr=on}} operational max speed and {{convert|36.6|km/h|abbr=on}} average running speed. The collection shoe is installed on the lower part of the vehicle. The third rail is a mix of steel and aluminum. A full train provides 176 seats, and can carry 1276 passengers by Chinese regulation of 9 people per square meter. In the future 8-car trains will be used.<ref name="武汉地铁2号线 范湖地铁站初现雏形（图文）" />
+
+== See also ==
+*[[Wuhan Metro]]
+*[[Wuhan]]
+
+==References==
+{{Reflist|30em}}
+
+{{Hubei transit}}
+{{Wuhan Metro|line2=yes}}
+
+[[Category:Line 2 (Wuhan Metro)| ]]
+[[Category:2012 establishments in China]]
+[[Category:Airport rail links in China]]

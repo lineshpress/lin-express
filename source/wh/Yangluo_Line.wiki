@@ -1,0 +1,200 @@
+{{short description|Line of Wuhan Metro}}
+{{Infobox rail line
+| name        = Yangluo Line
+| native_name = {{lang|zh-cn|阳逻线}}
+| logo        = 
+| logo_width  = 
+| color       = {{rcr|WHM|21}}
+| image       = File:Rolling Stock of Wuhan Metro Yangluo Line (3).jpg
+| image_width = 300px
+| image_alt   =
+| caption     = 
+| other_name  = Line 21<ref name=a>{{cite web|url=http://www.cscec.com/xwzx_new/zqydt_new/201712/2861981.html|title=武汉轨道交通阳逻线（21号线）通车|date=2017-12-26}}</ref>
+| type        = [[Rapid transit]]
+| system      = [[Wuhan Metro]]
+| status      = Operational
+| locale      = [[Wuhan]], [[Hubei]]
+| start       = {{stl|WHM|Zhongyi Road}}
+| end         = {{stl|WHM|Jintai}}
+| stations    = 18
+| daily_ridership   = 
+| open        = {{Start date and age|2017|12|26|df=yes}}
+| close       = 
+| owner       = [[Wuhan]]
+| operator    = [[Wuhan Metro|Wuhan Metro Group Co., Ltd.]]
+| character   = Underground and Elevated
+| depot       = 
+| stock       = [[CRRC Zhuzhou Locomotive]] Chinese Type A
+| linelength  = {{convert|38.12|km|mi|2|abbr=on}}<ref>{{cite web|url=https://mp.weixin.qq.com/s/OYHiyHdBEcTdtX9zmovciw|title=武汉轨道交通12号线将于10月29日全线贯通运营|date=29 October 2026}}</ref><ref name=yl>{{cite web|url=http://news.cjn.cn/whpd/yw_19947/202610/t5353677.htm|title=地铁阳逻线西延至中一路，拉近阳逻新城、长江新区与主城区距离|date= 28 October 2026}}</ref>
+| tracklength = 
+| tracks     = 2
+| gauge       = {{RailGauge|sg}}
+| electrification          = 
+| speed       = 
+| elevation   = 
+| website     =
+| map         = 
+| map_state   = 
+}}
+[[File:Route Map of Wuhan Metro Line 21.svg|thumb|Map of Yangluo Line]]
+The '''Yangluo Line''' ({{langx|zh-cn|阳逻线}}), also known as '''Line 21''' ({{lang|zh-cn|武汉轨道交通21号线}}) of [[Wuhan Metro]] is a suburban metro line in [[Wuhan]], [[Hubei Province]], [[China]]. The line was opened on 26 December 2017.<ref name=a /><ref>{{cite web|url=http://hb.people.com.cn/n2/2017/1226/c192237-31075485.html|date=2017-12-26|title=武汉轨道交通阳逻线今日通车}}{{Dead link|date=January 2026 |bot=InternetArchiveBot }}</ref>
+
+It is the seventh line of the Wuhan Metro to be opened since its creation.
+
+==History==
+{| class="wikitable" style="border-collapse: collapse; text-align: right;"
+!Segment!!Commencement!!Length!!Station(s)!!Name
+|-
+|style="text-align: left;"| Houhu Boulevard — Jintai
+| 26 December 2017<ref name=a />
+| {{convert|34.575|km|mi|2|abbr=on}}<ref>{{cite web|url=https://www.railjournal.com/regions/asia/wuhan-adds-55km-to-metro-network/ |title=Wuhan opens 55km of new metro lines |publisher=[[International Railway Journal]] |date=2017-12-28 |access-date= 2020-09-23 }}</ref>
+| 16
+|style="text-align: left;"| Phase 1
+|-
+|style="text-align: left;"| Zhongyi Road — Houhu Boulevard
+| 29 October 2026
+| {{convert|3.12|km|mi|2|abbr=on}}<ref name=yl/>
+| 2
+|style="text-align: left;"| Line 12 connecting line
+|}
+
+==Stations==
+{| class="wikitable"
+!colspan="2"|Station name
+!rowspan="2"|Connections
+!colspan="2" rowspan="2"|Distance<br>{{small|km}}
+!rowspan="2"|Location
+|-
+!{{small|English}}
+!{{small|Chinese}}
+|- style = "background:#{{rcr|WHM|yangluo}}; height: 2pt"
+|colspan = "6"|
+|- style="background:#eeeeee; font-weight:bold;"
+|-
+|{{stl|WHM|Zhongyi Road}}
+|{{large|{{lang|zh-cn|中一路}}}}
+|{{rint|wuhan|8}} {{rint|wuhan|12}}
+|
+|
+|bgcolor=#F8F9FA rowspan="8"|[[Jiang'an District|Jiang'an]]
+|-
+|{{stl|WHM|Xinchun}}
+|{{large|{{lang|zh-cn|新春}}}}
+|
+|
+|
+|-
+|{{stl|WHM|Houhu Boulevard}}
+|{{large|{{lang|zh-cn|后湖大道}}}}
+|{{rint|wuhan|3}}
+|0.000
+|0.000
+|-
+|{{stl|WHM|Baibutinghuayuan Road}}
+|{{large|{{lang|zh-cn|百步亭花园路}}}}
+|
+|0.985
+|0.985
+|-
+|{{stl|WHM|Xinrong}}{{efn|name=transfer|formerly '''Xinrong Long-Distance Bus station''' (新荣客运站), transfer gateway opened on 30 December 2022 and hence renamed to match line 1 station name.<ref>{{cite web|url=https://www.sohu.com/a/622598200_162758|date=30 December 2022|access-date=30 December 2022|title=武汉这一地铁站更名，还多了换乘通道|language=zh|author=Guangmingwang|website=[[Sohu]] }}</ref>}}
+|{{large|{{lang|zh-cn|新荣}}}}
+|{{rint|wuhan|1}}
+|1.759
+|2.744
+|-
+|{{stl|WHM|Xingfuwan}}
+|{{large|{{lang|zh-cn|幸福湾}}}}
+|
+|2.042
+|4.786
+|-
+|{{stl|WHM|Zhujiahe}}
+|{{large|{{lang|zh-cn|朱家河}}}}
+|
+|2.351
+|7.137
+|-
+|{{stl|WHM|Shenjiaji}}
+|{{large|{{lang|zh-cn|谌家矶}}}}
+|
+|0.881
+|8.018
+|-
+|{{stl|WHM|Qinglong}}
+|{{large|{{lang|zh-cn|青龙}}}}
+|
+|3.164
+|11.182
+|rowspan="4"|[[Huangpi District|Huangpi]]
+|-
+|{{stl|WHM|Gaoche}}
+|{{large|{{lang|zh-cn|高车}}}}
+|
+|2.294
+|13.476
+|-
+|{{stl|WHM|Wuhu}}
+|{{large|{{lang|zh-cn|武湖}}}}
+|
+|2.230
+|15.706
+|-
+|{{stl|WHM|Shakou}}
+|{{large|{{lang|zh-cn|沙口}}}}
+|
+|4.628
+|20.334
+|-
+|{{stl|WHM|Junmincun}}
+|{{large|{{lang|zh-cn|军民村}}}}
+|
+|3.785
+|24.119
+|rowspan="6"|[[Xinzhou District, Wuhan|Xinzhou]]
+|-
+|{{stl|WHM|Wuhan Bioengineering Institute}}
+|{{large|{{lang|zh-cn|武生院}}}}
+|
+|1.018
+|25.137
+|-
+|{{stl|WHM|Yangluo}}
+|{{large|{{lang|zh-cn|阳逻}}}}
+|
+|2.787
+|27.924
+|-
+|{{stl|WHM|Yangluo Development Zone}}
+|{{large|{{lang|zh-cn|阳逻开发区}}}}
+|
+|1.460
+|29.384
+|-
+|{{stl|WHM|Shigang}}
+|{{large|{{lang|zh-cn|施岗}}}}
+|{{rint|wuhan|34|na}}
+|3.232
+|32.616
+|-
+|{{stl|WHM|Jintai}}
+|{{large|{{lang|zh-cn|金台}}}}
+|
+|1.959
+|34.575
+|- style = "background:#{{rcr|WHM|yangluo}}; height: 2pt"
+|colspan = "6"|
+|}
+
+== Notes ==
+{{notelist}}
+
+==References==
+{{Reflist}}
+
+{{Hubei transit}}
+{{Wuhan Metro|lineyl=yes}}
+
+[[Category:Yangluo Line| ]]
+[[Category:Railway lines opened in 2017]]
+[[Category:2017 establishments in China]]
+[[Category:2017 in Wuhan]]

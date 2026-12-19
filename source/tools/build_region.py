@@ -30,14 +30,17 @@ def hav(a, b):
 
 OPTS = dict(CR.candidates())
 FS2 = json.load(open(B + 'coords_links.json')).get('Line 2 (Foshan Metro)', {}) if os.path.exists(B + 'coords_links.json') else {}
+OSM = json.load(open(B + 'coords_osm.json')) if os.path.exists(B + 'coords_osm.json') else {}   # tools/coords_osm.py
 def coord(key, en=None):
+    if key.startswith('WH:') and key in OSM: return OSM[key]
     c = CR.lookup(OPTS.get(key, []))
     if not c and en and key.startswith('FS:'):
         c = FS2.get(f'{en} station')
+    if not c: c = OSM.get(key)
     return [round(c[0], 6), round(c[1], 6)] if c else None
 
 CENTRE = {'GZ': (23.13, 113.26), 'FS': (23.02, 113.12), 'SZ': (22.60, 114.05), 'DG': (22.95, 113.80), 'HK': (22.36, 114.13),
-          'MO': (22.16, 113.56)}
+          'MO': (22.16, 113.56), 'WH': (30.59, 114.30)}
 
 # ---------- metro, tram and light-rail lines ----------
 MAPLL = json.load(open(B + 'coords_dg_map.json'))
@@ -85,8 +88,13 @@ for l in RL.METRO:
             ids.append(sid)
     assert len(set(ids)) == len(ids), (l['id'], ids)
     fill_missing(ids)
+    lp = {}
+    if l.get('loop'):
+        pts = [ST[i]['ll'] for i in ids]
+        area = sum(pts[k][1] * pts[(k + 1) % len(pts)][0] - pts[(k + 1) % len(pts)][1] * pts[k][0] for k in range(len(pts)))
+        lp = {'loop': True, 'fwdCCW': area > 0}
     LINES.append(dict(id=l['id'], city=city, name=l['name'], color=l['color'], st=ids, kind=l.get('kind', 'metro'),
-                      **({'note': l['note']} if l.get('note') else {})))
+                      **({'note': l['note']} if l.get('note') else {}), **lp))
 
 # Guangfo line: stations west of the city boundary are in Foshan (for display only)
 GF_FS = ['新城东', '东平', '世纪莲', '澜石', '魁奇路', '季华园', '同济路', '祖庙', '普君北路', '朝安', '桂城', '南桂路', '𧒽岗', '雷岗', '千灯湖', '金融高新区', '龙溪', '菊树']
@@ -117,6 +125,8 @@ for z, r in RL.R.items():
     for m in ST.values():
         if m.get('kind') != 'rail' and m.get('ll') and m['zh'] in (z, z + '站', z + '火车站'):
             s['ll'] = m['ll']; s.pop('est', None); break
+for s in ST.values():   # OpenStreetMap position for anything still estimated (incl. base Guangzhou / Shenzhen data)
+    if s.get('est') and s['id'] in OSM: s['ll'] = OSM[s['id']]; s.pop('est', None)
 for s in RL.RAIL:
     ids = ['R:' + z for z in s['st']]
     for i in ids: ST[i]['lines'].append(s['id'])
@@ -197,7 +207,8 @@ CITIES = {'GZ': ['Guangzhou', '广州'], 'FS': ['Foshan', '佛山'], 'SZ': ['She
           'JM': ['Jiangmen', '江门'], 'ZQ': ['Zhaoqing', '肇庆'], 'QY': ['Qingyuan', '清远'], 'SG': ['Shaoguan', '韶关'],
           'HZ': ['Huizhou', '惠州'], 'SW': ['Shanwei', '汕尾'], 'ST': ['Shantou', '汕头'], 'CZ': ['Chaozhou', '潮州'],
           'JY': ['Jieyang', '揭阳'], 'MZ': ['Meizhou', '梅州'], 'HY': ['Heyuan', '河源'], 'YJ': ['Yangjiang', '阳江'],
-          'MM': ['Maoming', '茂名'], 'ZJ': ['Zhanjiang', '湛江'], 'YF': ['Yunfu', '云浮']}
+          'MM': ['Maoming', '茂名'], 'ZJ': ['Zhanjiang', '湛江'], 'YF': ['Yunfu', '云浮'],
+          'WH': ['Wuhan', '武汉'], 'CS': ['Changsha', '长沙'], 'CZW': ['Chenzhou', '郴州'], 'HYS': ['Hengyang', '衡阳'], 'YYE': ['Yueyang', '岳阳']}
 
 # ---------- checks ----------
 warn = []

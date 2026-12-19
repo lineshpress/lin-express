@@ -1,0 +1,174 @@
+local m = "[[%1 station (Wuhan Metro)|%1]]"
+local rws = "[[%1 railway station|%1 Railway Station]]"
+local wuhandong = "[[Wuhandong railway station|Wuhandong Railway Station]]"
+local gediansouth = "[[Gedian South railway station|Gediannan Railway Station]]"
+local wuhan = "[[Wuhan railway station|Wuhan Railway Station]]"
+local hankou = "[[Hankou railway station|Hankou Railway Station]]"
+local hanyang = "[[Hanyang railway station|Hanyang Railway Station]]"
+local wuchang = "[[Wuchang railway station|Wuchang Railway Station]]"
+
+local p = {
+	["system title"] = "[[Wuhan Metro]]",
+	["system color"] = "bbbbbb",
+	["station format"] = {
+		"%1 station",
+		["Wuhan"] = rws,
+		["Hankou"] = rws,
+		["Hanyang"] = rws,
+		["Wuchang"] = rws,
+		["Wuhandong Railway"] = wuhandong,
+		["Wuhandong Railway Station"] = wuhandong,
+		["Wuhandong"] = wuhandong,
+		["Wuhan East"] = wuhandong,
+		["Wuhan East Railway"] = wuhandong,
+		["Wuhan East Railway Station"] = wuhandong,
+		["Liufang"] = wuhandong,
+		["Liufang Railway"] = wuhandong,
+		["Liufang Railway Station"] = wuhandong,
+		["Guanggu"] = wuhandong,
+		["Guanggu Railway"] = wuhandong,
+		["Guanggu Railway Station"] = wuhandong,
+		["Optics Valley"] = wuhandong,
+		["Optics Valley Railway"] = wuhandong,
+		["Optics Valley Railway Station"] = wuhandong,
+		["Gediannan"] = gediansouth,
+		["Gedian South"] = gediansouth,
+		["Gediannan Railway"] = gediansouth,
+		["Gedian South Railway"] = gediansouth,
+		["Gediannan Railway Station"] = gediansouth,
+		["Gedian South Railway Station"] = gediansouth,
+		["Wuhan Railway"] = wuhan,
+		["Wuhan Railway Station"] = wuhan,
+		["Hankou Railway"] = hankou,
+		["Hankou Railway Station"] = hankou,
+		["Hanyang Railway"] = hanyang,
+		["Hanyang Railway Station"] = hanyang,
+		["Wuchang Railway"] = wuchang,
+		["Wuchang Railway Station"] = wuchang,
+		["Hanyang Long-Distance Bus"] = "[[Hanyang Long-Distance Bus Station]]",
+		["Xinrong Long-Distance Bus"] = "[[Xinrong Long-Distance Bus Station]]",
+		["Banqiao"] = m,
+		["Dongting"] = m,
+		["Fuxing Road"] = m,
+		["Jianghan Road"] = m,
+		["Liyuan"] = m,
+		["Science Park"] = m,
+		["Shilipu"] = m,
+		["Shiqiao"] = m,
+		["Sports Center"] = m,
+		["Wangjiawan"] = m,
+		["Wuhu"] = m,
+		["Youyi Road"] = m,
+		["Zhongshan Park"] = m,
+		["Bolanzhongxin"] = "[[Bolanzhongxin station|Bolan&shy;zhongxin]]",
+		["Gongyexueyuan"] = "[[Gongyexueyuan station|Gongye&shy;xueyuan]]",
+		["Haiyangleyuan"] = "[[Haiyangleyuan station|Haiyang&shy;leyuan]]",
+		["Meiyuanxiaoqu"] = "[[Meiyuanxiaoqu station|Meiyuan&shy;xiaoqu]]",
+		["Shekouxincheng"] = "[[Shekouxincheng station|Shekou&shy;xincheng]]",
+		["Xuzhouxincun"] = "[[Xuzhouxincun station|Xuzhou&shy;xincun]]",
+	},
+	["lines"] = {
+		["_default"] = {
+			["color"] = "bbbbbb",
+			["title"] = "[[Line %1 (Wuhan Metro)|Line %1]]"
+		},
+		["1"] = {
+			["color"] = "0067a1",
+			["left terminus"] = "Jinghe",
+			["right terminus"] = "Hankou North"
+		},
+		["2"] = {
+			["color"] = "ec9cbb",
+			["left terminus"] = "Tianhe International Airport",
+			["right terminus"] = "Fozuling"
+		},
+		["3"] = {
+			["color"] = "d3b466",
+			["left terminus"] = "Hongtu Boulevard",
+			["right terminus"] = "Zhuanyang Boulevard"
+		},
+		["4"] = {
+			["color"] = "a6d30b",
+			["left terminus"] = "Bailin",
+			["right terminus"] = "Wuhan"
+		},
+		["5"] = {
+			["color"] = "a43034",
+			["left terminus"] = "East Square of Wuhan Railway Station",
+			["right terminus"] = "Hongxia"
+		},
+		["6"] = {
+			["color"] = "007128",
+			["left terminus"] = "Xincheng 11th Road",
+			["right terminus"] = "Dongfeng Motor Corporation"
+		},
+		["7"] = {
+			["color"] = "eb7c16",
+			["left terminus"] = "Huangpi Square",
+			["right terminus"] = "Qinglongshan Ditiexiaozhen"
+		},
+		["8"] = {
+			["color"] = "9dabaa",
+			["left terminus"] = "Jintan Road",
+			["right terminus"] = "Military Athletes' Village"
+		},
+		["9"] = {
+			["color"] = "a5d4ad",
+			["left terminus"] = "Honggangcheng",
+			["right terminus"] = "Wulijie"
+		},
+		["10"] = {
+			["color"] = "8c3626",
+			["left terminus"] = "Beiyangqiao",
+			["right terminus"] = "Baiyushan"
+		},
+		["11"] = {
+			["color"] = "f6d300",
+			["left terminus"] = "Jiang'an Road",
+			["right terminus"] = "Gediannan Railway Station"
+		},
+		["12"] = {
+			["color"] = "00a3e9",
+			["circular"] = true,
+			["left terminus"] = "Outer Circle",
+			["right terminus"] = "Inner Circle"
+		},
+		["13"] = {
+			["color"] = "25cad0",
+			["left terminus"] = "New Hanyang Railway Station",
+			["right terminus"] = "Future Tech-city"
+		},
+		["14"] = {
+			["color"] = "825aa3",
+			["left terminus"] = "Zhuyehai",
+			["right terminus"] = "Dijiao"
+		},
+		["16"] = {
+			["color"] = "c24c6d",
+			["left terminus"] = "South International Expo Center",
+			["right terminus"] = "Hannan General Airport"
+		},
+		["19"] = {
+			["color"] = "469c7f",
+			["left terminus"] = "West Square of Wuhan Railway Station",
+			["right terminus"] = "Xinyuexi Park"
+		},
+		["Yangluo"] = {
+			["title"] = "[[Yangluo Line]]",
+			["color"] = "b2007b",
+			["left terminus"] = "Zhongyi Road",
+			["right terminus"] = "Jintai"
+		},
+	},
+	["aliases"] = {
+		["z"] = "7",
+		["zf"] = "7",
+		["zhifang"] = "7",
+		["21"] = "Yangluo",
+		["y"] = "Yangluo",
+		["yl"] = "Yangluo",
+		["yangluo"] = "Yangluo"
+	}
+}
+
+return p

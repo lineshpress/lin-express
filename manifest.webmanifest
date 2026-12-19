@@ -1,7 +1,7 @@
 {
   "name": "Lin Express",
   "short_name": "Lin Express",
-  "description": "Offline metro and train guide for Guangdong, Hong Kong and Macau",
+  "description": "Offline metro and train guide for Guangdong, Hong Kong, Macau and Wuhan",
   "id": "./",
   "start_url": "./",
   "scope": "./",

@@ -1,0 +1,317 @@
+{{short description|Line of Wuhan Metro}}
+{{Infobox rail line
+| name        =
+| logo        = WHM Line 11 icon.png
+| logo_width  = 100px
+| color       = {{rcr|WHM|11}}
+| image       = Rolling Stock of Wuhan Metro Line 11 02APR2018 (05).jpg
+| image_width = 300px
+| image_alt   =
+| caption     = 
+| other_name  = 
+| type        = [[Rapid transit]]
+| system      = [[Wuhan Metro]]
+| status      = Operating
+| locale      = [[Wuhan]] and [[Ezhou]], [[Hubei]]
+| start       = {{stl|WHM|Jiang'an Road}}
+| end         = {{stl|WHM|Gediannan Railway Station}}
+| stations    = 23 (Operational)<br>31 (Future)
+| routes      = 1
+| daily_ridership   = 
+| open        = {{Start date and age|2018|10|1|df=yes}}
+| close       = 
+| owner       = Government of [[Wuhan]]
+| operator    = [[Wuhan Metro|Wuhan Metro Group Co., Ltd.]]
+| character   = Underground
+| depot       = 
+| stock       = [[CRRC Zhuzhou Locomotive]] Chinese Type A<ref>{{Cite web|url=http://en.hubei.gov.cn/news/newslist/201608/t20160812_881297.shtml|title=First Wuhan-made A-type metro train rolls off the production line}}{{Dead link|date=December 2025 |bot=InternetArchiveBot }}</ref>
+| linelength  = {{convert|39|km|mi|2|abbr=on}}
+| tracklength = 
+| tracks      = 2
+| gauge       = {{track gauge|sg}}
+| electrification          = 
+| speed       = 
+| elevation   = 
+| website     =
+| map         =
+| map_state   = collapsed
+}}
+'''Wuhan Metro Line 11''' ({{zh|武汉地铁11号线}}) is a [[rapid transit|metro]] line in [[Wuhan]]. This line connects Wuchang with the eastern Optics Valley. Construction of the first section Optics Valley section started on October 28, 2014.<ref>{{Cite web|last=sina_mobile|date=2014-10-28|title=武汉地铁11号线光谷段开工:设13站 最早2018年通车|url=http://hb.sina.cn/news/2014-10-28/detail-iavxeafr4251855.d.html|access-date=2021-04-09|website=hb.sina.cn}}</ref>
+
+==History==
+{| class="wikitable" style="border-collapse: collapse; text-align: right;"
+!Segment!!Commencement!!Length!!Station(s)!!Name
+|-
+|style="text-align: left;"|Wuhandong Railway Station —  Zuoling
+|1 October 2018
+|{{convert|18.744|km|mi|2|abbr=on}}
+|13
+|style="text-align: left;"|Phase 1
+|-
+|style="text-align: left;"|Zuoling — Gediannan Railway Station
+|2 January 2021
+|{{Convert|3.786|km|mi|2|abbr=on}}
+|1
+|style="text-align: left;"|Phase 3 Ezhou Segment<ref>{{Cite web|title=武汉地铁两条新线1月2日开通-荆楚网-湖北日报网|url=http://news.cnhubei.com/content/2021-01/01/content_13537196.html?spm=zm1033-001.0.0.1.SP50YB|access-date=2021-01-01|website=news.cnhubei.com}}</ref>
+|-
+|style="text-align: left;"|East Square of Wuchang Railway Station — Wuhandong Railway Station
+| rowspan="2" |27 December 2024<ref>{{Cite web |date=2024-12-27 |title=武汉轨道交通11号线东段二期及三期武昌段首开段工程开通初期运营 |url=http://hb.chinadaily.com.cn/a/202412/27/WS676e6defa310b59111dab447.html |website=[[中国日报]]网}}</ref>
+|{{Convert|12.6|km|mi|2|abbr=on}}
+|7
+|style="text-align: left;"|Phase 2
+|-
+|style="text-align: left;"|Jiang’an Road — East Square of Wuchang Railway Station
+|{{Convert|4|km|mi|2|abbr=on}}
+|2
+|style="text-align: left;"|Phase 3 Wuchang Segment
+|-bgcolor="lightgrey"
+|style="text-align: left;"|Huangjinkou — Wuhan West Railway Station
+|U/C (2027)
+|{{Convert|2|km|mi|2|abbr=on}}
+|2
+|style="text-align: left;"|Phase 3 Xinhanyang Segment
+|-bgcolor="lightgrey"
+|style="text-align: left;"|Wuhan West Railway Station — Jiang’an Road
+|U/C (2028)
+|{{Convert|16.2|km|mi|2|abbr=on}}
+|6
+|style="text-align: left;"|Phase 4
+|}
+
+==Stations==
+{| class="wikitable"
+! colspan="2" | Station name
+! rowspan="2" | Connections
+! colspan="2" rowspan="2" | Distance<br>{{small|km}}
+! rowspan="2" | Location
+|-
+! {{small|English}}
+! {{small|Chinese}}
+|- style = "background:#{{rcr|WHM|11}}; height: 2pt"
+| colspan = "6" |
+|-bgcolor="lightgrey"
+|{{stl|WHM|Huangjinkou}}
+|{{large|{{lang|zh-cn|黄金口}}}}
+|{{rint|wuhan|4}}
+|
+|
+|
+|-bgcolor="lightgrey"
+|{{stl|WHM|Wuhan West Railway Station}}
+|{{large|{{lang|zh-cn|武汉西站}}}}
+|{{rint|wuhan|14|na}}
+|
+|
+|
+|-bgcolor="lightgrey"
+|{{stl|WHM|Tangshan}}
+|{{large|{{lang|zh-cn|汤山}}}}
+|
+|
+|
+|
+|-bgcolor="lightgrey"
+|{{stl|WHM|Sixin Boulevard}}
+|{{large|{{lang|zh-cn|四新大道}}}}
+|{{rint|wuhan|3}}
+|
+|
+|
+|-bgcolor="lightgrey"
+|{{stl|WHM|Fangcao Road}}
+|{{large|{{lang|zh-cn|芳草路}}}}
+|{{rint|wuhan|12|na}}
+|
+|
+|
+|-bgcolor="lightgrey"
+|{{stl|WHM|Meilin}}
+|{{large|{{lang|zh-cn|梅林}}}}
+|{{rint|wuhan|10|na}}
+|
+|
+|
+|-bgcolor="lightgrey"
+|{{stl|WHM|North International Expo Center}}
+|{{large|{{lang|zh-cn|国博中心北}}}}
+|{{rint|wuhan|6}}
+|
+|
+|
+|-bgcolor="lightgrey"
+|{{stl|WHM|Jiangguo Road}}
+|{{large|{{lang|zh-cn|江国路}}}}
+|
+|
+|
+|
+|-
+|{{stl|WHM|Jiang'an Road}}
+|{{large|{{lang|zh-cn|江安路}}}}
+|
+|
+|
+|
+|-
+|{{stl|WHM|Ziyanghu}}
+|{{large|{{lang|zh-cn|紫阳湖}}}}
+|{{rint|wuhan|4}} {{rint|wuhan|5}}{{efn|Out of system transfer for both lines at {{stl|WHM|Fuxing Road}}}}
+|
+|
+|
+|-
+|{{stl|WHM|East Square of Wuchang Railway Station}}
+|{{large|{{lang|zh-cn|武昌站东广场}}}}
+|{{rint|wuhan|12}}<br>{{rint|wuhan|4}} {{rint|wuhan|7}}{{efn|Out of system transfer for both lines at {{stl|WHM|Wuchang}}}}<br>{{rint|cn|rail|link=Wuchang railway station}} [[Wuchang railway station|WCN]]
+|
+|
+|
+|-
+|{{stl|WHM|Dingziqiao}}
+|{{large|{{lang|zh-cn|丁字桥}}}}
+|
+|
+|
+|
+|-
+|{{stl|WHM|Mafangshan}}
+|{{large|{{lang|zh-cn|马房山}}}}
+|{{rint|wuhan|8}}
+|
+|
+|
+|-
+|{{stl|WHM|Huquan}}
+|{{large|{{lang|zh-cn|虎泉}}}}
+|{{rint|wuhan|2}}
+|
+|
+|
+|-
+|{{stl|WHM|Wuhan Sports University}}
+|{{large|{{lang|zh-cn|武汉体育学院}}}}
+|
+|
+|
+|
+|-
+|{{stl|WHM|Optics Valley Square}}
+|{{large|{{lang|zh-cn|光谷广场}}}}
+|{{rint|wuhan|2}}
+|
+|
+|
+|-
+|{{stl|WHM|Guanshan Boulevard}}
+|{{large|{{lang|zh-cn|关山大道}}}}
+|{{rint|bus|rapid}} Wuhan BRT<br/>{{rint|tram|1|link=Trams in Wuhan}} [[Trams in Wuhan|Optics Valley Tram]] {{Small|(via Xiongchu Avenue Station)}}
+|
+|
+|
+|-
+|{{stl|WHM|Wuhandong Railway Station}}
+|{{large|{{lang|zh-cn|武汉东站}}}}
+|{{rint|wuhan|2}} {{nowrap|{{rint|cn|rail|link=Wuhandong railway station}} [[Wuhandong railway station|LFN]]}}
+|0.000
+|0.000
+|rowspan="2"|[[Jiangxia District|Jiangxia]]
+|-
+|{{stl|WHM|Hukou}}
+|{{large|{{lang|zh-cn|湖口}}}}
+|
+|1.468
+|1.468
+|-
+|{{stl|WHM|Tongji Hospital}}
+|{{large|{{lang|zh-cn|光谷同济医院}}}}
+|
+|1.940
+|3.408
+|rowspan="1"|[[Jiangxia District|Jiangxia]]/[[Hongshan District, Wuhan|Hongshan]]
+|-
+|{{stl|WHM|Guanggushengwuyuan}}
+|{{large|{{lang|zh-cn|光谷生物园}}}}
+|
+|1.420
+|4.828
+|rowspan="4"|[[Hongshan District, Wuhan|Hongshan]]
+|-
+|{{stl|WHM|Guanggu 4th Road}}
+|{{large|{{lang|zh-cn|光谷四路}}}}
+|{{RouteBox|Optics Valley Monorail|Optics Valley Suspended Monorail|#3a95b9}} {{Small|(via Gaoxin Boulevard)}}
+|1.075
+|5.903
+|-
+|{{stl|WHM|Guanggu 5th Road}}
+|{{large|{{lang|zh-cn|光谷五路}}}}
+|{{rint|wuhan|19}}
+|1.287
+|7.190
+|-
+|{{stl|WHM|Guanggu 6th Road}}
+|{{large|{{lang|zh-cn|光谷六路}}}}
+|
+|0.926
+|8.116
+|-
+|{{stl|WHM|Baoxie}}
+|{{large|{{lang|zh-cn|豹澥}}}}
+|
+|1.133
+|9.249
+|rowspan="1"|[[Jiangxia District|Jiangxia]]/[[Hongshan District, Wuhan|Hongshan]]
+|-
+|{{stl|WHM|Guanggu 7th Road}}
+|{{large|{{lang|zh-cn|光谷七路}}}}
+|{{rint|tram|1|link=Trams in Wuhan}} [[Trams in Wuhan|Optics Valley Tram]]
+|1.067
+|10.316
+|rowspan="3"|[[Jiangxia District|Jiangxia]]
+|-
+|{{stl|WHM|Changlingshan}}
+|{{large|{{lang|zh-cn|长岭山}}}}
+|
+|2.802
+|13.118
+|-
+|{{stl|WHM|Weilai 1st Road}}
+|{{large|{{lang|zh-cn|未来一路}}}}
+|
+|2.153
+|15.271
+|-
+|{{stl|WHM|Weilai 3rd Road}}
+|{{large|{{lang|zh-cn|未来三路}}}}
+|
+|2.029
+|17.300
+|rowspan="2"|[[Hongshan District, Wuhan|Hongshan]]
+|-
+|{{stl|WHM|Zuoling}}
+|{{large|{{lang|zh-cn|左岭}}}}
+|
+|1.444
+|18.744
+|-
+|{{stl|WHM|Gediannan Railway Station}}
+|{{large|{{lang|zh-cn|葛店南站}}}}
+|{{nowrap|{{rint|cn|rail|link=Gedian South railway station}} [[Gedian South railway station|GNN]]}}
+|3.786
+|22.530
+|[[Huarong District|Huarong]] ([[Ezhou]])
+|- style = "background:#{{rcr|WHM|11}}; height: 2pt"
+| colspan = "6" |
+|}
+===Notes===
+{{notelist}}
+
+==References==
+{{Reflist}}
+
+{{commonscat|Wuhan Metro Line 11}}
+{{Hubei transit}}
+{{Wuhan Metro|line11=yes}}
+
+[[Category:Line 11 (Wuhan Metro)| ]]
+[[Category:2018 establishments in China]]
+[[Category:Railway lines opened in 2018]]

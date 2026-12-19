@@ -1,0 +1,323 @@
+{{Short description|Metro line in Wuhan, Hubei}}
+{{Infobox rail line
+| name = Line 12
+| other_name = 
+| native_name_lang = zh
+| logo = 
+| logo_width = 100px
+| logo2 = 
+| logo_width2 = 
+| color = 00a3e9
+| image = Rolling stock of Wuhan Metro Line 12 (1).jpg
+| image_width = 250px
+| caption = 
+| locale = [[Wuhan]], [[Hubei]], [[China]]
+| type = [[Rapid transit]]
+| system = [[Wuhan Metro]]
+| status = In operation
+| open = * {{Start date and age|2026|05|01|df=yes}} (Phase 1)
+* {{Start date and age|2026|10|29|df=yes}} (Phase 2)<ref name=n>{{cite web|url=https://news.qq.com/rain/a/20261028A0CULD00|title=10月29日，武汉地铁12号线全线贯通运营！武汉地铁总里程581公里|date= October 2026}}</ref>
+| stations = 37<ref name=wh>{{Cite web|url=https://baijiahao.baidu.com/s?id=1816305772851397415|date= 21 November 2024|title=喜讯！武汉地铁12号线车辆装配正式开工}}</ref>
+| linelength = {{convert|59.9|km|mi||abbr=on}} (In operation)<ref name=wh/>
+| tracklength = 
+| tracks = 2
+| speed = {{cvt|80|km/h|mph|0|abbr=on}} (Maximum design speed)
+| gauge = {{track gauge|sg}}
+| character = Underground
+| minradius = 
+| electrification = 1,500 V DC [[Third rail]]
+| stock = 
+| depot = Banqiao Parking lot<ref>{{cite web |url=https://mp.weixin.qq.com/s/TPHa2I3O4UVyl3in5HdShQ|title=武汉地铁12号线来了！通车时间确定|date=25 January 2026}}</ref>
+| owner = [[Wuhan Metro]]
+| operator = [[Wuhan Metro|Wuhan Metro Line 12 Construction and Operation Co]]<ref name=wh12>{{Cite web|url= https://news.qq.com/rain/a/20260430A05HX700|date= 30 April 2026|title=武汉官宣：亚洲最长地铁环线一期，明天通车！}}</ref>
+| map = [[File:Route Map of Wuhan Metro Line 12.svg|300px]]
+| map_state = collapsed
+}}
+
+'''Line 12''' of the [[Wuhan Metro]] ({{zh|武汉地铁12号线}}) is a rapid transit [[circle route|loop line]] in [[Wuhan]], [[Hubei]], [[China]]. The first phase has total length of {{convert|35.32|km|mi||abbr=on}} with 23 stations in operation. Line 12 has purchased a total of 79 trains. In the first phase, 43 trains with GoA4 automation level will be put into operation.<ref>{{Cite web|url=https://www.app.dawuhanapp.com/p/46914029.html|date= 28 April 2026|title=全自动运行！武汉地铁12号线智慧列车正式上线}}</ref> Line 12 is the second subway line in [[Central China]] using fully automated metro line with GoA4 automation level.<ref name=wh/>
+
+Line 12 began construction in 2017. Construction was started on 24 January 2025 and comprises one depot and two parking lots with a total investment of about 80 billion [[RMB]]. The first 24 set of rolling stock arrived on 28 September 2025.<ref>{{cite web |url=https://jtj.wuhan.gov.cn/jtzx/zwdt/202601/t20260126_2718573.shtml|title=武汉地铁12号线，通车时间来了！|date= 26 January 2026}}</ref> The first phase of Line 12 was officially put into operation on 1 May 2026 at 9:16 am. The second phase was officially put into operation on 29 October 2026.<ref name=n/><ref name=wh12/><ref name=dd1>{{cite web |url=http://www.wuhanmetro.com/thread-9546-1.html|title=武汉地12号线最新进展：首开段预计5月开通！|date= 16 April 2026}}</ref><ref>Wuhan opens orbital metro ''[[Tramways & Urban Transit]]'' issue 1063 July 2026 page 244</ref>
+
+Line 12 is the longest loop subway line in the world.{{efn|[[Line 11 (Moscow Metro)|Line 11 of Moscow Metro]] is 57.5 km in length after its branch closed in June 2024. The Line 11 branch has since reopened as part of [[Line 17 (Moscow Metro)|Line 17 of Moscow Metro]].}}<ref name=wh12/><ref>{{Cite web|url=https://m.thepaper.cn/baijiahao_33072400|date= 28 April 2026|title=亚洲最长！武汉地铁12号线，来了}}</ref> The average time to run the full line is about 96 minutes.<ref>{{cite web|url=https://www.ctdsb.net/c1676_202610/2890804.html|title=96分钟跑一圈！武汉地铁迈入“三镇同环”时代|date=26 October 2026}}</ref>
+
+==Timeline==
+{| class="wikitable" style="border-collapse: collapse; text-align: right;"
+!Segment!!Commencement!!Length!!Station(s)!!Name
+|-
+|style="text-align: left;"| 
+Gangduhuayuan — Moshuihu Park
+| 1 May 2026
+| {{convert|35.32|km|mi|2|abbr=on}}
+| 23
+| First Phase
+|-
+|style="text-align: left;"| 
+Shilipu — Science Park
+| 29 October 2026
+| {{convert|24.58|km|mi|2|abbr=on}}
+| 14
+| Second phase
+|}
+
+==Stations==
+* U/C: Under construction
+* OSI: Out-of-Station Interchange 
+{| class="wikitable" style="cell-padding:2; font-size:96%; text-align:left; line-height:2"
+! colspan="2" | Station name
+! rowspan="2" | Transfer
+! colspan="2" rowspan="2" | Distance
+{{small|km}}
+! rowspan="2" | Location
+|-
+! {{small|English}}
+! {{small|Chinese}}<ref>{{cite web |url=https://www.wuhan.gov.cn/sy/whyw/202506/t20250618_2597143.shtml|title=武汉地铁12号线37个站名正式公布|date= 18 June 2025}}</ref>
+|- style="background:#00a3e9; height: 2pt"
+| colspan="6" |
+|-
+| colspan="6" style="text-align:center;"|— ↑ loop line - towards {{stl|WHM|Shilipu}} ↑ —
+|-
+|{{stl|WHM|Moshuihu Park}}
+|{{large|{{lang|zh-cn|墨水湖公园}}}}
+|
+|
+|
+|rowspan="7" | [[Hanyang District]]
+|-
+|{{stl|WHM|Gangkoucun}}
+|{{large|{{lang|zh-cn|港口村}}}}
+|
+|
+|
+|-
+|{{stl|WHM|Fangcao Road}}
+|{{large|{{lang|zh-cn|芳草路}}}}
+|
+|
+|
+|-
+|{{stl|WHM|Sixin Middle Road}}
+|{{large|{{lang|zh-cn|四新中路}}}}
+|
+|
+|
+|-
+|{{stl|WHM|Sixin South Road}}
+|{{large|{{lang|zh-cn|四新南路}}}}
+|
+|
+|
+|-
+|{{stl|WHM|Guoboxincheng}}
+|{{large|{{lang|zh-cn|国博新城}}}}
+|
+|
+|
+|-
+|{{stl|WHM|South International Expo Center}}
+|{{large|{{lang|zh-cn|国博中心南}}}}
+|{{rint|wuhan|6}} {{rint|wuhan|16}}
+|
+|
+|-
+|{{stl|WHM|Jiataohe}}
+|{{large|{{lang|zh-cn|夹套河}}}}
+|
+|
+|
+|rowspan="6" | [[Hongshan District, Wuhan|Hongshan District]]
+|-
+|{{stl|WHM|Wuhan Academy of Agricultural Sciences}}
+|{{large|{{lang|zh-cn|市农科院}}}}
+|
+|
+|
+|-
+|{{stl|WHM|Guangxia}}
+|{{large|{{lang|zh-cn|光霞}}}}
+|{{rint|wuhan|5}}
+|
+|
+|-
+|{{stl|WHM|Hubei Academy of Agricultural Sciences South}}
+|{{large|{{lang|zh-cn|省农科院南}}}}
+|
+|
+|
+|-
+|{{stl|WHM|Chuxiang Boulevard}}
+|{{large|{{lang|zh-cn|楚祥大道}}}}
+|
+|
+|
+|-
+|{{stl|WHM|Fu'an Street}}
+|{{large|{{lang|zh-cn|富安街}}}}
+|
+|
+|
+|-
+|{{stl|WHM|Rui'an Street East}}
+|{{large|{{lang|zh-cn|瑞安街东}}}}
+|
+|
+|
+|rowspan="8" | [[Wuchang District]]
+|-
+||{{stl|WHM|East Square of Wuchang Railway Station}}
+|{{large|{{lang|zh-cn|武昌站东广场}}}}
+|{{rint|wuhan|11}} <br> {{rint|wuhan|4}} {{rint|wuhan|7}} (Both OSI via {{stl|WHM|Wuchang Railway Station}}) <br>{{nowrap|{{rint|cn|rail|link=Wuchang railway station}} [[Wuchang railway station|WCN]]}}
+|
+|
+|-
+|{{stl|WHM|Wuhan No.15 Senior Middle School}}
+|{{large|{{lang|zh-cn|十五中}}}}
+|
+|
+|
+|-
+|{{stl|WHM|Hejialong}}
+|{{large|{{lang|zh-cn|何家垅}}}}
+|
+|
+|
+|-
+|{{stl|WHM|Gongzheng Road}}
+|{{large|{{lang|zh-cn|公正路}}}}
+|
+|
+|
+|-
+|{{stl|WHM|Qinyuan Middle Road}}
+|{{large|{{lang|zh-cn|秦园中路}}}}
+|
+|
+|
+|-
+|{{stl|WHM|Wangjiadun}}
+|{{large|{{lang|zh-cn|汪家墩}}}}
+|{{rint|wuhan|8}}
+|
+|
+|-
+||{{stl|WHM|Tuanjie Boulevard}}
+|{{large|{{lang|zh-cn|团结大道}}}}
+|
+|
+|
+|-
+|{{stl|WHM|Yuanlin Road}}
+|{{large|{{lang|zh-cn|园林路}}}}
+|{{rint|wuhan|4}}
+|
+|
+|rowspan="3" | [[Qingshan District, Wuhan|Qingshan District]]
+|-
+|{{stl|WHM|Gangduhuayuan}}
+|{{large|{{lang|zh-cn|钢都花园}}}}
+|{{rint|wuhan|10}} (U/C)
+|
+|
+|-
+||{{stl|WHM|Science Park}}
+|{{large|{{lang|zh-cn|科普公园}}}}
+|{{rint|wuhan|5}}
+|
+|
+|-
+|{{stl|WHM|Danshuichi}}
+|{{large|{{lang|zh-cn|丹水池}}}}
+|{{rint|wuhan|1}} (OSI)
+|
+|
+|rowspan="6" | [[Jiang'an District]]
+|-
+|{{stl|WHM|Baibuting}}
+|{{large|{{lang|zh-cn|百步亭}}}}
+|
+|
+|
+|-
+||{{stl|WHM|Xingye Road}}
+|{{large|{{lang|zh-cn|兴业路}}}}
+|{{rint|wuhan|3}}
+|
+|
+|-
+||{{stl|WHM|Houhu 4th Road}}
+|{{large|{{lang|zh-cn|后湖四路}}}}
+|
+|
+|
+|-
+||{{stl|WHM|Zhongyi Road}}
+|{{large|{{lang|zh-cn|中一路}}}}
+|{{rint|wuhan|8}} <br> {{rint|wuhan|Yangluo}}
+|
+|
+|-
+||{{stl|WHM|Shiqiao}}
+|{{large|{{lang|zh-cn|石桥}}}}
+|{{rint|wuhan|6}}
+|
+|
+|-
+||{{stl|WHM|North Square of Hankou Railway Station}}
+|{{large|{{lang|zh-cn|汉口站北广场}}}}
+|{{rint|wuhan|2}} <br>{{rint|wuhan|10}} (U/C) <br> {{nowrap|{{rint|cn|rail|link=Hankou railway station}} [[Hankou railway station|HKN]]}}
+|
+|
+|rowspan="3" | [[Jianghan District]] / [[Qiaokou District]]
+|-
+||{{stl|WHM|Hua'anli}}
+|{{large|{{lang|zh-cn|华安里}}}}
+|
+|
+|
+|-
+||{{stl|WHM|Hanxi Road North}}
+|{{large|{{lang|zh-cn|汉西路北}}}}
+|
+|
+|
+|-
+||{{stl|WHM|Shuangdun}}
+|{{large|{{lang|zh-cn|双墩}}}}
+|{{rint|wuhan|3}}
+|
+|
+|rowspan="2" | [[Qiaokou District]]
+|-
+||{{stl|WHM|Hanxi Road South}}
+|{{large|{{lang|zh-cn|汉西路南}}}}
+|
+|
+|
+|-
+||{{stl|WHM|Hangang}}
+|{{large|{{lang|zh-cn|汉钢}}}}
+|
+|
+|
+|rowspan="2" | [[Hanyang District]]
+|-
+||{{stl|WHM|Shilipu}}
+|{{large|{{lang|zh-cn|十里铺}}}}
+|{{rint|wuhan|4}}
+|
+| 
+|-
+|colspan="6" style="text-align:center;"|— ↓ Loop line - towards {{stl|WHM|Moshuihu Park}} ↓ —
+|}
+
+==Notes==
+{{notelist}}
+
+==References==
+{{Reflist}}
+
+{{Hubei transit}}
+{{Wuhan Metro|line12=yes}}
+
+[[Category:Wuhan Metro lines]]
+[[Category:Railway lines opened in 2026]]
+[[Category:2026 establishments in China]]

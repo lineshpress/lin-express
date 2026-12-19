@@ -36,7 +36,7 @@ def parse_coord(txt):
     m = re.search(r"\|\s*latitude\s*=\s*([\d.]+).*?\|\s*longitude\s*=\s*([\d.]+)", txt, re.S)
     if m: return [float(m.group(1)), float(m.group(2))]
     return None
-def ok(c): return c and 20.0 < c[0] < 25.6 and 109.5 < c[1] < 117.5
+def ok(c): return c and ((20.0 < c[0] < 25.6 and 109.5 < c[1] < 117.5) or (25.0 < c[0] < 31.8 and 111.0 < c[1] < 115.8))
 def candidates():
     out = []
     for l in RL.METRO:
@@ -45,6 +45,7 @@ def candidates():
             en = s['en']
             opts = ([s['art']] if s.get('art') else []) + [f'{en} station', f'{en} station ({sysn})', f'{en} railway station']
             if l['city'] == 'HK': opts += [f'{en} station (MTR)']
+            if l['city'] == 'WH': opts += [f'{en} station (Wuhan Metro)', f'{en} station (Wuhan)']
             if l['city'] == 'MO': opts += [f'{en} station (Macau LRT)', f'{en} station (Macau)']
             out.append((l['city'] + ':' + s['zh'], opts))
     for z, r in RL.R.items():

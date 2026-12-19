@@ -1,0 +1,123 @@
+{{Short description|Metro line in Wuhan, China}}
+{{Infobox rail line
+| name                            = 
+| color                           = {{rcr|WHM|19}}
+| logo                            = {{huge|{{rint|wuhan|19}}}}
+| logo_width                      = 100px
+| image                           = Rolling stock of Wuhan Metro Line 19 (16).jpg
+| image_width                     = 300px
+| image_alt                       = 
+| caption                         = Rolling stock used by Line 19
+| other_name                      = 
+| type                            = [[Rapid transit]]
+| system                          = [[Wuhan Metro]]
+| status                          = Operational
+| locale                          = [[Wuhan]], [[Hubei]]
+| start                           = {{stl|WHM|West Square of Wuhan Railway Station}}
+| end                             = {{stl|WHM|Xinyuexi Park}}
+| stations                        = 7
+| routes                          = 1
+| daily_ridership                 = 
+| website                         = 
+| yearcommenced                   = 19 February 2019
+| planopen                        = 
+| open                            = 30 December 2023
+| close                           = 
+| owner                           = Wuhan
+| operator                        = [[Wuhan Metro|Wuhan Metro Group Co., Ltd.]]
+| character                       = Underground
+| depot                           = Huashan Depot
+| stock                           = [[CRRC Zhuzhou Locomotive]] Chinese Type A
+| linelength                      = {{convert|23.3|km|mi|2|abbr=on}}
+| tracklength                     = 
+| tracks                          = 2
+| gauge                           = {{RailGauge|sg|allk=on}}
+| electrification                 = [[Overhead lines]] (1500 [[volt]]s)
+| speed_km/h                      = 120
+| elevation                       = 
+| map                             = 
+| map_state                       = collapsed
+}}
+'''Line 19''' of the [[Wuhan Metro]] is a metro line in [[Wuhan]], China. It is {{Convert|23.3|km|mi}} long with seven stations, running between {{stl|WHM|West Square of Wuhan Railway Station}} and {{stl|WHM|Xinyuexi Park}} stations.
+
+With an operating speed of {{Convert|120|km/h|mph}} and plans to increase the speed to {{Convert|140|km/h|mph}}, trains on line 19 run at the highest speed within the Wuhan Metro network.
+
+== History ==
+=== Initial construction and opening ===
+Line 19 was approved as part of the Wuhan Urban Rail Transit Phase 4 Construction Plan ({{Zh|c=武汉城市轨道交通第四期建设规划}}).<ref>{{Cite web |title=武汉市城市轨道交通第四期建设规划 |trans-title=Wuhan Urban Rail Transit Phase 4 Construction Plan |url=https://www.ndrc.gov.cn/fggz/zcssfz/zcgh/201901/W020190910670735804865.pdf |access-date=2023-12-18 |archive-date=2023-12-18 |archive-url=https://web.archive.org/web/20231218052647/https://www.ndrc.gov.cn/fggz/zcssfz/zcgh/201901/W020190910670735804865.pdf |url-status=live }}</ref><ref name=":0">{{Cite web |date=2019-02-20 |title=武汉轨道交通19号线昨开工建设 |trans-title=Construction of Wuhan Metro Line 19 started yesterday |url=http://m.xinhuanet.com/hb/2019-02/20/c_1124137892.htm |access-date=2023-12-18 |website=XinhuaNet |archive-date=2023-12-18 |archive-url=https://web.archive.org/web/20231218052647/http://m.xinhuanet.com/hb/2019-02/20/c_1124137892.htm |url-status=live }}</ref> Construction of Line 19 started on 19 February 2019, making it the first line as part of the plan to start construction.<ref name=":0" />
+
+On 30 December 2020, the first tunnel-boring machine was launched, marking the start of construction for the underground tunnels in which Line 19 will be running.<ref>{{Cite web |last=Wuhan Metro Official Weixin Account |date=2021-01-04 |title=武汉地铁19号线开始隧道施工 |trans-title=Tunnel construction of Wuhan Metro Line 19 begins |url=https://mp.weixin.qq.com/s?__biz=MzI2NTQ4MDM1Mw==&mid=2247502446&idx=2&sn=812bdccff70932c4f6a162f8f9eb0634&chksm=ea9e3ba0dde9b2b64939ffd2a5675575695f374007c544eeceab5257bb07130a842fe10efcab&scene=126&sessionid=1673679195#rd |website=Weixin |access-date=2023-12-18 |archive-date=2023-01-14 |archive-url=https://web.archive.org/web/20230114070425/https://mp.weixin.qq.com/s?__biz=MzI2NTQ4MDM1Mw==&mid=2247502446&idx=2&sn=812bdccff70932c4f6a162f8f9eb0634&chksm=ea9e3ba0dde9b2b64939ffd2a5675575695f374007c544eeceab5257bb07130a842fe10efcab&scene=126&sessionid=1673679195#rd |url-status=live }}</ref>
+
+On 15 December 2022, the laying of tracks began within the completed tunnel sections of the line.<ref name=":1">{{Cite web |date=2022-12-15 |title=武汉地铁19号线全面进入铺轨阶段 |trans-title=Laying of tracks has started for Wuhan Metro Line 19 |url=http://news.cnhubei.com/content/2022-12/15/content_15319120.html |website=Hubei Daily |access-date=2023-12-18 |archive-date=2023-12-18 |archive-url=https://web.archive.org/web/20231218062038/http://news.cnhubei.com/content/2022-12/15/content_15319120.html |url-status=live }}</ref> 
+
+With the capping of the main structure {{stl|WHM|West Square of Wuhan Railway Station}} station on 18 April 2023, the main structures of all seven stations along Line 19 had been completed.<ref>{{Cite web |last=Wuhan Metro Official Weixin Account |date=2023-04-18 |title=武汉地铁19号线7座车站主体结构全部完工 |url=https://mp.weixin.qq.com/s/XIT7fxHQp4tWjnGoLVjfdg |website=Weixin |access-date=2023-12-18 |archive-date=2023-04-24 |archive-url=https://web.archive.org/web/20230424221713/https://mp.weixin.qq.com/s/XIT7fxHQp4tWjnGoLVjfdg |url-status=live }}</ref> This was soon followed by completion of tunneling works on 23 June and the laying of tracks along the route on 28 July.<ref>{{Cite web |date=2023-06-23 |title=武汉地铁19号线全线隧道贯通 |trans-title=Tunnels for Wuhan Metro Line 19 has been completed |url=https://www.wuhan.gov.cn/sy/whyw/202306/t20230623_2220375.shtml |website=People's Government of Wuhan |access-date=2023-12-18 |archive-date=2023-12-18 |archive-url=https://web.archive.org/web/20231218055714/https://www.wuhan.gov.cn/sy/whyw/202306/t20230623_2220375.shtml |url-status=live }}</ref><ref>{{Cite web |date=2023-06-25 |title=Metro Line 19 construction completed |url=http://www.chinaopticsvalley.com/2023-06/25/c_897205.htm |website=Optics Valley of China |access-date=2023-12-18 |archive-date=2023-12-18 |archive-url=https://web.archive.org/web/20231218060857/http://www.chinaopticsvalley.com/2023-06/25/c_897205.htm |url-status=live }}</ref><ref name=":3">{{Cite web |last=Wu |first=Chunxin |last2=Gui |first2=Lei |date=2023-07-28 |title=武汉地铁19号线全线轨道铺设完成 |trans-title=Track laying of Wuhan Metro Line 19 has been completed |url=http://stdaily.com/index/kejixinwen/202307/be1b03bad8a34e9d8704b818d4b05462.shtml |access-date=2023-12-18 |website=Science and Technology Daily |archive-date=2023-12-18 |archive-url=https://web.archive.org/web/20231218055713/http://stdaily.com/index/kejixinwen/202307/be1b03bad8a34e9d8704b818d4b05462.shtml |url-status=live }}</ref>
+
+On 14 September 2023, with the supervision of the city's Municipal Quality Supervision Authority, a project acceptance meeting was held and the line passed for acceptance by Wuhan Metro. This meant that Line 19 is able to commence trial operations.<ref>{{Cite web |last=Wu |first=Chunxin |last2=Zeng |first2=Si |last3=Yuan |first3=Yonghua |date=2023-09-14 |title=武汉地铁19号线通过项目工程验收 |url=http://www.stdaily.com/index/kejixinwen/202309/6a3b4d3e1b0c418e9f785245f7a945c1.shtml |website=Science and Technology Daily |access-date=2023-12-18 |archive-date=2023-12-18 |archive-url=https://web.archive.org/web/20231218060854/http://www.stdaily.com/index/kejixinwen/202309/6a3b4d3e1b0c418e9f785245f7a945c1.shtml |url-status=live }}</ref> The line was scheduled to commence operations within that year, and the stations were unveiled on 12 December.<ref name=":2">{{Cite web |date=2023-12-13 |title=Wuhan Metro Line 19 unveils seven new stations |url=http://en.hubei.gov.cn/news/newslist/202312/t20231213_5002015.shtml |website=General Office of Hubei Provincial People's Government}}</ref><ref name=":3" /> A safety evaluation was conducted from 17 to 20 December, with experts concluding that safety works for Line 19 were well-prepared and gave a generally-positive review.<ref>{{Cite web |date=2023-12-20 |title=通过评估！地铁19号线即将开通 |trans-title=Safety evaluation passed! Line 19 will start operations soon. |url=https://news.cjn.cn/csqpd/wh_20004/202312/t4776888.htm |website=CJN.cn |access-date=2023-12-22 |archive-date=2023-12-22 |archive-url=https://web.archive.org/web/20231222122323/https://news.cjn.cn/csqpd/wh_20004/202312/t4776888.htm |url-status=live }}</ref><ref>{{Cite web |last=Li |first=Xiaoqin |last2=Wu |first2=Jian |last3=Yang |first3=Qi |last4=Wang |first4=Xiaohuan |date=2023-12-22 |title=19号线通车在即 在建项目施工正酣 武汉地铁建设冲刺年度收官战 |url=https://ctdsbepaper.hubeidaily.net/pc/content/202312/22/content_257146.html |website=Hubei Daily |access-date=2023-12-22 |archive-date=2023-12-22 |archive-url=https://web.archive.org/web/20231222122318/https://ctdsbepaper.hubeidaily.net/pc/content/202312/22/content_257146.html |url-status=live }}</ref>
+
+Line 19 started operations on 30 December 2023 at 10:28{{Nbsp}}am [[Beijing Time]] ([[UTC+8]]), as announced the day prior.<ref>{{Cite web |last=Tao |first=Changning |last2=Yuan |first2=Yonghua |last3=Chan |first3=Qidou |date=2023-12-29 |title=明天，武汉地铁19号线、5号线二期开通初期运营 |url=https://news.cjn.cn/whpd/yw_19947/202312/t4784783.htm |access-date=2023-12-29 |website=CJN.cn |archive-date=2023-12-29 |archive-url=https://web.archive.org/web/20231229070535/https://news.cjn.cn/whpd/yw_19947/202312/t4784783.htm |url-status=live }}</ref><ref>{{Cite web |date=2023-12-30 |title=武汉地铁19号线开通，市民拖家带口体验120公里时速 |url=https://news.cjn.cn/whpd/yw_19947/202312/t4785658.htm |access-date=2023-12-30 |website=CJN.cn |archive-date=2023-12-30 |archive-url=https://web.archive.org/web/20231230085304/https://news.cjn.cn/whpd/yw_19947/202312/t4785658.htm |url-status=live }}</ref>
+
+=== Future extension ===
+As of 2022, there are plans to extend Line 19 to [[Tianhe International Airport station]] in the future.<ref name=":1" /> In addition, the operating speed will be increased from {{Convert|120|km/h|mph}}, which is tied with [[Line 16 (Wuhan Metro)|Line 16]] as the fastest in the Wuhan Metro network, to {{Convert|140|km/h|mph}}.<ref name=":1" /><ref name=":3" />
+
+== Stations ==
+The following are the list of stations which are part of Line 19.<ref name=":2" />
+{| class="wikitable"
+|+
+! colspan="2" |Station name
+! rowspan="2" |Connections
+! rowspan="2" |District
+|-
+!{{small|English}}
+!{{small|Chinese}}
+|- style = "background:#{{rcr|WHM|19}}; height: 2pt"
+| colspan = "6" |
+|-
+|{{stl|WHM|West Square of Wuhan Railway Station}}
+|<span style="font-size:125%;">{{lang|zh-cn|武汉站西广场}}</span>
+|{{rint|wuhan|4}}{{efn|Out of station transfer at {{stl|WHM|Wuhan Railway Station}}|name=transfer}}{{rint|wuhan|5}}{{Efn|Out of station transfer at {{stl|WHM|East Square of Wuhan Railway Station}}}}
+{{RouteBox|WS|Wuhan-Huangshi intercity railway|#{{rcr|CRH|intercity}}}} {{RouteBox|WG|Wuhan-Huanggang intercity railway|#{{rcr|CRH|intercity}}}} {{nowrap|{{rint|cn|crh|link=Wuhan railway station}} {{rint|cn|rail}} [[Wuhan railway station|WHN]]}}
+|[[Hongshan, Wuhan|Hongshan]]
+|-
+|{{stl|WHM|Wudong}}
+|<span style="font-size:125%;">{{lang|zh-cn|武东}}</span>
+|
+|[[Qingshan, Wuhan|Qingshan]]
+|-
+|{{stl|WHM|Gujiashan}}
+|<span style="font-size:125%;">{{lang|zh-cn|鼓架山}}</span>
+|
+| rowspan="5" |[[Hongshan, Wuhan|Hongshan]]
+|-
+|{{stl|WHM|Huashanxincheng}}
+|<span style="font-size:125%;">{{lang|zh-cn|花山新城}}</span>
+|
+|-
+|{{stl|WHM|Huashanhe}}
+|<span style="font-size:125%;">{{lang|zh-cn|花山河}}</span>
+|
+|-
+|{{stl|WHM|Guanggu 5th Road}}
+|<span style="font-size:125%;">{{lang|zh-cn|光谷五路}}</span>
+|{{rint|wuhan|11}}
+|-
+|{{stl|WHM|Xinyuexi Park}}
+|<span style="font-size:125%;">{{lang|zh-cn|新月溪公园}}</span>
+|{{rint|tram|1|link=Trams in Wuhan}} [[Trams in Wuhan|Optics Valley Tram]] {{Small|(via Optics Valley 4th Road)}}
+|- style = "background:#{{rcr|WHM|19}}; height: 2pt"
+| colspan = "6" |
+|}
+===Notes===
+{{Notelist}}
+
+== Rolling stock ==
+The rolling stock for Line 19 consists of 15 6-car Type-A trains, for which the tender was won by [[CRRC Zhuzhou Locomotive]].<ref>{{Cite web |title=武汉市轨道交通19号线工程车辆系统采购项目 |url=https://ggzyfw.wuhan.gov.cn/whggzy/jygkjt/919759.jhtml |access-date=2023-12-18 |website=武汉市公共资源交易服务平台 |archive-date=2023-12-18 |archive-url=https://web.archive.org/web/20231218150239/https://ggzyfw.wuhan.gov.cn/whggzy/jygkjt/919759.jhtml |url-status=live }}</ref> Trains will be housed at the newly-constructed Huashan Depot. These trains will be powered by overhead wires at 1500 volts, and are capable of operating at {{Convert|120|km/h|mph}}. Delivery started on 31 May 2023, with the last train being delivered by September that year.<ref>{{Cite web |title=『武汉』地铁19号线全部列车“到货” |trans-title=All cars of Line 19 of Wuhan Metro have been delivered |url=http://www.rail-transit.com/xinwen/show.php?itemid=28493 |access-date=2023-12-18 |website=Rail-transit.com |archive-date=2023-12-18 |archive-url=https://web.archive.org/web/20231218080124/http://www.rail-transit.com/xinwen/show.php?itemid=28493 |url-status=live }}</ref>
+
+== References ==
+{{reflist}}
+
+{{Hubei transit|state=collapsed}}
+{{Wuhan Metro|line19=yes}}
+
+[[Category:Line 19 (Wuhan Metro)]]
+[[Category:Railway lines opened in 2023]]
+[[Category:2023 in Wuhan]]

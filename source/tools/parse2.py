@@ -6,7 +6,7 @@ def rows(path, start=None, end=None):
     for r in re.split(r'\n\|-',t):
         m=None
         for line in r.split('\n'):
-            m=re.match(r"^\|\s*(?:style=[^|]*\|)?\s*'*\s*(?:\[\[([^\]|]+)\|?([^\]]*)\]\]|\{\{stl\|[^|}]+\|([^}|]+)(?:\|([^}]*))?\}\})",line)
+            m=re.match(r"^\|\|?\s*(?:style=[^|]*\|)?\s*'*\s*(?:\[\[([^\]|]+)\|?([^\]]*)\]\]|\{\{stl\|[^|}]+\|([^}|]+)(?:\|([^}]*))?\}\})",line)
             if m: break
         if not m: continue
         if m.group(1):
