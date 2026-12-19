@@ -128,6 +128,8 @@ details.exits{margin-top:8px;font-size:15px}details.exits summary{cursor:pointer
 details.exits ul{list-style:none;margin:4px 0 0;padding:0}details.exits li{display:flex;gap:10px;padding:4px 0;border-top:1px solid var(--line)}details.exits li b{min-width:34px;text-align:center;background:#f3d03e;color:#111;border-radius:6px;padding:0 4px;height:fit-content}details.exits li.hit{font-weight:700}
 .placehit{font-size:16px;margin:6px 0}.placehit b.ex{background:#f3d03e;color:#111;border-radius:6px;padding:0 6px}
 .sug .pl{color:var(--mute);font-size:14px}
+.sug .none{padding:10px 10px 8px;font-size:15px;line-height:1.4}.sug .none p{margin:0 0 8px}.sug .none .mute{color:var(--mute);font-size:13px;margin:8px 0 0}
+.sug .none .nbtns{display:flex;flex-wrap:wrap;gap:6px}.sug .none .nbtns a,.sug .none .nbtns button{display:inline-flex;width:auto;min-height:40px;align-items:center;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:inherit;text-decoration:none;font:inherit;font-size:14px;font-weight:600;cursor:pointer}
 .pay{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));margin:0 0 10px}.pay>div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px}.pay h3{margin:4px 0 6px;font-size:17px}.pay h3 .zh{color:var(--mute);font-weight:500}.pay p{margin:0 0 6px;font-size:15px}
 .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#1d2330;color:#fff;padding:10px 18px;border-radius:999px;z-index:99;font-size:16px}
 .sharebox textarea{width:100%;min-height:220px;font:inherit;font-size:15px;padding:10px;border-radius:10px;border:2px solid var(--line);background:var(--card);color:var(--ink)}
@@ -483,6 +485,14 @@ el.addEventListener('click',end);window.LXintro=play;if(h.dataset.intro)play(h.d
     <div><h3>Ferries and the bridge bus <span class="zh">船 · 巴士</span></h3><p>Buy ferry tickets at the terminal counters or the ferry company's website. Bridge shuttle bus tickets (港珠澳大桥穿梭巴士) are sold at the bridge port, by card or cash.</p></div>
   </div>
   <ul class="tips"><li>Open the ride code before you go underground: it needs a signal for a few seconds to load.</li><li>You pay again for each city's metro and at each border: there is no single ticket for the whole region.</li></ul>
+  <h2>Finding the station for a place</h2>
+  <p class="lead">Lin Express knows every station and the big landmarks, but not every shop, hotel or restaurant. For anything else, find the nearest metro station first, then plan to it here.</p>
+  <div class="pay" id="findst">
+    <div><h3>Map apps <span class="zh">高德 · 百度</span></h3><p><b>Amap 高德地图</b> or <b>Baidu Maps 百度地图</b> work best in mainland China (Google Maps is often out of date there). Search the place, open it and look for the nearest <b>地铁站</b>, or tap 公交/地铁 for directions. Amap has an English mode: Settings → Language.</p></div>
+    <div><h3>AI chatbots <span class="zh">AI 助手</span></h3><p>Ask: <i>“Which metro station is closest to [place] in [city]? Give the station's Chinese name, the line and the best exit.”</i> In mainland China, ChatGPT, Gemini and Claude need a VPN; <b>DeepSeek</b>, <b>Doubao 豆包</b> and <b>Kimi</b> work without one.</p></div>
+    <div><h3>Then, in this app</h3><p>Type the station's <b>Chinese name</b> (or pinyin): it matches exactly. If the station isn't listed, it may not be open yet, so double-check AI answers. Station exits are shown at the end of your route where we know them.</p></div>
+  </div>
+  <ul class="tips"><li>These lookups need internet. Planning your route in Lin Express still works offline.</li><li>If you search for a place Lin Express doesn't know, it offers these buttons right under the search box.</li></ul>
   <h2>Ask for help</h2>
   <p class="lead">Show the screen to station staff or anyone nearby. It asks, in Chinese, how to get to your destination.</p>
   <div class="tools"><button type="button" class="btn" id="staffbtn2">Show “How do I get to …?” card</button></div>
@@ -929,10 +939,25 @@ function search(q){
   pl.sort((x,y)=>x.sc-y.sc);
   return [...st,...pl.slice(0,5)].sort((x,y)=>x.sc-y.sc).slice(0,14);
 }
+/* not found: point to the map apps and AI chatbots for the nearest station */
+function findCity(f){const o=sel[f==='from'?'to':'from']||sel[f];const c=o&&ST[o]?ST[o].city:'';return c&&CITY[c]?[CITY[c],CZ[c]]:['','']}
+function aiAsk(q,en){return `Which metro station is closest to "${q}"${en?' in '+en+', China':' in China'}? Please give the station's Chinese name, the metro line, and the best exit (出口) to use.`}
+function noneHTML(q,f){const [en,zh]=findCity(f),k=encodeURIComponent(q);
+  return `<div class="none"><p><b>“${esc(q)}” isn't in Lin Express.</b> It knows stations and major landmarks. Look the place up, note the nearest <b>地铁站</b> (metro station), then type that station here.</p>
+  <div class="nbtns"><a href="https://uri.amap.com/search?keyword=${k}${zh?'&city='+encodeURIComponent(zh):''}&callnative=1&src=linexpress" target="_blank" rel="noopener">Search in Amap 高德</a>
+  <a href="https://api.map.baidu.com/place/search?query=${k}&region=${encodeURIComponent(zh||'全国')}&output=html&src=webapp.linexpress" target="_blank" rel="noopener">Baidu Maps 百度</a>
+  <button type="button" data-ai>Copy question for an AI</button></div>
+  <p class="mute">Needs internet. ChatGPT, Gemini and Claude need a VPN in mainland China; DeepSeek, Doubao 豆包 and Kimi work without one. AI answers can be out of date, so check the station is listed here. More in Help.</p></div>`}
+function copyText(t){if(navigator.clipboard&&window.isSecureContext)return navigator.clipboard.writeText(t);const a=document.createElement('textarea');a.value=t;a.setAttribute('readonly','');a.style.cssText='position:fixed;opacity:0';document.body.appendChild(a);a.select();try{document.execCommand('copy')}catch(e){}a.remove();return Promise.resolve()}
 function setupField(f){
   const inp=document.getElementById(f),wrap=inp.parentElement;let box=null,list=[],act=-1;
   const close=()=>{box?.remove();box=null;act=-1};
-  const show=()=>{list=search(inp.value);close();if(!list.length)return;box=document.createElement('div');box.className='sug';box.setAttribute('role','listbox');
+  const show=()=>{list=search(inp.value);close();const q=inp.value.trim();
+    if(!list.length){if(q.length<2||q.startsWith('📍'))return;box=document.createElement('div');box.className='sug';box.dataset.none='1';box.innerHTML=noneHTML(q,f);
+      box.addEventListener('mousedown',e=>e.preventDefault());
+      box.querySelector('[data-ai]').onclick=e=>{const b=e.currentTarget;copyText(aiAsk(q,findCity(f)[0])).then(()=>{b.textContent='Copied ✓ — paste it into the chatbot'})};
+      wrap.appendChild(box);return}
+    box=document.createElement('div');box.className='sug';box.setAttribute('role','listbox');
     box.innerHTML=list.map((it,i)=>{const s=it.s;if(it.place)return `<button type="button" role="option" data-i="${i}"><span class="nm">📍 ${esc(it.place.en)} <b>${esc(it.place.zh)}</b><br><span class="pl">Nearest station: ${esc(rname(s))} ${esc(s.zh)} · ${esc(placeOf(s))}</span></span></button>`;
       return `<button type="button" role="option" data-i="${i}"><span class="nm">${s.kind==='rail'?(s.term==='ferry'?'⛴ ':s.term==='bus'?'🚌 ':'🚄 '):''}${esc(rname(s))} <b>${esc(s.zh)}</b><br><span class="city">${esc(placeOf(s))}</span></span>${s.kind==='rail'?`<span class="chips"><span class="chip rail">${s.term==='ferry'?'Ferry':s.term==='bus'?'Bus':'Train'}</span></span>`:chipsFor(s)}</button>`}).join('');
     box.addEventListener('mousedown',e=>e.preventDefault());
@@ -940,7 +965,7 @@ function setupField(f){
   inp.addEventListener('input',()=>{sel[f]=null;show()});
   inp.addEventListener('focus',()=>{if(!sel[f]&&inp.value)show()});
   inp.addEventListener('blur',()=>setTimeout(close,120));
-  inp.addEventListener('keydown',e=>{if(!box)return;const bs=box.querySelectorAll('button');
+  inp.addEventListener('keydown',e=>{if(!box)return;if(box.dataset.none){if(e.key==='Escape')close();return}const bs=box.querySelectorAll('button');
     if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();act=(act+(e.key==='ArrowDown'?1:-1)+bs.length)%bs.length;bs.forEach((b,i)=>b.classList.toggle('on',i===act));bs[act].scrollIntoView({block:'nearest'})}
     else if(e.key==='Enter'){e.preventDefault();const it=list[Math.max(act,0)];pick(f,it.id,false,it.place);close()}else if(e.key==='Escape')close()});
 }
