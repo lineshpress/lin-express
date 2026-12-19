@@ -1,11 +1,11 @@
 """Build Lin Express.
 
-Reads source/template.html, source/data_region.json and source/maps/*.jpg, then writes:
+Reads source/template.html, source/data_base.json (from build_packs.py) and source/maps/*.jpg, then writes:
   - the installable site into the repository root (index.html, sw.js, manifest, icons)
   - a single offline file, source/build/lin-express.html (not committed)
 Run from anywhere:  python3 source/tools/build.py
 """
-import base64, hashlib, json, os
+import base64, hashlib, json, os, subprocess, sys
 from PIL import Image, ImageDraw
 
 SRC = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
@@ -14,9 +14,12 @@ def src(p): return os.path.join(SRC, p)
 def root(p): return os.path.join(ROOT, p)
 def b64(p, mime): return 'data:%s;base64,%s' % (mime, base64.b64encode(open(src(p), 'rb').read()).decode())
 
+# 0. Region packs: packs/*.json and the built-in data (source/data_base.json)
+subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'build_packs.py')], check=True)
+
 # 1. Single self-contained file (maps inlined) and the installable page (maps as separate files)
 MAPS = ['gz', 'fs', 'sz', 'dg', 'hk', 'mo']
-data = open(src('data_region.json')).read().replace('</', '<\\/')
+data = open(src('data_base.json')).read().replace('</', '<\\/')
 tpl = open(src('template.html')).read().replace('/*DATA*/', data)
 FONTS = [('Inter Tight', 'InterTight'), ('Figtree', 'Figtree'), ('Archivo', 'Archivo')]
 tpl = tpl.replace('/*FONTS*/', ''.join("@font-face{font-family:'%s';font-style:normal;font-weight:400 800;font-display:swap;src:url(%s) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}\n" % (n, b64('fonts/%s.woff2' % f, 'font/woff2')) for n, f in FONTS))
@@ -51,7 +54,7 @@ assert 'manifest.webmanifest' in h
 open(root('index.html'), 'w').write(h)
 
 man = {"name": "Lin Express", "short_name": "Lin Express",
-       "description": "Offline metro and train guide for Guangdong, Hong Kong, Macau and Wuhan",
+       "description": "Offline metro and train guide for China: Guangdong, Hong Kong and Macau built in, more cities to download",
        "id": "./", "start_url": "./", "scope": "./", "display": "standalone",
        "background_color": "#16181d", "theme_color": "#16181d",
        "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},

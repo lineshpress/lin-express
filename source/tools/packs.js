@@ -1,0 +1,30 @@
+// Region packs, end to end: search a city that isn't downloaded, download it, plan, remove it, first-run setup, offline.
+// Needs the site served from the repository root:  python3 -m http.server 8765   then   node source/tools/packs.js [shots-folder]
+const {chromium,devices}=require('playwright');
+const U='http://localhost:8765/',D=process.argv[2]||'.';
+(async()=>{const b=await chromium.launch();const errs=[];const ok=(c,m)=>{console.log((c?'✓ ':'✗ ')+m);if(!c)errs.push(m)};
+ let c=await b.newContext({...devices['iPhone 13'],deviceScaleFactor:1});let p=await c.newPage();
+ p.on('pageerror',e=>errs.push(e.message));
+ await p.addInitScript(()=>{if(!localStorage.getItem('lin-setup')){localStorage.setItem('lin-setup','1');localStorage.setItem('lin-intro','none')}});
+ await p.goto(U);await p.waitForTimeout(800);
+ ok((await p.evaluate(()=>Object.keys(LX.HAVE).length))===0,'nothing downloaded at first');
+ await p.fill('#to','Jianghan Road');await p.waitForTimeout(300);
+ ok((await p.locator('.sug .pk').innerText()).includes('not downloaded'),'search offers Wuhan download');
+ await p.keyboard.press('Enter');await p.waitForTimeout(300);await p.screenshot({path:D+'/pk_sheet.png'});
+ await Promise.all([p.waitForNavigation(),p.click('[data-get]')]);await p.waitForTimeout(1200);
+ ok(JSON.stringify(await p.evaluate(()=>Object.keys(LX.HAVE).sort()))==='["CNR","WH"]','Wuhan + trains downloaded');
+ ok((await p.inputValue('#to')).includes('江汉路'),'destination filled in after download');
+ ok((await p.locator('#res').innerText()).includes('Wuhan metro'),'route to Wuhan planned');
+ await p.click('#t-help');await p.click('[data-h=dl]');await p.waitForTimeout(200);await p.screenshot({path:D+'/pk_dl.png'});
+ await Promise.all([p.waitForNavigation(),p.click('[data-rm=CNR]')]);await p.waitForTimeout(1000);
+ await p.click('#t-route');await p.waitForTimeout(200);
+ ok((await p.locator('#res').innerText()).includes('trains between regions'),'no-route message offers the train download');
+ await c.close();
+ c=await b.newContext({...devices['iPhone 13'],deviceScaleFactor:1});p=await c.newPage();p.on('pageerror',e=>errs.push(e.message));
+ await p.goto(U);await p.waitForTimeout(800);await p.check('[data-pv=HB]');
+ ok(await p.isChecked('[data-c=CNR]'),'setup: trains ticked with a region');
+ await Promise.all([p.waitForNavigation(),p.click('#sugo')]);await p.waitForTimeout(1500);
+ ok((await p.evaluate(()=>Object.keys(LX.HAVE).length))===2,'setup downloads the chosen region');
+ await c.setOffline(true);await p.reload();await p.waitForTimeout(1200);
+ ok((await p.evaluate(()=>Object.keys(LX.LN).filter(k=>k.startsWith('WH')).length))===13,'Wuhan works offline');
+ console.log('ERR',errs);await b.close();process.exit(errs.length?1:0)})();

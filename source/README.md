@@ -25,6 +25,7 @@ worker's version is a hash of the app files.
 | `intro.css`, `seal.png` | Start-up animations (Mixed, Seal stamp, Route line, Quiet fade, Seal first) and the first-run setup page. The seal is inlined at `/*SEAL*/`. Settings are saved as `lin-setup`, `lin-intro`, `lin-look` and `lin-theme` in localStorage; Help → Appearance changes them later. |
 | `fonts/*.woff2` | Inter Tight, Figtree and Archivo (latin subsets, SIL Open Font Licence), inlined so the looks work offline. Chinese text uses the phone's own fonts. |
 | `exits_cache.json` | Station exits (exit letter → streets and landmarks) from Wikipedia station articles, made by `tools/exits_fetch.py`. |
+| `data_base.json` | What is built into the app: Guangdong, Hong Kong and Macau, plus `packs`, the index of downloadable cities (sizes, versions, searchable names). Made by `tools/build_packs.py`. |
 | `data_region.json` | Everything the app routes over: stations, metro/tram/rail/ferry/bus lines, walking and border links, city names, places for search and station exits (built by `build_region.py`). |
 | `data.json`, `lines_raw.json` | Guangzhou and Shenzhen metro data, the starting point for `build_region.py` (built by `build_lines.py` and `build_data.py`). |
 | `maps/*.jpg` | System maps for the Maps tab (sources and licences below). The installable app loads them as separate files; the single-file build inlines them. |
@@ -39,9 +40,22 @@ worker's version is a hash of the app files.
 | `tools/places.py` | Landmarks, airports, malls and border ports people search for, each tied to its nearest station. |
 | `tools/looks.py` | Generates `looks.css`. |
 | `tools/exits_fetch.py` | Downloads station exits from Wikipedia into `exits_cache.json` (Hong Kong stations and Guangzhou/Foshan/Shenzhen interchanges). |
+| `tools/pack_meta.py` | Which cities are downloadable region packs, grouped by province, with each city's fares, hours, speeds, payment text, station tips, popular trips and map; and which train services form the "trains between regions" pack. |
+| `tools/build_packs.py` | Splits `data_region.json` into `data_base.json` and `packs/<CITY>.json` + `packs/CNR.json` in the repository root. Run automatically by `build.py`. |
 | `tools/build_region.py` | Merges everything into `data_region.json`: shared stations, coordinates, rail–metro links, search aliases. |
 | `tools/parse.py`, `tools/parse2.py`, `tools/parse_hk.py`, `tools/fetchraw.py`, `tools/coords_*.py` | Wikipedia download and parsing helpers (only needed to refresh data). |
 | `tools/test3.js`, `tools/mob.js`, `tools/feat.js` | Playwright checks against `source/build/lin-express.html`. Pass a folder for screenshots, e.g. `node source/tools/mob.js /tmp`. |
+| `tools/packs.js` | Region-pack checks (search → download → plan, remove, first-run setup, offline). Serve the repository root first: `python3 -m http.server 8765`. |
+
+## Region packs
+
+The app keeps Guangdong, Hong Kong and Macau built in; every other city is a download. The
+app stores downloaded packs in IndexedDB (`lin-packs`) and merges them into the network before
+it builds anything, so they work offline. To add a city: add its lines to `tools/region_lines.py`
+(as for Wuhan), its province and settings to `tools/pack_meta.py`, then run `build.py`. The
+app offers the download when someone searches for one of its stations or places, in the
+first-run setup and in Help → Downloads. Changing a pack changes its version, and installed
+apps fetch the new copy in the background.
 
 ## Updating the network
 
