@@ -1,6 +1,6 @@
 """Make a city's lines from OpenStreetMap alone, when Wikidata can't be reached or lacks the city.
 
-  python3 source/tools/osm_city.py CODE          -> source/cities/CODE.json  (same shape as city_wikidata.py's)
+  python3 source/tools/osm_city.py CODE [--out FILE]   -> source/cities/CODE.json  (same shape as city_wikidata.py's)
 
 Needs source/.cache/osm_routes.json (tools/osm_routes.py). Fetches the stop extract for the area around
 the city (tools/osm_extract.py) if it isn't cached. Each metro, light-rail, monorail or tram route whose
@@ -56,6 +56,7 @@ def zh_of(raw):
 
 def main():
     code = sys.argv[1]; c0 = CENTRE[code]
+    out_f = sys.argv[sys.argv.index('--out') + 1] if '--out' in sys.argv else os.path.join(SRC, 'cities', code + '.json')
     ext_f = os.path.join(CACHE, f'osm_{code}.json')
     if not os.path.exists(ext_f) or not any('en' in s for s in json.load(open(ext_f))[:2000]):
         box = [c0[1] - 1.1, c0[0] - 0.9, c0[1] + 1.1, c0[0] + 0.9]
@@ -150,9 +151,9 @@ def main():
         if gaps: report.append(f'  CHECK {en_line}: placed by position near ' + ', '.join(gaps))
     res = dict(code=code, system=None, source='osm:' + data.get('source', ''), system_en=cat.get('label', ''), system_zh=sysname['zh'],
                fetched=datetime.date.today().isoformat(), lines=out, report=report)
-    json.dump(res, open(os.path.join(SRC, 'cities', code + '.json'), 'w'), ensure_ascii=False, indent=1)
+    json.dump(res, open(out_f, 'w'), ensure_ascii=False, indent=1)
     print('\n'.join(report))
-    print(f'{len(out)} lines, {len({s["zh"] for l in out for s in l["st"]})} stations -> source/cities/{code}.json')
+    print(f'{len(out)} lines, {len({s["zh"] for l in out for s in l["st"]})} stations -> {out_f}')
 
 
 if __name__ == '__main__':

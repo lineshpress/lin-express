@@ -283,7 +283,7 @@ LINKS += [
 #   {'LINE_ID': {'drop': [zh, …], 'add': [[after_zh, {'zh', 'en', 'll'} or a zh name of the city], …], 'rename': {zh: [new_zh, new_en]}, 'skip': True,
 #                'seq': [zh or {'zh','en','ll'}, …]  (the whole station order, e.g. to take a branch out)},
 #    '+': {'NEW_ID': {'name', 'zh', 'from': LINE_ID (colour, kind), 'seq': [...]}}}   (extra lines, e.g. a branch)
-#    'en': {zh: English name}   (for every line of the city)
+#    'en': {zh: English name}, 'names': {zh: [new_zh, new_en]}   (for every line of the city)
 # A zh name in 'seq' can be any station of the city. A station listed twice in a row is kept once.
 import glob, json as _json, pack_meta as _PM
 _have = {m['city'] for m in METRO}
@@ -315,8 +315,20 @@ for _f in sorted(glob.glob(B + 'cities/*.json')):
             for s in _st:
                 if s['zh'] == _old: s['zh'], s['en'] = _nz, _ne
         for s in _st:
+            if s['zh'] in _fix.get('names', {}): s['zh'], s['en'] = _fix['names'][s['zh']]   # city-wide renames: {'names': {zh: [zh, en]}}
             if s['zh'] in _fix.get('en', {}): s['en'] = _fix['en'][s['zh']]     # city-wide English names: {'en': {zh: en}}
         for _after, _new in _x.get('add', []):
             _st.insert([s['zh'] for s in _st].index(_after) + 1, dict(_pool[_new]) if isinstance(_new, str) else dict(_new))
         add(_code, _l['id'], _x.get('name', _l['name']), _x.get('color', _l['color']).lstrip('#'), _dedup(_st),
             **{**{k: _l[k] for k in ('loop', 'note', 'kind') if k in _l}, **{k: _x[k] for k in ('note', 'kind') if k in _x}})
+
+# Two stations of one city with the same name become one station: warn when they are far apart
+# (Shenyang's tram stop 综合保税区 is 14 km from the metro station). Fix with a 'rename' on one line.
+import math as _m
+_pos = {}
+for _l in METRO:
+    for s in _l['st']:
+        if s.get('ll'): _pos.setdefault(f"{_l['city']}:{s['zh']}", []).append((_l['id'], s['ll']))
+for _k, _v in _pos.items():
+    _far = max(111 * _m.hypot(a[1][0] - b[1][0], (a[1][1] - b[1][1]) * 0.8) for a in _v for b in _v)
+    if _far > 1.5: print(f'WARNING {_k}: same name, {_far:.1f} km apart on {", ".join(sorted({x[0] for x in _v}))}')

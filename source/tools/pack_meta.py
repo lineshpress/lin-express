@@ -22,6 +22,11 @@ PROVINCES = {
     'HA': ('Henan', '河南'),
     'SD': ('Shandong', '山东'),
     'HB': ('Hubei', '湖北'),
+    'AH': ('Anhui', '安徽'),
+    'LN': ('Liaoning', '辽宁'),
+    'FJ': ('Fujian', '福建'),
+    'YN': ('Yunnan', '云南'),
+    'GX': ('Guangxi', '广西'),
 }
 
 CITIES = {
@@ -259,6 +264,126 @@ CITIES['QD'] = dict(
     pop=[['QD:青岛站', 'QD:五四广场', 'Qingdao station → May Fourth Square'], ['QD:胶东机场', 'QD:青岛站', 'Airport → Qingdao station']],
     fix={'QDLGKX': {'name': 'Line 11 (Blue Valley)'}, 'QDXHAK': {'name': 'Line 13 (West Coast)'},
          'QDTR1': {'name': 'Chengyang Tram'}, 'en': {'胶东机场': 'Jiaodong Airport'}},
+    map=None,
+)
+
+CITIES['WX'] = dict(
+    prov='JS', en='Wuxi', zh='无锡', sys='Wuxi Metro', source='wikidata',
+    fare={'tiers': [[6, 2], [11, 3], [17, 4], [24, 5], [32, 6]], 'top': 7, 'step': [9, 1]}, hours=[6, 22.5],
+    speed={'WXS1': 80}, ab={'WXS1': 'S1'}, zhn={'WXS1': 'S1线'},
+    pay='In Alipay or WeChat search <b>无锡地铁</b> for the Wuxi ride code (乘车码). Ticket machines sell single tickets, and the 无锡太湖卡 card works too.',
+    tips={'WX:无锡东站': 'Wuxi East (high-speed trains to Shanghai and Nanjing): Line 2.',
+          'WX:硕放机场': 'Sunan Shuofang Airport: Line 3 to Wuxi station (无锡火车站) in about 40 minutes.'},
+    pop=[['WX:无锡火车站', 'WX:南禅寺', 'Wuxi station → Nanchan Temple'], ['WX:无锡东站', 'WX:三阳广场', 'Wuxi East → Sanyang Square']],
+    fix={'WX4': {'drop': ['锡士路', '无锡新区', '新安', '交响音乐厅', '华庄', '瑞景道']},   # not on OSM's Line 4, which ends at 博览中心
+         'names': {'无锡东': ['无锡东站', 'Wuxi East Railway Station']}},
+    map=None,
+)
+
+CITIES['NB'] = dict(
+    prov='ZJ', en='Ningbo', zh='宁波', sys='Ningbo Rail Transit', source='wikidata',
+    fare={'tiers': [[4, 2], [8, 3], [12, 4], [18, 5], [24, 6]], 'top': 7, 'step': [8, 1]}, hours=[6, 23],
+    speed={'NB12': 90},
+    pay='In Alipay or WeChat search <b>宁波地铁</b> for the Ningbo ride code (乘车码). Ticket machines sell single tickets.',
+    tips={'NB:宁波火车站': 'Ningbo station (high-speed trains): Lines 2 and 4.',
+          'NB:栎社国际机场': 'Lishe Airport: Line 2 to Ningbo station (宁波火车站) in about 20 minutes.'},
+    pop=[['NB:宁波火车站', 'NB:外滩大桥', 'Ningbo station → Old Bund'], ['NB:栎社国际机场', 'NB:鼓楼', 'Airport → Gulou']],
+    fix={'NB5': {'drop': ['云飞路', '榭嘉']}},   # no links on Line 5 and not on OSM's Line 5
+    map=None,
+)
+
+CITIES['HF'] = dict(
+    prov='AH', en='Hefei', zh='合肥', sys='Hefei Metro', source='wikidata',
+    fare={'tiers': [[6, 2], [11, 3], [17, 4], [24, 5], [32, 6]], 'top': 7, 'step': [9, 1]}, hours=[6, 23],
+    speed={'HFS1': 80}, ab={'HFS1': 'S1'}, zhn={'HFS1': 'S1线'},
+    pay='In Alipay or WeChat search <b>合肥轨道</b> for the Hefei ride code (乘车码). Ticket machines sell single tickets.',
+    tips={'HF:合肥南站': 'Hefei South (high-speed trains): Lines 1, 4 and 5.',
+          'HF:新桥2号航站楼': 'Xinqiao Airport: Line S1 to Hefei West station (合肥西站) and the city.'},
+    pop=[['HF:合肥南站', 'HF:包公园', 'Hefei South → Baogong Park'], ['HF:合肥火车站', 'HF:三孝口', 'Hefei station → Sanxiaokou']],
+    fix={'HF7': {'seq': [{'zh': '徽富路', 'en': 'Huifu Road', 'll': [31.742689, 117.318672]}, '嵩山路', '紫庐', {'zh': '广西路', 'en': 'Guangxi Road', 'll': [31.742691, 117.285866]}, '要素大市场', {'zh': '习友路', 'en': 'Xiyou Road', 'll': [31.757969, 117.264786]}, {'zh': '清潭路', 'en': 'Qingtan Road', 'll': [31.755411, 117.254227]}, {'zh': '耕耘路', 'en': 'Gengyun Road', 'll': [31.761831, 117.244736]}, {'zh': '石门路', 'en': 'Shimen Road', 'll': [31.772827, 117.244827]}, '天都路', {'zh': '莲花路', 'en': 'Lianhua Road', 'll': [31.77833, 117.225861]}, '徽园', '繁华大道', '翡翠公园']},   # Wikidata mixes in another alignment: the stations follow OSM's Line 7
+         'HF6': {'seq': ['青龙岗', '合肥七中', '量子科学中心', '科大先研院', '北雁湖', '开福寺', '梦城', '松荫桥', '洪岗', '陆军兵种大学', '南七里', '市第三医院', '卫岗', '朱岗', '尧渡河路', '市儿童医院', {'zh': '市博物馆', 'en': 'Hefei Museum', 'll': [31.831986, 117.361588]}, '钢红', '大兴集', '伏龙', '龙塘']},
+         'HF8': {'drop': ['四牌楼', '望湖城西', '南站南广场', '清水冲', '九联圩']},   # future extension: no links on Line 8
+         'names': {'丙子埠': ['丙子铺', 'Bingzipu'], '省行政中心东': ['省政务中心东', 'Provincial Government Center East']}},
+    map=None,
+)
+
+CITIES['JN'] = dict(
+    prov='SD', en='Jinan', zh='济南', sys='Jinan Metro', source='wikidata',
+    fare=dict(tiers=[[6, 2], [12, 3], [19, 4], [27, 5], [36, 6]], top=7, step=[10, 1]), hours=[6, 22.5],
+    speed={'JNJY': 75, 'JN1': 55}, ab={'JNJY': 'JY'}, zhn={'JNJY': '济阳线'},
+    pay='In Alipay or WeChat search <b>济南地铁</b> for the Jinan ride code (乘车码). Ticket machines sell single tickets.',
+    tips={'JN:济南西站': 'Jinan West (high-speed trains from Beijing and Shanghai): Line 1. Jinan’s old centre (Quancheng Square, Baotu Spring) has no metro yet: take a taxi or bus.',
+          'JN:济南东站': 'Jinan East (high-speed trains): Lines 3 and 6 and the Jiyang line.'},
+    pop=[['JN:济南西站', 'JN:千佛山', 'Jinan West → Thousand Buddha Mountain'], ['JN:机场南', 'JN:济南东站', 'Airport → Jinan East']],
+    fix={'names': {'茂陵山': ['茂岭山', 'Maolingshan'], '凤凰路': ['凤凰北路', 'Fenghuang North Road'], '春风悦动公园': ['春风跃动公园', 'Chunfeng Yuedong Park']}},
+    map=None,
+)
+
+CITIES['SY'] = dict(
+    prov='LN', en='Shenyang', zh='沈阳', sys='Shenyang Metro', source='wikidata',
+    fare=dict(tiers=[[9, 2], [15, 3], [22, 4], [30, 5]], top=6, step=[10, 1]), hours=[5.5, 22.5],
+    speed={'SYT5': 20}, ab={'SYT5': 'T5'}, zhn={'SYT5': '有轨电车5号线'},
+    pay='In Alipay or WeChat search <b>沈阳地铁</b> for the Shenyang ride code (乘车码). Ticket machines sell single tickets, and the 盛京通 card works too.',
+    tips={'SY:沈阳北站': 'Shenyang North (most high-speed trains): Lines 2 and 4.',
+          'SY:桃仙机场': 'Taoxian Airport: Line 2 north to the city centre (青年大街, about 45 minutes).'},
+    pop=[['SY:沈阳北站', 'SY:中街', 'Shenyang North → Zhongjie'], ['SY:桃仙机场', 'SY:青年大街', 'Airport → Qingnian Avenue']],
+    fix={'SYT5': {'rename': {'综合保税区': ['浑南综合保税区', 'Hunnan Bonded Zone']}, 'name': 'Tram 5', 'note': 'Hunnan tram: Olympic Center to Shenfu New City. Shenyang’s other tram lines are not included yet.'}},
+    map=None,
+)
+
+CITIES['FZ'] = dict(
+    prov='FJ', en='Fuzhou', zh='福州', sys='Fuzhou Metro', source='wikidata',
+    fare={'tiers': [[6, 2], [11, 3], [17, 4], [24, 5], [32, 6]], 'top': 7, 'step': [9, 1]}, farenote={'FZBHK': 'the Binhai Express has its own fares'}, hours=[6.5, 23],
+    speed={'FZBHK': 80}, ab={'FZBHK': 'BH'}, zhn={'FZBHK': '滨海快线'},
+    pay='In Alipay or WeChat search <b>福州地铁</b> for the Fuzhou ride code (乘车码). Ticket machines sell single tickets.',
+    tips={'FZ:福州火车南站': 'Fuzhou South (most high-speed trains): Lines 1 and 5.',
+          'FZ:机场': 'Changle Airport: the Binhai Express to Fuzhou station (福州火车站) via the city centre.'},
+    pop=[['FZ:福州火车南站', 'FZ:东街口', 'Fuzhou South → Dongjiekou'], ['FZ:机场', 'FZ:福州火车站', 'Airport → Fuzhou station']],
+    fix={'FZ6': {'seq': ['十八孔闸', {'zh': '金滨路', 'en': 'Jinbin Road', 'll': [25.874387, 119.600148]}, '沙尾', '滨海中央商务区', {'zh': '万沙·滨海三中', 'en': 'Wansha', 'll': [25.898266, 119.606178]}, '万寿', '下吴', '沙京', '鹤上', '吴航', '十洋', '郑和', '航城', '营前', '下洋', '梁厝', '樟岚', '林浦', '潘墩']}, 'FZBHK': {'name': 'Binhai Express (airport)'}},
+    map=None,
+)
+
+CITIES['XM'] = dict(
+    prov='FJ', en='Xiamen', zh='厦门', sys='Xiamen Metro', source='wikidata',
+    fare={'tiers': [[6, 2], [11, 3], [17, 4], [24, 5], [32, 6]], 'top': 7, 'step': [9, 1]}, hours=[6.5, 22.5],
+    pay='In Alipay or WeChat search <b>厦门地铁</b> for the Xiamen ride code (乘车码). Ticket machines sell single tickets.',
+    tips={'XM:厦门北站': 'Xiamen North (most high-speed trains): Lines 1 and 4.',
+          'XM:镇海路': 'Zhongshan Road pedestrian street is a few minutes’ walk. For Gulangyu, walk on to the Dongdu or Xiamen ferry terminals (about 2 km).'},
+    pop=[['XM:厦门北站', 'XM:镇海路', 'Xiamen North → Zhongshan Road'], ['XM:厦门火车站', 'XM:五缘湾', 'Xiamen station → Wuyuan Bay']],
+    map=None,
+)
+
+CITIES['KM'] = dict(
+    prov='YN', en='Kunming', zh='昆明', sys='Kunming Metro', source='wikidata',
+    fare={'tiers': [[4, 2], [8, 3], [12, 4], [18, 5], [24, 6]], 'top': 7, 'step': [8, 1]}, hours=[6.5, 22.5],
+    speed={'KM6': 60}, zhn={'KM1B': '1号线支线'},
+    pay='In Alipay or WeChat search <b>昆明地铁</b> for the Kunming ride code (乘车码). Ticket machines sell single tickets.',
+    tips={'KM:机场中心': 'Changshui Airport: Line 6 to 塘子巷 (Tangzixiang) in the city, about 45 minutes; change there for Line 2.',
+          'KM:昆明南火车站': 'Kunming South (high-speed trains): Lines 1 and 4.'},
+    pop=[['KM:机场中心', 'KM:东风广场', 'Airport → Dongfeng Square'], ['KM:昆明南火车站', 'KM:五一路', 'Kunming South → city centre']],
+    fix={'KM2': {'drop': ['昆明火车站', '宝丰']}},   # Line 2 ends at 环城南路 on OSM: the extension isn't open
+    map=None,
+)
+
+CITIES['DL'] = dict(
+    prov='LN', en='Dalian', zh='大连', sys='Dalian Metro', source='wikidata',
+    fare={'tiers': [[6, 2], [11, 3], [17, 4], [24, 5], [32, 6]], 'top': 7, 'step': [9, 1]}, hours=[6, 22],
+    speed={'DL3': 60, 'DL3B': 60, 'DL12': 70, 'DL13': 70}, zhn={'DL3B': '3号线支线'},
+    pay='In Alipay or WeChat search <b>大连地铁</b> for the Dalian ride code (乘车码). Ticket machines sell single tickets, and the 明珠卡 card works too.',
+    tips={'DL:大连北站': 'Dalian North (high-speed trains): Lines 1 and 2.',
+          'DL:机场': 'Zhoushuizi Airport: Line 2 to the city centre (中山广场) in about 30 minutes.'},
+    pop=[['DL:大连北站', 'DL:中山广场', 'Dalian North → Zhongshan Square'], ['DL:中山广场', 'DL:星海广场', 'Zhongshan Square → Xinghai Square']],
+    fix={'names': {'凌水': ['海事大学', 'Maritime University'], '南松路': ['虹锦路', 'Hongjin Road']}},
+    map=None,
+)
+
+CITIES['NN'] = dict(
+    prov='GX', en='Nanning', zh='南宁', sys='Nanning Rail Transit', source='wikidata',
+    fare=dict(tiers=[[6, 2], [11, 3], [17, 4], [24, 5]], top=6, step=[8, 1]), hours=[6.5, 23],
+    pay='In Alipay or WeChat search <b>南宁轨道交通</b> for the Nanning ride code (乘车码). Ticket machines sell single tickets.',
+    tips={'NN:火车东站': 'Nanning East (high-speed trains): Line 1 into the city (朝阳广场 about 20 minutes).'},
+    pop=[['NN:火车东站', 'NN:朝阳广场', 'Nanning East → Chaoyang Square'], ['NN:朝阳广场', 'NN:青秀山', 'Chaoyang Square → Qingxiu Mountain']],
+    fix={'NN3': {'add': [['广西规划馆', {'zh': '总部基地', 'en': 'Headquarters Base', 'll': [22.769968, 108.372322]}]]}, 'NN4': {'add': [['玉象路', {'zh': '总部基地', 'en': 'Headquarters Base', 'll': [22.769968, 108.372322]}]]}},   # an interchange Wikidata lacks
     map=None,
 )
 
