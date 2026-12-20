@@ -160,12 +160,6 @@ svc('GZQY', 'Guangzhou–Qingyuan intercity railway', 'C', 30, 120, 0.45,
 svc('WUGUANG', 'Wuhan–Guangzhou high-speed railway (north)', 'G', 15, 230, 0.47,
     ['广州南', '广州北', '清远', '英德西', '韶关', '乐昌东'],
     note='Northbound trains to Shaoguan continue to Changsha, Wuhan and Beijing.')
-svc('GZWH', 'Guangzhou South – Wuhan high-speed rail', 'G', 30, 265, 0.44,
-    ['广州南', '韶关', '郴州西', '衡阳东', '长沙南', '岳阳东', '武汉'],
-    note='Beijing–Guangzhou high-speed line, about 4 to 4½ hours. Trains from the south arrive at Wuhan station (武汉站), not Hankou or Wuchang. Stops vary by train: check yours in 12306.')
-svc('SZWH', 'Shenzhen North – Wuhan high-speed rail', 'G', 60, 260, 0.47,
-    ['深圳北', '虎门', '广州南', '长沙南', '武汉'],
-    note='Direct trains from Shenzhen North via Guangzhou South to Wuhan station, about 4½ to 5 hours.')
 svc('GUIGUANG', 'Guiyang–Guangzhou high-speed railway (west)', 'G/D', 30, 200, 0.4,
     ['广州南', '佛山西', '三水南', '肇庆东', '广宁', '怀集'])
 svc('NANGUANG', 'Nanning–Guangzhou high-speed railway (west)', 'D', 30, 200, 0.4,
@@ -184,6 +178,14 @@ svc('GANSHEN', 'Ganzhou–Shenzhen high-speed railway', 'G', 60, 250, 0.47,
     ['深圳北', '东莞南', '惠州北', '博罗北', '河源东', '河源北', '龙川西'])
 svc('MEISHAN', 'Meizhou–Chaoshan high-speed railway', 'G/D', 90, 200, 0.42,
     ['潮汕', '揭阳机场', '揭阳', '丰顺东', '建桥', '畲江北', '梅州西'])
+
+# national high-speed rail between regions (packs/CNR.json): tools/rail_cn.py
+import rail_cn as RC
+RC_NEW = [zh for zh, *_ in RC.STATIONS if zh not in R]   # placed from OpenStreetMap (coords_rail_cn.json)
+for zh, en, c, big in RC.STATIONS:
+    if zh not in R: rs(zh, en, c, None, big)
+for sid, name, tr, every, sp, rate, st, note in RC.SERVICES:
+    svc(sid, name, tr, every, sp, rate, st, note=note)
 
 # names and cities for stations that appear in services but not in R above
 EXTRA = {

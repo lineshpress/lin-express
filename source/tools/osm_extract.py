@@ -8,10 +8,10 @@ Used by city_wikidata.py (--osm) and coords_osm.py to place stations Wikidata/Wi
 position for. Data © OpenStreetMap contributors, ODbL. Needs: pip install pyarrow
 """
 import json, os, sys, time
-import pyarrow.fs as pfs, pyarrow.parquet as pq
+import pyarrow as pa, pyarrow.compute as pc, pyarrow.fs as pfs, pyarrow.parquet as pq
 
 SRC = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
-KEEP = ('subway_station', 'railway_station', 'stop_position', 'platform', 'halt', 'tram_stop', 'station')
+KEEP = tuple(os.environ['OSM_KEEP'].split(',')) if os.environ.get('OSM_KEEP') else ('subway_station', 'railway_station', 'stop_position', 'platform', 'halt', 'tram_stop', 'station')   # OSM_KEEP=railway_station,station for rail only
 
 
 def latest(s3):
@@ -33,7 +33,12 @@ def main():
             g = md.row_group(r); st = lambda n: g.column(ix[n]).statistics
             if st('bbox.xmin').min <= X1 and st('bbox.xmax').max >= X0 and st('bbox.ymin').min <= Y1 and st('bbox.ymax').max >= Y0: rgs.append(r)
         if not rgs: continue
-        for row in pf.read_row_groups(rgs, columns=['subtype', 'class', 'names', 'bbox', 'sources']).to_pylist():
+        rows = []
+        for r in rgs:   # one row group at a time, filtered before conversion: a country-sized box fits in memory
+            tb = pf.read_row_group(r, columns=['subtype', 'class', 'names', 'bbox', 'sources'])
+            tb = tb.filter(pc.and_(pc.equal(tb['subtype'], 'transit'), pc.is_in(tb['class'], value_set=pa.array(KEEP))))
+            rows += tb.to_pylist(); del tb
+        for row in rows:
             bb = row['bbox']
             if row['subtype'] == 'transit' and row['class'] in KEEP and X0 <= bb['xmin'] <= X1 and Y0 <= bb['ymin'] <= Y1:
                 n = row['names'] or {}

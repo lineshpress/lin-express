@@ -409,7 +409,7 @@ el.addEventListener('click',end);window.LXintro=play;if(h.dataset.intro)play(h.d
   <h2>Tips for the train</h2>
   <ul class="tips">
     <li>Buy tickets in the <b>Railway 12306</b> app or at station ticket machines/counters. Foreigners book with a passport, and the passport is your ticket at the gate.</li>
-    <li>Arrive at least <b>30 minutes</b> before departure at big stations (Guangzhou South, Shenzhen North): there is a security check, and gates close about 5 minutes before the train leaves.</li>
+    <li>Arrive at least <b>30 minutes</b> before departure at big stations (such as Guangzhou South, Beijing South or Shanghai Hongqiao): there is a security check, and gates close about 5 minutes before the train leaves.</li>
     <li>Trains do not all stop at every station on a line. The app shows typical times; pick a train that stops at your station in 12306.</li>
     <li>Follow signs for <b>出发 / 进站 Departures</b> when going in and <b>出站 / 地铁 Exit / Metro</b> when you arrive.</li>
     <li>Your seat ticket shows the carriage (车厢) and seat number; platforms have numbered marks where each carriage stops.</li>
@@ -451,7 +451,7 @@ D.meta={};
  for(const p of Object.values(HAVE).sort((a,b)=>!!PKX.rail[a.id]-!!PKX.rail[b.id])){
   for(const s of p.stations||[])if(!sid.has(s.id)){sid.add(s.id);D.stations.push(s)}
   for(const l of p.lines||[])if(!lid.has(l.id)&&l.st.every(i=>sid.has(i))){lid.add(l.id);D.lines.push(l)}
-  D.links.push(...(p.links||[]));D.places.push(...(p.places||[]));Object.assign(D.exits,p.exits||{});if(PKX.cities[p.id])D.meta[p.id]=p.meta||{}}
+  D.links.push(...(p.links||[]));D.places.push(...(p.places||[]));Object.assign(D.exits,p.exits||{});if(PKX.cities[p.id])D.meta[p.id]=p.meta||{};else if(p.meta&&p.meta.pop)D.rpop=(D.rpop||[]).concat(p.meta.pop)}
  const byId={};D.stations.forEach(s=>byId[s.id]=s);
  D.stations.forEach(s=>s.lines=s.lines.filter(x=>lid.has(x)));
  for(const l of D.lines)for(const i of l.st)if(!byId[i].lines.includes(l.id))byId[i].lines.push(l.id);
@@ -1206,7 +1206,7 @@ cs2.innerHTML=LCITIES.map(([k,en,zh])=>`<button type="button" data-c="${k}" aria
 cs2.querySelectorAll('button').forEach(b=>b.onclick=()=>{lineCity=b.dataset.c;cs2.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));renderLines()});
 /* ---------- trains tab: popular trips, worked out live ---------- */
 const POP=[['GZ:体育西路','SZ:福田','Guangzhou → Shenzhen'],['GZ:体育西路','HK:中環','Guangzhou → Hong Kong'],['SZ:福田','HK:金鐘','Shenzhen → Hong Kong'],['GZ:体育西路','R:珠海','Guangzhou → Zhuhai'],['GZ:体育西路','MO:蓮花','Guangzhou → Macau'],['GZ:祖庙','SZ:深圳北站','Foshan → Shenzhen'],['DG:市民中心','GZ:体育西路','Dongguan → Guangzhou'],['SZ:深圳北站','R:汕头','Shenzhen → Shantou'],['GZ:体育西路','R:韶关','Guangzhou → Shaoguan'],['GZ:体育西路','R:肇庆东','Guangzhou → Zhaoqing'],['GZ:体育西路','R:湛江西','Guangzhou → Zhanjiang'],['SZ:深圳北站','R:惠州北','Shenzhen → Huizhou'],['GZ:体育西路','R:江门','Guangzhou → Jiangmen'],['SZ:深圳北站','R:梅州西','Shenzhen → Meizhou']].filter(p=>ST[p[0]]&&ST[p[1]]);
-POP.push(...Object.values(CM).flatMap(m=>m.pop||[]).filter(([a,b])=>ST[a]&&ST[b]));
+POP.push(...(D.rpop||[]).filter(([a,b])=>ST[a]&&ST[b]),...Object.values(CM).flatMap(m=>m.pop||[]).filter(([a,b])=>ST[a]&&ST[b]));
 let popDone=false;
 function renderRail(){if(popDone)return;popDone=true;
   const el=document.getElementById('raillist');

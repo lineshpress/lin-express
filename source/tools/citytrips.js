@@ -1,16 +1,16 @@
 // Check a city pack by planning trips with the real app.
 // Serve the repository root (python3 -m http.server 8765), then:
-//   node source/tools/citytrips.js SH "人民广场>迪士尼" "虹桥火车站>浦东1号2号航站楼" …
+//   node source/tools/citytrips.js SH (or SH,BJ,CNR to load several packs) "人民广场>迪士尼" "虹桥火车站>浦东1号2号航站楼" …
 // Each trip prints its time, changes, fare and the lines ridden. Stations are zh names in that city
 // (or full ids such as R:武汉). Exits non-zero on a page error or a trip with no route.
 const {chromium}=require('playwright');
-const U=process.env.U||'http://localhost:8765/',[code,...pairs]=process.argv.slice(2);
+const U=process.env.U||'http://localhost:8765/',[codes,...pairs]=process.argv.slice(2),code=codes.split(',')[0];   // BJ,SH,CNR loads several packs
 (async()=>{const b=await chromium.launch(),p=await b.newPage(),errs=[];p.on('pageerror',e=>errs.push(e.message));
  await p.addInitScript(()=>{localStorage.setItem('lin-setup','1');localStorage.setItem('lin-intro','none')});
  await p.goto(U);await p.waitForTimeout(600);
- await p.evaluate(async c=>{const pk=await (await fetch('packs/'+c+'.json',{cache:'no-store'})).json();
+ for(const c of codes.split(','))await p.evaluate(async c=>{const pk=await (await fetch('packs/'+c+'.json',{cache:'no-store'})).json();
    await new Promise((ok,no)=>{const r=indexedDB.open('lin-packs');r.onsuccess=()=>{const t=r.result.transaction('packs','readwrite');
-     t.objectStore('packs').put(pk);t.oncomplete=ok;t.onerror=no};r.onerror=no})},code);
+     t.objectStore('packs').put(pk);t.oncomplete=ok;t.onerror=no};r.onerror=no})},c);
  await p.reload();await p.waitForTimeout(900);
  const out=await p.evaluate(([c,pairs])=>{const X=window.LX,id=z=>z.includes(':')?z:c+':'+z;
    const lines=Object.values(X.LN).filter(L=>L.id.startsWith(c)||L.city===c);

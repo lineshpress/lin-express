@@ -656,5 +656,5 @@ CITIES['HET'] = dict(
 
 # Train services between regions (not needed for trips inside one region)
 RAIL = dict(id='CNR', en='China high-speed rail', zh='全国高铁',
-            note='Trains between regions, e.g. Guangzhou or Shenzhen to Wuhan.',
-            lines=['GZWH', 'SZWH'])
+            note='High-speed trains between provinces: Beijing, Shanghai, Wuhan, Xi’an, Chengdu, Kunming, Harbin, Ürümqi and more.',
+            lines=[s[0] for s in __import__('rail_cn').SERVICES], pop=__import__('rail_cn').POP)

@@ -112,9 +112,10 @@ for sid in ('GZ:龙溪',):
 
 # ---------- rail ----------
 RAILCOL = {'G': '#b5121b', 'G/D': '#b5121b', 'D': '#8a5a2b', 'C': '#0b6fb8', 'C/D': '#4b5563'}
+RCLL = json.load(open(B + 'coords_rail_cn.json')) if os.path.exists(B + 'coords_rail_cn.json') else {}   # tools/rail_cn_ll.py
 for z, r in RL.R.items():
     sid = 'R:' + z
-    c = coord(sid)
+    c = RCLL.get(z) if z in RL.RC_NEW else coord(sid)
     ST[sid] = dict(id=sid, en=r['en'], zh=z, ll=c, lines=[], city=r['city'], kind='rail', **({'est': True} if not c else {}),
                    **({'big': True} if r['big'] else {}))
 # rail stations whose article had no coordinates: same-name metro station, else approximate values
@@ -167,7 +168,8 @@ def link(a, b, mins, kind, note=''):
     have.add(k); LINKS.append([a, b, round(mins, 1), kind] + ([note] if note else []))
 for a, b, m, kind, note in RL.LINKS: link(a, b, m, kind, note)
 MANUAL = [('R:深圳', 'SZ:罗湖', 4), ('R:深圳机场', 'SZ:机场', 8), ('R:南沙北', 'GZ:庆盛', 5), ('R:新塘南', 'GZ:新塘', 8),
-          ('R:广州', 'GZ:广州火车站', 4), ('R:福田', 'SZ:福田', 3), ('R:广州长隆', 'GZ:汉溪长隆', 8), ('R:西平西', 'DG:西平', 8), ('R:珠海', 'R:珠海', 0)]
+          ('R:广州', 'GZ:广州火车站', 4), ('R:福田', 'SZ:福田', 3), ('R:广州长隆', 'GZ:汉溪长隆', 8), ('R:西平西', 'DG:西平', 8), ('R:珠海', 'R:珠海', 0),
+          ('R:北京北', 'BJ:西直门', 8)]
 for a, b, m in MANUAL:
     if a != b: link(a, b, m, 'rail')
 metro = [s for s in ST.values() if s.get('kind') != 'rail']
@@ -214,7 +216,8 @@ CITIES = {'GZ': ['Guangzhou', '广州'], 'FS': ['Foshan', '佛山'], 'SZ': ['She
           'HZ': ['Huizhou', '惠州'], 'SW': ['Shanwei', '汕尾'], 'ST': ['Shantou', '汕头'], 'CZ': ['Chaozhou', '潮州'],
           'JY': ['Jieyang', '揭阳'], 'MZ': ['Meizhou', '梅州'], 'HY': ['Heyuan', '河源'], 'YJ': ['Yangjiang', '阳江'],
           'MM': ['Maoming', '茂名'], 'ZJ': ['Zhanjiang', '湛江'], 'YF': ['Yunfu', '云浮'],
-          **{k: [v['en'], v['zh']] for k, v in PM.CITIES.items()}, 'CS': ['Changsha', '长沙'], 'CZW': ['Chenzhou', '郴州'], 'HYS': ['Hengyang', '衡阳'], 'YYE': ['Yueyang', '岳阳']}
+          **{k: [v['en'], v['zh']] for k, v in PM.CITIES.items()}, 'CS': ['Changsha', '长沙'], 'CZW': ['Chenzhou', '郴州'], 'HYS': ['Hengyang', '衡阳'], 'YYE': ['Yueyang', '岳阳'],
+          **{k: list(v) for k, v in RL.RC.TOWNS.items()}}
 
 # ---------- checks ----------
 warn = []
