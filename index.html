@@ -1515,10 +1515,11 @@ function check(){
   });
 }
 installUI();
-var REG=null,us=function(m){$('updst').textContent=m};
+var APPV='3c4c4ae877',REG=null,us=function(m){$('updst').textContent=m};
 if(/[?&]u=\d/.test(location.search))try{history.replaceState(null,'',location.pathname+location.hash)}catch(e){}
 function curVer(){return ('caches' in window?caches.keys():Promise.resolve([])).then(function(ks){ks=ks.filter(function(k){return k.indexOf('lin-express-')===0});return ks.length?ks[ks.length-1].slice(12):''})}
-function hardRefresh(){us('Getting a fresh copy…');
+function goTo(v){try{if(v)sessionStorage.setItem('lin-upd',v);sessionStorage.setItem('lin-nointro','1')}catch(e){}}
+function hardRefresh(v){us('Getting a fresh copy…');goTo(v);try{sessionStorage.setItem('lin-upd-hard','1')}catch(e){}
   var a=navigator.serviceWorker?navigator.serviceWorker.getRegistrations().then(function(rs){return Promise.all(rs.map(function(r){return r.unregister()}))}):Promise.resolve();
   a.then(function(){return 'caches' in window?caches.keys().then(function(ks){return Promise.all(ks.filter(function(k){return k.indexOf('lin-express-')===0}).map(function(k){return caches.delete(k)}))}):0})
    .catch(function(){}).then(function(){try{sessionStorage.setItem('lin-nointro','1')}catch(e){}location.replace(location.pathname+'?u='+Date.now())})}
@@ -1530,25 +1531,33 @@ function checkUpd(){
   Promise.all([fetch('sw.js?t='+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.text()}),curVer()]).then(function(x){
     var m=/lin-express-([0-9a-f]+)/.exec(x[0]),nv=m&&m[1],cv=x[1];
     if(!nv)throw 0;
-    if(nv===cv&&!(REG&&REG.waiting)){done('✓ You have the latest version ('+cv+').');return}
+    var reg=REG,hard=function(){hardRefresh(nv)};
+    if(nv===APPV&&!(reg&&reg.waiting)){done('✓ You have the latest version ('+APPV+').');return}
     us('A new version is out. Downloading it…');
-    var reg=REG,apply=function(w){asked=true;us('Installing the new version…');w.postMessage('skip');setTimeout(hardRefresh,8000)};
-    if(!reg){hardRefresh();return}
+    var apply=function(w){asked=true;goTo(nv);us('Installing the new version…');w.postMessage('skip');setTimeout(hard,8000)};
+    if(!reg){hard();return}
     if(reg.waiting){apply(reg.waiting);return}
-    var t=setTimeout(hardRefresh,30000),watch=function(w){if(!w)return;w.addEventListener('statechange',function(){if(w.state==='installed'){clearTimeout(t);apply(w)}else if(w.state==='redundant'){clearTimeout(t);hardRefresh()}})};
+    if(cv===nv&&!reg.installing){us('Opening the new version…');goTo(nv);location.reload();return}   // already saved on the phone: just reopen
+    var t=setTimeout(hard,30000),watch=function(w){if(!w)return;w.addEventListener('statechange',function(){if(w.state==='installed'){clearTimeout(t);apply(w)}else if(w.state==='redundant'){clearTimeout(t);hard()}})};
     if(reg.installing)watch(reg.installing);
     reg.addEventListener('updatefound',function(){watch(reg.installing)});
-    reg.update().then(function(){if(reg.waiting){clearTimeout(t);apply(reg.waiting)}},function(){clearTimeout(t);hardRefresh()});
+    reg.update().then(function(){if(reg.waiting){clearTimeout(t);apply(reg.waiting)}},function(){clearTimeout(t);hard()});
   }).catch(function(e){console.warn('update check',e);done('Could not reach the Lin Express website. Check your connection and try again.')})}
 $('updchk').onclick=checkUpd;
-if(canSW)curVer().then(function(v){if(v&&!$('updst').textContent)us('Version on this device: '+v+'.')});
+us('Version on this device: '+APPV+'.');
+(function(){var want=null,hard=null;try{want=sessionStorage.getItem('lin-upd');hard=sessionStorage.getItem('lin-upd-hard');sessionStorage.removeItem('lin-upd')}catch(e){}
+  if(!want)return;
+  if(want===APPV){try{sessionStorage.removeItem('lin-upd-hard')}catch(e){}us('✓ Updated to version '+APPV+'.');return}
+  if(!hard&&canSW){hardRefresh(want);return}          // the reload still showed the old page: get a fresh copy once
+  try{sessionStorage.removeItem('lin-upd-hard')}catch(e){}
+  us('The new version is still being put online. Try again in a few minutes.')})();
 if(!canSW){
   st(location.protocol==='file:'?'You opened a saved copy of the file. It works offline in this browser; for a home-screen app, use the hosted version.':'Offline saving is not available in this viewer. Open the hosted version of Lin Express to install it.',false);
   return;
 }
 var asked=false;
 function offer(w){$('updbar').hidden=false;$('updgo').onclick=function(){asked=true;w.postMessage('skip')}}
-navigator.serviceWorker.addEventListener('controllerchange',function(){if(asked){try{sessionStorage.setItem('lin-nointro','1')}catch(e){}location.reload()}else check()});
+navigator.serviceWorker.addEventListener('controllerchange',function(){if(asked){try{sessionStorage.setItem('lin-nointro','1')}catch(e){}location.reload()}else{check();curVer().then(function(v){if(v&&v!==APPV){$('updbar').hidden=false;$('updgo').onclick=function(){goTo(v);location.reload()}}})}});
 navigator.serviceWorker.register('sw.js').then(function(reg){REG=reg;
   if(reg.waiting&&navigator.serviceWorker.controller)offer(reg.waiting);
   reg.addEventListener('updatefound',function(){var w=reg.installing;if(!w)return;

@@ -65,10 +65,17 @@ open(root('manifest.webmanifest'), 'w').write(json.dumps(man, indent=2))
 # 4. Service worker; its version is a hash of the app files, so any change triggers an update on phones
 files = ['index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'] + ['maps/%s.jpg' % m for m in MAPS]
 ver = hashlib.sha256(b''.join(open(root(f), 'rb').read() for f in files)).hexdigest()[:10]
+# the page knows its own version, so "Check for updates" compares what is on screen, not what is cached
+assert h.count('__APPV__') == 1
+open(root('index.html'), 'w').write(h.replace('__APPV__', ver))
+open(src('build/lin-express.html'), 'w').write(single.replace('__APPV__', ver))
 sw = '''// Lin Express offline cache. The version changes whenever the app changes.
 const V='lin-express-%s';
 const FILES=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./apple-touch-icon.png',%s];
-self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(FILES.map(u=>new Request(u,{cache:'reload'})))))});
+self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>Promise.all(FILES.map(async u=>{
+  const r=await fetch(u+'?v=%s',{cache:'reload'});if(!r.ok)throw new Error(u+' '+r.status);
+  if(u==='./'||u==='./index.html'){if(!(await r.clone().text()).includes("APPV='%s'"))throw new Error('old copy of '+u)}
+  await c.put(u,r)}))))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith('lin-express-')&&k!==V).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
 self.addEventListener('message',e=>{if(e.data==='skip')self.skipWaiting()});
 self.addEventListener('fetch',e=>{
@@ -80,6 +87,6 @@ self.addEventListener('fetch',e=>{
     return fetch(r);
   })());
 });
-''' % (ver, ','.join("'./maps/%s.jpg'" % m for m in MAPS))
+''' % (ver, ','.join("'./maps/%s.jpg'" % m for m in MAPS), ver, ver)
 open(root('sw.js'), 'w').write(sw)
 print('built version', ver)
