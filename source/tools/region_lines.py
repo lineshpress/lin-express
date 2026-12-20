@@ -232,6 +232,7 @@ LINKS = [
     ('WH:汉口火车站', 'WH:汉口站北广场', 8, 'walk', 'Line 2 is under the south square of Hankou station, Line 12 under the north square: walk through the station concourse.'),
     ('WH:武昌火车站', 'WH:武昌站东广场', 7, 'walk', 'Lines 4 and 7 are on the west side of Wuchang station, Lines 11 and 12 on the east side.'),
     ('WH:武汉站西广场', 'WH:武汉站东广场', 10, 'walk', 'Wuhan station: Line 5 is under the east square, Line 19 under the west square, Line 4 underneath the station.'),
+    ('HGH:姑娘桥', 'SX:姑娘桥', 4, 'walk', 'Guniangqiao: Hangzhou Line 5 and Shaoxing Line 1 share the station. Change trains and pay again: each city has its own ride code.'),
     ('SH:花桥', 'SUZ:花桥', 4, 'walk', 'Huaqiao: Shanghai Line 11 and Suzhou Line 11 share the station. Change trains and pay again: each city has its own ride code.'),
     ('R:横琴', 'MO:橫琴', 20, 'border', 'Hengqin port: one joint inspection for leaving the mainland and entering Macau, about 15–30 minutes. Passport or permit needed.'),
 ]

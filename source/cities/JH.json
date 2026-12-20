@@ -1,0 +1,306 @@
+{
+ "code": "JH",
+ "system": "Q17028075",
+ "system_en": "Jinhua Rail Transit",
+ "system_zh": "金华轨道交通",
+ "fetched": "2026-12-20",
+ "lines": [
+  {
+   "id": "JHJYD",
+   "name": "Jinyidong Line",
+   "zh": "金义东线",
+   "color": "#ff00cc",
+   "q": "Q43304703",
+   "st": [
+    {
+     "zh": "金华站",
+     "en": "Jinhua",
+     "q": "Q110660118",
+     "ll": [
+      29.110556,
+      119.631667
+     ]
+    },
+    {
+     "zh": "双溪西路",
+     "en": "West Shuangxi Road",
+     "q": "Q111464861",
+     "ll": [
+      29.091111,
+      119.638889
+     ]
+    },
+    {
+     "zh": "八一南街",
+     "en": "South Bayi Street",
+     "q": "Q111526505",
+     "ll": [
+      29.084722,
+      119.650278
+     ]
+    },
+    {
+     "zh": "万达广场",
+     "en": "Wanda Plaza",
+     "q": "Q110675202",
+     "ll": [
+      29.091389,
+      119.671111
+     ]
+    },
+    {
+     "zh": "大堰河街",
+     "en": "Dayanhe Street",
+     "q": "Q110852524",
+     "ll": [
+      29.100278,
+      119.698056
+     ]
+    },
+    {
+     "zh": "轨道大厦",
+     "en": "Railway Building",
+     "q": "Q111537098",
+     "ll": [
+      29.10036,
+      119.71648
+     ]
+    },
+    {
+     "zh": "金华南站",
+     "en": "Jinhuanan",
+     "q": "Q110691031",
+     "ll": [
+      29.116944,
+      119.732222
+     ]
+    },
+    {
+     "zh": "塘雅",
+     "en": "Tangya",
+     "q": "Q111537115",
+     "ll": [
+      29.16996,
+      119.80156
+     ]
+    },
+    {
+     "zh": "综保区",
+     "en": "Comprehensive Bonded Zone",
+     "q": "Q111537260",
+     "ll": [
+      29.18798,
+      119.85289
+     ]
+    },
+    {
+     "zh": "新区",
+     "en": "Xinqu",
+     "q": "Q111537265",
+     "ll": [
+      29.1958,
+      119.86927
+     ]
+    },
+    {
+     "zh": "东华街",
+     "en": "Donghua Street",
+     "q": "Q111537276",
+     "ll": [
+      29.20146,
+      119.88921
+     ]
+    },
+    {
+     "zh": "义亭",
+     "en": "Yiting",
+     "q": "Q111537279",
+     "ll": [
+      29.2394,
+      119.96824
+     ]
+    },
+    {
+     "zh": "官塘",
+     "en": "Guantang",
+     "q": "Q110877131",
+     "ll": [
+      29.272222,
+      120.014722
+     ]
+    },
+    {
+     "zh": "稠江",
+     "en": "Choujiang",
+     "q": "Q111537289",
+     "ll": [
+      29.28322,
+      120.03237
+     ]
+    },
+    {
+     "zh": "绣湖",
+     "en": "Xiuhu",
+     "q": "Q110965988",
+     "ll": [
+      29.308056,
+      120.058333
+     ]
+    },
+    {
+     "zh": "秦塘",
+     "en": "Qintang",
+     "q": "Q110651961",
+     "ll": [
+      29.331389,
+      120.083333
+     ]
+    },
+    {
+     "zh": "国际商贸城",
+     "en": "International Trade Center",
+     "q": "Q117787546",
+     "ll": [
+      29.3337,
+      120.09828
+     ]
+    },
+    {
+     "zh": "浙医四院",
+     "en": "The Fourth Affiliated Hospital Zhejiang University School of Medicine",
+     "q": "Q117708076",
+     "ll": [
+      29.332917,
+      120.120029
+     ]
+    },
+    {
+     "zh": "江东",
+     "en": "Jiangdong",
+     "q": "Q117787559",
+     "ll": [
+      29.32432,
+      120.14189
+     ]
+    },
+    {
+     "zh": "木雕城",
+     "en": "Woodcarvings Center",
+     "q": "Q117708039",
+     "ll": [
+      29.300069,
+      120.181332
+     ]
+    },
+    {
+     "zh": "歌山路",
+     "en": "Geshan Road",
+     "q": "Q117708012",
+     "ll": [
+      29.284014,
+      120.209612
+     ]
+    },
+    {
+     "zh": "人民路",
+     "en": "Renmin Road",
+     "q": "Q117464210",
+     "ll": [
+      29.280278,
+      120.234444
+     ]
+    },
+    {
+     "zh": "会展中心",
+     "en": "Conference & Exhibition Center",
+     "q": "Q117787584",
+     "ll": [
+      29.27386,
+      120.25501
+     ]
+    },
+    {
+     "zh": "体育馆",
+     "en": "Sports Center",
+     "q": "Q117787601",
+     "ll": [
+      29.26589,
+      120.27648
+     ]
+    },
+    {
+     "zh": "横店高铁站",
+     "en": "Hengdian",
+     "q": "Q130242749",
+     "ll": [
+      29.217436,
+      120.2599
+     ]
+    },
+    {
+     "zh": "明清宫",
+     "en": "Ming & Qing Dynasty Palace",
+     "q": "Q117459232",
+     "ll": [
+      29.1775,
+      120.3025
+     ]
+    }
+   ]
+  },
+  {
+   "id": "JHJYDB",
+   "name": "Jinyidong Line (branch to Yiwu)",
+   "zh": "金义东线",
+   "color": "#ff00cc",
+   "q": "Q43304703",
+   "st": [
+    {
+     "zh": "秦塘",
+     "en": "Qintang",
+     "q": "Q110651961",
+     "ll": [
+      29.331389,
+      120.083333
+     ]
+    },
+    {
+     "zh": "春晗",
+     "en": "Chunhan",
+     "q": "Q117708104",
+     "ll": [
+      29.339465,
+      120.065339
+     ]
+    },
+    {
+     "zh": "凌云",
+     "en": "Lingyun",
+     "q": "Q117771658",
+     "ll": [
+      29.35373,
+      120.05267
+     ]
+    },
+    {
+     "zh": "义乌高铁站",
+     "en": "Yiwu",
+     "q": "Q123039238",
+     "ll": [
+      29.38046,
+      120.03903
+     ]
+    }
+   ],
+   "note": "Some Jinyidong Line trains run to Yiwu (义乌高铁站), others along the main line: check the 往 sign."
+  }
+ ],
+ "report": [
+  "Jinyidong Line: placed by position, check order near 金华",
+  "  CHECK Jinyidong Line: separate stretch 金华…塘雅 joined on by position (5.4 km): is it open, and is it this line?",
+  "Jinyidong Line: long hop 金华南站 – 塘雅 8.9 km",
+  "Jinyidong Line: long hop 东华街 – 义亭 8.8 km",
+  "JHJYD Jinyidong Line: 26 stations, 87.2 km",
+  "JHJYDB Jinyidong Line (branch to Yiwu): 4 stations, 7.2 km"
+ ]
+}

@@ -27,6 +27,15 @@ PROVINCES = {
     'FJ': ('Fujian', '福建'),
     'YN': ('Yunnan', '云南'),
     'GX': ('Guangxi', '广西'),
+    'HL': ('Heilongjiang', '黑龙江'),
+    'JL': ('Jilin', '吉林'),
+    'GZH': ('Guizhou', '贵州'),
+    'JX': ('Jiangxi', '江西'),
+    'HE': ('Hebei', '河北'),
+    'SXI': ('Shanxi', '山西'),
+    'GS': ('Gansu', '甘肃'),
+    'XJ': ('Xinjiang', '新疆'),
+    'NM': ('Inner Mongolia', '内蒙古'),
 }
 
 CITIES = {
@@ -385,6 +394,264 @@ CITIES['NN'] = dict(
     pop=[['NN:火车东站', 'NN:朝阳广场', 'Nanning East → Chaoyang Square'], ['NN:朝阳广场', 'NN:青秀山', 'Chaoyang Square → Qingxiu Mountain']],
     fix={'NN3': {'add': [['广西规划馆', {'zh': '总部基地', 'en': 'Headquarters Base', 'll': [22.769968, 108.372322]}]]}, 'NN4': {'add': [['玉象路', {'zh': '总部基地', 'en': 'Headquarters Base', 'll': [22.769968, 108.372322]}]]}},   # an interchange Wikidata lacks
     map=None,
+)
+
+CITIES['WZ'] = dict(
+    prov='ZJ',
+    en='Wenzhou',
+    zh='温州',
+    sys='Wenzhou Rail Transit',
+    fare={'tiers': [[6, 2], [12, 3], [19, 4], [27, 5], [36, 6], [46, 7]], 'top': 8, 'step': [12, 1]},
+    hours=[6, 22.5],
+    speed={'WZS1': 75, 'WZS2': 75},
+    ab={'WZS1': 'S1', 'WZS2': 'S2'},
+    zhn={'WZS1': 'S1线', 'WZS2': 'S2线'},
+    pay='In Alipay or WeChat search <b>温州轨道</b> for the Wenzhou ride code (乘车码). Ticket machines sell single tickets.',
+    tips={'WZ:机场': 'Longwan Airport: Line S1 west to Wenzhou South (动车南站) or across to Lines S2 north.', 'WZ:动车南站': 'Wenzhou South (high-speed trains): Line S1.'},
+    pop=[['WZ:动车南站', 'WZ:机场', 'Wenzhou South → Airport']],
+    fix={'WZS2': {'name': 'Line S2'}},
+    source='wikidata', map=None,
+)
+
+CITIES['SX'] = dict(
+    prov='ZJ',
+    en='Shaoxing',
+    zh='绍兴',
+    sys='Shaoxing Metro',
+    fare={'tiers': [[6, 2], [11, 3], [17, 4], [24, 5], [32, 6]], 'top': 7, 'step': [9, 1]},
+    hours=[6, 22.5],
+    zhn={'SX1B': '1号线支线'},
+    pay='In Alipay or WeChat search <b>绍兴地铁</b> for the Shaoxing ride code (乘车码). Ticket machines sell single tickets.',
+    tips={'SX:姑娘桥': 'Guniangqiao: Shaoxing Line 1 meets Hangzhou Line 5 here. Change trains and pay again: Hangzhou has its own ride code.', 'SX:绍兴北站': 'Shaoxing North (high-speed trains): the Line 1 branch (1号线支线). Check the 往 sign: Line 1 trains run on two routes.'},
+    pop=[['SX:火车站', 'SX:鲁迅故里', 'Shaoxing station → Lu Xun’s Hometown']],
+    fix={'SX1B': {'name': 'Line 1 (Shaoxing North branch)'}, 'SX1': {'add': [['黄酒小镇', {'zh': '张墅', 'en': 'Zhangshu', 'll': [30.055504, 120.549595]}]]}},
+    source='wikidata', map=None,
+)
+
+CITIES['JH'] = dict(
+    prov='ZJ',
+    en='Jinhua',
+    zh='金华',
+    sys='Jinhua Rail Transit',
+    fare={'tiers': [[6, 2], [12, 3], [19, 4], [27, 5], [36, 6], [46, 7]], 'top': 8, 'step': [12, 1]},
+    hours=[6, 22],
+    speed={'JHJYD': 75, 'JHYD': 75},
+    ab={'JHJYD': 'JY', 'JHYD': 'YD'},
+    zhn={'JHJYD': '金义线', 'JHYD': '义东线'},
+    pay='In Alipay or WeChat search <b>金华轨道</b> for the Jinhua ride code (乘车码). Ticket machines sell single tickets.',
+    tips={'JH:秦塘': 'Qintang: change between the Jinyi line (to Jinhua) and the Yidong line (to Yiwu station and Hengdian).', 'JH:横店高铁站': 'For Hengdian World Studios: take a taxi or bus from the station (about 5 km).'},
+    pop=[['JH:金华站', 'JH:国际商贸城', 'Jinhua station → Yiwu International Trade City'], ['JH:义乌高铁站', 'JH:横店高铁站', 'Yiwu station → Hengdian']],
+    fix={'JHJYD': {'seq': ['金华站', '双溪西路', '八一南街', '万达广场', '大堰河街', '轨道大厦', '金华南站', '塘雅', '综保区', '新区', '东华街', '义亭', '官塘', '稠江', '绣湖', '秦塘'], 'name': 'Jinyi Line'}, 'JHJYDB': {'skip': True}, '+': {'JHYD': {'name': 'Yidong Line', 'zh': '义东线', 'from': 'JHJYD', 'seq': ['义乌高铁站', '凌云', '春晗', '秦塘', '国际商贸城', '浙医四院', '江东', '木雕城', '歌山路', '人民路', '会展中心', '体育馆', '横店高铁站', '明清宫'], 'color': '#00a0e9'}}},
+    source='wikidata', map=None,
+)
+
+CITIES['TZ'] = dict(
+    prov='ZJ',
+    en='Taizhou',
+    zh='台州',
+    sys='Taizhou Rail Transit',
+    fare={'tiers': [[6, 2], [12, 3], [19, 4], [27, 5], [36, 6], [46, 7]], 'top': 8, 'step': [12, 1]},
+    hours=[6, 22],
+    speed={'TZS1': 75},
+    ab={'TZS1': 'S1'},
+    zhn={'TZS1': 'S1线'},
+    pay='In Alipay or WeChat search <b>台州轨道</b> for the Taizhou ride code (乘车码). Ticket machines sell single tickets.',
+    tips={'TZ:台州火车站': 'Taizhou station (high-speed trains): Line S1 south to Wenling.'},
+    pop=[['TZ:台州火车站', 'TZ:温岭火车站', 'Taizhou station → Wenling']],
+    source='wikidata', map=None,
+)
+
+CITIES['CHZ'] = dict(
+    prov='JS',
+    en='Changzhou',
+    zh='常州',
+    sys='Changzhou Metro',
+    fare={'tiers': [[6, 2], [11, 3], [17, 4], [24, 5], [32, 6]], 'top': 7, 'step': [9, 1]},
+    hours=[6, 22.5],
+    pay='In Alipay or WeChat search <b>常州地铁</b> for the Changzhou ride code (乘车码). Ticket machines sell single tickets.',
+    tips={'CHZ:常州火车站': 'Changzhou station: Line 1. Changzhou North (high-speed trains) is at the line’s north end (常州北站).'},
+    pop=[['CHZ:常州北站', 'CHZ:南大街', 'Changzhou North → Nandajie'], ['CHZ:常州火车站', 'CHZ:红梅公园', 'Changzhou station → Hongmei Park']],
+    source='wikidata', map=None,
+)
+
+CITIES['XZ'] = dict(
+    prov='JS',
+    en='Xuzhou',
+    zh='徐州',
+    sys='Xuzhou Metro',
+    fare={'tiers': [[6, 2], [11, 3], [17, 4], [24, 5], [32, 6]], 'top': 7, 'step': [9, 1]},
+    hours=[6, 22.5],
+    pay='In Alipay or WeChat search <b>徐州地铁</b> for the Xuzhou ride code (乘车码). Ticket machines sell single tickets.',
+    tips={'XZ:徐州东站': 'Xuzhou East (high-speed trains): Line 1 into the centre (彭城广场, about 25 minutes).'},
+    pop=[['XZ:徐州东站', 'XZ:彭城广场', 'Xuzhou East → Pengcheng Square'], ['XZ:徐州火车站', 'XZ:淮塔', 'Xuzhou station → Huaihai Campaign Memorial']],
+    source='wikidata', map=None,
+)
+
+CITIES['NT'] = dict(
+    prov='JS',
+    en='Nantong',
+    zh='南通',
+    sys='Nantong Rail Transit',
+    fare={'tiers': [[6, 2], [11, 3], [17, 4], [24, 5], [32, 6]], 'top': 7, 'step': [9, 1]},
+    hours=[6, 22.5],
+    pay='In Alipay or WeChat search <b>南通地铁</b> for the Nantong ride code (乘车码). Ticket machines sell single tickets.',
+    tips={'NT:南通西站': 'Nantong West (high-speed trains to Shanghai): Line 1.'},
+    pop=[['NT:南通火车站', 'NT:北大街', 'Nantong station → Beidajie']],
+    source='wikidata', map=None,
+)
+
+CITIES['LY'] = dict(
+    prov='HA',
+    en='Luoyang',
+    zh='洛阳',
+    sys='Luoyang Subway',
+    fare={'tiers': [[6, 2], [11, 3], [17, 4], [24, 5], [32, 6]], 'top': 7, 'step': [9, 1]},
+    hours=[6.5, 22.5],
+    pay='In Alipay or WeChat search <b>洛阳地铁</b> for the Luoyang ride code (乘车码). Ticket machines sell single tickets.',
+    tips={'LY:龙门高铁站': 'Luoyang Longmen (high-speed trains): Line 2. The Longmen Grottoes are about 6 km south: take a bus or taxi.'},
+    pop=[['LY:龙门高铁站', 'LY:洛邑古城', 'Longmen station → Luoyi Ancient City'], ['LY:洛阳火车站', 'LY:王城公园', 'Luoyang station → Wangcheng Park']],
+    source='wikidata', map=None,
+)
+
+CITIES['HRB'] = dict(
+    prov='HL',
+    en='Harbin',
+    zh='哈尔滨',
+    sys='Harbin Metro',
+    fare={'tiers': [[9, 2], [15, 3], [22, 4], [30, 5]], 'top': 6, 'step': [10, 1]},
+    hours=[5.5, 22.5],
+    pay='In Alipay or WeChat search <b>哈尔滨地铁</b> for the Harbin ride code (乘车码). Ticket machines sell single tickets.',
+    tips={'HRB:哈尔滨西站': 'Harbin West (high-speed trains): Line 3.', 'HRB:中央大街': 'Central Street (中央大街) and the Songhua River are a few minutes’ walk north.'},
+    pop=[['HRB:哈尔滨站', 'HRB:中央大街', 'Harbin station → Central Street'], ['HRB:哈尔滨西站', 'HRB:博物馆', 'Harbin West → Museum']],
+    source='wikidata', map=None,
+)
+
+CITIES['CC'] = dict(
+    prov='JL',
+    en='Changchun',
+    zh='长春',
+    sys='Changchun Rail Transit',
+    fare={'tiers': [[6, 2], [11, 3], [17, 4], [24, 5], [32, 6]], 'top': 7, 'step': [9, 1]},
+    hours=[5.5, 22],
+    pay='In Alipay or WeChat search <b>长春轨道</b> for the Changchun ride code (乘车码). Ticket machines sell single tickets.',
+    tips={'CC:长春站': 'Changchun station: Lines 1, 3 and 4. Changchun West (长春西站, high-speed trains) is on Line 6.'},
+    pop=[['CC:长春站', 'CC:人民广场', 'Changchun station → People’s Square'], ['CC:长春站', 'CC:长影世纪城', 'Changchun station → Changying Century City']],
+    fix={'CC5': {'add': [['红旗街', {'zh': '长影旧址博物馆', 'en': 'Changchun Film Studio Museum', 'll': [43.857438, 125.288795]}]]}, 'CC6': {'add': [['樱花街', {'zh': '亚泰足球基地', 'en': 'Yatai Football Base', 'll': [43.770103, 125.388554]}]]}},
+    source='wikidata', map=None,
+)
+
+CITIES['GY'] = dict(
+    prov='GZH',
+    en='Guiyang',
+    zh='贵阳',
+    sys='Guiyang Metro',
+    fare={'tiers': [[6, 2], [11, 3], [17, 4], [24, 5], [32, 6]], 'top': 7, 'step': [9, 1]},
+    hours=[6.5, 22.5],
+    speed={'GYS1': 55},
+    ab={'GYS1': 'S1'},
+    zhn={'GYS1': 'S1线'},
+    pay='In Alipay or WeChat search <b>贵阳地铁</b> for the Guiyang ride code (乘车码). Ticket machines sell single tickets.',
+    tips={'GY:贵阳北站': 'Guiyang North (most high-speed trains): Line 1.', 'GY:龙洞堡机场': 'Longdongbao Airport: Line 2 into the city.'},
+    pop=[['GY:贵阳北站', 'GY:河滨公园', 'Guiyang North → Riverside Park'], ['GY:龙洞堡机场', 'GY:贵阳火车站', 'Airport → Guiyang station']],
+    fix={'GY3': {'seq': ['洛湾', '东风', {'zh': '师范学院', 'en': 'Guizhou Education University', 'll': [26.639122, 106.791241]}, '高新路', '新添', '顺海', '茶店', '大营坡', '贵医', '北京路', '黔灵山公园', '延安西路', '松花路', '花果园', '五里冲', '太慈桥', '皂角井', '四方河', '甘荫塘', '中曹司', '十里河滩', '孔学堂', '贵州大学', '花溪公园', '学士路', '明珠大道', '花溪南站', '浪风关', '桐木岭']}},
+    source='wikidata', map=None,
+)
+
+CITIES['WHU'] = dict(
+    prov='AH',
+    en='Wuhu',
+    zh='芜湖',
+    sys='Wuhu Rail Transit',
+    fare={'tiers': [[6, 2], [11, 3], [17, 4], [24, 5], [32, 6]], 'top': 7, 'step': [9, 1]},
+    hours=[6.5, 22],
+    pay='In Alipay or WeChat search <b>芜湖轨道</b> for the Wuhu ride code (乘车码). Ticket machines sell single tickets.',
+    tips={'WHU:芜湖火车站': 'Wuhu station (high-speed trains): Line 1. Both Wuhu lines are monorails.'},
+    pop=[['WHU:芜湖火车站', 'WHU:鸠兹广场', 'Wuhu station → Jiuzi Square']],
+    fix={'WHU1': {'note': 'Monorail.'}, 'WHU2': {'note': 'Monorail.'}},
+    source='wikidata', map=None,
+)
+
+CITIES['NC'] = dict(
+    prov='JX',
+    en='Nanchang',
+    zh='南昌',
+    sys='Nanchang Metro',
+    fare={'tiers': [[6, 2], [11, 3], [17, 4], [24, 5], [32, 6]], 'top': 7, 'step': [9, 1]},
+    hours=[6, 23],
+    pay='In Alipay or WeChat search <b>南昌地铁</b> for the Nanchang ride code (乘车码). Ticket machines sell single tickets.',
+    tips={'NC:南昌西站': 'Nanchang West (most high-speed trains): Lines 2 and 4.', 'NC:昌北机场': 'Changbei Airport: Line 1 to the city centre (八一广场) in about 50 minutes.'},
+    pop=[['NC:南昌西站', 'NC:八一广场', 'Nanchang West → Bayi Square'], ['NC:八一广场', 'NC:滕王阁', 'Bayi Square → Tengwang Pavilion']],
+    fix={'NC1': {'drop': ['建业大道', '瑶湖定修段']}, 'names': {'斗柏路': ['柏岗', 'Baigang'], '振兴大道': ['复兴大道东', 'Fuxing Avenue East'], '岱山': ['邓埠', 'Dengbu'], '二七北路': ['上沙沟', 'Shangshagou']}},
+    source='wikidata', map=None,
+)
+
+CITIES['SJZ'] = dict(
+    prov='HE',
+    en='Shijiazhuang',
+    zh='石家庄',
+    sys='Shijiazhuang Metro',
+    fare={'tiers': [[6, 2], [11, 3], [17, 4], [24, 5], [32, 6]], 'top': 7, 'step': [9, 1]},
+    hours=[6, 22.5],
+    pay='In Alipay or WeChat search <b>石家庄地铁</b> for the Shijiazhuang ride code (乘车码). Ticket machines sell single tickets.',
+    tips={'SJZ:石家庄站': 'Shijiazhuang station (high-speed trains): Lines 2 and 3.'},
+    pop=[['SJZ:石家庄站', 'SJZ:博物院', 'Shijiazhuang station → Hebei Museum']],
+    fix={'names': {'塔坛': ['塔谈', 'Tatan']}},
+    source='wikidata', map=None,
+)
+
+CITIES['TY'] = dict(
+    prov='SXI',
+    en='Taiyuan',
+    zh='太原',
+    sys='Taiyuan Metro',
+    fare={'tiers': [[6, 2], [11, 3], [17, 4], [24, 5], [32, 6]], 'top': 7, 'step': [9, 1]},
+    hours=[6, 22.5],
+    pay='In Alipay or WeChat search <b>太原地铁</b> for the Taiyuan ride code (乘车码). Ticket machines sell single tickets.',
+    tips={'TY:太原南站': 'Taiyuan South (high-speed trains): Line 1.', 'TY:武宿1号2号航站楼': 'Wusu Airport: Line 1 to the city centre.'},
+    pop=[['TY:太原南站', 'TY:双塔', 'Taiyuan South → Twin Pagodas'], ['TY:武宿1号2号航站楼', 'TY:五一广场', 'Airport → Wuyi Square']],
+    source='wikidata', map=None,
+)
+
+CITIES['LZ'] = dict(
+    prov='GS',
+    en='Lanzhou',
+    zh='兰州',
+    sys='Lanzhou Metro',
+    fare={'tiers': [[6, 2], [11, 3], [17, 4], [24, 5], [32, 6]], 'top': 7, 'step': [9, 1]},
+    hours=[6.5, 22.5],
+    pay='In Alipay or WeChat search <b>兰州轨道</b> for the Lanzhou ride code (乘车码). Ticket machines sell single tickets.',
+    tips={'LZ:兰州西站北广场': 'Lanzhou West (high-speed trains): Line 1.', 'LZ:东方红广场': 'For the Yellow River and Zhongshan Bridge, walk about 15 minutes north.'},
+    pop=[['LZ:兰州西站北广场', 'LZ:东方红广场', 'Lanzhou West → Dongfanghong Square']],
+    source='wikidata', map=None,
+)
+
+CITIES['URC'] = dict(
+    prov='XJ',
+    en='Ürümqi',
+    zh='乌鲁木齐',
+    sys='Ürümqi Metro',
+    fare={'tiers': [[6, 2], [11, 3], [17, 4], [24, 5], [32, 6]], 'top': 7, 'step': [9, 1]},
+    hours=[8, 23.5],
+    zhn={'URCGJJ': '机场捷运'},
+    ab={'URCGJJ': 'APM'},
+    pay='In Alipay or WeChat search <b>乌鲁木齐地铁</b> for the Ürümqi ride code (乘车码). Ticket machines sell single tickets.',
+    tips={'URC:国际机场': 'Diwopu Airport: Line 1 to the city centre (南门, about 45 minutes). The airport shuttle (Airport MRT) links the terminals. Trains start late: Xinjiang keeps Beijing time.'},
+    pop=[['URC:国际机场', 'URC:二道桥', 'Airport → Erdaoqiao (Grand Bazaar)']],
+    fix={'URCGJJ': {'name': 'Airport shuttle'}}, farenote={'URCGJJ': 'the airport shuttle between terminals is free'}, speed={'URCGJJ': 30},
+    source='wikidata', map=None,
+)
+
+CITIES['HET'] = dict(
+    prov='NM',
+    en='Hohhot',
+    zh='呼和浩特',
+    sys='Hohhot Metro',
+    fare={'tiers': [[6, 2], [11, 3], [17, 4], [24, 5], [32, 6]], 'top': 7, 'step': [9, 1]},
+    hours=[6.5, 22],
+    pay='In Alipay or WeChat search <b>呼和浩特地铁</b> for the Hohhot ride code (乘车码). Ticket machines sell single tickets.',
+    tips={'HET:呼和浩特东站': 'Hohhot East (high-speed trains): Line 1.'},
+    pop=[['HET:呼和浩特东站', 'HET:新华广场', 'Hohhot East → Xinhua Square']],
+    source='wikidata', map=None,
 )
 
 # Train services between regions (not needed for trips inside one region)

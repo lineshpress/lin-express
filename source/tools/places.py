@@ -370,4 +370,92 @@ PLACES = [
     ('Guangxi Museum', '广西民族博物馆', 'NN:民族广场', 'guangxi museum nationalities'),
     ('Nanning East railway station', '南宁东站', 'NN:火车东站', 'nanning east railway station high speed'),
     ('Nanning railway station', '南宁站', 'NN:火车站', 'nanning railway station'),
+    # Wenzhou
+    ('Wenzhou South railway station', '温州南站', 'WZ:动车南站', 'wenzhou south railway station high speed'),
+    ('Wenzhou Longwan Airport', '温州龙湾国际机场', 'WZ:机场', 'wenzhou longwan airport wnz'),
+    # Shaoxing
+    ('Lu Xun’s Hometown', '鲁迅故里', 'SX:鲁迅故里', 'lu xun hometown former residence'),
+    ('Shaoxing railway station', '绍兴站', 'SX:火车站', 'shaoxing railway station'),
+    ('Shaoxing North railway station', '绍兴北站', 'SX:绍兴北站', 'shaoxing north railway station high speed'),
+    ('China Textile City (Keqiao)', '中国轻纺城', 'SX:中国轻纺城', 'china textile city keqiao'),
+    # Jinhua / Yiwu
+    ('Yiwu International Trade City', '义乌国际商贸城', 'JH:国际商贸城', 'yiwu international trade city futian market'),
+    ('Hengdian World Studios', '横店影视城', 'JH:横店高铁站', 'hengdian world studios', '', 'about 5 km: take a bus or taxi.'),
+    ('Jinhua railway station', '金华站', 'JH:金华站', 'jinhua railway station'),
+    ('Yiwu railway station', '义乌站', 'JH:义乌高铁站', 'yiwu railway station'),
+    # Taizhou
+    ('Taizhou railway station', '台州站', 'TZ:台州火车站', 'taizhou railway station'),
+    ('Wenling railway station', '温岭站', 'TZ:温岭火车站', 'wenling railway station'),
+    # Changzhou
+    ('Nandajie', '南大街', 'CHZ:南大街', 'nandajie shopping'),
+    ('Hongmei Park', '红梅公园', 'CHZ:红梅公园', 'hongmei park'),
+    ('China Dinosaur Park', '中华恐龙园', 'CHZ:新区公园', 'china dinosaur park', '', 'about 2 km: take a bus or taxi.'),
+    ('Changzhou North railway station', '常州北站', 'CHZ:常州北站', 'changzhou north railway station high speed'),
+    ('Changzhou railway station', '常州站', 'CHZ:常州火车站', 'changzhou railway station'),
+    # Xuzhou
+    ('Pengcheng Square', '彭城广场', 'XZ:彭城广场', 'pengcheng square'),
+    ('Huaihai Campaign Memorial', '淮海战役烈士纪念塔', 'XZ:淮塔', 'huaihai campaign memorial tower'),
+    ('Xuzhou East railway station', '徐州东站', 'XZ:徐州东站', 'xuzhou east railway station high speed'),
+    ('Xuzhou railway station', '徐州站', 'XZ:徐州火车站', 'xuzhou railway station'),
+    # Nantong
+    ('Nantong railway station', '南通站', 'NT:南通火车站', 'nantong railway station'),
+    ('Nantong West railway station', '南通西站', 'NT:南通西站', 'nantong west railway station high speed'),
+    # Luoyang
+    ('Luoyi Ancient City', '洛邑古城', 'LY:洛邑古城', 'luoyi ancient city'),
+    ('Wangcheng Park', '王城公园', 'LY:王城公园', 'wangcheng park peony'),
+    ('Longmen Grottoes', '龙门石窟', 'LY:龙门高铁站', 'longmen grottoes', '', 'about 6 km south: take a bus or taxi.'),
+    ('Luoyang Longmen railway station', '洛阳龙门站', 'LY:龙门高铁站', 'luoyang longmen railway station high speed'),
+    ('Luoyang railway station', '洛阳站', 'LY:洛阳火车站', 'luoyang railway station'),
+    # Harbin
+    ('Central Street', '中央大街', 'HRB:中央大街', 'central street zhongyang dajie songhua river'),
+    ('Saint Sophia Cathedral', '圣索菲亚大教堂', 'HRB:中央大街', 'saint sophia cathedral', '', 'about 10 minutes’ walk east.'),
+    ('Harbin railway station', '哈尔滨站', 'HRB:哈尔滨站', 'harbin railway station'),
+    ('Harbin West railway station', '哈尔滨西站', 'HRB:哈尔滨西站', 'harbin west railway station high speed'),
+    ('Harbin East railway station', '哈尔滨东站', 'HRB:哈尔滨东站', 'harbin east railway station'),
+    # Changchun
+    ('Puppet Emperor’s Palace', '伪满皇宫', 'CC:北亚泰大街', 'puppet emperors palace manchukuo imperial palace', '', 'about 15 minutes’ walk.'),
+    ('People’s Square', '人民广场', 'CC:人民广场', 'peoples square'),
+    ('Jingyuetan', '净月潭', 'CC:净月潭公园', 'jingyuetan national forest park'),
+    ('Changchun Film Studio Museum', '长影旧址博物馆', 'CC:长影旧址博物馆', 'changchun film studio museum'),
+    ('Changchun railway station', '长春站', 'CC:长春站', 'changchun railway station'),
+    ('Changchun West railway station', '长春西站', 'CC:长春西站', 'changchun west railway station high speed'),
+    # Guiyang
+    ('Jiaxiu Pavilion', '甲秀楼', 'GY:河滨公园', 'jiaxiu pavilion nanming river'),
+    ('Qianling Park', '黔灵山公园', 'GY:黔灵山公园', 'qianling park mountain monkeys'),
+    ('Guiyang North railway station', '贵阳北站', 'GY:贵阳北站', 'guiyang north railway station high speed'),
+    ('Guiyang railway station', '贵阳站', 'GY:贵阳火车站', 'guiyang railway station'),
+    ('Guiyang Longdongbao Airport', '贵阳龙洞堡国际机场', 'GY:龙洞堡机场', 'guiyang longdongbao airport kwe'),
+    # Wuhu
+    ('Wuhu railway station', '芜湖站', 'WHU:芜湖火车站', 'wuhu railway station'),
+    ('Fantawild Adventure Wuhu', '方特', 'WHU:方特·徽州路', 'fantawild wuhu theme park'),
+    # Nanchang
+    ('Tengwang Pavilion', '滕王阁', 'NC:滕王阁', 'tengwang pavilion prince teng'),
+    ('Bayi Square', '八一广场', 'NC:八一广场', 'bayi square august first'),
+    ('Shengjin Pagoda', '绳金塔', 'NC:绳金塔', 'shengjin pagoda'),
+    ('Nanchang West railway station', '南昌西站', 'NC:南昌西站', 'nanchang west railway station high speed'),
+    ('Nanchang railway station', '南昌站', 'NC:南昌火车站', 'nanchang railway station'),
+    ('Nanchang Changbei Airport', '南昌昌北国际机场', 'NC:昌北机场', 'nanchang changbei airport khn'),
+    # Shijiazhuang
+    ('Hebei Museum', '河北博物院', 'SJZ:博物院', 'hebei museum'),
+    ('Shijiazhuang railway station', '石家庄站', 'SJZ:石家庄站', 'shijiazhuang railway station high speed'),
+    # Taiyuan
+    ('Twin Pagodas Temple', '双塔寺', 'TY:双塔', 'twin pagodas temple yongzuo'),
+    ('Wuyi Square', '五一广场', 'TY:五一广场', 'wuyi square'),
+    ('Taiyuan South railway station', '太原南站', 'TY:太原南站', 'taiyuan south railway station high speed'),
+    ('Taiyuan railway station', '太原站', 'TY:太原站东广场', 'taiyuan railway station'),
+    ('Taiyuan Wusu Airport', '太原武宿国际机场', 'TY:武宿1号2号航站楼', 'taiyuan wusu airport tyn'),
+    # Lanzhou
+    ('Zhongshan Bridge (Yellow River)', '中山桥', 'LZ:东方红广场', 'zhongshan bridge yellow river first bridge', '', 'about 15 minutes’ walk north.'),
+    ('Lanzhou West railway station', '兰州西站', 'LZ:兰州西站北广场', 'lanzhou west railway station high speed'),
+    ('Lanzhou railway station', '兰州站', 'LZ:兰州火车站', 'lanzhou railway station'),
+    # Urumqi
+    ('International Grand Bazaar', '国际大巴扎', 'URC:二道桥', 'grand bazaar erdaoqiao'),
+    ('Xinjiang Museum', '新疆博物馆', 'URC:小西沟', 'xinjiang museum', '', 'about 10 minutes’ walk.'),
+    ('Ürümqi Diwopu Airport', '乌鲁木齐地窝堡国际机场', 'URC:国际机场', 'urumqi diwopu airport urc'),
+    ('Ürümqi railway station', '乌鲁木齐站', 'URC:乌鲁木齐站', 'urumqi railway station'),
+    # Hohhot
+    ('Inner Mongolia Museum', '内蒙古博物院', 'HET:内蒙古博物院', 'inner mongolia museum'),
+    ('Dazhao Temple', '大召寺', 'HET:将军衙署', 'dazhao temple', '', 'about 15 minutes’ walk south.'),
+    ('Hohhot East railway station', '呼和浩特东站', 'HET:呼和浩特东站', 'hohhot east railway station high speed'),
+    ('Hohhot railway station', '呼和浩特站', 'HET:呼和浩特站', 'hohhot railway station'),
 ]
