@@ -1,0 +1,95 @@
+{
+ "note": "Lines made from OpenStreetMap routes by tools/osm_line.py. © OpenStreetMap contributors, ODbL.",
+ "lines": [
+  {
+   "id": "FSTGM1",
+   "name": "Gaoming Tram",
+   "zh": "高明有轨电车",
+   "color": "#4ca585",
+   "osm": 10519278,
+   "st": [
+    {
+     "zh": "智湖",
+     "en": "Zhihu",
+     "ll": [
+      22.952196,
+      112.848284
+     ]
+    },
+    {
+     "zh": "阮埇",
+     "en": "Ruanyong",
+     "ll": [
+      22.944589,
+      112.850983
+     ]
+    },
+    {
+     "zh": "体育中心",
+     "en": "Tiyu Center",
+     "ll": [
+      22.935109,
+      112.85378
+     ]
+    },
+    {
+     "zh": "新江路",
+     "en": "Xinjiang Road",
+     "ll": [
+      22.929562,
+      112.855919
+     ]
+    },
+    {
+     "zh": "明湖公园",
+     "en": "Minghu Park",
+     "ll": [
+      22.92482,
+      112.857899
+     ]
+    },
+    {
+     "zh": "文化中心",
+     "en": "Wenhua Center",
+     "ll": [
+      22.921049,
+      112.859463
+     ]
+    },
+    {
+     "zh": "荷城",
+     "en": "Hecheng",
+     "ll": [
+      22.916634,
+      112.861194
+     ]
+    },
+    {
+     "zh": "怡乐路",
+     "en": "Yile Road",
+     "ll": [
+      22.90953,
+      112.863461
+     ]
+    },
+    {
+     "zh": "跃华路",
+     "en": "Yuehua Road",
+     "ll": [
+      22.900359,
+      112.866257
+     ]
+    },
+    {
+     "zh": "沧江路",
+     "en": "Cangjiang Road",
+     "ll": [
+      22.897271,
+      112.868374
+     ]
+    }
+   ],
+   "kind": "tram"
+  }
+ ]
+}

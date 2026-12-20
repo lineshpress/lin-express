@@ -1,0 +1,305 @@
+{
+ "note": "Lines made from OpenStreetMap by tools/osm_line.py and tools/named_line.py. © OpenStreetMap contributors, ODbL.",
+ "lines": [
+  {
+   "id": "CCT54",
+   "name": "Tram 54",
+   "zh": "54路有轨电车",
+   "kind": "tram",
+   "color": "#e60012",
+   "st": [
+    {
+     "zh": "西安大路",
+     "en": "Xianda Road",
+     "ll": [
+      43.898561,
+      125.255807
+     ]
+    },
+    {
+     "zh": "农丰市场",
+     "en": "Nongfengshichang",
+     "ll": [
+      43.896293,
+      125.255823
+     ]
+    },
+    {
+     "zh": "绿园",
+     "en": "Lvyuan",
+     "ll": [
+      43.891329,
+      125.255932
+     ]
+    },
+    {
+     "zh": "皓月大路",
+     "en": "Haoyueda Road",
+     "ll": [
+      43.886777,
+      125.255991
+     ]
+    },
+    {
+     "zh": "景阳大路",
+     "en": "Jingyangda Road",
+     "ll": [
+      43.881886,
+      125.256081
+     ]
+    },
+    {
+     "zh": "电车公司",
+     "en": "Dianchegongsi",
+     "ll": [
+      43.878191,
+      125.256165
+     ]
+    },
+    {
+     "zh": "南阳路",
+     "en": "Nanyang Road",
+     "ll": [
+      43.872483,
+      125.256242
+     ]
+    },
+    {
+     "zh": "创业大街",
+     "en": "Chuangyeda Street",
+     "ll": [
+      43.869481,
+      125.257464
+     ]
+    },
+    {
+     "zh": "东风大街",
+     "en": "Dongfengda Street",
+     "ll": [
+      43.86536,
+      125.261501
+     ]
+    },
+    {
+     "zh": "迎春路",
+     "en": "Yingchun Road",
+     "ll": [
+      43.861787,
+      125.265156
+     ]
+    },
+    {
+     "zh": "宽平大桥",
+     "en": "Kuanpingdaqiao",
+     "ll": [
+      43.859257,
+      125.268674
+     ]
+    },
+    {
+     "zh": "宽平大路",
+     "en": "Kuanpingda Road",
+     "ll": [
+      43.855051,
+      125.273961
+     ]
+    },
+    {
+     "zh": "长久路",
+     "en": "Changjiu Road",
+     "ll": [
+      43.858574,
+      125.27914
+     ]
+    },
+    {
+     "zh": "湖西路",
+     "en": "Huxi Road",
+     "ll": [
+      43.861736,
+      125.283583
+     ]
+    },
+    {
+     "zh": "长影",
+     "en": "Zhangying",
+     "ll": [
+      43.863297,
+      125.285779
+     ]
+    },
+    {
+     "zh": "工农大路",
+     "en": "Gongnongda Road",
+     "ll": [
+      43.8672,
+      125.291342
+     ]
+    }
+   ],
+   "src": "named_lines.json"
+  },
+  {
+   "id": "CCT55",
+   "name": "Tram 55",
+   "zh": "55路有轨电车",
+   "kind": "tram",
+   "color": "#009944",
+   "st": [
+    {
+     "zh": "长春西站",
+     "en": "Changchun West",
+     "ll": [
+      43.874373,
+      125.195319
+     ]
+    },
+    {
+     "zh": "站前街",
+     "en": "Zhanqian Street",
+     "ll": [
+      43.875957,
+      125.203599
+     ]
+    },
+    {
+     "zh": "市八十七中学南阳校区",
+     "en": "Shibashiqizhongxuenanyangxiaoqu",
+     "ll": [
+      43.874569,
+      125.206762
+     ]
+    },
+    {
+     "zh": "腾跃街",
+     "en": "Tengyue Street",
+     "ll": [
+      43.873781,
+      125.21332
+     ]
+    },
+    {
+     "zh": "翔天街",
+     "en": "Xiangtian Street",
+     "ll": [
+      43.873086,
+      125.221062
+     ]
+    },
+    {
+     "zh": "绿地长春上海城",
+     "en": "Lvdichangchunshanghaicheng",
+     "ll": [
+      43.873143,
+      125.227082
+     ]
+    },
+    {
+     "zh": "西环城路",
+     "en": "Xihuancheng Road",
+     "ll": [
+      43.873188,
+      125.234379
+     ]
+    },
+    {
+     "zh": "洛阳街",
+     "en": "Luoyang Street",
+     "ll": [
+      43.873296,
+      125.241863
+     ]
+    },
+    {
+     "zh": "和平大街",
+     "en": "Hepingda Street",
+     "ll": [
+      43.873289,
+      125.248136
+     ]
+    },
+    {
+     "zh": "南阳路",
+     "en": "Nanyang Road",
+     "ll": [
+      43.872483,
+      125.256242
+     ]
+    },
+    {
+     "zh": "创业大街",
+     "en": "Chuangyeda Street",
+     "ll": [
+      43.869481,
+      125.257464
+     ]
+    },
+    {
+     "zh": "东风大街",
+     "en": "Dongfengda Street",
+     "ll": [
+      43.86536,
+      125.261501
+     ]
+    },
+    {
+     "zh": "迎春路",
+     "en": "Yingchun Road",
+     "ll": [
+      43.861787,
+      125.265156
+     ]
+    },
+    {
+     "zh": "宽平大桥",
+     "en": "Kuanpingdaqiao",
+     "ll": [
+      43.859257,
+      125.268674
+     ]
+    },
+    {
+     "zh": "宽平大路",
+     "en": "Kuanpingda Road",
+     "ll": [
+      43.855051,
+      125.273961
+     ]
+    },
+    {
+     "zh": "长久路",
+     "en": "Changjiu Road",
+     "ll": [
+      43.858574,
+      125.27914
+     ]
+    },
+    {
+     "zh": "湖西路",
+     "en": "Huxi Road",
+     "ll": [
+      43.861736,
+      125.283583
+     ]
+    },
+    {
+     "zh": "长影",
+     "en": "Zhangying",
+     "ll": [
+      43.863297,
+      125.285779
+     ]
+    },
+    {
+     "zh": "工农大路",
+     "en": "Gongnongda Road",
+     "ll": [
+      43.8672,
+      125.291342
+     ]
+    }
+   ],
+   "src": "named_lines.json"
+  }
+ ]
+}

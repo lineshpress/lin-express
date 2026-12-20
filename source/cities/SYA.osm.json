@@ -1,0 +1,135 @@
+{
+ "note": "Lines made from OpenStreetMap routes by tools/osm_line.py. © OpenStreetMap contributors, ODbL.",
+ "lines": [
+  {
+   "id": "SYAT1",
+   "name": "Sanya Tram T1",
+   "zh": "三亚有轨电车",
+   "color": "#888888",
+   "osm": 8440072,
+   "st": [
+    {
+     "zh": "三亚火车站",
+     "en": "Sanya Railway Station",
+     "ll": [
+      18.297462,
+      109.488335
+     ]
+    },
+    {
+     "zh": "育秀路",
+     "en": "Yuxiu Road",
+     "ll": [
+      18.295613,
+      109.483238
+     ]
+    },
+    {
+     "zh": "凤凰路",
+     "en": "Fenghuang Road",
+     "ll": [
+      18.288849,
+      109.484795
+     ]
+    },
+    {
+     "zh": "水城路",
+     "en": "Shuicheng Road",
+     "ll": [
+      18.283089,
+      109.48983
+     ]
+    },
+    {
+     "zh": "三亚河东路",
+     "en": "Sanyahe East Road",
+     "ll": [
+      18.280166,
+      109.492157
+     ]
+    },
+    {
+     "zh": "解放路",
+     "en": "Jiefang Road",
+     "ll": [
+      18.272355,
+      109.487244
+     ]
+    },
+    {
+     "zh": "金鸡岭街",
+     "en": "Jinjiling Street",
+     "ll": [
+      18.26878,
+      109.489075
+     ]
+    },
+    {
+     "zh": "友谊街",
+     "en": "Youyi Street",
+     "ll": [
+      18.266567,
+      109.490875
+     ]
+    },
+    {
+     "zh": "迎宾路",
+     "en": "Yingbin Road",
+     "ll": [
+      18.263074,
+      109.493614
+     ]
+    },
+    {
+     "zh": "吉祥街",
+     "en": "Jixiang Street",
+     "ll": [
+      18.259387,
+      109.495598
+     ]
+    },
+    {
+     "zh": "团结街",
+     "en": "Tuanjie Street",
+     "ll": [
+      18.254912,
+      109.496956
+     ]
+    },
+    {
+     "zh": "新风街",
+     "en": "Xinfeng Street",
+     "ll": [
+      18.251758,
+      109.497871
+     ]
+    },
+    {
+     "zh": "光明街",
+     "en": "Guangming Street",
+     "ll": [
+      18.247589,
+      109.499069
+     ]
+    },
+    {
+     "zh": "跃进街",
+     "en": "Yuejin Street",
+     "ll": [
+      18.241677,
+      109.500542
+     ]
+    },
+    {
+     "zh": "建港路",
+     "en": "Jiangang Road",
+     "ll": [
+      18.23677,
+      109.501785
+     ]
+    }
+   ],
+   "kind": "tram"
+  }
+ ]
+}

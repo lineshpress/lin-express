@@ -87,6 +87,7 @@ for l in RL.METRO:
                 match = sid; break
         if match:
             if l['id'] not in ST[match]['lines']: ST[match]['lines'].append(l['id'])
+            if c and ST[match].get('est'): ST[match]['ll'] = c; ST[match].pop('est', None)   # a later line knows where it really is
             ids.append(match)
         else:
             sid = f'{city}:{zh}'

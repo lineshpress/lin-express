@@ -1,0 +1,167 @@
+{
+ "note": "Lines made from OpenStreetMap routes by tools/osm_line.py. © OpenStreetMap contributors, ODbL.",
+ "lines": [
+  {
+   "id": "DLT202",
+   "name": "Tram 202",
+   "zh": "202路有轨电车",
+   "color": "#c8102e",
+   "osm": 383717,
+   "st": [
+    {
+     "zh": "中国华录",
+     "en": "Zhongguohualu",
+     "ll": [
+      38.851631,
+      121.516548
+     ]
+    },
+    {
+     "zh": "解放广场",
+     "en": "Jiefang Square",
+     "ll": [
+      38.905867,
+      121.582298
+     ]
+    },
+    {
+     "zh": "小平岛前",
+     "en": "Xiaopingdaoqian",
+     "ll": [
+      38.842113,
+      121.505341
+     ]
+    },
+    {
+     "zh": "河口",
+     "en": "Hekou",
+     "ll": [
+      38.843096,
+      121.509651
+     ]
+    },
+    {
+     "zh": "七贤岭",
+     "en": "Qixianling",
+     "ll": [
+      38.846325,
+      121.513054
+     ]
+    },
+    {
+     "zh": "七贤岭地铁站",
+     "en": "Qixianlingditie",
+     "ll": [
+      38.857304,
+      121.523476
+     ]
+    },
+    {
+     "zh": "万达广场",
+     "en": "Wanda Square",
+     "ll": [
+      38.8613,
+      121.526588
+     ]
+    },
+    {
+     "zh": "海事大学",
+     "en": "Haishi University",
+     "ll": [
+      38.865564,
+      121.530006
+     ]
+    },
+    {
+     "zh": "学苑广场地铁站",
+     "en": "Xueyuanguangchangditie",
+     "ll": [
+      38.874001,
+      121.541122
+     ]
+    },
+    {
+     "zh": "黑石礁",
+     "en": "Heishijiao",
+     "ll": [
+      38.875494,
+      121.554817
+     ]
+    },
+    {
+     "zh": "星海公园",
+     "en": "Xinghai Park",
+     "ll": [
+      38.878458,
+      121.561607
+     ]
+    },
+    {
+     "zh": "大医二院",
+     "en": "Dayieryuan",
+     "ll": [
+      38.881056,
+      121.566589
+     ]
+    },
+    {
+     "zh": "化物所",
+     "en": "Huawusuo",
+     "ll": [
+      38.883228,
+      121.575294
+     ]
+    },
+    {
+     "zh": "星海广场",
+     "en": "Xinghai Square",
+     "ll": [
+      38.886026,
+      121.579689
+     ]
+    },
+    {
+     "zh": "会展中心",
+     "en": "Huizhan Center",
+     "ll": [
+      38.889673,
+      121.579987
+     ]
+    },
+    {
+     "zh": "和平广场",
+     "en": "Heping Square",
+     "ll": [
+      38.893776,
+      121.580147
+     ]
+    },
+    {
+     "zh": "功成街",
+     "en": "Gongcheng Street",
+     "ll": [
+      38.898567,
+      121.579933
+     ]
+    },
+    {
+     "zh": "锦辉商城",
+     "en": "Jinhuishangcheng",
+     "ll": [
+      38.910482,
+      121.582405
+     ]
+    },
+    {
+     "zh": "兴工街",
+     "en": "Xinggong Street",
+     "ll": [
+      38.91597,
+      121.583572
+     ]
+    }
+   ],
+   "kind": "tram"
+  }
+ ]
+}

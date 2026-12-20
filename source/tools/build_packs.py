@@ -49,7 +49,8 @@ def subset(ids, lines):
     return dict(stations=st, lines=lines, links=links, places=places, exits=exits)
 
 os.makedirs(os.path.join(ROOT, 'packs', 'maps'), exist_ok=True)
-index = dict(provinces={k: list(v) for k, v in PM.PROVINCES.items()}, cities={}, rail={}, names={})
+index = dict(provinces={k: list(v) for k, v in PM.PROVINCES.items()}, cities={}, rail={}, names={},
+             gaps=getattr(PM, 'GAPS', {}))   # known gaps, shown in the app (pack_meta.GAPS)
 
 def write(pid, pack):
     body = json.dumps(pack, ensure_ascii=False, separators=(',', ':'), sort_keys=True)

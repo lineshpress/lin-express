@@ -1,0 +1,135 @@
+{
+ "note": "Lines made from OpenStreetMap routes by tools/osm_line.py. © OpenStreetMap contributors, ODbL.",
+ "lines": [
+  {
+   "id": "CQBSY",
+   "name": "Bishan Sky Shuttle",
+   "zh": "璧山云巴1号线（南向）",
+   "color": "#1974d2",
+   "osm": 12759727,
+   "st": [
+    {
+     "zh": "1号地铁站",
+     "en": "1haoditie",
+     "ll": [
+      29.614239,
+      106.228622
+     ]
+    },
+    {
+     "zh": "科创小镇",
+     "en": "Kechuangxiaozhen",
+     "ll": [
+      29.614063,
+      106.216408
+     ]
+    },
+    {
+     "zh": "景山路",
+     "en": "Jingshan Road",
+     "ll": [
+      29.608475,
+      106.214813
+     ]
+    },
+    {
+     "zh": "千层岩",
+     "en": "Qiancengyan",
+     "ll": [
+      29.599628,
+      106.211632
+     ]
+    },
+    {
+     "zh": "秀湖公园",
+     "en": "Xiuhu Park",
+     "ll": [
+      29.590443,
+      106.207474
+     ]
+    },
+    {
+     "zh": "秀水湾",
+     "en": "Xiushuiwan",
+     "ll": [
+      29.578491,
+      106.205978
+     ]
+    },
+    {
+     "zh": "东岳公园",
+     "en": "Dongyue Park",
+     "ll": [
+      29.570564,
+      106.201965
+     ]
+    },
+    {
+     "zh": "儿童公园",
+     "en": "Ertong Park",
+     "ll": [
+      29.558441,
+      106.202278
+     ]
+    },
+    {
+     "zh": "聚金大道",
+     "en": "Jujin Avenue",
+     "ll": [
+      29.543564,
+      106.199738
+     ]
+    },
+    {
+     "zh": "双鱼",
+     "en": "Shuangyu",
+     "ll": [
+      29.53455,
+      106.196411
+     ]
+    },
+    {
+     "zh": "莲花湖",
+     "en": "Lianhuahu",
+     "ll": [
+      29.525932,
+      106.196358
+     ]
+    },
+    {
+     "zh": "刘家嘴",
+     "en": "Liujiazui",
+     "ll": [
+      29.519526,
+      106.199043
+     ]
+    },
+    {
+     "zh": "高观音",
+     "en": "Gaoguanyin",
+     "ll": [
+      29.513441,
+      106.204628
+     ]
+    },
+    {
+     "zh": "沙坡",
+     "en": "Shapo",
+     "ll": [
+      29.503975,
+      106.2117
+     ]
+    },
+    {
+     "zh": "成渝高铁站",
+     "en": "Chengyu Railway Station",
+     "ll": [
+      29.506884,
+      106.218414
+     ]
+    }
+   ],
+   "kind": "tram"
+  }
+ ]
+}

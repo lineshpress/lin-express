@@ -1,0 +1,79 @@
+{
+ "note": "Lines made from OpenStreetMap routes by tools/osm_line.py. © OpenStreetMap contributors, ODbL.",
+ "lines": [
+  {
+   "id": "GZTHP2",
+   "name": "Huangpu Tram Line 2",
+   "zh": "黄埔有轨电车2号线",
+   "color": "#dc143c",
+   "osm": 19382702,
+   "st": [
+    {
+     "zh": "地铁香雪",
+     "en": "Ditiexiangxue",
+     "ll": [
+      23.176128,
+      113.494537
+     ]
+    },
+    {
+     "zh": "黄埔图书馆",
+     "en": "Huangputushuguan",
+     "ll": [
+      23.178669,
+      113.495468
+     ]
+    },
+    {
+     "zh": "下中路",
+     "en": "Xiazhong Road",
+     "ll": [
+      23.179821,
+      113.501183
+     ]
+    },
+    {
+     "zh": "萝峰",
+     "en": "Luofeng",
+     "ll": [
+      23.181551,
+      113.507309
+     ]
+    },
+    {
+     "zh": "香雪大道东",
+     "en": "Xiangxue Avenue / Dong",
+     "ll": [
+      23.182934,
+      113.513008
+     ]
+    },
+    {
+     "zh": "香雪公园",
+     "en": "Xiangxue Park",
+     "ll": [
+      23.184683,
+      113.518768
+     ]
+    },
+    {
+     "zh": "玉岩路",
+     "en": "Yuyan Road",
+     "ll": [
+      23.17902,
+      113.522644
+     ]
+    },
+    {
+     "zh": "开源大道东",
+     "en": "Kaiyuan Avenue / Dong",
+     "ll": [
+      23.170847,
+      113.527756
+     ]
+    }
+   ],
+   "kind": "tram"
+  }
+ ]
+}

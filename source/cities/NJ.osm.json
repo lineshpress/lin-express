@@ -1,0 +1,233 @@
+{
+ "note": "Lines made from OpenStreetMap routes by tools/osm_line.py. © OpenStreetMap contributors, ODbL.",
+ "lines": [
+  {
+   "id": "NJHX",
+   "name": "Hexi Tram",
+   "zh": "河西有轨电车",
+   "color": "#46f0ff",
+   "osm": 16159336,
+   "st": [
+    {
+     "zh": "奥体中心东门",
+     "en": "Aotizhongxindongmen",
+     "ll": [
+      32.007055,
+      118.723427
+     ]
+    },
+    {
+     "zh": "富春江西街",
+     "en": "Fuchunjiang West Street",
+     "ll": [
+      32.003153,
+      118.720314
+     ]
+    },
+    {
+     "zh": "元通",
+     "en": "Yuantong",
+     "ll": [
+      31.997292,
+      118.716026
+     ]
+    },
+    {
+     "zh": "博览中心东门",
+     "en": "Bolanzhongxindongmen",
+     "ll": [
+      31.992342,
+      118.712021
+     ]
+    },
+    {
+     "zh": "江山大街",
+     "en": "Jiangshanda Street",
+     "ll": [
+      31.987806,
+      118.707405
+     ]
+    },
+    {
+     "zh": "友谊街",
+     "en": "Youyi Street",
+     "ll": [
+      31.982821,
+      118.702263
+     ]
+    },
+    {
+     "zh": "平良大街",
+     "en": "Pingliangda Street",
+     "ll": [
+      31.979465,
+      118.696541
+     ]
+    },
+    {
+     "zh": "吴侯街",
+     "en": "Wuhou Street",
+     "ll": [
+      31.977715,
+      118.688904
+     ]
+    },
+    {
+     "zh": "龙王大街",
+     "en": "Longwangda Street",
+     "ll": [
+      31.976921,
+      118.682854
+     ]
+    },
+    {
+     "zh": "天保街",
+     "en": "Tianbao Street",
+     "ll": [
+      31.976028,
+      118.676201
+     ]
+    },
+    {
+     "zh": "保双街",
+     "en": "Baoshuang Street",
+     "ll": [
+      31.975109,
+      118.669388
+     ]
+    },
+    {
+     "zh": "保双街东",
+     "en": "Baoshuang Street / Dong",
+     "ll": [
+      31.971916,
+      118.668259
+     ]
+    },
+    {
+     "zh": "鱼嘴",
+     "en": "Yuzui",
+     "ll": [
+      31.969799,
+      118.662735
+     ]
+    }
+   ],
+   "kind": "tram"
+  },
+  {
+   "id": "NJQL",
+   "name": "Qilin Tram",
+   "zh": "麒麟有轨电车",
+   "color": "#57c45b",
+   "osm": 16159338,
+   "st": [
+    {
+     "zh": "马群",
+     "en": "Maqun",
+     "ll": [
+      32.051062,
+      118.891495
+     ]
+    },
+    {
+     "zh": "百水桥路",
+     "en": "Baishuiqiao Road",
+     "ll": [
+      32.048925,
+      118.901047
+     ]
+    },
+    {
+     "zh": "马高路",
+     "en": "Magao Road",
+     "ll": [
+      32.049044,
+      118.909607
+     ]
+    },
+    {
+     "zh": "北湾营街",
+     "en": "Beiwanying Street",
+     "ll": [
+      32.045053,
+      118.914574
+     ]
+    },
+    {
+     "zh": "天泉路",
+     "en": "Tianquan Road",
+     "ll": [
+      32.039042,
+      118.909508
+     ]
+    },
+    {
+     "zh": "南湾营街",
+     "en": "Nanwanying Street",
+     "ll": [
+      32.033873,
+      118.904266
+     ]
+    },
+    {
+     "zh": "天兴路",
+     "en": "Tianxing Road",
+     "ll": [
+      32.030382,
+      118.900002
+     ]
+    },
+    {
+     "zh": "启迪大街",
+     "en": "Qidida Street",
+     "ll": [
+      32.026461,
+      118.894173
+     ]
+    },
+    {
+     "zh": "麒麟生态公园",
+     "en": "Qilinshengtai Park",
+     "ll": [
+      32.023214,
+      118.887321
+     ]
+    },
+    {
+     "zh": "光华路",
+     "en": "Guanghua Road",
+     "ll": [
+      32.020155,
+      118.880714
+     ]
+    },
+    {
+     "zh": "水街坊",
+     "en": "Shui Street / Fang",
+     "ll": [
+      32.016745,
+      118.876526
+     ]
+    },
+    {
+     "zh": "智汇路",
+     "en": "Zhihui Road",
+     "ll": [
+      32.012491,
+      118.872978
+     ]
+    },
+    {
+     "zh": "石杨路",
+     "en": "Shiyang Road",
+     "ll": [
+      32.007433,
+      118.87043
+     ]
+    }
+   ],
+   "kind": "tram"
+  }
+ ]
+}

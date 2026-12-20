@@ -1,0 +1,379 @@
+{
+ "note": "Lines made from OpenStreetMap by tools/osm_line.py and tools/named_line.py. © OpenStreetMap contributors, ODbL.",
+ "lines": [
+  {
+   "id": "SUZT1",
+   "name": "SND Tram Line 1",
+   "zh": "高新有轨电车1号线",
+   "kind": "tram",
+   "color": "#b5cd56",
+   "st": [
+    {
+     "zh": "狮子山",
+     "en": "Shizishan",
+     "ll": [
+      31.296688,
+      120.544598
+     ]
+    },
+    {
+     "zh": "新区公园",
+     "en": "Xinqu Park",
+     "ll": [
+      31.307265,
+      120.529881
+     ]
+    },
+    {
+     "zh": "何山路",
+     "en": "Heshan Road",
+     "ll": [
+      31.306257,
+      120.51795
+     ]
+    },
+    {
+     "zh": "白马涧生态园",
+     "en": "Baimajianshengtaiyuan",
+     "ll": [
+      31.312557,
+      120.497381
+     ]
+    },
+    {
+     "zh": "马涧路",
+     "en": "Majian Road",
+     "ll": [
+      31.317837,
+      120.488722
+     ]
+    },
+    {
+     "zh": "苏州乐园",
+     "en": "Suzhouleyuan",
+     "ll": [
+      31.322569,
+      120.464666
+     ]
+    },
+    {
+     "zh": "高新区管委会",
+     "en": "Gaoxinquguanweihui",
+     "ll": [
+      31.332613,
+      120.433689
+     ]
+    },
+    {
+     "zh": "稼先路",
+     "en": "Jiaxian Road",
+     "ll": [
+      31.335414,
+      120.427317
+     ]
+    },
+    {
+     "zh": "龙山路",
+     "en": "Longshan Road",
+     "ll": [
+      31.338368,
+      120.420493
+     ]
+    },
+    {
+     "zh": "嘉陵江路",
+     "en": "Jialingjiang Road",
+     "ll": [
+      31.343996,
+      120.406628
+     ]
+    },
+    {
+     "zh": "龙康路",
+     "en": "Longkang Road",
+     "ll": [
+      31.347228,
+      120.395153
+     ]
+    },
+    {
+     "zh": "南京大学南",
+     "en": "Nanjing University South",
+     "ll": [
+      31.348003,
+      120.373391
+     ]
+    },
+    {
+     "zh": "秀岸",
+     "en": "Xiuan",
+     "ll": [
+      31.346527,
+      120.345016
+     ]
+    },
+    {
+     "zh": "绣品街北",
+     "en": "Xiupin Street / Bei",
+     "ll": [
+      31.344175,
+      120.339173
+     ]
+    },
+    {
+     "zh": "石帆",
+     "en": "Shifan",
+     "ll": [
+      31.34202,
+      120.332868
+     ]
+    },
+    {
+     "zh": "西洋山",
+     "en": "Xiyangshan",
+     "ll": [
+      31.326781,
+      120.331582
+     ]
+    }
+   ],
+   "src": "named_lines.json"
+  },
+  {
+   "id": "SUZT2",
+   "name": "SND Tram Line 2",
+   "zh": "高新有轨电车2号线",
+   "kind": "tram",
+   "color": "#850000",
+   "st": [
+    {
+     "zh": "苏州新区火车站",
+     "en": "Suzhouxinqu Railway Station",
+     "ll": [
+      31.374676,
+      120.521858
+     ]
+    },
+    {
+     "zh": "鸿福路",
+     "en": "Hongfu Road",
+     "ll": [
+      31.36651,
+      120.508224
+     ]
+    },
+    {
+     "zh": "兴贤桥北",
+     "en": "Xingxianqiao North",
+     "ll": [
+      31.372616,
+      120.502928
+     ]
+    },
+    {
+     "zh": "虎疁路",
+     "en": "Huliu Road",
+     "ll": [
+      31.379398,
+      120.492113
+     ]
+    },
+    {
+     "zh": "建通桥",
+     "en": "Jiantongqiao",
+     "ll": [
+      31.377666,
+      120.483483
+     ]
+    },
+    {
+     "zh": "华通花园南",
+     "en": "Huatonghuayuan South",
+     "ll": [
+      31.375507,
+      120.470755
+     ]
+    },
+    {
+     "zh": "通安",
+     "en": "Tongan",
+     "ll": [
+      31.372186,
+      120.457395
+     ]
+    },
+    {
+     "zh": "树山",
+     "en": "Shushan",
+     "ll": [
+      31.360543,
+      120.445841
+     ]
+    },
+    {
+     "zh": "白龙桥",
+     "en": "Bailongqiao",
+     "ll": [
+      31.350455,
+      120.435383
+     ]
+    },
+    {
+     "zh": "恩顾山",
+     "en": "Engushan",
+     "ll": [
+      31.356624,
+      120.420229
+     ]
+    },
+    {
+     "zh": "漓江路",
+     "en": "Lijiang Road",
+     "ll": [
+      31.359088,
+      120.407554
+     ]
+    },
+    {
+     "zh": "航船浜",
+     "en": "Hangchuanbang",
+     "ll": [
+      31.360404,
+      120.397243
+     ]
+    },
+    {
+     "zh": "龙塘港路",
+     "en": "Longtanggang Road",
+     "ll": [
+      31.358854,
+      120.389795
+     ]
+    },
+    {
+     "zh": "南京大学东",
+     "en": "Nanjing University East",
+     "ll": [
+      31.356259,
+      120.381891
+     ]
+    }
+   ],
+   "src": "named_lines.json"
+  },
+  {
+   "id": "SUZT2B",
+   "name": "SND Tram Line 2 (Longkang Road – Wenchang Road)",
+   "zh": "高新有轨电车2号线",
+   "kind": "tram",
+   "color": "#850000",
+   "st": [
+    {
+     "zh": "文昌路",
+     "en": "Wenchang Road",
+     "ll": [
+      31.357637,
+      120.519988
+     ]
+    },
+    {
+     "zh": "鸿福路",
+     "en": "Hongfu Road",
+     "ll": [
+      31.36651,
+      120.508224
+     ]
+    },
+    {
+     "zh": "兴贤桥北",
+     "en": "Xingxianqiao North",
+     "ll": [
+      31.372616,
+      120.502928
+     ]
+    },
+    {
+     "zh": "虎疁路",
+     "en": "Huliu Road",
+     "ll": [
+      31.379398,
+      120.492113
+     ]
+    },
+    {
+     "zh": "建通桥",
+     "en": "Jiantongqiao",
+     "ll": [
+      31.377666,
+      120.483483
+     ]
+    },
+    {
+     "zh": "华通花园南",
+     "en": "Huatonghuayuan South",
+     "ll": [
+      31.375507,
+      120.470755
+     ]
+    },
+    {
+     "zh": "通安",
+     "en": "Tongan",
+     "ll": [
+      31.372186,
+      120.457395
+     ]
+    },
+    {
+     "zh": "树山",
+     "en": "Shushan",
+     "ll": [
+      31.360543,
+      120.445841
+     ]
+    },
+    {
+     "zh": "白龙桥",
+     "en": "Bailongqiao",
+     "ll": [
+      31.350455,
+      120.435383
+     ]
+    },
+    {
+     "zh": "恩顾山",
+     "en": "Engushan",
+     "ll": [
+      31.356624,
+      120.420229
+     ]
+    },
+    {
+     "zh": "漓江路",
+     "en": "Lijiang Road",
+     "ll": [
+      31.359088,
+      120.407554
+     ]
+    },
+    {
+     "zh": "航船浜",
+     "en": "Hangchuanbang",
+     "ll": [
+      31.360404,
+      120.397243
+     ]
+    },
+    {
+     "zh": "龙康路",
+     "en": "Longkang Road",
+     "ll": [
+      31.347228,
+      120.395153
+     ]
+    }
+   ],
+   "src": "named_lines.json"
+  }
+ ]
+}

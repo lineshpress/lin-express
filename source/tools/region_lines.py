@@ -233,6 +233,8 @@ LINKS = [
     ('R:香港西九龍', 'HK:九龍', 12, 'walk', 'Walk through Elements mall / the footbridges to Kowloon station.'),
     ('WH:汉口火车站', 'WH:汉口站北广场', 8, 'walk', 'Line 2 is under the south square of Hankou station, Line 12 under the north square: walk through the station concourse.'),
     ('WH:武昌火车站', 'WH:武昌站东广场', 7, 'walk', 'Lines 4 and 7 are on the west side of Wuchang station, Lines 11 and 12 on the east side.'),
+    ('GZ:地铁香雪站', 'GZ:香雪', 6, 'walk', 'Huangpu trams: the Metro Xiangxue stop is beside Line 6’s Xiangxue station.'),
+    ('WH:光谷四路', 'WH:高新大道', 8, 'walk', 'Optics Valley Sky Train: Gaoxin Avenue station is a short walk from Line 11’s Guanggu 4th Road station.'),
     ('WH:武汉站西广场', 'WH:武汉站东广场', 10, 'walk', 'Wuhan station: Line 5 is under the east square, Line 19 under the west square, Line 4 underneath the station.'),
     ('HGH:姑娘桥', 'SX:姑娘桥', 4, 'walk', 'Guniangqiao: Hangzhou Line 5 and Shaoxing Line 1 share the station. Change trains and pay again: each city has its own ride code.'),
     ('SH:花桥', 'SUZ:花桥', 4, 'walk', 'Huaqiao: Shanghai Line 11 and Suzhou Line 11 share the station. Change trains and pay again: each city has its own ride code.'),
@@ -295,10 +297,16 @@ def _dedup(st):
     for s in st:
         if not out or out[-1]['zh'] != s['zh']: out.append(s)
     return out
+_srcs = []
 for _f in sorted(glob.glob(B + 'cities/*.json')):
+    if _f.endswith('.osm.json'): continue
     _C = _json.load(open(_f)); _code = _C.get('code')
     if _code in _have or _code not in _PM.CITIES: continue
-    _fix = _PM.CITIES[_code].get('fix', {})
+    _srcs.append((_code, _C, _PM.CITIES[_code].get('fix', {})))
+for _code in sorted(_have | {'GZ', 'SZ', 'FS', 'DG', 'HK', 'MO'}):    # built-in cities (their main lines come from data.json or METRO): only their OpenStreetMap-made lines go through here
+    if os.path.exists(B + f'cities/{_code}.osm.json'):
+        _srcs.append((_code, {'lines': []}, (_PM.CITIES.get(_code) or {}).get('fix') or _PM.BASEFIX.get(_code, {})))
+for _code, _C, _fix in _srcs:
     if os.path.exists(B + f'cities/{_code}.osm.json'):          # lines made from OpenStreetMap (tools/osm_line.py)
         _C['lines'] += _json.load(open(B + f'cities/{_code}.osm.json'))['lines']
     _pool = {}

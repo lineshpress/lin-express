@@ -1,0 +1,95 @@
+{
+ "note": "Lines made from OpenStreetMap routes by tools/osm_line.py. © OpenStreetMap contributors, ODbL.",
+ "lines": [
+  {
+   "id": "WYST1",
+   "name": "Wuyi Tram Line 1",
+   "zh": "武夷有轨电车1号线",
+   "color": "#888888",
+   "osm": 14934588,
+   "st": [
+    {
+     "zh": "武夷山",
+     "en": "Wuyishan",
+     "ll": [
+      27.628738,
+      117.984207
+     ]
+    },
+    {
+     "zh": "南源岭",
+     "en": "Nanyuanling",
+     "ll": [
+      27.611256,
+      117.983414
+     ]
+    },
+    {
+     "zh": "东山埔",
+     "en": "Dongshanpu",
+     "ll": [
+      27.597226,
+      117.985702
+     ]
+    },
+    {
+     "zh": "仙店",
+     "en": "Xiandian",
+     "ll": [
+      27.587733,
+      117.970257
+     ]
+    },
+    {
+     "zh": "黄土",
+     "en": "Huangtu",
+     "ll": [
+      27.525517,
+      118.004359
+     ]
+    },
+    {
+     "zh": "兴田",
+     "en": "Xingtian",
+     "ll": [
+      27.52504,
+      118.019798
+     ]
+    },
+    {
+     "zh": "枫坡",
+     "en": "Fengpo",
+     "ll": [
+      27.523897,
+      118.028918
+     ]
+    },
+    {
+     "zh": "城村",
+     "en": "Chengcun",
+     "ll": [
+      27.521948,
+      118.04812
+     ]
+    },
+    {
+     "zh": "固县",
+     "en": "Guxian",
+     "ll": [
+      27.508963,
+      118.075139
+     ]
+    },
+    {
+     "zh": "南平市高铁站",
+     "en": "Nanpingshi Railway Station",
+     "ll": [
+      27.4761,
+      118.086108
+     ]
+    }
+   ],
+   "kind": "tram"
+  }
+ ]
+}

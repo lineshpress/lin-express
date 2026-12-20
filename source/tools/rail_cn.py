@@ -42,13 +42,13 @@ STATIONS = [
     ('千岛湖', 'Qiandaohu (Thousand Island Lake)', 'HGH', False), ('绩溪北', 'Jixi North', 'XXC', False),
     ('溧阳', 'Liyang', 'CHZ', False), ('宜兴', 'Yixing', 'WX', False), ('湖州', 'Huzhou', 'XHZ', False),
     # Zhejiang, Fujian
-    ('嘉兴南', 'Jiaxing South', 'XJX', False), ('杭州东', 'Hangzhou East', 'HGH', True), ('杭州西', 'Hangzhou West', 'HGH', True),
+    ('嘉兴南', 'Jiaxing South', 'JIX', False), ('杭州东', 'Hangzhou East', 'HGH', True), ('杭州西', 'Hangzhou West', 'HGH', True),
     ('杭州', 'Hangzhou', 'HGH', False), ('绍兴北', 'Shaoxing North', 'SX', False), ('宁波', 'Ningbo', 'NB', True),
     ('诸暨', 'Zhuji', 'SX', False), ('义乌', 'Yiwu', 'JH', False), ('金华', 'Jinhua', 'JH', True), ('衢州', 'Quzhou', 'XQZ', False),
     ('台州', 'Taizhou', 'TZ', False), ('温州南', 'Wenzhou South', 'WZ', True),
     ('福州南', 'Fuzhou South', 'FZ', True), ('福州', 'Fuzhou', 'FZ', True), ('莆田', 'Putian', 'XPT', False), ('泉州', 'Quanzhou', 'XQZF', False),
-    ('厦门北', 'Xiamen North', 'XM', True), ('厦门', 'Xiamen', 'XM', False), ('南平市', 'Nanping', 'XNP', False),
-    ('武夷山北', 'Wuyishan North', 'XWYS', False),
+    ('厦门北', 'Xiamen North', 'XM', True), ('厦门', 'Xiamen', 'XM', False), ('南平市', 'Nanping City (for Wuyishan)', 'WYS', False),
+    ('武夷山北', 'Wuyishan North', 'WYS', False),
     # Jiangxi, Hubei, Hunan
     ('上饶', 'Shangrao', 'XSR', False), ('鹰潭北', 'Yingtan North', 'XYT', False), ('南昌西', 'Nanchang West', 'NC', True),
     ('九江', 'Jiujiang', 'XJJ', False), ('吉安西', 'Ji’an West', 'XJA', False), ('赣州西', 'Ganzhou West', 'XGZ', False),
@@ -73,10 +73,19 @@ STATIONS = [
     ('内江北', 'Neijiang North', 'XNJ', False), ('宜宾西', 'Yibin West', 'XYB', False), ('乐山', 'Leshan', 'XLS', False),
     ('峨眉山', 'Emeishan', 'XLS', False), ('绵阳', 'Mianyang', 'XMY', False), ('广元', 'Guangyuan', 'XGY', False), ('汉中', 'Hanzhong', 'XHZS', False),
     # North-west
-    ('西安北', 'Xi’an North', 'XA', True), ('宝鸡南', 'Baoji South', 'XBJ', False), ('天水南', 'Tianshui South', 'XTS', False),
+    ('西安北', 'Xi’an North', 'XA', True), ('宝鸡南', 'Baoji South', 'XBJ', False), ('天水南', 'Tianshui South', 'TS', False),
     ('兰州西', 'Lanzhou West', 'LZ', True), ('西宁', 'Xining', 'XXN', False), ('张掖西', 'Zhangye West', 'XZY2', False),
     ('嘉峪关南', 'Jiayuguan South', 'XJYG', False), ('哈密', 'Hami', 'XHM', False), ('吐鲁番北', 'Turpan North', 'XTLF', False),
     ('乌鲁木齐', 'Ürümqi', 'URC', True),
+    # Qinghai and Tibet
+    ('德令哈', 'Delingha', 'XDLH', False), ('格尔木', 'Golmud', 'XGEM', False), ('那曲', 'Nagqu', 'XNQ', False),
+    ('拉萨', 'Lhasa', 'XLSA', True), ('山南', 'Shannan (Tsetang)', 'XSNT', False), ('林芝', 'Nyingchi', 'XNYC', False),
+    # Hainan (and the train ferry from Guangdong)
+    ('徐闻', 'Xuwen (train ferry)', 'XXW', False), ('海口', 'Haikou', 'XHK', False), ('海口东', 'Haikou East', 'XHK', True),
+    ('美兰', 'Meilan (Haikou Airport)', 'XHK', False), ('文昌', 'Wenchang', 'XWC', False), ('琼海', 'Qionghai', 'XQH', False),
+    ('博鳌', 'Bo’ao', 'XQH', False), ('万宁', 'Wanning', 'XWN', False), ('陵水', 'Lingshui', 'XLSH', False),
+    ('亚龙湾', 'Yalong Bay', 'SYA', False), ('三亚', 'Sanya', 'SYA', True),
+    ('儋州', 'Danzhou', 'XDZH', False), ('东方', 'Dongfang', 'XDF', False), ('乐东', 'Ledong', 'XLD', False),
 ]
 
 # towns without a metro: code -> (English, Chinese)
@@ -97,6 +106,9 @@ TOWNS = {
     'XLS': ('Leshan', '乐山'), 'XMY': ('Mianyang', '绵阳'), 'XGY': ('Guangyuan', '广元'), 'XHZS': ('Hanzhong', '汉中'), 'XBJ': ('Baoji', '宝鸡'),
     'XTS': ('Tianshui', '天水'), 'XXN': ('Xining', '西宁'), 'XZY2': ('Zhangye', '张掖'), 'XJYG': ('Jiayuguan', '嘉峪关'), 'XHM': ('Hami', '哈密'),
     'XTLF': ('Turpan', '吐鲁番'),
+    'XDLH': ('Delingha', '德令哈'), 'XGEM': ('Golmud', '格尔木'), 'XNQ': ('Nagqu', '那曲'), 'XLSA': ('Lhasa', '拉萨'), 'XSNT': ('Shannan', '山南'),
+    'XNYC': ('Nyingchi', '林芝'), 'XXW': ('Xuwen', '徐闻'), 'XHK': ('Haikou', '海口'), 'XWC': ('Wenchang', '文昌'), 'XQH': ('Qionghai', '琼海'),
+    'XWN': ('Wanning', '万宁'), 'XLSH': ('Lingshui', '陵水'), 'XDZH': ('Danzhou', '儋州'), 'XDF': ('Dongfang', '东方'), 'XLD': ('Ledong', '乐东'),
 }
 
 C12306 = ' Stops vary by train: check yours in the Railway 12306 app.'
@@ -186,6 +198,20 @@ SERVICES = [
      'Beijing Chaoyang to Shenyang about 3 hours, to Harbin about 5½.' + C12306),
     ('HADA', 'Dalian – Shenyang – Changchun – Harbin high-speed rail', 'G', 30, 260, 0.45,
      ['大连北', '营口东', '鞍山西', '沈阳北', '长春西', '哈尔滨西'], C12306.strip()),
+    ('HAINANE', 'Hainan eastern ring high-speed rail', 'D', 30, 180, 0.33,
+     ['海口东', '美兰', '文昌', '琼海', '博鳌', '万宁', '陵水', '亚龙湾', '三亚'],
+     'Haikou East to Sanya along the east coast in about 1½ to 2 hours. Meilan is Haikou’s airport.' + C12306),
+    ('HAINANW', 'Hainan western ring railway', 'D', 180, 150, 0.3, ['海口', '儋州', '东方', '乐东', '三亚'],
+     'The quieter west coast: a few trains a day, Haikou to Sanya in about 3 hours.' + C12306),
+    ('QIONGZHOU', 'Guangzhou – Zhanjiang – Haikou (train ferry)', 'D', 240, 95, 0.33,
+     ['广州南', '湛江西', '徐闻', '海口', '海口东'],
+     'A few trains a day roll onto a ferry at Xuwen and cross the Qiongzhou Strait to Haikou: Guangzhou South to Haikou in about 7 to 9 hours. Bad weather can stop the ferry.' + C12306),
+    ('QINGZANG', 'Qinghai – Tibet railway', 'Z', 720, 95, 0.12, ['西宁', '德令哈', '格尔木', '那曲', '拉萨'],
+     'The world’s highest railway: Xining to Lhasa in about 21 hours over passes above 5,000 m (oxygen is piped into the cars). '
+     'Fares shown are for a hard seat; a sleeper costs about twice as much. Visitors from outside China need a Tibet Travel Permit '
+     '(arranged by a tour agency) to board.' + C12306),
+    ('LALIN', 'Lhasa – Nyingchi railway', 'D', 240, 125, 0.3, ['拉萨', '山南', '林芝'],
+     'Fuxing trains through the Yarlung Tsangpo valley in about 3½ hours. Tibet Travel Permit needed.' + C12306),
 ]
 
 # popular trips for the Trains tab once this pack is downloaded
@@ -196,4 +222,5 @@ POP = [['R:北京南', 'R:上海虹桥', 'Beijing → Shanghai'], ['R:北京西'
        ['R:深圳北', 'R:厦门北', 'Shenzhen → Xiamen'], ['R:西安北', 'R:成都东', 'Xi’an → Chengdu'],
        ['R:成都东', 'R:重庆北', 'Chengdu → Chongqing'], ['R:成都东', 'R:乐山', 'Chengdu → Leshan'],
        ['R:昆明', 'R:大理', 'Kunming → Dali'], ['R:昆明', 'R:丽江', 'Kunming → Lijiang'],
-       ['R:长沙西', 'R:张家界西', 'Changsha → Zhangjiajie'], ['R:北京朝阳', 'R:哈尔滨西', 'Beijing → Harbin']]
+       ['R:长沙西', 'R:张家界西', 'Changsha → Zhangjiajie'], ['R:北京朝阳', 'R:哈尔滨西', 'Beijing → Harbin'],
+       ['R:海口东', 'R:三亚', 'Haikou → Sanya'], ['R:广州南', 'R:海口', 'Guangzhou → Haikou'], ['R:西宁', 'R:拉萨', 'Xining → Lhasa']]

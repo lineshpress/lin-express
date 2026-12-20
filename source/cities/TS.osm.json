@@ -1,0 +1,111 @@
+{
+ "note": "Lines made from OpenStreetMap routes by tools/osm_line.py. © OpenStreetMap contributors, ODbL.",
+ "lines": [
+  {
+   "id": "TST1",
+   "name": "Tianshui Tram",
+   "zh": "天水有轨电车1号线",
+   "color": "#888888",
+   "osm": 10829073,
+   "st": [
+    {
+     "zh": "天水火车站",
+     "en": "Tianshui Railway Station",
+     "ll": [
+      34.563528,
+      105.893036
+     ]
+    },
+    {
+     "zh": "麦积公交总站",
+     "en": "Maijigongjiaozong",
+     "ll": [
+      34.567076,
+      105.876701
+     ]
+    },
+    {
+     "zh": "成纪新家园",
+     "en": "Chengjixinjiayuan",
+     "ll": [
+      34.566225,
+      105.860481
+     ]
+    },
+    {
+     "zh": "市一中",
+     "en": "Shiyizhong",
+     "ll": [
+      34.566545,
+      105.853363
+     ]
+    },
+    {
+     "zh": "铺经九路",
+     "en": "Pujingjiu Road",
+     "ll": [
+      34.566969,
+      105.842789
+     ]
+    },
+    {
+     "zh": "阳坡东",
+     "en": "Yangpo East",
+     "ll": [
+      34.571749,
+      105.83152
+     ]
+    },
+    {
+     "zh": "藉河景观公园",
+     "en": "Jihejingguan Park",
+     "ll": [
+      34.57744,
+      105.820694
+     ]
+    },
+    {
+     "zh": "天秀大桥",
+     "en": "Tianxiudaqiao",
+     "ll": [
+      34.576406,
+      105.808731
+     ]
+    },
+    {
+     "zh": "成纪新城",
+     "en": "Chengjixincheng",
+     "ll": [
+      34.576258,
+      105.798019
+     ]
+    },
+    {
+     "zh": "县家路",
+     "en": "Xianjia Road",
+     "ll": [
+      34.578707,
+      105.786613
+     ]
+    },
+    {
+     "zh": "闫河村",
+     "en": "Yanhecun",
+     "ll": [
+      34.581152,
+      105.776161
+     ]
+    },
+    {
+     "zh": "五里铺",
+     "en": "Wulipu",
+     "ll": [
+      34.582415,
+      105.760956
+     ]
+    }
+   ],
+   "kind": "tram"
+  }
+ ]
+}

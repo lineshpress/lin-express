@@ -1,0 +1,728 @@
+{
+ "note": "Lines made from OpenStreetMap routes by tools/osm_line.py. © OpenStreetMap contributors, ODbL.",
+ "lines": [
+  {
+   "id": "WHL1",
+   "name": "Optics Valley Tram L1",
+   "zh": "光谷有轨电车L1路 华中大=>佛祖岭",
+   "color": "#0000cd",
+   "osm": 11871034,
+   "st": [
+    {
+     "zh": "华中大",
+     "en": "Huazhongda",
+     "ll": [
+      30.509703,
+      114.406197
+     ]
+    },
+    {
+     "zh": "步行街省中医院",
+     "en": "Buxing Street / Shengzhongyiyuan",
+     "ll": [
+      30.508595,
+      114.401054
+     ]
+    },
+    {
+     "zh": "常青藤路",
+     "en": "Changqingteng Road",
+     "ll": [
+      30.506302,
+      114.403877
+     ]
+    },
+    {
+     "zh": "创业街",
+     "en": "Chuangye Street",
+     "ll": [
+      30.504425,
+      114.407295
+     ]
+    },
+    {
+     "zh": "雄楚大道",
+     "en": "Xiongchu Avenue",
+     "ll": [
+      30.499994,
+      114.40683
+     ]
+    },
+    {
+     "zh": "新竹路",
+     "en": "Xinzhu Road",
+     "ll": [
+      30.492321,
+      114.405846
+     ]
+    },
+    {
+     "zh": "武汉职院",
+     "en": "Wuhanzhiyuan",
+     "ll": [
+      30.488245,
+      114.405304
+     ]
+    },
+    {
+     "zh": "光谷天地",
+     "en": "Guanggutiandi",
+     "ll": [
+      30.479595,
+      114.404236
+     ]
+    },
+    {
+     "zh": "软件园路",
+     "en": "Ruanjianyuan Road",
+     "ll": [
+      30.476624,
+      114.403885
+     ]
+    },
+    {
+     "zh": "华夏学院",
+     "en": "Huaxiaxueyuan",
+     "ll": [
+      30.469105,
+      114.403275
+     ]
+    },
+    {
+     "zh": "当代国际花园",
+     "en": "Dangdaiguojihuayuan",
+     "ll": [
+      30.465979,
+      114.407082
+     ]
+    },
+    {
+     "zh": "光谷大道",
+     "en": "Guanggu Avenue",
+     "ll": [
+      30.466724,
+      114.419777
+     ]
+    },
+    {
+     "zh": "工程大学",
+     "en": "Gongcheng University",
+     "ll": [
+      30.467182,
+      114.425735
+     ]
+    },
+    {
+     "zh": "流芳园横路",
+     "en": "Liufangyuanheng Road",
+     "ll": [
+      30.459757,
+      114.432045
+     ]
+    },
+    {
+     "zh": "高新四路",
+     "en": "Gaoxinsi Road",
+     "ll": [
+      30.453341,
+      114.433441
+     ]
+    },
+    {
+     "zh": "高新五路",
+     "en": "Gaoxinwu Road",
+     "ll": [
+      30.446918,
+      114.435822
+     ]
+    },
+    {
+     "zh": "佛祖岭",
+     "en": "Fozuling",
+     "ll": [
+      30.441935,
+      114.437607
+     ]
+    }
+   ],
+   "kind": "tram"
+  },
+  {
+   "id": "WHL2",
+   "name": "Optics Valley Tram L2",
+   "zh": "光谷有轨电车L2线 城铁汤逊湖=>光谷植物园",
+   "color": "#ff0000",
+   "osm": 11871039,
+   "st": [
+    {
+     "zh": "城铁汤逊湖",
+     "en": "Chengtietangxunhu",
+     "ll": [
+      30.447084,
+      114.380371
+     ]
+    },
+    {
+     "zh": "三园路",
+     "en": "Sanyuan Road",
+     "ll": [
+      30.445705,
+      114.384819
+     ]
+    },
+    {
+     "zh": "华中科技园",
+     "en": "Huazhongkejiyuan",
+     "ll": [
+      30.452097,
+      114.391632
+     ]
+    },
+    {
+     "zh": "武大园",
+     "en": "Wudayuan",
+     "ll": [
+      30.457878,
+      114.396431
+     ]
+    },
+    {
+     "zh": "万科城市花园",
+     "en": "Wankechengshihuayuan",
+     "ll": [
+      30.46241,
+      114.399979
+     ]
+    },
+    {
+     "zh": "当代国际花园",
+     "en": "Dangdaiguojihuayuan",
+     "ll": [
+      30.465979,
+      114.407082
+     ]
+    },
+    {
+     "zh": "光谷大道",
+     "en": "Guanggu Avenue",
+     "ll": [
+      30.466724,
+      114.419777
+     ]
+    },
+    {
+     "zh": "工程大学",
+     "en": "Gongcheng University",
+     "ll": [
+      30.467182,
+      114.425735
+     ]
+    },
+    {
+     "zh": "仪表学校",
+     "en": "Yibiaoxuexiao",
+     "ll": [
+      30.469482,
+      114.439499
+     ]
+    },
+    {
+     "zh": "国际网球中心",
+     "en": "Guojiwangqiu Center",
+     "ll": [
+      30.473242,
+      114.460175
+     ]
+    },
+    {
+     "zh": "奥体中心",
+     "en": "Aoti Center",
+     "ll": [
+      30.473248,
+      114.465218
+     ]
+    },
+    {
+     "zh": "奥风路",
+     "en": "Aofeng Road",
+     "ll": [
+      30.473658,
+      114.471733
+     ]
+    },
+    {
+     "zh": "大吕路",
+     "en": "Dalv Road",
+     "ll": [
+      30.474447,
+      114.48156
+     ]
+    },
+    {
+     "zh": "光谷四路",
+     "en": "Guanggusi Road",
+     "ll": [
+      30.474108,
+      114.489868
+     ]
+    },
+    {
+     "zh": "光谷五路",
+     "en": "Guangguwu Road",
+     "ll": [
+      30.473112,
+      114.496674
+     ]
+    },
+    {
+     "zh": "花溪路",
+     "en": "Huaxi Road",
+     "ll": [
+      30.472446,
+      114.50042
+     ]
+    },
+    {
+     "zh": "神墩五路",
+     "en": "Shendunwu Road",
+     "ll": [
+      30.474712,
+      114.507317
+     ]
+    },
+    {
+     "zh": "高科园路",
+     "en": "Gaokeyuan Road",
+     "ll": [
+      30.47534,
+      114.516533
+     ]
+    },
+    {
+     "zh": "高科园二路",
+     "en": "Gaokeyuaner Road",
+     "ll": [
+      30.475693,
+      114.522247
+     ]
+    },
+    {
+     "zh": "高新二路",
+     "en": "Gaoxiner Road",
+     "ll": [
+      30.479282,
+      114.528801
+     ]
+    },
+    {
+     "zh": "神墩三路",
+     "en": "Shendunsan Road",
+     "ll": [
+      30.483635,
+      114.528831
+     ]
+    },
+    {
+     "zh": "光谷七路",
+     "en": "Guangguqi Road",
+     "ll": [
+      30.492207,
+      114.528801
+     ]
+    },
+    {
+     "zh": "华为武汉基地",
+     "en": "Huaweiwuhanjidi",
+     "ll": [
+      30.497868,
+      114.526688
+     ]
+    },
+    {
+     "zh": "九峰一路",
+     "en": "Jiufengyi Road",
+     "ll": [
+      30.502083,
+      114.524986
+     ]
+    },
+    {
+     "zh": "光谷植物园",
+     "en": "Guangguzhiwuyuan",
+     "ll": [
+      30.504553,
+      114.527992
+     ]
+    }
+   ],
+   "kind": "tram"
+  },
+  {
+   "id": "WHL3",
+   "name": "Optics Valley Tram L3",
+   "zh": "光谷有轨电车L3路 华中大->城铁汤逊湖",
+   "color": "#00bfff",
+   "osm": 23099191,
+   "st": [
+    {
+     "zh": "步行街省中医院",
+     "en": "Buxing Street / Shengzhongyiyuan",
+     "ll": [
+      30.508595,
+      114.401054
+     ]
+    },
+    {
+     "zh": "常青藤路",
+     "en": "Changqingteng Road",
+     "ll": [
+      30.506302,
+      114.403877
+     ]
+    },
+    {
+     "zh": "创业街",
+     "en": "Chuangye Street",
+     "ll": [
+      30.504425,
+      114.407295
+     ]
+    },
+    {
+     "zh": "华中大",
+     "en": "Huazhongda",
+     "ll": [
+      30.509703,
+      114.406197
+     ]
+    },
+    {
+     "zh": "雄楚大道",
+     "en": "Xiongchu Avenue",
+     "ll": [
+      30.499994,
+      114.40683
+     ]
+    },
+    {
+     "zh": "新竹路",
+     "en": "Xinzhu Road",
+     "ll": [
+      30.492321,
+      114.405846
+     ]
+    },
+    {
+     "zh": "武汉职院",
+     "en": "Wuhanzhiyuan",
+     "ll": [
+      30.488245,
+      114.405304
+     ]
+    },
+    {
+     "zh": "光谷天地",
+     "en": "Guanggutiandi",
+     "ll": [
+      30.479595,
+      114.404236
+     ]
+    },
+    {
+     "zh": "软件园路",
+     "en": "Ruanjianyuan Road",
+     "ll": [
+      30.476624,
+      114.403885
+     ]
+    },
+    {
+     "zh": "华夏学院",
+     "en": "Huaxiaxueyuan",
+     "ll": [
+      30.469105,
+      114.403275
+     ]
+    },
+    {
+     "zh": "万科城市花园",
+     "en": "Wankechengshihuayuan",
+     "ll": [
+      30.462435,
+      114.399948
+     ]
+    },
+    {
+     "zh": "武大园",
+     "en": "Wudayuan",
+     "ll": [
+      30.457891,
+      114.396385
+     ]
+    },
+    {
+     "zh": "华中科技园",
+     "en": "Huazhongkejiyuan",
+     "ll": [
+      30.450979,
+      114.390663
+     ]
+    },
+    {
+     "zh": "三园路",
+     "en": "Sanyuan Road",
+     "ll": [
+      30.44577,
+      114.383598
+     ]
+    }
+   ],
+   "kind": "tram"
+  },
+  {
+   "id": "WHCDT1",
+   "name": "Chedu Tram T1",
+   "zh": "车都T1线",
+   "kind": "tram",
+   "color": "#e4007f",
+   "st": [
+    {
+     "zh": "车轮广场",
+     "en": "Chelun Square",
+     "ll": [
+      30.492245,
+      114.15076
+     ]
+    },
+    {
+     "zh": "水府街",
+     "en": "Shuifu Street",
+     "ll": [
+      30.496536,
+      114.143928
+     ]
+    },
+    {
+     "zh": "车城大道",
+     "en": "Checheng Avenue",
+     "ll": [
+      30.494456,
+      114.141509
+     ]
+    },
+    {
+     "zh": "滨湖社区",
+     "en": "Binhushequ",
+     "ll": [
+      30.492377,
+      114.139091
+     ]
+    },
+    {
+     "zh": "莲湖路",
+     "en": "Lianhu Road",
+     "ll": [
+      30.480629,
+      114.134399
+     ]
+    },
+    {
+     "zh": "枫树一路",
+     "en": "Fengshuyi Road",
+     "ll": [
+      30.47482,
+      114.122407
+     ]
+    },
+    {
+     "zh": "枫树三路",
+     "en": "Fengshusan Road",
+     "ll": [
+      30.470125,
+      114.112337
+     ]
+    },
+    {
+     "zh": "枫树四路",
+     "en": "Fengshusi Road",
+     "ll": [
+      30.467959,
+      114.107707
+     ]
+    },
+    {
+     "zh": "枫树五路",
+     "en": "Fengshuwu Road",
+     "ll": [
+      30.465792,
+      114.103076
+     ]
+    },
+    {
+     "zh": "枫树六路",
+     "en": "Fengshuliu Road",
+     "ll": [
+      30.463226,
+      114.096338
+     ]
+    },
+    {
+     "zh": "武汉商学院",
+     "en": "Wuhanshangxueyuan",
+     "ll": [
+      30.46145,
+      114.084705
+     ]
+    },
+    {
+     "zh": "格力电器",
+     "en": "Gelidianqi",
+     "ll": [
+      30.459649,
+      114.078529
+     ]
+    },
+    {
+     "zh": "东风大道",
+     "en": "Dongfeng Avenue",
+     "ll": [
+      30.455714,
+      114.079238
+     ]
+    },
+    {
+     "zh": "硃山湖大道",
+     "en": "Zhushanhu Avenue",
+     "ll": [
+      30.451311,
+      114.080973
+     ]
+    },
+    {
+     "zh": "硃山湖北",
+     "en": "Zhushanhu North",
+     "ll": [
+      30.444071,
+      114.084556
+     ]
+    },
+    {
+     "zh": "硃山湖南",
+     "en": "Zhushanhu South",
+     "ll": [
+      30.436917,
+      114.085307
+     ]
+    },
+    {
+     "zh": "硃山",
+     "en": "Zhushan",
+     "ll": [
+      30.431536,
+      114.082459
+     ]
+    },
+    {
+     "zh": "凤凰苑",
+     "en": "Fenghuangyuan",
+     "ll": [
+      30.422123,
+      114.082997
+     ]
+    },
+    {
+     "zh": "黄陵正街",
+     "en": "Huanglingzheng Street",
+     "ll": [
+      30.414696,
+      114.076228
+     ]
+    },
+    {
+     "zh": "幸福桥",
+     "en": "Xingfuqiao",
+     "ll": [
+      30.411442,
+      114.071571
+     ]
+    },
+    {
+     "zh": "蒲潭",
+     "en": "Putan",
+     "ll": [
+      30.408493,
+      114.067312
+     ]
+    },
+    {
+     "zh": "得胜港",
+     "en": "Deshenggang",
+     "ll": [
+      30.402862,
+      114.05912
+     ]
+    }
+   ],
+   "src": "named_lines.json"
+  },
+  {
+   "id": "WHKG",
+   "name": "Optics Valley Sky Train",
+   "zh": "光谷空轨",
+   "kind": "tram",
+   "note": "Suspended sightseeing monorail through the Optics Valley green corridor; runs about 8:00–20:00.",
+   "color": "#00a0e9",
+   "st": [
+    {
+     "zh": "九峰山",
+     "en": "Jiufengshan",
+     "ll": [
+      30.502325,
+      114.484547
+     ]
+    },
+    {
+     "zh": "高新大道",
+     "en": "Gaoxin Avenue",
+     "ll": [
+      30.490553,
+      114.488732
+     ]
+    },
+    {
+     "zh": "高新二路",
+     "en": "Gaoxiner Road",
+     "ll": [
+      30.476952,
+      114.490592
+     ]
+    },
+    {
+     "zh": "高新四路",
+     "en": "Gaoxinsi Road",
+     "ll": [
+      30.459554,
+      114.48822
+     ]
+    },
+    {
+     "zh": "综保区",
+     "en": "Zongbaoqu",
+     "ll": [
+      30.443268,
+      114.488557
+     ]
+    },
+    {
+     "zh": "龙泉山",
+     "en": "Longquanshan",
+     "ll": [
+      30.419314,
+      114.499443
+     ]
+    }
+   ],
+   "src": "named_lines.json"
+  }
+ ]
+}

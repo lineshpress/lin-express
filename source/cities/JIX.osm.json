@@ -1,0 +1,143 @@
+{
+ "note": "Lines made from OpenStreetMap by tools/osm_line.py and tools/named_line.py. © OpenStreetMap contributors, ODbL.",
+ "lines": [
+  {
+   "id": "JIXT1",
+   "name": "Jiaxing Tram T1",
+   "zh": "嘉兴有轨电车T1线",
+   "kind": "tram",
+   "color": "#e60012",
+   "st": [
+    {
+     "zh": "嘉兴南站",
+     "en": "Jiaxing South",
+     "ll": [
+      30.694253,
+      120.795609
+     ]
+    },
+    {
+     "zh": "有轨电车庆丰路基地",
+     "en": "Youguidiancheqingfeng Road / Jidi",
+     "ll": [
+      30.716138,
+      120.796451
+     ]
+    },
+    {
+     "zh": "庆丰路长水路",
+     "en": "Qingfeng Road / Zhangshui Road",
+     "ll": [
+      30.723467,
+      120.796297
+     ]
+    },
+    {
+     "zh": "由拳路双溪路",
+     "en": "Youquan Road / Shuangxi Road",
+     "ll": [
+      30.732058,
+      120.785382
+     ]
+    },
+    {
+     "zh": "由拳路商务大道",
+     "en": "Youquan Road / Shangwu Avenue",
+     "ll": [
+      30.732133,
+      120.77717
+     ]
+    },
+    {
+     "zh": "纺工路由拳路",
+     "en": "Fanggong Road / Youquan Road",
+     "ll": [
+      30.732969,
+      120.76684
+     ]
+    },
+    {
+     "zh": "嘉兴一中",
+     "en": "Jiaxingyizhong",
+     "ll": [
+      30.74201,
+      120.766835
+     ]
+    },
+    {
+     "zh": "纺工路烟雨路",
+     "en": "Fanggong Road / Yanyu Road",
+     "ll": [
+      30.748707,
+      120.76544
+     ]
+    },
+    {
+     "zh": "纺工路南溪西路",
+     "en": "Fanggong Road / Nanxi West Road",
+     "ll": [
+      30.753609,
+      120.764328
+     ]
+    },
+    {
+     "zh": "纺工路景湖路",
+     "en": "Fanggong Road / Jinghu Road",
+     "ll": [
+      30.757848,
+      120.763854
+     ]
+    },
+    {
+     "zh": "纺工路滨河路",
+     "en": "Fanggong Road / Binhe Road",
+     "ll": [
+      30.762434,
+      120.762181
+     ]
+    },
+    {
+     "zh": "嘉兴火车站",
+     "en": "Jiaxing Railway Station",
+     "ll": [
+      30.767275,
+      120.761418
+     ]
+    },
+    {
+     "zh": "人民公园",
+     "en": "Renmin Park",
+     "ll": [
+      30.766154,
+      120.756076
+     ]
+    },
+    {
+     "zh": "中山东路建国南路",
+     "en": "Zhongshan East Road / Jianguo South Road",
+     "ll": [
+      30.765034,
+      120.750733
+     ]
+    },
+    {
+     "zh": "中山东路禾兴南路",
+     "en": "Zhongshan East Road / Hexing South Road",
+     "ll": [
+      30.76424,
+      120.745059
+     ]
+    },
+    {
+     "zh": "中山东路安乐路",
+     "en": "Zhongshan East Road / Anle Road",
+     "ll": [
+      30.763689,
+      120.741425
+     ]
+    }
+   ],
+   "src": "named_lines.json"
+  }
+ ]
+}
