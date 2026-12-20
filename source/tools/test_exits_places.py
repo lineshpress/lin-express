@@ -133,4 +133,52 @@ s0 = OE.STREETS; OE.STREETS = os.path.join(tmp, 'none.json')
 try: OE.compute(); assert False, 'remade exits without street names'
 except FileNotFoundError: pass
 OE.STREETS = s0
+# ---------- deferred minors ----------
+# entrances named only by their letter ('B1', '2', '1A'), and 號
+for (ref, name), want in {('', 'B1'): 'B1', ('', '2'): '2', ('', '1A'): '1A', ('3號口', ''): '3', ('', 'Exit C'): 'C', ('', '大雁塔'): None,
+                          ('', 'A口'): 'A', ('', 'Exit'): None}.items():
+    assert exit_letter(ref, name) == want, ((ref, name), exit_letter(ref, name), want)
+# pinyin apostrophe where a syllable starting with a, o or e would run into the one before
+assert street_pinyin('东长安街') == "Dongchang'an Jie", street_pinyin('东长安街')
+assert street_pinyin('西安路') == "Xi'an Lu" and street_pinyin('南京东路') == 'Nanjing Donglu'
+# names: notes naming the city, China or a number are dropped; PLA abbreviations spelled out; churches and mosques
+from wd_places import display_name
+assert display_name('Zhongshan Park (Beijing, China)', '北京中山公园', ('Beijing', '北京')) == ('Zhongshan Park', '北京中山公园')
+assert display_name('Ciyun Temple (Chongqing)', '慈云寺', ('Chongqing', '重庆')) == ('Ciyun Temple', '慈云寺')
+assert display_name('Happy Valley Chengdu', '欢乐谷（成都）', ('Chengdu', '成都')) == ('Happy Valley Chengdu', '欢乐谷')
+assert display_name('Chinese destroyer Nanjing', '南京号导弹驱逐舰 (131)', ('Shanghai', '上海')) == ('Chinese destroyer Nanjing', '南京号导弹驱逐舰')
+assert display_name("Temple of the Eight Immortals (Ba Xian An)", '八仙宫', ("Xi'an", '西安'))[0] == 'Temple of the Eight Immortals (Ba Xian An)'
+assert display_name('PLAJLSF 904th Hospital', '第九〇四医院', ('Wuxi', '无锡'))[0] == 'PLA 904th Hospital'
+assert display_name('PLAGF Medical Center', '陆军医院', ('Chongqing', '重庆'))[0] == 'PLA Army Medical Center'
+got = pick_places([at(X, 'Zhongshan Park (Xi\'an, China)', '中山公园', kind='park'), at(X, 'St. Mary Church', '圣母堂', kind='temple'),
+                   at(X, 'Old Mosque', '清真寺', kind='temple'), at(X, 'Wolong Temple', '卧龙寺', kind='temple')], [X], {}, [], 10, city=("Xi'an", '西安'))
+assert sorted((p[0], p[3]) for p in got) == [('Old Mosque', 'mosque'), ('St. Mary Church', 'church'), ('Wolong Temple', 'temple'), ('Zhongshan Park', 'park')], got
+# a ride inside an amusement park Wikidata doesn't link it to is left out; a ride on its own (a big wheel) stays
+got = pick_places([at(X, 'Crystal Grotto', '晶彩奇航', ride=True), dict(at(X, 'Disneyland', '迪士尼乐园', kind='amusement park'), qid='Q7'),
+                   dict(item('Tianjin Eye', '天津之眼', 1300, 0), ride=True)], [X], {}, [], 10)
+assert sorted(p[0] for p in got) == ['Disneyland', 'Tianjin Eye'], got
+# a generic Wikidata name ("Square") is not added to a hand-written place's search words
+got = enrich([item('Square', '天一广场', 100, 0)], {X['id']: X}, EX, [('Tianyi Square', '天一广场', 'XA:大雁塔', '')])
+assert got.get('Tianyi Square|XA:大雁塔', [None, None, ''])[2] == '', got
+# a place right next to another city's station is never attached to that station
+tmp2 = tempfile.mkdtemp(); c0, o0 = WP.CACHE, WP.OUT
+WP.CACHE, WP.OUT = tmp2, os.path.join(tmp2, 'places_auto.json')
+D = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'data_region.json')))
+hq = next(s for s in D['stations'] if s['id'] == 'SH:花桥')        # Shanghai Line 11's last stop, in Kunshan next to Suzhou
+json.dump([{'qid': 'Q1', 'en': 'Huaqiao Plaza', 'zh': '花桥广场', 'lat': hq['ll'][0], 'lon': hq['ll'][1], 'links': 9, 'kind': 'square'}],
+          open(os.path.join(tmp2, 'wd_places_SUZ.json'), 'w'))
+out, counts, more = WP.compute()
+assert all(p[2].startswith('SUZ:') for p in out if p[0] == 'Huaqiao Plaza'), [p for p in out if p[0] == 'Huaqiao Plaza']
+WP.CACHE, WP.OUT = c0, o0
+# the monthly report counts places whose exit or walk would change, not only added and removed ones
+import osm_exits as OE2
+cur = json.load(open(WP.OUT)); one = list(cur['places'][0]); moved = [one[:4] + ['Z9', None, 999]] + [list(p) for p in cur['places'][1:]]
+cx, cp = OE2.compute, WP.compute
+OE2.compute = lambda: json.load(open(OE2.OUT)); WP.compute = lambda: (moved, {}, cur['enrich'])
+r = UC.exits_places()
+OE2.compute, WP.compute = cx, cp
+assert r == (0, 0, 0, 1), r
+# the built exit lists never show the placeholder word 'exit' (an entrance with no side or street shows its letter alone)
+DR = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'data_region.json')))
+assert not [k for k, v in DR['exits'].items() for e in v if e[1] == 'exit'], 'exit text "exit"'
 print('ok')

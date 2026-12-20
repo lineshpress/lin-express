@@ -120,15 +120,19 @@ def fetch_exits_places():
 
 
 def exits_places():
-    """(stations whose exits would change, places added, places left out) if remade from the downloads"""
+    """(stations whose exits would change, places added, places left out, places whose exit, walk or extra
+    search words would change) if remade from the downloads"""
     import osm_exits as OE, wd_places as WP
     try:
         old_x = json.load(open(OE.OUT)); new_x = OE.compute()
         xc = sum(1 for k in set(old_x) | set(new_x) if old_x.get(k) != new_x.get(k))
-        old_p = {tuple(p[:3]) for p in json.load(open(WP.OUT))['places']}; new_p = {tuple(p[:3]) for p in WP.compute()[0]}
-        return xc, len(new_p - old_p), len(old_p - new_p)
+        old = json.load(open(WP.OUT)); new_p, _, new_e = WP.compute()
+        op = {tuple(p[:3]): p for p in old['places']}; np_ = {tuple(p[:3]): p for p in new_p}
+        changed = sum(1 for k in op.keys() & np_.keys() if list(op[k]) != list(np_[k]))
+        changed += sum(1 for k in set(old['enrich']) | set(new_e) if old['enrich'].get(k) != new_e.get(k))
+        return xc, len(np_.keys() - op.keys()), len(op.keys() - np_.keys()), changed
     except FileNotFoundError:
-        return 0, 0, 0
+        return 0, 0, 0, 0
 
 
 def main():
@@ -182,14 +186,15 @@ def main():
         body += [f'- Newer map for {CITIES[c]}: “{now["maps"][g]["why"]}” — run tools/rmp_maps.py' for c, g in upd]
         body += [f'- New in the gallery: {now["maps"][g]["en"]} ({g})' for g in fresh]
         body.append('')
-    xc, pa, pg = exits_places()
+    xc, pa, pg, pc = exits_places()
     if EXITS_FAILED:
         body += ['## Station exits and places', f'- Download failed ({", ".join(EXITS_FAILED)}); the last downloads were used. Try again next month.', '']
-    if xc or pa or pg:
-        body += ['## Station exits and places', f'- {xc} station(s) would get different exits, {pa} place(s) would be added and {pg} left out.',
+    if xc or pa or pg or pc:
+        body += ['## Station exits and places', f'- {xc} station(s) would get different exits, {pa} place(s) would be added, {pg} left out '
+                 f'and {pc} would get a different exit, walk or search word.',
                  '- To apply: `python3 source/tools/osm_exits.py --cached` and `python3 source/tools/wd_places.py --cached`, then build and test.', '']
     md.append(f'**{n_new} new findings**, {len(newnet)} new networks, {len(upd)} updated maps, {len(fresh)} new gallery maps, '
-              f'{xc + pa + pg} exit/place changes.' if body else '**Nothing new.**')
+              f'{xc + pa + pg + pc} exit/place changes.' if body else '**Nothing new.**')
     md += [''] + body
     if body: md += ['---', 'After reviewing and fixing: build, test, then `python3 source/tools/update_check.py --cached --accept`.']
     out = '\n'.join(md)

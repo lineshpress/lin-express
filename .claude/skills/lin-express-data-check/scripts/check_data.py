@@ -49,7 +49,7 @@ def load():
     places += [list(p) for p in out]
     try:
         ox = OE.compute()
-        exits = {k: [[e[0], ' · '.join(x for x in (e[1], (e[2] + ' ' + e[3]).strip()) if x) or 'exit'] for e in v] for k, v in ox.items()}
+        exits = {k: [[e[0], ' · '.join(x for x in (e[1], (e[2] + ' ' + e[3]).strip()) if x) ] for e in v] for k, v in ox.items()}
     except FileNotFoundError as ex:      # entrances or street names not downloaded: check the exits as built
         print(f'(exits not downloaded: {os.path.basename(ex.filename or "")} missing; checking the built exits)\n')
         exits = D_EXITS()
@@ -98,8 +98,8 @@ def main():
         if sid not in st: block['exits for a station that does not exist'].append(sid)
         for e in es:
             if not LETTER.match(str(e[0])): block['exit letter that is not a letter/number'].append(f'{sid} {e[0]}')
-        bare = [e[0] for e in es if e[1] == 'exit']
-        if bare: warn['exit with no direction or street ("exit")'].append(f'{sid} {",".join(bare)}')
+        bare = [e[0] for e in es if e[1] in ('exit', '')]
+        if bare: warn['exit with no direction or street (letter only)'].append(f'{sid} {",".join(bare)}')
 
     if not ONLY:
         counts = Counter(city_of(p[2]) for p in places)

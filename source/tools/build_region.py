@@ -243,7 +243,7 @@ EXITS = {k: v for k, v in EXITS.items() if v}
 OX = json.load(open(B + 'exits_osm.json')) if os.path.exists(B + 'exits_osm.json') else {}
 for k, v in OX.items():
     if k in ST and k not in EXITS:
-        EXITS[k] = [[e[0], ' · '.join(x for x in (e[1], (e[2] + ' ' + e[3]).strip()) if x) or 'exit'] for e in v]
+        EXITS[k] = [[e[0], ' · '.join(x for x in (e[1], (e[2] + ' ' + e[3]).strip()) if x)] for e in v]
 # downloadable cities: places from Wikidata (tools/wd_places.py), with the walk in metres as a 7th field
 PA = json.load(open(B + 'places_auto.json')) if os.path.exists(B + 'places_auto.json') else {'places': [], 'enrich': {}}
 for p in PLACES:     # hand-written places in those cities: the walk, the exit and Wikidata's English name as a search word

@@ -27,6 +27,7 @@ ROOTS = [('Q33506', 'museum'), ('Q3918', 'university'), ('Q16917', 'hospital'), 
          ('Q24354', 'theatre'), ('Q24398318', 'temple'), ('Q16560', 'palace'), ('Q82117', 'city gate'),
          ('Q839954', 'historic site'), ('Q174782', 'square'), ('Q12518', 'tower'), ('Q22698', 'park'), ('Q570116', 'sight')]
 KIND = dict(ROOTS)
+GENERIC = {'square', 'park', 'museum', 'temple', 'tower', 'stadium', 'zoo', 'hospital', 'university', 'church', 'palace', 'garden'}
 SKIP = {'Q197889'}     # not places a visitor can go to: Zhongnanhai (government compound)
 
 
@@ -70,6 +71,30 @@ def same_place(a, b, city=None):
     return bool(na and na == nb) or bool(za and za == zb)
 
 
+def display_name(en, zh, city=None):
+    """names as shown: a bracketed note naming the city, China or a number is dropped ('Zhongshan Park (Beijing,
+    China)', '欢乐谷（成都）', '南京号导弹驱逐舰 (131)'); other notes stay ('… (Ba Xian An)'); PLA unit abbreviations
+    are spelled the way a visitor would say them ('PLAJLSF 904th Hospital' -> 'PLA 904th Hospital')"""
+    cen, czh = city or ('', '')
+    ok_en = {w.lower() for w in ('China', cen, cen.replace("'", '')) if w}; ok_zh = {w for w in (czh, czh + '市', '中国') if czh}
+    def drop(note, zh_side):      # only the city and/or the country, or a bare number
+        if re.fullmatch(r'\s*\d+\s*', note): return True
+        parts = [x.strip() for x in re.split(r'[,，、]', note) if x.strip()]
+        return bool(parts) and all((x in ok_zh) if zh_side else (x.lower() in ok_en) for x in parts)
+    en = re.sub(r'\s*\(([^)]*)\)\s*$', lambda m: '' if drop(m.group(1), False) else m.group(0), en or '').strip()
+    zh = re.sub(r'\s*[（(]([^）)]*)[）)]\s*$', lambda m: '' if drop(m.group(1), True) else m.group(0), zh or '').strip()
+    en = re.sub(r'\bPLAJLSF\b', 'PLA', en); en = re.sub(r'\bPLAGF\b', 'PLA Army', en)
+    return en, zh
+
+
+def kind_word(it, en):
+    """the search word for the kind of place; Wikidata files churches and mosques under 'temple'"""
+    k = it.get('kind') or 'sight'
+    if k == 'temple' and re.search(r'(?i)\b(church|cathedral|chapel)\b', en): return 'church'
+    if k == 'temple' and re.search(r'(?i)\bmosque\b', en): return 'mosque'
+    return k
+
+
 def not_a_place(it, links):
     """a wiki category; a hospital or university that closed or is a former one; an old
     city (a settlement that is gone or only a historic site); a ride inside a park; a part of a better-known place in the list (a hall of the
@@ -90,11 +115,14 @@ def pick_places(items, stations, exits, curated, n, city=None):
     code = stations[0]['id'].split(':')[0] + ':' if stations else ''
     cur = [(c[0], c[1]) for c in curated if str(c[2]).startswith(code)]
     qids = {i['qid']: i['links'] for i in items}
+    parks = [(i['lat'], i['lon']) for i in items if i.get('kind') == 'amusement park']
     seen, out = [], []
     for it in sorted(items, key=lambda x: -x['links']):
         en, zh = (it.get('en') or '').strip(), simplified((it.get('zh') or '').strip())
         if not en or not zh or en == zh or re.fullmatch(r'Q\d+', en) or not re.search('[A-Za-z]', en): continue
         if not_a_place(it, qids): continue
+        if it.get('ride') and any(metres((it['lat'], it['lon']), q) < 1000 for q in parks): continue   # a ride inside a park
+        en, zh = display_name(en, zh, city)
         if any(same_place((en, zh), c, city) for c in cur + seen): continue
         if re.search(r'(?i)\bstation\b', en) or zh.endswith('站'): continue      # stations are in the app already
         p = (it['lat'], it['lon'])
@@ -103,7 +131,7 @@ def pick_places(items, stations, exits, curated, n, city=None):
         ex = exits.get(s['id'])
         letter = min(ex, key=lambda e: metres(p, (e[4], e[5])))[0] if ex else None
         seen.append((en, zh))
-        out.append([en, zh, s['id'], it.get('kind') or 'sight', letter, None, rnd(d)])
+        out.append([en, zh, s['id'], kind_word(it, en), letter, None, rnd(d)])
         if len(out) >= n: break
     return out
 
@@ -130,6 +158,7 @@ def enrich(items, stations, exits, curated, city=None):
         own = c[4] if len(c) > 4 and c[4] else None
         letter = own or (min(ex, key=lambda e: metres(p, (e[4], e[5])))[0] if ex and strong else None)
         alias = it['en'].lower() if it.get('en') and _norm_en(it['en'], '') != _norm_en(en, '') else ''
+        if alias and (alias in GENERIC or len(_norm_en(alias, '')) < 4): alias = ''     # 'square' would match every square
         if not strong and not alias: continue
         out[f'{en}|{sid}'] = [letter, rnd(d) if strong else None, alias]
     return out

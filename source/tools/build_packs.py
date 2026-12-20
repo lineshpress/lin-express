@@ -100,6 +100,15 @@ if _noex:
     index['gaps'] = dict(index['gaps'])
     index['gaps']['*'] = list(index['gaps'].get('*', [])) + [{'t': 'Station exits: not available yet for ' + ', '.join(sorted(_noex)) + '. Use the exit maps in the station (出口 Exit).',
                                                              'k': ['exit', 'exits', '出口']}]
+# cities with under 5 places to search (Wikidata has few for small towns): named too, with the Amap tip
+_city = lambda sid: next((s['city'] for s in [ST.get(sid)] if s), None)
+_np = {}
+for _p in D['places']: _np[_city(_p[2])] = _np.get(_city(_p[2]), 0) + 1
+_few = [PM.CITIES[c]['en'] for c in PM.CITIES if _np.get(c, 0) < 5]
+if _few:
+    index['gaps'] = dict(index['gaps'])
+    index['gaps']['*'] = list(index['gaps'].get('*', [])) + [{'t': 'Places to search: only a few so far for ' + ', '.join(sorted(_few)) +
+                                                             '. Look a place up in Amap and plan to its nearest station.', 'k': ['place', 'places', 'amap']}]
 
 rids = []
 for l in rail_lines:

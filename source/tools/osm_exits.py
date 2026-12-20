@@ -3,6 +3,7 @@
   python3 source/tools/osm_exits.py              download entrances (QLever) and nearby street names (Overture), then write
   python3 source/tools/osm_exits.py --cached     write from the saved downloads in source/.cache
   python3 source/tools/osm_exits.py --fetch-only download only (the monthly update check uses this)
+  python3 source/tools/osm_exits.py --new-streets  street names only for entrances not looked up yet, then write
 
 -> source/exits_osm.json  {station id: [[letter, side, street_zh, street_py, lat, lon], …]}
    for stations of pack cities (pack_meta.CITIES) with at least 2 lettered exits. build_region.py turns each into
@@ -32,10 +33,12 @@ def exit_letter(ref, name):
     """'A', 'C2', '1' from an entrance's ref or name; None when there is no usable letter or number"""
     s = (ref or '').strip()
     if s:
-        s = re.sub(r'(?i)\b(exit|gate|entrance|no)\b\.?|出入口|出口|入口|口|号|#', '', s).strip()
+        s = re.sub(r'(?i)\b(exit|gate|entrance|no)\b\.?|出入口|出口|入口|口|号|號|#', '', s).strip()
         s = s.upper().replace(' ', '')
         return s if re.fullmatch(r'[A-Z]?\d{0,2}[A-Z]?', s) and s else None
-    n = name or ''
+    n = (name or '').strip()
+    if re.fullmatch(r'(?i)(exit\s*)?[A-Z]?\d{0,2}[A-Z]?', n) and re.search(r'(?i)[A-Z0-9]$', n) and not re.fullmatch(r'(?i)exit', n):
+        return exit_letter(n, '')          # the name is just the letter: 'B1', '2', 'Exit C'
     m = re.search(r'(?<![A-Za-z])([A-Za-z]\d{0,2})\s*(?:出入口|出口|入口|口)', n) or re.search(r'#\s*(\d{1,2})$', n) \
         or re.search(r'(?<!\d)(\d{1,2})\s*号?(?:出入口|出口|口)', n)
     return m.group(1).upper() if m else None
@@ -54,7 +57,9 @@ SUFFIX = [(x, 2) for x in ('东大街', '西大街', '南大街', '北大街', '
          [(x, 1) for x in ('步行街', '大街', '大道', '胡同', '广场', '路', '街', '巷', '道', '桥', '里')]
 def street_pinyin(zh):
     """南京东路 -> Nanjing Donglu, 东直门外大街 -> Dongzhimenwai Dajie (as street signs spell them)"""
-    py = lambda s: ''.join(lazy_pinyin(s)).capitalize()
+    def py(s):     # 长安 -> chang'an: an apostrophe where a syllable starting with a, o or e would run into the one before
+        p = lazy_pinyin(s)
+        return (p[0] + ''.join(("'" if x[:1] in ('a', 'o', 'e') else '') + x for x in p[1:])).capitalize() if p else ''
     for suf, k in SUFFIX:
         if zh.endswith(suf) and len(zh) - len(suf) >= k:
             return py(zh[:-len(suf)]) + ' ' + py(suf)
@@ -151,8 +156,9 @@ def _seg_m(p, a, b):
     return math.hypot(ax + t * dx, ay + t * dy)
 
 
-def fetch_streets(points):
-    """nearest named road within STREET_M of each entrance -> {"lat,lon": name}"""
+def fetch_streets(points, merge=False):
+    """nearest named road within STREET_M of each entrance -> {"lat,lon": name, or '' when none};
+    merge: add these points to the saved streets instead of replacing them"""
     import pyarrow.compute as pc, pyarrow.fs as pfs, pyarrow.parquet as pq
     s3 = pfs.S3FileSystem(anonymous=True, region='us-west-2')
     rel = sorted(f.path.rsplit('/', 1)[-1] for f in s3.get_file_info(pfs.FileSelector('overturemaps-us-west-2/release/')) if f.type == pfs.FileType.Directory)[-1]
@@ -185,7 +191,8 @@ def fetch_streets(points):
                         if d <= STREET_M and d < best.get(p, (1e9,))[0]: best[p] = (d, name)
                 n += 1
             del tb
-    json.dump({f'{p[0]:.6f},{p[1]:.6f}': v[1] for p, v in best.items()}, open(STREETS, 'w'), ensure_ascii=False)
+    got = {f'{p[0]:.6f},{p[1]:.6f}': best[p][1] if p in best else '' for p in points}
+    json.dump({**(json.load(open(STREETS)) if merge and os.path.exists(STREETS) else {}), **got}, open(STREETS, 'w'), ensure_ascii=False)
     print(f'streets: {len(best)} of {len(points)} entrances have a named road within {STREET_M} m ({n} roads, {time.time() - t:.0f} s)', flush=True)
 
 
@@ -213,7 +220,12 @@ def compute():
 
 def main():
     mode = sys.argv[1] if len(sys.argv) > 1 else ''
-    if mode != '--cached':
+    if mode == '--new-streets':      # street names only for entrances not looked up yet (after a change to which entrances count)
+        known = json.load(open(STREETS)) if os.path.exists(STREETS) else {}
+        pts = sorted(p for p in {(e['lat'], e['lon']) for v in assign(read_entrances(), stations()).values() for e in v} if f'{p[0]:.6f},{p[1]:.6f}' not in known)
+        print(f'{len(pts)} entrances to look up', flush=True)
+        if pts: fetch_streets(pts, merge=True)
+    elif mode != '--cached':
         fetch_entrances()
         ST = stations(); pts = sorted({(e['lat'], e['lon']) for v in assign(read_entrances(), ST).values() for e in v})
         fetch_streets(pts)
