@@ -1,9 +1,9 @@
 // Lin Express offline cache. The version changes whenever the app changes.
-const V='lin-express-031c2b7112';
-const FILES=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./apple-touch-icon.png','./maps/gz.jpg','./maps/fs.jpg','./maps/sz.jpg','./maps/dg.jpg','./maps/hk.jpg','./maps/mo.jpg'];
+const V='lin-express-f2918ffd86';
+const FILES=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./apple-touch-icon.png','./maps/gz-pre.webp','./maps/fs-pre.webp','./maps/sz-pre.webp','./maps/dg-pre.webp','./maps/hk-pre.webp','./maps/mo-pre.webp','./maps/gz.webp','./maps/fs.webp','./maps/sz.webp','./maps/dg.webp','./maps/hk.webp','./maps/mo.webp'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>Promise.all(FILES.map(async u=>{
-  const r=await fetch(u+'?v=031c2b7112',{cache:'reload'});if(!r.ok)throw new Error(u+' '+r.status);
-  if(u==='./'||u==='./index.html'){if(!(await r.clone().text()).includes("APPV='031c2b7112'"))throw new Error('old copy of '+u)}
+  const r=await fetch(u+'?v=f2918ffd86',{cache:'reload'});if(!r.ok)throw new Error(u+' '+r.status);
+  if(u==='./'||u==='./index.html'){if(!(await r.clone().text()).includes("APPV='f2918ffd86'"))throw new Error('old copy of '+u)}
   await c.put(u,r)}))))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith('lin-express-')&&k!==V).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
 self.addEventListener('message',e=>{if(e.data==='skip')self.skipWaiting()});

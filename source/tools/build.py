@@ -1,11 +1,11 @@
 """Build Lin Express.
 
-Reads source/template.html, source/data_base.json (from build_packs.py) and source/maps/*.jpg, then writes:
+Reads source/template.html, source/data_base.json (from build_packs.py) and source/maps/*.jpg (published as WebP + preview, see webp_maps.py), then writes:
   - the installable site into the repository root (index.html, sw.js, manifest, icons)
   - a single offline file, source/build/lin-express.html (not committed)
 Run from anywhere:  python3 source/tools/build.py
 """
-import base64, hashlib, json, os, subprocess, sys
+import base64, glob, hashlib, json, os, subprocess, sys
 from PIL import Image, ImageDraw
 
 SRC = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
@@ -19,6 +19,10 @@ subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__f
 
 # 1. Single self-contained file (maps inlined) and the installable page (maps as separate files)
 MAPS = ['gz', 'fs', 'sz', 'dg', 'hk', 'mo']
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from webp_maps import export
+MX = {m: export(src('maps/%s.jpg' % m), root('maps'), m) for m in MAPS}
+for f in glob.glob(root('maps/*.jpg')): os.remove(f)
 data = open(src('data_base.json')).read().replace('</', '<\\/')
 tpl = open(src('template.html')).read().replace('/*DATA*/', data)
 FONTS = [('Inter Tight', 'InterTight'), ('Figtree', 'Figtree'), ('Archivo', 'Archivo')]
@@ -29,14 +33,15 @@ icon_inline = b64('icon.png', 'image/png')
 def page(inline):
     t = tpl
     for m in MAPS:
-        t = t.replace('/*MAP_%s*/' % m.upper(), b64('maps/%s.jpg' % m, 'image/jpeg') if inline else 'maps/%s.jpg' % m)
+        full = 'maps/' + MX[m]['file']
+        t = t.replace('/*MAP_%s*/' % m.upper(), 'data:image/webp;base64,' + base64.b64encode(open(root(full), 'rb').read()).decode() if inline else full)
+    info = {m.upper(): {'pre': None if inline else 'maps/' + MX[m]['pre'], 'w': MX[m]['w'], 'h': MX[m]['h']} for m in MAPS}
+    assert t.count('/*MAPINFO*/{}') == 1
+    t = t.replace('/*MAPINFO*/{}', json.dumps(info, separators=(',', ':')))
     return t.replace('/*ICON*/', icon_inline)
 single = page(True).replace('<!--PWA-->', '')
 os.makedirs(src('build'), exist_ok=True)
 open(src('build/lin-express.html'), 'w').write(single)
-os.makedirs(root('maps'), exist_ok=True)
-for m in MAPS:
-    open(root('maps/%s.jpg' % m), 'wb').write(open(src('maps/%s.jpg' % m), 'rb').read())
 
 # 2. Icons, drawn at full size
 def icon(size, name):
@@ -63,7 +68,7 @@ man = {"name": "Lin Express", "short_name": "Lin Express",
 open(root('manifest.webmanifest'), 'w').write(json.dumps(man, indent=2))
 
 # 4. Service worker; its version is a hash of the app files, so any change triggers an update on phones
-files = ['index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'] + ['maps/%s.jpg' % m for m in MAPS]
+files = ['index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'] + ['maps/' + MX[m]['pre'] for m in MAPS] + ['maps/' + MX[m]['file'] for m in MAPS]
 ver = hashlib.sha256(b''.join(open(root(f), 'rb').read() for f in files)).hexdigest()[:10]
 # the page knows its own version, so "Check for updates" compares what is on screen, not what is cached
 assert h.count('__APPV__') == 1
@@ -87,6 +92,6 @@ self.addEventListener('fetch',e=>{
     return fetch(r);
   })());
 });
-''' % (ver, ','.join("'./maps/%s.jpg'" % m for m in MAPS), ver, ver)
+''' % (ver, ','.join("'./%s'" % f for f in files if f.startswith('maps/')), ver, ver)
 open(root('sw.js'), 'w').write(sw)
 print('built version', ver)

@@ -1282,6 +1282,8 @@ const OM=[['GZ','Guangzhou 广州','/*MAP_GZ*/','Guangzhou Metro network (includ
  ['DG','Dongguan 东莞','/*MAP_DG*/','Dongguan metro map in the official style, drawn by the Rail Map Painter community (railmapgen/rmp-gallery, GPL-3.0) — updated May 2026.'],
  ['HK','Hong Kong 香港','/*MAP_HK*/','Hong Kong metro map in the official style, drawn by the Rail Map Painter community (railmapgen/rmp-gallery, GPL-3.0) — updated May 2024. West Kowloon (high-speed rail) is next to Austin station.'],
  ['MO','Macau 澳門','/*MAP_MO*/','Macau Light Rapid Transit: Taipa, Seac Pai Van and Hengqin lines. Map by Fei0316, Wikimedia Commons, CC BY-SA 4.0 — updated July 2025.']].filter(m=>!m[2].startsWith('/*'));
+// [code, name, full map, note, preview, width, height]: the preview shows at once, the full map replaces it
+const MAPINFO=/*MAPINFO*/{};OM.forEach(m=>{const i=MAPINFO[m[0]];if(i)m.push(i.pre,i.w,i.h)});
 for(const c in CM)if(CM[c].map)OM.push([c,`${CM[c].en} ${CM[c].zh}`,HAVE[c]&&HAVE[c].mapBlob?URL.createObjectURL(HAVE[c].mapBlob):PKURL+'maps/'+CM[c].map.file,CM[c].map.note]);
 const OMI={};OM.forEach(m=>OMI[m[0]]=m);
 const ov=document.getElementById('ov'),oimg=document.getElementById('oimg');let omCity='GZ',ot={x:0,y:0,s:1},onat=[1,1],omMin=1;

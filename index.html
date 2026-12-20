@@ -1426,12 +1426,14 @@ function renderRail(){if(popDone)return;popDone=true;
   el.querySelectorAll('[data-pop]').forEach(b=>b.onclick=()=>{const p=POP[+b.dataset.pop];pick('from',p[0],true);pick('to',p[1],true);switchTab('route');window.scrollTo(0,0)});
 }
 /* ---------- official maps ---------- */
-const OM=[['GZ','Guangzhou 广州','maps/gz.jpg','Guangzhou Metro network (including Guangfo line and Foshan connections). Map by Alan Fan Pei, Wikimedia Commons, CC BY-SA 4.0 — updated February 2026.'],
- ['FS','Foshan 佛山','maps/fs.jpg','Foshan metro map in the official style, drawn by the Rail Map Painter community (railmapgen/rmp-gallery, GPL-3.0) — updated June 2026.'],
- ['SZ','Shenzhen 深圳','maps/sz.jpg','Shenzhen Metro official system map. Stations in the yellow box (Xili High-speed Railway Station, Tide Park to Dongjiaotou on Line 13) are not open yet.'],
- ['DG','Dongguan 东莞','maps/dg.jpg','Dongguan metro map in the official style, drawn by the Rail Map Painter community (railmapgen/rmp-gallery, GPL-3.0) — updated May 2026.'],
- ['HK','Hong Kong 香港','maps/hk.jpg','Hong Kong metro map in the official style, drawn by the Rail Map Painter community (railmapgen/rmp-gallery, GPL-3.0) — updated May 2024. West Kowloon (high-speed rail) is next to Austin station.'],
- ['MO','Macau 澳門','maps/mo.jpg','Macau Light Rapid Transit: Taipa, Seac Pai Van and Hengqin lines. Map by Fei0316, Wikimedia Commons, CC BY-SA 4.0 — updated July 2025.']].filter(m=>!m[2].startsWith('/*'));
+const OM=[['GZ','Guangzhou 广州','maps/gz.webp','Guangzhou Metro network (including Guangfo line and Foshan connections). Map by Alan Fan Pei, Wikimedia Commons, CC BY-SA 4.0 — updated February 2026.'],
+ ['FS','Foshan 佛山','maps/fs.webp','Foshan metro map in the official style, drawn by the Rail Map Painter community (railmapgen/rmp-gallery, GPL-3.0) — updated June 2026.'],
+ ['SZ','Shenzhen 深圳','maps/sz.webp','Shenzhen Metro official system map. Stations in the yellow box (Xili High-speed Railway Station, Tide Park to Dongjiaotou on Line 13) are not open yet.'],
+ ['DG','Dongguan 东莞','maps/dg.webp','Dongguan metro map in the official style, drawn by the Rail Map Painter community (railmapgen/rmp-gallery, GPL-3.0) — updated May 2026.'],
+ ['HK','Hong Kong 香港','maps/hk.webp','Hong Kong metro map in the official style, drawn by the Rail Map Painter community (railmapgen/rmp-gallery, GPL-3.0) — updated May 2024. West Kowloon (high-speed rail) is next to Austin station.'],
+ ['MO','Macau 澳門','maps/mo.webp','Macau Light Rapid Transit: Taipa, Seac Pai Van and Hengqin lines. Map by Fei0316, Wikimedia Commons, CC BY-SA 4.0 — updated July 2025.']].filter(m=>!m[2].startsWith('/*'));
+// [code, name, full map, note, preview, width, height]: the preview shows at once, the full map replaces it
+const MAPINFO={"GZ":{"pre":"maps/gz-pre.webp","w":3200,"h":3200},"FS":{"pre":"maps/fs-pre.webp","w":3505,"h":3708},"SZ":{"pre":"maps/sz-pre.webp","w":3200,"h":3200},"DG":{"pre":"maps/dg-pre.webp","w":2894,"h":2026},"HK":{"pre":"maps/hk-pre.webp","w":2928,"h":2026},"MO":{"pre":"maps/mo-pre.webp","w":1778,"h":3200}};OM.forEach(m=>{const i=MAPINFO[m[0]];if(i)m.push(i.pre,i.w,i.h)});
 for(const c in CM)if(CM[c].map)OM.push([c,`${CM[c].en} ${CM[c].zh}`,HAVE[c]&&HAVE[c].mapBlob?URL.createObjectURL(HAVE[c].mapBlob):PKURL+'maps/'+CM[c].map.file,CM[c].map.note]);
 const OMI={};OM.forEach(m=>OMI[m[0]]=m);
 const ov=document.getElementById('ov'),oimg=document.getElementById('oimg');let omCity='GZ',ot={x:0,y:0,s:1},onat=[1,1],omMin=1;
@@ -1532,7 +1534,7 @@ function check(){
   });
 }
 installUI();
-var APPV='031c2b7112',REG=null,us=function(m){$('updst').textContent=m};
+var APPV='f2918ffd86',REG=null,us=function(m){$('updst').textContent=m};
 if(/[?&]u=\d/.test(location.search))try{history.replaceState(null,'',location.pathname+location.hash)}catch(e){}
 function curVer(){return ('caches' in window?caches.keys():Promise.resolve([])).then(function(ks){ks=ks.filter(function(k){return k.indexOf('lin-express-')===0});return ks.length?ks[ks.length-1].slice(12):''})}
 function goTo(v){try{if(v)sessionStorage.setItem('lin-upd',v);sessionStorage.setItem('lin-nointro','1')}catch(e){}}
