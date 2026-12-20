@@ -24,6 +24,12 @@ const U=process.env.U||'http://localhost:8765/',D=process.argv[2]||'.';
  await p.reload();await p.waitForTimeout(5500);
  const mg=await p.evaluate(async()=>{const o=(await LX.IDB.all()).find(x=>x.id==='WH');return [o.v===LX.PKX.cities.WH.v,o.mapBlob.type,!!o.preBlob]});
  ok(mg[0]&&mg[1]==='image/webp'&&mg[2],'old JPEG map replaced by WebP + preview '+JSON.stringify(mg));
+ // a city whose preview is missing (same version) fetches only the preview, not the whole city again
+ await p.evaluate(async()=>{const o=(await LX.IDB.all()).find(x=>x.id==='WH');delete o.preBlob;await LX.IDB.put(o)});
+ const reqs=[];const onReq=r=>{const u=r.url().split('?')[0];if(/\/packs\/(WH\.json|maps\/wuhan(-pre)?\.webp)$/.test(u))reqs.push(u.split('/').pop())};p.on('request',onReq);
+ await p.reload();await p.waitForTimeout(5500);p.off('request',onReq);
+ const mp=await p.evaluate(async()=>{const o=(await LX.IDB.all()).find(x=>x.id==='WH');return [!!o.preBlob,o.preBlob&&o.preBlob.type,!!o.mapBlob]});
+ ok(mp[0]&&mp[1]==='image/webp'&&mp[2]&&JSON.stringify(reqs)==='["wuhan-pre.webp"]','missing preview fetched on its own '+JSON.stringify([mp,reqs]));
  await p.click('#t-help');await p.click('[data-h=dl]');await p.waitForTimeout(200);await p.screenshot({path:D+'/pk_dl.png'});
  await Promise.all([p.waitForNavigation(),p.click('[data-rm=CNR]')]);await p.waitForTimeout(1000);
  await p.click('#t-route');await p.waitForTimeout(200);

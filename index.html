@@ -1075,9 +1075,11 @@ const pkName=id=>(PKX.cities[id]||PKX.rail[id]||{en:id}).en;
 async function readAll(r,on){if(!on||!r.body||!r.body.getReader)return r.blob();const rd=r.body.getReader(),parts=[];
   for(;;){const {done,value}=await rd.read();if(done)break;parts.push(value);on(value.length)}return new Blob(parts,{type:r.headers.get('content-type')||''})}
 async function fetchPack(id,on){const r=await fetch(PKURL+id+'.json',{cache:'no-store'});if(!r.ok)throw new Error('HTTP '+r.status);const p=JSON.parse(await (await readAll(r,on)).text());if(p.id!==id||!Array.isArray(p.stations))throw new Error('bad pack');
-  // the city's system map: a small preview (shown at once) and the full-size map, both WebP
-  const x=!NOMAP&&PKX.cities[id],img=async f=>{try{const m=await fetch(PKURL+'maps/'+f+'?v='+p.v);if(m.ok){const b=await readAll(m,on);return /\.webp$/.test(f)&&b.type!=='image/webp'?new Blob([b],{type:'image/webp'}):b}}catch(e){}};
-  if(x&&x.map){if(x.pre)p.preBlob=await img(x.pre);p.mapBlob=await img(x.map);if(!p.preBlob)delete p.preBlob;if(!p.mapBlob)delete p.mapBlob}return p}
+  return addMaps(p,on)}
+// the city's system map: a small preview (shown at once) and the full-size map, both WebP; only the ones not saved yet
+async function addMaps(p,on){const x=!NOMAP&&PKX.cities[p.id];if(!x||!x.map)return p;
+  const img=async f=>{try{const m=await fetch(PKURL+'maps/'+f+'?v='+p.v);if(m.ok){const b=await readAll(m,on);return /\.webp$/.test(f)&&b.type!=='image/webp'?new Blob([b],{type:'image/webp'}):b}}catch(e){}};
+  if(x.pre&&!p.preBlob){const b=await img(x.pre);if(b)p.preBlob=b}if(!p.mapBlob){const b=await img(x.map);if(b)p.mapBlob=b}return p}
 const pkKB=id=>{const x=PKX.cities[id]||PKX.rail[id]||{};return x.kb||1};   // kb already includes the map when maps are saved (see NOMAP above)
 function dlBar(msg,pct,err){let b=document.getElementById('dlbar');if(!b){b=document.createElement('div');b.id='dlbar';b.className='updbar dlbar';b.setAttribute('role','status');b.setAttribute('aria-live','polite');document.body.appendChild(b)}
   b.classList.toggle('err',!!err);b.innerHTML=`<span class="spin" aria-hidden="true"></span><span>${esc(msg)}</span>${pct!=null?`<span class="pct">${pct}%</span>`:''}`;b.hidden=false;clearTimeout(b.t);if(err)b.t=setTimeout(()=>b.hidden=true,5000)}
@@ -1503,7 +1505,8 @@ delete document.documentElement.dataset.resume;
 if(MIG)setTimeout(()=>toast('Wuhan is now a separate download: it was added for you'),600);
 for(const p of Object.values(HAVE))if(NOMAP&&(p.mapBlob||p.preBlob)){delete p.mapBlob;delete p.preBlob;IDB.put(p).catch(()=>{})}
 if(navigator.onLine!==false){const old=Object.values(HAVE).filter(p=>{const x=PKX.cities[p.id]||PKX.rail[p.id];return x&&(x.v!==p.v||(!NOMAP&&x.map&&(!p.mapBlob||(x.pre&&!p.preBlob))))});
-  if(old.length)setTimeout(async()=>{for(const p of old){try{await IDB.put(await fetchPack(p.id))}catch(e){}}},3000)}
+  // a new version: fetch the city again; same version with a map image missing: fetch just that image
+  if(old.length)setTimeout(async()=>{for(const p of old){try{const x=PKX.cities[p.id]||PKX.rail[p.id];await IDB.put(x.v!==p.v?await fetchPack(p.id):await addMaps({...p}))}catch(e){}}},3000)}
 window.LX={search,trip,trips,ST,LN,G,stepsOf,fareText,viaText,D,PLACES,EXITS,placeExit,timeline,svcWarn,HAVE,PKX,IDB,OM};
 })();
 </script>
@@ -1545,7 +1548,7 @@ function check(){
   });
 }
 installUI();
-var APPV='02e359b476',REG=null,us=function(m){$('updst').textContent=m};
+var APPV='131383e075',REG=null,us=function(m){$('updst').textContent=m};
 if(/[?&]u=\d/.test(location.search))try{history.replaceState(null,'',location.pathname+location.hash)}catch(e){}
 function curVer(){return ('caches' in window?caches.keys():Promise.resolve([])).then(function(ks){ks=ks.filter(function(k){return k.indexOf('lin-express-')===0});return ks.length?ks[ks.length-1].slice(12):''})}
 function goTo(v){try{if(v)sessionStorage.setItem('lin-upd',v);sessionStorage.setItem('lin-nointro','1')}catch(e){}}
