@@ -91,7 +91,7 @@ for l in rail_lines:
         if i not in base_ids and i not in rids: rids.append(i)
 pack = subset(rids, rail_lines)
 pack['links'] = [k for k in pack['links'] if k[0] in base_ids | set(rids) and k[1] in base_ids | set(rids) and
-                 not (ST[k[0]]['city'] in PM.CITIES or ST[k[1]]['city'] in PM.CITIES)]
+                 (k[3] == 'xfer' or not (ST[k[0]]['city'] in PM.CITIES or ST[k[1]]['city'] in PM.CITIES))]
 pack['meta'] = dict(en=PM.RAIL['en'], zh=PM.RAIL['zh'], **({'pop': PM.RAIL['pop']} if PM.RAIL.get('pop') else {}))
 v, kb = write(PM.RAIL['id'], pack)
 index['rail'][PM.RAIL['id']] = dict(en=PM.RAIL['en'], zh=PM.RAIL['zh'], note=PM.RAIL['note'], v=v, kb=kb,

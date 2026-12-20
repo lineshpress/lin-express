@@ -659,7 +659,7 @@ function stepsOf(tr,b){const out=[],L=tr.legs;
       if(isRail(l))out.push({k:'rail',line:lg.line,ids,t:lg.t,first:i===0,fare:railFare(lg)});else if(l.kind==='bus')out.push({k:'city',line:lg.line,ids,t:lg.t});else out.push({k:'ride',line:lg.line,ids,dir:dirOf(lg),t:lg.t});
       if(nx&&nx.line&&l.kind!=='bus'&&LN[nx.line].kind!=='bus'){const nl=LN[nx.line];out.push({k:'change',at:ids[ids.length-1],to:nx.line,toEnd:isRail(nl)?nl.st[nx.idx[nx.idx.length-1]]:null})}}
     else{const fr=ST[lg.from],to=ST[lg.to];let k='walk';
-      if(lg.kind==='border')k='border';else if(lg.kind==='bus')k='bus';else if(to.kind==='rail'&&fr.kind!=='rail')k='enter';else if(fr.kind==='rail'&&to.kind!=='rail')k='exit';
+      if(lg.kind==='border')k='border';else if(lg.kind==='bus')k='bus';else if(lg.kind==='xfer')k='xfer';else if(to.kind==='rail'&&fr.kind!=='rail')k='enter';else if(fr.kind==='rail'&&to.kind!=='rail')k='exit';
       out.push({k,from:lg.from,to:lg.to,t:lg.t,note:lg.note})}});
   out.push({k:'arrive',at:b});return out}
 function signHTML(step){const L=LN[step.line],d=step.dir;
@@ -676,6 +676,7 @@ function sayText(step){
     return `Get off at ${ST[step.at].en}. Change to ${L.name}. Follow the signs that say transfer, line ${short(L)}.`}
   if(step.k==='city'){const e=ST[step.ids[step.ids.length-1]];return `Take a bus or taxi to ${e.en}, about ${Math.round(step.t)} minutes.`}
   if(step.k==='bus')return `Take the bus to ${ST[step.to].en}, about ${Math.round(step.t)} minutes. ${step.note}`;
+  if(step.k==='xfer')return `Change stations: go to ${ST[step.to].en} railway station by metro or taxi. Allow about ${Math.round(step.t)} minutes. ${step.note}`;
   if(step.k==='rail'&&LN[step.line].mode){const L=LN[step.line],e=ST[step.ids[step.ids.length-1]];return `Check in and go through immigration. Take the ${MD(L).n} to ${e.en}. The ride is about ${Math.round(step.t)} minutes.`}
   if(step.k==='rail'){const e=ST[step.ids[step.ids.length-1]];return `${step.first?'Go through the ticket and ID check and security. ':''}Take a train that stops at ${e.en}. The ride is about ${Math.round(step.t)} minutes. Check the departures board for your train number and platform.`}
   if(step.k==='enter')return `Follow the signs for the railway station to ${ST[step.to].en} railway station. Show your passport or ID and go through security. Be there 30 minutes before your train.`;
@@ -701,6 +702,7 @@ function cardHTML(step,i,n){
   else if(step.k==='city'){const e=ST[step.ids[step.ids.length-1]];
     h=`${head}<h3>Take a bus or taxi to ${esc(e.en)}</h3><p>About <b>${fmt(step.t)}</b>. Show the driver:</p><div class="big">${esc(e.zh)}</div><div class="note">${esc(LN[step.line].note)}</div>`}
   else if(step.k==='bus'){const S=ST[step.to];h=`${head}<h3>Take the bus to ${esc(S.en)} ${esc(S.zh)}</h3><p>About ${Math.round(step.t)} minutes.</p><div class="note">${esc(step.note)}</div>`}
+  else if(step.k==='xfer'){const F=ST[step.from],S=ST[step.to];h=`${head}<h3>Change stations: ${esc(F.en)} → ${esc(S.en)} railway station</h3><p>This is a different station in the same city. Go by metro or taxi and allow about <b>${fmt(step.t)}</b>. Show a taxi driver:</p><div class="big">${esc(S.zh)}站</div><div class="note">${esc(step.note)}</div>`}
   else if(step.k==='rail'){const L=LN[step.line],a=ST[step.ids[0]],e=ST[step.ids[step.ids.length-1]];
     h=`${head}<h3>Take a train from ${esc(a.en)} ${esc(a.zh)}</h3>${step.first?'<p>Show your passport or ID at the ticket gate and go through security. Be there <b>30 minutes</b> before the train leaves.</p>':''}
     <div class="look">On the departures board, find a train that stops at:</div>${trainSign(step)}
@@ -735,6 +737,7 @@ function staffCard(step){
   else if(step&&step.k==='rail'&&LN[step.line].mode){const L=LN[step.line],e=ST[step.ids[step.ids.length-1]],a=ST[step.ids[0]];target={zh:a.zh,en:a.en};line2=`我要坐${MD(L).zh}去 ${e.zh}。`;en2=`I need the ${MD(L).n} to ${e.en}.`}
   else if(step&&step.k==='city'){const e=ST[step.ids[step.ids.length-1]];target={zh:e.zh,en:e.en}}
   else if(step&&step.k==='bus'){const S=ST[step.to];target={zh:S.zh,en:S.en}}
+  else if(step&&step.k==='xfer'){const S=ST[step.to];target={zh:S.zh+'站（火车站）',en:S.en+' railway station'};line2='我要换车站去坐火车。';en2='I need to change to this railway station for my train.'}
   else if(step&&step.k==='rail'){const e=ST[step.ids[step.ids.length-1]],a=ST[step.ids[0]];target={zh:a.zh+'站',en:a.en+' railway station'};line2=`我要坐火车去 ${e.zh}站。`;en2=`I need the train to ${e.en}.`}
   else if(step&&step.k==='enter'&&ST[step.to].term){const S=ST[step.to];target={zh:S.zh,en:S.en}}
   else if(step&&step.k==='enter'){const S=ST[step.to];target={zh:S.zh+'站（火车站）',en:S.en+' railway station'};line2='我要坐火车。';en2='I am taking a train.'}
@@ -807,6 +810,7 @@ function stepLi(step){
   if(step.k==='rail')return trainHTML(step);
   if(step.k==='city'){const e=ST[step.ids[step.ids.length-1]],L=LN[step.line];return walkLi(`🚌 Take a <b>bus or taxi</b> to <b>${esc(e.en)} ${esc(e.zh)}</b> (about ${Math.round(step.t)} min). ${esc(L.note)}`)}
   if(step.k==='bus'){const S=ST[step.to];return walkLi(`🚌 Take the bus to <b>${esc(S.en)} ${esc(S.zh)}</b> (about ${Math.round(step.t)} min). ${esc(step.note)}`)}
+  if(step.k==='xfer'){const F=ST[step.from],S=ST[step.to];return walkLi(`🚇 <b>Change stations</b>: ${esc(F.en)} → <b>${esc(S.en)} railway station ${esc(S.zh)}站</b> by metro or taxi (allow about ${Math.round(step.t)} min). ${esc(step.note)}`)}
   if(step.k==='change'){const s=ST[step.at],nx=LN[step.to];
     return walkLi(isRail(nx)?`Change trains at <b>${esc(s.en)} ${esc(s.zh)}</b> — stay inside the station and check the departures board (出发) for your next train.`
       :`Change at <b>${esc(s.en)} ${esc(s.zh)}</b> — follow signs for ${chip(nx.id)} <b>${esc(nx.name)}</b> (换乘 ${esc(zhName(nx))}).`)}
