@@ -15,6 +15,8 @@ How it works
      stored, so the report lists only findings that are new since then, and known ones that went away.
   3. Metro, light-rail and tram networks in OSM that belong to none of our cities (a city opening its first line).
   4. The Rail Map Painter gallery: maps updated since ours were made, and maps for cities that had none.
+  5. Station exits (tools/osm_exits.py) and places (tools/wd_places.py) for the downloadable cities: how many would
+     change if they were made again from the new downloads.
 Typical next steps: a city from OSM (pack_meta source='osm') is rebuilt with tools/osm_city.py CODE; others get
 a fix in pack_meta.CITIES[CODE]['fix'] or are rebuilt with tools/add_city.py CODE. Then build, test, and
 run this with --cached --accept.
@@ -51,12 +53,15 @@ def boxes():
 
 
 def fetch():
-    print('1/3 OpenStreetMap routes (weekly planet file)…', flush=True)
+    print('1/4 OpenStreetMap routes (weekly planet file)…', flush=True)
     run(os.path.join(T, 'osm_routes.py'))
-    print('2/3 stop names for every city (Overture extract of OpenStreetMap)…', flush=True)
+    print('2/4 stop names for every city (Overture extract of OpenStreetMap)…', flush=True)
     f = os.path.join(CACHE, 'update_boxes.json'); json.dump(boxes(), open(f, 'w'))
     run(os.path.join(T, 'osm_extract.py'), '--boxes', f)
-    print('3/3 Rail Map Painter gallery…', flush=True)
+    print('3/4 station exits and places (OpenStreetMap entrances, Wikidata)…', flush=True)
+    run(os.path.join(T, 'osm_exits.py'), '--fetch-only')
+    run(os.path.join(T, 'wd_places.py'), '--fetch-only')
+    print('4/4 Rail Map Painter gallery…', flush=True)
     g = ['git', '-c', 'gc.auto=0', '-c', 'maintenance.auto=0']
     if os.path.isdir(os.path.join(GALLERY, '.git')):
         subprocess.run(g + ['fetch', '-q', '--depth', '1', 'origin', 'main'], cwd=GALLERY, check=True)
@@ -100,6 +105,18 @@ def gallery_maps():
 
 WORDS = {'route': 'OSM has a line we don’t have', 'also': 'OSM has a station we don’t have', 'only': 'We have a station OSM doesn’t',
          'order': 'Not next to each other on OSM (a new station in between?)', 'nomatch': 'No OSM route matches our line'}
+
+
+def exits_places():
+    """(stations whose exits would change, places added, places left out) if remade from the downloads"""
+    import osm_exits as OE, wd_places as WP
+    try:
+        old_x = json.load(open(OE.OUT)); new_x = OE.compute()
+        xc = sum(1 for k in set(old_x) | set(new_x) if old_x.get(k) != new_x.get(k))
+        old_p = {tuple(p[:3]) for p in json.load(open(WP.OUT))['places']}; new_p = {tuple(p[:3]) for p in WP.compute()[0]}
+        return xc, len(new_p - old_p), len(old_p - new_p)
+    except FileNotFoundError:
+        return 0, 0, 0
 
 
 def main():
@@ -153,7 +170,12 @@ def main():
         body += [f'- Newer map for {CITIES[c]}: “{now["maps"][g]["why"]}” — run tools/rmp_maps.py' for c, g in upd]
         body += [f'- New in the gallery: {now["maps"][g]["en"]} ({g})' for g in fresh]
         body.append('')
-    md.append(f'**{n_new} new findings**, {len(newnet)} new networks, {len(upd)} updated maps, {len(fresh)} new gallery maps.' if body else '**Nothing new.**')
+    xc, pa, pg = exits_places()
+    if xc or pa or pg:
+        body += ['## Station exits and places', f'- {xc} station(s) would get different exits, {pa} place(s) would be added and {pg} left out.',
+                 '- To apply: `python3 source/tools/osm_exits.py --cached` and `python3 source/tools/wd_places.py --cached`, then build and test.', '']
+    md.append(f'**{n_new} new findings**, {len(newnet)} new networks, {len(upd)} updated maps, {len(fresh)} new gallery maps, '
+              f'{xc + pa + pg} exit/place changes.' if body else '**Nothing new.**')
     md += [''] + body
     if body: md += ['---', 'After reviewing and fixing: build, test, then `python3 source/tools/update_check.py --cached --accept`.']
     out = '\n'.join(md)
