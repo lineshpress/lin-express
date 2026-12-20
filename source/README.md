@@ -75,6 +75,14 @@ apps fetch the new copy in the background.
    weekly OpenStreetMap planet file on AWS's public data registry without downloading the whole file.
    Where the two disagree, OSM is often the one that's out of date (lines opened in the last year), so
    check the dates in the Wikidata answers; a station OSM's complete route skips is a warning sign.
+   **OpenStreetMap instead:** `python3 source/tools/osm_city.py CODE` builds `cities/CODE.json` from
+   OSM's routes alone (Hangzhou, Nanjing, Suzhou, Xi'an, Changsha, Zhengzhou and Qingdao were made
+   this way while Wikidata's services were refusing this machine). Each line's services (both
+   directions, branch services) are merged and ordered the same way; express services are left out;
+   English names are OSM's `name:en` where it has one, otherwise pinyin. OSM maps open stations, but
+   it can lag behind a new opening, so compare with the official map, and run `city_wikidata.py`
+   later as a second opinion. `tools/wd_prefetch.py` asks Wikidata for many cities in one go.
+   City-wide English name corrections go in `fix['en']`.
 3. Check every `CHECK` line, long hop and OSM difference against the official map. Corrections go in
    `pack_meta.CITIES[CODE]['fix']` so they survive the next refresh:
    `drop`, `add`, `rename`, `skip` (a whole line), `seq` (a line's whole station order) and `'+'`
@@ -88,8 +96,8 @@ apps fetch the new copy in the background.
 
 | File | What it is |
 |---|---|
-| `cities/<CODE>.json` | A city's lines from Wikidata (CC0), with the fetch report. |
-| `tools/city_wikidata.py`, `tools/osm_extract.py`, `tools/osm_routes.py`, `tools/osm_check.py`, `tools/add_city.py`, `tools/city_catalog.py`, `tools/citytrips.js` | The steps above. Python needs `pip install pyarrow pypinyin opencc-python-reimplemented`. |
+| `cities/<CODE>.json` | A city's lines from Wikidata (CC0) or OpenStreetMap (ODbL, `source: osm`), with the report. |
+| `tools/city_wikidata.py`, `tools/osm_extract.py`, `tools/osm_routes.py`, `tools/osm_check.py`, `tools/osm_city.py`, `tools/osm_line.py`, `tools/wd_prefetch.py`, `tools/add_city.py`, `tools/city_catalog.py`, `tools/citytrips.js` | The steps above. Python needs `pip install pyarrow pypinyin opencc-python-reimplemented`. |
 
 ## Updating the network
 

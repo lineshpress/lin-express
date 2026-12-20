@@ -13,23 +13,27 @@ from pypinyin import lazy_pinyin
 
 SRC = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'); CACHE = os.path.join(SRC, '.cache')
 DIR = {'东': 'East', '西': 'West', '南': 'South', '北': 'North'}
-SUF = [('火车站', 'Railway Station'), ('公路', 'Highway'), ('大道', 'Avenue'), ('路', 'Road'), ('道', 'Road'), ('街', 'Street'), ('站', '')]
+SUF = [('国际机场', 'International Airport'), ('火车站', 'Railway Station'), ('高铁站', 'Railway Station'), ('客运站', 'Bus Station'),
+       ('机场', 'Airport'), ('客运中心', 'Bus Center'), ('会展中心', 'Expo Center'), ('文化中心', 'Cultural Center'), ('体育馆', 'Gymnasium'), ('中心', 'Center'), ('新村', 'Xincun'), ('公路', 'Highway'), ('大道', 'Avenue'), ('广场', 'Square'), ('公园', 'Park'), ('湿地', 'Wetland'),
+       ('体育中心', 'Sports Center'), ('大学', 'University'), ('路', 'Road'), ('道', 'Road'), ('街', 'Street'), ('站', '')]
 
 
 def py(z): return ''.join(lazy_pinyin(z)).capitalize()
 
 
+def _word(p):
+    m = re.fullmatch(r'(.+?)(?:火车|高铁)?([东南西北])站', p) if re.search(r'(火车|高铁)[东南西北]站$', p) else None
+    if m: return f'{py(m[1])} {DIR[m[2]]} Railway Station'
+    suf = next(((z, e) for z, e in SUF if p.endswith(z) and len(p) > len(z)), ('', ''))
+    base = p[:len(p) - len(suf[0])]
+    d = DIR.get(base[-1]) if len(base) > 1 else None
+    if d and not suf[1]: return _word(base[:-1]) + ' ' + d
+    return ' '.join([py(base[:-1]) if d else py(base)] + ([d] if d else []) + ([suf[1]] if suf[1] else []))
+
+
 def en_name(zh):
-    """荣乐路西林北路 -> 'Rongle Road / Xilin North Road'; 泰晤士小镇北 -> 'Taiwushixiaozhen North'."""
-    parts = re.findall(r'.+?(?:火车站|公路|大道|路|街)|.+$', zh)
-    out = []
-    for p in parts:
-        suf = next(((z, e) for z, e in SUF if p.endswith(z) and len(p) > len(z)), ('', ''))
-        base = p[:len(p) - len(suf[0])]
-        d = DIR.get(base[-1]) if len(base) > 1 else None
-        words = [py(base[:-1]) if d else py(base)] + ([d] if d else []) + ([suf[1]] if suf[1] else [])
-        out.append(' '.join(words))
-    return ' / '.join(out)
+    """荣乐路西林北路 -> 'Rongle Road / Xilin North Road'; 泰晤士小镇北 -> 'Taiwushixiaozhen North'; 萧山国际机场 -> 'Xiaoshan International Airport'."""
+    return ' / '.join(_word(p) for p in re.findall(r'.+?(?:火车站|公路|大道|路|街)|.+$', zh))
 
 
 def plen(st):

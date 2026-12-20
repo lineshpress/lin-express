@@ -232,6 +232,7 @@ LINKS = [
     ('WH:汉口火车站', 'WH:汉口站北广场', 8, 'walk', 'Line 2 is under the south square of Hankou station, Line 12 under the north square: walk through the station concourse.'),
     ('WH:武昌火车站', 'WH:武昌站东广场', 7, 'walk', 'Lines 4 and 7 are on the west side of Wuchang station, Lines 11 and 12 on the east side.'),
     ('WH:武汉站西广场', 'WH:武汉站东广场', 10, 'walk', 'Wuhan station: Line 5 is under the east square, Line 19 under the west square, Line 4 underneath the station.'),
+    ('SH:花桥', 'SUZ:花桥', 4, 'walk', 'Huaqiao: Shanghai Line 11 and Suzhou Line 11 share the station. Change trains and pay again: each city has its own ride code.'),
     ('R:横琴', 'MO:橫琴', 20, 'border', 'Hengqin port: one joint inspection for leaving the mainland and entering Macau, about 15–30 minutes. Passport or permit needed.'),
 ]
 
@@ -282,6 +283,7 @@ LINKS += [
 #   {'LINE_ID': {'drop': [zh, …], 'add': [[after_zh, {'zh', 'en', 'll'} or a zh name of the city], …], 'rename': {zh: [new_zh, new_en]}, 'skip': True,
 #                'seq': [zh or {'zh','en','ll'}, …]  (the whole station order, e.g. to take a branch out)},
 #    '+': {'NEW_ID': {'name', 'zh', 'from': LINE_ID (colour, kind), 'seq': [...]}}}   (extra lines, e.g. a branch)
+#    'en': {zh: English name}   (for every line of the city)
 # A zh name in 'seq' can be any station of the city. A station listed twice in a row is kept once.
 import glob, json as _json, pack_meta as _PM
 _have = {m['city'] for m in METRO}
@@ -312,6 +314,8 @@ for _f in sorted(glob.glob(B + 'cities/*.json')):
         for _old, (_nz, _ne) in _x.get('rename', {}).items():
             for s in _st:
                 if s['zh'] == _old: s['zh'], s['en'] = _nz, _ne
+        for s in _st:
+            if s['zh'] in _fix.get('en', {}): s['en'] = _fix['en'][s['zh']]     # city-wide English names: {'en': {zh: en}}
         for _after, _new in _x.get('add', []):
             _st.insert([s['zh'] for s in _st].index(_after) + 1, dict(_pool[_new]) if isinstance(_new, str) else dict(_new))
         add(_code, _l['id'], _x.get('name', _l['name']), _x.get('color', _l['color']).lstrip('#'), _dedup(_st),

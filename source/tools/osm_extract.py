@@ -2,7 +2,7 @@
 'base/infrastructure' transit extract on its public S3 bucket (no API key; about a minute).
 
   python3 source/tools/osm_extract.py NAME MIN_LON MIN_LAT MAX_LON MAX_LAT
-  -> source/.cache/osm_NAME.json  [{class, name, lat, lon, osm}, …]   (not committed; osm = 'n123' / 'w456')
+  -> source/.cache/osm_NAME.json  [{class, name, en?, lat, lon, osm}, …]   (not committed; osm = 'n123' / 'w456')
 
 Used by city_wikidata.py (--osm) and coords_osm.py to place stations Wikidata/Wikipedia have no
 position for. Data © OpenStreetMap contributors, ODbL. Needs: pip install pyarrow
@@ -38,8 +38,9 @@ def main():
             if row['subtype'] == 'transit' and row['class'] in KEEP and X0 <= bb['xmin'] <= X1 and Y0 <= bb['ymin'] <= Y1:
                 n = row['names'] or {}
                 rid = next((s['record_id'] for s in row['sources'] or [] if s.get('dataset') == 'OpenStreetMap' and s.get('record_id')), '')
+                en = dict(n.get('common') or []).get('en')
                 out.append({'class': row['class'], 'name': n.get('primary'), 'lat': round((bb['ymin'] + bb['ymax']) / 2, 6), 'lon': round((bb['xmin'] + bb['xmax']) / 2, 6),
-                            'osm': rid.split('@')[0]})
+                            'osm': rid.split('@')[0], **({'en': en} if en else {})})
     os.makedirs(os.path.join(SRC, '.cache'), exist_ok=True)
     json.dump(out, open(os.path.join(SRC, '.cache', f'osm_{name}.json'), 'w'), ensure_ascii=False)
     print(f'{len(out)} stops in {time.time() - t:.0f} s -> source/.cache/osm_{name}.json')

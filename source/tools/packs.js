@@ -9,7 +9,7 @@ const U=process.env.U||'http://localhost:8765/',D=process.argv[2]||'.';
  await p.goto(U);await p.waitForTimeout(800);
  ok((await p.evaluate(()=>Object.keys(LX.HAVE).length))===0,'nothing downloaded at first');
  await p.fill('#to','Jianghan Road');await p.waitForTimeout(300);
- ok((await p.locator('.sug .pk').innerText()).includes('not downloaded'),'search offers Wuhan download');
+ ok((await p.locator('.sug .pk').first().innerText()).includes('not downloaded'),'search offers Wuhan download');
  await p.keyboard.press('Enter');await p.waitForTimeout(300);await p.screenshot({path:D+'/pk_sheet.png'});
  await Promise.all([p.waitForNavigation(),p.click('[data-get]')]);await p.waitForTimeout(1200);
  ok(JSON.stringify(await p.evaluate(()=>Object.keys(LX.HAVE).sort()))==='["CNR","WH"]','Wuhan + trains downloaded');

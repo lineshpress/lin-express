@@ -155,6 +155,113 @@ CITIES['CD'] = dict(
     map=None,
 )
 
+CITIES['HGH'] = dict(
+    prov='ZJ', en='Hangzhou', zh='杭州', sys='Hangzhou Metro', source='osm',
+    fare=dict(tiers=[[4, 2], [8, 3], [12, 4], [18, 5], [24, 6]], top=7, step=[8, 1]),
+    farenote={'HGHHHCJ': 'the Hanghai line to Haining has its own fares'},
+    hours=[6, 23],
+    speed={'HGH19': 75, 'HGH16': 65, 'HGHHHCJ': 65, 'HGH7': 50, 'HGH8': 50},
+    ab={'HGHHHCJ': 'HH'}, zhn={'HGHHHCJ': '杭海城际', 'HGH3B': '3号线支线', 'HGH6B': '6号线支线'},
+    pay='Hangzhou is Alipay’s home town: in Alipay (or WeChat) search <b>杭州地铁</b> for the Hangzhou ride code (乘车码). '
+        'Ticket machines sell single tickets, and the 杭州通 card works too.',
+    tips={'HGH:萧山国际机场': 'Xiaoshan Airport: Line 19 is the fast airport line, to Hangzhou East (火车东站, about 25 min) and '
+                          'Hangzhou West. Lines 1 and 7 also stop here, more slowly.',
+          'HGH:龙翔桥': 'For West Lake (西湖): take exit B or C and walk west for 5 minutes to the lakeside.'},
+    pop=[['HGH:火车东站', 'HGH:龙翔桥', 'Hangzhou East → West Lake'], ['HGH:萧山国际机场', 'HGH:武林广场', 'Airport → Wulin Square']],
+    fix={'HGHHHCJ': {'name': 'Hanghai Intercity'}},
+    map=None,
+)
+
+CITIES['NJ'] = dict(
+    prov='JS', en='Nanjing', zh='南京', sys='Nanjing Metro', source='osm',
+    fare=dict(tiers=[[10, 2], [16, 3], [22, 4], [30, 5], [38, 6], [48, 7], [58, 8], [70, 9]], top=10, step=[14, 1]),
+    hours=[6, 23],
+    speed={'NJS1': 75, 'NJS2': 70, 'NJS3': 65, 'NJS6': 70, 'NJS7': 70, 'NJS8': 70, 'NJNCX': 75},
+    ab={'NJNCX': 'NC'}, zhn={'NJNCX': '宁滁线', 'NJS2': 'S2号线'},
+    pay='In Alipay or WeChat search <b>南京地铁</b> (or use the 与宁同行 app) for the Nanjing ride code (乘车码). Ticket machines sell single tickets, and the 金陵通 card works too.',
+    tips={'NJ:南京南站': 'Nanjing South (high-speed trains): Lines 1, 3, S1 and S3. Line S1 goes to Lukou Airport in about 35 minutes.',
+          'NJ:禄口机场': 'Lukou Airport: Line S1 to Nanjing South (南京南站), then Line 1 or 3 into the city.'},
+    pop=[['NJ:南京南站', 'NJ:夫子庙', 'Nanjing South → Confucius Temple'], ['NJ:新街口', 'NJ:苜蓿园', 'Xinjiekou → Sun Yat-sen Mausoleum']],
+    fix={'NJTHX': {'skip': True}, 'NJTQL': {'skip': True},   # the Hexi and Qilin trams: OSM has only a few of their stops
+         'NJNCX': {'skip': True},   # the Ningchu line's Nanjing end isn't open: today it runs only inside Chuzhou
+         'NJS2': {'name': 'Line S2 (to Ma\'anshan)'}},
+    map=None,
+)
+
+CITIES['SUZ'] = dict(
+    prov='JS', en='Suzhou', zh='苏州', sys='Suzhou Rail Transit', source='osm',
+    fare=dict(tiers=[[6, 2], [11, 3], [17, 4], [24, 5], [32, 6], [41, 7], [51, 8]], top=9, step=[10, 1]),
+    hours=[6, 23],
+    speed={'SUZ11': 50},
+    pay='In Alipay or WeChat search <b>苏州地铁</b> (or use the 苏e行 app) for the Suzhou ride code (乘车码). Ticket machines sell single tickets, and the 苏州通 card works too.',
+    tips={'SUZ:花桥': 'Huaqiao is shared with Shanghai Line 11: change here for Shanghai (Anting, Jiading, the city centre). Shanghai uses its own ride code.',
+          'SUZ:苏州火车站': 'Suzhou station: Lines 2 and 4. For the old town take Line 4 south to 乐桥, or walk 15 minutes.'},
+    pop=[['SUZ:苏州火车站', 'SUZ:拙政园苏博', 'Suzhou station → Humble Administrator’s Garden'], ['SUZ:东方之门', 'SUZ:山塘街', 'Gate of the Orient → Shantang Street']],
+    fix={'SUZ11': {'note': 'Line 11 runs from Hengshan (横山) over Line 3’s tracks to Kunshan and Huaqiao (花桥), where it meets Shanghai Line 11.'}},
+    map=None,
+)
+
+CITIES['XA'] = dict(
+    prov='SN', en='Xi\'an', zh='西安', sys='Xi\'an Metro', source='osm',
+    fare=dict(tiers=[[6, 2], [11, 3], [16, 4], [23, 5], [30, 6]], top=7, step=[9, 1]),
+    hours=[6, 23.5],
+    speed={'XA14': 60, 'XA16': 55, 'XAXAGX': 32, 'XATCLYG': 20},
+    ab={'XAXAGX': 'YB', 'XATCLYG': 'ART'}, zhn={'XAXAGX': '高新云巴', 'XATCLYG': '昆明池智轨'},
+    pay='In Alipay or WeChat search <b>西安地铁</b> for the Xi\'an ride code (乘车码). Ticket machines sell single tickets, and the 长安通 card works too.',
+    tips={'XA:西安北站': 'Xi\'an North (high-speed trains): Lines 2, 4 and 14. Line 14 goes to Xianyang Airport in about 30 minutes.',
+          'XA:秦陵西': 'For the Terracotta Army: the museum is about 2 km from the station. Take a shuttle bus or taxi from outside.'},
+    pop=[['XA:西安北站', 'XA:钟楼', 'Xi\'an North → Bell Tower'], ['XA:钟楼', 'XA:大雁塔', 'Bell Tower → Big Wild Goose Pagoda']],
+    fix={'XAXAGX': {'name': 'Gaoxin Sky Shuttle', 'kind': 'tram', 'note': 'Small driverless suspended cars (云巴).'},
+         'XATCLYG': {'name': 'Kunming Lake ART', 'kind': 'tram', 'note': 'Trackless tram (智轨) for visitors around Kunming Lake.'}},
+    map=None,
+)
+
+CITIES['CS'] = dict(
+    prov='HN', en='Changsha', zh='长沙', sys='Changsha Metro', source='osm',
+    fare=dict(tiers=[[4, 2], [8, 3], [12, 4], [18, 5], [24, 6]], top=7, step=[8, 1]),
+    farenote={'CSCFJC': 'Maglev ¥20 one way'},
+    hours=[6.5, 23],
+    speed={'CSCFJC': 100, 'CSY1': 25, 'CS6': 50},
+    ab={'CSCFJC': 'Mag', 'CSY1': 'Y1'}, zhn={'CSCFJC': '磁浮快线', 'CSY1': '大王山云巴'},
+    pay='In Alipay or WeChat search <b>长沙地铁</b> for the Changsha ride code (乘车码). Ticket machines sell single tickets, and the 长沙通 card works too. The Maglev takes the same code.',
+    tips={'CS:长沙火车南站': 'Changsha South (high-speed trains): Lines 2 and 4, and the Maglev to the airport (8 minutes, ¥20).',
+          'CS:黄花机场T1T2': 'Huanghua Airport: the Maglev to Changsha South is fastest; Line 6 goes straight into the city centre.'},
+    pop=[['CS:长沙火车南站', 'CS:五一广场', 'Changsha South → Wuyi Square'], ['CS:黄花机场T1T2', 'CS:橘子洲', 'Airport → Orange Isle']],
+    fix={'CSCFJC': {'name': 'Maglev Express', 'rename': {'磁浮高铁站': ['长沙火车南站', 'Changsha South Railway Station'],
+                                                     '磁浮机场': ['黄花机场T1T2', 'Huanghua Airport T1 & T2'], '磁浮㮾梨': ['㮾梨', 'Langli']}},
+         'CSY1': {'name': 'Dawangshan Sky Shuttle', 'kind': 'tram', 'note': 'Small driverless suspended cars (云巴).'}},
+    map=None,
+)
+
+CITIES['ZZ'] = dict(
+    prov='HA', en='Zhengzhou', zh='郑州', sys='Zhengzhou Metro', source='osm',
+    fare=dict(tiers=[[6, 2], [11, 3], [16, 4], [23, 5], [30, 6]], top=7, step=[9, 1]),
+    hours=[6, 23],
+    speed={'ZZ9': 60, 'ZZZXX': 75, 'ZZ8': 50},
+    ab={'ZZZXX': 'ZX'}, zhn={'ZZ9': '城郊线', 'ZZZXX': '郑许线'},
+    pay='In Alipay or WeChat search <b>郑州地铁</b> (or use the 商易行 app) for the Zhengzhou ride code (乘车码). Ticket machines sell single tickets, and the 绿城通 card works too.',
+    tips={'ZZ:郑州东站': 'Zhengzhou East (high-speed trains): Lines 1, 5 and 8.',
+          'ZZ:新郑机场': 'Xinzheng Airport: Line 9 (城郊线) north to the city, changing at 南四环 for Line 2; the Zhengxu line runs south to Xuchang.'},
+    pop=[['ZZ:郑州东站', 'ZZ:二七广场', 'Zhengzhou East → Erqi Square'], ['ZZ:新郑机场', 'ZZ:郑州火车站', 'Airport → Zhengzhou station']],
+    fix={'ZZ5': {'color': '#4ba946'}, 'ZZZXX': {'name': 'Zhengxu Line (to Xuchang)'}, 'en': {'新郑机场': 'Xinzheng Airport'}},
+    map=None,
+)
+
+CITIES['QD'] = dict(
+    prov='SD', en='Qingdao', zh='青岛', sys='Qingdao Metro', source='osm',
+    fare=dict(tiers=[[6, 2], [11, 3], [16, 4], [23, 5], [30, 6]], top=7, step=[9, 1]),
+    hours=[6, 22.5],
+    speed={'QD8': 75, 'QDLGKX': 75, 'QDXHAK': 75, 'QDTR1': 20},
+    ab={'QDLGKX': '11', 'QDXHAK': '13', 'QDTR1': 'T'}, zhn={'QDLGKX': '11号线', 'QDXHAK': '13号线', 'QDTR1': '有轨电车'},
+    pay='In Alipay or WeChat search <b>青岛地铁</b> (or use the 青岛地铁 app) for the Qingdao ride code (乘车码). Ticket machines sell single tickets, and the 琴岛通 card works too.',
+    tips={'QD:胶东机场': 'Jiaodong Airport: Line 8 to Qingdao North (青岛北站, about 30 minutes), then Line 1 or 3 into the city.',
+          'QD:青岛站': 'Qingdao station is in the old town: Zhanqiao Pier and the seafront are a 5-minute walk south.'},
+    pop=[['QD:青岛站', 'QD:五四广场', 'Qingdao station → May Fourth Square'], ['QD:胶东机场', 'QD:青岛站', 'Airport → Qingdao station']],
+    fix={'QDLGKX': {'name': 'Line 11 (Blue Valley)'}, 'QDXHAK': {'name': 'Line 13 (West Coast)'},
+         'QDTR1': {'name': 'Chengyang Tram'}, 'en': {'胶东机场': 'Jiaodong Airport'}},
+    map=None,
+)
+
 # Train services between regions (not needed for trips inside one region)
 RAIL = dict(id='CNR', en='China high-speed rail', zh='全国高铁',
             note='Trains between regions, e.g. Guangzhou or Shenzhen to Wuhan.',
