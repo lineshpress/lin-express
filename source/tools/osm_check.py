@@ -44,8 +44,14 @@ def osm_lines(code):
 
 def main():
     code = sys.argv[1]
-    import region_lines as RL
-    ours = [l for l in RL.METRO if l['city'] == code]
+    import pack_meta as PM
+    if code in PM.CITIES:                                   # as built, with the fixes
+        import region_lines as RL
+        ours = [l for l in RL.METRO if l['city'] == code]
+    else:                                                   # a new city: the raw download
+        ours = json.load(open(os.path.join(SRC, 'cities', code + '.json')))['lines']
+        f = os.path.join(SRC, 'cities', code + '.osm.json')
+        if os.path.exists(f): ours += json.load(open(f))['lines']
     routes = osm_lines(code)
     used = set(); report = []
     for L in ours:

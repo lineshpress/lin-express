@@ -43,18 +43,26 @@ LAST = [None]
 ENDPOINTS = ['https://qlever.dev/api/wikidata', 'https://query.wikidata.org/sparql']
 
 
-def sparql(q, tries=5):
+def sparql(q, tries=40):
+    """Ask QLever, then Wikidata. Both limit how much one address may ask (this cloud's address is shared),
+    so keep trying for up to about an hour, waiting as long as QLever says to."""
     for i in range(tries):
+        wait = 65
         for ep in ENDPOINTS:
             try:
                 url = ep + '?' + urllib.parse.urlencode({'query': PREFIXES + q})
                 req = urllib.request.Request(url, headers={'User-Agent': UA, 'Accept': 'application/sparql-results+json'})
                 r = json.load(urllib.request.urlopen(req, timeout=180))['results']['bindings']
                 LAST[0] = ep; return r
+            except urllib.error.HTTPError as e:
+                body = e.read().decode('utf-8', 'replace') if e.code == 429 else ''
+                m = re.search(r'retry in (\d+)s', body)
+                if m: wait = min(int(m.group(1)) + 5, 900)        # QLever says how long its budget needs
+                print(f'  {ep.split("/")[2]} busy ({e.code})', file=sys.stderr, flush=True)
             except Exception as e:
-                print(f'  {ep.split("/")[2]} busy ({str(e)[:60]})', file=sys.stderr)
+                print(f'  {ep.split("/")[2]} failed ({str(e)[:60]})', file=sys.stderr, flush=True)
         if i == tries - 1: raise RuntimeError('no SPARQL service answered')
-        time.sleep(65)
+        print(f'  waiting {wait} s', file=sys.stderr, flush=True); time.sleep(wait)
 
 
 def hav(a, b):
@@ -232,6 +240,12 @@ def main():
     if '--osm' in sys.argv:
         for r in json.load(open(sys.argv[sys.argv.index('--osm') + 1])):
             if r.get('name'): osm.setdefault(st_zh(r['name']), []).append(r)
+    # railway-station stops keep their 站 (火车南站, 成都东客站, 北京南站): trust OSM's station name when it has one
+    osmst = {simp(re.sub(r'[（(].*?[）)]', '', r['name']).strip()) for v in osm.values() for r in v if r['class'] in ('subway_station', 'station')}
+    def name_of(raw):
+        z = st_zh(raw)
+        rail = re.search(r'[东南西北客]$', z) or (syszh and syszh.startswith(z))   # 北京站: the city's own name
+        return z + '站' if rail and z + '站' in osmst and z not in osmst else z
     keep = '--keep-unopened' in sys.argv
     sysen = syszh = ''
     lines = {}
@@ -303,7 +317,7 @@ def main():
         if dropped: report.append(f'{en}: left out (not open) ' + ', '.join(st_zh(s['zh'][0]) if s['zh'] else s['qid'] for s in dropped))
         lid = short_id(code, en, zh, taken); taken.add(lid)
         for k, p in enumerate(paths):
-            st = [dict(zh=st_zh(by[x]['zh'][0]), en=st_en(by[x]['en'], st_zh(by[x]['zh'][0])), q=x,
+            st = [dict(zh=name_of(by[x]['zh'][0]), en=st_en(by[x]['en'], st_zh(by[x]['zh'][0])), q=x,
                        **({'ll': by[x]['ll']} if by[x]['ll'] else {}), **({'llsrc': 'osm'} if by[x].get('llsrc') else {})) for x in p]
             missing = [s['zh'] for s in st if 'll' not in s]
             if missing: report.append(f'{en}: no position for ' + ', '.join(missing))

@@ -41,8 +41,9 @@ def strip(s, keep):
 def subset(ids, lines):
     lids = {l['id'] for l in lines}
     st = [strip(ST[i], lids) for i in ids]
-    have = set(ids) | base_ids
-    links = [k for k in D['links'] if (k[0] in ids or k[1] in ids) and k[0] in have and k[1] in have]
+    # links within the city or to built-in stations, and links to another city's pack (e.g. Shanghai Line 11
+    # meeting Suzhou Line S1 at Huaqiao): those go in both packs, and the app uses them once both are downloaded
+    links = [k for k in D['links'] if (k[0] in ids or k[1] in ids) and k[0] in ST and k[1] in ST]
     places = [p for p in D['places'] if p[2] in ids]
     exits = {i: D['exits'][i] for i in ids if i in D['exits']}
     return dict(stations=st, lines=lines, links=links, places=places, exits=exits)

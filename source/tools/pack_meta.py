@@ -14,6 +14,13 @@ PROVINCES = {
     'SH': ('Shanghai', '上海'),
     'TJ': ('Tianjin', '天津'),
     'CQ': ('Chongqing', '重庆'),
+    'SC': ('Sichuan', '四川'),
+    'ZJ': ('Zhejiang', '浙江'),
+    'JS': ('Jiangsu', '江苏'),
+    'SN': ('Shaanxi', '陕西'),
+    'HN': ('Hunan', '湖南'),
+    'HA': ('Henan', '河南'),
+    'SD': ('Shandong', '山东'),
     'HB': ('Hubei', '湖北'),
 }
 
@@ -127,6 +134,24 @@ CITIES['TJ'] = dict(
          'TJ10': {'seq': [{"zh": "于台", "en": "Yutai", "ll": [39.0455, 117.15621]}, {"zh": "瑶环路", "en": "Yaohuanlu", "ll": [39.05367, 117.16859]}, "昌凌路", "丽江道", {"zh": "江湾二支路", "en": "Jiangwanerzhilu", "ll": [39.06283, 117.19953]}, {"zh": "友谊南路", "en": "Youyinanlu", "ll": [39.06282, 117.21114]}, "南珠桥", {"zh": "春海路", "en": "Chunhailu", "ll": [39.06209, 117.23686]}, {"zh": "玛钢厂", "en": "Magangchang", "ll": [39.06153, 117.24611]}, {"zh": "微山路", "en": "Weishanlu", "ll": [39.06196, 117.25384]}, "财经大学", {"zh": "柳林路", "en": "Liulinlu", "ll": [39.07142, 117.27859]}, "环宇道", {"zh": "龙涵道", "en": "Longhandao", "ll": [39.09341, 117.28097]}, {"zh": "金贸产业园", "en": "Jinmaochanyeyuan", "ll": [39.10182, 117.28138]}, {"zh": "方山道", "en": "Fangshandao", "ll": [39.10911, 117.28318]}, "沙柳南路", {"zh": "万山道", "en": "Wanshandao", "ll": [39.12378, 117.28133]}, {"zh": "香山道", "en": "Xiangshandao", "ll": [39.13091, 117.28007]}, {"zh": "崂山道", "en": "Laoshandao", "ll": [39.1376, 117.27741]}, "屿东城"]},
          '+': {'TJ4N': dict(name='Line 4 (north section)', **{'from': 'TJ4'}, seq=[
              '西站', '同城商务区西于庄', '西沽公园', '北洋桥', '白庙', '柳滩', '天穆', '南仓', '果园南道', '北仓', '延吉道', '西赵庄', '双街', '柴楼', '郎园', '小街'])}},
+    map=None,
+)
+
+CITIES['CD'] = dict(
+    prov='SC', en='Chengdu', zh='成都', sys='Chengdu Metro', source='wikidata:Q1660063',
+    fare=dict(tiers=[[4, 2], [8, 3], [12, 4], [18, 5], [24, 6], [32, 7], [40, 8], [50, 9]], top=10, step=[20, 1]),
+    farenote={'CD18': 'Line 18 has its own, higher fares'},
+    hours=[6, 23],
+    speed={'CD18': 85, 'CDS3': 80, 'CD19': 70, 'CD17': 60, 'CDR2': 20, 'CDR2B': 20},
+    ab={'CDS3': 'S3', 'CDR2': 'R2', 'CDR2B': 'R2'},
+    zhn={'CDS3': '资阳线', 'CD1B': '1号线支线', 'CDR2': '蓉2号线', 'CDR2B': '蓉2号线支线'},
+    pay='In Alipay or WeChat, search <b>成都地铁</b> (or use the 天府通 app) for the Chengdu ride code (乘车码). '
+        'Ticket machines sell single tickets, and the 天府通 card works too.',
+    tips={'CD:天府机场1号2号航站楼': 'Tianfu Airport: Line 18 to the city. Some Line 18 trains are expresses that run non-stop to '
+                                '火车南站 (Chengdu South), about 35 minutes.'},
+    pop=[['CD:春熙路', 'CD:熊猫大道', 'Chunxi Road → Panda Base'], ['CD:天府机场1号2号航站楼', 'CD:春熙路', 'Tianfu Airport → Chunxi Road']],
+    fix={'CD18': {'drop': ['倪家桥']},   # the northern extension isn't open: OSM's Line 18 starts at 火车南站
+         'CD30': {'drop': ['石羊']}},     # no links on Line 30: a future interchange
     map=None,
 )
 

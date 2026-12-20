@@ -8,7 +8,7 @@ source/cities/CODE.osm.json (committed). region_lines.py loads that file with th
 so the fixes in pack_meta apply to these lines too. A route that ends where it starts becomes a loop.
 Data © OpenStreetMap contributors, ODbL.
 """
-import argparse, json, os, re
+import argparse, json, math, os, re
 from pypinyin import lazy_pinyin
 
 SRC = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'); CACHE = os.path.join(SRC, '.cache')
@@ -32,6 +32,11 @@ def en_name(zh):
     return ' / '.join(out)
 
 
+def plen(st):
+    c = [(sum(p[0] for p in s['pts']) / len(s['pts']), sum(p[1] for p in s['pts']) / len(s['pts'])) for s in st]
+    return sum(math.hypot(a[0] - b[0], (a[1] - b[1]) * 0.85) for a, b in zip(c, c[1:])) * 111
+
+
 def main():
     a = argparse.ArgumentParser(); a.add_argument('code'); a.add_argument('ref')
     a.add_argument('--id', required=True); a.add_argument('--name', required=True); a.add_argument('--zh', default='')
@@ -52,7 +57,7 @@ def main():
                 z = re.sub(r'[（(].*?[）)]', '', s['name']).strip()
                 if not st or st[-1]['zh'] != z: st.append({'zh': z, 'pts': []})
                 st[-1]['pts'].append((s['lat'], s['lon']))
-        if len(st) > len(seq): best, seq = r, st
+        if len(st) > len(seq) or (len(st) == len(seq) and plen(st) < plen(seq)): best, seq = r, st   # scrambled member lists are longer
     if not best: raise SystemExit(f'no OSM route {o.ref!r} with named stops in {o.code}')
     loop = len(seq) > 3 and seq[0]['zh'] == seq[-1]['zh']
     if loop: seq = seq[:-1]
@@ -66,6 +71,9 @@ def main():
     d = json.load(open(f)) if os.path.exists(f) else {'note': 'Lines made from OpenStreetMap routes by tools/osm_line.py. © OpenStreetMap contributors, ODbL.', 'lines': []}
     d['lines'] = [l for l in d['lines'] if l['id'] != o.id] + [line]
     json.dump(d, open(f, 'w'), ensure_ascii=False, indent=1)
+    print(f'{o.id} {o.name}: {len(line["st"])} stations, {plen(seq):.1f} km'
+          + ''.join(f'\n  long hop {a["zh"]} – {b["zh"]}' for a, b in zip(line['st'], line['st'][1:])
+                    if math.hypot(a['ll'][0] - b['ll'][0], (a['ll'][1] - b['ll'][1]) * 0.85) * 111 > 4))
     print(f'{o.id} {o.name}: {len(line["st"])} stations{" (loop)" if loop else ""} from OSM route {best["id"]} “{best["tags"].get("name")}” -> cities/{o.code}.osm.json')
     print('  ' + ' · '.join(f'{s["zh"]} {s["en"]}' for s in line['st'][:6]) + ' …')
 
