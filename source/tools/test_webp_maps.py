@@ -39,4 +39,15 @@ try:
     assert os.path.getmtime(f2) != m3, 'settings changed but the map was not re-encoded'
 finally:
     webp_maps.FULL_Q = 80
+# maps that are no longer built are removed, with their record; others and unrelated files stay
+from webp_maps import prune
+d3 = tempfile.mkdtemp(); s3 = os.path.join(d3, 'src.jpg'); shutil.copy(src, s3); o3 = os.path.join(d3, 'out')
+export(s3, o3, 'keep'); export(s3, o3, 'gone')
+open(os.path.join(o3, 'old.jpg'), 'w').write('x'); open(os.path.join(o3, 'notes.txt'), 'w').write('x')
+removed = prune(o3, ['keep'])
+left = sorted(os.listdir(o3))
+assert left == ['.sources.json', 'keep-pre.webp', 'keep.webp', 'notes.txt'], left
+assert sorted(removed) == ['gone-pre.webp', 'gone.webp', 'old.jpg'], removed
+import json as _j
+assert list(_j.load(open(os.path.join(o3, '.sources.json')))) == ['keep']
 print('ok')

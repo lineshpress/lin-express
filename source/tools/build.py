@@ -5,7 +5,7 @@ Reads source/template.html, source/data_base.json (from build_packs.py) and sour
   - a single offline file, source/build/lin-express.html (not committed)
 Run from anywhere:  python3 source/tools/build.py
 """
-import base64, glob, hashlib, json, os, subprocess, sys
+import base64, hashlib, json, os, subprocess, sys
 from PIL import Image, ImageDraw
 
 SRC = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
@@ -20,9 +20,9 @@ subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__f
 # 1. Single self-contained file (maps inlined) and the installable page (maps as separate files)
 MAPS = ['gz', 'fs', 'sz', 'dg', 'hk', 'mo']
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from webp_maps import export
+from webp_maps import export, prune
 MX = {m: export(src('maps/%s.jpg' % m), root('maps'), m) for m in MAPS}
-for f in glob.glob(root('maps/*.jpg')): os.remove(f)
+prune(root('maps'), MAPS)   # maps no longer built are taken off the site
 data = open(src('data_base.json')).read().replace('</', '<\\/')
 tpl = open(src('template.html')).read().replace('/*DATA*/', data)
 FONTS = [('Inter Tight', 'InterTight'), ('Figtree', 'Figtree'), ('Archivo', 'Archivo')]

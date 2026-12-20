@@ -37,3 +37,16 @@ def export(src, out_dir, stem):
     return {'file': stem + '.webp', 'pre': stem + '-pre.webp', 'w': w, 'h': h,
             'kb': round(len(data) / 1024), 'prekb': round(os.path.getsize(pre) / 1024),
             'hash': hashlib.sha256(data).hexdigest()[:8]}
+
+def prune(out_dir, stems):
+    """Remove published map files (.webp, .jpg) that are not one of stems, and their records.
+    Returns the names removed. Other files are left alone."""
+    keep = {s + '.webp' for s in stems} | {s + '-pre.webp' for s in stems}
+    removed = [f for f in os.listdir(out_dir) if f.endswith(('.webp', '.jpg')) and f not in keep]
+    for f in removed: os.remove(os.path.join(out_dir, f))
+    mpath = os.path.join(out_dir, MANIFEST)
+    if os.path.exists(mpath):
+        man = json.load(open(mpath))
+        if set(man) - set(stems):
+            json.dump({k: v for k, v in sorted(man.items()) if k in stems}, open(mpath, 'w'), indent=1)
+    return removed

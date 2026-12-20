@@ -13,7 +13,7 @@ Writes
 Station ids are shared: a railway station used by a city pack and by CNR is in both, and the
 app merges them by id.
 """
-import glob, hashlib, json, os, shutil, sys
+import hashlib, json, os, shutil, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import pack_meta as PM
 
@@ -50,8 +50,8 @@ def subset(ids, lines):
 
 os.makedirs(os.path.join(ROOT, 'packs', 'maps'), exist_ok=True)
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from webp_maps import export     # city maps are published as WebP + a small preview; the JPEG masters stay in source/maps
-for f in glob.glob(os.path.join(ROOT, 'packs', 'maps', '*.jpg')): os.remove(f)
+from webp_maps import export, prune     # city maps are published as WebP + a small preview; the JPEG masters stay in source/maps
+map_stems = []
 index = dict(provinces={k: list(v) for k, v in PM.PROVINCES.items()}, cities={}, rail={}, names={},
              gaps=getattr(PM, 'GAPS', {}))   # known gaps, shown in the app (pack_meta.GAPS)
 
@@ -79,7 +79,8 @@ for c, meta in PM.CITIES.items():
     m = {k: v for k, v in meta.items() if k not in ('map', 'fix', 'source', 'bbox')}
     mx = None
     if meta.get('map'):
-        mx = export(os.path.join(SRC, 'maps', meta['map']['file']), os.path.join(ROOT, 'packs', 'maps'), meta['map']['file'].rsplit('.', 1)[0])
+        map_stems.append(meta['map']['file'].rsplit('.', 1)[0])
+        mx = export(os.path.join(SRC, 'maps', meta['map']['file']), os.path.join(ROOT, 'packs', 'maps'), map_stems[-1])
         # the map's hash is part of the pack, so the pack version changes whenever its map does
         m['map'] = dict(meta['map'], file=mx['file'], pre=mx['pre'], w=mx['w'], h=mx['h'], hash=mx['hash'])
     pack['meta'] = m
@@ -89,6 +90,8 @@ for c, meta in PM.CITIES.items():
                                                             'w': mx['w'], 'h': mx['h']} if mx else {}))
     index['names'][c] = names(pack, meta)
     print(f'{c}: {len(ids)} stations, {len(city_lines[c])} lines, {kb} KB')
+
+for f in prune(os.path.join(ROOT, 'packs', 'maps'), map_stems): print('removed old map', f)   # renamed or dropped city maps
 
 rids = []
 for l in rail_lines:
