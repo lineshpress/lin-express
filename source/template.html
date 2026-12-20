@@ -129,6 +129,7 @@ details.exits ul{list-style:none;margin:4px 0 0;padding:0}details.exits li{displ
 .placehit{font-size:16px;margin:6px 0}.placehit b.ex{background:#f3d03e;color:#111;border-radius:6px;padding:0 6px}
 .sug .pl{color:var(--mute);font-size:14px}
 .getbox h2{margin:6px 0 8px}.getopts{display:flex;flex-direction:column;gap:10px;margin:16px 0}.getopts .btn{width:100%;justify-content:center}
+.dlmaps{margin:16px 0 4px}
 .getr{display:flex;gap:10px;align-items:flex-start;font-size:15px;padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--card)}.getr input,.rgrow input{width:22px;height:22px;flex:none;margin:1px 0 0}
 .mute{color:var(--mute);font-size:14px}
 .hmenu{display:grid;grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:10px;margin:4px 0 16px}
@@ -398,7 +399,7 @@ el.addEventListener('click',end);window.LXintro=play;if(h.dataset.intro)play(h.d
   <h2>About Lin Express</h2>
   <p class="lead">Made by Raymond Lim 林福. An offline metro and train guide: everything is worked out on your phone.</p>
   <p>Station lists: Wikipedia line and railway articles as of December 2026 — only lines open to passengers are included (lines and stations still under construction are left out). Covers the Guangzhou, Foshan, Shenzhen and Dongguan metros and trams, the Hong Kong MTR (without Light Rail), the Macau light rail, Pearl River Delta intercity trains and the main high-speed lines across Guangdong. Downloadable cities come from Wikipedia, Wikidata and OpenStreetMap: some cities’ station lists and many station positions are from OpenStreetMap, © OpenStreetMap contributors (ODbL). Journey times are estimates from station distances: allow a few extra minutes, more at rush hour and at large interchange stations. Train times, frequencies and fares are typical values; check the timetable in the Railway 12306 app before you go. This page works with no internet once it is open or saved to your phone.</p>
-  <p>System map credits are shown under each map in the Maps tab.</p>
+  <p>System maps: most are from the <a href="https://github.com/railmapgen/rmp-gallery" target="_blank" rel="noopener">Rail Map Painter gallery</a> (railmapgen, GPL-3.0), maps drawn by volunteers in each city’s official style; Shenzhen uses the official Shenzhen Metro map, and Guangzhou and Macau use maps from Wikimedia Commons. Each map’s credit is shown under it in the Maps tab.</p>
   </div>
 </section>
 
@@ -434,6 +435,8 @@ document.querySelectorAll('[data-th]').forEach(b=>b.onclick=()=>setTheme(b.datas
 const D=JSON.parse(document.getElementById('data').textContent);
 /* ---------- region packs: downloaded cities, kept in IndexedDB and merged in before anything is built ---------- */
 const PKX=D.packs||{provinces:{},cities:{},rail:{},names:{}};
+const NOMAP=(()=>{try{return localStorage.getItem('lin-nomaps')==='1'}catch(e){return false}})();   // city system maps are saved with each city unless turned off
+if(!NOMAP)for(const x of Object.values(PKX.cities))if(x.mapkb)x.kb+=x.mapkb;
 const PKURL=(/^(lineshpress\.github\.io|localhost|127\.0\.0\.1)$/.test(location.hostname)&&/^https?:$/.test(location.protocol))?new URL('packs/',location.href).href:'https://lineshpress.github.io/lin-express/packs/';
 const IDB={p:null,
   db(){return this.p||(this.p=new Promise((ok,no)=>{try{const r=indexedDB.open('lin-packs',1);r.onupgradeneeded=()=>r.result.createObjectStore('packs',{keyPath:'id'});r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error);r.onblocked=()=>no('blocked')}catch(e){no(e)}}))},
@@ -875,7 +878,8 @@ function copyText(t){if(navigator.clipboard&&window.isSecureContext)return navig
 /* ---------- downloading packs ---------- */
 const fmtKB=k=>k>=1000?(k/1024).toFixed(1)+' MB':Math.max(1,k)+' KB';
 const pkName=id=>(PKX.cities[id]||PKX.rail[id]||{en:id}).en;
-async function fetchPack(id){const r=await fetch(PKURL+id+'.json',{cache:'no-store'});if(!r.ok)throw new Error('HTTP '+r.status);const p=await r.json();if(p.id!==id||!Array.isArray(p.stations))throw new Error('bad pack');return p}
+async function fetchPack(id){const r=await fetch(PKURL+id+'.json',{cache:'no-store'});if(!r.ok)throw new Error('HTTP '+r.status);const p=await r.json();if(p.id!==id||!Array.isArray(p.stations))throw new Error('bad pack');
+  const mf=!NOMAP&&PKX.cities[id]&&PKX.cities[id].map;if(mf){try{const m=await fetch(PKURL+'maps/'+mf+'?v='+p.v);if(m.ok)p.mapBlob=await m.blob()}catch(e){}}return p}
 async function getPacks(ids,ctx,stEl,btns){ids=[...new Set(ids)].filter(id=>PKX.cities[id]||PKX.rail[id]);if(!ids.length)return true;
   (btns||[]).forEach(b=>b.disabled=true);
   try{for(const [i,id] of ids.entries()){if(stEl)stEl.textContent=`Downloading ${ids.length>1?(i+1)+' of '+ids.length+': ':''}${pkName(id)}…`;await IDB.put(await fetchPack(id))}
@@ -928,6 +932,7 @@ function renderDL(){const el=document.getElementById('dlbox');if(!el)return;
   const mine=Object.keys(PKX.cities).filter(c=>HAVE[c]).sort((a,b)=>PKX.cities[a].en.localeCompare(PKX.cities[b].en));
   el.innerHTML=`<div class="dlgrp"><h3>On this phone</h3><div class="dlrow"><span><b>Guangdong, Hong Kong &amp; Macau</b><small>Guangzhou, Foshan, Shenzhen, Dongguan, Hong Kong, Macau and the trains across Guangdong · built in</small></span></div>${mine.map(c=>row(c,PKX.cities[c],cinfo(c))).join('')}</div>`
    +Object.keys(PKX.rail).map(id=>`<div class="dlgrp"><h3>Trains between regions</h3>${row(id,PKX.rail[id],esc(PKX.rail[id].note))}</div>`).join('')
+   +`<label class="getr dlmaps"><input type="checkbox" id="dlmaps"${NOMAP?'':' checked'}> <span>Save each city’s <b>system map</b> with it, for offline use (adds about 0.1–1 MB a city)</span></label>`
    +`<h3 class="dlh">More cities <small>${Object.keys(PKX.cities).length} cities in ${pvs.length} regions</small></h3>`
    +`<input type="search" class="dlq" id="dlq" placeholder="Find a city or province, e.g. Xi’an or 四川" aria-label="Find a city or province" autocomplete="off">`
    +pvs.map(pv=>{const cs=provCities(pv),P0=PKX.provinces[pv],miss=cs.filter(c=>!HAVE[c]),got=cs.length-miss.length;
@@ -936,6 +941,7 @@ function renderDL(){const el=document.getElementById('dlbox');if(!el)return;
    +'<p class="mute" id="dlst">Downloads need internet once; after that they work offline.</p>';
   const st=el.querySelector('#dlst'),bs=[...el.querySelectorAll('[data-dl],[data-rm]')];
   regionSearch(el.querySelector('#dlq'),()=>el.querySelectorAll('.dlpv'),el.querySelector('#dlnone'));
+  el.querySelector('#dlmaps').onchange=e=>{try{e.target.checked?localStorage.removeItem('lin-nomaps'):localStorage.setItem('lin-nomaps','1');sessionStorage.setItem('lin-nointro','1');sessionStorage.setItem('lin-after',JSON.stringify({dl:1}))}catch(x){}location.reload()};
   el.querySelectorAll('[data-dl]').forEach(b=>b.onclick=e=>{e.preventDefault();getPacks(b.dataset.dl.split(','),{dl:1},st,bs)});
   el.querySelectorAll('[data-rm]').forEach(b=>b.onclick=async()=>{bs.forEach(x=>x.disabled=true);try{await IDB.del(b.dataset.rm);sessionStorage.setItem('lin-nointro','1');sessionStorage.setItem('lin-after',JSON.stringify({dl:1,rm:b.dataset.rm}))}catch(e){}location.reload()})}
 function setupField(f){
@@ -1217,12 +1223,12 @@ function renderRail(){if(popDone)return;popDone=true;
 }
 /* ---------- official maps ---------- */
 const OM=[['GZ','Guangzhou 广州','/*MAP_GZ*/','Guangzhou Metro network (including Guangfo line and Foshan connections). Map by Alan Fan Pei, Wikimedia Commons, CC BY-SA 4.0 — updated February 2026.'],
- ['FS','Foshan 佛山','/*MAP_FS*/','Guangzhou and Foshan metro diagram, with the intercity railways and the Nanhai tram. Map by Tim Wu (TimWu007), Wikimedia Commons, CC BY-SA 4.0 — updated July 2026.'],
+ ['FS','Foshan 佛山','/*MAP_FS*/','Foshan metro map in the official style, drawn by the Rail Map Painter community (railmapgen/rmp-gallery, GPL-3.0) — updated June 2026.'],
  ['SZ','Shenzhen 深圳','/*MAP_SZ*/','Shenzhen Metro official system map. Stations in the yellow box (Xili High-speed Railway Station, Tide Park to Dongjiaotou on Line 13) are not open yet.'],
- ['DG','Dongguan 东莞','/*MAP_DG*/','Dongguan Rail Transit, Lines 1 and 2, with the Guangzhou–Huizhou intercity line. Map by Kmchang28, Wikimedia Commons, CC BY-SA 4.0 — updated December 2025.'],
- ['HK','Hong Kong 香港','/*MAP_HK*/','Hong Kong MTR system map (2022). Map by Sameboat, Wikimedia Commons, public domain. The high-speed rail station (West Kowloon) is next to Austin station.'],
+ ['DG','Dongguan 东莞','/*MAP_DG*/','Dongguan metro map in the official style, drawn by the Rail Map Painter community (railmapgen/rmp-gallery, GPL-3.0) — updated May 2026.'],
+ ['HK','Hong Kong 香港','/*MAP_HK*/','Hong Kong metro map in the official style, drawn by the Rail Map Painter community (railmapgen/rmp-gallery, GPL-3.0) — updated May 2024. West Kowloon (high-speed rail) is next to Austin station.'],
  ['MO','Macau 澳門','/*MAP_MO*/','Macau Light Rapid Transit: Taipa, Seac Pai Van and Hengqin lines. Map by Fei0316, Wikimedia Commons, CC BY-SA 4.0 — updated July 2025.']].filter(m=>!m[2].startsWith('/*'));
-for(const c in CM)if(CM[c].map)OM.push([c,`${CM[c].en} ${CM[c].zh}`,PKURL+'maps/'+CM[c].map.file,CM[c].map.note]);
+for(const c in CM)if(CM[c].map)OM.push([c,`${CM[c].en} ${CM[c].zh}`,HAVE[c]&&HAVE[c].mapBlob?URL.createObjectURL(HAVE[c].mapBlob):PKURL+'maps/'+CM[c].map.file,CM[c].map.note]);
 const OMI={};OM.forEach(m=>OMI[m[0]]=m);
 const ov=document.getElementById('ov'),oimg=document.getElementById('oimg');let omCity='GZ',ot={x:0,y:0,s:1},onat=[1,1],omMin=1;
 function oApply(){oimg.style.width=onat[0]*ot.s+'px';oimg.style.height=onat[1]*ot.s+'px';oimg.style.transform=`translate(${ot.x}px,${ot.y}px)`}
@@ -1275,7 +1281,8 @@ const h0=location.hash.slice(1);if(tabs.includes(h0))switchTab(h0);
   if(af.f&&af.q){const r=search(af.q).filter(x=>!x.pack);if(r[0])pick(af.f,r[0].id,false,r[0].place)}
   if(af.dl){switchTab('help');openHelp('dl')}}}
 if(MIG)setTimeout(()=>toast('Wuhan is now a separate download: it was added for you'),600);
-if(navigator.onLine!==false){const old=Object.values(HAVE).filter(p=>{const x=PKX.cities[p.id]||PKX.rail[p.id];return x&&x.v!==p.v});
+for(const p of Object.values(HAVE))if(NOMAP&&p.mapBlob){delete p.mapBlob;IDB.put(p).catch(()=>{})}
+if(navigator.onLine!==false){const old=Object.values(HAVE).filter(p=>{const x=PKX.cities[p.id]||PKX.rail[p.id];return x&&(x.v!==p.v||(!NOMAP&&x.map&&!p.mapBlob))});
   if(old.length)setTimeout(async()=>{for(const p of old){try{await IDB.put(await fetchPack(p.id))}catch(e){}}},3000)}
 window.LX={trip,trips,ST,LN,G,stepsOf,fareText,viaText,D,PLACES,EXITS,placeExit,timeline,svcWarn,HAVE,PKX,IDB};
 })();

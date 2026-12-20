@@ -1,0 +1,266 @@
+{
+ "BJ": {
+  "file": "beijing.jpg",
+  "note": "Beijing metro map in the official style, drawn by the Rail Map Painter community (railmapgen/rmp-gallery, GPL-3.0) — updated June 2026.",
+  "src": "beijing",
+  "updated": "June 2026"
+ },
+ "SH": {
+  "file": "shanghai.jpg",
+  "note": "Shanghai metro map in the official style, drawn by the Rail Map Painter community (railmapgen/rmp-gallery, GPL-3.0) — updated December 2025. The Songjiang trams are not on this map.",
+  "src": "shanghai",
+  "updated": "December 2025"
+ },
+ "TJ": {
+  "file": "tianjin.jpg",
+  "note": "Tianjin metro map in the official style, drawn by the Rail Map Painter community (railmapgen/rmp-gallery, GPL-3.0) — updated November 2026.",
+  "src": "tianjin",
+  "updated": "November 2026"
+ },
+ "CQ": {
+  "file": "chongqing.jpg",
+  "note": "Chongqing metro map in the official style, drawn by the Rail Map Painter community (railmapgen/rmp-gallery, GPL-3.0) — updated November 2026.",
+  "src": "chongqing",
+  "updated": "November 2026"
+ },
+ "CD": {
+  "file": "chengdu.jpg",
+  "note": "Chengdu metro map in the official style, drawn by the Rail Map Painter community (railmapgen/rmp-gallery, GPL-3.0) — updated March 2026.",
+  "src": "chengdu",
+  "updated": "March 2026"
+ },
+ "WH": {
+  "file": "wuhan.jpg",
+  "note": "Wuhan metro map in the official style, drawn by the Rail Map Painter community (railmapgen/rmp-gallery, GPL-3.0) — updated May 2026.",
+  "src": "wuhan",
+  "updated": "May 2026"
+ },
+ "HGH": {
+  "file": "hangzhou.jpg",
+  "note": "Hangzhou metro map in the official style, drawn by the Rail Map Painter community (railmapgen/rmp-gallery, GPL-3.0) — updated July 2026. Includes the Shaoxing metro.",
+  "src": "hangzhou",
+  "updated": "July 2026"
+ },
+ "SX": {
+  "file": "hangzhou.jpg",
+  "note": "Hangzhou metro map in the official style, drawn by the Rail Map Painter community (railmapgen/rmp-gallery, GPL-3.0) — updated July 2026. Shaoxing’s lines are on the Hangzhou map: Shaoxing Line 1 meets Hangzhou Line 5 at Guniangqiao.",
+  "src": "hangzhou",
+  "updated": "July 2026"
+ },
+ "NJ": {
+  "file": "nanjing.jpg",
+  "note": "Nanjing metro map in the official style, drawn by the Rail Map Painter community (railmapgen/rmp-gallery, GPL-3.0) — updated July 2026.",
+  "src": "nanjing",
+  "updated": "July 2026"
+ },
+ "SUZ": {
+  "file": "suzhou.jpg",
+  "note": "Suzhou metro map in the official style, drawn by the Rail Map Painter community (railmapgen/rmp-gallery, GPL-3.0) — updated July 2026.",
+  "src": "suzhou",
+  "updated": "July 2026"
+ },
+ "XA": {
+  "file": "xian.jpg",
+  "note": "Xi'an metro map in the official style, drawn by the Rail Map Painter community (railmapgen/rmp-gallery, GPL-3.0) — updated July 2026.",
+  "src": "xian",
+  "updated": "July 2026"
+ },
+ "CS": {
+  "file": "changsha.jpg",
+  "note": "Changsha metro map in the official style, drawn by the Rail Map Painter community (railmapgen/rmp-gallery, GPL-3.0) — updated November 2026.",
+  "src": "changsha",
+  "updated": "November 2026"
+ },
+ "ZZ": {
+  "file": "zhengzhou.jpg",
+  "note": "Zhengzhou metro map in the official style, drawn by the Rail Map Painter community (railmapgen/rmp-gallery, GPL-3.0) — updated December 2024.",
+  "src": "zhengzhou",
+  "updated": "December 2024"
+ },
+ "QD": {
+  "file": "qingdao.jpg",
+  "note": "Qingdao metro map in the official style, drawn by the Rail Map Painter community (railmapgen/rmp-gallery, GPL-3.0) — updated September 2026.",
+  "src": "qingdao",
+  "updated": "September 2026"
+ },
+ "WX": {
+  "file": "wuxi.jpg",
+  "note": "Wuxi metro map in the official style, drawn by the Rail Map Painter community (railmapgen/rmp-gallery, GPL-3.0) — updated March 2024.",
+  "src": "wuxi",
+  "updated": "March 2024"
+ },
+ "NB": {
+  "file": "ningbo.jpg",
+  "note": "Ningbo metro map in the official style, drawn by the Rail Map Painter community (railmapgen/rmp-gallery, GPL-3.0) — updated March 2026.",
+  "src": "ningbo",
+  "updated": "March 2026"
+ },
+ "HF": {
+  "file": "hefei.jpg",
+  "note": "Hefei metro map in the official style, drawn by the Rail Map Painter community (railmapgen/rmp-gallery, GPL-3.0) — updated July 2026.",
+  "src": "hefei",
+  "updated": "July 2026"
+ },
+ "JN": {
+  "file": "jinan.jpg",
+  "note": "Jinan metro map in the official style, drawn by the Rail Map Painter community (railmapgen/rmp-gallery, GPL-3.0) — updated November 2026.",
+  "src": "jinan",
+  "updated": "November 2026"
+ },
+ "SY": {
+  "file": "shenyang.jpg",
+  "note": "Shenyang metro map in the official style, drawn by the Rail Map Painter community (railmapgen/rmp-gallery, GPL-3.0) — updated July 2026. The Hunnan trams are not on this map.",
+  "src": "shenyang",
+  "updated": "July 2026"
+ },
+ "FZ": {
+  "file": "fuzhou.jpg",
+  "note": "Fuzhou metro map in the official style, drawn by the Rail Map Painter community (railmapgen/rmp-gallery, GPL-3.0) — updated November 2026.",
+  "src": "fuzhou",
+  "updated": "November 2026"
+ },
+ "XM": {
+  "file": "xiamen.jpg",
+  "note": "Xiamen metro map in the official style, drawn by the Rail Map Painter community (railmapgen/rmp-gallery, GPL-3.0) — updated September 2026.",
+  "src": "xiamen",
+  "updated": "September 2026"
+ },
+ "KM": {
+  "file": "kunming.jpg",
+  "note": "Kunming metro map in the official style, drawn by the Rail Map Painter community (railmapgen/rmp-gallery, GPL-3.0) — updated November 2023.",
+  "src": "kunming",
+  "updated": "November 2023"
+ },
+ "DL": {
+  "file": "dalian.jpg",
+  "note": "Dalian metro map in the official style, drawn by the Rail Map Painter community (railmapgen/rmp-gallery, GPL-3.0) — updated October 2023.",
+  "src": "dalian",
+  "updated": "October 2023"
+ },
+ "NN": {
+  "file": "nanning.jpg",
+  "note": "Nanning metro map in the official style, drawn by the Rail Map Painter community (railmapgen/rmp-gallery, GPL-3.0) — updated September 2025.",
+  "src": "nanning",
+  "updated": "September 2025"
+ },
+ "WZ": {
+  "file": "wenzhou.jpg",
+  "note": "Wenzhou metro map in the official style, drawn by the Rail Map Painter community (railmapgen/rmp-gallery, GPL-3.0) — updated March 2024.",
+  "src": "wenzhou",
+  "updated": "March 2024"
+ },
+ "JH": {
+  "file": "jinhuayiwuanddongyang.jpg",
+  "note": "Jinhua, Yiwu and Dongyang metro map in the official style, drawn by the Rail Map Painter community (railmapgen/rmp-gallery, GPL-3.0) — updated June 2026.",
+  "src": "jinhuayiwuanddongyang",
+  "updated": "June 2026"
+ },
+ "TZ": {
+  "file": "taizhou.jpg",
+  "note": "Taizhou metro map in the official style, drawn by the Rail Map Painter community (railmapgen/rmp-gallery, GPL-3.0) — updated November 2023.",
+  "src": "taizhou",
+  "updated": "November 2023"
+ },
+ "CHZ": {
+  "file": "changzhou.jpg",
+  "note": "Changzhou metro map in the official style, drawn by the Rail Map Painter community (railmapgen/rmp-gallery, GPL-3.0) — updated April 2024.",
+  "src": "changzhou",
+  "updated": "April 2024"
+ },
+ "XZ": {
+  "file": "xuzhou.jpg",
+  "note": "Xuzhou metro map in the official style, drawn by the Rail Map Painter community (railmapgen/rmp-gallery, GPL-3.0) — updated June 2025.",
+  "src": "xuzhou",
+  "updated": "June 2025"
+ },
+ "NT": {
+  "file": "nantong.jpg",
+  "note": "Nantong metro map in the official style, drawn by the Rail Map Painter community (railmapgen/rmp-gallery, GPL-3.0) — updated December 2023.",
+  "src": "nantong",
+  "updated": "December 2023"
+ },
+ "LY": {
+  "file": "luoyang.jpg",
+  "note": "Luoyang metro map in the official style, drawn by the Rail Map Painter community (railmapgen/rmp-gallery, GPL-3.0) — updated November 2025.",
+  "src": "luoyang",
+  "updated": "November 2025"
+ },
+ "HRB": {
+  "file": "harbin.jpg",
+  "note": "Harbin metro map in the official style, drawn by the Rail Map Painter community (railmapgen/rmp-gallery, GPL-3.0) — updated November 2024.",
+  "src": "harbin",
+  "updated": "November 2024"
+ },
+ "CC": {
+  "file": "changchun.jpg",
+  "note": "Changchun metro map in the official style, drawn by the Rail Map Painter community (railmapgen/rmp-gallery, GPL-3.0) — updated October 2026.",
+  "src": "changchun",
+  "updated": "October 2026"
+ },
+ "GY": {
+  "file": "guiyang.jpg",
+  "note": "Guiyang metro map in the official style, drawn by the Rail Map Painter community (railmapgen/rmp-gallery, GPL-3.0) — updated April 2024.",
+  "src": "guiyang",
+  "updated": "April 2024"
+ },
+ "WHU": {
+  "file": "wuhu.jpg",
+  "note": "Wuhu metro map in the official style, drawn by the Rail Map Painter community (railmapgen/rmp-gallery, GPL-3.0) — updated August 2025.",
+  "src": "wuhu",
+  "updated": "August 2025"
+ },
+ "NC": {
+  "file": "nanchang.jpg",
+  "note": "Nanchang metro map in the official style, drawn by the Rail Map Painter community (railmapgen/rmp-gallery, GPL-3.0) — updated July 2025.",
+  "src": "nanchang",
+  "updated": "July 2025"
+ },
+ "SJZ": {
+  "file": "shijiazhuang.jpg",
+  "note": "Shijiazhuang metro map in the official style, drawn by the Rail Map Painter community (railmapgen/rmp-gallery, GPL-3.0) — updated July 2025.",
+  "src": "shijiazhuang",
+  "updated": "July 2025"
+ },
+ "TY": {
+  "file": "taiyuan.jpg",
+  "note": "Taiyuan metro map in the official style, drawn by the Rail Map Painter community (railmapgen/rmp-gallery, GPL-3.0) — updated June 2025.",
+  "src": "taiyuan",
+  "updated": "June 2025"
+ },
+ "LZ": {
+  "file": "lanzhou.jpg",
+  "note": "Lanzhou metro map in the official style, drawn by the Rail Map Painter community (railmapgen/rmp-gallery, GPL-3.0) — updated July 2024.",
+  "src": "lanzhou",
+  "updated": "July 2024"
+ },
+ "URC": {
+  "file": "urumqi.jpg",
+  "note": "urumqi metro map in the official style, drawn by the Rail Map Painter community (railmapgen/rmp-gallery, GPL-3.0) — updated November 2026.",
+  "src": "urumqi",
+  "updated": "November 2026"
+ },
+ "HET": {
+  "file": "hohhot.jpg",
+  "note": "Hohhot metro map in the official style, drawn by the Rail Map Painter community (railmapgen/rmp-gallery, GPL-3.0) — updated May 2026.",
+  "src": "hohhot",
+  "updated": "May 2026"
+ },
+ "HK": {
+  "file": "hk.jpg",
+  "note": "Hong Kong metro map in the official style, drawn by the Rail Map Painter community (railmapgen/rmp-gallery, GPL-3.0) — updated May 2024. West Kowloon (high-speed rail) is next to Austin station.",
+  "src": "hongkong",
+  "updated": "May 2024"
+ },
+ "DG": {
+  "file": "dg.jpg",
+  "note": "Dongguan metro map in the official style, drawn by the Rail Map Painter community (railmapgen/rmp-gallery, GPL-3.0) — updated May 2026.",
+  "src": "dongguan",
+  "updated": "May 2026"
+ },
+ "FS": {
+  "file": "fs.jpg",
+  "note": "Foshan metro map in the official style, drawn by the Rail Map Painter community (railmapgen/rmp-gallery, GPL-3.0) — updated June 2026.",
+  "src": "foshan",
+  "updated": "June 2026"
+ }
+}

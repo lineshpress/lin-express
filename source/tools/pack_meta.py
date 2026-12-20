@@ -658,3 +658,9 @@ CITIES['HET'] = dict(
 RAIL = dict(id='CNR', en='China high-speed rail', zh='全国高铁',
             note='High-speed trains between provinces: Beijing, Shanghai, Wuhan, Xi’an, Chengdu, Kunming, Harbin, Ürümqi and more.',
             lines=[s[0] for s in __import__('rail_cn').SERVICES], pop=__import__('rail_cn').POP)
+
+# system maps from the Rail Map Painter gallery (tools/rmp_maps.py writes maps/rmp.json)
+import json as _json, os as _os
+_rmp = _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..', 'maps', 'rmp.json')
+for _c, _m in (_json.load(open(_rmp)) if _os.path.exists(_rmp) else {}).items():
+    if _c in CITIES and not CITIES[_c].get('map'): CITIES[_c]['map'] = dict(file=_m['file'], note=_m['note'])
