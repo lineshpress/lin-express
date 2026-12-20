@@ -73,5 +73,135 @@
   "qid": "Q2620237",
   "label": "Wuxi Metro",
   "desc": "metro system in Wuxi, China"
+ },
+ "CHZ": {
+  "qid": "Q4507108",
+  "label": "Changzhou Metro",
+  "desc": "metro system in Changzhou, China"
+ },
+ "XZ": {
+  "qid": "Q11070585",
+  "label": "Xuzhou Metro",
+  "desc": "rapid transit system in Xuzhou, China"
+ },
+ "NT": {
+  "qid": "Q18110961",
+  "label": "Nantong Rail Transit",
+  "desc": "rail transit system in Nantong, Jiangsu, China"
+ },
+ "XA": {
+  "qid": "Q555733",
+  "label": "Xi'an Metro",
+  "desc": "metro system in Xi'an and Xianyang of Shaanxi Province, China"
+ },
+ "CS": {
+  "qid": "Q1054256",
+  "label": "Changsha Metro",
+  "desc": "Metro system in Changsha, Hunan, China"
+ },
+ "ZZ": {
+  "qid": "Q1002598",
+  "label": "Zhengzhou Metro",
+  "desc": "rapid transit metro rail network in Zhengzhou, Henan, China"
+ },
+ "LY": {
+  "qid": "Q11146236",
+  "label": "Luoyang Subway",
+  "desc": "metro system in Luoyang, Henan, China"
+ },
+ "QD": {
+  "qid": "Q2620251",
+  "label": "Qingdao Metro",
+  "desc": "rapid transit system in Qingdao, China"
+ },
+ "JN": {
+  "qid": "Q16259331",
+  "label": "Jinan Metro",
+  "desc": "Rapid transit system serving Jinan, China"
+ },
+ "SY": {
+  "qid": "Q646466",
+  "label": "Shenyang Metro",
+  "desc": "transport company"
+ },
+ "DL": {
+  "qid": "Q1660254",
+  "label": "Dalian Metro",
+  "desc": "Rapid transit system of Dalian, China"
+ },
+ "KM": {
+  "qid": "Q1660425",
+  "label": "Kunming Metro",
+  "desc": "metro system in Kunming, China"
+ },
+ "HRB": {
+  "qid": "Q2688234",
+  "label": "Harbin Metro",
+  "desc": "rapid transit system in Harbin, China"
+ },
+ "CC": {
+  "qid": "Q2586148",
+  "label": "Changchun Rail Transit",
+  "desc": "Urban Rail Transit system in Changchun, Jilin Province, China, consisting of rapid transit, light metro and light rail components"
+ },
+ "XM": {
+  "qid": "Q10911453",
+  "label": "Xiamen Metro",
+  "desc": "rapid transit system in Xiamen, China"
+ },
+ "FZ": {
+  "qid": "Q1022261",
+  "label": "Fuzhou Metro",
+  "desc": "metro system in Fuzhou, China"
+ },
+ "NN": {
+  "qid": "Q10907375",
+  "label": "Nanning Rail Transit",
+  "desc": "rapid transit system in Nanning, China"
+ },
+ "GY": {
+  "qid": "Q2688133",
+  "label": "Guiyang Metro",
+  "desc": "metro system in Guiyang, China"
+ },
+ "HF": {
+  "qid": "Q2688118",
+  "label": "Hefei Metro",
+  "desc": "metro system in Hefei, China"
+ },
+ "WHU": {
+  "qid": "Q22774332",
+  "label": "Wuhu Rail Transit",
+  "desc": "rapid transit system in Wuhu, Anhui, China"
+ },
+ "NC": {
+  "qid": "Q1058531",
+  "label": "Nanchang Metro",
+  "desc": "metro system in Nanchang, China"
+ },
+ "SJZ": {
+  "qid": "Q12267378",
+  "label": "Shijiazhuang Metro",
+  "desc": "Metro in Shijiazhuang (China)"
+ },
+ "TY": {
+  "qid": "Q10941073",
+  "label": "Taiyuan Metro",
+  "desc": "Public transportation in Taiyuan, Shanxi, China"
+ },
+ "LZ": {
+  "qid": "Q10893611",
+  "label": "Lanzhou Metro",
+  "desc": "metro system in Lanzhou, China"
+ },
+ "URC": {
+  "qid": "Q290307",
+  "label": "Ürümqi Metro",
+  "desc": "metro system of Ürümqi, Xinjiang, China"
+ },
+ "HET": {
+  "qid": "Q20688234",
+  "label": "Hohhot Metro",
+  "desc": "metro system in Hohhot, China"
  }
 }
