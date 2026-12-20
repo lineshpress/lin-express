@@ -233,6 +233,13 @@ LINKS = [
     ('R:香港西九龍', 'HK:九龍', 12, 'walk', 'Walk through Elements mall / the footbridges to Kowloon station.'),
     ('WH:汉口火车站', 'WH:汉口站北广场', 8, 'walk', 'Line 2 is under the south square of Hankou station, Line 12 under the north square: walk through the station concourse.'),
     ('WH:武昌火车站', 'WH:武昌站东广场', 7, 'walk', 'Lines 4 and 7 are on the west side of Wuchang station, Lines 11 and 12 on the east side.'),
+    # no rail link: a taxi (or local bus) to the nearest station, so these lines can still be reached
+    ('R:天水南', 'TS:市一中', 12, 'taxi', 'Tianshui South station is about 1.7 km from the tram’s No. 1 Middle School stop (市一中): a short taxi ride or a 25-minute walk.'),
+    ('R:淮安东', 'HUA:古末口', 18, 'taxi', 'The tram does not reach Huai’an East station: a taxi to Gumokou (古末口) takes about 15 minutes.'),
+    ('FS:南庄', 'FS:阮埇', 30, 'taxi', 'The Gaoming tram has no rail link yet: a taxi from Nanzhuang (Line 2) to Ruanyong (阮埇), the tram’s east end, takes about 25 minutes.'),
+    ('TJ:东海路', 'TJ:北塘', 18, 'taxi', 'Line Z4 does not meet the other lines yet: a taxi between Donghai Road (Line 9) and Beitang (北塘) takes about 15 minutes.'),
+    ('XA:斗门', 'XA:东滨码头', 12, 'taxi', 'The Kunming Lake trackless tram is about 3 km from Doumen (Line 5): a taxi takes about 10 minutes.'),
+    ('NJ:林场', 'NJ:汊河', 22, 'taxi', 'The Ningchu line does not meet the Nanjing Metro: a taxi between Linchang (Line 3) and Chahe (汊河) takes about 20 minutes.'),
     # changing between two big railway stations in one city (works without the city's metro download)
     ('R:长沙南', 'R:长沙西', 55, 'xfer', 'Changsha Metro Line 2 runs between the two stations (长沙火车南站 – 长沙火车西站), about 45 minutes; a taxi takes about 40.'),
     ('R:昆明', 'R:昆明南', 55, 'xfer', 'Kunming Metro Line 1 runs between Kunming station (昆明火车站) and Kunming South (昆明南火车站), about 45 minutes.'),

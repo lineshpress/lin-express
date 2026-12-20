@@ -94,6 +94,7 @@ pack['links'] = [k for k in pack['links'] if k[0] in base_ids | set(rids) and k[
                  (k[3] == 'xfer' or not (ST[k[0]]['city'] in PM.CITIES or ST[k[1]]['city'] in PM.CITIES))]
 pack['meta'] = dict(en=PM.RAIL['en'], zh=PM.RAIL['zh'], **({'pop': PM.RAIL['pop']} if PM.RAIL.get('pop') else {}))
 v, kb = write(PM.RAIL['id'], pack)
+index['names'][PM.RAIL['id']] = names(pack, None)     # so search offers the trains download for train-only towns
 index['rail'][PM.RAIL['id']] = dict(en=PM.RAIL['en'], zh=PM.RAIL['zh'], note=PM.RAIL['note'], v=v, kb=kb,
                                     lines=[l['id'] for l in rail_lines],
                                     cities=sorted({ST[i]['city'] for l in rail_lines for i in l['st']}))

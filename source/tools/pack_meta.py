@@ -789,3 +789,13 @@ import json as _json, os as _os
 _rmp = _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..', 'maps', 'rmp.json')
 for _c, _m in (_json.load(open(_rmp)) if _os.path.exists(_rmp) else {}).items():
     if _c in CITIES and not CITIES[_c].get('map'): CITIES[_c]['map'] = dict(file=_m['file'], note=_m['note'])
+
+
+# English names that came through as a bare "North" or "Station" (search check, Dec 2026)
+for _c, _en in {'CS': {'长沙火车站': 'Changsha Railway Station'}, 'KM': {'火车北站': 'Kunming North Railway Station'},
+                'CD': {'火车北站': 'Chengdu North Railway Station', '火车南站': 'Chengdu South Railway Station'},
+                'WZ': {'动车南站': 'Wenzhou South Railway Station'}, 'HF': {'姚公庙': 'Yaogongmiao'},
+                'SX': {'火车站': 'Shaoxing Railway Station'},
+                'BJ': {'3号航站楼': 'Capital Airport Terminal 3', '2号航站楼': 'Capital Airport Terminal 2'}}.items():
+    CITIES[_c]['fix'] = dict(CITIES[_c].get('fix') or {})
+    CITIES[_c]['fix']['en'] = {**CITIES[_c]['fix'].get('en', {}), **_en}

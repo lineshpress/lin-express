@@ -58,6 +58,8 @@ STATIONS = [
     ('洛阳龙门', 'Luoyang Longmen', 'LY', False), ('三门峡南', 'Sanmenxia South', 'XSMX', False), ('华山北', 'Huashan North', 'XHSN', False),
     ('南阳东', 'Nanyang East', 'XNY', False), ('襄阳东', 'Xiangyang East', 'XXYB', False),
     ('武汉', 'Wuhan', 'WH', True), ('汉口', 'Hankou', 'WH', True), ('武昌', 'Wuchang', 'WH', True), ('宜昌东', 'Yichang East', 'XYC', False),
+    ('鄂州', 'Ezhou', 'XEZ', False), ('黄石北', 'Huangshi North', 'HS', False),
+    ('宿迁', 'Suqian', 'XSQN', False), ('淮安东', 'Huai’an East', 'HUA', False), ('盐城', 'Yancheng', 'XYCH', False),
     ('恩施', 'Enshi', 'XES', False), ('岳阳东', 'Yueyang East', 'YYE', False), ('长沙南', 'Changsha South', 'CS', True),
     ('长沙西', 'Changsha West', 'CS', False), ('常德', 'Changde', 'XCDE', False), ('张家界西', 'Zhangjiajie West', 'XZJJ', False),
     ('衡阳东', 'Hengyang East', 'HYS', False), ('郴州西', 'Chenzhou West', 'CZW', False), ('怀化南', 'Huaihua South', 'XHH', False),
@@ -105,7 +107,7 @@ TOWNS = {
     'XGG': ('Guigang', '贵港'), 'XBS': ('Baise', '百色'), 'XZY': ('Zunyi', '遵义'), 'XNJ': ('Neijiang', '内江'), 'XYB': ('Yibin', '宜宾'),
     'XLS': ('Leshan', '乐山'), 'XMY': ('Mianyang', '绵阳'), 'XGY': ('Guangyuan', '广元'), 'XHZS': ('Hanzhong', '汉中'), 'XBJ': ('Baoji', '宝鸡'),
     'XTS': ('Tianshui', '天水'), 'XXN': ('Xining', '西宁'), 'XZY2': ('Zhangye', '张掖'), 'XJYG': ('Jiayuguan', '嘉峪关'), 'XHM': ('Hami', '哈密'),
-    'XTLF': ('Turpan', '吐鲁番'),
+    'XTLF': ('Turpan', '吐鲁番'), 'XEZ': ('Ezhou', '鄂州'), 'XSQN': ('Suqian', '宿迁'), 'XYCH': ('Yancheng', '盐城'),
     'XDLH': ('Delingha', '德令哈'), 'XGEM': ('Golmud', '格尔木'), 'XNQ': ('Nagqu', '那曲'), 'XLSA': ('Lhasa', '拉萨'), 'XSNT': ('Shannan', '山南'),
     'XNYC': ('Nyingchi', '林芝'), 'XXW': ('Xuwen', '徐闻'), 'XHK': ('Haikou', '海口'), 'XWC': ('Wenchang', '文昌'), 'XQH': ('Qionghai', '琼海'),
     'XWN': ('Wanning', '万宁'), 'XLSH': ('Lingshui', '陵水'), 'XDZH': ('Danzhou', '儋州'), 'XDF': ('Dongfang', '东方'), 'XLD': ('Ledong', '乐东'),
@@ -210,6 +212,10 @@ SERVICES = [
      'The world’s highest railway: Xining to Lhasa in about 21 hours over passes above 5,000 m (oxygen is piped into the cars). '
      'Fares shown are for a hard seat; a sleeper costs about twice as much. Visitors from outside China need a Tibet Travel Permit '
      '(arranged by a tour agency) to board.' + C12306),
+    ('WUHUANG', 'Wuhan – Huangshi intercity', 'C/D', 40, 110, 0.4, ['武汉', '鄂州', '黄石北'],
+     'Intercity trains from Wuhan station to Huangshi North in about an hour; some start at Hankou or Wuchang.' + C12306),
+    ('XUYAN', 'Xuzhou – Huai’an – Yancheng high-speed rail', 'G/D', 60, 210, 0.45, ['徐州东', '宿迁', '淮安东', '盐城'],
+     'Xuzhou East to Huai’an East in about an hour, Yancheng about half an hour further.' + C12306),
     ('LALIN', 'Lhasa – Nyingchi railway', 'D', 240, 125, 0.3, ['拉萨', '山南', '林芝'],
      'Fuxing trains through the Yarlung Tsangpo valley in about 3½ hours. Tibet Travel Permit needed.' + C12306),
 ]
