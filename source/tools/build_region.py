@@ -238,6 +238,23 @@ def _cx(t):
     return t.strip(' ,;')
 EXITS = {k: [[c, _cx(t)] for c, t in v if len(_cx(t)) >= 3 and not re.match(r'^(\d+px)+$|^reserved$', _cx(t), re.I)] for k, v in EX.items() if v and k in ST}
 EXITS = {k: v for k, v in EXITS.items() if v}
+# downloadable cities: exits from OpenStreetMap entrances (tools/osm_exits.py), "south-east · 南大街 Nan Dajie";
+# hand-made exit lists above win
+OX = json.load(open(B + 'exits_osm.json')) if os.path.exists(B + 'exits_osm.json') else {}
+for k, v in OX.items():
+    if k in ST and k not in EXITS:
+        EXITS[k] = [[e[0], ' · '.join(x for x in (e[1], (e[2] + ' ' + e[3]).strip()) if x) or 'exit'] for e in v]
+# downloadable cities: places from Wikidata (tools/wd_places.py), with the walk in metres as a 7th field
+PA = json.load(open(B + 'places_auto.json')) if os.path.exists(B + 'places_auto.json') else {'places': [], 'enrich': {}}
+for p in PLACES:     # hand-written places in those cities: the walk, the exit and Wikidata's English name as a search word
+    e = PA['enrich'].get(f'{p[0]}|{p[2]}')
+    if e:
+        p += [None] * (7 - len(p))
+        # the other English name as one word: search drops spaces and matches word by word, so this matches "Giant Wild Goose"
+        p[3] = (p[3] + ' ' + re.sub(r'\s+', '', e[2])).strip() if e[2] else p[3]; p[4] = p[4] or e[0]; p[6] = e[1]
+PA = PA['places']
+PLACES += [list(p) for p in PA if p[2] in ST]
+if len(PA) != sum(1 for p in PA if p[2] in ST): print(f'places_auto: {len(PA) - sum(1 for p in PA if p[2] in ST)} place(s) left out (station gone)')
 out = dict(stations=list(ST.values()), lines=LINES, links=LINKS, cities=CITIES, places=PLACES, exits=EXITS)
 json.dump(out, open(B + 'data_region.json', 'w'), ensure_ascii=False, separators=(',', ':'))
 print(f"{len(ST)} stations, {len(LINES)} lines, {len(LINKS)} links, {len(est)} estimated positions")

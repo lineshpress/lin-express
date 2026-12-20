@@ -150,7 +150,7 @@ details.exits ul{list-style:none;margin:4px 0 0;padding:0}details.exits li{displ
 .rgd>summary{cursor:pointer;color:var(--focus);font-size:15px;font-weight:600;padding:2px 0 10px 32px;min-height:32px}.rgd[open]>summary{padding-bottom:4px}
 .dlrow{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:8px 0;border-top:1px solid var(--line)}.dlrow small{display:block;color:var(--mute);font-size:13px}.dlrow .btn{flex:none}.btn.sm{min-height:36px;padding:4px 12px;font-size:14px}
 .sug .none{padding:10px 10px 8px;font-size:15px;line-height:1.4}.sug .none p{margin:0 0 8px}.sug .none .mute{color:var(--mute);font-size:13px;margin:8px 0 0}
-.sug .none .nbtns{display:flex;flex-wrap:wrap;gap:6px}.sug .none .nbtns a,.sug .none .nbtns button{display:inline-flex;width:auto;min-height:40px;align-items:center;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:inherit;text-decoration:none;font:inherit;font-size:14px;font-weight:600;cursor:pointer}
+.sug .none .nbtns,#h-find .nbtns{display:flex;flex-wrap:wrap;gap:6px}#h-find .nbtns{margin:0 0 16px}.sug .none .nbtns a,.sug .none .nbtns button,#h-find .nbtns a{display:inline-flex;width:auto;min-height:40px;align-items:center;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:inherit;text-decoration:none;font:inherit;font-size:14px;font-weight:600;cursor:pointer}
 .pay{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));margin:0 0 10px}.pay>div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px}.pay h3{margin:4px 0 6px;font-size:17px}.pay h3 .zh{color:var(--mute);font-weight:500}.pay p{margin:0 0 6px;font-size:15px}
 html[data-resume] body{visibility:hidden}
 .dlbar{justify-content:flex-start}.dlbar .spin{flex:none;width:18px;height:18px;border-radius:50%;border:3px solid currentColor;border-right-color:transparent;animation:dlspin .8s linear infinite}
@@ -358,11 +358,12 @@ el.addEventListener('click',end);window.LXintro=play;if(h.dataset.intro)play(h.d
   </div>
   <div class="hsec" id="h-find" hidden><button type="button" class="hback">← Help</button>
   <h2>Finding the station for a place</h2>
-  <p class="lead">Lin Express knows every station and the big landmarks, but not every shop, hotel or restaurant. For anything else, find the nearest metro station first, then plan to it here.</p>
+  <p class="lead"><b>Not in Lin Express? Search it in Amap.</b> Lin Express knows every station and the main sights, museums, parks, universities and hospitals in each city, but not every shop, hotel or restaurant. Look the place up in Amap, note the nearest metro station <b>地铁站</b>, then plan to that station here.</p>
+  <div class="nbtns"><a href="https://uri.amap.com/search?keyword=&callnative=1&src=linexpress" target="_blank" rel="noopener">Open Amap 高德</a></div>
   <div class="pay" id="findst">
     <div><h3>Map apps <span class="zh">高德 · 百度</span></h3><p><b>Amap 高德地图</b> or <b>Baidu Maps 百度地图</b> work best in mainland China (Google Maps is often out of date there). Search the place, open it and look for the nearest <b>地铁站</b>, or tap 公交/地铁 for directions. Amap has an English mode: Settings → Language.</p></div>
     <div><h3>AI chatbots <span class="zh">AI 助手</span></h3><p>Ask: <i>“Which metro station is closest to [place] in [city]? Give the station's Chinese name, the line and the best exit.”</i> In mainland China, ChatGPT, Gemini and Claude need a VPN; <b>DeepSeek</b>, <b>Doubao 豆包</b> and <b>Kimi</b> work without one.</p></div>
-    <div><h3>Then, in this app</h3><p>Type the station's <b>Chinese name</b> (or pinyin): it matches exactly. If the station isn't listed, it may not be open yet, so double-check AI answers. Station exits are shown at the end of your route where we know them.</p></div>
+    <div><h3>Then, in this app</h3><p>Type the station's <b>Chinese name</b> (or pinyin): it matches exactly. If the station isn't listed, it may not be open yet, so double-check AI answers. Station exits are shown at the end of your route where we know them, with the exit to use for places Lin Express knows.</p></div>
   </div>
   <ul class="tips"><li>These lookups need internet. Planning your route in Lin Express still works offline.</li><li>If you search for a place Lin Express doesn't know, it offers these buttons right under the search box.</li></ul>
   </div>
@@ -413,6 +414,7 @@ el.addEventListener('click',end);window.LXintro=play;if(h.dataset.intro)play(h.d
   <h2>About Lin Express</h2>
   <p class="lead">Made by Raymond Lim 林福. An offline metro and train guide: everything is worked out on your phone.</p>
   <p>Station lists: Wikipedia line and railway articles as of December 2026 — only lines open to passengers are included (lines and stations still under construction are left out). Covers the Guangzhou, Foshan, Shenzhen and Dongguan metros and trams, the Hong Kong MTR, Light Rail and trams, the Macau light rail, Pearl River Delta intercity trains and the main high-speed lines across Guangdong. Downloadable cities come from Wikipedia, Wikidata and OpenStreetMap: some cities’ station lists and many station positions are from OpenStreetMap, © OpenStreetMap contributors (ODbL). Journey times are estimates from station distances: allow a few extra minutes, more at rush hour and at large interchange stations. Train times, frequencies and fares are typical values; check the timetable in the Railway 12306 app before you go. This page works with no internet once it is open or saved to your phone.</p>
+  <p>Station exits and places in the downloadable cities: exit letters and positions from <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> (© OpenStreetMap contributors, ODbL), with the nearest street name; places from <a href="https://www.wikidata.org" target="_blank" rel="noopener">Wikidata</a> (CC0), each linked to its nearest station.</p>
   <p>System maps: most are from the <a href="https://github.com/railmapgen/rmp-gallery" target="_blank" rel="noopener">Rail Map Painter gallery</a> (railmapgen, GPL-3.0), maps drawn by volunteers in each city’s official style; Shenzhen uses the official Shenzhen Metro map, and Guangzhou and Macau use maps from Wikimedia Commons. Each map’s credit is shown under it in the Maps tab.</p>
   </div>
 </section>
@@ -494,7 +496,7 @@ const sname=s=>`${esc(s.en)} <span class="zh">${esc(s.zh)}</span>`;
 const placeOf=s=>`${CITY[s.city]||''} ${CZ[s.city]||''}`;
 const rname=s=>s.kind==='rail'&&!s.term?`${s.en} railway station`:s.en;
 for(const s of D.stations){s.k=[norm(s.en),s.py||'',...(s.al||[]).map(norm)]}
-const PLACES=(D.places||[]).map(([en,zh,id,w,ex,tip])=>({en,zh,id,ex,tip,k:[norm(en),...String(w||'').split(/\s+/).filter(Boolean).map(norm)].filter(Boolean)}));
+const PLACES=(D.places||[]).map(([en,zh,id,w,ex,tip,m])=>({en,zh,id,ex,tip,m,k:[norm(en),...String(w||'').split(/\s+/).filter(Boolean).map(norm)].filter(Boolean)}));
 const EXITS=D.exits||{};
 /* ---------- timing model ---------- */
 const SPEED={GZ3:58,GZ3N:60,GZ14:66,GZ14B:66,GZ21:66,GZ18:110,GZ22:105,SZ11:66,SZ14:70,GZAPM:24,GZ9:48,GZ4:52,GZ13:50,SZ13:50,SZ16:48,SZ20:50,SZ10:48,SZ6:50,
@@ -593,8 +595,12 @@ const stZh=s=>/站$/.test(s.zh)?s.zh:s.zh+'站';
 function placeExit(id,place){const ex=EXITS[id];if(!ex||!place)return null;if(place.ex&&place.id===id){const h=ex.find(e=>e[0]===place.ex);if(h)return h}
   const keys=[place.en.split(/[\/(]/)[0],...place.en.split(/\s*\/\s*/)].map(norm).filter(k=>k.length>3);
   return ex.find(([c,t])=>keys.some(k=>norm(t).includes(k)))||null}
+// walking distance from the station to a place (places from the city downloads carry it)
+const walkTxt=place=>place&&place.m?'about '+(place.m>=1000?(place.m/1000).toFixed(1)+' km':place.m+' m'):'';
+function placeHint(id,place,html){const hit=placeExit(id,place),w=place.id===id?walkTxt(place):'',b=x=>html?`<b class="ex">${esc(x)}</b>`:x;
+  return place.tip&&place.id===id?(html?esc(place.tip):place.tip):hit?`use exit ${b(hit[0])}${w?' ('+w+')':''}.`:w?`${w} from the station; ask at the exit map in the station (出口 Exit).`:html?'ask at the exit map in the station (出口 Exit).':''}
 function exitsHTML(id,place){const ex=EXITS[id];const hit=placeExit(id,place);
-  const ph=place?`<p class="placehit">📍 For <b>${esc(place.en)} ${esc(place.zh)}</b>${place.tip&&place.id===id?': '+esc(place.tip):hit?`: use exit <b class="ex">${esc(hit[0])}</b>.`:': ask at the exit map in the station (出口 Exit).'}</p>`:'';
+  const ph=place?`<p class="placehit">📍 For <b>${esc(place.en)} ${esc(place.zh)}</b>: ${placeHint(id,place,true)}</p>`:'';
   if(!ex)return ph;
   return ph+`<details class="exits"${hit?' open':''}><summary>Which exit? 出口 (${ex.length})</summary><ul>${ex.map(([c,t])=>`<li class="${hit&&hit[0]===c?'hit':''}"><b>${esc(c)}</b><span>${esc(t)}</span></li>`).join('')}</ul></details>`}
 /* ---------- service hours (typical first and last departures) ---------- */
@@ -839,7 +845,7 @@ function shareLine(step){const z=id=>`${ST[id].en} ${ST[id].zh}`;
   if(step.k==='ride'){const L=LN[step.line],d=step.dir,n=step.ids.length-1;return `Take ${L.name} (${zhName(L)}) ${d.loop?d.en+' '+d.zh:'toward '+d.en+' 往'+d.zh}. Ride ${n} stop${n>1?'s':''}, get off at ${z(step.ids[n])}.`}
   if(step.k==='rail'){const L=LN[step.line],e=step.ids[step.ids.length-1];return `${L.mode?'Take the '+MD(L).n:'Take a train'} from ${z(step.ids[0])} to ${z(e)} (about ${fmt(step.t)}, ${step.fare}).`}
   if(step.k==='change'){const L=LN[step.to];return isRail(L)?`Change trains at ${z(step.at)}.`:`Change at ${z(step.at)} to ${L.name} (换乘 ${zhName(L)}).`}
-  if(step.k==='arrive'){const p=selPlace.to,h=placeExit(step.at,p);return `Arrive at ${z(step.at)}.${p?' For '+p.en+' '+p.zh+(p.tip&&p.id===step.at?': '+p.tip:h?', use exit '+h[0]+'.':'.'):''}`}
+  if(step.k==='arrive'){const p=selPlace.to,t=p?placeHint(step.at,p,false):'';return `Arrive at ${z(step.at)}.${p?' For '+p.en+' '+p.zh+(t?': '+t:'.'):''}`}
   const t=step.to||step.at;return sayText(step).replace(/\s+$/,'')+(t&&ST[t]?` (${ST[t].zh})`:'')}
 function shareText(){const a=ST[sel.from],b=ST[sel.to],tr=alts[altSel],t0=startMin(tr);
   return [`Lin Express: ${a.en} ${a.zh} → ${b.en} ${b.zh}`,`About ${fmt(tr.t)}${whenMode!=='now'&&whenT?` · leave ${clk(t0)}, arrive about ${clk(t0+tr.t)}`:''} · ${tripSt.fare}`,'',...tripSt.steps.map((s,i)=>`${i+1}. ${shareLine(s)}`)].join('\n')}

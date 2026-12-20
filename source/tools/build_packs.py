@@ -93,6 +93,14 @@ for c, meta in PM.CITIES.items():
 
 for f in prune(os.path.join(ROOT, 'packs', 'maps'), map_stems): print('removed old map', f)   # renamed or dropped city maps
 
+# cities where OpenStreetMap has exits for under 10% of stations: named on the What's missing page
+_noex = [PM.CITIES[c]['en'] for c in PM.CITIES
+         if sum(1 for s in D['stations'] if s['city'] == c and s['id'] in D['exits']) < 0.1 * max(1, sum(1 for s in D['stations'] if s['city'] == c))]
+if _noex:
+    index['gaps'] = dict(index['gaps'])
+    index['gaps']['*'] = list(index['gaps'].get('*', [])) + [{'t': 'Station exits: not available yet for ' + ', '.join(sorted(_noex)) + '. Use the exit maps in the station (出口 Exit).',
+                                                             'k': ['exit', 'exits', '出口']}]
+
 rids = []
 for l in rail_lines:
     for i in l['st']:
