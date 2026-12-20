@@ -294,6 +294,8 @@ for _f in sorted(glob.glob(B + 'cities/*.json')):
     _C = _json.load(open(_f)); _code = _C.get('code')
     if _code in _have or _code not in _PM.CITIES: continue
     _fix = _PM.CITIES[_code].get('fix', {})
+    if os.path.exists(B + f'cities/{_code}.osm.json'):          # lines made from OpenStreetMap (tools/osm_line.py)
+        _C['lines'] += _json.load(open(B + f'cities/{_code}.osm.json'))['lines']
     _pool = {}
     for _l in _C['lines']:
         for s in _l['st']: _pool.setdefault(s['zh'], s)

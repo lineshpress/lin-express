@@ -144,6 +144,7 @@ PLACES = [
     ('China Art Museum', '中华艺术宫', 'SH:中华艺术宫', 'china art museum expo china pavilion'),
     ('Zhujiajiao water town', '朱家角', 'SH:朱家角', 'zhujiajiao water town ancient town'),
     ('Qibao old town', '七宝老街', 'SH:七宝', 'qibao old town'),
+    ('Thames Town', '泰晤士小镇', 'SH:泰晤士小镇北', 'thames town songjiang english town', '', 'on the Songjiang tram (T2).'),
     ('Shanghai Wild Animal Park', '上海野生动物园', 'SH:野生动物园', 'shanghai wild animal park safari zoo'),
     ('Shanghai Pudong Airport', '上海浦东国际机场', 'SH:浦东1号2号航站楼', 'shanghai pudong airport pvg'),
     ('Shanghai Hongqiao Airport T2', '虹桥机场2号航站楼', 'SH:虹桥2号航站楼', 'shanghai hongqiao airport terminal 2 sha'),

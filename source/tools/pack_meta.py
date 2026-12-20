@@ -62,9 +62,9 @@ CITIES['SH'] = dict(
     fare=dict(tiers=[[6, 3]], top=4, step=[10, 1]),
     farenote={'SHCFS': 'Maglev ¥50 one way, ¥40 with a same-day air ticket'},
     hours=[5.5, 23],
-    speed={'SHCFS': 200, 'SH16': 65, 'SH17': 55, 'SH11': 50, 'SH2': 42, 'SH5': 45, 'SH18': 40, 'SHPJ': 25},
-    ab={'SHCFS': 'MAG', 'SHPJ': 'PJ'},
-    zhn={'SHCFS': '磁浮线', 'SHPJ': '浦江线', 'SH5B': '5号线支线', 'SH10B': '10号线支线', 'SH11B': '11号线支线'},
+    speed={'SHCFS': 200, 'SH16': 65, 'SH17': 55, 'SH11': 50, 'SH2': 42, 'SH5': 45, 'SH18': 40, 'SHPJ': 25, 'SHT1': 20, 'SHT2': 20},
+    ab={'SHCFS': 'MAG', 'SHPJ': 'PJ', 'SHT1': 'T1', 'SHT2': 'T2'},
+    zhn={'SHCFS': '磁浮线', 'SHPJ': '浦江线', 'SH5B': '5号线支线', 'SH10B': '10号线支线', 'SH11B': '11号线支线', 'SHT1': '松江有轨电车T1', 'SHT2': '松江有轨电车T2'},
     pay='In Alipay or WeChat, search <b>上海地铁</b> (or use the Metro大都会 app) for the Shanghai ride code (乘车码). '
         'Ticket machines sell single tickets, the 上海公共交通卡 card works, and gates marked with a card logo take contactless bank cards. '
         'The Maglev sells its own tickets at its stations.',

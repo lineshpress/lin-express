@@ -1,0 +1,498 @@
+{
+ "note": "Lines made from OpenStreetMap routes by tools/osm_line.py. © OpenStreetMap contributors, ODbL.",
+ "lines": [
+  {
+   "id": "SHT1",
+   "name": "Songjiang Tram T1",
+   "zh": "松江有轨电车T1线",
+   "color": "#c2185b",
+   "osm": 14251681,
+   "st": [
+    {
+     "zh": "仓华路",
+     "en": "Canghua Road",
+     "ll": [
+      31.01831,
+      121.187134
+     ]
+    },
+    {
+     "zh": "三新北路",
+     "en": "Sanxin North Road",
+     "ll": [
+      31.018272,
+      121.192307
+     ]
+    },
+    {
+     "zh": "仓汇路",
+     "en": "Canghui Road",
+     "ll": [
+      31.018284,
+      121.198952
+     ]
+    },
+    {
+     "zh": "玉树路",
+     "en": "Yushu Road",
+     "ll": [
+      31.018333,
+      121.204979
+     ]
+    },
+    {
+     "zh": "荣乐路西林北路",
+     "en": "Rongle Road / Xilin North Road",
+     "ll": [
+      31.018963,
+      121.215431
+     ]
+    },
+    {
+     "zh": "人民北路",
+     "en": "Renmin North Road",
+     "ll": [
+      31.018896,
+      121.221626
+     ]
+    },
+    {
+     "zh": "松江体育中心",
+     "en": "Songjiangtiyuzhongxin",
+     "ll": [
+      31.019025,
+      121.225326
+     ]
+    },
+    {
+     "zh": "谷阳北路",
+     "en": "Guyang North Road",
+     "ll": [
+      31.019154,
+      121.231133
+     ]
+    },
+    {
+     "zh": "荣乐路通波塘",
+     "en": "Rongle Road / Tongbotang",
+     "ll": [
+      31.019188,
+      121.234993
+     ]
+    },
+    {
+     "zh": "方塔北路",
+     "en": "Fangta North Road",
+     "ll": [
+      31.019331,
+      121.243103
+     ]
+    },
+    {
+     "zh": "松东路",
+     "en": "Song East Road",
+     "ll": [
+      31.019487,
+      121.252052
+     ]
+    },
+    {
+     "zh": "松卫公路",
+     "en": "Songwei Highway",
+     "ll": [
+      31.019588,
+      121.258141
+     ]
+    },
+    {
+     "zh": "宝胜路",
+     "en": "Baosheng Road",
+     "ll": [
+      31.022957,
+      121.265007
+     ]
+    },
+    {
+     "zh": "东兴路",
+     "en": "Dongxing Road",
+     "ll": [
+      31.027079,
+      121.268539
+     ]
+    },
+    {
+     "zh": "联阳路",
+     "en": "Lianyang Road",
+     "ll": [
+      31.032221,
+      121.273048
+     ]
+    },
+    {
+     "zh": "锦昔路",
+     "en": "Jinxi Road",
+     "ll": [
+      31.03702,
+      121.277298
+     ]
+    },
+    {
+     "zh": "曹农路",
+     "en": "Caonong Road",
+     "ll": [
+      31.041342,
+      121.281052
+     ]
+    },
+    {
+     "zh": "新庙三路",
+     "en": "Xinmiaosan Road",
+     "ll": [
+      31.046968,
+      121.287605
+     ]
+    },
+    {
+     "zh": "漕河路",
+     "en": "Caohe Road",
+     "ll": [
+      31.05036,
+      121.29364
+     ]
+    },
+    {
+     "zh": "新车公路",
+     "en": "Xinche Highway",
+     "ll": [
+      31.054163,
+      121.301521
+     ]
+    },
+    {
+     "zh": "新镇街",
+     "en": "Xinzhen Street",
+     "ll": [
+      31.05583,
+      121.308487
+     ]
+    },
+    {
+     "zh": "新站路",
+     "en": "Xinzhan Road",
+     "ll": [
+      31.060345,
+      121.310471
+     ]
+    },
+    {
+     "zh": "新桥火车站",
+     "en": "Xinqiao Railway Station",
+     "ll": [
+      31.061957,
+      121.319054
+     ]
+    }
+   ],
+   "kind": "tram"
+  },
+  {
+   "id": "SHT2",
+   "name": "Songjiang Tram T2",
+   "zh": "松江有轨电车T2线",
+   "color": "#00897b",
+   "osm": 16159672,
+   "st": [
+    {
+     "zh": "松江大学城",
+     "en": "Songjiangdaxuecheng",
+     "ll": [
+      31.057225,
+      121.228561
+     ]
+    },
+    {
+     "zh": "龙马路",
+     "en": "Longma Road",
+     "ll": [
+      31.061096,
+      121.221626
+     ]
+    },
+    {
+     "zh": "广富林路",
+     "en": "Guangfulin Road",
+     "ll": [
+      31.061026,
+      121.217079
+     ]
+    },
+    {
+     "zh": "梅家浜路",
+     "en": "Meijiabang Road",
+     "ll": [
+      31.056435,
+      121.217117
+     ]
+    },
+    {
+     "zh": "文汇路",
+     "en": "Wenhui Road",
+     "ll": [
+      31.050962,
+      121.217155
+     ]
+    },
+    {
+     "zh": "人民北路新松江路",
+     "en": "Renmin North Road / Xinsongjiang Road",
+     "ll": [
+      31.041534,
+      121.217163
+     ]
+    },
+    {
+     "zh": "新松江路西林北路",
+     "en": "Xinsongjiang Road / Xilin North Road",
+     "ll": [
+      31.040903,
+      121.212395
+     ]
+    },
+    {
+     "zh": "江学路",
+     "en": "Jiangxue Road",
+     "ll": [
+      31.040887,
+      121.207088
+     ]
+    },
+    {
+     "zh": "龙源路",
+     "en": "Longyuan Road",
+     "ll": [
+      31.040892,
+      121.195946
+     ]
+    },
+    {
+     "zh": "泰晤士小镇北",
+     "en": "Taiwushixiaozhen North",
+     "ll": [
+      31.03986,
+      121.185684
+     ]
+    },
+    {
+     "zh": "泰晤士小镇西",
+     "en": "Taiwushixiaozhen West",
+     "ll": [
+      31.037149,
+      121.186043
+     ]
+    },
+    {
+     "zh": "文诚路",
+     "en": "Wencheng Road",
+     "ll": [
+      31.03021,
+      121.189934
+     ]
+    },
+    {
+     "zh": "思贤路",
+     "en": "Sixian Road",
+     "ll": [
+      31.025976,
+      121.190506
+     ]
+    },
+    {
+     "zh": "三新北路",
+     "en": "Sanxin North Road",
+     "ll": [
+      31.018272,
+      121.192307
+     ]
+    },
+    {
+     "zh": "仓汇路",
+     "en": "Canghui Road",
+     "ll": [
+      31.018284,
+      121.198952
+     ]
+    },
+    {
+     "zh": "玉树路",
+     "en": "Yushu Road",
+     "ll": [
+      31.018333,
+      121.204979
+     ]
+    },
+    {
+     "zh": "荣乐路西林北路",
+     "en": "Rongle Road / Xilin North Road",
+     "ll": [
+      31.018963,
+      121.215431
+     ]
+    },
+    {
+     "zh": "人民北路",
+     "en": "Renmin North Road",
+     "ll": [
+      31.018896,
+      121.221626
+     ]
+    },
+    {
+     "zh": "松江体育中心",
+     "en": "Songjiangtiyuzhongxin",
+     "ll": [
+      31.019025,
+      121.225326
+     ]
+    },
+    {
+     "zh": "谷阳北路",
+     "en": "Guyang North Road",
+     "ll": [
+      31.019154,
+      121.231133
+     ]
+    },
+    {
+     "zh": "荣乐路通波塘",
+     "en": "Rongle Road / Tongbotang",
+     "ll": [
+      31.019188,
+      121.234993
+     ]
+    },
+    {
+     "zh": "方塔北路",
+     "en": "Fangta North Road",
+     "ll": [
+      31.019331,
+      121.243103
+     ]
+    },
+    {
+     "zh": "松东路",
+     "en": "Song East Road",
+     "ll": [
+      31.019487,
+      121.252052
+     ]
+    },
+    {
+     "zh": "松卫公路",
+     "en": "Songwei Highway",
+     "ll": [
+      31.019588,
+      121.258141
+     ]
+    },
+    {
+     "zh": "宝胜路",
+     "en": "Baosheng Road",
+     "ll": [
+      31.022957,
+      121.265007
+     ]
+    },
+    {
+     "zh": "东兴路",
+     "en": "Dongxing Road",
+     "ll": [
+      31.027079,
+      121.268539
+     ]
+    },
+    {
+     "zh": "联阳路",
+     "en": "Lianyang Road",
+     "ll": [
+      31.032221,
+      121.273048
+     ]
+    },
+    {
+     "zh": "锦昔路",
+     "en": "Jinxi Road",
+     "ll": [
+      31.037201,
+      121.27594
+     ]
+    },
+    {
+     "zh": "江田东路",
+     "en": "Jiangtian East Road",
+     "ll": [
+      31.040285,
+      121.273262
+     ]
+    },
+    {
+     "zh": "明南路",
+     "en": "Ming South Road",
+     "ll": [
+      31.04578,
+      121.268738
+     ]
+    },
+    {
+     "zh": "徐塘路",
+     "en": "Xutang Road",
+     "ll": [
+      31.049368,
+      121.269585
+     ]
+    },
+    {
+     "zh": "中辰路",
+     "en": "Zhongchen Road",
+     "ll": [
+      31.054125,
+      121.265518
+     ]
+    },
+    {
+     "zh": "茸惠路",
+     "en": "Ronghui Road",
+     "ll": [
+      31.056881,
+      121.251854
+     ]
+    },
+    {
+     "zh": "茸宁路",
+     "en": "Rongning Road",
+     "ll": [
+      31.057802,
+      121.24556
+     ]
+    },
+    {
+     "zh": "光星路",
+     "en": "Guangxing Road",
+     "ll": [
+      31.058945,
+      121.237488
+     ]
+    },
+    {
+     "zh": "广富林路谷阳北路",
+     "en": "Guangfulin Road / Guyang North Road",
+     "ll": [
+      31.059814,
+      121.230347
+     ]
+    }
+   ],
+   "loop": true,
+   "kind": "tram"
+  }
+ ]
+}
