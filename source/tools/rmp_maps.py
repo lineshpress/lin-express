@@ -54,7 +54,7 @@ def main(repo):
         city = meta['name']['en']
         note = (f'{city} metro map in the official style, drawn by the Rail Map Painter community '
                 f'(railmapgen/rmp-gallery, GPL-3.0){" — updated " + when if when else ""}.' + (' ' + extra if extra else ''))
-        out[code] = dict(file=file, note=note, src=g, updated=when)
+        out[code] = dict(file=file, note=note, src=g, updated=when, t=t)
         print(f'{code:4s} {file:30s} {done[file]} {os.path.getsize(os.path.join(SRC, "maps", file)) // 1024} KB  {when}')
     json.dump(out, open(os.path.join(SRC, 'maps', 'rmp.json'), 'w'), ensure_ascii=False, indent=1)
 

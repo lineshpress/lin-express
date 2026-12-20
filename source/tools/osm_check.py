@@ -42,23 +42,30 @@ def osm_lines(code):
     return out
 
 
-def main():
-    code = sys.argv[1]
-    import pack_meta as PM
-    if code in PM.CITIES:                                   # as built, with the fixes
-        import region_lines as RL
-        ours = [l for l in RL.METRO if l['city'] == code]
-    else:                                                   # a new city: the raw download
-        ours = json.load(open(os.path.join(SRC, 'cities', code + '.json')))['lines']
-        f = os.path.join(SRC, 'cities', code + '.osm.json')
-        if os.path.exists(f): ours += json.load(open(f))['lines']
+def ours_for(code):
+    """our lines in a city as built (data_region.json, fixes applied), else a new city's raw download"""
+    f = os.path.join(SRC, 'data_region.json')
+    if os.path.exists(f):
+        D = json.load(open(f)); zh = {s['id']: s['zh'] for s in D['stations']}
+        ls = [dict(id=l['id'], name=l['name'], loop=l.get('loop'), st=[dict(zh=zh[i]) for i in l['st']])
+              for l in D['lines'] if l['city'] == code and l.get('kind') not in ('rail', 'bus')]
+        if ls: return ls
+    ours = json.load(open(os.path.join(SRC, 'cities', code + '.json')))['lines']
+    f = os.path.join(SRC, 'cities', code + '.osm.json')
+    if os.path.exists(f): ours += json.load(open(f))['lines']
+    return ours
+
+
+def compare(code):
+    """-> (report lines, findings). Each finding is one difference: [kind, line or route, detail]"""
+    ours = ours_for(code)
     routes = osm_lines(code)
-    used = set(); report = []
+    used = set(); report = []; found = []
     for L in ours:
         st = [norm(s['zh']) for s in L['st']]; S = set(st)
         best = max(routes, key=lambda r: (len(S & set(r['st'])), -abs(len(set(r['st'])) - len(S))), default=None)
         if not best or len(S & set(best['st'])) < max(2, 0.5 * min(len(S), len(set(best['st'])))):
-            report.append(f'{L["id"]} {L["name"]}: no matching OSM route'); continue
+            report.append(f'{L["id"]} {L["name"]}: no matching OSM route'); found.append(['nomatch', L['id'], L['name']]); continue
         # every OSM route of the same line (both directions, branch services) counts for adjacency
         same = [r for r in routes if r['ref'] == best['ref'] and r['ref'] and len(S & set(r['st'])) >= 2] or [best]
         used.update(r['id'] for r in same)
@@ -69,24 +76,36 @@ def main():
         miss = [z for z in best['st'] if z not in S]
         extra = [z for z in st if z not in O]
         both = [z for z in st if z in O]
-        oseq = [z for z in best['st'] if z in S]
         bad = [(a, b) for a, b in zip(both, both[1:]) if (a, b) not in adj and not L.get('loop')]
         # neighbours in "both" may legitimately be apart on OSM when OSM has a station we lack in between
         bad = [(a, b) for a, b in bad if not any((a, m) in adj and (m, b) in adj for m in O - S)]
         msg = []
-        if miss and len(miss) < len(st): msg.append('OSM also has ' + ', '.join(miss))   # (a branch matched to a whole service: skip)
-        if extra: msg.append('only we have ' + ', '.join(extra) + (f' (OSM has {best["unnamed"]} stops with no name in the extract)' if best['unnamed'] else ''))
-        if bad: msg.append('not next to each other on OSM: ' + '; '.join(f'{a}–{b}' for a, b in bad[:6]))
+        if miss and len(miss) < len(st):    # (a branch matched to a whole service: skip)
+            msg.append('OSM also has ' + ', '.join(miss)); found += [['also', L['id'], z] for z in miss]
+        if extra:
+            msg.append('only we have ' + ', '.join(extra) + (f' (OSM has {best["unnamed"]} stops with no name in the extract)' if best['unnamed'] else ''))
+            found += [['only', L['id'], z] for z in extra]
+        if bad:
+            msg.append('not next to each other on OSM: ' + '; '.join(f'{a}–{b}' for a, b in bad[:6])); found += [['order', L['id'], f'{a}–{b}'] for a, b in bad]
         report.append(f'{L["id"]} {L["name"]} ↔ OSM “{best["name"]}”: ' + (' | '.join(msg) if msg else 'same'))
-    for r in routes:              # the other direction, or a through service, of a line we matched
-        for L in ours:
-            if len(set(r['st']) & {norm(s['zh']) for s in L['st']}) >= 0.8 * len(set(r['st'])): used.add(r['id'])
+    every = [{norm(s['zh']) for s in L['st']} for L in ours]
+    f = os.path.join(SRC, 'data_region.json')
+    if os.path.exists(f):         # lines of every city: the area around a city also takes in its neighbours' lines
+        D = json.load(open(f)); zh = {s['id']: norm(s['zh']) for s in D['stations']}
+        every += [{zh[i] for i in l['st']} for l in D['lines']]
+    for r in routes:              # the other direction, or a through service, of a line we have
+        if any(len(set(r['st']) & S) >= 0.8 * len(set(r['st'])) for S in every): used.add(r['id'])
     left = {}
     for r in routes:
         if r['id'] not in used and len(r['st']) >= 4: left.setdefault(r['ref'] or r['name'], r)
     for k, r in left.items():
         report.append(f'OSM route not matched: “{r["name"]}” ({len(r["st"])} stops: {r["st"][0]} … {r["st"][-1]})')
-    print('\n'.join(report))
+        found.append(['route', r['name'] or k, f'{len(r["st"])} stops: {r["st"][0]} … {r["st"][-1]}'])
+    return report, found
+
+
+def main():
+    print('\n'.join(compare(sys.argv[1])[0]))
 
 
 if __name__ == '__main__':

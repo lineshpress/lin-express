@@ -73,7 +73,8 @@ CITIES['BJ'] = dict(
         'Ticket machines sell single tickets, and the 北京一卡通 Yikatong card works too. Airport express lines have their own fares.',
     tips={'BJ:3号航站楼': 'Capital Airport Express trains run Terminal 3 → Terminal 2 → Sanyuanqiao → Dongzhimen → Beixinqiao, then back.'},
     pop=[],
-    fix={'BJ1': {'drop': ['53号']}, 'BJ17': {'add': [['红军营', '望京西']]}, 'BJBT': {'skip': True}, 'BJ3': {'drop': ['甘家口']},
+    fix={'BJDX': {'add': [['义和庄', {'zh': '生物医药基地', 'en': 'Biomedical Base', 'll': [39.685106, 116.315674]}]]},   # Wikidata lacks it (update check, Dec 2026)
+         'BJ1': {'drop': ['53号']}, 'BJ17': {'add': [['红军营', '望京西']]}, 'BJBT': {'skip': True}, 'BJ3': {'drop': ['甘家口']},
          'BJT1': {'kind': 'tram'}, 'BJXJ': {'kind': 'tram'}},
     map=None,
 )
@@ -165,7 +166,10 @@ CITIES['CD'] = dict(
                                 '火车南站 (Chengdu South), about 35 minutes.'},
     pop=[['CD:春熙路', 'CD:熊猫大道', 'Chunxi Road → Panda Base'], ['CD:天府机场1号2号航站楼', 'CD:春熙路', 'Tianfu Airport → Chunxi Road']],
     fix={'CD18': {'drop': ['倪家桥']},   # the northern extension isn't open: OSM's Line 18 starts at 火车南站
-         'CD30': {'drop': ['石羊']}},     # no links on Line 30: a future interchange
+         'CD30': {'drop': ['石羊'],     # no links on Line 30: a future interchange
+                  'add': [['玉石', {'zh': '分水', 'en': 'Fenshui', 'll': [30.614206, 104.174797]}],
+                          ['分水', {'zh': '玉虹路', 'en': 'Yuhong Road', 'll': [30.609324, 104.183556]}]]},
+         'CD6': {'add': [['钓鱼嘴', {'zh': '芦角', 'en': 'Lujiao', 'll': [30.43409, 104.035294]}]]}},   # 分水, 玉虹路, 芦角: found by the update check (OSM + map gallery)
     map=None,
 )
 
@@ -190,15 +194,19 @@ CITIES['NJ'] = dict(
     prov='JS', en='Nanjing', zh='南京', sys='Nanjing Metro', source='osm',
     fare=dict(tiers=[[10, 2], [16, 3], [22, 4], [30, 5], [38, 6], [48, 7], [58, 8], [70, 9]], top=10, step=[14, 1]),
     hours=[6, 23],
-    speed={'NJS1': 75, 'NJS2': 70, 'NJS3': 65, 'NJS6': 70, 'NJS7': 70, 'NJS8': 70, 'NJNCX': 75},
-    ab={'NJNCX': 'NC'}, zhn={'NJNCX': '宁滁线', 'NJS2': 'S2号线'},
+    speed={'NJS1': 75, 'NJS2': 70, 'NJS3': 65, 'NJS6': 70, 'NJS7': 70, 'NJS8': 70, 'NJS9': 75, 'NJNCX': 75},
+    ab={'NJNCX': 'NC'}, zhn={'NJNCX': '宁滁线', 'NJS2': 'S2号线', 'NJS9': 'S9号线'},
     pay='In Alipay or WeChat search <b>南京地铁</b> (or use the 与宁同行 app) for the Nanjing ride code (乘车码). Ticket machines sell single tickets, and the 金陵通 card works too.',
     tips={'NJ:南京南站': 'Nanjing South (high-speed trains): Lines 1, 3, S1 and S3. Line S1 goes to Lukou Airport in about 35 minutes.',
           'NJ:禄口机场': 'Lukou Airport: Line S1 to Nanjing South (南京南站), then Line 1 or 3 into the city.'},
     pop=[['NJ:南京南站', 'NJ:夫子庙', 'Nanjing South → Confucius Temple'], ['NJ:新街口', 'NJ:苜蓿园', 'Xinjiekou → Sun Yat-sen Mausoleum']],
     fix={'NJTHX': {'skip': True}, 'NJTQL': {'skip': True},   # the Hexi and Qilin trams: OSM has only a few of their stops
          'NJNCX': {'skip': True},   # the Ningchu line's Nanjing end isn't open: today it runs only inside Chuzhou
-         'NJS2': {'name': 'Line S2 (to Ma\'anshan)'}},
+         'NJS2': {'name': 'Line S2 (to Ma\'anshan)'},
+         '+': {'NJS9': {'name': 'Line S9', 'from': 'NJS1', 'color': '#f1bc1a', 'seq': ['翔宇路南',   # south of the area the city was built from (update check)
+               {'zh': '铜山', 'en': 'Tongshan', 'll': [31.698252, 118.876663]}, {'zh': '石湫', 'en': 'Shiqiu', 'll': [31.642519, 118.902412]},
+               {'zh': '明觉', 'en': 'Mingjue', 'll': [31.548557, 118.897285]}, {'zh': '团结圩', 'en': 'Tuanjiewei', 'll': [31.397959, 118.882774]},
+               {'zh': '高淳', 'en': 'Gaochun', 'll': [31.343189, 118.872231]}]}}},
     map=None,
 )
 

@@ -1,5 +1,5 @@
 // Lin Express offline cache. The version changes whenever the app changes.
-const V='lin-express-c2dcca0425';
+const V='lin-express-1f966d7c39';
 const FILES=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./apple-touch-icon.png','./maps/gz.jpg','./maps/fs.jpg','./maps/sz.jpg','./maps/dg.jpg','./maps/hk.jpg','./maps/mo.jpg'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(FILES.map(u=>new Request(u,{cache:'reload'})))))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith('lin-express-')&&k!==V).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
