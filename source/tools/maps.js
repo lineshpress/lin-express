@@ -38,6 +38,9 @@ async function page(b,init){const c=await b.newContext({...devices['iPhone 13'],
  [c,p]=await page(b);await p.goto(U);await p.waitForTimeout(800);await p.route('**/maps/gz.webp*',r=>r.request().url().split('?')[0].endsWith('/gz.webp')?r.abort():r.continue());
  await p.click('#t-maps');await p.waitForTimeout(1500);const s3=await st(p);await p.screenshot({path:D+'/maps_fail.png'});
  ok(s3.src==='gz-pre.webp'&&/Could not load/.test(s3.chip),'failed full map keeps the preview and says so: '+JSON.stringify(s3));
+ await p.unroute('**/maps/gz.webp*');await p.click('[data-om=GZ]');
+ const s3b=await p.waitForFunction(()=>/\/gz\.webp/.test(document.getElementById('oimg').src),null,{timeout:10000}).then(()=>true,()=>false);
+ ok(s3b&&(await st(p)).chip==='','tapping the city again retries the full map: '+JSON.stringify(await st(p)));
  errs.push(...p.errs);await c.close();
  // 4. "save maps" off: a downloaded city's map comes from the network (preview, then full), and offline says it can't load
  [c,p]=await page(b,()=>localStorage.setItem('lin-nomaps','1'));await p.goto(U);await p.waitForTimeout(800);
@@ -45,6 +48,13 @@ async function page(b,init){const c=await b.newContext({...devices['iPhone 13'],
  await p.click('#t-maps');await p.click('[data-om=WH]');
  await p.waitForFunction(()=>/\/wuhan\.webp/.test(document.getElementById('oimg').src),null,{timeout:20000}).catch(()=>{});
  const s4=await st(p);ok(s4.src==='wuhan.webp'&&s4.chip==='','maps not saved: Wuhan map loads from the internet: '+JSON.stringify(s4));
+ errs.push(...p.errs);await c.close();
+ // a city saved before maps were WebP: its saved meta still names wuhan.jpg, which is no longer published
+ [c,p]=await page(b,()=>localStorage.setItem('lin-nomaps','1'));await p.goto(U);await p.waitForTimeout(800);
+ await p.evaluate(async()=>{const k=await (await fetch('packs/WH.json')).json();k.v='old';k.meta.map={file:'wuhan.jpg',note:k.meta.map.note};await LX.IDB.put(k)});
+ await p.reload();await p.waitForTimeout(1200);await p.click('#t-maps');await p.click('[data-om=WH]');
+ await p.waitForFunction(()=>/\/wuhan\.webp/.test(document.getElementById('oimg').src),null,{timeout:10000}).catch(()=>{});
+ const s6=await st(p);ok(s6.src==='wuhan.webp'&&s6.chip==='','city saved before the update shows its map: '+JSON.stringify(s6));
  errs.push(...p.errs);await c.close();
  // (a new phone, so the browser has never shown this map)
  [c,p]=await page(b,()=>localStorage.setItem('lin-nomaps','1'));await p.goto(U);await p.waitForTimeout(800);

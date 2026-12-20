@@ -77,10 +77,13 @@ open(src('build/lin-express.html'), 'w').write(single.replace('__APPV__', ver))
 sw = '''// Lin Express offline cache. The version changes whenever the app changes.
 const V='lin-express-%s';
 const FILES=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./apple-touch-icon.png',%s];
-self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>Promise.all(FILES.map(async u=>{
+// the page and the small map previews first, so a first visit's Maps tab isn't waiting behind the full-size maps
+const FULL=FILES.filter(u=>/\/maps\/.*\.webp$/.test(u)&&!/-pre\.webp$/.test(u));
+self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(async c=>{const get=async u=>{
   const r=await fetch(u+'?v=%s',{cache:'reload'});if(!r.ok)throw new Error(u+' '+r.status);
   if(u==='./'||u==='./index.html'){if(!(await r.clone().text()).includes("APPV='%s'"))throw new Error('old copy of '+u)}
-  await c.put(u,r)}))))});
+  await c.put(u,r)};
+  await Promise.all(FILES.filter(u=>!FULL.includes(u)).map(get));await Promise.all(FULL.map(get))}))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith('lin-express-')&&k!==V).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
 self.addEventListener('message',e=>{if(e.data==='skip')self.skipWaiting()});
 self.addEventListener('fetch',e=>{

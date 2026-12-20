@@ -928,7 +928,7 @@ async function fetchPack(id,on){const r=await fetch(PKURL+id+'.json',{cache:'no-
   // the city's system map: a small preview (shown at once) and the full-size map, both WebP
   const x=!NOMAP&&PKX.cities[id],img=async f=>{try{const m=await fetch(PKURL+'maps/'+f+'?v='+p.v);if(m.ok){const b=await readAll(m,on);return /\.webp$/.test(f)&&b.type!=='image/webp'?new Blob([b],{type:'image/webp'}):b}}catch(e){}};
   if(x&&x.map){if(x.pre)p.preBlob=await img(x.pre);p.mapBlob=await img(x.map);if(!p.preBlob)delete p.preBlob;if(!p.mapBlob)delete p.mapBlob}return p}
-const pkKB=id=>{const x=PKX.cities[id]||PKX.rail[id]||{};return (x.kb||1)+(!NOMAP&&x.mapkb?x.mapkb:0)};
+const pkKB=id=>{const x=PKX.cities[id]||PKX.rail[id]||{};return x.kb||1};   // kb already includes the map when maps are saved (see NOMAP above)
 function dlBar(msg,pct,err){let b=document.getElementById('dlbar');if(!b){b=document.createElement('div');b.id='dlbar';b.className='updbar dlbar';b.setAttribute('role','status');b.setAttribute('aria-live','polite');document.body.appendChild(b)}
   b.classList.toggle('err',!!err);b.innerHTML=`<span class="spin" aria-hidden="true"></span><span>${esc(msg)}</span>${pct!=null?`<span class="pct">${pct}%</span>`:''}`;b.hidden=false;clearTimeout(b.t);if(err)b.t=setTimeout(()=>b.hidden=true,5000)}
 async function getPacks(ids,ctx,stEl,btns,src){ids=[...new Set(ids)].filter(id=>PKX.cities[id]||PKX.rail[id]);if(!ids.length)return true;
@@ -1286,24 +1286,26 @@ const OM=[['GZ','Guangzhou 广州','/*MAP_GZ*/','Guangzhou Metro network (includ
  ['MO','Macau 澳門','/*MAP_MO*/','Macau Light Rapid Transit: Taipa, Seac Pai Van and Hengqin lines. Map by Fei0316, Wikimedia Commons, CC BY-SA 4.0 — updated July 2025.']].filter(m=>!m[2].startsWith('/*'));
 // [code, name, full map, note, preview, width, height]: the preview shows at once, the full map replaces it
 const MAPINFO=/*MAPINFO*/{};OM.forEach(m=>{const i=MAPINFO[m[0]];if(i)m.push(i.pre,i.w,i.h)});
-for(const c in CM)if(CM[c].map){const mp=CM[c].map,h=HAVE[c]||{};
-  OM.push([c,`${CM[c].en} ${CM[c].zh}`,h.mapBlob?URL.createObjectURL(h.mapBlob):PKURL+'maps/'+mp.file,mp.note,h.preBlob?URL.createObjectURL(h.preBlob):mp.pre?PKURL+'maps/'+mp.pre:null,mp.w,mp.h])}
+// file names and sizes come from the app's own city list, which always matches what is published (a city saved
+// before maps were WebP still names a .jpg in its saved copy); the note comes from the saved city
+for(const c in CM)if(CM[c].map){const mp=CM[c].map,ix=PKX.cities[c]||{},h=HAVE[c]||{},file=ix.map||mp.file,pre=ix.pre||mp.pre;
+  OM.push([c,`${CM[c].en} ${CM[c].zh}`,h.mapBlob?URL.createObjectURL(h.mapBlob):PKURL+'maps/'+file,mp.note,h.preBlob?URL.createObjectURL(h.preBlob):pre?PKURL+'maps/'+pre:null,ix.w||mp.w,ix.h||mp.h])}
 const OMI={};OM.forEach(m=>OMI[m[0]]=m);
-const ov=document.getElementById('ov'),oimg=document.getElementById('oimg');let omCity='GZ',ot={x:0,y:0,s:1},onat=[1,1],omMin=1,omTok=0;
+const ov=document.getElementById('ov'),oimg=document.getElementById('oimg');let omCity='GZ',ot={x:0,y:0,s:1},onat=[1,1],omMin=1,omTok=0,omBusy=0;
 function oApply(){oimg.style.width=onat[0]*ot.s+'px';oimg.style.height=onat[1]*ot.s+'px';oimg.style.transform=`translate(${ot.x}px,${ot.y}px)`}
 function oFit(){const W=ov.clientWidth,H=ov.clientHeight;if(!W||!H||!onat[0]){requestAnimationFrame(()=>{if(!ov.closest('[hidden]'))oFit()});return}omMin=Math.min(W/onat[0],H/onat[1]);ot={s:omMin,x:(W-onat[0]*omMin)/2,y:(H-onat[1]*omMin)/2};oApply()}
 function oZoom(f,cx,cy){const s=Math.min(Math.max(ot.s*f,omMin*0.8),Math.max(omMin*14,1.5));const k=s/ot.s;ot={s,x:cx-(cx-ot.x)*k,y:cy-(cy-ot.y)*k};oApply()}
-function omShow(c,keep){const changed=c!==omCity||!oimg.src;omCity=c;document.querySelectorAll('#omsel button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.om===c));document.getElementById('onote').textContent=OMI[c][3];
-  if(changed){const E=OMI[c],want=E[2],pre=E[4]&&E[5]&&E[6]?E[4]:null,ld=document.getElementById('oload'),tok=++omTok,cur=()=>tok===omTok;
+function omShow(c,keep){const changed=c!==omCity||(!omBusy&&oimg.getAttribute('src')!==OMI[c][2]);omCity=c;document.querySelectorAll('#omsel button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.om===c));document.getElementById('onote').textContent=OMI[c][3];
+  if(changed){const E=OMI[c],want=E[2],pre=E[4]&&E[5]&&E[6]?E[4]:null,ld=document.getElementById('oload'),tok=++omTok,cur=()=>tok===omTok;omBusy=1;
     const msg='Could not load this map. Try again with internet, or reopen the app.',S={pre:0,done:0,fail:0};
     ld.textContent='Loading map…';ld.classList.remove('chip');ld.hidden=false;ov.classList.add('loading');
     const dec=u=>{const im=new Image();im.decoding='async';im.src=u;return (im.decode?im.decode():new Promise((r,j)=>{im.onload=r;im.onerror=j})).then(()=>im)};
     // the small preview stands in at full layout size, so the sharp map drops in without moving
     if(pre)dec(pre).then(()=>{if(!cur()||S.done)return;S.pre=1;onat=[E[5],E[6]];oimg.src=pre;ov.classList.remove('loading');
       ld.textContent=S.fail?msg:'Sharpening…';ld.classList.add('chip');oFit()},()=>{});
-    dec(want).then(im=>{if(!cur())return;S.done=1;const nat=[im.naturalWidth||1,im.naturalHeight||1];oimg.src=want;ld.hidden=true;ld.classList.remove('chip');ov.classList.remove('loading');
+    dec(want).then(im=>{if(!cur())return;S.done=1;omBusy=0;const nat=[im.naturalWidth||1,im.naturalHeight||1];oimg.src=want;ld.hidden=true;ld.classList.remove('chip');ov.classList.remove('loading');
       if(!S.pre||nat[0]!==onat[0]||nat[1]!==onat[1]){onat=nat;oFit()}},
-      ()=>{if(!cur())return;S.fail=1;ld.textContent=msg;ld.hidden=false})}
+      ()=>{if(!cur())return;S.fail=1;omBusy=0;ld.textContent=msg;ld.hidden=false})}
   else if(!keep)oFit()}
 document.getElementById('omsel').innerHTML=OM.map(m=>`<button type="button" data-om="${m[0]}" aria-pressed="false">${m[1].replace(/ (\S+)$/,' <span class="zh">$1</span>')}</button>`).join('');
 document.querySelectorAll('#omsel button').forEach(b=>b.onclick=()=>omShow(b.dataset.om));

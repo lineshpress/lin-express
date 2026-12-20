@@ -25,4 +25,18 @@ time.sleep(0.05)
 r2 = export(src, d, 'gz')
 assert (os.path.getmtime(full), os.path.getmtime(pre)) == (m1, m2), 'rewrote outputs'
 assert r2 == r, (r2, r)
+# a fresh clone gives the master a newer date than the outputs: content decides, not dates
+import shutil, webp_maps
+d2 = tempfile.mkdtemp(); s2 = os.path.join(d2, 'src.jpg'); shutil.copy(src, s2)
+o2 = os.path.join(d2, 'out'); export(s2, o2, 'gz'); f2 = os.path.join(o2, 'gz.webp'); m3 = os.path.getmtime(f2)
+time.sleep(0.05); later = time.time() + 100; os.utime(s2, (later, later))
+export(s2, o2, 'gz')
+assert os.path.getmtime(f2) == m3, 're-encoded an unchanged master because of its date'
+# changed settings do re-encode
+webp_maps.FULL_Q = 79
+try:
+    time.sleep(0.05); export(s2, o2, 'gz')
+    assert os.path.getmtime(f2) != m3, 'settings changed but the map was not re-encoded'
+finally:
+    webp_maps.FULL_Q = 80
 print('ok')
