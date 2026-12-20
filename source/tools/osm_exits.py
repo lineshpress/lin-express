@@ -1,0 +1,232 @@
+"""Station exits for the downloadable cities, from OpenStreetMap entrances.
+
+  python3 source/tools/osm_exits.py              download entrances (QLever) and nearby street names (Overture), then write
+  python3 source/tools/osm_exits.py --cached     write from the saved downloads in source/.cache
+  python3 source/tools/osm_exits.py --fetch-only download only (the monthly update check uses this)
+
+-> source/exits_osm.json  {station id: [[letter, side, street_zh, street_py, lat, lon], …]}
+   for stations of pack cities (pack_meta.CITIES) with at least 2 lettered exits. build_region.py turns each into
+   an exit line "south-east · 南大街 Nan Dajie". Built-in cities keep their own exit lists (exits_cache.json).
+
+Entrances: railway=subway_entrance nodes; the exit letter comes from ref, or from the name ("咸宁路-C口").
+Streets: the nearest named road within 80 m of the entrance (Overture's monthly copy of OpenStreetMap roads).
+Data © OpenStreetMap contributors, ODbL.
+"""
+import json, math, os, re, struct, sys, time, urllib.parse, urllib.request
+from pypinyin import lazy_pinyin
+
+T = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, T)
+SRC = os.path.join(T, '..'); CACHE = os.path.join(SRC, '.cache')
+ENT = os.path.join(CACHE, 'osm_entrances.tsv'); STREETS = os.path.join(CACHE, 'osm_streets.json')
+OUT = os.path.join(SRC, 'exits_osm.json')
+UA = 'metro-data-script/1.0 (offline transit guide)'
+NEAR, NAMED, STREET_M = 350, 600, 80        # metres: entrance to station; to a station it is named for; to a street
+
+
+def metres(a, b):
+    k = 111000
+    return math.hypot((a[0] - b[0]) * k, (a[1] - b[1]) * k * math.cos(math.radians(a[0])))
+
+
+def exit_letter(ref, name):
+    """'A', 'C2', '1' from an entrance's ref or name; None when there is no usable letter or number"""
+    s = (ref or '').strip()
+    if s:
+        s = re.sub(r'(?i)\b(exit|gate|entrance|no)\b\.?|出入口|出口|入口|口|号|#', '', s).strip()
+        s = s.upper().replace(' ', '')
+        return s if re.fullmatch(r'[A-Z]?\d{0,2}[A-Z]?', s) and s else None
+    n = name or ''
+    m = re.search(r'(?<![A-Za-z])([A-Za-z]\d{0,2})\s*(?:出入口|出口|入口|口)', n) or re.search(r'#\s*(\d{1,2})$', n) \
+        or re.search(r'(?<!\d)(\d{1,2})\s*号?(?:出入口|出口|口)', n)
+    return m.group(1).upper() if m else None
+
+
+def side(st, e):
+    """which side of the station an entrance is on ('' when it is at the middle)"""
+    if metres(st, e) < 25: return ''
+    dn = (e[0] - st[0]); de = (e[1] - st[1]) * math.cos(math.radians(st[0]))
+    a = (math.degrees(math.atan2(de, dn)) + 360) % 360
+    return ['north', 'north-east', 'east', 'south-east', 'south', 'south-west', 'west', 'north-west'][int((a + 22.5) // 45) % 8]
+
+
+# (suffix, shortest stem): a direction word only splits off a name of two characters or more (汉中路 is Hanzhong Lu)
+SUFFIX = [(x, 2) for x in ('东大街', '西大街', '南大街', '北大街', '东路', '西路', '南路', '北路', '中路')] + \
+         [(x, 1) for x in ('步行街', '大街', '大道', '胡同', '广场', '路', '街', '巷', '道', '桥', '里')]
+def street_pinyin(zh):
+    """南京东路 -> Nanjing Donglu, 东直门外大街 -> Dongzhimenwai Dajie (as street signs spell them)"""
+    py = lambda s: ''.join(lazy_pinyin(s)).capitalize()
+    for suf, k in SUFFIX:
+        if zh.endswith(suf) and len(zh) - len(suf) >= k:
+            return py(zh[:-len(suf)]) + ' ' + py(suf)
+    return py(zh)
+
+
+def clean_street(zh):
+    """a road name fit to describe an exit: side roads become their main road; passages, car parks and the like don't count"""
+    zh = re.sub(r'(辅路|辅道)$', '', zh or '')
+    if not zh or re.search(r'[0-9０-９]|通道|地下|过街|出入口|站|停车|小区|隧道|匝道|天桥|入口|出口', zh): return None
+    return zh
+
+
+def _key(letter):
+    m = re.fullmatch(r'([A-Z]?)(\d*)([A-Z]?)', letter)
+    return (m.group(1), int(m.group(2) or 0), m.group(3)) if m else (letter, 0, '')
+
+
+def assign(entrances, stations):
+    """{station id: [{'letter', 'lat', 'lon'}, …]}: each entrance goes to the station it is named for (within 600 m),
+    else the nearest station within 350 m; one entrance per letter (the nearest to the station), letters in order"""
+    grid = {}
+    for s in stations: grid.setdefault((int(s['ll'][0] * 100), int(s['ll'][1] * 100)), []).append(s)
+    out = {}
+    for e in entrances:
+        letter = exit_letter(e.get('ref', ''), e.get('name', ''))
+        if not letter: continue
+        p = (e['lat'], e['lon']); gx, gy = int(p[0] * 100), int(p[1] * 100)
+        cand = [(metres(p, s['ll']), s) for dx in (-1, 0, 1) for dy in (-1, 0, 1) for s in grid.get((gx + dx, gy + dy), [])]
+        cand = [c for c in cand if c[0] <= NAMED]
+        if not cand: continue
+        named = [c for c in cand if e.get('name') and re.sub('站$', '', c[1]['zh']) in e['name']]
+        d, s = min(named, key=lambda c: c[0]) if named else min(cand, key=lambda c: c[0])
+        if not named and d > NEAR: continue
+        out.setdefault(s['id'], {})
+        old = out[s['id']].get(letter)
+        if not old or d < old[0]: out[s['id']][letter] = (d, {'letter': letter, 'lat': p[0], 'lon': p[1]})
+    return {k: [v[x][1] for x in sorted(v, key=_key)] for k, v in out.items()}
+
+
+# ---------- downloads ----------
+def fetch_entrances():
+    q = '''PREFIX osmkey: <https://www.openstreetmap.org/wiki/Key:>
+PREFIX geo: <http://www.opengis.net/ont/geosparql#>
+SELECT ?e ?ref ?name ?wkt WHERE { ?e osmkey:railway "subway_entrance" . ?e geo:hasGeometry/geo:asWKT ?wkt .
+  OPTIONAL { ?e osmkey:ref ?ref } OPTIONAL { ?e osmkey:name ?name } }'''
+    u = 'https://qlever.cs.uni-freiburg.de/api/osm-planet?' + urllib.parse.urlencode({'query': q, 'action': 'tsv_export'})
+    for i in range(4):
+        try:
+            d = urllib.request.urlopen(urllib.request.Request(u, headers={'Accept': 'text/tab-separated-values', 'User-Agent': UA}), timeout=600).read(); break
+        except Exception as ex:
+            if i == 3: raise
+            print('  entrances: retrying after', ex, flush=True); time.sleep(30 * (i + 1))
+    os.makedirs(CACHE, exist_ok=True); open(ENT, 'wb').write(d)
+    print(f'entrances: {d.count(b"\n") - 1} worldwide', flush=True)
+
+
+def read_entrances():
+    out = []
+    for line in open(ENT, encoding='utf-8').read().split('\n')[1:]:
+        r = line.split('\t')
+        if len(r) < 4: continue
+        m = re.search(r'POINT\(([-\d.]+) ([-\d.]+)\)', r[3])
+        if not m: continue
+        lon, lat = float(m.group(1)), float(m.group(2))
+        if 73 < lon < 135 and 18 < lat < 54:
+            un = lambda s: s.strip().strip('"').replace('\\"', '"')
+            out.append({'ref': un(r[1]), 'name': un(r[2]), 'lat': lat, 'lon': lon})
+    return out
+
+
+def _wkb_lines(b):
+    """points of a WKB LineString / MultiLineString as [(lon, lat), …] lists"""
+    def one(o):
+        bo = '<' if b[o] == 1 else '>'; t = struct.unpack_from(bo + 'I', b, o + 1)[0] % 1000
+        if t == 2:
+            n = struct.unpack_from(bo + 'I', b, o + 5)[0]
+            return [list(struct.iter_unpack(bo + 'dd', b[o + 9:o + 9 + 16 * n]))], o + 9 + 16 * n
+        if t == 5:
+            n = struct.unpack_from(bo + 'I', b, o + 5)[0]; o += 9; ls = []
+            for _ in range(n):
+                l, o = one(o); ls += l
+            return ls, o
+        return [], len(b)
+    return one(0)[0]
+
+
+def _seg_m(p, a, b):
+    """metres from point p (lat, lon) to segment a-b ((lon, lat) pairs)"""
+    k = 111000; c = math.cos(math.radians(p[0]))
+    ax, ay, bx, by = (a[0] - p[1]) * k * c, (a[1] - p[0]) * k, (b[0] - p[1]) * k * c, (b[1] - p[0]) * k
+    dx, dy = bx - ax, by - ay; L = dx * dx + dy * dy
+    t = 0 if L == 0 else max(0, min(1, -(ax * dx + ay * dy) / L))
+    return math.hypot(ax + t * dx, ay + t * dy)
+
+
+def fetch_streets(points):
+    """nearest named road within STREET_M of each entrance -> {"lat,lon": name}"""
+    import pyarrow.compute as pc, pyarrow.fs as pfs, pyarrow.parquet as pq
+    s3 = pfs.S3FileSystem(anonymous=True, region='us-west-2')
+    rel = sorted(f.path.rsplit('/', 1)[-1] for f in s3.get_file_info(pfs.FileSelector('overturemaps-us-west-2/release/')) if f.type == pfs.FileType.Directory)[-1]
+    base = f'overturemaps-us-west-2/release/{rel}/theme=transportation/type=segment/'
+    grid = {}
+    for p in points: grid.setdefault((int(p[0] * 100), int(p[1] * 100)), []).append(p)
+    X0, X1 = min(p[1] for p in points) - 0.01, max(p[1] for p in points) + 0.01
+    Y0, Y1 = min(p[0] for p in points) - 0.01, max(p[0] for p in points) + 0.01
+    best = {}; t = time.time(); n = 0
+    for f in s3.get_file_info(pfs.FileSelector(base)):
+        if not f.path.endswith('.parquet'): continue
+        pf = pq.ParquetFile(f.path, filesystem=s3); md = pf.metadata
+        ix = {md.schema.column(i).path: i for i in range(md.num_columns)}
+        for r in range(md.num_row_groups):
+            g = md.row_group(r); st = lambda c: g.column(ix[c]).statistics
+            if st('bbox.xmin').min > X1 or st('bbox.xmax').max < X0 or st('bbox.ymin').min > Y1 or st('bbox.ymax').max < Y0: continue
+            tb = pf.read_row_group(r, columns=['subtype', 'names', 'geometry', 'bbox'])
+            tb = tb.filter(pc.and_(pc.equal(tb['subtype'], 'road'), pc.is_valid(pc.struct_field(tb['names'], 'primary'))))
+            for row in tb.select(['names', 'geometry', 'bbox']).to_pylist():
+                bb = row['bbox']; near = []
+                for gx in range(int((bb['ymin'] - 0.001) * 100), int((bb['ymax'] + 0.001) * 100) + 1):
+                    for gy in range(int((bb['xmin'] - 0.001) * 100), int((bb['xmax'] + 0.001) * 100) + 1):
+                        near += grid.get((gx, gy), [])
+                if not near: continue
+                name = clean_street(row['names']['primary'])
+                if not name or not re.search(r'[\u4e00-\u9fff]', name): continue
+                for line in _wkb_lines(row['geometry']):
+                    for p in near:
+                        d = min(_seg_m(p, line[i], line[i + 1]) for i in range(len(line) - 1)) if len(line) > 1 else 1e9
+                        if d <= STREET_M and d < best.get(p, (1e9,))[0]: best[p] = (d, name)
+                n += 1
+            del tb
+    json.dump({f'{p[0]:.6f},{p[1]:.6f}': v[1] for p, v in best.items()}, open(STREETS, 'w'), ensure_ascii=False)
+    print(f'streets: {len(best)} of {len(points)} entrances have a named road within {STREET_M} m ({n} roads, {time.time() - t:.0f} s)', flush=True)
+
+
+def stations():
+    import pack_meta as PM
+    D = json.load(open(os.path.join(SRC, 'data_region.json')))
+    return [s for s in D['stations'] if s.get('city') in PM.CITIES and s.get('kind') != 'rail' and s.get('ll') and not s.get('est')]
+
+
+def compute():
+    """{station id: [[letter, side, street_zh, street_py, lat, lon], …]} from the cached downloads"""
+    ST = stations(); byid = {s['id']: s for s in ST}
+    a = assign(read_entrances(), ST)
+    streets = json.load(open(STREETS)) if os.path.exists(STREETS) else {}
+    out = {}
+    for sid, es in sorted(a.items()):
+        if len(es) < 2: continue
+        rows = []
+        for e in es:
+            zh = clean_street(streets.get(f"{e['lat']:.6f},{e['lon']:.6f}", '')) or ''
+            rows.append([e['letter'], side(byid[sid]['ll'], (e['lat'], e['lon'])), zh, street_pinyin(zh) if zh else '', round(e['lat'], 6), round(e['lon'], 6)])
+        out[sid] = rows
+    return out
+
+
+def main():
+    mode = sys.argv[1] if len(sys.argv) > 1 else ''
+    if mode != '--cached':
+        fetch_entrances()
+        ST = stations(); pts = sorted({(e['lat'], e['lon']) for v in assign(read_entrances(), ST).values() for e in v})
+        fetch_streets(pts)
+    if mode == '--fetch-only': return
+    out = compute()
+    json.dump(out, open(OUT, 'w'), ensure_ascii=False, separators=(',', ':'))
+    by = {}
+    for s in stations(): by.setdefault(s['city'], [0, 0])[0] += 1
+    for sid in out: by[sid.split(':')[0]][1] += 1
+    print('  '.join(f'{c}:{v[1]}/{v[0]}' for c, v in sorted(by.items(), key=lambda x: -x[1][1] / x[1][0])))
+    print(f'{len(out)} stations with exits ({sum(len(v) for v in out.values())} exits), '
+          f'{sum(1 for v in out.values() for e in v if e[2])} with a street name -> source/exits_osm.json')
+
+
+if __name__ == '__main__':
+    main()
