@@ -64,18 +64,26 @@ apps fetch the new copy in the background.
 2. `python3 source/tools/add_city.py CODE`: downloads the lines and stations from Wikidata into
    `cities/CODE.json` (stations in order, loops and branches found, depots and unopened stations
    left out), fills missing positions from OpenStreetMap, and prints a report of anything doubtful:
-   long hops, stations placed by position, stations left out. Wikidata allows about one big query
-   a minute, so this takes a few minutes; `--cached` re-runs from the saved answers.
-3. Check the report against the official map. Corrections go in `pack_meta.CITIES[CODE]['fix']`
-   so they survive the next refresh.
+   long hops, stations left out, and `CHECK` lines wherever it had to guess (a station with no links
+   on the line, often a future interchange; a separate stretch joined on by position, which may not
+   be open). Queries go to QLever (a fast copy of Wikidata) and fall back to Wikidata's own service;
+   both limit how much one address may ask, so a city can take a few minutes. `--cached` re-runs
+   from the saved answers in `source/.cache/`.
+3. Check every `CHECK` line and long hop against the official map. Corrections go in
+   `pack_meta.CITIES[CODE]['fix']` so they survive the next refresh:
+   `drop`, `add`, `rename`, `skip` (a whole line), `seq` (a line's whole station order) and `'+'`
+   (extra lines, e.g. a branch or a separately run section). A line Wikidata has no stations for can
+   be filled with `seq`, taking positions from the OpenStreetMap extract (Tianjin Line 10).
 4. Add the city's settings to `pack_meta.CITIES` and its landmarks to `tools/places.py`.
-5. `python3 source/tools/build_region.py && python3 source/tools/build.py`, then
-   `node source/tools/packs.js` with the site served locally.
+5. `python3 source/tools/build_region.py && python3 source/tools/build.py`, then with the site
+   served locally (`python3 -m http.server 8765` from the repository root):
+   `node source/tools/citytrips.js CODE "from>to" …` plans trips with the real app and prints time,
+   changes, fare and lines; `node source/tools/packs.js` checks downloading.
 
 | File | What it is |
 |---|---|
 | `cities/<CODE>.json` | A city's lines from Wikidata (CC0), with the fetch report. |
-| `tools/city_wikidata.py`, `tools/osm_extract.py`, `tools/add_city.py`, `tools/city_catalog.py` | The steps above. |
+| `tools/city_wikidata.py`, `tools/osm_extract.py`, `tools/add_city.py`, `tools/city_catalog.py`, `tools/citytrips.js` | The steps above. |
 
 ## Updating the network
 

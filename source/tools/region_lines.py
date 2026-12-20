@@ -279,21 +279,38 @@ LINKS += [
 
 # ---------- cities made by tools/city_wikidata.py (source/cities/<CODE>.json) ----------
 # Fixes that must survive a fresh download live in pack_meta.CITIES[code]['fix']:
-#   {'LINE_ID': {'drop': [zh, …], 'add': [[after_zh, {'zh', 'en', 'll'}], …], 'rename': {zh: [new_zh, new_en]}, 'skip': True}}
+#   {'LINE_ID': {'drop': [zh, …], 'add': [[after_zh, {'zh', 'en', 'll'}], …], 'rename': {zh: [new_zh, new_en]}, 'skip': True,
+#                'seq': [zh or {'zh','en','ll'}, …]  (the whole station order, e.g. to take a branch out)},
+#    '+': {'NEW_ID': {'name', 'zh', 'from': LINE_ID (colour, kind), 'seq': [...]}}}   (extra lines, e.g. a branch)
+# A zh name in 'seq' can be any station of the city. A station listed twice in a row is kept once.
 import glob, json as _json, pack_meta as _PM
 _have = {m['city'] for m in METRO}
+def _dedup(st):
+    out = []
+    for s in st:
+        if not out or out[-1]['zh'] != s['zh']: out.append(s)
+    return out
 for _f in sorted(glob.glob(B + 'cities/*.json')):
-    _C = _json.load(open(_f)); _code = _C['code']
+    _C = _json.load(open(_f)); _code = _C.get('code')
     if _code in _have or _code not in _PM.CITIES: continue
     _fix = _PM.CITIES[_code].get('fix', {})
+    _pool = {}
+    for _l in _C['lines']:
+        for s in _l['st']: _pool.setdefault(s['zh'], s)
+    _seq = lambda q: [dict(_pool[z]) if isinstance(z, str) else dict(z) for z in q]
+    _byid = {l['id']: l for l in _C['lines']}
+    for _nid, _n in _fix.get('+', {}).items():
+        _src = _byid[_n['from']]
+        _C['lines'].append(dict(id=_nid, name=_n['name'], color=_n.get('color', _src['color']), st=_seq(_n['seq']),
+                                **{k: _src[k] for k in ('kind',) if k in _src}))
     for _l in _C['lines']:
         _x = _fix.get(_l['id'], {})
         if _x.get('skip'): continue
-        _st = [dict(s) for s in _l['st'] if s['zh'] not in _x.get('drop', ())]
+        _st = _seq(_x['seq']) if 'seq' in _x else [dict(s) for s in _l['st'] if s['zh'] not in _x.get('drop', ())]
         for _old, (_nz, _ne) in _x.get('rename', {}).items():
             for s in _st:
                 if s['zh'] == _old: s['zh'], s['en'] = _nz, _ne
         for _after, _new in _x.get('add', []):
             _st.insert([s['zh'] for s in _st].index(_after) + 1, dict(_new))
-        add(_code, _l['id'], _x.get('name', _l['name']), _x.get('color', _l['color']).lstrip('#'), _st,
+        add(_code, _l['id'], _x.get('name', _l['name']), _x.get('color', _l['color']).lstrip('#'), _dedup(_st),
             **{**{k: _l[k] for k in ('loop', 'note', 'kind') if k in _l}, **{k: _x[k] for k in ('note', 'kind') if k in _x}})

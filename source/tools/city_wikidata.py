@@ -34,15 +34,27 @@ def cached(name, fn):
     r = fn(); os.makedirs(os.path.dirname(f), exist_ok=True); json.dump(r, open(f, 'w')); return r
 
 
-def sparql(q, tries=4):
-    url = 'https://query.wikidata.org/sparql?' + urllib.parse.urlencode({'query': q, 'format': 'json'})
+PREFIXES = '''PREFIX wd: <http://www.wikidata.org/entity/> PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX p: <http://www.wikidata.org/prop/> PREFIX ps: <http://www.wikidata.org/prop/statement/>
+PREFIX pq: <http://www.wikidata.org/prop/qualifier/> PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+'''
+# QLever (a fast copy of Wikidata, updated about weekly) first; Wikidata's own service allows ~1 query a minute here.
+LAST = [None]
+ENDPOINTS = ['https://qlever.dev/api/wikidata', 'https://query.wikidata.org/sparql']
+
+
+def sparql(q, tries=5):
     for i in range(tries):
-        try:
-            req = urllib.request.Request(url, headers={'User-Agent': UA, 'Accept': 'application/sparql-results+json'})
-            return json.load(urllib.request.urlopen(req, timeout=120))['results']['bindings']
-        except Exception as e:
-            if i == tries - 1: raise
-            print('  Wikidata busy, waiting…', file=sys.stderr); time.sleep(65)
+        for ep in ENDPOINTS:
+            try:
+                url = ep + '?' + urllib.parse.urlencode({'query': PREFIXES + q})
+                req = urllib.request.Request(url, headers={'User-Agent': UA, 'Accept': 'application/sparql-results+json'})
+                r = json.load(urllib.request.urlopen(req, timeout=180))['results']['bindings']
+                LAST[0] = ep; return r
+            except Exception as e:
+                print(f'  {ep.split("/")[2]} busy ({str(e)[:60]})', file=sys.stderr)
+        if i == tries - 1: raise RuntimeError('no SPARQL service answered')
+        time.sleep(65)
 
 
 def hav(a, b):
@@ -125,6 +137,7 @@ DEPOT = re.compile(r'(车辆段|停车场|停车段|车场|基地|维修中心|�
 
 def order(nodes, adj, ll):
     """Return (paths, loop): main path first, then branches (each starting at its junction)."""
+    order.joins = []
     nodes = set(nodes)
     adj = {n: {m for m in adj.get(n, ()) if m in nodes and m != n} for n in nodes}
     for n in list(adj):
@@ -180,12 +193,12 @@ def order(nodes, adj, ll):
     # join stretches end to end, nearest ends first
     pieces.sort(key=len, reverse=True)
     path = pieces[0] if pieces else []
-    gaps = []
+    gaps, joins = [], []
     for p in pieces[1:]:
         if not all(x in ll for x in (path[0], path[-1], p[0], p[-1])): path += p; gaps.append(p[0]); continue
         opts = [(hav(ll[path[-1]], ll[p[0]]), path + p), (hav(ll[path[-1]], ll[p[-1]]), path + p[::-1]),
                 (hav(ll[p[-1]], ll[path[0]]), p + path), (hav(ll[p[0]], ll[path[0]]), p[::-1] + path)]
-        d, path = min(opts, key=lambda o: o[0]); gaps.append(p[0])
+        d, path = min(opts, key=lambda o: o[0]); gaps.append(p[0]); joins.append((p[0], p[-1], d))
     # stations with no links: slot in where they add the least distance
     for n in [n for n in nodes if not adj[n]]:
         if n not in ll or len(path) < 1: continue
@@ -194,7 +207,8 @@ def order(nodes, adj, ll):
             a = ll.get(path[i - 1]) if i > 0 else None; b = ll.get(path[i]) if i < len(path) else None
             cost = (hav(a, ll[n]) if a else 0) + (hav(ll[n], b) if b else 0) - (hav(a, b) if a and b else 0)
             if best is None or cost < best[0]: best = (cost, i)
-        path.insert(best[1], n); gaps.append(n)
+        path.insert(best[1], n); gaps.append(n); joins.append((n, n, best[0]))
+    order.joins = joins
     return [path] + branches, False, gaps
 
 
@@ -219,7 +233,7 @@ def main():
         if 'szh' in b: syszh = b['szh']['value']
     report = []
     def stq():
-        time.sleep(61)   # the query service allows about one heavy query a minute
+        if LAST[0] and 'wikidata.org' in LAST[0]: time.sleep(61)   # Wikidata's own service: about one heavy query a minute
         return sparql(ST_Q.format(s=sysq, zh=ZH.format('zh')))
     rows = cached(f'wd_{code}_stations.json', stq)
     S = {}
@@ -236,9 +250,10 @@ def main():
         if 'nb' in b: s['nb'].setdefault(q(b['line']), set()).add(q(b['nb']))
 
     def is_open(x):
-        if x['state'] & NOT_OPEN and OPEN not in x['state']: return False
         if x.get('open') and x['open'] > TODAY: return False
-        return True
+        if not x['state'] or OPEN in x['state']: return True
+        if x['state'] & NOT_OPEN: return False
+        return bool(x.get('open'))        # another state (planned, renamed, …): open only with a past opening date
     out, taken = [], set()
     for lq, L in sorted(lines.items(), key=lambda kv: (int(re.search(r'\d+', kv[1]['en'] or '') .group()) if re.search(r'\d+', kv[1]['en'] or '') else 999, kv[1]['en'] or '')):
         en, zh = line_names(L['en'], L['zh'][0] if L['zh'] else '', sysen, syszh)
@@ -250,10 +265,11 @@ def main():
         for s in allm:                                   # make links two-way
             for n in list(adj[s['qid']]):
                 if n in adj: adj[n].add(s['qid'])
-        for s in dropped:                                # join the neighbours of a station that isn't open
-            nb = [n for n in adj.pop(s['qid'], ()) if n in adj]
+        shut = {s['qid'] for s in dropped}
+        for s in dropped:   # a single station that isn't open yet: join its two neighbours. Two or more in a row are
+            nb = [n for n in adj.pop(s['qid'], ()) if n in adj]   # a stretch that isn't open, so leave the gap
             for n in nb: adj[n].discard(s['qid'])
-            if len(nb) == 2: adj[nb[0]].add(nb[1]); adj[nb[1]].add(nb[0])
+            if len(nb) == 2 and not (set(nb) & shut): adj[nb[0]].add(nb[1]); adj[nb[1]].add(nb[0])
         if len(mem) < 2: report.append(f'skip {en} ({zh}): {len(mem)} open stations'); continue
         for s in mem:
             if not s['zh']: report.append(f'{en}: {s["qid"]} has no Chinese name'); continue
@@ -267,6 +283,11 @@ def main():
         paths, loop, gaps = order([s['qid'] for s in mem], adj, ll)
         by = {s['qid']: s for s in mem}
         if gaps: report.append(f'{en}: placed by position, check order near ' + ', '.join(st_zh(by[g]['zh'][0]) for g in gaps))
+        for a, z, d in getattr(order, 'joins', []):
+            nm = lambda x: st_zh(by[x]['zh'][0])
+            ol = by[a].get('open') or ''
+            if a == z: report.append(f'  CHECK {en}: {nm(a)} has no links on this line' + (f' (opened {ol[:4]}: a future interchange?)' if ol and ol[:4] < (L.get('open') or '')[:4] else ''))
+            else: report.append(f'  CHECK {en}: separate stretch {nm(a)}…{nm(z)} joined on by position ({d:.1f} km): is it open, and is it this line?')
         if dropped: report.append(f'{en}: left out (not open) ' + ', '.join(st_zh(s['zh'][0]) if s['zh'] else s['qid'] for s in dropped))
         lid = short_id(code, en, zh, taken); taken.add(lid)
         for k, p in enumerate(paths):

@@ -547,14 +547,15 @@ function fareText(tr){
   for(const lg of tr.legs){if(!lg.line){if(lg.kind!=='walk')g=null;continue}const L=LN[lg.line],sys=FSYS(L);
     if(isRail(L)){parts.push({sys,v:railFare(lg)});g=null;continue}
     if(sys==='mobus'){parts.push({sys,v:'MOP 6'});g=null;continue}
-    if(g&&g.sys===sys){g.km+=legKm(lg);g.stops+=lg.idx.length-1;g.ids.push(L.id);g.end=L.st[lg.idx[lg.idx.length-1]]}
-    else{g={sys,km:legKm(lg),stops:lg.idx.length-1,ids:[L.id],start:L.st[lg.idx[0]],end:L.st[lg.idx[lg.idx.length-1]]};parts.push(g)}}
+    if(g&&g.sys===sys){g.km+=legKm(lg);g.stops+=lg.idx.length-1;g.ids.push(L.id);g.kms.push(legKm(lg));g.end=L.st[lg.idx[lg.idx.length-1]]}
+    else{g={sys,km:legKm(lg),kms:[legKm(lg)],stops:lg.idx.length-1,ids:[L.id],start:L.st[lg.idx[0]],end:L.st[lg.idx[lg.idx.length-1]]};parts.push(g)}}
   const NM={...Object.fromEntries(Object.keys(CM).map(k=>[k,CM[k].sys||(CITY[k]||k)+' metro'])),GZ:'Guangzhou/Foshan metro',SZ:'Shenzhen metro',DG:'Dongguan metro',HK:'MTR',MO:'Macau LRT',tram:'tram',rail:'train',ferry:'ferry',bus:'bridge bus',mobus:'Macau bus'};
   return parts.map(p=>{let v;
     if(['rail','ferry','bus','mobus'].includes(p.sys))v=p.v;else if(p.sys==='tram')v='¥2';
     else if(p.sys==='HK'){const border=['HK:羅湖','HK:落馬洲'].includes(p.start)||['HK:羅湖','HK:落馬洲'].includes(p.end);let h=p.ids.includes('HKAEL')?(p.km>20?115:70):Math.round(5+0.7*p.km);if(border)h=Math.max(h,40);v=`HK$${h}`}
     else if(p.sys==='MO')v=`MOP ${p.stops<=3?6:p.stops<=6?8:10}`;
-    else if(CM[p.sys]&&CM[p.sys].fare){const fn=CM[p.sys].farenote||{},ns=[...new Set(p.ids.filter(x=>fn[x]).map(x=>fn[x]))];v='¥'+tierFare(CM[p.sys].fare,p.km)+(ns.length?` (${ns.join('; ')})`:'')}
+    else if(CM[p.sys]&&CM[p.sys].fare){const fn=CM[p.sys].farenote||{},ns=[...new Set(p.ids.filter(x=>fn[x]).map(x=>fn[x]))],km=p.ids.reduce((s,x,i)=>s+(fn[x]?0:p.kms[i]),0);
+      v=ns.length&&p.ids.every(x=>fn[x])?ns.join('; '):'¥'+tierFare(CM[p.sys].fare,km)+(ns.length?` + ${ns.join('; ')}`:'')}
     else v=`¥${mscale(p.km)}${p.ids.some(x=>x==='GZ18'||x==='GZ22')?' (Lines 18/22 cost more)':''}`;
     return `${NM[p.sys]} ≈ ${v}`}).join(' · ')||'—';
 }
