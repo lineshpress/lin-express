@@ -13,7 +13,7 @@ Writes
 Station ids are shared: a railway station used by a city pack and by CNR is in both, and the
 app merges them by id.
 """
-import hashlib, json, os, shutil, sys
+import glob, hashlib, json, os, shutil, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import pack_meta as PM
 
@@ -49,6 +49,9 @@ def subset(ids, lines):
     return dict(stations=st, lines=lines, links=links, places=places, exits=exits)
 
 os.makedirs(os.path.join(ROOT, 'packs', 'maps'), exist_ok=True)
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from webp_maps import export     # city maps are published as WebP + a small preview; the JPEG masters stay in source/maps
+for f in glob.glob(os.path.join(ROOT, 'packs', 'maps', '*.jpg')): os.remove(f)
 index = dict(provinces={k: list(v) for k, v in PM.PROVINCES.items()}, cities={}, rail={}, names={},
              gaps=getattr(PM, 'GAPS', {}))   # known gaps, shown in the app (pack_meta.GAPS)
 
@@ -74,14 +77,16 @@ for c, meta in PM.CITIES.items():
     ids = [s['id'] for s in D['stations'] if s['city'] == c]
     pack = subset(ids, city_lines[c])
     m = {k: v for k, v in meta.items() if k not in ('map', 'fix', 'source', 'bbox')}
+    mx = None
     if meta.get('map'):
-        shutil.copy(os.path.join(SRC, 'maps', meta['map']['file']), os.path.join(ROOT, 'packs', 'maps', meta['map']['file']))
-        m['map'] = meta['map']
+        mx = export(os.path.join(SRC, 'maps', meta['map']['file']), os.path.join(ROOT, 'packs', 'maps'), meta['map']['file'].rsplit('.', 1)[0])
+        # the map's hash is part of the pack, so the pack version changes whenever its map does
+        m['map'] = dict(meta['map'], file=mx['file'], pre=mx['pre'], w=mx['w'], h=mx['h'], hash=mx['hash'])
     pack['meta'] = m
     v, kb = write(c, pack)
-    mkb = round(os.path.getsize(os.path.join(SRC, 'maps', meta['map']['file'])) / 1024) if meta.get('map') else 0
     index['cities'][c] = dict(en=meta['en'], zh=meta['zh'], prov=meta['prov'], v=v, kb=kb, n=len(ids),
-                              lines=len(city_lines[c]), **({'mapkb': mkb, 'map': meta['map']['file']} if mkb else {}))
+                              lines=len(city_lines[c]), **({'mapkb': mx['kb'] + mx['prekb'], 'map': mx['file'], 'pre': mx['pre'],
+                                                            'w': mx['w'], 'h': mx['h']} if mx else {}))
     index['names'][c] = names(pack, meta)
     print(f'{c}: {len(ids)} stations, {len(city_lines[c])} lines, {kb} KB')
 

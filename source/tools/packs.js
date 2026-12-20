@@ -15,6 +15,15 @@ const U=process.env.U||'http://localhost:8765/',D=process.argv[2]||'.';
  ok(JSON.stringify(await p.evaluate(()=>Object.keys(LX.HAVE).sort()))==='["CNR","WH"]','Wuhan + trains downloaded');
  ok((await p.inputValue('#to')).includes('江汉路'),'destination filled in after download');
  ok((await p.locator('#res').innerText()).includes('Wuhan metro'),'route to Wuhan planned');
+ const wm=await p.evaluate(()=>{const h=LX.HAVE.WH;return [h.mapBlob&&h.mapBlob.type,h.preBlob&&h.preBlob.type,h.preBlob&&h.preBlob.size,h.mapBlob&&h.mapBlob.size]});
+ ok(wm[0]==='image/webp'&&wm[1]==='image/webp'&&wm[2]>1000&&wm[3]>wm[2],'Wuhan map saved as WebP with a preview '+JSON.stringify(wm));
+ const om=await p.evaluate(()=>{const m=LX.OM.find(m=>m[0]==='WH');return m&&[m[4]&&m[4].slice(0,5),m[5],m[6]]});
+ ok(om&&om[0]==='blob:'&&om[1]>500&&om[2]>500,'Wuhan map entry has the saved preview and size '+JSON.stringify(om));
+ // a phone that saved Wuhan with the old JPEG map gets the WebP map and preview on its own
+ await p.evaluate(async()=>{const h=LX.HAVE.WH,o={...h,v:'old',mapBlob:new Blob([new Uint8Array(10)],{type:'image/jpeg'})};delete o.preBlob;await LX.IDB.put(o)});
+ await p.reload();await p.waitForTimeout(5500);
+ const mg=await p.evaluate(async()=>{const o=(await LX.IDB.all()).find(x=>x.id==='WH');return [o.v===LX.PKX.cities.WH.v,o.mapBlob.type,!!o.preBlob]});
+ ok(mg[0]&&mg[1]==='image/webp'&&mg[2],'old JPEG map replaced by WebP + preview '+JSON.stringify(mg));
  await p.click('#t-help');await p.click('[data-h=dl]');await p.waitForTimeout(200);await p.screenshot({path:D+'/pk_dl.png'});
  await Promise.all([p.waitForNavigation(),p.click('[data-rm=CNR]')]);await p.waitForTimeout(1000);
  await p.click('#t-route');await p.waitForTimeout(200);

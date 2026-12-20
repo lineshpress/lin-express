@@ -925,7 +925,9 @@ const pkName=id=>(PKX.cities[id]||PKX.rail[id]||{en:id}).en;
 async function readAll(r,on){if(!on||!r.body||!r.body.getReader)return r.blob();const rd=r.body.getReader(),parts=[];
   for(;;){const {done,value}=await rd.read();if(done)break;parts.push(value);on(value.length)}return new Blob(parts,{type:r.headers.get('content-type')||''})}
 async function fetchPack(id,on){const r=await fetch(PKURL+id+'.json',{cache:'no-store'});if(!r.ok)throw new Error('HTTP '+r.status);const p=JSON.parse(await (await readAll(r,on)).text());if(p.id!==id||!Array.isArray(p.stations))throw new Error('bad pack');
-  const mf=!NOMAP&&PKX.cities[id]&&PKX.cities[id].map;if(mf){try{const m=await fetch(PKURL+'maps/'+mf+'?v='+p.v);if(m.ok)p.mapBlob=await readAll(m,on)}catch(e){}}return p}
+  // the city's system map: a small preview (shown at once) and the full-size map, both WebP
+  const x=!NOMAP&&PKX.cities[id],img=async f=>{try{const m=await fetch(PKURL+'maps/'+f+'?v='+p.v);if(m.ok){const b=await readAll(m,on);return /\.webp$/.test(f)&&b.type!=='image/webp'?new Blob([b],{type:'image/webp'}):b}}catch(e){}};
+  if(x&&x.map){if(x.pre)p.preBlob=await img(x.pre);p.mapBlob=await img(x.map);if(!p.preBlob)delete p.preBlob;if(!p.mapBlob)delete p.mapBlob}return p}
 const pkKB=id=>{const x=PKX.cities[id]||PKX.rail[id]||{};return (x.kb||1)+(!NOMAP&&x.mapkb?x.mapkb:0)};
 function dlBar(msg,pct,err){let b=document.getElementById('dlbar');if(!b){b=document.createElement('div');b.id='dlbar';b.className='updbar dlbar';b.setAttribute('role','status');b.setAttribute('aria-live','polite');document.body.appendChild(b)}
   b.classList.toggle('err',!!err);b.innerHTML=`<span class="spin" aria-hidden="true"></span><span>${esc(msg)}</span>${pct!=null?`<span class="pct">${pct}%</span>`:''}`;b.hidden=false;clearTimeout(b.t);if(err)b.t=setTimeout(()=>b.hidden=true,5000)}
@@ -1284,7 +1286,8 @@ const OM=[['GZ','Guangzhou 广州','/*MAP_GZ*/','Guangzhou Metro network (includ
  ['MO','Macau 澳門','/*MAP_MO*/','Macau Light Rapid Transit: Taipa, Seac Pai Van and Hengqin lines. Map by Fei0316, Wikimedia Commons, CC BY-SA 4.0 — updated July 2025.']].filter(m=>!m[2].startsWith('/*'));
 // [code, name, full map, note, preview, width, height]: the preview shows at once, the full map replaces it
 const MAPINFO=/*MAPINFO*/{};OM.forEach(m=>{const i=MAPINFO[m[0]];if(i)m.push(i.pre,i.w,i.h)});
-for(const c in CM)if(CM[c].map)OM.push([c,`${CM[c].en} ${CM[c].zh}`,HAVE[c]&&HAVE[c].mapBlob?URL.createObjectURL(HAVE[c].mapBlob):PKURL+'maps/'+CM[c].map.file,CM[c].map.note]);
+for(const c in CM)if(CM[c].map){const mp=CM[c].map,h=HAVE[c]||{};
+  OM.push([c,`${CM[c].en} ${CM[c].zh}`,h.mapBlob?URL.createObjectURL(h.mapBlob):PKURL+'maps/'+mp.file,mp.note,h.preBlob?URL.createObjectURL(h.preBlob):mp.pre?PKURL+'maps/'+mp.pre:null,mp.w,mp.h])}
 const OMI={};OM.forEach(m=>OMI[m[0]]=m);
 const ov=document.getElementById('ov'),oimg=document.getElementById('oimg');let omCity='GZ',ot={x:0,y:0,s:1},onat=[1,1],omMin=1;
 function oApply(){oimg.style.width=onat[0]*ot.s+'px';oimg.style.height=onat[1]*ot.s+'px';oimg.style.transform=`translate(${ot.x}px,${ot.y}px)`}
@@ -1340,10 +1343,10 @@ const h0=location.hash.slice(1);if(tabs.includes(h0))switchTab(h0);
      if(g){if(g.matches('details'))g.open=true;g.scrollIntoView({block:'center'})}}}}
 delete document.documentElement.dataset.resume;
 if(MIG)setTimeout(()=>toast('Wuhan is now a separate download: it was added for you'),600);
-for(const p of Object.values(HAVE))if(NOMAP&&p.mapBlob){delete p.mapBlob;IDB.put(p).catch(()=>{})}
-if(navigator.onLine!==false){const old=Object.values(HAVE).filter(p=>{const x=PKX.cities[p.id]||PKX.rail[p.id];return x&&(x.v!==p.v||(!NOMAP&&x.map&&!p.mapBlob))});
+for(const p of Object.values(HAVE))if(NOMAP&&(p.mapBlob||p.preBlob)){delete p.mapBlob;delete p.preBlob;IDB.put(p).catch(()=>{})}
+if(navigator.onLine!==false){const old=Object.values(HAVE).filter(p=>{const x=PKX.cities[p.id]||PKX.rail[p.id];return x&&(x.v!==p.v||(!NOMAP&&x.map&&(!p.mapBlob||(x.pre&&!p.preBlob))))});
   if(old.length)setTimeout(async()=>{for(const p of old){try{await IDB.put(await fetchPack(p.id))}catch(e){}}},3000)}
-window.LX={search,trip,trips,ST,LN,G,stepsOf,fareText,viaText,D,PLACES,EXITS,placeExit,timeline,svcWarn,HAVE,PKX,IDB};
+window.LX={search,trip,trips,ST,LN,G,stepsOf,fareText,viaText,D,PLACES,EXITS,placeExit,timeline,svcWarn,HAVE,PKX,IDB,OM};
 })();
 </script>
 <div class="updbar" id="updbar" hidden><span>A new version of Lin Express is ready.</span><button type="button" class="btn" id="updgo">Update</button></div>
