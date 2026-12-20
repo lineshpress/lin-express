@@ -87,12 +87,24 @@ ST_Q = '''SELECT ?line ?st ?en ?zh ?zhl ?coord ?open ?state ?nb WHERE {{
 ZPREF = {'zh-cn': 0, 'zh-hans': 1, 'zh': 2}
 
 
+try:
+    from opencc import OpenCC; _T2S = OpenCC('t2s').convert         # pip install opencc-python-reimplemented
+except ImportError:
+    _T2S = None
+
+
+def simp(z):
+    """A plain 'zh' label can be in traditional characters (呼蘭路): use simplified, as the signs do."""
+    return ''.join(c if c == '乾' else _T2S(c) for c in z) if _T2S else z
+
+
 def pick_zh(cur, val, lang):
+    if lang == 'zh': val = simp(val)
     return (val, lang) if cur is None or ZPREF[lang] < ZPREF[cur[1]] else cur
 
 
 def st_zh(z):
-    z = re.sub(r'[（(].*?[）)]', '', z).strip()
+    z = simp(re.sub(r'[（(].*?[）)]', '', z).strip())   # some labels, even zh-cn ones, are in traditional characters
     return z if re.search(r'(火车|客运|汽车|高铁)站$', z) or len(z) <= 2 else re.sub(r'站$', '', z)
 
 
@@ -142,7 +154,7 @@ def order(nodes, adj, ll):
     adj = {n: {m for m in adj.get(n, ()) if m in nodes and m != n} for n in nodes}
     for n in list(adj):
         for m in adj[n]: adj[m].add(n)
-    linked = [n for n in nodes if adj[n]]
+    linked = sorted(n for n in nodes if adj[n])       # sorted everywhere: the same answer on every run
     # connected stretches
     comps, seen = [], set()
     for n in linked:
@@ -151,13 +163,13 @@ def order(nodes, adj, ll):
         seen.add(n)
         while stack:
             x = stack.pop(); c.append(x)
-            for y in adj[x]:
+            for y in sorted(adj[x]):
                 if y not in seen: seen.add(y); stack.append(y)
         comps.append(c)
     if len(comps) == 1 and all(len(adj[n]) == 2 for n in comps[0]) and len(comps[0]) > 3:
-        c = comps[0]; path = [c[0]]; prev = None
+        c = comps[0]; path = [min(c)]; prev = None
         while True:
-            nx = [y for y in adj[path[-1]] if y != prev]
+            nx = sorted(y for y in adj[path[-1]] if y != prev)
             if nx[0] == path[0] or len(path) > len(c): break
             prev = path[-1]; path.append(nx[0])
         return [path], True, []
@@ -165,23 +177,24 @@ def order(nodes, adj, ll):
     def far(start, allowed):
         dist = {start: 0}; par = {start: None}; queue = [start]
         for x in queue:
-            for y in adj[x]:
+            for y in sorted(adj[x]):
                 if y in allowed and y not in dist: dist[y] = dist[x] + 1; par[y] = x; queue.append(y)
-        end = max(dist, key=dist.get); p = [end]
+        end = max(sorted(dist), key=dist.get); p = [end]
         while par[p[-1]] is not None: p.append(par[p[-1]])
         return p
     pieces, branches = [], []
     for c in comps:
-        cs = set(c); a = far(c[0], cs)[0]; main = far(a, cs)[::-1]
+        cs = set(c); a = far(min(c), cs)[0]; main = far(a, cs)[::-1]
+        if main[0] > main[-1]: main = main[::-1]          # a fixed direction
         pieces.append(main)
         rest = cs - set(main)
         while rest:                                   # branches hang off the main path
-            first = next(iter(rest)); comp = {first}; stack = [first]
+            first = min(rest); comp = {first}; stack = [first]
             while stack:
                 x = stack.pop()
-                for y in adj[x]:
+                for y in sorted(adj[x]):
                     if y in rest and y not in comp: comp.add(y); stack.append(y)
-            att = [(m, y) for y in comp for m in adj[y] if m not in rest]
+            att = sorted((m, y) for y in comp for m in adj[y] if m not in rest)
             if not att: rest -= comp; continue
             j, start = att[0]
             br = far(start, comp)[::-1]               # from the station next to the junction outwards
@@ -191,7 +204,7 @@ def order(nodes, adj, ll):
                 continue
             branches.append([j] + br)
     # join stretches end to end, nearest ends first
-    pieces.sort(key=len, reverse=True)
+    pieces.sort(key=lambda p: (-len(p), p[0]))
     path = pieces[0] if pieces else []
     gaps, joins = [], []
     for p in pieces[1:]:
@@ -200,7 +213,7 @@ def order(nodes, adj, ll):
                 (hav(ll[p[-1]], ll[path[0]]), p + path), (hav(ll[p[0]], ll[path[0]]), p[::-1] + path)]
         d, path = min(opts, key=lambda o: o[0]); gaps.append(p[0]); joins.append((p[0], p[-1], d))
     # stations with no links: slot in where they add the least distance
-    for n in [n for n in nodes if not adj[n]]:
+    for n in sorted(n for n in nodes if not adj[n]):
         if n not in ll or len(path) < 1: continue
         best = None
         for i in range(len(path) + 1):
@@ -251,9 +264,8 @@ def main():
 
     def is_open(x):
         if x.get('open') and x['open'] > TODAY: return False
-        if not x['state'] or OPEN in x['state']: return True
-        if x['state'] & NOT_OPEN: return False
-        return bool(x.get('open'))        # another state (planned, renamed, …): open only with a past opening date
+        return not x['state'] or OPEN in x['state']   # any other state (under construction or reconstruction, built
+                                                       # but not in use, closed, decommissioned, …) is not open
     out, taken = [], set()
     for lq, L in sorted(lines.items(), key=lambda kv: (int(re.search(r'\d+', kv[1]['en'] or '') .group()) if re.search(r'\d+', kv[1]['en'] or '') else 999, kv[1]['en'] or '')):
         en, zh = line_names(L['en'], L['zh'][0] if L['zh'] else '', sysen, syszh)

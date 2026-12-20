@@ -52,7 +52,7 @@ CITIES['BJ'] = dict(
         'Ticket machines sell single tickets, and the 北京一卡通 Yikatong card works too. Airport express lines have their own fares.',
     tips={'BJ:3号航站楼': 'Capital Airport Express trains run Terminal 3 → Terminal 2 → Sanyuanqiao → Dongzhimen → Beixinqiao, then back.'},
     pop=[],
-    fix={'BJ1': {'drop': ['53号']}, 'BJBT': {'skip': True}, 'BJ3': {'drop': ['甘家口']},
+    fix={'BJ1': {'drop': ['53号']}, 'BJ17': {'add': [['红军营', '望京西']]}, 'BJBT': {'skip': True}, 'BJ3': {'drop': ['甘家口']},
          'BJT1': {'kind': 'tram'}, 'BJXJ': {'kind': 'tram'}},
     map=None,
 )
@@ -74,7 +74,7 @@ CITIES['SH'] = dict(
         'SH:虹桥火车站': 'Hongqiao railway station and Hongqiao Airport Terminal 2 are next to each other, one stop apart on Lines 2 and 10.',
     },
     pop=[['SH:人民广场', 'SH:迪士尼', 'People’s Square → Disneyland'], ['SH:虹桥火车站', 'SH:南京东路', 'Hongqiao station → the Bund']],
-    fix={'SH11': {'seq': ['嘉定北', '嘉定西', '白银路', '嘉定新城', '马陆', '陈翔路', '南翔', '桃浦新村', '武威路', '祁连山路', '李子园',
+    fix={'SH11': {'rename': {'陈翔路': ['陈翔公路', 'Chenxiang Highway']}, 'seq': ['嘉定北', '嘉定西', '白银路', '嘉定新城', '马陆', '陈翔路', '南翔', '桃浦新村', '武威路', '祁连山路', '李子园',
                           '上海西站', '真如', '枫桥路', '曹杨路', '隆德路', '江苏路', '交通大学', '徐家汇', '上海游泳馆', '龙华', '云锦路',
                           '龙耀路', '东方体育中心', '三林', '三林东', '浦三路', '康恒路', '御桥', '罗山路', '秀沿路', '康新公路', '迪士尼']},
          '+': {'SH11B': dict(name='Line 11 (branch to Huaqiao)', **{'from': 'SH11'}, seq=[
@@ -89,16 +89,22 @@ CITIES['CQ'] = dict(
     hours=[6.5, 22.5],
     speed={'CQ2': 30, 'CQ3': 34, 'CQ4': 50, 'CQ6': 45, 'CQ10': 50, 'CQ15': 55, 'CQSJT': 65, 'CQSJTB': 60, 'CQGB': 45, 'CQ18': 45},
     ab={'CQH': 'L', 'CQSJT': 'BT', 'CQSJTB': 'JT', 'CQGB': '6G'},
-    zhn={'CQH': '环线', 'CQSJT': '璧铜线', 'CQSJTB': '江跳线', 'CQGB': '国博线', 'CQ6B': '6号线支线'},
+    zhn={'CQH': '环线', 'CQSJT': '璧铜线', 'CQSJTB': '江跳线', 'CQGB': '国博线', 'CQ6B': '6号线支线', 'CQ3B': '3号线空港支线'},
     pay='In Alipay or WeChat, search <b>重庆轨道交通</b> (or use the 渝畅行 app) for the Chongqing ride code (乘车码). '
         'Ticket machines sell single tickets, and the 重庆畅通卡 transport card works too.',
     tips={'CQ:李子坝': 'Line 2 runs through a residential building here. The free viewing platform is at street level below the station: '
                       'leave by the exit for 李子坝观景平台.'},
     pop=[['CQ:江北机场T3航站楼', 'CQ:小什字', 'Airport → Hongyadong'], ['CQ:重庆北站南广场', 'CQ:李子坝', 'Chongqing North → Liziba']],
-    fix={'CQ9': {'drop': ['嘉华轨道专用桥']}, 'CQ15': {'drop': ['双碑', '陈家桥', '大学城']}, 'CQ18': {'drop': ['小什字', '七星岗']},
+    fix={'CQ3': {'note': 'Monorail.', 'seq': ['鱼洞', '金竹', '鱼胡路', '学堂湾', '大山村', '花溪', '岔路口', '九公里', '麒龙', '八公里', '重庆交通大学', '六公里',
+                         '重庆工商大学', '四公里', '南坪', '工贸', '铜元局', '两路口', '牛角沱', '华新街', '观音桥', '红旗河沟', '嘉州路',
+                         '郑家院子', '唐家院子', '狮子坪', '重庆北站南广场', '龙头寺', '童家院子', '金渝', '金童路', '鸳鸯', '园博园', '翠云',
+                         '长福路', '回兴', '双龙', '碧津', '江北机场T2航站楼']},
+         '+': {'CQ3B': dict(name='Line 3 airport branch', **{'from': 'CQ3'}, seq=['碧津', '双凤桥', '空港广场', '高堡湖', '观月路', '莲花', '举人坝'])},
+         'CQ10': {'drop': ['南坪']},   # OpenStreetMap's Line 10 has no stop here (built but not opened?); Wikidata lists one
+         'CQ9': {'drop': ['嘉华轨道专用桥']}, 'CQ15': {'drop': ['双碑', '陈家桥', '大学城']}, 'CQ18': {'drop': ['小什字', '七星岗']},
          'CQZKC': {'skip': True}, 'CQ10B': {'skip': True},
          'CQ2': {'note': 'Monorail. Between 牛角沱 and 佛图关 the train passes through a residential building at 李子坝.'},
-         'CQ3': {'note': 'Monorail.'},
+         'CQ3B': {'note': 'Monorail. Change at 碧津 for the main line and the airport.'},
          'CQGB': {'name': 'Line 6 Expo branch'}},
     map=None,
 )

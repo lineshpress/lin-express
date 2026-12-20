@@ -10,6 +10,11 @@ import json, math, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import region_lines as RL
 import pack_meta as PM
+import ast as _ast
+for _n in _ast.walk(_ast.parse(open(PM.__file__).read())):   # a repeated key in a dict silently drops the first value
+    if isinstance(_n, _ast.Dict):
+        _ks = [k.value for k in _n.keys if isinstance(k, _ast.Constant)]
+        if len(_ks) != len(set(_ks)): sys.exit(f'pack_meta.py line {_n.lineno}: key used twice: {sorted({k for k in _ks if _ks.count(k) > 1})}')
 import coords_region as CR
 from pypinyin import lazy_pinyin
 

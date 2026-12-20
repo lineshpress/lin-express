@@ -2,7 +2,7 @@
 'base/infrastructure' transit extract on its public S3 bucket (no API key; about a minute).
 
   python3 source/tools/osm_extract.py NAME MIN_LON MIN_LAT MAX_LON MAX_LAT
-  -> source/.cache/osm_NAME.json  [{class, name, lat, lon}, …]   (not committed)
+  -> source/.cache/osm_NAME.json  [{class, name, lat, lon, osm}, …]   (not committed; osm = 'n123' / 'w456')
 
 Used by city_wikidata.py (--osm) and coords_osm.py to place stations Wikidata/Wikipedia have no
 position for. Data © OpenStreetMap contributors, ODbL. Needs: pip install pyarrow
@@ -33,11 +33,13 @@ def main():
             g = md.row_group(r); st = lambda n: g.column(ix[n]).statistics
             if st('bbox.xmin').min <= X1 and st('bbox.xmax').max >= X0 and st('bbox.ymin').min <= Y1 and st('bbox.ymax').max >= Y0: rgs.append(r)
         if not rgs: continue
-        for row in pf.read_row_groups(rgs, columns=['subtype', 'class', 'names', 'bbox']).to_pylist():
+        for row in pf.read_row_groups(rgs, columns=['subtype', 'class', 'names', 'bbox', 'sources']).to_pylist():
             bb = row['bbox']
             if row['subtype'] == 'transit' and row['class'] in KEEP and X0 <= bb['xmin'] <= X1 and Y0 <= bb['ymin'] <= Y1:
                 n = row['names'] or {}
-                out.append({'class': row['class'], 'name': n.get('primary'), 'lat': round((bb['ymin'] + bb['ymax']) / 2, 6), 'lon': round((bb['xmin'] + bb['xmax']) / 2, 6)})
+                rid = next((s['record_id'] for s in row['sources'] or [] if s.get('dataset') == 'OpenStreetMap' and s.get('record_id')), '')
+                out.append({'class': row['class'], 'name': n.get('primary'), 'lat': round((bb['ymin'] + bb['ymax']) / 2, 6), 'lon': round((bb['xmin'] + bb['xmax']) / 2, 6),
+                            'osm': rid.split('@')[0]})
     os.makedirs(os.path.join(SRC, '.cache'), exist_ok=True)
     json.dump(out, open(os.path.join(SRC, '.cache', f'osm_{name}.json'), 'w'), ensure_ascii=False)
     print(f'{len(out)} stops in {time.time() - t:.0f} s -> source/.cache/osm_{name}.json')

@@ -69,7 +69,13 @@ apps fetch the new copy in the background.
    be open). Queries go to QLever (a fast copy of Wikidata) and fall back to Wikidata's own service;
    both limit how much one address may ask, so a city can take a few minutes. `--cached` re-runs
    from the saved answers in `source/.cache/`.
-3. Check every `CHECK` line and long hop against the official map. Corrections go in
+   Then it compares every line with OpenStreetMap's routes (`tools/osm_check.py`): stations only one
+   side has, neighbours that aren't neighbours on OSM, and OSM lines we don't have. Run
+   `python3 source/tools/osm_routes.py` once first (about 10 minutes): it reads the metro routes from the
+   weekly OpenStreetMap planet file on AWS's public data registry without downloading the whole file.
+   Where the two disagree, OSM is often the one that's out of date (lines opened in the last year), so
+   check the dates in the Wikidata answers; a station OSM's complete route skips is a warning sign.
+3. Check every `CHECK` line, long hop and OSM difference against the official map. Corrections go in
    `pack_meta.CITIES[CODE]['fix']` so they survive the next refresh:
    `drop`, `add`, `rename`, `skip` (a whole line), `seq` (a line's whole station order) and `'+'`
    (extra lines, e.g. a branch or a separately run section). A line Wikidata has no stations for can
@@ -83,7 +89,7 @@ apps fetch the new copy in the background.
 | File | What it is |
 |---|---|
 | `cities/<CODE>.json` | A city's lines from Wikidata (CC0), with the fetch report. |
-| `tools/city_wikidata.py`, `tools/osm_extract.py`, `tools/add_city.py`, `tools/city_catalog.py`, `tools/citytrips.js` | The steps above. |
+| `tools/city_wikidata.py`, `tools/osm_extract.py`, `tools/osm_routes.py`, `tools/osm_check.py`, `tools/add_city.py`, `tools/city_catalog.py`, `tools/citytrips.js` | The steps above. Python needs `pip install pyarrow pypinyin opencc-python-reimplemented`. |
 
 ## Updating the network
 

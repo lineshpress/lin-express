@@ -279,7 +279,7 @@ LINKS += [
 
 # ---------- cities made by tools/city_wikidata.py (source/cities/<CODE>.json) ----------
 # Fixes that must survive a fresh download live in pack_meta.CITIES[code]['fix']:
-#   {'LINE_ID': {'drop': [zh, …], 'add': [[after_zh, {'zh', 'en', 'll'}], …], 'rename': {zh: [new_zh, new_en]}, 'skip': True,
+#   {'LINE_ID': {'drop': [zh, …], 'add': [[after_zh, {'zh', 'en', 'll'} or a zh name of the city], …], 'rename': {zh: [new_zh, new_en]}, 'skip': True,
 #                'seq': [zh or {'zh','en','ll'}, …]  (the whole station order, e.g. to take a branch out)},
 #    '+': {'NEW_ID': {'name', 'zh', 'from': LINE_ID (colour, kind), 'seq': [...]}}}   (extra lines, e.g. a branch)
 # A zh name in 'seq' can be any station of the city. A station listed twice in a row is kept once.
@@ -311,6 +311,6 @@ for _f in sorted(glob.glob(B + 'cities/*.json')):
             for s in _st:
                 if s['zh'] == _old: s['zh'], s['en'] = _nz, _ne
         for _after, _new in _x.get('add', []):
-            _st.insert([s['zh'] for s in _st].index(_after) + 1, dict(_new))
+            _st.insert([s['zh'] for s in _st].index(_after) + 1, dict(_pool[_new]) if isinstance(_new, str) else dict(_new))
         add(_code, _l['id'], _x.get('name', _l['name']), _x.get('color', _l['color']).lstrip('#'), _dedup(_st),
             **{**{k: _l[k] for k in ('loop', 'note', 'kind') if k in _l}, **{k: _x[k] for k in ('note', 'kind') if k in _x}})
