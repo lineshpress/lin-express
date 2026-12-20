@@ -59,8 +59,7 @@ def fetch():
     f = os.path.join(CACHE, 'update_boxes.json'); json.dump(boxes(), open(f, 'w'))
     run(os.path.join(T, 'osm_extract.py'), '--boxes', f)
     print('3/4 station exits and places (OpenStreetMap entrances, Wikidata)…', flush=True)
-    run(os.path.join(T, 'osm_exits.py'), '--fetch-only')
-    run(os.path.join(T, 'wd_places.py'), '--fetch-only')
+    fetch_exits_places()
     print('4/4 Rail Map Painter gallery…', flush=True)
     g = ['git', '-c', 'gc.auto=0', '-c', 'maintenance.auto=0']
     if os.path.isdir(os.path.join(GALLERY, '.git')):
@@ -105,6 +104,19 @@ def gallery_maps():
 
 WORDS = {'route': 'OSM has a line we don’t have', 'also': 'OSM has a station we don’t have', 'only': 'We have a station OSM doesn’t',
          'order': 'Not next to each other on OSM (a new station in between?)', 'nomatch': 'No OSM route matches our line'}
+
+
+EXITS_FAILED = []
+
+
+def fetch_exits_places():
+    """download exits and places; a failure is noted in the report and the rest of the check carries on"""
+    for f in ('osm_exits.py', 'wd_places.py'):
+        try:
+            run(os.path.join(T, f), '--fetch-only')
+        except Exception as ex:
+            print(f'  {f} failed ({ex}); the last downloads are kept', flush=True); EXITS_FAILED.append(f)
+    return not EXITS_FAILED
 
 
 def exits_places():
@@ -171,6 +183,8 @@ def main():
         body += [f'- New in the gallery: {now["maps"][g]["en"]} ({g})' for g in fresh]
         body.append('')
     xc, pa, pg = exits_places()
+    if EXITS_FAILED:
+        body += ['## Station exits and places', f'- Download failed ({", ".join(EXITS_FAILED)}); the last downloads were used. Try again next month.', '']
     if xc or pa or pg:
         body += ['## Station exits and places', f'- {xc} station(s) would get different exits, {pa} place(s) would be added and {pg} left out.',
                  '- To apply: `python3 source/tools/osm_exits.py --cached` and `python3 source/tools/wd_places.py --cached`, then build and test.', '']

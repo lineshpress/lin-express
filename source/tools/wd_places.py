@@ -27,6 +27,7 @@ ROOTS = [('Q33506', 'museum'), ('Q3918', 'university'), ('Q16917', 'hospital'), 
          ('Q24354', 'theatre'), ('Q24398318', 'temple'), ('Q16560', 'palace'), ('Q82117', 'city gate'),
          ('Q839954', 'historic site'), ('Q174782', 'square'), ('Q12518', 'tower'), ('Q22698', 'park'), ('Q570116', 'sight')]
 KIND = dict(ROOTS)
+SKIP = {'Q197889'}     # not places a visitor can go to: Zhongnanhai (government compound)
 
 
 def metres(a, b):
@@ -34,43 +35,103 @@ def metres(a, b):
     return math.hypot((a[0] - b[0]) * k, (a[1] - b[1]) * k * math.cos(math.radians(a[0])))
 
 
-def pick_places(items, stations, exits, curated, n):
-    """[[en, zh, station id, words, exit, None, metres], …] for one city (stations = that city's stations)"""
-    ens = {str(c[0]).lower() for c in curated}; zhs = {c[1] for c in curated}
-    seen_zh, seen_en, out = set(), set(), []
+try:
+    from opencc import OpenCC
+    _T2S = OpenCC('t2s').convert
+except ImportError:      # without it traditional labels stay as they are
+    _T2S = lambda z: z
+
+
+def simplified(zh):
+    """Wikidata's plain 'zh' label is often traditional: 金沙遺址博物館 -> 金沙遗址博物馆 (乾 kept: 乾清宫, not 干清宫)"""
+    t = _T2S(zh)
+    return ''.join(o if o == '乾' else n for o, n in zip(zh, t)) if len(t) == len(zh) else t
+
+
+def _norm_zh(zh, czh):
+    z = re.sub(r'[（(【\[].*?[）)】\]]', '', simplified(zh or ''))
+    if czh: z = re.sub(f'^{re.escape(czh)}市?', '', z)
+    return re.sub(r'[\W_·]', '', z)
+
+
+def _norm_en(en, cen):
+    e = re.sub(r'\(.*?\)', '', (en or '').lower()).replace('’', "'").replace("'", '')
+    if cen:
+        c = re.escape(cen.lower().replace("'", ''))
+        e = re.sub(rf'\b(of|in)\s+{c}\b|,\s*{c}\b|^{c}\s+', ' ', e)
+    return re.sub(r'[^a-z0-9]', '', re.sub(r'^\s*the\s+', '', e))
+
+
+def same_place(a, b, city=None):
+    """a and b are (en, zh); the same place with the city's name, brackets, punctuation or traditional characters added"""
+    cen, czh = city or ('', '')
+    na, nb = _norm_en(a[0], cen), _norm_en(b[0], cen)
+    za, zb = _norm_zh(a[1], czh), _norm_zh(b[1], czh)
+    return bool(na and na == nb) or bool(za and za == zb)
+
+
+def not_a_place(it, links):
+    """a wiki category; a hospital or university that closed or is a former one; an old
+    city (a settlement that is gone or only a historic site); a ride inside a park; a part of a better-known place in the list (a hall of the
+    Forbidden City). links = {qid: Wikipedia articles} of the city's items. Wikidata's 'gone' and 'settlement' alone
+    are not trusted: Old Summer Palace is 'dissolved', Olympic Green a 'settlement'"""
+    en, zh = it.get('en') or '', it.get('zh') or ''
+    if it.get('qid') in SKIP or en.startswith('Category:') or (it.get('ride') and it.get('parents')): return True
+    if it.get('settle') and (it.get('gone') or it.get('kind') == 'historic site'): return True
+    if any(q not in SKIP and links.get(q, -1) > it['links'] for q in it.get('parents') or []): return True
+    if it.get('kind') in ('hospital', 'university'):
+        return bool(it.get('gone') or re.match(r'(?i)(the )?former ', en) or '旧址' in simplified(zh))
+    return False
+
+
+def pick_places(items, stations, exits, curated, n, city=None):
+    """[[en, zh, station id, words, exit, None, metres], …] for one city (stations = that city's stations, city = (en, zh));
+    hand-written places of the same city win"""
+    code = stations[0]['id'].split(':')[0] + ':' if stations else ''
+    cur = [(c[0], c[1]) for c in curated if str(c[2]).startswith(code)]
+    qids = {i['qid']: i['links'] for i in items}
+    seen, out = [], []
     for it in sorted(items, key=lambda x: -x['links']):
-        en, zh = (it.get('en') or '').strip(), (it.get('zh') or '').strip()
+        en, zh = (it.get('en') or '').strip(), simplified((it.get('zh') or '').strip())
         if not en or not zh or en == zh or re.fullmatch(r'Q\d+', en) or not re.search('[A-Za-z]', en): continue
-        if en.lower() in ens or zh in zhs or zh in seen_zh or en.lower() in seen_en: continue
+        if not_a_place(it, qids): continue
+        if any(same_place((en, zh), c, city) for c in cur + seen): continue
         if re.search(r'(?i)\bstation\b', en) or zh.endswith('站'): continue      # stations are in the app already
         p = (it['lat'], it['lon'])
         d, s = min(((metres(p, s['ll']), s) for s in stations), key=lambda x: x[0], default=(1e9, None))
         if d > MAX_M: continue
         ex = exits.get(s['id'])
         letter = min(ex, key=lambda e: metres(p, (e[4], e[5])))[0] if ex else None
-        m = int(round(d / 50) * 50) if d < 1000 else int(round(d / 100) * 100)
-        seen_zh.add(zh); seen_en.add(en.lower())
-        out.append([en, zh, s['id'], it.get('kind') or 'sight', letter, None, m])
+        seen.append((en, zh))
+        out.append([en, zh, s['id'], it.get('kind') or 'sight', letter, None, rnd(d)])
         if len(out) >= n: break
     return out
 
 
-def enrich(items, stations, exits, curated):
-    """hand-written places (places.py) at these stations get the walk, the exit (unless they name one) and Wikidata's
-    English name as a search word, from the matching Wikidata place: {"en|station": [exit, metres, extra words]}"""
+def rnd(d):
+    return int(round(d / 50) * 50) if d < 1000 else int(round(d / 100) * 100)
+
+
+def enrich(items, stations, exits, curated, city=None):
+    """hand-written places (places.py) at these stations get Wikidata's English name as a search word from the matching
+    Wikidata place, and, when that place is well known (3+ articles) and within 800 m, the walk and the exit (unless they
+    name one): {"en|station": [exit, metres or None, extra words]}"""
     out = {}
     for c in curated:
         en, zh, sid = c[0], c[1], c[2]
         if sid not in stations: continue
-        hits = [i for i in items if i.get('zh') == zh or (i.get('en') or '').lower() == en.lower()]
+        hits = [i for i in items if same_place((i.get('en'), i.get('zh')), (en, zh), city)]
         if not hits: continue
         it = max(hits, key=lambda i: i['links']); p = (it['lat'], it['lon'])
         d = metres(p, stations[sid]['ll'])
         if d > MAX_M: continue
+        strong = it['links'] >= 3 and d <= 800     # a human chose the station: a far or little-known match is likely bad data
         ex = exits.get(sid)
-        letter = c[4] if len(c) > 4 and c[4] else (min(ex, key=lambda e: metres(p, (e[4], e[5])))[0] if ex else None)
-        alias = it['en'].lower() if it.get('en') and it['en'].lower() != en.lower() else ''
-        out[f'{en}|{sid}'] = [letter, int(round(d / 50) * 50) if d < 1000 else int(round(d / 100) * 100), alias]
+        own = c[4] if len(c) > 4 and c[4] else None
+        letter = own or (min(ex, key=lambda e: metres(p, (e[4], e[5])))[0] if ex and strong else None)
+        alias = it['en'].lower() if it.get('en') and _norm_en(it['en'], '') != _norm_en(en, '') else ''
+        if not strong and not alias: continue
+        out[f'{en}|{sid}'] = [letter, rnd(d) if strong else None, alias]
     return out
 
 
@@ -106,6 +167,39 @@ def ask(code, box, depth=0):
             print(f'  {code}: {ex}; waiting {wait} s', flush=True); time.sleep(wait)
 
 
+def flag_query(qids):
+    return f'''SELECT ?i (SAMPLE(?g) AS ?gone) (SAMPLE(?s) AS ?settle) (SAMPLE(?r) AS ?ride)
+       (GROUP_CONCAT(DISTINCT STRAFTER(STR(?p), "entity/")) AS ?parents) WHERE {{
+  VALUES ?i {{ {' '.join('wd:' + q for q in qids)} }}
+  OPTIONAL {{ ?i wdt:P576|wdt:P3999 ?g }}
+  OPTIONAL {{ ?i wdt:P31/wdt:P279* wd:Q486972 . BIND(1 AS ?s) }}
+  OPTIONAL {{ ?i wdt:P31/wdt:P279* wd:Q1144661 . BIND(1 AS ?r) }}
+  OPTIONAL {{ ?i wdt:P361+ ?p }}
+}} GROUP BY ?i'''
+
+
+def add_flags(code, items):
+    """mark items closed or dissolved (gone), settlements such as old cities (settle), rides (ride), and what they are part of"""
+    for k in range(0, len(items), 200):
+        part = items[k:k + 200]
+        u = 'https://query.wikidata.org/sparql'
+        for i in range(4):
+            try:
+                req = urllib.request.Request(u, data=urllib.parse.urlencode({'query': flag_query([x['qid'] for x in part]), 'format': 'json'}).encode(),
+                                             headers={'User-Agent': UA})
+                rows = json.load(urllib.request.urlopen(req, timeout=120))['results']['bindings']; break
+            except Exception as ex:
+                if i == 3: raise
+                wait = int(getattr(ex, 'headers', {}).get('Retry-After', 0) or 0) or 20 * (i + 1)
+                print(f'  {code}: {ex}; waiting {wait} s', flush=True); time.sleep(wait)
+        got = {r['i']['value'].rsplit('/', 1)[-1]: r for r in rows}
+        for x in part:
+            r = got.get(x['qid'], {}); v = lambda k: r[k]['value'] if k in r else ''
+            x['gone'], x['settle'], x['ride'] = bool(v('gone')), bool(v('settle')), bool(v('ride'))
+            x['parents'] = v('parents').split()
+    return items
+
+
 def fetch(code, box):
     items, seen = [], set()
     d = {'results': {'bindings': [r for r in ask(code, box) if not (r['i']['value'] in seen or seen.add(r['i']['value']))]}}
@@ -117,6 +211,7 @@ def fetch(code, box):
         kind = next((w for q, w in ROOTS if q in rs), 'sight')
         items.append({'qid': v('i').rsplit('/', 1)[-1], 'en': v('en'), 'zh': v('zhh') or v('zhc') or v('zh'),
                       'lat': float(m.group(2)), 'lon': float(m.group(1)), 'links': int(v('links') or 0), 'kind': kind})
+    add_flags(code, items)
     json.dump(items, open(os.path.join(CACHE, f'wd_places_{code}.json'), 'w'), ensure_ascii=False)
     return items
 
@@ -125,17 +220,22 @@ def compute():
     import pack_meta as PM, places as PL
     D = json.load(open(os.path.join(SRC, 'data_region.json')))
     ex = json.load(open(os.path.join(SRC, 'exits_osm.json'))) if os.path.exists(os.path.join(SRC, 'exits_osm.json')) else {}
+    prev = json.load(open(OUT)) if os.path.exists(OUT) else {'places': [], 'enrich': {}}
     out, counts, more = [], {}, {}
     for c in PM.CITIES:
         f = os.path.join(CACHE, f'wd_places_{c}.json')
-        if not os.path.exists(f): continue
+        if not os.path.exists(f):      # not downloaded (a fresh copy, or Wikidata failed): keep this city's places
+            mine = lambda sid: sid.startswith(c + ':')
+            kept = [p for p in prev['places'] if mine(p[2])]
+            out += kept; counts[c] = len(kept); more.update({k: v for k, v in prev['enrich'].items() if mine(k.split('|')[-1])})
+            continue
         st = [s for s in D['stations'] if s.get('city') == c and s.get('kind') != 'rail' and s.get('ll') and not s.get('est')]
         n = max(20, min(80, round(len(st) / 5)))
         city = PM.CITIES[c]   # the city itself (Wikidata gives it a position and an ancient-capital class) is not a place
         items = [i for i in json.load(open(f)) if i['zh'] not in (city['zh'], city['zh'] + '市') and i['en'] != city['en']]
-        got = pick_places(items, st, ex, PL.PLACES, n)
+        got = pick_places(items, st, ex, PL.PLACES, n, (city['en'], city['zh']))
         counts[c] = len(got); out += got
-        more.update(enrich(items, {s['id']: s for s in st}, ex, PL.PLACES))
+        more.update(enrich(items, {s['id']: s for s in st}, ex, PL.PLACES, (city['en'], city['zh'])))
     return out, counts, more
 
 
@@ -147,7 +247,13 @@ def main():
         boxes = UC.boxes()
         for c in PM.CITIES:
             f = os.path.join(CACHE, f'wd_places_{c}.json')
-            if c not in boxes or (os.path.exists(f) and time.time() - os.path.getmtime(f) < 12 * 3600): continue   # fetched today
+            if os.path.exists(f) and time.time() - os.path.getmtime(f) < 12 * 3600:      # fetched today
+                items = json.load(open(f))
+                if items and 'parents' not in items[0]:     # downloaded before the flags were asked for
+                    try: json.dump(add_flags(c, items), open(f, 'w'), ensure_ascii=False); print(f'{c}: flags added', flush=True)
+                    except Exception as ex: print(f'{c}: flags FAILED ({ex})', flush=True)
+                continue
+            if c not in boxes: continue
             try:
                 items = fetch(c, boxes[c]); print(f'{c}: {len(items)} candidates', flush=True)
             except Exception as ex:

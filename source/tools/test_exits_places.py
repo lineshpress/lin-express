@@ -75,4 +75,62 @@ cur = [('Giant Wild Goose Pagoda', '大雁塔', 'XA:大雁塔', 'big goose'), ('
 got = enrich([item('Big Wild Goose Pagoda', '大雁塔', 600, 0), item('Bell Tower of Xian', '钟楼', -150, 0), item('Far', '无处', 2000, 0)], {X['id']: X}, EX, cur)
 # [exit, metres, Wikidata's English name when it differs (an extra search word)]
 assert got == {'Giant Wild Goose Pagoda|XA:大雁塔': ['A', 600, 'big wild goose pagoda'], 'Bell Tower|XA:大雁塔': ['B', 150, 'bell tower of xian']}, got
+# ---------- final review fixes ----------
+import json, tempfile, subprocess
+from wd_places import same_place
+def at(base, en, zh, links=10, kind='sight', **kw):
+    d = item(en, zh, 100, 0, links, kind, base); d.update(kw); return d
+# 1. a hand-written place is the same place as a Wikidata one with the city name, brackets or punctuation added — in its own city only
+assert same_place(('Saint Sophia Cathedral in Harbin', '哈尔滨圣索菲亚大教堂'), ('Saint Sophia Cathedral', '圣索菲亚教堂'), ('Harbin', '哈尔滨'))
+assert same_place(("Bell Tower of Xi'an", '西安钟楼'), ('Bell Tower', '钟楼'), ("Xi'an", '西安'))
+assert same_place(('Forbidden City', '故宫'), ('Forbidden City (Palace Museum)', '故宫博物院'), ('Beijing', '北京'))
+assert same_place(('Nanchan Temple', '南禪寺'), ('Nanchan Si', '南禅寺'), ('Wuxi', '无锡'))
+assert same_place(('Workers Stadium', '工人体育场'), ("Workers' Stadium", '北京工人体育场'), ('Beijing', '北京'))
+assert not same_place(('Bund Art Museum', '外滩美术馆'), ('The Bund', '外滩'), ('Shanghai', '上海'))
+assert not same_place(('Zhongshan Park', '中山公园'), ("People's Park", '人民公园'), ('Shanghai', '上海'))
+NJS = {'id': 'NJ:夫子庙', 'zh': '夫子庙', 'll': [32.02, 118.79]}
+curd = [('Forbidden City (Palace Museum)', '故宫博物院', 'NJ:夫子庙', ''), ('Confucius Temple (Fuzimiao)', '夫子庙', 'NJ:夫子庙', ''),
+        ("People's Park", '人民公园', 'CD:人民公园', '')]
+got = pick_places([at(NJS, 'Forbidden City', '故宫'), at(NJS, 'Nanjing Fuzimiao', '南京夫子庙'), at(NJS, "People's Park", '人民公园')],
+                  [NJS], {}, curd, 10, city=('Nanjing', '南京'))
+assert [p[0] for p in got] == ["People's Park"], got
+# 2. not places a traveller can go to: closed or dissolved, rides inside a park, parts of another place, old cities, wiki categories,
+#    former hospitals and universities (a hospital with one Wikipedia article is still a hospital)
+bad = [at(X, 'Category:Xianmen (Nanjing)', '仙门'), at(X, 'Former Puji Hospital', '普济医院', kind='hospital'),
+       at(X, 'German Hospital', '德国医院旧址', kind='hospital'), at(X, 'Yenching University', '燕京大学', kind='university', gone=True),
+       at(X, 'Soarin', '翱翔', ride=True, parents=['Q9']), at(X, 'Khanbaliq', '元大都', settle=True, gone=True),
+       at(X, 'Palace of Heavenly Purity', '乾清宫', parents=['Q1']), at(X, "Chang'an", '长安', settle=True, kind='historic site'),
+       dict(at(X, 'Zhongnanhai', '中南海', links=200), qid='Q197889')]
+good = [dict(at(X, 'Forbidden City', '故宫', links=100, parents=['Q2']), qid='Q1'), dict(at(X, 'Imperial Palaces', '明清皇宫', links=20), qid='Q2'),
+        at(X, 'Former Residence of Lu Xun', '鲁迅故居', kind='museum'), at(X, 'Old Summer Palace', '圆明园', gone=True, kind='historic site'),
+        at(X, 'Olympic Green', '奥林匹克公园', settle=True, kind='park'), at(X, 'Tianjin Eye', '天津之眼', ride=True),
+        at(X, 'Wuxi People\'s Hospital', '无锡市人民医院', links=1, kind='hospital'), at(X, 'Beihai Park', '北海公园', parents=['Q197889']),
+        at(X, 'Plaque Museum', '匾额博物馆', links=2, parents=['Q3']), dict(at(X, 'Folk Museum', '民俗博物馆', links=2), qid='Q3')]
+got = pick_places(bad + good, [X], {}, [], 20)
+assert sorted(p[0] for p in got) == sorted(p['en'] for p in good), got
+# 3. Chinese names in simplified characters
+assert pick_places([at(X, 'Jinsha Site Museum', '金沙遺址博物館')], [X], {}, [], 5)[0][1] == '金沙遗址博物馆'
+# 4. a weak or far Wikidata match gives a hand-written place only the extra search word, not a walk or an exit
+cur2 = [('Wuyi Square', '五一广场', 'XA:大雁塔', ''), ('Wenshu Monastery', '文殊院', 'XA:大雁塔', '')]
+got = enrich([item('Wuyi Square and Taiping Street', '五一广场', 1300, 0, links=1), item('Wenshu Monastery', '文殊院', 900, 0, links=8)], {X['id']: X}, EX, cur2)
+assert got == {'Wuyi Square|XA:大雁塔': [None, None, 'wuyi square and taiping street']}, got
+# 5. the monthly check carries on when the exits or places download fails
+import update_check as UC
+calls = []
+def boom(*a): calls.append(a); raise subprocess.CalledProcessError(1, a)
+UC.run, run0 = boom, UC.run
+assert UC.fetch_exits_places() is False and len(calls) == 2, calls
+UC.run = run0
+# 7. a city without downloaded places keeps its places; exits are not remade without the street names
+import wd_places as WP, osm_exits as OE
+tmp = tempfile.mkdtemp(); c0, o0 = WP.CACHE, WP.OUT
+WP.CACHE, WP.OUT = tmp, os.path.join(tmp, 'places_auto.json')
+json.dump({'places': [['Old Place', '旧地', 'XA:钟楼', 'sight', None, None, 300]], 'enrich': {'Bell Tower|XA:钟楼': ['A', 100, '']}}, open(WP.OUT, 'w'))
+out, counts, more = WP.compute()
+assert ['Old Place', '旧地', 'XA:钟楼', 'sight', None, None, 300] in out and more.get('Bell Tower|XA:钟楼') == ['A', 100, ''], (out[:3], more)
+WP.CACHE, WP.OUT = c0, o0
+s0 = OE.STREETS; OE.STREETS = os.path.join(tmp, 'none.json')
+try: OE.compute(); assert False, 'remade exits without street names'
+except FileNotFoundError: pass
+OE.STREETS = s0
 print('ok')

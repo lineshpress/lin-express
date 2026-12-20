@@ -199,7 +199,7 @@ def compute():
     """{station id: [[letter, side, street_zh, street_py, lat, lon], …]} from the cached downloads"""
     ST = stations(); byid = {s['id']: s for s in ST}
     a = assign(read_entrances(), ST)
-    streets = json.load(open(STREETS)) if os.path.exists(STREETS) else {}
+    streets = json.load(open(STREETS))     # missing: not remade, or every exit would lose its street name
     out = {}
     for sid, es in sorted(a.items()):
         if len(es) < 2: continue

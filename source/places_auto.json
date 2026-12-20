@@ -452,7 +452,7 @@ null,
 ],
 [
 "Hubei Provincial Hospital of Traditional Chinese Medicine",
-"湖北省中醫院",
+"湖北省中医院",
 "WH:小东门",
 "hospital",
 null,
@@ -487,15 +487,6 @@ null,
 800
 ],
 [
-"Forbidden City",
-"故宫",
-"BJ:天安门东",
-"museum",
-"A",
-null,
-1100
-],
-[
 "Beijing National Stadium",
 "国家体育场",
 "BJ:奥体中心",
@@ -512,15 +503,6 @@ null,
 "A",
 null,
 300
-],
-[
-"Zhongnanhai",
-"中南海",
-"BJ:天安门西",
-"palace",
-"A",
-null,
-700
 ],
 [
 "National Centre for the Performing Arts",
@@ -575,15 +557,6 @@ null,
 null,
 null,
 700
-],
-[
-"Khanbaliq",
-"元大都",
-"BJ:南锣鼓巷",
-"historic site",
-"F",
-null,
-250
 ],
 [
 "Beihai Park",
@@ -991,15 +964,6 @@ null,
 150
 ],
 [
-"Palace of Heavenly Purity",
-"乾清宫",
-"BJ:中国美术馆",
-"palace",
-"D1",
-null,
-1300
-],
-[
 "Central Academy of Drama",
 "中央戏剧学院",
 "BJ:北新桥",
@@ -1054,15 +1018,6 @@ null,
 1100
 ],
 [
-"Workers' Stadium",
-"工人体育场",
-"BJ:工人体育场",
-"stadium",
-"D",
-null,
-350
-],
-[
 "Beijing International Studies University",
 "北京第二外国语学院",
 "BJ:传媒大学",
@@ -1115,15 +1070,6 @@ null,
 null,
 null,
 600
-],
-[
-"Yenching University",
-"燕京大学",
-"BJ:北京大学东门",
-"university",
-"D",
-null,
-400
 ],
 [
 "Paleozoological Museum of China",
@@ -1205,6 +1151,60 @@ null,
 "E",
 null,
 450
+],
+[
+"Fengtai Softball Field",
+"丰台体育中心垒球场",
+"BJ:大井",
+"stadium",
+null,
+null,
+350
+],
+[
+"Longtan Park",
+"龙潭公园",
+"BJ:潘家园西",
+"park",
+null,
+null,
+850
+],
+[
+"China Foreign Affairs University",
+"外交学院",
+"BJ:车公庄西",
+"university",
+null,
+null,
+650
+],
+[
+"Pagoda of Cishou Temple",
+"慈寿寺塔",
+"BJ:慈寿寺",
+"temple",
+null,
+null,
+550
+],
+[
+"China University of Political Science and Law",
+"中国政法大学",
+"BJ:蓟门桥",
+"university",
+"E",
+null,
+450
+],
+[
+"Dahui Temple",
+"大慧寺",
+"BJ:魏公村",
+"temple",
+"D",
+null,
+900
 ],
 [
 "Fudan University",
@@ -1360,15 +1360,6 @@ null,
 100
 ],
 [
-"Aurora University",
-"震旦大学",
-"SH:罗秀路",
-"university",
-null,
-null,
-1500
-],
-[
 "Shanghai Zoo",
 "上海动物园",
 "SH:上海动物园",
@@ -1439,15 +1430,6 @@ null,
 "2",
 null,
 150
-],
-[
-"St. John's University",
-"圣约翰大学",
-"SH:隆德路",
-"university",
-"4",
-null,
-750
 ],
 [
 "Fuyou Road Mosque",
@@ -1540,13 +1522,13 @@ null,
 200
 ],
 [
-"Soarin'",
-"翱翔·飛越地平線",
-"SH:迪士尼",
-"sight",
-"3",
+"People's Park",
+"上海人民公园",
+"SH:人民广场",
+"park",
+"12",
 null,
-150
+300
 ],
 [
 "Zhenru Temple",
@@ -1819,15 +1801,6 @@ null,
 200
 ],
 [
-"The Many Adventures of Winnie the Pooh",
-"小熊維尼歷險之旅",
-"SH:迪士尼",
-"sight",
-"1",
-null,
-1000
-],
-[
 "Shanghai Ocean Aquarium",
 "上海海洋水族馆",
 "SH:陆家嘴",
@@ -1882,15 +1855,6 @@ null,
 800
 ],
 [
-"Longhua Pagoda",
-"龙华塔",
-"SH:龙华",
-"temple",
-"1",
-null,
-150
-],
-[
 "West Bund Museum",
 "西岸美术馆",
 "SH:云锦路",
@@ -1925,6 +1889,42 @@ null,
 "4",
 null,
 500
+],
+[
+"Guilin Park",
+"桂林公园",
+"SH:桂林公园",
+"park",
+"4",
+null,
+200
+],
+[
+"Voyage to the Crystal Grotto",
+"晶彩奇航",
+"SH:迪士尼",
+"sight",
+"1",
+null,
+950
+],
+[
+"Red House Hospital",
+"复旦大学附属妇产科医院",
+"SH:陆家浜路",
+"hospital",
+"6",
+null,
+150
+],
+[
+"Propaganda Poster Art Centre",
+"上海宣传画艺术中心",
+"SH:江苏路",
+"museum",
+"4",
+null,
+550
 ],
 [
 "Chongqing University",
@@ -2081,7 +2081,7 @@ null,
 ],
 [
 "Longxing Football Stadium",
-"重慶龍興足球場",
+"重庆龙兴足球场",
 "CQ:龙兴",
 "stadium",
 null,
@@ -2171,7 +2171,7 @@ null,
 ],
 [
 "Juelin Temple, Chongqing",
-"覺林寺報恩塔",
+"觉林寺报恩塔",
 "CQ:仁济",
 "temple",
 "1",
@@ -2215,17 +2215,8 @@ null,
 550
 ],
 [
-"Ren'ai Church",
-"法国仁爱堂旧址",
-"CQ:七星岗",
-"hospital",
-"1",
-null,
-500
-],
-[
 "Beibei Museum",
-"北碚博物館",
+"北碚博物馆",
 "CQ:状元碑",
 "museum",
 "1C",
@@ -2440,15 +2431,6 @@ null,
 250
 ],
 [
-"Tianjin Water Park",
-"天津水上公园",
-"TJ:周邓纪念馆",
-"park",
-null,
-null,
-650
-],
-[
 "Tianjin Medical University",
 "天津医科大学",
 "TJ:成都道",
@@ -2555,24 +2537,6 @@ null,
 null,
 null,
 650
-],
-[
-"Peiyang University",
-"北洋大学",
-"TJ:北洋桥",
-"university",
-"C",
-null,
-200
-],
-[
-"The Hoangho-Paiho Museum of Natural History",
-"北疆博物院",
-"TJ:马场道",
-"museum",
-"D",
-null,
-550
 ],
 [
 "Tianjin Medical University General Hospital",
@@ -2782,6 +2746,33 @@ null,
 250
 ],
 [
+"Marco Polo Square",
+"马可波罗广场",
+"TJ:建国道意风区",
+"square",
+null,
+null,
+500
+],
+[
+"Zizhulin Church",
+"紫竹林圣路易堂",
+"TJ:和平路",
+"temple",
+null,
+null,
+500
+],
+[
+"TEDA International Cardiovascular Hospital",
+"泰达国际心血管病医院",
+"TJ:会展中心",
+"hospital",
+null,
+null,
+950
+],
+[
 "Sichuan University",
 "四川大学",
 "CD:顺江路",
@@ -2827,15 +2818,6 @@ null,
 550
 ],
 [
-"Temple of Marquis Wu, Chengdu",
-"成都武侯祠",
-"CD:武侯祠",
-"museum",
-null,
-null,
-150
-],
-[
 "Zhaojue Temple",
 "昭觉寺",
 "CD:昭觉寺南路",
@@ -2873,7 +2855,7 @@ null,
 ],
 [
 "Happy Valley Chengdu",
-"歡樂谷（成都）",
+"欢乐谷（成都）",
 "CD:西华大道",
 "amusement park",
 "D",
@@ -2927,7 +2909,7 @@ null,
 ],
 [
 "Gulou South Street Mosque",
-"鼓樓南街清真寺",
+"鼓楼南街清真寺",
 "CD:太升南路",
 "temple",
 null,
@@ -2981,7 +2963,7 @@ null,
 ],
 [
 "Sï-Shen-Tsï Methodist Church",
-"四聖祠禮拜堂",
+"四圣祠礼拜堂",
 "CD:市二医院",
 "temple",
 "D",
@@ -3044,7 +3026,7 @@ null,
 ],
 [
 "Chengdu Culture Park",
-"成都市文化公園",
+"成都市文化公园",
 "CD:青羊宫",
 "park",
 "D",
@@ -3116,7 +3098,7 @@ null,
 ],
 [
 "Jinsha Site Museum",
-"金沙遺址博物館",
+"金沙遗址博物馆",
 "CD:金沙博物馆",
 "museum",
 "C",
@@ -3170,7 +3152,7 @@ null,
 ],
 [
 "Wangcong Temple",
-"望叢祠",
+"望丛祠",
 "CD:望丛祠",
 "temple",
 "A",
@@ -3179,7 +3161,7 @@ null,
 ],
 [
 "Wenjiang Confucian Temple",
-"溫江文廟",
+"温江文庙",
 "CD:市五医院",
 "temple",
 null,
@@ -3287,7 +3269,7 @@ null,
 ],
 [
 "St. Gabriel Taurin Dufresse Church",
-"張家巷天主教堂",
+"张家巷天主教堂",
 "CD:城隍庙",
 "temple",
 null,
@@ -3395,7 +3377,7 @@ null,
 ],
 [
 "Hangzhou Xiaoshan Sports Centre",
-"蕭山體育中心體育場",
+"萧山体育中心体育场",
 "HGH:潘水",
 "stadium",
 "A2",
@@ -3527,15 +3509,6 @@ null,
 "D",
 null,
 600
-],
-[
-"The Second Affiliated Hospital of Zhejiang University School of Medicine",
-"浙江大学医学院附属第二医院",
-"HGH:城站",
-"hospital",
-"B",
-null,
-500
 ],
 [
 "Sir Run Run Shaw Hospital",
@@ -3755,7 +3728,7 @@ null,
 ],
 [
 "Lingering Snow on Broken Bridge",
-"斷橋殘雪",
+"断桥残雪",
 "HGH:凤起路",
 "park",
 "E",
@@ -3817,6 +3790,15 @@ null,
 500
 ],
 [
+"Ruins of Imperial Street of Southern Song Dynasty at Yanguan Alley",
+"严官巷御街遗址",
+"HGH:候潮门",
+"historic site",
+null,
+null,
+500
+],
+[
 "Nanjing University",
 "南京大学",
 "NJ:珠江路",
@@ -3835,15 +3817,6 @@ null,
 850
 ],
 [
-"Presidential Palace of Nanjing",
-"南京中国近代史遗址博物馆",
-"NJ:大行宫",
-"museum",
-"5",
-null,
-350
-],
-[
 "Nanjing Normal University",
 "南京师范大学",
 "NJ:云南路",
@@ -3851,15 +3824,6 @@ null,
 "1",
 null,
 750
-],
-[
-"Jiankang",
-"建康",
-"NJ:鸡鸣寺",
-"historic site",
-null,
-null,
-350
 ],
 [
 "Southeast University",
@@ -3905,15 +3869,6 @@ null,
 "2",
 null,
 500
-],
-[
-"Nanjing Fuzimiao",
-"南京夫子庙",
-"NJ:武定门",
-"temple",
-"3",
-null,
-550
 ],
 [
 "Gate of China",
@@ -4058,15 +4013,6 @@ null,
 "6",
 null,
 150
-],
-[
-"Nanjing Hongshan Forest Zoo",
-"南京红山森林动物园",
-"NJ:红山动物园",
-"zoo",
-"1",
-null,
-450
 ],
 [
 "Nanjing Forestry University",
@@ -4214,7 +4160,7 @@ null,
 ],
 [
 "Site of Longjiang Shipyard",
-"龍江船廠",
+"龙江船厂",
 "NJ:龙江",
 "historic site",
 "4",
@@ -4321,15 +4267,6 @@ null,
 450
 ],
 [
-"Category:Xianmen (Nanjing)",
-"西安门遗址公园",
-"NJ:西安门",
-"park",
-"3",
-null,
-100
-],
-[
 "Nanjing Man Cave",
 "南京人化石地点",
 "NJ:南京猿人洞",
@@ -4337,6 +4274,51 @@ null,
 null,
 null,
 850
+],
+[
+"Southeast University School of Architecture",
+"东南大学建筑学院",
+"NJ:浮桥",
+"university",
+"1",
+null,
+500
+],
+[
+"East Water Gate of Nanjing City Wall",
+"东水关",
+"NJ:通济门",
+"city gate",
+null,
+null,
+600
+],
+[
+"Chinese Academy of Medical Sciences Dermatology Hospital",
+"中国医学科学院皮肤病研究所",
+"NJ:蒋王庙",
+"hospital",
+"2",
+null,
+150
+],
+[
+"Nanjing Brocade Museum",
+"南京云锦博物馆",
+"NJ:云锦路",
+"museum",
+"2",
+null,
+300
+],
+[
+"Dahua Cinema",
+"南京大华大戏院",
+"NJ:新街口",
+"theatre",
+"13",
+null,
+300
 ],
 [
 "Classical Gardens of Suzhou",
@@ -4619,7 +4601,7 @@ null,
 ],
 [
 "Suzhou Art Museum",
-"蘇州美術館",
+"苏州美术馆",
 "SUZ:北寺塔",
 "museum",
 null,
@@ -4679,15 +4661,6 @@ null,
 null,
 null,
 550
-],
-[
-"Category:Guihua Park, Suzhou",
-"桂花公园",
-"SUZ:竹辉桥",
-"park",
-null,
-null,
-350
 ],
 [
 "Children's Hospital of Suzhou University",
@@ -4753,15 +4726,6 @@ null,
 300
 ],
 [
-"Banpo",
-"半坡遗址",
-"XA:半坡",
-"historic site",
-"A",
-null,
-400
-],
-[
 "Epang Palace",
 "阿房宫",
 "XA:阿房宫南",
@@ -4778,24 +4742,6 @@ null,
 "A",
 null,
 550
-],
-[
-"Haojing",
-"镐京",
-"XA:诗经里",
-"historic site",
-"A",
-null,
-800
-],
-[
-"Bell Tower of Xi'an",
-"西安钟楼",
-"XA:钟楼",
-"tower",
-"E",
-null,
-200
 ],
 [
 "Drum Tower of Xi'an",
@@ -4978,15 +4924,6 @@ null,
 650
 ],
 [
-"Xianyang",
-"秦咸阳城",
-"XA:秦宫",
-"historic site",
-"B",
-null,
-1100
-],
-[
 "Daxuexixiang Mosque",
 "大学习巷清真寺",
 "XA:广济街",
@@ -5078,7 +5015,7 @@ null,
 ],
 [
 "Temple of the Eight Immortals (Ba Xian An)",
-"敕建萬壽八仙宮",
+"敕建万寿八仙宫",
 "XA:康复路",
 "temple",
 "B",
@@ -5167,15 +5104,6 @@ null,
 400
 ],
 [
-"Chang'an, Tang Empire",
-"唐长安城",
-"XA:劳动路",
-"historic site",
-"B",
-null,
-700
-],
-[
 "Wenchangmen",
 "文昌门",
 "XA:永宁门",
@@ -5228,6 +5156,51 @@ null,
 "B",
 null,
 200
+],
+[
+"Qujiang Pond Site Park",
+"曲江池遗址公园",
+"XA:寒窑",
+"park",
+"B1",
+null,
+400
+],
+[
+"Shaanxi Opera House",
+"陕西大剧院",
+"XA:大唐芙蓉园",
+"theatre",
+"A",
+null,
+750
+],
+[
+"Andingmen",
+"安定门 (西安)",
+"XA:安定门",
+"city gate",
+"D",
+null,
+250
+],
+[
+"Anyuanmen",
+"安远门",
+"XA:安远门",
+"city gate",
+"C",
+null,
+550
+],
+[
+"Shangwumen",
+"尚武门",
+"XA:洒金桥",
+"city gate",
+"D",
+null,
+650
 ],
 [
 "Mawangdui",
@@ -5410,6 +5383,15 @@ null,
 550
 ],
 [
+"Window of the World",
+"世界之窗 (长沙)",
+"CS:湘龙",
+"amusement park",
+null,
+null,
+1100
+],
+[
 "Second Xiangya Hospital of Central South University",
 "中南大学湘雅二医院",
 "CS:窑岭湘雅二医院",
@@ -5509,15 +5491,6 @@ null,
 400
 ],
 [
-"Third Xiangya Hospital",
-"中南大学湘雅三医院",
-"CS:湘雅三医院",
-"hospital",
-null,
-null,
-300
-],
-[
 "Erligang culture",
 "二里岗文化",
 "ZZ:东大街",
@@ -5554,15 +5527,6 @@ null,
 600
 ],
 [
-"Zhengzhou Shang City Site",
-"郑州商城遗址",
-"ZZ:郑州文庙",
-"historic site",
-"B",
-null,
-350
-],
-[
 "Zhengzhou Museum",
 "郑州博物馆",
 "ZZ:奥体中心",
@@ -5579,6 +5543,15 @@ null,
 "D",
 null,
 550
+],
+[
+"People's Park Zhengzhou",
+"人民公园",
+"ZZ:大石桥",
+"park",
+"A",
+null,
+500
 ],
 [
 "Zhengzhou University of Light Industry",
@@ -5815,15 +5788,6 @@ null,
 500
 ],
 [
-"St. Michael's Cathedral, Qingdao",
-"圣弥爱尔大教堂",
-"QD:中山路",
-"temple",
-"D",
-null,
-500
-],
-[
 "Qingdao International Sailing Centre",
 "青岛奥林匹克帆船中心",
 "QD:浮山所",
@@ -6013,24 +5977,6 @@ null,
 900
 ],
 [
-"Former German Government Hospital of Tsingtau",
-"青岛督署医院",
-"QD:信号山",
-"hospital",
-"B1",
-null,
-250
-],
-[
-"Former Puji Hospital in Qingdao",
-"普济医院",
-"QD:观象山",
-"hospital",
-"E",
-null,
-200
-],
-[
 "Faber Hospital",
 "花之安医院",
 "QD:国际邮轮港",
@@ -6112,15 +6058,6 @@ null,
 50
 ],
 [
-"Former Japanese Epidemiological Hospital in Tsingtau",
-"青岛避病院",
-"QD:四川路",
-"hospital",
-"C",
-null,
-250
-],
-[
 "PLA Naval Museum",
 "中国人民解放军海军博物馆",
 "QD:人民会堂",
@@ -6155,6 +6092,33 @@ null,
 "A",
 null,
 150
+],
+[
+"Qingdao Wine Museum",
+"青岛葡萄酒博物馆",
+"QD:广饶路",
+"museum",
+null,
+null,
+600
+],
+[
+"PLA Navy 971 Hospital",
+"中国人民解放军海军第九七一医院",
+"QD:江西路",
+"hospital",
+"A",
+null,
+550
+],
+[
+"Qingdao Mental Health Center",
+"青岛市精神卫生中心",
+"QD:信号山",
+"hospital",
+"B1",
+null,
+400
 ],
 [
 "Wuxi Mosque",
@@ -6207,15 +6171,6 @@ null,
 "WX:三阳广场",
 "temple",
 "11A",
-null,
-250
-],
-[
-"Nanchan Temple (Wuxi)",
-"南禪寺",
-"WX:南禅寺",
-"temple",
-"8",
 null,
 250
 ],
@@ -6715,15 +6670,6 @@ null,
 200
 ],
 [
-"PLA Army Academy of Artillery and Air Defense",
-"中国人民解放军陆军炮兵防空兵学院",
-"HF:陆军兵种大学",
-"university",
-null,
-null,
-1100
-],
-[
 "Yangtze River Crossing Campaign Memorial Museum, Hefei",
 "合肥渡江战役纪念馆",
 "HF:渡江纪念馆",
@@ -6788,7 +6734,7 @@ null,
 ],
 [
 "Jinan Olympic Sports Center Stadium",
-"濟南奧林匹克體育中心體育場",
+"济南奥林匹克体育中心体育场",
 "JN:奥体中心",
 "stadium",
 "D",
@@ -7300,13 +7246,13 @@ null,
 500
 ],
 [
-"9.18 Historical Museum",
-"“九·一八”历史博物馆",
-"SY:合作街",
-"museum",
+"Zhongshan Square",
+"中山广场 (沈阳)",
+"SY:市府大路",
+"square",
 null,
 null,
-850
+550
 ],
 [
 "Fujian Normal University",
@@ -7544,7 +7490,7 @@ null,
 ],
 [
 "Xiamen Sports Centre Stadium",
-"廈門市體育中心體育場",
+"厦门市体育中心体育场",
 "XM:体育中心",
 "stadium",
 null,
@@ -7643,7 +7589,7 @@ null,
 ],
 [
 "First Affiliated Hospital of Xiamen University",
-"廈門大學附屬第一醫院",
+"厦门大学附属第一医院",
 "XM:中山公园",
 "hospital",
 null,
@@ -7679,7 +7625,7 @@ null,
 ],
 [
 "Kunming Tuodong Sports Center",
-"昆明拓東體育場",
+"昆明拓东体育场",
 "KM:拓东体育馆",
 "stadium",
 "B",
@@ -8128,6 +8074,15 @@ null,
 250
 ],
 [
+"People's Park",
+"人民公园",
+"NN:民族广场",
+"park",
+null,
+null,
+1300
+],
+[
 "Affiliated Stomatological Hospital of Guangxi Medical University",
 "广西医科大学附属口腔医院",
 "NN:庆歌路",
@@ -8210,7 +8165,7 @@ null,
 ],
 [
 "Jinhua Architecture Park",
-"金華建築藝術公園",
+"金华建筑艺术公园",
 "JH:大堰河街",
 "park",
 null,
@@ -8399,7 +8354,7 @@ null,
 ],
 [
 "Xuzhou Olympic Sports Centre Stadium",
-"徐州奧林匹克體育中心體育場",
+"徐州奥林匹克体育中心体育场",
 "XZ:博览中心",
 "stadium",
 null,
@@ -8497,15 +8452,6 @@ null,
 550
 ],
 [
-"Wangcheng",
-"雒邑",
-"LY:王城公园",
-"historic site",
-"C2",
-null,
-550
-],
-[
 "Henan University of Science and Technology",
 "河南科技大学",
 "LY:长安路",
@@ -8534,7 +8480,7 @@ null,
 ],
 [
 "Luoyang Stadium",
-"洛陽新區體育場",
+"洛阳新区体育场",
 "LY:体育中心",
 "stadium",
 "A2",
@@ -8668,6 +8614,15 @@ null,
 700
 ],
 [
+"Wangwan Site",
+"王湾遗址",
+"LY:红山",
+"historic site",
+"A",
+null,
+1200
+],
+[
 "Harbin Institute of Technology",
 "哈尔滨工业大学",
 "HRB:铁路局",
@@ -8675,15 +8630,6 @@ null,
 "4",
 null,
 300
-],
-[
-"Saint Sophia Cathedral in Harbin",
-"哈尔滨圣·索菲亚教堂",
-"HRB:尚志大街",
-"temple",
-null,
-null,
-500
 ],
 [
 "Daowai Mosque",
@@ -8750,7 +8696,7 @@ null,
 ],
 [
 "Harbin Sports City Center Stadium",
-"哈爾濱國際會展中心體育場",
+"哈尔滨国际会展中心体育场",
 "HRB:会展中心",
 "stadium",
 null,
@@ -8848,6 +8794,15 @@ null,
 1100
 ],
 [
+"Zhaolin Park",
+"兆麟公园",
+"HRB:兆麟公园",
+"park",
+null,
+null,
+200
+],
+[
 "Jilin University",
 "吉林大学",
 "CC:文化广场",
@@ -8885,7 +8840,7 @@ null,
 ],
 [
 "St. Theresa's Cathedral of Changchun",
-"長春天主教堂",
+"长春天主教堂",
 "CC:省妇儿中心",
 "temple",
 null,
@@ -8975,7 +8930,7 @@ null,
 ],
 [
 "National Foundation Shrine of Manchukuo",
-"建國神廟",
+"建国神庙",
 "CC:伪满皇宫",
 "temple",
 null,
@@ -8999,15 +8954,6 @@ null,
 null,
 null,
 200
-],
-[
-"Changchun University of Science and Technology",
-"长春科技大学",
-"CC:文化广场",
-"university",
-"A",
-null,
-550
 ],
 [
 "Natural History Museum of Jilin Province and Northeast Normal University",
@@ -9046,15 +8992,6 @@ null,
 600
 ],
 [
-"People's Square, Changchun",
-"人民广场 (长春)",
-"CC:人民广场",
-"square",
-"D2",
-null,
-250
-],
-[
 "Higashi Hongan-ji of Hsinking",
 "新京东本愿寺",
 "CC:人民广场",
@@ -9071,15 +9008,6 @@ null,
 "A",
 null,
 400
-],
-[
-"Jilin University of Technology",
-"吉林工业大学",
-"CC:文化广场",
-"university",
-"B",
-null,
-500
 ],
 [
 "Changchun Local Chronicles Museum",
@@ -9143,6 +9071,15 @@ null,
 "A",
 null,
 350
+],
+[
+"Historical and Cultural Museum of Changchun",
+"长春历史文化博物馆",
+"CC:红旗街",
+"museum",
+null,
+null,
+850
 ],
 [
 "Guizhou University",
@@ -9422,6 +9359,15 @@ null,
 "2",
 null,
 550
+],
+[
+"People's Park",
+"人民公园",
+"NC:丁公路北",
+"park",
+"2",
+null,
+600
 ],
 [
 "Shijiazhuang TV Tower",
@@ -10037,7 +9983,7 @@ null,
 ],
 [
 "Hohhot People's Stadium",
-"呼和浩特市人民體育場",
+"呼和浩特市人民体育场",
 "HET:中山路",
 "stadium",
 null,
@@ -10100,7 +10046,7 @@ null,
 ],
 [
 "Huangshi Museum",
-"黃石市博物館",
+"黄石市博物馆",
 "HS:黄石二中",
 "museum",
 null,
@@ -10233,19 +10179,14 @@ null,
 ""
 ],
 "Optics Valley Square|WH:光谷广场": [
-"C",
-600,
+null,
+null,
 "guanggu square"
 ],
 "Guiyuan Temple|WH:钟家村": [
 null,
 650,
 ""
-],
-"Forbidden City (Palace Museum)|BJ:天安门东": [
-"A",
-1100,
-"the palace museum"
 ],
 "Tiananmen Square|BJ:天安门东": [
 "A",
@@ -10327,14 +10268,9 @@ null,
 100,
 ""
 ],
-"Shanghai Wild Animal Park|SH:野生动物园": [
-"2",
-1400,
-""
-],
 "Chaotianmen and Raffles City|CQ:朝天门": [
-"2",
-350,
+null,
+null,
 "chaotianmen"
 ],
 "Chongqing Zoo|CQ:动物园": [
@@ -10347,15 +10283,15 @@ null,
 700,
 "guwenhua jie"
 ],
-"Tianjin Eye|TJ:北运河": [
-"B2",
-1300,
-""
-],
 "Jinwan Plaza and Jiefang Bridge|TJ:津湾广场": [
 null,
-200,
+null,
 "jinwan plaza"
+],
+"Water Park|TJ:水上公园东路": [
+null,
+null,
+"tianjin water park"
 ],
 "Nankai University|TJ:南开大学八里台": [
 "B",
@@ -10372,14 +10308,14 @@ null,
 50,
 ""
 ],
+"Wuhou Shrine and Jinli Street|CD:武侯祠": [
+null,
+150,
+"temple of marquis wu, chengdu"
+],
 "Du Fu Thatched Cottage|CD:杜甫草堂": [
 null,
 350,
-""
-],
-"Wenshu Monastery|CD:文殊院": [
-"K",
-1400,
 ""
 ],
 "Qingyang Palace|CD:青羊宫": [
@@ -10397,6 +10333,16 @@ null,
 200,
 ""
 ],
+"Confucius Temple (Fuzimiao)|NJ:夫子庙": [
+"2",
+700,
+"nanjing fuzimiao"
+],
+"Presidential Palace|NJ:大行宫": [
+"5",
+350,
+"presidential palace of nanjing"
+],
 "Nanjing Museum|NJ:明故宫": [
 "1",
 500,
@@ -10412,10 +10358,20 @@ null,
 550,
 "memorial hall of the victims in nanjing massacre by japanese invaders"
 ],
+"Hongshan Zoo|NJ:红山动物园": [
+"1",
+450,
+"nanjing hongshan forest zoo"
+],
 "Suzhou Museum|SUZ:拙政园苏博": [
 null,
 100,
 ""
+],
+"Bell Tower|XA:钟楼": [
+"E",
+200,
+"bell tower of xi'an"
 ],
 "Big Wild Goose Pagoda|XA:大雁塔": [
 "B",
@@ -10428,8 +10384,8 @@ null,
 ""
 ],
 "City Wall (South Gate)|XA:永宁门": [
-"D1",
-350,
+null,
+null,
 "yongningmen"
 ],
 "Shaanxi History Museum|XA:小寨": [
@@ -10442,24 +10398,29 @@ null,
 450,
 ""
 ],
-"Huaqing Palace|XA:华清池": [
-"B",
-250,
-""
-],
-"Daming Palace|XA:大明宫": [
-"B",
-1000,
-""
-],
 "Wuyi Square and Taiping Street|CS:五一广场": [
 null,
-1300,
+null,
 "wuyi square"
+],
+"Shang Dynasty city wall|ZZ:东大街": [
+null,
+null,
+"zhengzhou shang city site"
 ],
 "May Fourth Square|QD:五四广场": [
 "F",
 550,
+""
+],
+"St. Michael’s Cathedral|QD:中山路": [
+"D",
+500,
+"st. michael's cathedral, qingdao"
+],
+"Nanchan Temple|WX:南禅寺": [
+"8",
+250,
 ""
 ],
 "Tianyi Square|NB:东门口": [
@@ -10470,11 +10431,6 @@ null,
 "Anhui Museum|HF:省博物院": [
 "1",
 500,
-""
-],
-"Shandong Museum|JN:山东博物馆": [
-null,
-850,
 ""
 ],
 "Shenyang Imperial Palace|SY:中街": [
@@ -10489,7 +10445,7 @@ null,
 ],
 "Three Lanes and Seven Alleys|FZ:南门兜": [
 null,
-900,
+null,
 "sanfang qixiang"
 ],
 "Zhongshan Square|DL:中山广场": [
@@ -10507,14 +10463,24 @@ null,
 500,
 ""
 ],
+"Saint Sophia Cathedral|HRB:中央大街": [
+null,
+null,
+"saint sophia cathedral in harbin"
+],
+"People’s Square|CC:人民广场": [
+null,
+null,
+"people's square, changchun"
+],
 "Changchun Film Studio Museum|CC:长影旧址博物馆": [
 null,
-500,
+null,
 "former site museum of changchun film studio"
 ],
 "Tengwang Pavilion|NC:滕王阁": [
-"2",
-850,
+null,
+null,
 "pavilion of prince teng"
 ],
 "Bayi Square|NC:八一广场": [
