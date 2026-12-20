@@ -69,4 +69,10 @@ top = pick_places([item('One', '一', 100, 0, 3), item('Two', '二', 100, 0, 7),
 assert [p[0] for p in top] == ['Two', 'Three'], top
 assert 'museum' in pick_places([item('Some Museum', '某博物馆', 100, 0, kind='museum')], [X], {}, [], 5)[0][3]
 assert pick_places([item('Long Walk', '远处', 1230, 0)], [X], {}, [], 5)[0][6] == 1200
+# hand-written places in the downloadable cities get the exit and the walk from a matching Wikidata place
+from wd_places import enrich
+cur = [('Giant Wild Goose Pagoda', '大雁塔', 'XA:大雁塔', 'big goose'), ('Bell Tower', '钟楼', 'XA:大雁塔', '', 'B'), ('Nowhere', '无处', 'XA:大雁塔', '')]
+got = enrich([item('Big Wild Goose Pagoda', '大雁塔', 600, 0), item('Bell Tower of Xian', '钟楼', -150, 0), item('Far', '无处', 2000, 0)], {X['id']: X}, EX, cur)
+# [exit, metres, Wikidata's English name when it differs (an extra search word)]
+assert got == {'Giant Wild Goose Pagoda|XA:大雁塔': ['A', 600, 'big wild goose pagoda'], 'Bell Tower|XA:大雁塔': ['B', 150, 'bell tower of xian']}, got
 print('ok')
