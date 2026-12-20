@@ -138,6 +138,13 @@ details.exits ul{list-style:none;margin:4px 0 0;padding:0}details.exits li{displ
 .rgp{border:1px solid var(--line);border-radius:12px;background:var(--card);margin:0 0 8px;padding:4px 12px}.rgrow{display:flex;gap:10px;align-items:flex-start;padding:8px 0;cursor:pointer}.rgrow small{display:block;color:var(--mute);font-size:13px}.rgcs{padding-left:32px;border-top:1px solid var(--line)}
 .opt{font-size:13px;font-weight:600;color:var(--mute);border:1px solid var(--line);border-radius:999px;padding:1px 8px;vertical-align:middle}
 .dlgrp{border:1px solid var(--line);border-radius:12px;background:var(--card);padding:6px 14px;margin:0 0 10px}.dlgrp h3{display:flex;align-items:center;gap:8px;margin:8px 0;font-size:17px}.dlgrp h3 .zh{color:var(--mute);font-weight:500}.dlgrp h3 .btn{margin-left:auto}
+.dlq{width:100%;font:inherit;font-size:17px;padding:10px 14px;border:1.5px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);min-height:48px;margin:0 0 10px}
+.dlwhy{margin:0 0 6px;font-size:13px;color:var(--mute)}.rgp .dlwhy{padding-left:32px}
+.dlh{font-size:17px;margin:18px 0 8px}.dlh small{display:block;color:var(--mute);font-size:13px;font-weight:400}
+.dlpv>summary{display:flex;align-items:center;gap:10px;padding:8px 0;cursor:pointer;list-style:none;min-height:44px}.dlpv>summary::-webkit-details-marker{display:none}
+.dlpv>summary>span{flex:1;min-width:0}.dlpv>summary>span b{font-size:17px}.dlpv>summary small{display:block;color:var(--mute);font-size:13px}.dlpv>summary .zh{color:var(--mute)}
+.dlpv>summary::after{content:'›';font-size:22px;color:var(--mute);transition:transform .15s}.dlpv[open]>summary::after{transform:rotate(90deg)}
+.rgd>summary{cursor:pointer;color:var(--focus);font-size:15px;font-weight:600;padding:2px 0 10px 32px;min-height:32px}.rgd[open]>summary{padding-bottom:4px}
 .dlrow{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:8px 0;border-top:1px solid var(--line)}.dlrow small{display:block;color:var(--mute);font-size:13px}.dlrow .btn{flex:none}.btn.sm{min-height:36px;padding:4px 12px;font-size:14px}
 .sug .none{padding:10px 10px 8px;font-size:15px;line-height:1.4}.sug .none p{margin:0 0 8px}.sug .none .mute{color:var(--mute);font-size:13px;margin:8px 0 0}
 .sug .none .nbtns{display:flex;flex-wrap:wrap;gap:6px}.sug .none .nbtns a,.sug .none .nbtns button{display:inline-flex;width:auto;min-height:40px;align-items:center;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:inherit;text-decoration:none;font:inherit;font-size:14px;font-weight:600;cursor:pointer}
@@ -1040,24 +1047,46 @@ function openGet(c,ctx){const o=document.getElementById('ovl'),m=c&&PKX.cities[c
   document.getElementById('ox').onclick=closeOvl;
   const bs=o.querySelectorAll('[data-get]');bs.forEach(b=>b.onclick=()=>{const ids=b.dataset.get.split(','),r=o.querySelector('#getr');if(r&&r.checked)ids.push('CNR');getPacks(ids,ctx,o.querySelector('#getst'),[...bs])});
   (bs[0]||o.querySelector('#ox')).focus()}
-function regionPicker(el){const pvs=Object.keys(PKX.provinces).filter(pv=>provCities(pv).length).sort((a,b)=>PKX.provinces[a][0].localeCompare(PKX.provinces[b][0]));
+// Search keys for a region: names without accents, spaces or apostrophes ("xian" finds Xi'an, "urumqi" finds Ürümqi)
+const qnorm=t=>String(t).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[\s'’\-·.]/g,'');
+// Find a region: by province or city name first; if none matches, by a station or place in it ("yiwu" finds Jinhua), from the start of its name
+const PVK={},pvKeys=pv=>PVK[pv]||(PVK[pv]={top:[...PKX.provinces[pv],...provCities(pv).flatMap(c=>[PKX.cities[c].en,PKX.cities[c].zh,c])].map(qnorm),
+  sub:provCities(pv).flatMap(c=>String((PKX.names||{})[c]||'').split('|').map(x=>{const [en,zh]=x.split('~');return {en,zh,k:[qnorm(en||''),qnorm(zh||'')]}}))});
+const pvList=()=>Object.keys(PKX.provinces).filter(pv=>provCities(pv).length).sort((a,b)=>PKX.provinces[a][0].localeCompare(PKX.provinces[b][0]));
+function regionSearch(box,groups,none){box.oninput=()=>{const q=qnorm(box.value),gs=[...groups()];
+  gs.forEach(g=>{const w=g.querySelector('.dlwhy');if(w)w.remove()});
+  let hit=gs.filter(g=>!q||pvKeys(g.dataset.g).top.some(k=>k.includes(q))),why=null;
+  if(q&&!hit.length){why=new Map();hit=gs.filter(g=>{const m=pvKeys(g.dataset.g).sub.find(x=>x.k.some(k=>k&&k.startsWith(q)));if(m)why.set(g,m);return !!m})}
+  gs.forEach(g=>{const h=hit.includes(g);g.hidden=!h;const d=g.matches('details')?g:g.querySelector('details');if(d)d.open=!!q&&h;
+    if(h&&why){const m=why.get(g),t=document.createElement('p');t.className='dlwhy';t.textContent=`Has ${m.en}${m.zh?' '+m.zh:''}`;(g.querySelector('summary')||g.querySelector('.rgrow')).after(t)}});
+  if(none)none.hidden=hit.length>0}}
+function regionPicker(el){const pvs=pvList();
   const R0=PKX.rail.CNR;if(!pvs.length&&!R0){el.innerHTML='<p class="mute">No extra regions yet.</p>';return}
-  el.innerHTML=pvs.map(pv=>{const cs=provCities(pv),P0=PKX.provinces[pv];return `<div class="rgp"><label class="rgrow"><input type="checkbox" data-pv="${pv}"${cs.every(c=>HAVE[c])?' checked disabled':''}> <span><b>${esc(P0[0])} ${esc(P0[1])}</b><small>${cs.map(c=>esc(PKX.cities[c].en)).join(', ')} · ${fmtKB(cs.reduce((t,c)=>t+PKX.cities[c].kb,0))}</small></span></label>
-    ${cs.length>1?`<div class="rgcs">${cs.map(c=>`<label class="rgrow"><input type="checkbox" data-c="${c}"${HAVE[c]?' checked disabled':''}> <span>${esc(PKX.cities[c].en)} ${esc(PKX.cities[c].zh)}<small>${fmtKB(PKX.cities[c].kb)}</small></span></label>`).join('')}</div>`:''}</div>`}).join('')
-   +(R0?`<div class="rgp"><label class="rgrow"><input type="checkbox" data-c="CNR"${HAVE.CNR?' checked disabled':''}> <span><b>Trains between regions</b><small>${esc(R0.en)} · ${fmtKB(R0.kb)}. ${esc(R0.note)}</small></span></label></div>`:'');
+  el.innerHTML=(R0?`<div class="rgp"><label class="rgrow"><input type="checkbox" data-c="CNR"${HAVE.CNR?' checked disabled':''}> <span><b>Trains between regions</b><small>${esc(R0.en)} · ${fmtKB(R0.kb)}. ${esc(R0.note)}</small></span></label></div>`:'')
+   +`<input type="search" class="dlq" id="rgq" placeholder="Find a city or province" aria-label="Find a city or province" autocomplete="off">`
+   +pvs.map(pv=>{const cs=provCities(pv),P0=PKX.provinces[pv];return `<div class="rgp" data-g="${pv}"><label class="rgrow"><input type="checkbox" data-pv="${pv}"${cs.every(c=>HAVE[c])?' checked disabled':''}> <span><b>${esc(P0[0])} ${esc(P0[1])}</b><small>${cs.map(c=>esc(PKX.cities[c].en)).join(', ')} · ${fmtKB(cs.reduce((t,c)=>t+PKX.cities[c].kb,0))}</small></span></label>
+    ${cs.length>1?`<details class="rgd"><summary>Choose cities</summary><div class="rgcs">${cs.map(c=>`<label class="rgrow"><input type="checkbox" data-c="${c}"${HAVE[c]?' checked disabled':''}> <span>${esc(PKX.cities[c].en)} ${esc(PKX.cities[c].zh)}<small>${fmtKB(PKX.cities[c].kb)}</small></span></label>`).join('')}</div></details>`:''}</div>`}).join('')
+   +'<p class="mute" id="rgnone" hidden>No city with that name. Every mainland city with a metro is listed: try its English or Chinese name.</p>';
+  regionSearch(el.querySelector('#rgq'),()=>el.querySelectorAll('.rgp[data-g]'),el.querySelector('#rgnone'));
   el.querySelectorAll('[data-pv]').forEach(x=>x.onchange=()=>{el.querySelectorAll('.rgp').forEach(g=>{if(g.contains(x))g.querySelectorAll('[data-c]').forEach(y=>{if(!y.disabled)y.checked=x.checked})});const r=el.querySelector('[data-c=CNR]');if(x.checked&&r&&!r.disabled&&provCities(x.dataset.pv).some(c=>(R0.cities||[]).includes(c)))r.checked=true});
   el.querySelectorAll('[data-c]').forEach(x=>x.onchange=()=>{const g=x.closest('.rgp'),pb=g.querySelector('[data-pv]');if(pb&&x.dataset.c!=='CNR'){pb.checked=[...g.querySelectorAll('[data-c]')].every(y=>y.checked);const r=el.querySelector('[data-c=CNR]');if(x.checked&&r&&!r.disabled&&(R0.cities||[]).includes(x.dataset.c))r.checked=true}})}
 function pickedRegions(el){const ids=[];el.querySelectorAll('[data-pv]:checked:not(:disabled)').forEach(x=>ids.push(...provCities(x.dataset.pv).filter(c=>!HAVE[c])));
   el.querySelectorAll('[data-c]:checked:not(:disabled)').forEach(x=>ids.push(x.dataset.c));return [...new Set(ids)]}
 function renderDL(){const el=document.getElementById('dlbox');if(!el)return;
   const row=(id,x,info)=>{const h=HAVE[id],old=h&&h.v!==x.v;return `<div class="dlrow"><span><b>${esc(x.en)} ${esc(x.zh)}</b><small>${info} · ${fmtKB(x.kb)}${h?(old?' · update downloading in the background, ready next time you open the app':' · ✓ downloaded'):''}</small></span>${h?`<button type="button" class="btn ghost" data-rm="${id}">Remove</button>`:`<button type="button" class="btn" data-dl="${id}">Download</button>`}</div>`};
-  const pvs=Object.keys(PKX.provinces).filter(pv=>provCities(pv).length).sort((a,b)=>PKX.provinces[a][0].localeCompare(PKX.provinces[b][0]));
-  el.innerHTML=`<div class="dlgrp"><h3>Built in</h3><div class="dlrow"><span><b>Guangdong, Hong Kong &amp; Macau</b><small>Guangzhou, Foshan, Shenzhen, Dongguan, Hong Kong, Macau and the trains across Guangdong · always included</small></span></div></div>`
-   +pvs.map(pv=>{const cs=provCities(pv),P0=PKX.provinces[pv],miss=cs.filter(c=>!HAVE[c]);return `<div class="dlgrp"><h3>${esc(P0[0])} <span class="zh">${esc(P0[1])}</span>${cs.length>1&&miss.length?` <button type="button" class="btn ghost sm" data-dl="${miss.join(',')}">Download all</button>`:''}</h3>${cs.map(c=>row(c,PKX.cities[c],`${PKX.cities[c].lines} lines · ${PKX.cities[c].n} stations`)).join('')}</div>`}).join('')
+  const cinfo=c=>`${PKX.cities[c].lines} lines · ${PKX.cities[c].n} stations`,pvs=pvList();
+  const mine=Object.keys(PKX.cities).filter(c=>HAVE[c]).sort((a,b)=>PKX.cities[a].en.localeCompare(PKX.cities[b].en));
+  el.innerHTML=`<div class="dlgrp"><h3>On this phone</h3><div class="dlrow"><span><b>Guangdong, Hong Kong &amp; Macau</b><small>Guangzhou, Foshan, Shenzhen, Dongguan, Hong Kong, Macau and the trains across Guangdong · built in</small></span></div>${mine.map(c=>row(c,PKX.cities[c],cinfo(c))).join('')}</div>`
    +Object.keys(PKX.rail).map(id=>`<div class="dlgrp"><h3>Trains between regions</h3>${row(id,PKX.rail[id],esc(PKX.rail[id].note))}</div>`).join('')
-   +'<p class="mute" id="dlst">Downloads need internet once; after that they work offline. More cities are being added.</p>';
+   +`<h3 class="dlh">More cities <small>${Object.keys(PKX.cities).length} cities in ${pvs.length} regions</small></h3>`
+   +`<input type="search" class="dlq" id="dlq" placeholder="Find a city or province, e.g. Xi’an or 四川" aria-label="Find a city or province" autocomplete="off">`
+   +pvs.map(pv=>{const cs=provCities(pv),P0=PKX.provinces[pv],miss=cs.filter(c=>!HAVE[c]),got=cs.length-miss.length;
+     return `<details class="dlgrp dlpv" data-g="${pv}"><summary><span><b>${esc(P0[0])}</b> <span class="zh">${esc(P0[1])}</span><small>${cs.map(c=>esc(PKX.cities[c].en)).join(', ')}${got?` · ${got===cs.length?'✓ all':got} downloaded`:''}</small></span>${cs.length>1&&miss.length?`<button type="button" class="btn ghost sm" data-dl="${miss.join(',')}">Download all · ${fmtKB(miss.reduce((t,c)=>t+PKX.cities[c].kb,0))}</button>`:''}</summary>${cs.map(c=>row(c,PKX.cities[c],cinfo(c))).join('')}</details>`}).join('')
+   +'<p class="mute" id="dlnone" hidden>No city with that name. Every mainland city with a metro is listed: try its English or Chinese name.</p>'
+   +'<p class="mute" id="dlst">Downloads need internet once; after that they work offline.</p>';
   const st=el.querySelector('#dlst'),bs=[...el.querySelectorAll('[data-dl],[data-rm]')];
-  el.querySelectorAll('[data-dl]').forEach(b=>b.onclick=()=>getPacks(b.dataset.dl.split(','),{dl:1},st,bs));
+  regionSearch(el.querySelector('#dlq'),()=>el.querySelectorAll('.dlpv'),el.querySelector('#dlnone'));
+  el.querySelectorAll('[data-dl]').forEach(b=>b.onclick=e=>{e.preventDefault();getPacks(b.dataset.dl.split(','),{dl:1},st,bs)});
   el.querySelectorAll('[data-rm]').forEach(b=>b.onclick=async()=>{bs.forEach(x=>x.disabled=true);try{await IDB.del(b.dataset.rm);sessionStorage.setItem('lin-nointro','1');sessionStorage.setItem('lin-after',JSON.stringify({dl:1,rm:b.dataset.rm}))}catch(e){}location.reload()})}
 function setupField(f){
   const inp=document.getElementById(f),wrap=inp.parentElement;let box=null,list=[],act=-1;
