@@ -69,8 +69,9 @@ Use the lin-express-ship skill to build, test and release — it runs all of thi
 ```bash
 python3 source/tools/build_region.py && python3 source/tools/build.py
 python3 -m http.server 8765        # from the repo root, in the background; many tests need it
-node source/tools/exits.js /tmp/shots       # any suite: test3 mob feat packs dlui updbtn maps swfirst exits
-python3 source/tools/test_exits_places.py   # and test_webp_maps.py — print "ok"
+node source/tools/exits.js /tmp/shots       # any suite: test3 mob feat packs dlui updbtn maps swfirst exits notices stretch
+python3 source/tools/test_exits_places.py   # and test_webp_maps.py, test_notices.py — print "ok"
+python3 source/tools/notices.py             # checks notices.json
 node source/tools/searchcheck.js            # every station findable, downloaded or not
 python3 source/tools/audit.py               # network reachability
 node source/tools/citytrips.js XA "钟楼>北客站"   # plan real trips in a city with the real app
@@ -103,10 +104,26 @@ A scheduled task ("Lin Express monthly update check", id `trig_01MjpfocYXGcmqLtD
 update_trigger tool) runs on the 1st of each month (20:31 Shanghai time) in a fresh cloud session and sends the owner a
 plain-English summary as a phone notification. It runs
 `python3 source/tools/update_check.py`, which downloads OpenStreetMap routes and stops, exits and places, and the Rail Map
-Painter gallery, then writes `source/.cache/update_report.md`, then the data check with `--fresh` on what the downloads would give. It reports only — no changes, no `--accept`, no push.
+Painter gallery, then writes `source/.cache/update_report.md`, then the data check with `--fresh` on what the downloads would give, and drafts suggested service notices (closures, openings, holiday timetables in the next ~6 weeks, each with a source) as ready-to-paste JSON. It reports only — no changes, no `--accept`, no push.
 When the owner asks to act on a report: fix, rebuild, test, ship, then `update_check.py --cached --accept` to record the
 new baseline (`source/update_known.json`). The environment's setup script installs pyarrow, pypinyin and
 opencc-python-reimplemented.
+
+## Service notices and the last stretch
+
+- `notices.json` (repo root, served at `https://lineshpress.github.io/lin-express/notices.json`) lists closures, new
+  stations/lines and holiday timetables: `{"updated","notices":[{id,from,to,city,lines[],stations[],kind,en,zh,src}]}`.
+  `kind` is closure | opening | hours | other; `to` empty = open-ended (shown 30 days from `from`); `lines`/`stations` are
+  the app's own ids (empty both = city-wide, shown on every route in that city — use sparingly).
+- Every notice needs a real source (`src`, https) and English and Chinese text. **Never invent one; an empty list is
+  fine.** The owner approves each notice before it ships (the monthly check only drafts them). Remove expired ones when
+  adding new ones (`notices.py` warns about them).
+- `python3 source/tools/notices.py` checks ids, dates, languages and sources; the ship script runs it. The app fetches
+  the file network-only after start and when back online, keeps the last copy (localStorage `lin-notices`), and filters
+  by the phone's date, so old copies never show expired notices.
+- The arrival card ("Last stretch") hands over by name to Amap/Apple Maps (never coordinates: WGS-84 vs GCJ-02) and
+  gives a Chinese pickup line for DiDi. "Where I'm staying" is saved only on the phone (localStorage `lin-stay`). DiDi's
+  `diditaxi://` link is not publicly documented — if the owner reports it doesn't open DiDi, the copy line still works.
 
 ## Mistakes already made once
 
