@@ -92,6 +92,9 @@ details.stops{margin-top:6px;font-size:15px}
 details.stops summary{cursor:pointer;color:var(--focus);padding:6px 0;min-height:36px}
 details.stops ol{margin:4px 0 0;padding-left:20px;color:var(--mute)}
 .note{font-size:14px;color:var(--mute);background:var(--card);border-radius:8px;padding:8px 10px;margin-top:8px}
+.stretch{margin-top:14px;border-top:1px solid var(--line);padding-top:10px}.stretch h4{margin:0 0 4px;font-size:17px}.stretch .sx{margin:10px 0}.stretch .sx p{margin:0 0 6px;font-size:16px}
+.sxb{display:flex;gap:8px;flex-wrap:wrap}.sxb .btn{min-height:40px;padding:8px 12px;text-decoration:none;display:inline-flex;align-items:center}
+.sx-else input,.stayin{display:block;width:100%;max-width:420px;margin-top:4px;font-size:16px;padding:10px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
 .notice a{white-space:nowrap}.ndate{margin:10px 0 0;font-weight:700;font-size:14px}
 .gapnote{font-size:14px;line-height:1.45;background:var(--card);border-left:4px solid #e0a100;border-radius:8px;padding:8px 10px;margin:8px 0}
 .sug .gapnote{margin:6px 8px}.gaplist h3{margin:18px 0 4px}.gaplist ul{margin:0;padding-left:20px}.gaplist li{margin:4px 0}
@@ -342,7 +345,7 @@ el.addEventListener('click',end);window.LXintro=play;if(h.dataset.intro)play(h.d
 </section>
 
 <section id="help" hidden>
-  <div id="hmenu"><h2>Help</h2><p class="lead">Tap a topic.</p><div class="hmenu"><button type="button" data-h="pay"><span class="ic" aria-hidden="true">💳</span><b>Paying</b><span class="d">Ride codes, cards and train tickets for each city</span></button><button type="button" data-h="find"><span class="ic" aria-hidden="true">📍</span><b>Finding a station</b><span class="d">Amap, Baidu and AI tips for any address</span></button><button type="button" data-h="ask"><span class="ic" aria-hidden="true">🙋</span><b>Ask for help</b><span class="d">A card in Chinese to show station staff</span></button><button type="button" data-h="signs"><span class="ic" aria-hidden="true">🈶</span><b>Signs & words</b><span class="d">The Chinese you will see in stations</span></button><button type="button" data-h="dl"><span class="ic" aria-hidden="true">⬇️</span><b>Downloads</b><span class="d">More cities and trains between regions</span></button><button type="button" data-h="offline"><span class="ic" aria-hidden="true">📶</span><b>Offline, install & updates</b><span class="d">Save the app to your phone, check for a new version</span></button><button type="button" data-h="look"><span class="ic" aria-hidden="true">🎨</span><b>Appearance</b><span class="d">Theme, look and start-up animation</span></button><button type="button" data-h="gaps"><span class="ic" aria-hidden="true">🧩</span><b>What’s missing</b><span class="d">Lines and services not in the app yet</span></button><button type="button" data-h="notices"><span class="ic" aria-hidden="true">📣</span><b>Service notices</b><span class="d">Closures, new stations and holiday hours</span></button><button type="button" data-h="about"><span class="ic" aria-hidden="true">ℹ️</span><b>About & sources</b><span class="d">Data, maps and credits</span></button></div></div>
+  <div id="hmenu"><h2>Help</h2><p class="lead">Tap a topic.</p><div class="hmenu"><button type="button" data-h="pay"><span class="ic" aria-hidden="true">💳</span><b>Paying</b><span class="d">Ride codes, cards and train tickets for each city</span></button><button type="button" data-h="find"><span class="ic" aria-hidden="true">📍</span><b>Finding a station</b><span class="d">Amap, Baidu and AI tips for any address</span></button><button type="button" data-h="ask"><span class="ic" aria-hidden="true">🙋</span><b>Ask for help</b><span class="d">A card in Chinese to show station staff</span></button><button type="button" data-h="signs"><span class="ic" aria-hidden="true">🈶</span><b>Signs & words</b><span class="d">The Chinese you will see in stations</span></button><button type="button" data-h="dl"><span class="ic" aria-hidden="true">⬇️</span><b>Downloads</b><span class="d">More cities and trains between regions</span></button><button type="button" data-h="offline"><span class="ic" aria-hidden="true">📶</span><b>Offline, install & updates</b><span class="d">Save the app to your phone, check for a new version</span></button><button type="button" data-h="look"><span class="ic" aria-hidden="true">🎨</span><b>Appearance</b><span class="d">Theme, look and start-up animation</span></button><button type="button" data-h="gaps"><span class="ic" aria-hidden="true">🧩</span><b>What’s missing</b><span class="d">Lines and services not in the app yet</span></button><button type="button" data-h="stay"><span class="ic" aria-hidden="true">🛏️</span><b>Where I'm staying</b><span class="d">A hotel, hostel, flat or friend's place for the last stretch</span></button><button type="button" data-h="notices"><span class="ic" aria-hidden="true">📣</span><b>Service notices</b><span class="d">Closures, new stations and holiday hours</span></button><button type="button" data-h="about"><span class="ic" aria-hidden="true">ℹ️</span><b>About & sources</b><span class="d">Data, maps and credits</span></button></div></div>
   <div class="hsec" id="h-pay" hidden><button type="button" class="hback">← Help</button>
   <h2>Paying for the metro, trains and ferries</h2>
   <p class="lead">Each city has its own system. Set up Alipay or WeChat Pay with your bank card before you travel: the mainland ride codes live inside them.</p>
@@ -405,6 +408,13 @@ el.addEventListener('click',end);window.LXintro=play;if(h.dataset.intro)play(h.d
   <p class="lead">Plays when the app opens. Tap the animation to skip it.</p>
   <div id="ixhelp"></div>
   <div class="tools"><button type="button" class="btn ghost" id="resetup">Show the welcome setup again</button></div>
+  </div>
+  <div class="hsec" id="h-stay" hidden><button type="button" class="hback">← Help</button>
+  <h2>Where I'm staying</h2>
+  <p class="lead">Type or paste the name or address of where you're staying — a hotel, hostel, flat or a friend's place. The Chinese name from your booking works best. At the end of every trip, Lin Express can then open Amap or Apple Maps with walking directions there.</p>
+  <p><label for="stayin">Name or address</label><br><input type="text" id="stayin" class="stayin" autocomplete="off" placeholder="e.g. 汉庭酒店(大雁塔店)"></p>
+  <div class="tools"><button type="button" class="btn" id="staysave">Save</button><button type="button" class="btn ghost" id="stayclear">Clear</button></div>
+  <p class="mute" id="staymsg">Saved on this phone only. Used to open Amap or Apple Maps at the end of a trip.</p>
   </div>
   <div class="hsec" id="h-notices" hidden><button type="button" class="hback">← Help</button>
   <h2>Service notices</h2>
@@ -609,6 +619,30 @@ function exitsHTML(id,place){const ex=EXITS[id];const hit=placeExit(id,place);
   const ph=place?`<p class="placehit">📍 For <b>${esc(place.en)} ${esc(place.zh)}</b>: ${placeHint(id,place,true)}</p>`:'';
   if(!ex)return ph;
   return ph+`<details class="exits"${hit?' open':''}><summary>Which exit? 出口 (${ex.length})</summary><ul>${ex.map(([c,t])=>`<li class="${hit&&hit[0]===c?'hit':''}"><b>${esc(c)}</b><span>${esc(t)}</span></li>`).join('')}</ul></details>`}
+/* ---------- the last stretch: hand over to Amap / Apple Maps by name, and a pickup line for a ride ---------- */
+const amapURL=(q,cz)=>`https://uri.amap.com/search?keyword=${encodeURIComponent(q)}${cz?'&city='+encodeURIComponent(cz):''}&callnative=1&src=linexpress`;
+const appleURL=(q,ll)=>`https://maps.apple.com/?daddr=${encodeURIComponent(q)}&dirflg=w${ll?'&sll='+ll[0]+','+ll[1]:''}`;
+// what a driver or DiDi understands: 地铁{站}站{X}口 at a metro station, the station's own name anywhere else
+function pickupLine(id,ex){const S=ST[id];if(!S)return '';
+  const metro=!S.term&&S.kind!=='rail'&&S.lines.some(l=>LN[l]&&LN[l].kind==='metro');if(!metro)return S.term?S.zh:stZh(S);
+  const x=String(ex||'').split('/')[0].trim();return '地铁'+stZh(S)+(x?(/^\d+$/.test(x)?x+'号口':x+'口'):'')}
+const stayGet=()=>{try{return (localStorage.getItem('lin-stay')||'').trim()}catch(e){return ''}};
+function staySet(v){v=String(v||'').trim();try{v?localStorage.setItem('lin-stay',v):localStorage.removeItem('lin-stay')}catch(e){}}
+function stretchHTML(id,place){const S=ST[id];if(!S)return '';const cz=CZ[S.city]||'',hit=placeExit(id,place),pk=pickupLine(id,hit&&hit[0]),stay=stayGet();
+  const go=q=>`<a class="btn ghost" href="${esc(amapURL(q,cz))}" target="_blank" rel="noopener">Amap 高德</a><a class="btn ghost" href="${esc(appleURL(q,S.ll))}" target="_blank" rel="noopener">Apple Maps</a>`;
+  return `<section class="stretch" data-cz="${esc(cz)}" data-ll="${S.ll?S.ll.join(','):''}"><h4>Last stretch 最后一段</h4>
+  ${place?`<div class="sx"><p>Walk to <b>${esc(place.en)} ${esc(place.zh)}</b></p><div class="sxb">${go(place.zh||place.en)}</div></div>`:''}
+  ${stay?`<div class="sx sx-stay"><p>Walk to where I'm staying: <b>${esc(stay)}</b> <button type="button" class="linkbtn" data-stay-edit="1">Change</button></p><div class="sxb">${go(stay)}</div></div>`
+   :`<div class="sx"><button type="button" class="linkbtn" data-stay-edit="1">Save where you're staying</button></div>`}
+  <div class="sx sx-else"><label>Somewhere else: <input type="text" autocomplete="off" placeholder="name or address, e.g. 天河城"></label><div class="sxb">${go('')}</div></div>
+  <div class="sx sx-ride"><p>Get a ride 打车: <b class="pk" lang="zh">${esc(pk)}</b></p><div class="sxb"><button type="button" class="btn ghost" data-copy="${esc(pk)}">Copy</button><a class="btn ghost" href="diditaxi://">Open DiDi 滴滴</a></div>
+  <p class="mute">If DiDi doesn't open, open it yourself and paste the pickup.</p></div>
+  <p class="mute">Needs mobile data. Your trip plan works without it.</p></section>`}
+function bindStretch(root){root.querySelectorAll('.stretch').forEach(sx=>{const inp=sx.querySelector('.sx-else input'),as=sx.querySelectorAll('.sx-else a'),cz=sx.dataset.cz,ll=sx.dataset.ll?sx.dataset.ll.split(','):null;
+  const upd=()=>{const q=inp.value.trim();as[0].href=amapURL(q,cz);as[1].href=appleURL(q,ll)};
+  inp.oninput=upd;as.forEach(a=>a.addEventListener('click',e=>{if(!inp.value.trim()){e.preventDefault();inp.focus()}}));
+  sx.querySelectorAll('[data-copy]').forEach(b=>b.onclick=async()=>{try{await navigator.clipboard.writeText(b.dataset.copy);toast('Copied — paste it as the pickup in DiDi')}catch(e){toast('Copy didn’t work: press and hold the pickup to copy it')}});
+  sx.querySelectorAll('[data-stay-edit]').forEach(b=>b.onclick=()=>{if(document.getElementById('ovl').innerHTML)closeOvl();switchTab('help');openHelp('stay')})})}
 /* ---------- service notices (curated notices.json, fetched when online, kept for offline use) ---------- */
 const NURL=/github\.io$|^localhost$|^127\./.test(location.hostname)?'notices.json':'https://lineshpress.github.io/lin-express/notices.json';
 let NOTES=(()=>{try{const v=JSON.parse(localStorage.getItem('lin-notices'));return v&&v.doc&&Array.isArray(v.doc.notices)?v:null}catch(e){return null}})();
@@ -770,13 +804,13 @@ function cardHTML(step,i,n){
   else if(step.k==='border'){const F=ST[step.from],S=ST[step.to];
     h=`${head}<h3>Cross the border: ${esc(F.en)} → ${esc(S.en)}</h3><div class="big">口岸 / 出境 → 入境</div><p>${esc(step.note)}</p><p>Have your <b>passport or permit</b> ready, and the arrival card if asked.</p>${tipHTML(F.id)}`}
   else if(step.k==='walk'){const S=ST[step.to];h=`${head}<h3>Walk to ${esc(S.en)} ${esc(S.zh)}</h3><p>About ${Math.round(step.t)} minutes on foot.${step.note?' '+esc(step.note):''}</p>`}
-  else{const S=ST[step.at];h=`${head}<h3>You have arrived</h3><div class="big">${esc(S.zh)} ${esc(S.en)}</div><p>到达 — you are at your destination.</p>${exitsHTML(S.id,selPlace.to)}`}
+  else{const S=ST[step.at];h=`${head}<h3>You have arrived</h3><div class="big">${esc(S.zh)} ${esc(S.en)}</div><p>到达 — you are at your destination.</p>${exitsHTML(S.id,selPlace.to)}${stretchHTML(S.id,selPlace.to)}`}
   const nl=tripSt&&tripSt.notes||[],nh=notesHTML(i===0?nl:stepNotices(step,nl),new Date());
   return h+nh+`<div class="eacts">${'speechSynthesis' in window?`<button type="button" class="btn ghost" data-say="${i}">🔊 Read aloud</button>`:''}<button type="button" class="btn ghost" data-staff="${i}">Show to staff</button></div>`;
 }
 let trip0=null,tripSt=null,eIdx=0,alts=[],altSel=0;
 function speak(t){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-GB';u.rate=0.9;speechSynthesis.speak(u)}catch(e){}}
-function bindActs(root){root.querySelectorAll('[data-say]').forEach(b=>b.onclick=()=>speak(sayText(tripSt.steps[+b.dataset.say])));
+function bindActs(root){bindStretch(root);root.querySelectorAll('[data-say]').forEach(b=>b.onclick=()=>speak(sayText(tripSt.steps[+b.dataset.say])));
   root.querySelectorAll('[data-staff]').forEach(b=>b.onclick=()=>staffCard(tripSt.steps[+b.dataset.staff]));
   root.querySelectorAll('[data-guide]').forEach(b=>b.onclick=()=>openGuide(+b.dataset.guide||0));
   root.querySelectorAll('[data-staffdest]').forEach(b=>b.onclick=()=>staffCard(null));
@@ -875,7 +909,7 @@ function stepLi(step){
   if(step.k==='exit'){const F=ST[step.from],S=ST[step.to];return walkLi(`At ${esc(F.en)}, follow signs for <b>出站 Exit</b> then <b>${metroSign(S)}</b> to <b>${esc(S.en)} ${esc(S.zh)}</b> (${esc(placeOf(S))}).`)}
   if(step.k==='border'){const F=ST[step.from],S=ST[step.to];return walkLi(`🛂 <b>Cross the border</b> from ${esc(F.en)} ${esc(F.zh)} to <b>${esc(S.en)} ${esc(S.zh)}</b>. ${esc(step.note)}`)}
   if(step.k==='walk'){const S=ST[step.to];return walkLi(`Walk to <b>${esc(S.en)} ${esc(S.zh)}</b> (about ${Math.round(step.t)} min).${step.note?' '+esc(step.note):''}`)}
-  const S=ST[step.at];return `<li class="st"><div class="rail"><span class="node" style="--c:var(--acc);background:var(--acc)"></span></div><div><div class="tt">${sname(S)}</div><p>You have arrived${ST[sel.from]&&ST[sel.from].city!==S.city?' in '+esc(CITY[S.city]):''}. 到达.</p>${exitsHTML(S.id,selPlace.to)}</div></li>`;
+  const S=ST[step.at];return `<li class="st"><div class="rail"><span class="node" style="--c:var(--acc);background:var(--acc)"></span></div><div><div class="tt">${sname(S)}</div><p>You have arrived${ST[sel.from]&&ST[sel.from].city!==S.city?' in '+esc(CITY[S.city]):''}. 到达.</p>${exitsHTML(S.id,selPlace.to)}${stretchHTML(S.id,selPlace.to)}</div></li>`;
 }
 const ribHTML=legs=>`<div class="rib" aria-hidden="true">${legs.map(l=>`<i style="flex:${Math.max(l.t,2).toFixed(1)};background:${l.line?LN[l.line].color:'var(--mute)'}"></i>`).join('')}</div>`;
 function easyHTML(){const st=tripSt.steps,n=st.length;eIdx=Math.min(eIdx,n-1);
@@ -1380,7 +1414,7 @@ const tabs=['route','lines','maps','help','rail'];
 function switchTab(t){tabs.forEach(x=>{document.getElementById(x).hidden=x!==t;document.getElementById('t-'+x).setAttribute('aria-selected',x===t)});
   if(t==='route'&&vb)setVB(vb);if(t==='maps')omShow(omCity,true);if(t==='rail')renderRail();if(location.hash.slice(1)!==t)history.replaceState(null,'',t==='route'?location.pathname+location.search:'#'+t)}
 document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{switchTab(b.dataset.tab);if(b.dataset.tab==='help')openHelp(null)});
-function openHelp(k){document.getElementById('hmenu').hidden=!!k;document.querySelectorAll('.hsec').forEach(x=>x.hidden=x.id!=='h-'+k);if(k==='dl')renderDL();if(k==='gaps')renderGaps();if(k==='notices')renderNotices();window.scrollTo(0,0)}
+function openHelp(k){document.getElementById('hmenu').hidden=!!k;document.querySelectorAll('.hsec').forEach(x=>x.hidden=x.id!=='h-'+k);if(k==='dl')renderDL();if(k==='gaps')renderGaps();if(k==='notices')renderNotices();if(k==='stay')document.getElementById('stayin').value=stayGet();window.scrollTo(0,0)}
 document.querySelectorAll('[data-h]').forEach(b=>b.onclick=()=>openHelp(b.dataset.h));
 document.querySelectorAll('.hback').forEach(b=>b.onclick=()=>openHelp(null));
 document.getElementById('aboutbtn').onclick=()=>{switchTab('help');openHelp('about')};
@@ -1409,8 +1443,11 @@ for(const p of Object.values(HAVE))if(NOMAP&&(p.mapBlob||p.preBlob)){delete p.ma
 if(navigator.onLine!==false){const old=Object.values(HAVE).filter(p=>{const x=PKX.cities[p.id]||PKX.rail[p.id];return x&&(x.v!==p.v||(!NOMAP&&x.map&&(!p.mapBlob||(x.pre&&!p.preBlob))))});
   // a new version: fetch the city again; same version with a map image missing: fetch just that image
   if(old.length)setTimeout(async()=>{for(const p of old){try{const x=PKX.cities[p.id]||PKX.rail[p.id];await IDB.put(x.v!==p.v?await fetchPack(p.id):await addMaps({...p}))}catch(e){}}},3000)}
+{const si=document.getElementById('stayin'),sv=()=>{if(sel.from&&sel.to)render(true)};
+  document.getElementById('staysave').onclick=()=>{staySet(si.value);si.value=stayGet();toast(si.value?'Saved':'Cleared');sv()};
+  document.getElementById('stayclear').onclick=()=>{staySet('');si.value='';toast('Cleared');sv()}}
 setTimeout(loadNotices,0);window.addEventListener('online',loadNotices);setInterval(loadNotices,30*60000);
-window.LX={liveNotices,routeTouch,noticesFor,stepNotices,noticeHTML,get NOTES(){return NOTES},search,trip,trips,ST,LN,G,stepsOf,fareText,viaText,D,PLACES,EXITS,placeExit,timeline,svcWarn,HAVE,PKX,IDB,OM};
+window.LX={amapURL,appleURL,pickupLine,stayGet,staySet,stretchHTML,liveNotices,routeTouch,noticesFor,stepNotices,noticeHTML,get NOTES(){return NOTES},search,trip,trips,ST,LN,G,stepsOf,fareText,viaText,D,PLACES,EXITS,placeExit,timeline,svcWarn,HAVE,PKX,IDB,OM};
 })();
 </script>
 <div class="updbar" id="updbar" hidden><span>A new version of Lin Express is ready.</span><button type="button" class="btn" id="updgo">Update</button></div>

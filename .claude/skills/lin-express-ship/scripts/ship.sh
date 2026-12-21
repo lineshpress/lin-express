@@ -46,7 +46,7 @@ fi
 trap '[ -n "$SERVER" ] && kill $SERVER 2>/dev/null' EXIT
 
 say 'app tests (Playwright, local copy at http://localhost:8765)'
-for t in test3 mob feat packs dlui updbtn maps swfirst exits notices; do
+for t in test3 mob feat packs dlui updbtn maps swfirst exits notices stretch; do
   timeout 900 node source/tools/$t.js "$SHOTS" > "$LOGS/$t.log" 2>&1; rc=$?
   if [ $rc = 0 ] && grep -q 'ERR \[\]' "$LOGS/$t.log" && ! grep -q 'ERR \[.\+\]' "$LOGS/$t.log"; then echo "$t ok"
   else tail -15 "$LOGS/$t.log"; fail "$t.js (log: $LOGS/$t.log)"; fi
