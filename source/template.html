@@ -92,6 +92,7 @@ details.stops{margin-top:6px;font-size:15px}
 details.stops summary{cursor:pointer;color:var(--focus);padding:6px 0;min-height:36px}
 details.stops ol{margin:4px 0 0;padding-left:20px;color:var(--mute)}
 .note{font-size:14px;color:var(--mute);background:var(--card);border-radius:8px;padding:8px 10px;margin-top:8px}
+.notice a{white-space:nowrap}.ndate{margin:10px 0 0;font-weight:700;font-size:14px}
 .gapnote{font-size:14px;line-height:1.45;background:var(--card);border-left:4px solid #e0a100;border-radius:8px;padding:8px 10px;margin:8px 0}
 .sug .gapnote{margin:6px 8px}.gaplist h3{margin:18px 0 4px}.gaplist ul{margin:0;padding-left:20px}.gaplist li{margin:4px 0}
 .alt{margin-top:18px}
@@ -341,7 +342,7 @@ el.addEventListener('click',end);window.LXintro=play;if(h.dataset.intro)play(h.d
 </section>
 
 <section id="help" hidden>
-  <div id="hmenu"><h2>Help</h2><p class="lead">Tap a topic.</p><div class="hmenu"><button type="button" data-h="pay"><span class="ic" aria-hidden="true">💳</span><b>Paying</b><span class="d">Ride codes, cards and train tickets for each city</span></button><button type="button" data-h="find"><span class="ic" aria-hidden="true">📍</span><b>Finding a station</b><span class="d">Amap, Baidu and AI tips for any address</span></button><button type="button" data-h="ask"><span class="ic" aria-hidden="true">🙋</span><b>Ask for help</b><span class="d">A card in Chinese to show station staff</span></button><button type="button" data-h="signs"><span class="ic" aria-hidden="true">🈶</span><b>Signs & words</b><span class="d">The Chinese you will see in stations</span></button><button type="button" data-h="dl"><span class="ic" aria-hidden="true">⬇️</span><b>Downloads</b><span class="d">More cities and trains between regions</span></button><button type="button" data-h="offline"><span class="ic" aria-hidden="true">📶</span><b>Offline, install & updates</b><span class="d">Save the app to your phone, check for a new version</span></button><button type="button" data-h="look"><span class="ic" aria-hidden="true">🎨</span><b>Appearance</b><span class="d">Theme, look and start-up animation</span></button><button type="button" data-h="gaps"><span class="ic" aria-hidden="true">🧩</span><b>What’s missing</b><span class="d">Lines and services not in the app yet</span></button><button type="button" data-h="about"><span class="ic" aria-hidden="true">ℹ️</span><b>About & sources</b><span class="d">Data, maps and credits</span></button></div></div>
+  <div id="hmenu"><h2>Help</h2><p class="lead">Tap a topic.</p><div class="hmenu"><button type="button" data-h="pay"><span class="ic" aria-hidden="true">💳</span><b>Paying</b><span class="d">Ride codes, cards and train tickets for each city</span></button><button type="button" data-h="find"><span class="ic" aria-hidden="true">📍</span><b>Finding a station</b><span class="d">Amap, Baidu and AI tips for any address</span></button><button type="button" data-h="ask"><span class="ic" aria-hidden="true">🙋</span><b>Ask for help</b><span class="d">A card in Chinese to show station staff</span></button><button type="button" data-h="signs"><span class="ic" aria-hidden="true">🈶</span><b>Signs & words</b><span class="d">The Chinese you will see in stations</span></button><button type="button" data-h="dl"><span class="ic" aria-hidden="true">⬇️</span><b>Downloads</b><span class="d">More cities and trains between regions</span></button><button type="button" data-h="offline"><span class="ic" aria-hidden="true">📶</span><b>Offline, install & updates</b><span class="d">Save the app to your phone, check for a new version</span></button><button type="button" data-h="look"><span class="ic" aria-hidden="true">🎨</span><b>Appearance</b><span class="d">Theme, look and start-up animation</span></button><button type="button" data-h="gaps"><span class="ic" aria-hidden="true">🧩</span><b>What’s missing</b><span class="d">Lines and services not in the app yet</span></button><button type="button" data-h="notices"><span class="ic" aria-hidden="true">📣</span><b>Service notices</b><span class="d">Closures, new stations and holiday hours</span></button><button type="button" data-h="about"><span class="ic" aria-hidden="true">ℹ️</span><b>About & sources</b><span class="d">Data, maps and credits</span></button></div></div>
   <div class="hsec" id="h-pay" hidden><button type="button" class="hback">← Help</button>
   <h2>Paying for the metro, trains and ferries</h2>
   <p class="lead">Each city has its own system. Set up Alipay or WeChat Pay with your bank card before you travel: the mainland ride codes live inside them.</p>
@@ -404,6 +405,11 @@ el.addEventListener('click',end);window.LXintro=play;if(h.dataset.intro)play(h.d
   <p class="lead">Plays when the app opens. Tap the animation to skip it.</p>
   <div id="ixhelp"></div>
   <div class="tools"><button type="button" class="btn ghost" id="resetup">Show the welcome setup again</button></div>
+  </div>
+  <div class="hsec" id="h-notices" hidden><button type="button" class="hback">← Help</button>
+  <h2>Service notices</h2>
+  <p class="lead">Closures, newly opened stations and holiday timetables for the next 30 days, checked by hand from official sources. Lin Express looks for new notices when you're online and keeps the last ones for offline use. A route they affect shows a ⚠️ note.</p>
+  <div id="nbox"></div>
   </div>
   <div class="hsec" id="h-gaps" hidden><button type="button" class="hback">← Help</button>
   <h2>What’s missing</h2>
@@ -603,6 +609,44 @@ function exitsHTML(id,place){const ex=EXITS[id];const hit=placeExit(id,place);
   const ph=place?`<p class="placehit">📍 For <b>${esc(place.en)} ${esc(place.zh)}</b>: ${placeHint(id,place,true)}</p>`:'';
   if(!ex)return ph;
   return ph+`<details class="exits"${hit?' open':''}><summary>Which exit? 出口 (${ex.length})</summary><ul>${ex.map(([c,t])=>`<li class="${hit&&hit[0]===c?'hit':''}"><b>${esc(c)}</b><span>${esc(t)}</span></li>`).join('')}</ul></details>`}
+/* ---------- service notices (curated notices.json, fetched when online, kept for offline use) ---------- */
+const NURL=/github\.io$|^localhost$|^127\./.test(location.hostname)?'notices.json':'https://lineshpress.github.io/lin-express/notices.json';
+let NOTES=(()=>{try{const v=JSON.parse(localStorage.getItem('lin-notices'));return v&&v.doc&&Array.isArray(v.doc.notices)?v:null}catch(e){return null}})();
+const nDay=v=>{const m=/^(\d{4})-(\d\d)-(\d\d)$/.exec(v||'');return m?new Date(+m[1],m[2]-1,+m[3]):null};
+const day0=d=>new Date(d.getFullYear(),d.getMonth(),d.getDate());
+const nEnd=n=>{const a=nDay(n.from);return n.to?nDay(n.to):a&&new Date(a.getFullYear(),a.getMonth(),a.getDate()+30)};
+// notices active on `today` or starting within `ahead` days; expired ones never show, however old the saved copy is
+function liveNotices(doc,today,ahead){const t=day0(today),lim=new Date(t.getFullYear(),t.getMonth(),t.getDate()+ahead);
+  return ((doc&&doc.notices)||[]).filter(n=>{const a=nDay(n.from),e=nEnd(n);return a&&e&&a<=lim&&e>=t})}
+// every station, line and city a trip touches: boarding, alighting, changes, walks and each stop passed on the way
+function routeTouch(steps){const st=new Set(),ln=new Set(),city=new Set();
+  for(const s of steps){for(const id of [...(s.ids||[]),s.at,s.from,s.to])if(id&&ST[id])st.add(id);
+    if(s.line)ln.add(s.line);if(s.k==='change'&&s.to&&LN[s.to])ln.add(s.to)}
+  st.forEach(id=>city.add(ST[id].city));return {st,ln,city}}
+const nWide=n=>!(n.lines&&n.lines.length)&&!(n.stations&&n.stations.length);
+function nTouches(n,t){return nWide(n)?t.city.has(n.city):(n.lines||[]).some(l=>t.ln.has(l))||(n.stations||[]).some(id=>t.st.has(id))}
+function noticesFor(steps,doc,today){const t=routeTouch(steps);return liveNotices(doc,today,7).filter(n=>nTouches(n,t))}
+// the notices that name this step's own line or stations (city-wide ones only show at the top)
+function stepNotices(step,list){const t=routeTouch([step]);return list.filter(n=>!nWide(n)&&nTouches(n,t))}
+const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],dmy=d=>d.getDate()+' '+MON[d.getMonth()];
+function noticeHTML(n,today){const a=nDay(n.from),later=a>day0(today),src=/^https:\/\//.test(n.src||'')?n.src:'';
+  return `<div class="gapnote notice" role="note">⚠️ ${esc(n.en)} ${esc(n.zh)}${later?` <b>(from ${dmy(a)})</b>`:''}${src?` <a href="${esc(src)}" target="_blank" rel="noopener">source</a>`:''}</div>`}
+const notesHTML=(list,today)=>list.map(n=>noticeHTML(n,today)).join('');
+const withNotes=(li,h)=>h?li.replace(/<\/div><\/li>$/,h+'</div></li>'):li;
+let nBusy=false;
+async function loadNotices(){if(nBusy)return;nBusy=true;
+  try{const r=await fetch(NURL,{cache:'no-store'});if(!r.ok)return;const doc=await r.json();
+    if(!doc||!Array.isArray(doc.notices))return;const same=NOTES&&JSON.stringify(NOTES.doc)===JSON.stringify(doc);
+    NOTES={t:Date.now(),doc};try{localStorage.setItem('lin-notices',JSON.stringify(NOTES))}catch(e){}
+    if(!same&&sel.from&&sel.to)render(true);const h=document.getElementById('h-notices');if(h&&!h.hidden)renderNotices()}
+  catch(e){}finally{nBusy=false}}
+function renderNotices(){const el=document.getElementById('nbox');if(!el)return;const now=new Date();
+  if(!NOTES){el.innerHTML='<p>Not checked yet — connect to the internet and open this page again.</p>';return}
+  const list=liveNotices(NOTES.doc,now,30),by={};list.forEach(n=>(by[n.city]=by[n.city]||[]).push(n));
+  const ks=Object.keys(by).sort((a,b)=>(CITY[a]||a).localeCompare(CITY[b]||b));
+  el.innerHTML=(ks.length?ks.map(k=>`<h3>${esc(CITY[k]||k)} ${esc(CZ[k]||'')}</h3>${by[k].map(n=>{const a=nDay(n.from),e=nEnd(n);
+    return `<p class="ndate">${dmy(a)}${n.to?(n.to!==n.from?' – '+dmy(e):''):' onwards'}</p>${noticeHTML(n,now)}`}).join('')}`).join(''):'<p>No notices right now.</p>')
+    +`<p class="mute">Last checked ${dmy(new Date(NOTES.t))} ${new Date(NOTES.t).getFullYear()}.</p>`}
 /* ---------- service hours (typical first and last departures) ---------- */
 const SVC={GZ:[6,23],FS:[6,23],SZ:[6.5,23],DG:[6.5,23],HK:[6,24.75],MO:[6.5,23.25],tram:[7,22],rail:[6.5,23],mobus:[6,24],
   HZMBZ:[0,24],HZMBM:[0,24],FHKMO:[7,24],FHKTP:[7.5,22.5],FSKMO:[9.5,19.5]};
@@ -727,7 +771,8 @@ function cardHTML(step,i,n){
     h=`${head}<h3>Cross the border: ${esc(F.en)} → ${esc(S.en)}</h3><div class="big">口岸 / 出境 → 入境</div><p>${esc(step.note)}</p><p>Have your <b>passport or permit</b> ready, and the arrival card if asked.</p>${tipHTML(F.id)}`}
   else if(step.k==='walk'){const S=ST[step.to];h=`${head}<h3>Walk to ${esc(S.en)} ${esc(S.zh)}</h3><p>About ${Math.round(step.t)} minutes on foot.${step.note?' '+esc(step.note):''}</p>`}
   else{const S=ST[step.at];h=`${head}<h3>You have arrived</h3><div class="big">${esc(S.zh)} ${esc(S.en)}</div><p>到达 — you are at your destination.</p>${exitsHTML(S.id,selPlace.to)}`}
-  return h+`<div class="eacts">${'speechSynthesis' in window?`<button type="button" class="btn ghost" data-say="${i}">🔊 Read aloud</button>`:''}<button type="button" class="btn ghost" data-staff="${i}">Show to staff</button></div>`;
+  const nl=tripSt&&tripSt.notes||[],nh=notesHTML(i===0?nl:stepNotices(step,nl),new Date());
+  return h+nh+`<div class="eacts">${'speechSynthesis' in window?`<button type="button" class="btn ghost" data-say="${i}">🔊 Read aloud</button>`:''}<button type="button" class="btn ghost" data-staff="${i}">Show to staff</button></div>`;
 }
 let trip0=null,tripSt=null,eIdx=0,alts=[],altSel=0;
 function speak(t){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-GB';u.rate=0.9;speechSynthesis.speak(u)}catch(e){}}
@@ -870,10 +915,11 @@ function render(keepMap){
     const gb=box.querySelector('#getcnr');if(gb)gb.onclick=()=>openGet(null,{});highlight(null);return}
   const steps=stepsOf(tr,b),hasRail=railLegs(tr).length>0;
   tripSt={t:tr.t,xf:tr.xf,steps,fare:fareText(tr),legs:tr.legs};
-  if(easy){box.innerHTML=easyHTML()+altsHTML();bindEasy(box)}
+  const now=new Date();tripSt.notes=NOTES?noticesFor(steps,NOTES.doc,now):[];const nb=notesHTML(tripSt.notes,now);
+  if(easy){box.innerHTML=nb+easyHTML()+altsHTML();bindEasy(box)}
   else{const nst=tr.legs.filter(l=>l.line&&!isRail(LN[l.line])).reduce((s,l)=>s+l.idx.length-1,0);
-    box.innerHTML=`<div class="sum"><b>≈ ${fmt(tr.t)}</b><span>${hasRail?'door to door, including time at the station before departure and an average wait for the train':tr.xf===0?'no changes':tr.xf+' change'+(tr.xf>1?'s':'')}${!hasRail&&nst?' · '+nst+' stops':''} · ${esc(tripSt.fare)}</span>${ribHTML(tr.legs)}</div>${timesHTML(tr)}${hasRail?'<div class="note">🚄 Train times are typical. Check exact departures and buy tickets in the <b>Railway 12306</b> app (works in English). Popular trains sell out on holidays.</div>':''}${toolsHTML()}
-    <ol class="steps">${steps.map(stepLi).join('')}</ol>${altsHTML()}`;bindActs(box)}
+    box.innerHTML=`${nb}<div class="sum"><b>≈ ${fmt(tr.t)}</b><span>${hasRail?'door to door, including time at the station before departure and an average wait for the train':tr.xf===0?'no changes':tr.xf+' change'+(tr.xf>1?'s':'')}${!hasRail&&nst?' · '+nst+' stops':''} · ${esc(tripSt.fare)}</span>${ribHTML(tr.legs)}</div>${timesHTML(tr)}${hasRail?'<div class="note">🚄 Train times are typical. Check exact departures and buy tickets in the <b>Railway 12306</b> app (works in English). Popular trains sell out on holidays.</div>':''}${toolsHTML()}
+    <ol class="steps">${steps.map(s=>withNotes(stepLi(s),notesHTML(stepNotices(s,tripSt.notes),now))).join('')}</ol>${altsHTML()}`;bindActs(box)}
   box.querySelectorAll('[data-alt]').forEach(bt=>bt.onclick=()=>{altSel=+bt.dataset.alt;eIdx=0;render()});
   highlight(tr.legs,keepMap);
 }
@@ -1334,7 +1380,7 @@ const tabs=['route','lines','maps','help','rail'];
 function switchTab(t){tabs.forEach(x=>{document.getElementById(x).hidden=x!==t;document.getElementById('t-'+x).setAttribute('aria-selected',x===t)});
   if(t==='route'&&vb)setVB(vb);if(t==='maps')omShow(omCity,true);if(t==='rail')renderRail();if(location.hash.slice(1)!==t)history.replaceState(null,'',t==='route'?location.pathname+location.search:'#'+t)}
 document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{switchTab(b.dataset.tab);if(b.dataset.tab==='help')openHelp(null)});
-function openHelp(k){document.getElementById('hmenu').hidden=!!k;document.querySelectorAll('.hsec').forEach(x=>x.hidden=x.id!=='h-'+k);if(k==='dl')renderDL();if(k==='gaps')renderGaps();window.scrollTo(0,0)}
+function openHelp(k){document.getElementById('hmenu').hidden=!!k;document.querySelectorAll('.hsec').forEach(x=>x.hidden=x.id!=='h-'+k);if(k==='dl')renderDL();if(k==='gaps')renderGaps();if(k==='notices')renderNotices();window.scrollTo(0,0)}
 document.querySelectorAll('[data-h]').forEach(b=>b.onclick=()=>openHelp(b.dataset.h));
 document.querySelectorAll('.hback').forEach(b=>b.onclick=()=>openHelp(null));
 document.getElementById('aboutbtn').onclick=()=>{switchTab('help');openHelp('about')};
@@ -1363,7 +1409,8 @@ for(const p of Object.values(HAVE))if(NOMAP&&(p.mapBlob||p.preBlob)){delete p.ma
 if(navigator.onLine!==false){const old=Object.values(HAVE).filter(p=>{const x=PKX.cities[p.id]||PKX.rail[p.id];return x&&(x.v!==p.v||(!NOMAP&&x.map&&(!p.mapBlob||(x.pre&&!p.preBlob))))});
   // a new version: fetch the city again; same version with a map image missing: fetch just that image
   if(old.length)setTimeout(async()=>{for(const p of old){try{const x=PKX.cities[p.id]||PKX.rail[p.id];await IDB.put(x.v!==p.v?await fetchPack(p.id):await addMaps({...p}))}catch(e){}}},3000)}
-window.LX={search,trip,trips,ST,LN,G,stepsOf,fareText,viaText,D,PLACES,EXITS,placeExit,timeline,svcWarn,HAVE,PKX,IDB,OM};
+setTimeout(loadNotices,0);window.addEventListener('online',loadNotices);setInterval(loadNotices,30*60000);
+window.LX={liveNotices,routeTouch,noticesFor,stepNotices,noticeHTML,get NOTES(){return NOTES},search,trip,trips,ST,LN,G,stepsOf,fareText,viaText,D,PLACES,EXITS,placeExit,timeline,svcWarn,HAVE,PKX,IDB,OM};
 })();
 </script>
 <div class="updbar" id="updbar" hidden><span>A new version of Lin Express is ready.</span><button type="button" class="btn" id="updgo">Update</button></div>
