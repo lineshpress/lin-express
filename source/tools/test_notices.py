@@ -45,6 +45,8 @@ assert errs(good(), good()), 'duplicate id'
 assert errs(doc={'updated': '2026-12-21'}), 'no notices list'
 assert errs(doc={'notices': []}), 'no updated'
 assert errs(good(stations=['SZ:罗湖'])), 'station in another city'
+assert errs(good(lines={'GZ1': 1})), 'lines not a list'
+assert errs(good(stations='GZ:公园前')), 'stations not a list'
 e, w = run(good(**{'from': '2026-12-01'}, to='2026-12-31'))
 assert e == [] and any('expired' in x for x in w), (e, w)
 e, w = run(good(**{'from': '2026-10-01'}, to=''))   # open-ended: shown 30 days, then expired

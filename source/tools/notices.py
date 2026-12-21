@@ -67,10 +67,13 @@ def validate(doc, stations, lines, cities, today):
         city = n.get('city')
         if city not in cities:
             e(f'unknown city {city!r}')
-        for lid in n.get('lines') or []:
+        for k in ('lines', 'stations'):
+            if not isinstance(n.get(k, []), list):
+                e(f'"{k}" must be a list')
+        for lid in (n.get('lines') if isinstance(n.get('lines'), list) else []):
             if lid not in lines:
                 e(f'unknown line {lid}')
-        for sid in n.get('stations') or []:
+        for sid in (n.get('stations') if isinstance(n.get('stations'), list) else []):
             if sid not in stations:
                 e(f'unknown station {sid}')
             elif stations[sid] != city:

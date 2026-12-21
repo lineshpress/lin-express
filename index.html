@@ -795,7 +795,11 @@ function bindStretch(root){root.querySelectorAll('.stretch').forEach(sx=>{const 
   sx.querySelectorAll('[data-stay-edit]').forEach(b=>b.onclick=()=>{if(document.getElementById('ovl').innerHTML)closeOvl();switchTab('help');openHelp('stay')})})}
 /* ---------- service notices (curated notices.json, fetched when online, kept for offline use) ---------- */
 const NURL=/github\.io$|^localhost$|^127\./.test(location.hostname)?'notices.json':'https://lineshpress.github.io/lin-express/notices.json';
-let NOTES=(()=>{try{const v=JSON.parse(localStorage.getItem('lin-notices'));return v&&v.doc&&Array.isArray(v.doc.notices)?v:null}catch(e){return null}})();
+// keep only well-formed notices, so a bad entry in the file can never stop trip planning
+const strs=v=>v==null||(Array.isArray(v)&&v.every(x=>typeof x==='string'));
+const okNote=n=>!!n&&typeof n==='object'&&typeof n.from==='string'&&(n.to==null||typeof n.to==='string')&&typeof n.city==='string'&&typeof n.en==='string'&&typeof n.zh==='string'&&strs(n.lines)&&strs(n.stations);
+const cleanDoc=d=>d&&typeof d==='object'&&Array.isArray(d.notices)?{...d,notices:d.notices.filter(okNote)}:null;
+let NOTES=(()=>{try{const v=JSON.parse(localStorage.getItem('lin-notices')),d=v&&cleanDoc(v.doc);return d?{t:v.t,doc:d}:null}catch(e){return null}})();
 const nDay=v=>{const m=/^(\d{4})-(\d\d)-(\d\d)$/.exec(v||'');return m?new Date(+m[1],m[2]-1,+m[3]):null};
 const day0=d=>new Date(d.getFullYear(),d.getMonth(),d.getDate());
 const nEnd=n=>{const a=nDay(n.from);return n.to?nDay(n.to):a&&new Date(a.getFullYear(),a.getMonth(),a.getDate()+30)};
@@ -809,7 +813,7 @@ function routeTouch(steps){const st=new Set(),ln=new Set(),city=new Set();
   st.forEach(id=>city.add(ST[id].city));return {st,ln,city}}
 const nWide=n=>!(n.lines&&n.lines.length)&&!(n.stations&&n.stations.length);
 function nTouches(n,t){return nWide(n)?t.city.has(n.city):(n.lines||[]).some(l=>t.ln.has(l))||(n.stations||[]).some(id=>t.st.has(id))}
-function noticesFor(steps,doc,today){const t=routeTouch(steps);return liveNotices(doc,today,7).filter(n=>nTouches(n,t))}
+function noticesFor(steps,doc,today){try{const t=routeTouch(steps);return liveNotices(cleanDoc(doc),today,7).filter(n=>nTouches(n,t))}catch(e){return []}}
 // the notices that name this step's own line or stations (city-wide ones only show at the top)
 function stepNotices(step,list){const t=routeTouch([step]);return list.filter(n=>!nWide(n)&&nTouches(n,t))}
 const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],dmy=d=>d.getDate()+' '+MON[d.getMonth()];
@@ -817,10 +821,10 @@ function noticeHTML(n,today){const a=nDay(n.from),later=a>day0(today),src=/^http
   return `<div class="gapnote notice" role="note">⚠️ ${esc(n.en)} ${esc(n.zh)}${later?` <b>(from ${dmy(a)})</b>`:''}${src?` <a href="${esc(src)}" target="_blank" rel="noopener">source</a>`:''}</div>`}
 const notesHTML=(list,today)=>list.map(n=>noticeHTML(n,today)).join('');
 const withNotes=(li,h)=>h?li.replace(/<\/div><\/li>$/,h+'</div></li>'):li;
-let nBusy=false;
-async function loadNotices(){if(nBusy)return;nBusy=true;
-  try{const r=await fetch(NURL,{cache:'no-store'});if(!r.ok)return;const doc=await r.json();
-    if(!doc||!Array.isArray(doc.notices))return;const same=NOTES&&JSON.stringify(NOTES.doc)===JSON.stringify(doc);
+let nBusy=false,nLast=0;
+async function loadNotices(){if(nBusy)return;nBusy=true;nLast=Date.now();
+  try{const r=await fetch(NURL,{cache:'no-store'});if(!r.ok)return;const doc=cleanDoc(await r.json());
+    if(!doc)return;const same=NOTES&&JSON.stringify(NOTES.doc)===JSON.stringify(doc);
     NOTES={t:Date.now(),doc};try{localStorage.setItem('lin-notices',JSON.stringify(NOTES))}catch(e){}
     if(!same&&sel.from&&sel.to)render(true);const h=document.getElementById('h-notices');if(h&&!h.hidden)renderNotices()}
   catch(e){}finally{nBusy=false}}
@@ -1100,7 +1104,7 @@ function render(keepMap){
   const steps=stepsOf(tr,b),hasRail=railLegs(tr).length>0;
   tripSt={t:tr.t,xf:tr.xf,steps,fare:fareText(tr),legs:tr.legs};
   const now=new Date();tripSt.notes=NOTES?noticesFor(steps,NOTES.doc,now):[];const nb=notesHTML(tripSt.notes,now);
-  if(easy){box.innerHTML=nb+easyHTML()+altsHTML();bindEasy(box)}
+  if(easy){box.innerHTML=easyHTML()+altsHTML();bindEasy(box)}   // the first card carries the notices
   else{const nst=tr.legs.filter(l=>l.line&&!isRail(LN[l.line])).reduce((s,l)=>s+l.idx.length-1,0);
     box.innerHTML=`${nb}<div class="sum"><b>≈ ${fmt(tr.t)}</b><span>${hasRail?'door to door, including time at the station before departure and an average wait for the train':tr.xf===0?'no changes':tr.xf+' change'+(tr.xf>1?'s':'')}${!hasRail&&nst?' · '+nst+' stops':''} · ${esc(tripSt.fare)}</span>${ribHTML(tr.legs)}</div>${timesHTML(tr)}${hasRail?'<div class="note">🚄 Train times are typical. Check exact departures and buy tickets in the <b>Railway 12306</b> app (works in English). Popular trains sell out on holidays.</div>':''}${toolsHTML()}
     <ol class="steps">${steps.map(s=>withNotes(stepLi(s),notesHTML(stepNotices(s,tripSt.notes),now))).join('')}</ol>${altsHTML()}`;bindActs(box)}
@@ -1596,7 +1600,8 @@ if(navigator.onLine!==false){const old=Object.values(HAVE).filter(p=>{const x=PK
 {const si=document.getElementById('stayin'),sv=()=>{if(sel.from&&sel.to)render(true)};
   document.getElementById('staysave').onclick=()=>{staySet(si.value);si.value=stayGet();toast(si.value?'Saved':'Cleared');sv()};
   document.getElementById('stayclear').onclick=()=>{staySet('');si.value='';toast('Cleared');sv()}}
-setTimeout(loadNotices,0);window.addEventListener('online',loadNotices);setInterval(loadNotices,30*60000);
+setTimeout(loadNotices,0);window.addEventListener('online',loadNotices);
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&Date.now()-nLast>60000)loadNotices()});setInterval(loadNotices,30*60000);
 window.LX={amapURL,appleURL,pickupLine,stayGet,staySet,stretchHTML,liveNotices,routeTouch,noticesFor,stepNotices,noticeHTML,get NOTES(){return NOTES},search,trip,trips,ST,LN,G,stepsOf,fareText,viaText,D,PLACES,EXITS,placeExit,timeline,svcWarn,HAVE,PKX,IDB,OM};
 })();
 </script>
@@ -1638,7 +1643,7 @@ function check(){
   });
 }
 installUI();
-var APPV='7b6650ccb1',REG=null,us=function(m){$('updst').textContent=m};
+var APPV='3d3180e135',REG=null,us=function(m){$('updst').textContent=m};
 if(/[?&]u=\d/.test(location.search))try{history.replaceState(null,'',location.pathname+location.hash)}catch(e){}
 function curVer(){return ('caches' in window?caches.keys():Promise.resolve([])).then(function(ks){ks=ks.filter(function(k){return k.indexOf('lin-express-')===0});return ks.length?ks[ks.length-1].slice(12):''})}
 function goTo(v){try{if(v)sessionStorage.setItem('lin-upd',v);sessionStorage.setItem('lin-nointro','1')}catch(e){}}
