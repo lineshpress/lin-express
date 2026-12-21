@@ -30,9 +30,12 @@ python3 .claude/skills/lin-express-data-check/scripts/check_data.py > "$LOGS/dat
 grep -E '^## ' "$LOGS/data_check.md"
 [ $rc = 0 ] || { grep -A20 '^## BLOCKING' "$LOGS/data_check.md" | head -20; fail "data check found blocking problems (full report: $LOGS/data_check.md)"; }
 
+say 'service notices'
+python3 source/tools/notices.py || fail 'notices.json has problems (see above)'
+
 # 3. tests ------------------------------------------------------------------------------------------------
 say 'python tests'
-for t in test_webp_maps test_exits_places; do
+for t in test_webp_maps test_exits_places test_notices; do
   python3 source/tools/$t.py > "$LOGS/$t.log" 2>&1 && tail -1 "$LOGS/$t.log" | grep -qx ok && echo "$t ok" || { tail -15 "$LOGS/$t.log"; fail "$t"; }
 done
 
