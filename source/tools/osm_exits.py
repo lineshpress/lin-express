@@ -49,7 +49,8 @@ def exit_letter(ref, name):
 def step_flag(wh, lift):
     """1: step-free (a lift or level access) by the entrance's own tags, 0: steps only, None: not known"""
     wh, lift = (wh or '').strip().lower(), (lift or '').strip().lower()
-    if wh in ('yes', 'designated', 'limited') or lift in ('yes', 'only'): return 1
+    # 'limited' (often a staff-run stair lift that won't take a suitcase) counts as not known
+    if wh in ('yes', 'designated') or lift in ('yes', 'only'): return 1
     return 0 if wh == 'no' else None
 
 
@@ -101,6 +102,11 @@ def assign(entrances, stations):
         cand = [c for c in cand if c[0] <= NAMED]
         if not cand: continue
         named = [c for c in cand if e.get('name') and re.sub('站$', '', c[1]['zh']) in e['name']]
+        # a street tram or light-rail stop has no entrances of its own: it only takes one named for it, and only
+        # when no metro station is near (HK exits are named after streets that tram stops are named after too)
+        cand = [c for c in cand if not c[1].get('tram')]
+        if cand: named = [c for c in named if not c[1].get('tram')]
+        if not named and not cand: continue
         d, s = min(named, key=lambda c: c[0]) if named else min(cand, key=lambda c: c[0])
         if not named and d > NEAR: continue
         out.setdefault(s['id'], {})
@@ -210,7 +216,9 @@ def stations():
     """every metro, light-rail and tram station with a known position: downloadable cities, and the built-in ones too
     (build_region.py keeps the hand-made Wikipedia exit lists there and uses these only where a station has none)"""
     D = json.load(open(os.path.join(SRC, 'data_region.json')))
-    return [s for s in D['stations'] if s.get('kind') != 'rail' and s.get('ll') and not s.get('est')]
+    tram = {l['id'] for l in D['lines'] if l.get('kind') == 'tram'}
+    return [dict(s, tram=bool(s.get('lines')) and all(x in tram for x in s['lines']))
+            for s in D['stations'] if s.get('kind') != 'rail' and s.get('ll') and not s.get('est')]
 
 
 def step_flags():

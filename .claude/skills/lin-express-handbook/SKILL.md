@@ -130,9 +130,11 @@ opencc-python-reimplemented.
 - Exit lists: hand-made (Wikipedia, `exits_cache.json`) win for Guangdong/HK/Macau; every other station with at least two
   lettered OpenStreetMap entrances gets an OSM list (`exits_osm.json`, built-in cities included since Dec 2026).
 - `osm_exits.py` also writes `source/exits_step.json` `{station: {letter: 1|0}}` from the entrance's own tags:
-  1 = `wheelchair` yes/designated/limited or `elevator` yes/only (step-free); 0 = `wheelchair=no`. Matched to any exit
-  list by exact letter; the app shows "♿ lift" / "steps" and, on trips starting at a railway station, pier or airport,
-  "With luggage? Exit X has a lift". Never infer from nearby `highway=elevator` nodes (platform or mall lifts).
+  1 = `wheelchair` yes/designated or `elevator` yes/only (step-free); 0 = `wheelchair=no`; `limited` = not known
+  (often a staff-run stair lift). Matched to any exit
+  list by exact letter; the app shows "♿ step-free" / "steps" and, on trips starting at a railway station (or the metro
+  station linked to one), pier or airport, "With luggage? Exit X is step-free ♿". Street tram / light-rail stops never take
+  an entrance when a metro station is within 600 m (they used to grab MTR exits in Central). Never infer from nearby `highway=elevator` nodes (platform or mall lifts).
 - `osm_exits.py --entrances` re-downloads entrances (and their tags) but reuses the saved street names; then run
   `--new-streets` if new entrances need a street. QLever answers 429 after a burst of queries: wait ~5 minutes.
 

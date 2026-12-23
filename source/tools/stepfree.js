@@ -14,11 +14,12 @@ const bad=[],ok=(c,m)=>{console.log((c?'✓ ':'✗ ')+m);if(!c)bad.push(m)};
  console.log('stations:',JSON.stringify(S));
  // from the railway station to a station with a step-free exit
  let res=await go('R:广州南',S.mixed);await p.screenshot({path:D+'/stepfree_route.png',fullPage:true});
- ok(new RegExp('With luggage\\? Exits? '+S.m1[0]+'\\b.*lift').test(res),'luggage hint names the step-free exit: '+(res.match(/With luggage[^\n]*/)||[''])[0]);
+ ok(new RegExp('With luggage\\? Exits? '+S.m1[0]+'\\b.*step-free').test(res),'luggage hint names the step-free exit: '+(res.match(/With luggage[^\n]*/)||[''])[0]);
  const li=await p.locator('#res .exits li').evaluateAll(l=>l.map(x=>x.textContent));console.log(JSON.stringify(li));
- ok(li.some(t=>t.startsWith(S.m1[0])&&/♿ lift/.test(t)),'step-free exit tagged ♿ lift');ok(li.some(t=>t.startsWith(S.m0[0])&&/steps/.test(t)),'steps-only exit says steps');
- ok(li.filter(t=>/♿ lift/.test(t)).length===S.m1.length,'only flagged exits are tagged');
+ ok(li.some(t=>t.startsWith(S.m1[0])&&/♿ step-free/.test(t)),'step-free exit tagged ♿ step-free');ok(li.some(t=>t.startsWith(S.m0[0])&&/steps/.test(t)),'steps-only exit says steps');
+ ok(li.filter(t=>/♿ step-free/.test(t)).length===S.m1.length,'only flagged exits are tagged');
  // ordinary trip: no luggage hint
+ res=await go('GZ:广州南站',S.mixed);ok(/With luggage/.test(res),'luggage hint from the metro station at the railway station');
  res=await go('GZ:体育西路',S.mixed);ok(!/With luggage/.test(res),'no luggage hint from an ordinary metro station');
  // from the railway station to a station with exits but none step-free: generic line, also under the list
  res=await go('R:广州南',S.none);ok(/With luggage\? Most stations have a lift at one exit: follow the 无障碍电梯/.test(res),'generic luggage line where none is known');
@@ -27,7 +28,7 @@ const bad=[],ok=(c,m)=>{console.log((c?'✓ ':'✗ ')+m);if(!c)bad.push(m)};
  res=await go('R:广州南',S.bare);ok(/With luggage\? Most stations/.test(res),'station without an exit list: generic line ('+S.bare+')');
  // the place's own step-free exit comes first
  const h=await p.evaluate(S=>LX.luggageHTML(S.two,{en:'X',zh:'X',id:S.two,ex:S.t1[S.t1.length-1]}),S);
- ok(new RegExp('Exits '+S.t1[S.t1.length-1]+' and ').test(h.replace(/<[^>]+>/g,'')),'the place’s exit is named first: '+h.replace(/<[^>]+>/g,''));
+ ok(new RegExp('Exits '+S.t1[S.t1.length-1]+' and .*step-free').test(h.replace(/<[^>]+>/g,'')),'the place’s exit is named first: '+h.replace(/<[^>]+>/g,''));
  // step-by-step view: last card
  await go('R:广州南',S.mixed);await p.click('#easybtn');await p.waitForTimeout(300);
  for(let i=0;i<15&&await p.locator('#en:not([disabled])').count();i++){await p.click('#en');await p.waitForTimeout(80)}

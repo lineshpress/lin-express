@@ -525,7 +525,7 @@ for(const s of D.stations){s.k=[norm(s.en),s.py||'',...(s.al||[]).map(norm)]}
 const PLACES=(D.places||[]).map(([en,zh,id,w,ex,tip,m])=>({en,zh,id,ex,tip,m,k:[norm(en),...String(w||'').split(/\s+/).filter(Boolean).map(norm)].filter(Boolean)}));
 const EXITS=D.exits||{};
 /* ---------- timing model ---------- */
-const SPEED={GZ3:58,GZ3N:60,GZ14:66,GZ14B:66,GZ21:66,GZ18:110,GZ22:105,SZ11:66,SZ14:70,GZAPM:24,GZ9:48,GZ4:52,GZ13:50,SZ13:50,SZ16:48,SZ20:50,SZ10:48,SZ6:50,
+const SPEED={GZ3:58,GZ3N:60,GZ14:66,GZ14B:66,GZ21:66,GZ18:110,GZ22:105,SZ11:66,SZ14:70,GZAPM:24,GZ9:48,GZ4:52,GZ13:50,GZ13S:50,SZ13:50,SZ16:48,SZ20:50,SZ10:48,SZ6:50,
   HKAEL:85,HKEAL:52,HKEALB:52,HKTML:45,HKTCL:55,HKDRL:40,MOTPL:32,MOSPV:28,MOHQL:30,MOCITY:16,DG1:60,DG2:55,FS2:45,FS3:50,HKTRAM:11,HKTRAMHV:11,SZPSY:30,SZTLH1:20,SZTLH2:20,FSTGM1:22,GZTHP2:20};
 for(const id in LN)if(/^HKLR/.test(id))SPEED[id]=20;
 for(const c in CM)Object.assign(SPEED,CM[c].speed||{});
@@ -628,14 +628,15 @@ function placeHint(id,place,html){const hit=placeExit(id,place),w=place.id===id?
 function exitsHTML(id,place){const ex=EXITS[id];const hit=placeExit(id,place);
   const ph=place?`<p class="placehit">📍 For <b>${esc(place.en)} ${esc(place.zh)}</b>: ${placeHint(id,place,true)}</p>`:'';
   if(!ex)return ph;
-  return ph+`<details class="exits"${hit?' open':''}><summary>Which exit? 出口 (${ex.length})</summary><ul>${ex.map(([c,t,f])=>`<li class="${hit&&hit[0]===c?'hit':''}"><b>${esc(c)}</b><span>${esc(t)}${f===1?' <i class="sf">♿ lift</i>':f===0?' <i class="sf0">steps</i>':''}</span></li>`).join('')}</ul>${stepExits(id).length?'':`<p class="mute">${LIFT}</p>`}</details>`}
+  return ph+`<details class="exits"${hit?' open':''}><summary>Which exit? 出口 (${ex.length})</summary><ul>${ex.map(([c,t,f])=>`<li class="${hit&&hit[0]===c?'hit':''}"><b>${esc(c)}</b><span>${esc(t)}${f===1?' <i class="sf">♿ step-free</i>':f===0?' <i class="sf0">steps</i>':''}</span></li>`).join('')}</ul>${stepExits(id).length?'':`<p class="mute">${LIFT}</p>`}</details>`}
 /* ---------- step-free exits (OpenStreetMap entrance tags): a hint for travellers with luggage ---------- */
 const LIFT='Most stations have a lift at one exit: follow the 无障碍电梯 (accessible lift) signs.';
 const stepExits=id=>(EXITS[id]||[]).filter(e=>e[2]===1).map(e=>e[0]);
 // trips from a railway station, ferry pier or airport usually come with luggage
-function luggageTrip(){const F=ST[sel.from];return !!F&&(F.kind==='rail'||!!F.term||/机场/.test(F.zh)||/airport/i.test(F.en))}
+function luggageTrip(){const F=ST[sel.from];return !!F&&(F.kind==='rail'||!!F.term||/机场/.test(F.zh)||/airport/i.test(F.en)||
+  D.links.some(k=>k[3]!=='border'&&(k[0]===F.id&&ST[k[1]]&&ST[k[1]].kind==='rail'||k[1]===F.id&&ST[k[0]]&&ST[k[0]].kind==='rail')))}
 function luggageHTML(id,place){const hit=placeExit(id,place);let l=stepExits(id);if(hit&&l.includes(hit[0]))l=[hit[0],...l.filter(x=>x!==hit[0])];l=l.slice(0,2);
-  return `<p class="lug">🧳 With luggage? ${l.length?`${l.length>1?'Exits':'Exit'} ${l.map(x=>`<b class="ex">${esc(x)}</b>`).join(' and ')} ${l.length>1?'have':'has'} a lift ♿ (无障碍电梯).`:LIFT}</p>`}
+  return `<p class="lug">🧳 With luggage? ${l.length?`${l.length>1?'Exits':'Exit'} ${l.map(x=>`<b class="ex">${esc(x)}</b>`).join(' and ')} ${l.length>1?'are':'is'} step-free ♿ (lift or ramp).`:LIFT}</p>`}
 /* ---------- the last stretch: hand over to Amap / Apple Maps by name, and a pickup line for a ride ---------- */
 const amapURL=(q,cz)=>`https://uri.amap.com/search?keyword=${encodeURIComponent(q)}${cz?'&city='+encodeURIComponent(cz):''}&callnative=1&src=linexpress`;
 const appleURL=(q,ll)=>`https://maps.apple.com/?daddr=${encodeURIComponent(q)}&dirflg=w${ll?'&sll='+ll[0]+','+ll[1]:''}`;

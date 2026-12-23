@@ -183,7 +183,7 @@ DR = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..
 assert not [k for k, v in DR['exits'].items() for e in v if e[1] == 'exit'], 'exit text "exit"'
 # step-free flags: wheelchair / elevator tags on the entrance itself
 from osm_exits import step_flag
-for (wh, lift), want in {('yes', ''): 1, ('designated', ''): 1, ('limited', ''): 1, ('', 'only'): 1, ('', 'yes'): 1, ('no', 'yes'): 1,
+for (wh, lift), want in {('yes', ''): 1, ('designated', ''): 1, ('limited', ''): None, ('', 'only'): 1, ('', 'yes'): 1, ('no', 'yes'): 1,
                          ('no', ''): 0, ('', ''): None, ('unknown', 'no'): None}.items():
     assert step_flag(wh, lift) == want, ((wh, lift), step_flag(wh, lift), want)
 # an old entrance download (4 columns) still reads, with no flags
@@ -198,8 +198,21 @@ assert r[0]['step'] == 1, r
 stx = [{'id': 'GZ:x', 'zh': 'x', 'll': (23.1, 113.3)}]
 a2 = assign([{'ref': 'A', 'name': '', 'lat': 23.1003, 'lon': 113.3, 'step': 0}, {'ref': 'A', 'name': '', 'lat': 23.1001, 'lon': 113.3, 'step': 1}], stx)
 assert a2['GZ:x'][0]['step'] == 1, a2
+# a street tram stop never takes a metro entrance unless the entrance is named for it
+stt = [{'id': 'HK:tram', 'zh': '北街', 'll': (22.2800, 114.1300), 'tram': True}, {'id': 'HK:mtr', 'zh': '堅尼地城', 'll': (22.2815, 114.1300)}]
+a3 = assign([{'ref': 'A', 'name': '', 'lat': 22.2801, 'lon': 114.1300}, {'ref': 'B', 'name': '', 'lat': 22.2802, 'lon': 114.1300}], stt)
+assert 'HK:tram' not in a3 and len(a3.get('HK:mtr', [])) == 2, a3
+a4 = assign([{'ref': 'A', 'name': '北街站A出入口', 'lat': 22.2801, 'lon': 114.1300}], stt)
+assert 'HK:tram' not in a4, a4   # a metro station is near: even a named entrance is probably the metro's
+a5 = assign([{'ref': 'A', 'name': '北街站A出入口', 'lat': 22.2801, 'lon': 114.1300}], stt[:1])
+assert 'HK:tram' in a5, a5
 # flags reach the built exits as a third field, only 0 or 1, in built-in and downloadable cities
 fl = [(k, e) for k, v in DR['exits'].items() for e in v if len(e) > 2]
 assert len(fl) >= 300 and all(e[2] in (0, 1) and len(e) == 3 for k, e in fl), len(fl)
 assert any(k.startswith('HK:') for k, e in fl) and any(k.startswith('XA:') for k, e in fl), 'HK and XA flags'
+LK = {l['id']: l.get('kind') for l in DR['lines']}
+tramx = [k for k in DR['exits'] if k.startswith('HK:') and next(s for s in DR['stations'] if s['id'] == k)['lines'] and
+         all(LK.get(l) == 'tram' for l in next(s for s in DR['stations'] if s['id'] == k)['lines'])]
+assert not tramx, ('HK tram / light rail stops with exit lists', tramx)
+assert 'GZ:地铁香雪站' not in DR['exits'] and any(len(e) > 2 for e in DR['exits']['HK:中環']), 'tram stops lose metro exits; metro stations keep their flags'
 print('ok')
