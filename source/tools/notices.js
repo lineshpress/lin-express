@@ -27,11 +27,18 @@ const texts=async(p,s)=>(await p.locator(s).allInnerTexts()).join('\n');
  ok(!['c','d','e','f','g','m1','m2','m3','m4'].some(x=>has(top,x)),'no other city, expired, later, other line or not-downloaded notices');
  ok(/from 11 Jan/.test(top),'a notice not active yet says when it starts');
  ok(await p.locator('#res > .notice a[href="https://example.org/a"]').innerText().catch(()=>'')==='source','banner links its source');
+ const dd=await p.evaluate(()=>[LX.noticeHTML({from:'2027-01-11',to:'',en:'Opens at 12:00 on 11 Jan.',zh:'1月11日开通',src:'https://e.org'},new Date()),LX.noticeHTML({from:'2027-01-11',to:'',en:'Opens soon.',zh:'',src:'https://e.org'},new Date())]);
+ ok(!/\(from 11 Jan\)/.test(dd[0])&&/\(from 11 Jan\)/.test(dd[1]),'no second "from" date when the text already gives it');
+ // a changed notices file keeps what's on screen: open lists, typed text, scroll
+ await p.locator('#res details').first().evaluate(d=>d.open=true);await p.locator('#res .sx-else input').fill('天河城');await p.evaluate(()=>window.scrollTo(0,600));
+ mode='doc2';await c.clock.setFixedTime(new Date('2027-01-08T10:02:00+08:00'));await p.evaluate(()=>window.dispatchEvent(new Event('online')));await p.waitForTimeout(600);
+ const kept=await p.evaluate(()=>[document.querySelector('#res details').open,document.querySelector('#res .sx-else input').value,Math.round(scrollY)]);
+ ok(has(await texts(p,'#res > .notice'),'h')&&kept[0]&&kept[1]==='天河城'&&kept[2]===600,'new notices arrive without losing what’s on screen: '+kept);mode='doc';
  const stepN=await texts(p,'#res ol.steps li .notice');ok(has(stepN,'a')&&has(stepN,'b'),'repeated on the step that rides Line 1');
  const tch=await p.evaluate(()=>{const t=LX.routeTouch(LX.stepsOf(LX.trips('GZ:体育西路','GZ:公园前',0)[0],'GZ:公园前'));return [t.st.has('GZ:农讲所'),t.ln.has('GZ1'),t.city.has('GZ')]});
  ok(tch.every(Boolean),'routeTouch has passed stations, lines and cities: '+tch);
  ok(await p.evaluate(()=>{try{return LX.noticesFor([{k:'arrive',at:'XA:钟楼'},{k:'ride',line:'XA2',ids:['XA:钟楼','XA:北大街']}],LX.NOTES.doc,new Date()).length>=0}catch(e){return false}}),'unknown ids don\'t throw');
- ok(JSON.parse(await p.evaluate(()=>localStorage.getItem('lin-notices'))||'{}').doc?.notices?.length===7,'saved for offline use (well-formed notices only)');
+ ok(JSON.parse(await p.evaluate(()=>localStorage.getItem('lin-notices'))||'{}').doc?.notices?.length===8,'saved for offline use (well-formed notices only)');
  // step-by-step view: the first card carries the notices
  await p.click('#easybtn');await p.waitForTimeout(400);
  const card=await texts(p,'#res .ecard');ok(has(card,'a')&&has(card,'b'),'step-by-step: first card shows the notices');

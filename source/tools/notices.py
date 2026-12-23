@@ -11,8 +11,8 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')
 
 
 def load_ids(root=ROOT):
-    """(station id -> city code, line ids, city codes) from the built-in data and every city download."""
-    st, ln, ct = {}, set(), set()
+    """(station id -> city code, line id -> city code, city codes) from the built-in data and every city download."""
+    st, ln, ct = {}, {}, set()
     base = json.load(open(os.path.join(root, 'source', 'data_base.json'), encoding='utf-8'))
     ct.update(base.get('cities', {}))
     for d in [base] + [json.load(open(p, encoding='utf-8')) for p in sorted(glob.glob(os.path.join(root, 'packs', '*.json')))]:
@@ -20,7 +20,7 @@ def load_ids(root=ROOT):
             st[s['id']] = s.get('city')
             if s.get('city'):
                 ct.add(s['city'])
-        ln.update(l['id'] for l in d.get('lines', []))
+        ln.update((l['id'], l.get('city')) for l in d.get('lines', []))
     return st, ln, ct
 
 
@@ -73,6 +73,8 @@ def validate(doc, stations, lines, cities, today):
         for lid in (n.get('lines') if isinstance(n.get('lines'), list) else []):
             if lid not in lines:
                 e(f'unknown line {lid}')
+            elif isinstance(lines, dict) and lines[lid] and lines[lid] != city:
+                e(f'line {lid} is in {lines[lid]}, not {city}')
         for sid in (n.get('stations') if isinstance(n.get('stations'), list) else []):
             if sid not in stations:
                 e(f'unknown station {sid}')

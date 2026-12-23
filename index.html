@@ -798,7 +798,7 @@ function stretchHTML(id,place){const S=ST[id];if(!S)return '';const cz=CZ[S.city
   <p class="mute">Needs mobile data. Your trip plan works without it.</p></section>`}
 function bindStretch(root){root.querySelectorAll('.stretch').forEach(sx=>{const inp=sx.querySelector('.sx-else input'),as=sx.querySelectorAll('.sx-else a'),cz=sx.dataset.cz,ll=sx.dataset.ll?sx.dataset.ll.split(','):null;
   const upd=()=>{const q=inp.value.trim();as[0].href=amapURL(q,cz);as[1].href=appleURL(q,ll)};
-  inp.oninput=upd;as.forEach(a=>a.addEventListener('click',e=>{if(!inp.value.trim()){e.preventDefault();inp.focus()}}));
+  inp.oninput=upd;inp.onkeydown=e=>{if(e.key==='Enter'&&inp.value.trim()){e.preventDefault();as[0].click()}};as.forEach(a=>a.addEventListener('click',e=>{if(!inp.value.trim()){e.preventDefault();inp.focus()}}));
   sx.querySelectorAll('[data-copy]').forEach(b=>b.onclick=async()=>{try{await navigator.clipboard.writeText(b.dataset.copy);toast('Copied — paste it as the pickup in DiDi')}catch(e){toast('Copy didn’t work: press and hold the pickup to copy it')}});
   sx.querySelectorAll('[data-stay-edit]').forEach(b=>b.onclick=()=>{if(document.getElementById('ovl').innerHTML)closeOvl();switchTab('help');openHelp('stay')})})}
 /* ---------- service notices (curated notices.json, fetched when online, kept for offline use) ---------- */
@@ -825,16 +825,21 @@ function noticesFor(steps,doc,today){try{const t=routeTouch(steps);return liveNo
 // the notices that name this step's own line or stations (city-wide ones only show at the top)
 function stepNotices(step,list){const t=routeTouch([step]);return list.filter(n=>!nWide(n)&&nTouches(n,t))}
 const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],dmy=d=>d.getDate()+' '+MON[d.getMonth()];
-function noticeHTML(n,today){const a=nDay(n.from),later=a>day0(today),src=/^https:\/\//.test(n.src||'')?n.src:'';
+function noticeHTML(n,today){const a=nDay(n.from),later=a>day0(today)&&!(n.en||'').includes(dmy(a)),src=/^https:\/\//.test(n.src||'')?n.src:'';
   return `<div class="gapnote notice" role="note">⚠️ ${esc(n.en)} ${esc(n.zh)}${later?` <b>(from ${dmy(a)})</b>`:''}${src?` <a href="${esc(src)}" target="_blank" rel="noopener">source</a>`:''}</div>`}
 const notesHTML=(list,today)=>list.map(n=>noticeHTML(n,today)).join('');
 const withNotes=(li,h)=>h?li.replace(/<\/div><\/li>$/,h+'</div></li>'):li;
+// redraw the result without losing what's on screen: open lists, typed text, scroll position
+function keepView(f){const box=document.getElementById('res'),op=[...box.querySelectorAll('details')].map(d=>d.open),
+  tx=[...box.querySelectorAll('input')].map(i=>i.value),y=scrollY;f();
+  box.querySelectorAll('details').forEach((d,i)=>{if(op[i])d.open=true});
+  box.querySelectorAll('input').forEach((x,i)=>{if(tx[i]){x.value=tx[i];x.dispatchEvent(new Event('input'))}});scrollTo(0,y)}
 let nBusy=false,nLast=0;
 async function loadNotices(){if(nBusy)return;nBusy=true;nLast=Date.now();
   try{const r=await fetch(NURL,{cache:'no-store'});if(!r.ok)return;const doc=cleanDoc(await r.json());
     if(!doc)return;const same=NOTES&&JSON.stringify(NOTES.doc)===JSON.stringify(doc);
     NOTES={t:Date.now(),doc};try{localStorage.setItem('lin-notices',JSON.stringify(NOTES))}catch(e){}
-    if(!same&&sel.from&&sel.to)render(true);const h=document.getElementById('h-notices');if(h&&!h.hidden)renderNotices()}
+    if(!same&&sel.from&&sel.to)keepView(()=>render(true));const h=document.getElementById('h-notices');if(h&&!h.hidden)renderNotices()}
   catch(e){}finally{nBusy=false}}
 function renderNotices(){const el=document.getElementById('nbox');if(!el)return;const now=new Date();
   if(!NOTES){el.innerHTML='<p>Not checked yet — connect to the internet and open this page again.</p>';return}
@@ -1607,6 +1612,7 @@ if(navigator.onLine!==false){const old=Object.values(HAVE).filter(p=>{const x=PK
   if(old.length)setTimeout(async()=>{for(const p of old){try{const x=PKX.cities[p.id]||PKX.rail[p.id];await IDB.put(x.v!==p.v?await fetchPack(p.id):await addMaps({...p}))}catch(e){}}},3000)}
 {const si=document.getElementById('stayin'),sv=()=>{if(sel.from&&sel.to)render(true)};
   document.getElementById('staysave').onclick=()=>{staySet(si.value);si.value=stayGet();toast(si.value?'Saved':'Cleared');sv()};
+  si.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();document.getElementById('staysave').click()}};
   document.getElementById('stayclear').onclick=()=>{staySet('');si.value='';toast('Cleared');sv()}}
 setTimeout(loadNotices,0);window.addEventListener('online',loadNotices);
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&Date.now()-nLast>60000)loadNotices()});setInterval(loadNotices,30*60000);
@@ -1651,7 +1657,7 @@ function check(){
   });
 }
 installUI();
-var APPV='8fd4e2f9e8',REG=null,us=function(m){$('updst').textContent=m};
+var APPV='ee3f2cb743',REG=null,us=function(m){$('updst').textContent=m};
 if(/[?&]u=\d/.test(location.search))try{history.replaceState(null,'',location.pathname+location.hash)}catch(e){}
 function curVer(){return ('caches' in window?caches.keys():Promise.resolve([])).then(function(ks){ks=ks.filter(function(k){return k.indexOf('lin-express-')===0});return ks.length?ks[ks.length-1].slice(12):''})}
 function goTo(v){try{if(v)sessionStorage.setItem('lin-upd',v);sessionStorage.setItem('lin-nointro','1')}catch(e){}}

@@ -52,7 +52,11 @@ assert e == [] and any('expired' in x for x in w), (e, w)
 e, w = run(good(**{'from': '2026-10-01'}, to=''))   # open-ended: shown 30 days, then expired
 assert e == [] and any('expired' in x for x in w), (e, w)
 
+LIDS = ({'GZ:体育西路': 'GZ', 'GZ:公园前': 'GZ'}, {'GZ1': 'GZ', 'SZ1': 'SZ'}, {'GZ', 'SZ'})
+assert validate({'updated': '2026-12-21', 'notices': [good(lines=['SZ1'], stations=[])]}, *LIDS, TODAY)[0], 'line in another city'
+assert validate({'updated': '2026-12-21', 'notices': [good()]}, *LIDS, TODAY) == ([], []), 'same city line ok'
 st, ln, ct = load_ids(ROOT)
+assert ln.get('GZ1') == 'GZ', 'load_ids gives each line its city'
 assert st.get('GZ:体育西路') == 'GZ' and 'GZ1' in ln and 'XA' in ct and 'T:港澳碼頭' in st, 'load_ids'
 assert any(k.startswith('XA:') for k in st), 'pack stations loaded'
 doc = json.load(open(os.path.join(ROOT, 'notices.json'), encoding='utf-8'))

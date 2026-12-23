@@ -41,6 +41,8 @@ async function plan(p,a,z){for(const [f,v] of [['#from',a],['#to',z]]){await p.f
  await sx.locator('.sx-else input').fill('天河城');await p.waitForTimeout(100);
  const el=await sx.locator('.sx-else a').evaluateAll(a=>a.map(x=>x.href));
  ok(el.length===2&&el[0].includes(encodeURIComponent('天河城'))&&el[1].includes(encodeURIComponent('天河城')),'Somewhere else updates both links');
+ await p.evaluate(()=>{window.__amap=0;document.querySelector('#res .sx-else a').addEventListener('click',e=>{window.__amap++;e.preventDefault()})});
+ await sx.locator('.sx-else input').press('Enter');ok(await p.evaluate(()=>window.__amap)===1,'Return in "Somewhere else" opens Amap');
  // where I'm staying
  await sx.locator('[data-stay-edit]').click();await p.waitForTimeout(200);
  ok(await p.locator('#h-stay').isVisible(),'Save link opens Help → Where I’m staying');
@@ -52,7 +54,8 @@ async function plan(p,a,z){for(const [f,v] of [['#from',a],['#to',z]]){await p.f
  const sh2=await sx2.locator('.sx-stay a').first().getAttribute('href');ok(sh2.includes(encodeURIComponent('Hotel "A" & <b>bold</b>')),'stay link encoded');
  ok(!/Walk to (?!where)/.test(t2)&&/地铁公园前站/.test(t2),'station-only trip: no place row, pickup at the station');
  await p.evaluate(()=>LX.staySet('   '));ok(await p.evaluate(()=>LX.stayGet()==='' && localStorage.getItem('lin-stay')===null),'spaces count as empty');
- await p.click('#t-help');await p.click('[data-h=stay]');await p.fill('#stayin','My flat');await p.click('#staysave');await p.click('#stayclear');
+ await p.click('#t-help');await p.click('[data-h=stay]');await p.fill('#stayin','My flat');await p.press('#stayin','Enter');
+ ok(await p.evaluate(()=>localStorage.getItem('lin-stay'))==='My flat','Return in the box saves');await p.click('#stayclear');
  ok(await p.evaluate(()=>localStorage.getItem('lin-stay'))===null&&await p.inputValue('#stayin')==='','Clear removes it');
  // step-by-step view: the last card
  await p.click('#t-route');await p.click('#easybtn');await p.waitForTimeout(300);
