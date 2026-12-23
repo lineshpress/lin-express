@@ -101,7 +101,7 @@ for l in RL.METRO:
         area = sum(pts[k][1] * pts[(k + 1) % len(pts)][0] - pts[(k + 1) % len(pts)][1] * pts[k][0] for k in range(len(pts)))
         lp = {'loop': True, 'fwdCCW': area > 0}
     LINES.append(dict(id=l['id'], city=city, name=l['name'], color=l['color'], st=ids, kind=l.get('kind', 'metro'),
-                      **({'note': l['note']} if l.get('note') else {}), **lp))
+                      **({'note': l['note']} if l.get('note') else {}), **{k: l[k] for k in ('open', 'shut') if l.get(k)}, **lp))
 
 # Guangfo line: stations west of the city boundary are in Foshan (for display only)
 GF_FS = ['新城东', '东平', '世纪莲', '澜石', '魁奇路', '季华园', '同济路', '祖庙', '普君北路', '朝安', '桂城', '南桂路', '𧒽岗', '雷岗', '千灯湖', '金融高新区', '龙溪', '菊树']

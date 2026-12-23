@@ -36,9 +36,14 @@ add('GZ','GZ9','Line 9','71cc98',flat(gz%9))
 add('GZ','GZ10','Line 10','7389b2',flat(gz%10,0,0))
 add('GZ','GZ11','Line 11','ffb40c',flat(gz%11), drop=['广州火车站'], loop=True)
 r12=flat(gz%12)
-add('GZ','GZ12W','Line 12 (West)','505d12',sl(r12,'浔峰岗','广州体育馆'))
-add('GZ','GZ12E','Line 12 (East)','505d12',sl(r12,'二沙岛','大学城南'))
-add('GZ','GZ13','Line 13','8e8c13',flat(gz%13,0,1))
+# Line 12's middle section and Line 13's west section open at 12:00 on 30 Dec 2026 (Guangzhou Metro, reported 18 Dec 2026).
+# The app uses whichever lines apply when it starts ('open'/'shut', Beijing time). Remove the shut ones after the date.
+GZ1230='2026-12-30T12:00:00+08:00'
+add('GZ','GZ12W','Line 12 (West)','505d12',sl(r12,'浔峰岗','广州体育馆'),shut=GZ1230)
+add('GZ','GZ12E','Line 12 (East)','505d12',sl(r12,'二沙岛','大学城南'),shut=GZ1230)
+add('GZ','GZ12','Line 12','505d12',r12,open=GZ1230)
+add('GZ','GZ13S','Line 13','8e8c13',flat(gz%13,0,1),shut=GZ1230)
+add('GZ','GZ13','Line 13','8e8c13',flat(gz%13,0,0)+flat(gz%13,0,1),open=GZ1230)
 r14=segs(gz%14)[0][0]
 main14=[x for x in r14[0] if x['zh']!='广州火车站']
 add('GZ','GZ14','Line 14','81312f',main14, note='Express trains skip some stations – if your stop is small, take a train marked 普通 / Local.')

@@ -1212,7 +1212,8 @@
 "en": "Guangzhou Gymnasium",
 "zh": "广州体育馆"
 }
-]
+],
+"shut": "2026-12-30T12:00:00+08:00"
 },
 {
 "city": "GZ",
@@ -1256,11 +1257,121 @@
 "en": "Higher Education Mega Center South",
 "zh": "大学城南"
 }
-]
+],
+"shut": "2026-12-30T12:00:00+08:00"
 },
 {
 "city": "GZ",
-"id": "GZ13",
+"id": "GZ12",
+"name": "Line 12",
+"color": "#505d12",
+"stations": [
+{
+"en": "Xunfenggang",
+"zh": "浔峰岗"
+},
+{
+"en": "Xunfenggang North",
+"zh": "浔峰岗北"
+},
+{
+"en": "Xizhou",
+"zh": "西洲"
+},
+{
+"en": "Julong",
+"zh": "聚龙"
+},
+{
+"en": "Guangzhou Baiyun Railway Station",
+"zh": "广州白云站"
+},
+{
+"en": "Tangchong",
+"zh": "棠涌"
+},
+{
+"en": "Xinshixu",
+"zh": "新市墟"
+},
+{
+"en": "Baiyun Culture Square",
+"zh": "白云文化广场"
+},
+{
+"en": "Guangzhou Gymnasium",
+"zh": "广州体育馆"
+},
+{
+"en": "Jingtai",
+"zh": "景泰"
+},
+{
+"en": "Keziling",
+"zh": "柯子岭"
+},
+{
+"en": "Guangzhou University of Chinese Medicine",
+"zh": "中医药大学"
+},
+{
+"en": "Luhu Lake",
+"zh": "麓湖"
+},
+{
+"en": "Jianshe 6th Road",
+"zh": "建设六马路"
+},
+{
+"en": "Martyrs' Park",
+"zh": "烈士陵园"
+},
+{
+"en": "Donghu",
+"zh": "东湖"
+},
+{
+"en": "Ersha Island",
+"zh": "二沙岛"
+},
+{
+"en": "Chigang Pagoda",
+"zh": "赤岗塔"
+},
+{
+"en": "Chigang",
+"zh": "赤岗"
+},
+{
+"en": "Chisha North",
+"zh": "赤沙北"
+},
+{
+"en": "Chisha",
+"zh": "赤沙"
+},
+{
+"en": "Beishan",
+"zh": "北山"
+},
+{
+"en": "Guanzhou",
+"zh": "官洲"
+},
+{
+"en": "Higher Education Mega Center North",
+"zh": "大学城北"
+},
+{
+"en": "Higher Education Mega Center South",
+"zh": "大学城南"
+}
+],
+"open": "2026-12-30T12:00:00+08:00"
+},
+{
+"city": "GZ",
+"id": "GZ13S",
 "name": "Line 13",
 "color": "#8e8c13",
 "stations": [
@@ -1324,7 +1435,153 @@
 "en": "Xinsha",
 "zh": "新沙"
 }
-]
+],
+"shut": "2026-12-30T12:00:00+08:00"
+},
+{
+"city": "GZ",
+"id": "GZ13",
+"name": "Line 13",
+"color": "#8e8c13",
+"stations": [
+{
+"en": "Yagang",
+"zh": "鸦岗"
+},
+{
+"en": "Qingfeng",
+"zh": "庆丰"
+},
+{
+"en": "Huanggang",
+"zh": "凰岗"
+},
+{
+"en": "Xizhou",
+"zh": "西洲"
+},
+{
+"en": "Chalong",
+"zh": "槎龙"
+},
+{
+"en": "Songzhou",
+"zh": "松洲"
+},
+{
+"en": "Luochongwei",
+"zh": "罗冲围"
+},
+{
+"en": "Xichang",
+"zh": "西场"
+},
+{
+"en": "Caihong Bridge",
+"zh": "彩虹桥"
+},
+{
+"en": "Sun Yat-sen Memorial Hall",
+"zh": "纪念堂"
+},
+{
+"en": "Cangbian Road",
+"zh": "仓边路"
+},
+{
+"en": "Jianshe 6th Road",
+"zh": "建设六马路"
+},
+{
+"en": "Zhixin",
+"zh": "执信"
+},
+{
+"en": "Meidong Road",
+"zh": "梅东路"
+},
+{
+"en": "Huacheng Square North",
+"zh": "花城广场北"
+},
+{
+"en": "Xiancun",
+"zh": "冼村"
+},
+{
+"en": "Shipai South",
+"zh": "石牌南"
+},
+{
+"en": "Jinan University",
+"zh": "暨大"
+},
+{
+"en": "Yuancun Shanding",
+"zh": "员村山顶"
+},
+{
+"en": "Tianhe Park",
+"zh": "天河公园"
+},
+{
+"en": "Tangxia",
+"zh": "棠下"
+},
+{
+"en": "Chebei",
+"zh": "车陂"
+},
+{
+"en": "Tianhe Zhucun",
+"zh": "天河珠村"
+},
+{
+"en": "Yuzhu",
+"zh": "鱼珠"
+},
+{
+"en": "Yufengwei",
+"zh": "裕丰围"
+},
+{
+"en": "Shuanggang",
+"zh": "双岗"
+},
+{
+"en": "Nanhai God Temple",
+"zh": "南海神庙"
+},
+{
+"en": "Xiayuan",
+"zh": "夏园"
+},
+{
+"en": "Nangang",
+"zh": "南岗"
+},
+{
+"en": "Shacun",
+"zh": "沙村"
+},
+{
+"en": "Baijiang",
+"zh": "白江"
+},
+{
+"en": "Xintang",
+"zh": "新塘"
+},
+{
+"en": "Guanhu",
+"zh": "官湖"
+},
+{
+"en": "Xinsha",
+"zh": "新沙"
+}
+],
+"open": "2026-12-30T12:00:00+08:00"
 },
 {
 "city": "GZ",

@@ -1,15 +1,19 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-23",
   "notices": [
     {
       "id": "gz12-middle-2026-12",
       "from": "2026-12-30",
       "to": "",
       "city": "GZ",
-      "lines": ["GZ12W", "GZ12E"],
+      "lines": [
+        "GZ12W",
+        "GZ12E",
+        "GZ12"
+      ],
       "stations": [],
       "kind": "opening",
-      "en": "New: from 30 Dec (12:00) Line 12's middle section opens, Guangzhou Gymnasium to Ersha Island, joining Line 12 West and East into one line. Lin Express doesn't have it yet, so check the signs in the station: a quicker way on Line 12 may exist.",
+      "en": "Line 12's middle section, Guangzhou Gymnasium – Ersha Island, opens at 12:00 on 30 Dec and joins Line 12 into one line. Lin Express switches to the full line by itself after that time (reopen the app).",
       "zh": "12月30日12时起,十二号线中段(广州体育馆至二沙岛)开通,十二号线全线贯通。",
       "src": "https://m.gmw.cn/2026-12/18/content_1304596353.htm"
     },
@@ -18,10 +22,13 @@
       "from": "2026-12-30",
       "to": "",
       "city": "GZ",
-      "lines": ["GZ13"],
+      "lines": [
+        "GZ13S",
+        "GZ13"
+      ],
       "stations": [],
       "kind": "opening",
-      "en": "New: from 30 Dec (12:00) Line 13 continues west from Tianhe Park to Yagang (19 new stations). Lin Express doesn't have these stations yet.",
+      "en": "Line 13's west section, Yagang – Tianhe Park (19 stations), opens at 12:00 on 30 Dec. Lin Express adds it by itself after that time (reopen the app).",
       "zh": "12月30日12时起,十三号线二期西段(鸦岗至天河公园)开通,与既有十三号线贯通运营。",
       "src": "https://m.gmw.cn/2026-12/18/content_1304596353.htm"
     }

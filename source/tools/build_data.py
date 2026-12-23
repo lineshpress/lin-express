@@ -27,7 +27,7 @@ for l in L:
         if st['ll'] is None: st['ll']=look(l['city'],s['en'])
         if l['id'] not in st['lines']: st['lines'].append(l['id'])
         ids.append(k)
-    out_lines.append(dict(id=l['id'],city=l['city'],name=l['name'],color=l['color'],st=ids,loop=l.get('loop',False),note=l.get('note','')))
+    out_lines.append(dict(id=l['id'],city=l['city'],name=l['name'],color=l['color'],st=ids,loop=l.get('loop',False),note=l.get('note',''),**{k:l[k] for k in ('open','shut') if l.get(k)}))
 # drop duplicate coords
 from collections import defaultdict
 grp=defaultdict(list)

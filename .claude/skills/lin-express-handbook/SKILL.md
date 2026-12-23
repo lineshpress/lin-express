@@ -69,7 +69,7 @@ Use the lin-express-ship skill to build, test and release — it runs all of thi
 ```bash
 python3 source/tools/build_region.py && python3 source/tools/build.py
 python3 -m http.server 8765        # from the repo root, in the background; many tests need it
-node source/tools/exits.js /tmp/shots       # any suite: test3 mob feat packs dlui updbtn maps swfirst exits notices stretch
+node source/tools/exits.js /tmp/shots       # any suite: test3 mob feat packs dlui updbtn maps swfirst exits notices stretch opening
 python3 source/tools/test_exits_places.py   # and test_webp_maps.py, test_notices.py — print "ok"
 python3 source/tools/notices.py             # checks notices.json
 node source/tools/searchcheck.js            # every station findable, downloaded or not
@@ -124,6 +124,16 @@ opencc-python-reimplemented.
 - The arrival card ("Last stretch") hands over by name to Amap/Apple Maps (never coordinates: WGS-84 vs GCJ-02) and
   gives a Chinese pickup line for DiDi. "Where I'm staying" is saved only on the phone (localStorage `lin-stay`). DiDi's
   `diditaxi://` link is not publicly documented — if the owner reports it doesn't open DiDi, the copy line still works.
+
+## Lines that open (or close) on a date
+
+A line can carry `open` and/or `shut` (ISO time with offset, e.g. `2026-12-30T12:00:00+08:00`), set in
+`build_lines.py` (Guangzhou/Shenzhen) and passed through `build_data.py` / `build_region.py`. When the app starts it
+keeps only the lines that apply at that moment and hides stations served only by unopened lines, so a new section can
+ship days early and switch on by itself, offline too. For an extension, keep the old line (new id, `shut`) next to the
+full line (usual id, `open`); a notice should list both ids. After the date, delete the shut line from `build_lines.py`.
+Currently: Guangzhou GZ12W/GZ12E/GZ13S shut and GZ12/GZ13 open at 12:00 on 30 Dec 2026 — remove the three shut lines
+in January. New-station positions come from OpenStreetMap via QLever (`coords_osm.json`), not guesses.
 
 ## Mistakes already made once
 

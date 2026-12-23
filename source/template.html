@@ -482,6 +482,13 @@ try{if(!localStorage.getItem('lin-pkmig')){const old=(localStorage.getItem('gzsz
   else if(navigator.onLine!==false){const ps=await Promise.race([Promise.all(['WH','CNR'].filter(id=>!HAVE[id]&&(PKX.cities[id]||PKX.rail[id])).map(fetchPack)),new Promise((_,no)=>setTimeout(()=>no('slow'),8000))]);
     for(const p of ps){await IDB.put(p);HAVE[p.id]=p}localStorage.setItem('lin-pkmig','1');MIG=1}}}catch(e){}
 D.meta={};
+/* lines with an opening or closing time (new sections): use whichever apply now; stations only on unopened lines are hidden */
+{const now=Date.now(),off=l=>(l.open&&Date.parse(l.open)>now)||(l.shut&&Date.parse(l.shut)<=now),gone=new Set();
+ const keep=ls=>(ls||[]).filter(l=>off(l)?(gone.add(l.id),false):true);
+ D.lines=keep(D.lines);for(const p of Object.values(HAVE))p.lines=keep(p.lines);
+ if(gone.size){const drop=s=>s.lines&&s.lines.length&&s.lines.every(x=>gone.has(x));
+  D.stations=D.stations.filter(s=>!drop(s));for(const p of Object.values(HAVE))p.stations=(p.stations||[]).filter(s=>!drop(s));
+  D.stations.forEach(s=>s.lines=s.lines.filter(x=>!gone.has(x)))}}
 {const sid=new Set(D.stations.map(s=>s.id)),lid=new Set(D.lines.map(l=>l.id));
  for(const p of Object.values(HAVE).sort((a,b)=>!!PKX.rail[a.id]-!!PKX.rail[b.id])){
   for(const s of p.stations||[])if(!sid.has(s.id)){sid.add(s.id);D.stations.push(s)}
@@ -490,6 +497,7 @@ D.meta={};
  const byId={};D.stations.forEach(s=>byId[s.id]=s);
  D.stations.forEach(s=>s.lines=s.lines.filter(x=>lid.has(x)));
  for(const l of D.lines)for(const i of l.st)if(!byId[i].lines.includes(l.id))byId[i].lines.push(l.id);
+ D.places=D.places.filter(p=>sid.has(p[2]));for(const k in D.exits)if(!sid.has(k))delete D.exits[k];
  const seen=new Set();D.links=D.links.filter(k=>{const key=k[0]+'|'+k[1];if(seen.has(key)||!sid.has(k[0])||!sid.has(k[1]))return false;seen.add(key);return true})}
 const CM=D.meta;
 const ST={},LN={};

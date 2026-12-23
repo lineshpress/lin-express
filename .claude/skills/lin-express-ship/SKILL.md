@@ -14,7 +14,7 @@ both show it. This skill does the whole release with one script and one artifact
 bash .claude/skills/lin-express-ship/scripts/ship.sh            # add --data if place/exit/city data or build_region inputs changed
 ```
 
-It builds (`build.py`; with `--data` first `build_region.py`), runs the data check, the notices check (`notices.py`), the three Python tests, the eleven Playwright
+It builds (`build.py`; with `--data` first `build_region.py`), runs the data check, the notices check (`notices.py`), the three Python tests, the twelve Playwright
 suites against a local copy on port 8765 (it starts and stops its own server if none is running), then `searchcheck.js`
 and `audit.py` (`--quick` skips those two, ~2 min saved — only for quick in-between checks, never for the real ship).
 About 4–5 minutes. It stops at the first failure and prints the log path: read the log, fix the cause, run again.
