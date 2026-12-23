@@ -4,6 +4,7 @@
   python3 source/tools/osm_exits.py --cached     write from the saved downloads in source/.cache
   python3 source/tools/osm_exits.py --fetch-only download only (the monthly update check uses this)
   python3 source/tools/osm_exits.py --new-streets  street names only for entrances not looked up yet, then write
+  python3 source/tools/osm_exits.py --entrances    entrances again (step-free tags), street names from the cache, then write
 
 -> source/exits_osm.json  {station id: [[letter, side, street_zh, street_py, lat, lon], …]}
    for stations of pack cities (pack_meta.CITIES) with at least 2 lettered exits. build_region.py turns each into
@@ -18,6 +19,7 @@ from pypinyin import lazy_pinyin
 
 T = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, T)
 SRC = os.path.join(T, '..'); CACHE = os.path.join(SRC, '.cache')
+STEP = os.path.join(SRC, 'exits_step.json')   # {station id: {letter: 1 step-free | 0 steps only}}
 ENT = os.path.join(CACHE, 'osm_entrances.tsv'); STREETS = os.path.join(CACHE, 'osm_streets.json')
 OUT = os.path.join(SRC, 'exits_osm.json')
 UA = 'metro-data-script/1.0 (offline transit guide)'
@@ -42,6 +44,13 @@ def exit_letter(ref, name):
     m = re.search(r'(?<![A-Za-z])([A-Za-z]\d{0,2})\s*(?:出入口|出口|入口|口)', n) or re.search(r'#\s*(\d{1,2})$', n) \
         or re.search(r'(?<!\d)(\d{1,2})\s*号?(?:出入口|出口|口)', n)
     return m.group(1).upper() if m else None
+
+
+def step_flag(wh, lift):
+    """1: step-free (a lift or level access) by the entrance's own tags, 0: steps only, None: not known"""
+    wh, lift = (wh or '').strip().lower(), (lift or '').strip().lower()
+    if wh in ('yes', 'designated', 'limited') or lift in ('yes', 'only'): return 1
+    return 0 if wh == 'no' else None
 
 
 def side(st, e):
@@ -96,7 +105,7 @@ def assign(entrances, stations):
         if not named and d > NEAR: continue
         out.setdefault(s['id'], {})
         old = out[s['id']].get(letter)
-        if not old or d < old[0]: out[s['id']][letter] = (d, {'letter': letter, 'lat': p[0], 'lon': p[1]})
+        if not old or d < old[0]: out[s['id']][letter] = (d, {'letter': letter, 'lat': p[0], 'lon': p[1], 'step': e.get('step')})
     return {k: [v[x][1] for x in sorted(v, key=_key)] for k, v in out.items()}
 
 
@@ -104,8 +113,8 @@ def assign(entrances, stations):
 def fetch_entrances():
     q = '''PREFIX osmkey: <https://www.openstreetmap.org/wiki/Key:>
 PREFIX geo: <http://www.opengis.net/ont/geosparql#>
-SELECT ?e ?ref ?name ?wkt WHERE { ?e osmkey:railway "subway_entrance" . ?e geo:hasGeometry/geo:asWKT ?wkt .
-  OPTIONAL { ?e osmkey:ref ?ref } OPTIONAL { ?e osmkey:name ?name } }'''
+SELECT ?e ?ref ?name ?wkt ?wh ?lift WHERE { ?e osmkey:railway "subway_entrance" . ?e geo:hasGeometry/geo:asWKT ?wkt .
+  OPTIONAL { ?e osmkey:ref ?ref } OPTIONAL { ?e osmkey:name ?name } OPTIONAL { ?e osmkey:wheelchair ?wh } OPTIONAL { ?e osmkey:elevator ?lift } }'''
     u = 'https://qlever.cs.uni-freiburg.de/api/osm-planet?' + urllib.parse.urlencode({'query': q, 'action': 'tsv_export'})
     for i in range(4):
         try:
@@ -127,7 +136,8 @@ def read_entrances():
         lon, lat = float(m.group(1)), float(m.group(2))
         if 73 < lon < 135 and 18 < lat < 54:
             un = lambda s: s.strip().strip('"').replace('\\"', '"')
-            out.append({'ref': un(r[1]), 'name': un(r[2]), 'lat': lat, 'lon': lon})
+            out.append({'ref': un(r[1]), 'name': un(r[2]), 'lat': lat, 'lon': lon,
+                        'step': step_flag(un(r[4]), un(r[5]) if len(r) > 5 else '') if len(r) > 4 else None})
     return out
 
 
@@ -197,9 +207,19 @@ def fetch_streets(points, merge=False):
 
 
 def stations():
-    import pack_meta as PM
+    """every metro, light-rail and tram station with a known position: downloadable cities, and the built-in ones too
+    (build_region.py keeps the hand-made Wikipedia exit lists there and uses these only where a station has none)"""
     D = json.load(open(os.path.join(SRC, 'data_region.json')))
-    return [s for s in D['stations'] if s.get('city') in PM.CITIES and s.get('kind') != 'rail' and s.get('ll') and not s.get('est')]
+    return [s for s in D['stations'] if s.get('kind') != 'rail' and s.get('ll') and not s.get('est')]
+
+
+def step_flags():
+    """{station id: {letter: 1|0}} for every station, from the cached entrance download"""
+    out = {}
+    for sid, es in assign(read_entrances(), stations()).items():
+        f = {e['letter']: e['step'] for e in es if e.get('step') is not None}
+        if f: out[sid] = f
+    return dict(sorted(out.items()))
 
 
 def compute():
@@ -225,11 +245,16 @@ def main():
         pts = sorted(p for p in {(e['lat'], e['lon']) for v in assign(read_entrances(), stations()).values() for e in v} if f'{p[0]:.6f},{p[1]:.6f}' not in known)
         print(f'{len(pts)} entrances to look up', flush=True)
         if pts: fetch_streets(pts, merge=True)
+    elif mode == '--entrances':      # entrances again (e.g. for new step-free tags), street names from the cache
+        fetch_entrances()
     elif mode != '--cached':
         fetch_entrances()
         ST = stations(); pts = sorted({(e['lat'], e['lon']) for v in assign(read_entrances(), ST).values() for e in v})
         fetch_streets(pts)
     if mode == '--fetch-only': return
+    sf = step_flags(); json.dump(sf, open(STEP, 'w'), ensure_ascii=False, separators=(',', ':'))
+    print(f'step-free flags: {sum(len(v) for v in sf.values())} exits at {len(sf)} stations '
+          f'({sum(x for v in sf.values() for x in v.values())} step-free) -> source/exits_step.json')
     out = compute()
     json.dump(out, open(OUT, 'w'), ensure_ascii=False, separators=(',', ':'))
     by = {}

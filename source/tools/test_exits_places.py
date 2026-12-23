@@ -181,4 +181,25 @@ assert r == (0, 0, 0, 1), r
 # the built exit lists never show the placeholder word 'exit' (an entrance with no side or street shows its letter alone)
 DR = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'data_region.json')))
 assert not [k for k, v in DR['exits'].items() for e in v if e[1] == 'exit'], 'exit text "exit"'
+# step-free flags: wheelchair / elevator tags on the entrance itself
+from osm_exits import step_flag
+for (wh, lift), want in {('yes', ''): 1, ('designated', ''): 1, ('limited', ''): 1, ('', 'only'): 1, ('', 'yes'): 1, ('no', 'yes'): 1,
+                         ('no', ''): 0, ('', ''): None, ('unknown', 'no'): None}.items():
+    assert step_flag(wh, lift) == want, ((wh, lift), step_flag(wh, lift), want)
+# an old entrance download (4 columns) still reads, with no flags
+e0 = OE.ENT; tf = os.path.join(tempfile.mkdtemp(), 'ent.tsv')
+open(tf, 'w').write('?e\t?ref\t?name\t?wkt\n<x>\t"A"\t""\t"POINT(113.3 23.1)"^^<wkt>\n')
+OE.ENT = tf; r = OE.read_entrances(); OE.ENT = e0
+assert len(r) == 1 and r[0]['step'] is None, r
+open(tf, 'w').write('?e\t?ref\t?name\t?wkt\t?wh\t?lift\n<x>\t"A"\t""\t"POINT(113.3 23.1)"^^<wkt>\t"yes"\t\n')
+OE.ENT = tf; r = OE.read_entrances(); OE.ENT = e0
+assert r[0]['step'] == 1, r
+# the nearer of two same-letter entrances decides the flag
+stx = [{'id': 'GZ:x', 'zh': 'x', 'll': (23.1, 113.3)}]
+a2 = assign([{'ref': 'A', 'name': '', 'lat': 23.1003, 'lon': 113.3, 'step': 0}, {'ref': 'A', 'name': '', 'lat': 23.1001, 'lon': 113.3, 'step': 1}], stx)
+assert a2['GZ:x'][0]['step'] == 1, a2
+# flags reach the built exits as a third field, only 0 or 1, in built-in and downloadable cities
+fl = [(k, e) for k, v in DR['exits'].items() for e in v if len(e) > 2]
+assert len(fl) >= 300 and all(e[2] in (0, 1) and len(e) == 3 for k, e in fl), len(fl)
+assert any(k.startswith('HK:') for k, e in fl) and any(k.startswith('XA:') for k, e in fl), 'HK and XA flags'
 print('ok')
