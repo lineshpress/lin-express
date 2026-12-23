@@ -95,6 +95,8 @@ details.stops ol{margin:4px 0 0;padding-left:20px;color:var(--mute)}
 .stretch{margin-top:14px;border-top:1px solid var(--line);padding-top:10px}.stretch h4{margin:0 0 4px;font-size:17px}.stretch .sx{margin:10px 0}.stretch .sx p{margin:0 0 6px;font-size:16px}
 .sxb{display:flex;gap:8px;flex-wrap:wrap}.sxb .btn{min-height:40px;padding:8px 12px;text-decoration:none;display:inline-flex;align-items:center}
 .sx-else input,.stayin{display:block;width:100%;max-width:420px;margin-top:4px;font-size:16px;padding:10px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+.exits .sf{font-style:normal;font-weight:700;white-space:nowrap;color:var(--ink);background:var(--card);border-radius:6px;padding:0 5px}.exits .sf0{font-style:normal;color:var(--mute);white-space:nowrap}
+.lug{font-size:16px;margin:8px 0}.lug b.ex{background:#f3d03e;color:#111;border-radius:6px;padding:0 6px}
 .notice a{white-space:nowrap}.ndate{margin:10px 0 0;font-weight:700;font-size:14px}
 .gapnote{font-size:14px;line-height:1.45;background:var(--card);border-left:4px solid #e0a100;border-radius:8px;padding:8px 10px;margin:8px 0}
 .sug .gapnote{margin:6px 8px}.gaplist h3{margin:18px 0 4px}.gaplist ul{margin:0;padding-left:20px}.gaplist li{margin:4px 0}
@@ -524,7 +526,7 @@ el.addEventListener('click',end);window.LXintro=play;if(h.dataset.intro)play(h.d
   <div class="hsec" id="h-ask" hidden><button type="button" class="hback">← Help</button>
   <h2>Ask for help</h2>
   <p class="lead">Show the screen to station staff or anyone nearby. It asks, in Chinese, how to get to your destination.</p>
-  <div class="tools"><button type="button" class="btn" id="staffbtn2">Show “How do I get to …?” card</button></div>
+  <div class="tools"><button type="button" class="btn" id="staffbtn2">Show “How do I get to …?” card</button><button type="button" class="btn ghost" id="liftbtn">Show “Where is the lift?” card</button></div>
   <p class="lead" id="staffhint"></p>
   </div>
   <div class="hsec" id="h-signs" hidden><button type="button" class="hback">← Help</button>
@@ -776,7 +778,14 @@ function placeHint(id,place,html){const hit=placeExit(id,place),w=place.id===id?
 function exitsHTML(id,place){const ex=EXITS[id];const hit=placeExit(id,place);
   const ph=place?`<p class="placehit">📍 For <b>${esc(place.en)} ${esc(place.zh)}</b>: ${placeHint(id,place,true)}</p>`:'';
   if(!ex)return ph;
-  return ph+`<details class="exits"${hit?' open':''}><summary>Which exit? 出口 (${ex.length})</summary><ul>${ex.map(([c,t])=>`<li class="${hit&&hit[0]===c?'hit':''}"><b>${esc(c)}</b><span>${esc(t)}</span></li>`).join('')}</ul></details>`}
+  return ph+`<details class="exits"${hit?' open':''}><summary>Which exit? 出口 (${ex.length})</summary><ul>${ex.map(([c,t,f])=>`<li class="${hit&&hit[0]===c?'hit':''}"><b>${esc(c)}</b><span>${esc(t)}${f===1?' <i class="sf">♿ lift</i>':f===0?' <i class="sf0">steps</i>':''}</span></li>`).join('')}</ul>${stepExits(id).length?'':`<p class="mute">${LIFT}</p>`}</details>`}
+/* ---------- step-free exits (OpenStreetMap entrance tags): a hint for travellers with luggage ---------- */
+const LIFT='Most stations have a lift at one exit: follow the 无障碍电梯 (accessible lift) signs.';
+const stepExits=id=>(EXITS[id]||[]).filter(e=>e[2]===1).map(e=>e[0]);
+// trips from a railway station, ferry pier or airport usually come with luggage
+function luggageTrip(){const F=ST[sel.from];return !!F&&(F.kind==='rail'||!!F.term||/机场/.test(F.zh)||/airport/i.test(F.en))}
+function luggageHTML(id,place){const hit=placeExit(id,place);let l=stepExits(id);if(hit&&l.includes(hit[0]))l=[hit[0],...l.filter(x=>x!==hit[0])];l=l.slice(0,2);
+  return `<p class="lug">🧳 With luggage? ${l.length?`${l.length>1?'Exits':'Exit'} ${l.map(x=>`<b class="ex">${esc(x)}</b>`).join(' and ')} ${l.length>1?'have':'has'} a lift ♿ (无障碍电梯).`:LIFT}</p>`}
 /* ---------- the last stretch: hand over to Amap / Apple Maps by name, and a pickup line for a ride ---------- */
 const amapURL=(q,cz)=>`https://uri.amap.com/search?keyword=${encodeURIComponent(q)}${cz?'&city='+encodeURIComponent(cz):''}&callnative=1&src=linexpress`;
 const appleURL=(q,ll)=>`https://maps.apple.com/?daddr=${encodeURIComponent(q)}&dirflg=w${ll?'&sll='+ll[0]+','+ll[1]:''}`;
@@ -971,7 +980,7 @@ function cardHTML(step,i,n){
   else if(step.k==='border'){const F=ST[step.from],S=ST[step.to];
     h=`${head}<h3>Cross the border: ${esc(F.en)} → ${esc(S.en)}</h3><div class="big">口岸 / 出境 → 入境</div><p>${esc(step.note)}</p><p>Have your <b>passport or permit</b> ready, and the arrival card if asked.</p>${tipHTML(F.id)}`}
   else if(step.k==='walk'){const S=ST[step.to];h=`${head}<h3>Walk to ${esc(S.en)} ${esc(S.zh)}</h3><p>About ${Math.round(step.t)} minutes on foot.${step.note?' '+esc(step.note):''}</p>`}
-  else{const S=ST[step.at];h=`${head}<h3>You have arrived</h3><div class="big">${esc(S.zh)} ${esc(S.en)}</div><p>到达 — you are at your destination.</p>${exitsHTML(S.id,selPlace.to)}${stretchHTML(S.id,selPlace.to)}`}
+  else{const S=ST[step.at];h=`${head}<h3>You have arrived</h3><div class="big">${esc(S.zh)} ${esc(S.en)}</div><p>到达 — you are at your destination.</p>${exitsHTML(S.id,selPlace.to)}${luggageTrip()?luggageHTML(S.id,selPlace.to):''}${stretchHTML(S.id,selPlace.to)}`}
   const nl=tripSt&&tripSt.notes||[],nh=notesHTML(i===0?nl:stepNotices(step,nl),new Date());
   return h+nh+`<div class="eacts">${'speechSynthesis' in window?`<button type="button" class="btn ghost" data-say="${i}">🔊 Read aloud</button>`:''}<button type="button" class="btn ghost" data-staff="${i}">Show to staff</button></div>`;
 }
@@ -1076,7 +1085,7 @@ function stepLi(step){
   if(step.k==='exit'){const F=ST[step.from],S=ST[step.to];return walkLi(`At ${esc(F.en)}, follow signs for <b>出站 Exit</b> then <b>${metroSign(S)}</b> to <b>${esc(S.en)} ${esc(S.zh)}</b> (${esc(placeOf(S))}).`)}
   if(step.k==='border'){const F=ST[step.from],S=ST[step.to];return walkLi(`🛂 <b>Cross the border</b> from ${esc(F.en)} ${esc(F.zh)} to <b>${esc(S.en)} ${esc(S.zh)}</b>. ${esc(step.note)}`)}
   if(step.k==='walk'){const S=ST[step.to];return walkLi(`Walk to <b>${esc(S.en)} ${esc(S.zh)}</b> (about ${Math.round(step.t)} min).${step.note?' '+esc(step.note):''}`)}
-  const S=ST[step.at];return `<li class="st"><div class="rail"><span class="node" style="--c:var(--acc);background:var(--acc)"></span></div><div><div class="tt">${sname(S)}</div><p>You have arrived${ST[sel.from]&&ST[sel.from].city!==S.city?' in '+esc(CITY[S.city]):''}. 到达.</p>${exitsHTML(S.id,selPlace.to)}${stretchHTML(S.id,selPlace.to)}</div></li>`;
+  const S=ST[step.at];return `<li class="st"><div class="rail"><span class="node" style="--c:var(--acc);background:var(--acc)"></span></div><div><div class="tt">${sname(S)}</div><p>You have arrived${ST[sel.from]&&ST[sel.from].city!==S.city?' in '+esc(CITY[S.city]):''}. 到达.</p>${exitsHTML(S.id,selPlace.to)}${luggageTrip()?luggageHTML(S.id,selPlace.to):''}${stretchHTML(S.id,selPlace.to)}</div></li>`;
 }
 const ribHTML=legs=>`<div class="rib" aria-hidden="true">${legs.map(l=>`<i style="flex:${Math.max(l.t,2).toFixed(1)};background:${l.line?LN[l.line].color:'var(--mute)'}"></i>`).join('')}</div>`;
 function easyHTML(){const st=tripSt.steps,n=st.length;eIdx=Math.min(eIdx,n-1);
@@ -1326,9 +1335,10 @@ document.getElementById('near').onclick=()=>{const m=document.getElementById('ne
     m.textContent=`Nearest station: ${rname(best)} ${best.zh} — about ${bd<1?Math.round(bd*1000)+' m':bd.toFixed(1)+' km'} in a straight line.`;pick('from',best.id)},
    ()=>{m.textContent='Location was blocked or unavailable. Allow location for this page, or type your station.'},{enableHighAccuracy:true,timeout:15000,maximumAge:60000})}catch(e){m.textContent='Location is blocked in this viewer. It works when you open the saved file in a browser.'}};
 /* ---------- help tab ---------- */
-const PHR=[['出口','chūkǒu','Exit'],['入口','rùkǒu','Entrance'],['进站','jìnzhàn','Enter the station'],['出站','chūzhàn','Leave the station'],['换乘','huànchéng','Transfer / change lines'],['往','wǎng','Toward (train direction)'],['下一站','xià yí zhàn','Next station'],['终点站','zhōngdiǎnzhàn','Last stop of the line'],['首班车','shǒubānchē','First train'],['末班车','mòbānchē','Last train'],['安检','ānjiǎn','Security check'],['售票','shòupiào','Tickets'],['地铁','dìtiě','Metro'],['国铁 / 火车站','guótiě / huǒchēzhàn','Railway station'],['高铁','gāotiě','High-speed rail'],['出发','chūfā','Departures'],['到达','dàodá','Arrivals'],['检票口','jiǎnpiàokǒu','Ticket gate (trains)'],['候车室','hòuchēshì','Waiting hall'],['洗手间','xǐshǒujiān','Toilets'],['请问','qǐngwèn','Excuse me (to ask)'],['谢谢','xièxie','Thank you']];
+const PHR=[['出口','chūkǒu','Exit'],['入口','rùkǒu','Entrance'],['进站','jìnzhàn','Enter the station'],['出站','chūzhàn','Leave the station'],['换乘','huànchéng','Transfer / change lines'],['往','wǎng','Toward (train direction)'],['下一站','xià yí zhàn','Next station'],['终点站','zhōngdiǎnzhàn','Last stop of the line'],['首班车','shǒubānchē','First train'],['末班车','mòbānchē','Last train'],['安检','ānjiǎn','Security check'],['售票','shòupiào','Tickets'],['地铁','dìtiě','Metro'],['国铁 / 火车站','guótiě / huǒchēzhàn','Railway station'],['高铁','gāotiě','High-speed rail'],['出发','chūfā','Departures'],['到达','dàodá','Arrivals'],['检票口','jiǎnpiàokǒu','Ticket gate (trains)'],['候车室','hòuchēshì','Waiting hall'],['洗手间','xǐshǒujiān','Toilets'],['无障碍电梯','wúzhàng’ài diàntī','Accessible lift (step-free)'],['电梯在哪里?','diàntī zài nǎlǐ?','Where is the lift?'],['请问','qǐngwèn','Excuse me (to ask)'],['谢谢','xièxie','Thank you']];
 {const pay=document.getElementById('pay');for(const c in CM)if(CM[c].pay){const d=document.createElement('div');d.innerHTML=`<h3>${esc(CM[c].en)} <span class="zh">${esc(CM[c].zh)}</span></h3><p>${CM[c].pay}</p>`;pay.insertBefore(d,pay.children[3]||null)}}
 document.getElementById('phr').innerHTML=PHR.map(([z,p,e])=>`<div><b>${z}</b><span>${p}</span><br>${e}</div>`).join('');
+document.getElementById('liftbtn').onclick=()=>{const o=document.getElementById('ovl');o.innerHTML=`<div class="ovl" role="dialog" aria-label="Where is the lift?"><div class="bar"><b>Where is the lift?</b><button type="button" class="btn ghost close" id="ox">Close</button></div><div class="inner"><p lang="zh" style="font-size:clamp(34px,10vw,56px);font-weight:800;line-height:1.2;margin:16px 0">请问,电梯在哪里?</p><p lang="zh" style="font-size:24px">我带着行李。</p><p>Excuse me, where is the lift? I have luggage.</p></div></div>`;document.getElementById('ox').onclick=closeOvl};
 document.getElementById('staffbtn2').onclick=()=>{if(!sel.to){document.getElementById('staffhint').textContent='First choose a destination in the Route planner.';return}staffCard(null)};
 /* ---------- appearance ---------- */
 const LOOKS=[['sign','Station signage','Black direction boards in the line colour, like the signs in the stations.',['#111418','#f3d03e','#eceef1']],
@@ -1616,7 +1626,7 @@ if(navigator.onLine!==false){const old=Object.values(HAVE).filter(p=>{const x=PK
   document.getElementById('stayclear').onclick=()=>{staySet('');si.value='';toast('Cleared');sv()}}
 setTimeout(loadNotices,0);window.addEventListener('online',loadNotices);
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&Date.now()-nLast>60000)loadNotices()});setInterval(loadNotices,30*60000);
-window.LX={amapURL,appleURL,pickupLine,stayGet,staySet,stretchHTML,liveNotices,routeTouch,noticesFor,stepNotices,noticeHTML,get NOTES(){return NOTES},search,trip,trips,ST,LN,G,stepsOf,fareText,viaText,D,PLACES,EXITS,placeExit,timeline,svcWarn,HAVE,PKX,IDB,OM};
+window.LX={pick,stepExits,luggageHTML,amapURL,appleURL,pickupLine,stayGet,staySet,stretchHTML,liveNotices,routeTouch,noticesFor,stepNotices,noticeHTML,get NOTES(){return NOTES},search,trip,trips,ST,LN,G,stepsOf,fareText,viaText,D,PLACES,EXITS,placeExit,timeline,svcWarn,HAVE,PKX,IDB,OM};
 })();
 </script>
 <div class="updbar" id="updbar" hidden><span>A new version of Lin Express is ready.</span><button type="button" class="btn" id="updgo">Update</button></div>
@@ -1657,7 +1667,7 @@ function check(){
   });
 }
 installUI();
-var APPV='2276c2c108',REG=null,us=function(m){$('updst').textContent=m};
+var APPV='9dc9163c48',REG=null,us=function(m){$('updst').textContent=m};
 if(/[?&]u=\d/.test(location.search))try{history.replaceState(null,'',location.pathname+location.hash)}catch(e){}
 function curVer(){return ('caches' in window?caches.keys():Promise.resolve([])).then(function(ks){ks=ks.filter(function(k){return k.indexOf('lin-express-')===0});return ks.length?ks[ks.length-1].slice(12):''})}
 function goTo(v){try{if(v)sessionStorage.setItem('lin-upd',v);sessionStorage.setItem('lin-nointro','1')}catch(e){}}

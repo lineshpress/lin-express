@@ -69,7 +69,7 @@ Use the lin-express-ship skill to build, test and release — it runs all of thi
 ```bash
 python3 source/tools/build_region.py && python3 source/tools/build.py
 python3 -m http.server 8765        # from the repo root, in the background; many tests need it
-node source/tools/exits.js /tmp/shots       # any suite: test3 mob feat packs dlui updbtn maps swfirst exits notices stretch opening
+node source/tools/exits.js /tmp/shots       # any suite: test3 mob feat packs dlui updbtn maps swfirst exits notices stretch opening stepfree
 python3 source/tools/test_exits_places.py   # and test_webp_maps.py, test_notices.py — print "ok"
 python3 source/tools/notices.py             # checks notices.json
 node source/tools/searchcheck.js            # every station findable, downloaded or not
@@ -124,6 +124,17 @@ opencc-python-reimplemented.
 - The arrival card ("Last stretch") hands over by name to Amap/Apple Maps (never coordinates: WGS-84 vs GCJ-02) and
   gives a Chinese pickup line for DiDi. "Where I'm staying" is saved only on the phone (localStorage `lin-stay`). DiDi's
   `diditaxi://` link is not publicly documented — if the owner reports it doesn't open DiDi, the copy line still works.
+
+## Exits: step-free flags and where exit lists come from
+
+- Exit lists: hand-made (Wikipedia, `exits_cache.json`) win for Guangdong/HK/Macau; every other station with at least two
+  lettered OpenStreetMap entrances gets an OSM list (`exits_osm.json`, built-in cities included since Dec 2026).
+- `osm_exits.py` also writes `source/exits_step.json` `{station: {letter: 1|0}}` from the entrance's own tags:
+  1 = `wheelchair` yes/designated/limited or `elevator` yes/only (step-free); 0 = `wheelchair=no`. Matched to any exit
+  list by exact letter; the app shows "♿ lift" / "steps" and, on trips starting at a railway station, pier or airport,
+  "With luggage? Exit X has a lift". Never infer from nearby `highway=elevator` nodes (platform or mall lifts).
+- `osm_exits.py --entrances` re-downloads entrances (and their tags) but reuses the saved street names; then run
+  `--new-streets` if new entrances need a street. QLever answers 429 after a burst of queries: wait ~5 minutes.
 
 ## Lines that open (or close) on a date
 
