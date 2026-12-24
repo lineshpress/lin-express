@@ -16,6 +16,10 @@ PICS = {
  'themes': '<div class="six">' + ''.join('<span class="tile" data-v="%s"><span class="art">[[%s]]</span></span>' % (k, k) for k in ('palace', 'market', 'porcelain', 'ink', 'cq', 'sz')) + '</div>',
  'lang': '<div class="lan"><span>English</span><span lang="zh">简体中文</span></div>',
  'guide': '<div class="gd" style="--l:#f0a050"><i><b>3</b>{{Train says toward|列车开往}} 海傍</i>{{Get off at:|下车站：}}<strong lang="zh">广州塔</strong>{{Canton Tower|}}</div>',
+ 'stops': '<div class="st"><div class="ln"><u></u><i class="on" style="--l:#f3d03e"><b>1</b></i><i style="--l:#80225f"><b>2</b></i><i style="--l:#f0a050"><b>3</b></i></div><strong>{{Chen Clan Academy 陈家祠|陈家祠}}</strong>{{from Tiyu Xilu 体育西路|从体育西路出发}}</div>',
+ 'back': '<div class="ct bk2"><span><b>{{Straight to Tiyu Xilu|直接回体育西路}}</b>{{1 trip, 8 min|1段行程，8分钟}}</span><span><b>{{Same stops in reverse|按相反顺序返回}}</b>{{3 trips, about 1 h 04 min|3段行程，约1小时4分钟}}</span></div>',
+ 'link': '<div class="ch"><span><b>{{Tiyu Xilu → Canton Tower|体育西路 → 广州塔}}</b><em>lineshpress.github.io/lin-express</em></span><span>{{Got it, thanks!|收到，谢谢！}}</span></div>',
+ 'sos': '<div class="so"><span>{{Police|报警}}<b>110</b></span><span>{{Ambulance|急救}}<b>120</b></span><span>{{Fire|火警}}<b>119</b></span></div>',
  'maps': '<div class="ct"><span>{{City or province|城市或省份}}</span><span>★ {{Guangzhou 广州|广州}}</span><span>{{Shanghai 上海|上海}}</span></div>',
 }
 def load(): return json.load(open(os.path.join(SRC, 'news.json')))

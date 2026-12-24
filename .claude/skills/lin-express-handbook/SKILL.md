@@ -118,9 +118,17 @@ One look, the owner's pick after an eye test and samples: a station sign. The de
 - Khmer is OFF until a relative of the owner has checked it. The draft is `source/lang/km-draft.json` (not used by the app) and
   the sample artifact "Lin Express language sample"; leave both as they are.
 
-## Trips with several stops (design, not built yet)
+## Trips with several stops
 
-- The owner finds a screen that grows with every stop confusing and ugly: show each place once, one trip at a time, and keep the Route tab the same height.
+- The owner finds a screen that grows with every stop confusing and ugly: show each place once, one trip at a time, and keep the Route tab the same height. A back button never adds a stop.
+- `FS` lists the fields (From, stops, To), `pts()` / `setPts()` read and write all places, `newTrip(places)` starts over. `sel.from` / `sel.to` are only the two ends of the form.
+- **Everything that draws a trip reads `tv`** (the trip in view: from, to, places, time), never `sel`. With more than two places `usePlan()` fills `plan` (one entry for each trip) and `render()` sets `tv` from
+  `plan[planAt]`. `boardOn` = all trips on the board, `listOn` = the list is open, `planDone` = finished trips. A trip whose start isn't known (no stay given) has `tv.loose`.
+- `goTrip(i)` changes the trip in view and calls `store()`; `save()` also writes Recent. Saved under `gzsz-metro`: from and to stay the ends, `via`, `stay`, `at`, `done` are extra, so older versions can still read it.
+- The map: `#route` holds the lines (other trips at .28), `#pins` the numbers; it stays still between trips unless the one in view would be shorter than 40 px.
+- Trip links: `#GZ.Tiyu-Xilu_GZ.Canton-Tower` = city code + English name in letters and dashes, plus the line when two stations share a name. **Renaming a station in English breaks old links to it**, so don't do it without a reason.
+  `readLink` also looks in the names of cities that aren't downloaded. A link skips the start-up animation and the first set-up.
+- Tests: `node source/tools/stops.js SHOTS [c l b m e t r w k h v a]`.
 - **Shelved, do not delete:** layout C, a numbered map with a row of swipe cards (one per trip). The owner likes the cards but they add scrolling, so C may come
   back one day as an option. The working copy is the sample artifact "Stop layout samples"; leave it as it is.
 

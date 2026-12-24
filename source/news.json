@@ -1,4 +1,14 @@
 [
+ {"v": "1.1", "date": "2026-12-24", "big": true, "title": ["Trips with stops, and links to share", "多站行程和可分享的链接"],
+  "cards": [
+   {"pic": "stops", "h": ["Add a stop on the way", "途中多去几个地方"], "p": ["Tap + next to From and To, or “Choose a place” at the end of a trip. The numbers on the line and on the map open each part of the day.", "点起点和终点旁边的“+”，或在行程末尾点“选择地点”。线路和地图上的数字对应每一段，点一下就能打开。"], "go": "route", "b": ["Plan a day", "规划一天"]},
+   {"pic": "back", "h": ["The way back in one tap", "一键返程"], "p": ["At the end of a trip, turn it round. With stops, choose: straight back, or the same stops in reverse.", "在行程末尾可以直接掉头返回。如果有途经点，可以选择直接回去，或按相反顺序返回。"]},
+   {"pic": "link", "h": ["Send a trip as a link", "把行程发给朋友"], "p": ["Share now adds a link that opens the trip in Lin Express. The steps are written out too, for anyone who can’t open it.", "分享时会附上链接，点开就能在 Lin Express 里看到这个行程。步骤也会写成文字，打不开链接也能照着走。"]},
+   {"pic": "sos", "h": ["Emergency numbers in Help", "帮助里有紧急电话"], "p": ["Police, ambulance and fire, one tap away. They work without internet.", "报警、急救和火警，点一下就能拨打，不需要上网。"], "go": "help", "b": ["See the numbers", "查看电话"]}],
+  "items": [
+   ["new", ["On the map, tap a station and choose “Stop here on the way”.", "在地图上点一个车站，再选“设为途经点”。"]],
+   ["new", ["Say how long you stay at a stop, and the next trips get clock times.", "填写在每一站停留多久，后面几段就会显示具体时间。"]],
+   ["better", ["Trips with stops are kept under Recent, and are still there after a restart.", "多站行程会保存在“最近”里，重新打开应用后仍然在。"]]]},
  {"v": "1.0.2", "date": "2026-12-24", "items": [
    ["better", ["In Chinese, nearly 1,200 exits in Guangdong and Hong Kong now show what the sign says.", "中文界面里，广东和香港的近1200个出口现在显示指示牌上的内容。"]],
    ["fixed", ["Eight exits that named the wrong street or showed stray code.", "更正了八个出口的街道名称和混入的代码。"]]]},
