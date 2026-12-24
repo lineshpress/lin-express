@@ -4,9 +4,11 @@ const {chromium,devices}=require('playwright');const fs=require('fs'),path=requi
 const R=path.join(__dirname,'..','..'),FI=['index.html','sw.js','news.json'].map(f=>path.join(R,f)),BK=FI.map(f=>fs.readFileSync(f,'utf8'));
 const V0=/lin-express-([0-9a-f]+)/.exec(BK[1])[1];
 // a made-up list on top of the real one: names far above any real one
-const L0=JSON.parse(BK[2]),big=n=>({v:n,date:'2030-01-01',big:true,title:['Big '+n,'大 '+n],cards:[{pic:'themes',h:['Card '+n,'卡'],p:['Words '+n,'字'],go:'themes',b:['Try it','试试']}]}),small=n=>({v:n,date:'2030-01-02',items:[['fixed',['Small '+n,'小']]]});let L=L0;
+const L0=JSON.parse(BK[2]),big=n=>({v:n,date:'2030-01-01',big:true,title:['Big '+n,'大 '+n],cards:[{pic:'themes',h:['Card '+n,'卡'],p:['Words '+n,'字'],go:'themes',b:['Try it','试试']}]}),small=n=>({v:n,date:'2030-01-02',items:[['fixed',['Small '+n,'小']]]});let L=L0,at=Math.ceil(Date.now()/1000);
 const publish=(v,{page=true,sw=true,add}={})=>{if(add)L=[add,...L];const h=BK[0].replace(/(<script id="newsd"[^>]*>)([\s\S]*?)(<\/script>)/,(_,a,j,z)=>a+JSON.stringify({...JSON.parse(j),list:L}).replace(/<\//g,'<\\/')+z);
- if(page)fs.writeFileSync(FI[0],h.split(V0).join(v));if(sw)fs.writeFileSync(FI[1],BK[1].split(V0).join(v));fs.writeFileSync(FI[2],JSON.stringify(L))};
+ if(page)fs.writeFileSync(FI[0],h.split(V0).join(v));if(sw)fs.writeFileSync(FI[1],BK[1].split(V0).join(v));fs.writeFileSync(FI[2],JSON.stringify(L));
+ // the test server compares file times in whole seconds: two releases within one second would look like the same file
+ at+=2;FI.forEach(f=>fs.utimesSync(f,at,at))};
 const restore=()=>FI.forEach((f,i)=>fs.writeFileSync(f,BK[i]));
 const bad=[],ok=(c,m)=>{console.log((c?'✓ ':'✗ ')+m);if(!c)bad.push(m)};
 (async()=>{const b=await chromium.launch();const c=await b.newContext({...devices['iPhone 13'],deviceScaleFactor:1});const p=await c.newPage();const errs=[];p.on('pageerror',e=>errs.push(e.message));
@@ -48,6 +50,5 @@ const bad=[],ok=(c,m)=>{console.log((c?'✓ ':'✗ ')+m);if(!c)bad.push(m)};
  publish('abc0000007');await fetchNew();await p.waitForSelector('#updbar:not([hidden])');ok(/A new version of Lin Express is ready/.test(await txt('#updbar'))&&!await seen('#updnews'),'I same name');
  // J: a release is taken back while it waits: the bar does not keep its name
  publish('abc0000008',{add:big('93.0')});await fetchNew();await p.waitForFunction(()=>/Beta.93\.0/.test(document.getElementById('updbar').textContent),null,{timeout:8000}).catch(()=>{});ok(/Beta 93\.0 is ready/.test(await txt('#updbar')),'J waiting: '+(await txt('#updbar')).replace(/\n/g,' | '));
- await p.waitForTimeout(1100);   // the test server compares whole seconds
  L=L.slice(1);publish('abc0000009');await p.evaluate(async()=>{const r=await navigator.serviceWorker.getRegistration(),o=r.waiting;await r.update();for(let i=0;i<60&&(!r.waiting||r.waiting===o);i++)await new Promise(f=>setTimeout(f,100))});await p.waitForTimeout(500);ok(!/93/.test(await txt('#updbar'))&&!await seen('#updnews'),'J taken back: '+(await txt('#updbar')).replace(/\n/g,' | '));
  console.log('ERR',errs);await b.close();restore();process.exit(bad.length||errs.length?1:0)})().catch(e=>{restore();console.error(e);process.exit(1)});
