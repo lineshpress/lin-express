@@ -136,6 +136,47 @@ P.t4=async t=>{
     p.ok(!o.bad.length&&o.n>0&&o.n===o.rides,`fits at 360, ${z}, ${o.n} rides${o.row?' in a row':''}: ${o.t} ${o.bad}`);if([3,5,7,8].includes(i))await p.shot('w'+z+i)}
    await p.context().close()}))};
 
+// one trip for every kind of step, and what must be on the page for it
+const KINDS=[
+ ['ride+change',['GZ:广州南站','GZ:广州塔'],['ride','change','arrive'],[/Start at Guangzhou South 广州南站/,/Take Line 7 and get in the train that says toward .+ \(往 .+\)/,/Ride \d+ stops?, about \d+ min/,/Get off at Hanxi Changlong 汉溪长隆/,/The first stop after you get on should be/,/going the wrong way/,/Change at Hanxi Changlong 汉溪长隆/,/换乘 3号线/,/Show the \d+ stops? in between/,/You have arrived/,/到达/,/Which exit\? 出口/,/Station tip:/]],
+ ['loop',['GZ:石围塘','GZ:冼村'],['ride'],[/Take the train shown as/,/(Outer|Inner) circle \((anti)?clockwise\) [外内]环/]],
+ ['rail first',['GZ:广州南站','SZ:福田'],['enter','rail','exit','arrive'],[/国铁 \/ 火车站/,/出发/,/Ticket and ID check, then security/,/Take a train that stops at Futian 福田/,/ride is about \d+ min/i,/about ¥80 \(2nd class\)/,/every .+ min/,/Railway 12306/,/出站 Exit/,/地铁 Metro/]],
+ ['ferry',['HK:葵芳','MO:橫琴'],['enter','rail','exit'],[/Check in, then immigration and security \(allow \d+ minutes\)/,/departures? about every \d+ min/i,/Through immigration at/,/Ferry/]],
+ ['bus',['T:香港口岸','HK:東涌'],['bus','arrive'],[/Take the bus to Tung Chung 東涌 \(about \d+ min\)/]],
+ ['border',['HK:羅湖','SZ:罗湖'],['border','arrive'],[/Cross the border from Lo Wu 羅湖 to Luohu 罗湖/,/in Shenzhen/]],
+ ['bridge bus, city',['MO:外港碼頭','HK:山景（北）'],['city','rail','bus'],[/Take a bus or taxi to .+\(about \d+ min\)/,/bridge|Bridge/]],
+ ['taxi',['FS:南庄','FS:阮埇'],['taxi','arrive'],[/Take a taxi \(or local bus\) to .+ \(about \d+ min\)/]],
+ ['walk',['GZ:中大','GZ:中大南门'],['walk','arrive'],[/Walk to .+中大南门 \(about \d+ min\)/]],
+ ['station change',['R:苏州','R:苏州北'],['xfer','arrive'],[/Change stations: Suzhou → Suzhou North railway station 苏州北站 by metro or taxi \(allow about 30 min\)/]],
+ ['light rail',['HK:青松','DG:市民中心'],['ride','enter','rail','exit','change','arrive'],[/Hong Kong and mainland immigration/]]];
+P.t5=async t=>{
+  const note=JSON.stringify({t:Date.now(),doc:{notices:[{id:'x',city:'GZ',lines:['GZ3'],from:'2020-01-01',to:'2099-01-01',en:'Test notice on Line 3.',zh:'测试'}]}});
+  // the text of every kind of step, and the shape of the list
+  await Promise.all([['s','side',390,'light'],['l','side',360,'dark'],['s','gap',360,'dark'],['l','gap',390,'light']].map(async([z,ln,w,th])=>{const tag=`${ln}, ${z}, ${w}, ${th}`;
+   const p=await open(t,{ls:{'lin-text':z,'lin-line':ln,'lin-theme':th},opt:{viewport:{width:w,height:740}}});await p.route('**/notices.json*',r=>r.abort());await packs(p,['CNR']);
+   for(const [n,q,kinds,want] of KINDS){await p.trip(...q);
+    const o=await p.evaluate(()=>{const R=e=>e.getBoundingClientRect(),bad=[],ol=document.querySelector('#res ol.steps');if(!ol)return {bad:['no steps'],txt:'',k:[],rides:0,cards:0};
+      const cards=[...ol.querySelectorAll('.card')].map(R),ps=[...ol.querySelectorAll('.ra i')].filter(e=>R(e).height>0);
+      for(const e of ps){const r=R(e);for(const c of cards)if(r.right>c.left+.5&&r.left<c.right-.5&&r.bottom>c.top+.5&&r.top<c.bottom-.5)bad.push(e.className+' runs into a board')}
+      if(!ps.length)bad.push('no line');
+      const seg=ps.filter(e=>e.matches('.s,.d')).map(e=>[R(e).top,R(e).bottom,e.className]).sort((a,b)=>a[0]-b[0]);const gap=document.documentElement.dataset.line==='gap';
+      for(let i=1;i<seg.length;i++){const d=seg[i][0]-seg[i-1][1],over=gap&&cards.some(c=>c.top>=seg[i-1][1]-1&&c.bottom<=seg[i][0]+1);if(!over&&(d<-.6||d>2))bad.push(`gap of ${d.toFixed(1)}px between ${seg[i-1][2]} and ${seg[i][2]}`)}
+      if(document.documentElement.scrollWidth>innerWidth)bad.push('sideways');for(const e of ol.querySelectorAll('*')){const r=R(e);if(r.width&&r.right>innerWidth-8)bad.push(e.tagName+'.'+e.className+' too wide')}
+      const g=JSON.parse(localStorage.getItem('gzsz-metro')),tr=LX.trips(g.from,g.to,0)[0];
+      return {bad:[...new Set(bad)],k:LX.stepsOf(tr,g.to).map(s=>s.k),cards:cards.length,rides:tr.legs.filter(l=>l.line&&LX.LN[l.line].kind!=='bus').length,txt:ol.textContent.replace(/\s+/g,' '),seen:ol.innerText.replace(/\s+/g,' ')}});
+    p.ok(kinds.every(k=>o.k.includes(k)),`${n} [${tag}] has ${kinds}`);const miss=want.filter(x=>!x.test(o.txt));p.ok(!miss.length,`${n} [${tag}] all the instructions are there ${miss}`);
+    p.ok(!o.bad.length,`${n} [${tag}] the line stays outside the boards and joins up ${o.bad.slice(0,4)}`);p.ok(o.cards===o.rides+1,`${n} [${tag}] a card for each ride and the arrival: ${o.cards}`);
+    if(n==='ride+change')p.ok(!/undefined|null|NaN|\*\*/.test(o.seen)&&/换乘 3号线/.test(o.seen),`${n} [${tag}] change text can be seen`);
+    if(['ride+change','light rail'].includes(n)){await p.evaluate(()=>{const e=document.querySelector('ol.steps');scrollTo(0,e.getBoundingClientRect().top+scrollY-70)});await p.shot(`${ln}_${z}_${n==='light rail'?'rail':'metro'}`)}}
+   await p.context().close()}));
+  let p=await open(t,{ls:{'lin-notices':note},go:false});await p.route('**/notices.json*',r=>r.abort());await p.goto(U);await p.waitForFunction(()=>window.LX);await p.trip('GZ:广州南站','GZ:广州塔');
+  const at=await p.evaluate(()=>[...document.querySelectorAll('ol.steps>li')].map(l=>l.querySelectorAll('.notice').length+(l.querySelector('.card')?'c':'')));p.ok(at.join()==='0c,0,1c,0,0c'||at.join()==='0c,0,1c,0,1c','a notice about Line 3 is on the Line 3 card, once: '+at);
+  // the setting changes it at once
+  await p.evaluate(()=>LX.setSet('line','gap'));p.ok(await p.evaluate(()=>{const c=document.querySelector('ol.steps .card').getBoundingClientRect();return c.left<=17}),'Between the boards: boards use the full width');
+  // dark: every line colour shows against the page
+  const cs=await p.evaluate(()=>[...new Set(LX.D.lines.map(l=>l.color))].map(c=>[c,LX.lite(c)]));const hx=c=>[1,3,5].map(i=>parseInt(c.slice(i,i+2),16));const low=cs.filter(([c,e])=>ratio(hx(e),[12,14,17])<3||ratio(hx(e),[24,27,32])<3);
+  p.ok(!low.length&&cs.length>20,`${cs.length} line colours, 3:1 or better in dark ${low}`);await p.context().close()};
+
 (async()=>{B=await chromium.launch();
   await Promise.all(Object.keys(P).filter(k=>!only.length||only.includes(k)).map(k=>P[k](k).catch(e=>{errs.push(k+': '+e.message.split('\n')[0]);console.log('FAIL '+k+' stopped: '+e.message.split('\n').slice(0,4).join(' | '))})));
   console.log('ERR',errs);await B.close();process.exit(errs.length?1:0)})();

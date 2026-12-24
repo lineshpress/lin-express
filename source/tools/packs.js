@@ -14,7 +14,7 @@ const U=process.env.U||'http://localhost:8765/',D=process.argv[2]||'.';
  await Promise.all([p.waitForNavigation(),p.click('[data-get]')]);await p.waitForTimeout(1200);
  ok(JSON.stringify(await p.evaluate(()=>Object.keys(LX.HAVE).sort()))==='["CNR","WH"]','Wuhan + trains downloaded');
  ok((await p.inputValue('#to')).includes('江汉路'),'destination filled in after download');
- ok((await p.locator('#res').innerText()).includes('Wuhan metro'),'route to Wuhan planned');
+ ok((await p.locator('#res .times').textContent()).includes('Wuhan metro')&&await p.locator('#res ol.steps .card').count()>1,'route to Wuhan planned');
  const wm=await p.evaluate(()=>{const h=LX.HAVE.WH;return [h.mapBlob&&h.mapBlob.type,h.preBlob&&h.preBlob.type,h.preBlob&&h.preBlob.size,h.mapBlob&&h.mapBlob.size]});
  ok(wm[0]==='image/webp'&&wm[1]==='image/webp'&&wm[2]>1000&&wm[3]>wm[2],'Wuhan map saved as WebP with a preview '+JSON.stringify(wm));
  const om=await p.evaluate(()=>{const m=LX.OM.find(m=>m[0]==='WH');return m&&[m[4]&&m[4].slice(0,5),m[5],m[6]]});

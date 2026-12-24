@@ -88,30 +88,10 @@ section[hidden]{display:none}
 .btn{border:0;border-radius:10px;padding:10px 16px;min-height:44px;font-weight:700;cursor:pointer;background:var(--ink);color:var(--card)}
 .btn.ghost{background:none;border:1.5px solid var(--line);color:var(--ink)}
 .res{margin-top:16px}
-.steps{list-style:none;margin:0;padding:0}
-.st{display:grid;grid-template-columns:34px minmax(0,1fr);gap:10px;position:relative;padding-bottom:14px}
-.st .rail{position:relative;display:flex;justify-content:center}
-.st .rail::before{content:"";position:absolute;top:22px;bottom:-14px;width:6px;border-radius:3px;background:var(--c,var(--line))}
-.st:last-child .rail::before{display:none}
-.st.walk .rail::before{background:repeating-linear-gradient(var(--mute) 0 4px,transparent 4px 9px);width:3px}
-.st .node{position:relative;width:22px;height:22px;border-radius:50%;border:4px solid var(--c,var(--ink));background:var(--card);margin-top:2px}
-.st .tt{font-weight:700;font-size:17px;line-height:1.3}
-.st .zh{font-weight:600}
-.st p{margin:4px 0 0;color:var(--mute);font-size:15px}
-.board{margin-top:8px;border-radius:10px;overflow:hidden;background:var(--sign);border:1px solid var(--sline);color:var(--signi);display:flex;align-items:stretch}
-.board .ln{padding:10px 12px;font-weight:800;font-size:18px;display:flex;align-items:center;color:var(--signi)}
-.board .tw{padding:8px 12px;line-height:1.25}
-.board .tw small{display:block;color:var(--signm);font-size:13px}
-.board .tw strong{font-size:20px}
-details.stops{margin-top:6px;font-size:15px}
-details.stops summary{cursor:pointer;color:var(--link);padding:6px 0;min-height:36px}
-details.stops ol{margin:4px 0 0;padding-left:20px;color:var(--mute)}
 .note{font-size:14px;color:var(--mute);background:var(--soft);border-radius:8px;padding:8px 10px;margin-top:8px}
 .stretch{margin-top:14px;border-top:1px solid var(--line);padding-top:10px}.stretch h4{margin:0 0 4px;font-size:17px}.stretch .sx{margin:10px 0}.stretch .sx p{margin:0 0 6px;font-size:16px}
 .sxb{display:flex;gap:8px;flex-wrap:wrap}.sxb .btn{min-height:40px;padding:8px 12px;text-decoration:none;display:inline-flex;align-items:center}
 .sx-else input,.stayin{display:block;width:100%;max-width:420px;margin-top:4px;font-size:16px;padding:10px;border:1.5px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
-.exits .sf{font-style:normal;font-weight:700;white-space:nowrap;color:var(--ink);background:var(--soft);border-radius:6px;padding:0 5px}.exits .sf0{font-style:normal;color:var(--mute);white-space:nowrap}
-.lug{font-size:16px;margin:8px 0}.lug b.ex{background:var(--plate);color:var(--platei);border-radius:6px;padding:0 6px}
 .notice a{white-space:nowrap}.ndate{margin:10px 0 0;font-weight:700;font-size:14px}
 .gapnote{font-size:14px;line-height:1.45;background:var(--soft);border-left:4px solid var(--warnl);border-radius:8px;padding:8px 10px;margin:8px 0}
 .sug .gapnote{margin:6px 8px}.gaplist h3{margin:18px 0 4px}.gaplist ul{margin:0;padding-left:20px}.gaplist li{margin:4px 0}
@@ -142,9 +122,6 @@ details.stops ol{margin:4px 0 0;padding-left:20px;color:var(--mute)}
 .pop .r{display:flex;gap:6px;margin-top:10px}
 .pop .r button{flex:1}
 .viewer{background:var(--paper);cursor:grab}.oload{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:15px;box-shadow:0 4px 14px var(--shade);z-index:2;pointer-events:none;text-align:center;max-width:80%}.viewer.loading img{opacity:.35}.oload.chip{top:auto;bottom:12px;transform:translateX(-50%);padding:5px 12px;font-size:13px}.viewer img{position:absolute;left:0;top:0;transform-origin:0 0;user-select:none;-webkit-user-drag:none;max-width:none;pointer-events:none}
-details.exits{margin-top:8px;font-size:15px}details.exits summary{cursor:pointer;color:var(--link);padding:6px 0;min-height:36px;font-weight:600}
-details.exits ul{list-style:none;margin:4px 0 0;padding:0}details.exits li{display:flex;gap:10px;padding:4px 0;border-top:1px solid var(--line)}details.exits li b{min-width:34px;text-align:center;background:var(--plate);color:var(--platei);border-radius:6px;padding:0 4px;height:fit-content}details.exits li.hit{font-weight:700}
-.placehit{font-size:16px;margin:6px 0}.placehit b.ex{background:var(--plate);color:var(--platei);border-radius:6px;padding:0 6px}
 .getbox h2{margin:6px 0 8px}.getopts{display:flex;flex-direction:column;gap:10px;margin:16px 0}.getopts .btn{width:100%;justify-content:center}
 .dlmaps{margin:16px 0 4px}
 .getr{display:flex;gap:10px;align-items:flex-start;font-size:15px;padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--soft)}.getr input,.rgrow input{width:22px;height:22px;flex:none;margin:1px 0 0}
@@ -298,7 +275,7 @@ footer{border-top:1px solid var(--line);color:var(--mute);font-size:13px;padding
 .panel{padding:12px;display:grid;gap:10px}.panel .row{flex-wrap:nowrap}.panel .row .btn{flex:1;padding:0 8px;font-size:15px;line-height:1.2;border-top:0}.panel .row [data-fdel]{flex:none;padding:0 14px}.panel .btn.ghost{border:1.5px solid var(--line)!important}
 /* ---------- the answer and the line diagram ---------- */
 /* a line's colour as drawn on the page: --c in light, the lighter --e in dark (--isd is empty in dark, --isl is empty in light) */
-.strip *,.lnk{--l:var(--isd,var(--c)) var(--isl,var(--e))}
+.strip *,.cd,.lk,.ra,.bd{--l:var(--isd,var(--c)) var(--isl,var(--e))}
 .an{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:4px 10px}.an b{font-size:60px;line-height:.95;font-weight:800;letter-spacing:-.035em;white-space:nowrap;font-variant-numeric:tabular-nums}.an b small{font-size:24px;letter-spacing:0;margin-left:5px}.an p{flex:1 1 104px;margin:0;text-align:right;font-size:15px;line-height:1.35;color:var(--mute)}
 .an.lg b{font-size:44px}.an.lg b small{font-size:20px;margin:0 2px 0 3px}.an strong{display:block;font-size:20px;line-height:1.25;color:var(--ink);font-weight:750}
 .chg{display:flex;margin-top:10px;font-size:14px;font-weight:650;line-height:1.2;text-align:center}.chg i{min-width:0}
@@ -314,6 +291,30 @@ footer{border-top:1px solid var(--line);color:var(--mute);font-size:13px;padding
 #res details>summary{list-style:none;cursor:pointer;min-height:44px;display:flex;align-items:center;gap:8px;padding:0;font-size:16px;font-weight:650;color:var(--link)}#res summary::-webkit-details-marker{display:none}
 #res summary::after{content:"";flex:none;width:8px;height:8px;border:solid currentColor;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg)}#res details[open]>summary::after{transform:translateY(2px) rotate(225deg)}
 .times ol{list-style:none;margin:0;padding:0}.times li{display:grid;grid-template-columns:62px minmax(0,1fr);padding:3px 0}.times li b{font-variant-numeric:tabular-nums}.times p{margin:8px 0 10px;font-size:15px}
+/* ---------- the steps: station boards, and the line outside them ---------- */
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--R)}
+.leg{overflow:hidden}
+.bd{background:var(--sign);color:var(--signi);display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 14px;border-bottom:6px solid var(--l)}
+.bd small{display:block;font-size:14px;line-height:1.35;color:var(--signm)}.bd strong{display:block;font-size:20px;line-height:1.2;font-weight:750}.bd .zh,.leg .tx .zh{display:inline-block}
+.no{display:grid;place-items:center;min-width:46px;height:46px;border-radius:min(12px,var(--r));background:var(--c);color:var(--on);font-size:24px;line-height:1;font-weight:800;padding:0 6px}.no.sm{font-size:18px}.no.xs{font-size:14px;max-width:84px;text-align:center}
+.bd.ye{border-color:var(--plate)}.bd.ye .no{background:var(--plate);color:var(--platei)}
+.leg .tx{padding:12px 14px;display:grid;gap:8px}.leg h3,.leg h4{font-size:18px;font-weight:750;line-height:1.3;margin:0}.steps p{margin:0}.leg .tx>.notice{margin:0}
+.tp{color:var(--mute);font-size:15px;padding-top:8px;border-top:1px solid var(--line)}.tp b{color:var(--ink)}
+.stops{margin:0 0 -8px}.stops ol{list-style:none;margin:0;padding:2px 0 8px}.stops li{position:relative;padding:0 0 10px 28px}.stops li::before{content:"";position:absolute;left:6px;top:10px;bottom:-10px;width:6px;background:var(--l)}.stops li:last-child::before{display:none}.stops li::after{content:"";position:absolute;left:1px;top:3px;width:16px;height:16px;border-radius:50%;background:var(--card);border:4px solid var(--l)}
+.exits{display:grid;gap:4px}.exits ul{list-style:none;margin:0;padding:0}.exits li{display:flex;gap:12px;align-items:center;min-height:44px;padding:4px 0;line-height:1.3}.exits li b{flex:none;min-width:36px;min-height:36px;padding:0 6px;display:grid;place-items:center;background:var(--plate);color:var(--platei);font-size:18px;font-weight:800;border-radius:min(8px,var(--r))}.exits li.hit span{font-weight:700}
+.exits .sf{font-style:normal;font-weight:700;white-space:nowrap;background:var(--soft);border-radius:var(--r);padding:0 5px}.exits .sf0{font-style:normal;color:var(--mute);white-space:nowrap}
+b.ex{background:var(--plate);color:var(--platei);border-radius:min(6px,var(--r));padding:0 6px}
+.steps{list-style:none;margin:12px 0 0;padding:0}.steps>li{position:relative}
+.ra i{position:absolute;z-index:0}.ra .o,.ra .f{border-radius:50%;background:var(--page);z-index:1}
+.ra .s{background:var(--l)}.ra .d{width:6px;background:repeating-linear-gradient(var(--mute) 0 6px,transparent 6px 11px)}
+/* beside the boards */
+[data-line=side] .steps>li{padding-left:34px}[data-line=side] .ra{position:absolute;left:0;top:0;bottom:0;width:26px}
+[data-line=side] .cd .d{left:10px;top:0;height:36px}[data-line=side] .cd .s{left:9px;width:8px;top:36px;bottom:0}[data-line=side] .cd .o{left:1px;top:24px;width:24px;height:24px;border:6px solid var(--l)}[data-line=side] .cd .f{left:5px;bottom:0;width:16px;height:16px;border:4px solid var(--l)}
+[data-line=side] .lk .s,[data-line=side] .bare .tx,[data-line=side] .bare .o{display:none}[data-line=side] .lk .d{left:10px;top:0;bottom:0}[data-line=side] .lk .o{left:5px;top:15px;width:16px;height:16px;border:4px solid var(--mute)}[data-line=side] .lk.first .d{top:23px}
+[data-line=side] .bare{height:26px}[data-line=side] .lk .tx{padding:12px 0 18px}
+/* between the boards */
+[data-line=gap] .cd .ra{display:none}[data-line=gap] .lk .ra{position:absolute;left:27px;top:0;bottom:0;width:20px}[data-line=gap] .lk{min-height:62px;padding:14px 8px 14px 62px;display:grid;align-items:center}
+[data-line=gap] .lk .s{left:6px;width:8px;top:0;height:24px}[data-line=gap] .lk .d{left:7px;top:0;bottom:0}[data-line=gap] .lk .s+.d,[data-line=gap] .lk.first .d{top:24px}[data-line=gap] .lk .o{left:0;top:14px;width:20px;height:20px;border:5px solid var(--mute)}[data-line=gap] .lk .s~.o{border-color:var(--l)}
 
 /* ---------- start-up animations (Help → Appearance, first-run setup) ---------- */
 #intro{position:fixed;inset:0;z-index:200;display:none;align-items:center;justify-content:center;background:var(--page);color:var(--ink);cursor:pointer;-webkit-tap-highlight-color:transparent}
@@ -776,8 +777,8 @@ function placeHint(id,place,html){const hit=placeExit(id,place),w=place.id===id?
   return place.tip&&place.id===id?(html?esc(place.tip):place.tip):hit?`use exit ${b(hit[0])}${w?' ('+w+')':''}.`:w?`${w} from the station; ask at the exit map in the station (出口 Exit).`:html?'ask at the exit map in the station (出口 Exit).':''}
 function exitsHTML(id,place){const ex=EXITS[id];const hit=placeExit(id,place);
   const ph=place?`<p class="placehit">📍 For <b>${esc(place.en)} ${esc(place.zh)}</b>: ${placeHint(id,place,true)}</p>`:'';
-  if(!ex)return ph;
-  return ph+`<details class="exits"${hit?' open':''}><summary>Which exit? 出口 (${ex.length})</summary><ul>${ex.map(([c,t,f])=>`<li class="${hit&&hit[0]===c?'hit':''}"><b>${esc(c)}</b><span>${esc(t)}${f===1?' <i class="sf">♿ step-free</i>':f===0?' <i class="sf0">steps</i>':''}</span></li>`).join('')}</ul>${stepExits(id).length?'':`<p class="mute">${LIFT}</p>`}</details>`}
+  if(!ex)return ph;const li=hit?[hit,...ex.filter(e=>e!==hit)]:ex,row=e=>`<li class="${e===hit?'hit':''}"><b>${esc(e[0])}</b><span>${esc(e[1])}${e[2]===1?' <i class="sf">♿ step-free</i>':e[2]===0?' <i class="sf0">steps</i>':''}</span></li>`,cut=li.length>4?3:li.length;
+  return ph+`<div class="exits"><h4>Which exit? 出口</h4><ul>${li.slice(0,cut).map(row).join('')}</ul>${cut<li.length?`<details><summary>Show ${li.length-cut} more exits</summary><ul>${li.slice(cut).map(row).join('')}</ul></details>`:''}${stepExits(id).length?'':`<p class="mute">${LIFT}</p>`}</div>`}
 /* ---------- step-free exits (OpenStreetMap entrance tags): a hint for travellers with luggage ---------- */
 const LIFT='Most stations have a lift at one exit: follow the 无障碍电梯 (accessible lift) signs.';
 const stepExits=id=>(EXITS[id]||[]).filter(e=>e[2]===1).map(e=>e[0]);
@@ -837,7 +838,6 @@ const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','De
 function noticeHTML(n,today){const a=nDay(n.from),later=a>day0(today)&&!(n.en||'').includes(dmy(a)),src=/^https:\/\//.test(n.src||'')?n.src:'';
   return `<div class="gapnote notice" role="note">⚠️ ${esc(n.en)} ${esc(n.zh)}${later?` <b>(from ${dmy(a)})</b>`:''}${src?` <a href="${esc(src)}" target="_blank" rel="noopener">source</a>`:''}</div>`}
 const notesHTML=(list,today)=>list.map(n=>noticeHTML(n,today)).join('');
-const withNotes=(li,h)=>h?li.replace(/<\/div><\/li>$/,h+'</div></li>'):li;
 // redraw the result without losing what's on screen: open lists, typed text, scroll position
 function keepView(f){const box=document.getElementById('res'),op=[...box.querySelectorAll('details')].map(d=>d.open),
   tx=[...box.querySelectorAll('input')].map(i=>i.value),y=scrollY;f();
@@ -1070,48 +1070,52 @@ function drawGuide(){
     if(g.i>=n){closeOvl();return}drawGuide();o.scrollTop=0};
 }
 /* ---------- results ---------- */
-function rideHTML(step){
-  const L=LN[step.line],a=ST[step.ids[0]],b=ST[step.ids[step.ids.length-1]],d=step.dir,n=step.ids.length-1;
-  const mid=step.ids.slice(1,-1).map(id=>ST[id]);
-  const tow=d.loop?`<small>Take the train shown as</small><strong>${esc(d.zh)}</strong> ${esc(d.en)}`:`<small>Board the train toward · 往</small><strong>${esc(d.zh)}</strong> ${esc(d.en)}`;
-  const say=d.loop?`Take <b>${esc(L.name)}</b>, <b>${esc(d.en)} ${esc(d.zh)}</b>`:`Take <b>${esc(L.name)}</b> and get in the train that says <b>toward ${esc(d.en)} (往 ${esc(d.zh)})</b>`;
-  return `<li class="st" style="--c:${L.color}"><div class="rail"><span class="node"></span></div><div>
-   <div class="tt">${sname(a)}</div><p>${say}.</p>
-   <div class="board"><span class="ln" style="background:${L.color};color:${txtOn(L.color)}">${esc(short(L))}</span><span class="tw">${tow}</span></div>
-   <p>Ride <b>${n} stop${n>1?'s':''}</b> · about ${fmt(step.t)} · get off at <b>${esc(b.en)} ${esc(b.zh)}</b>.</p>
-   ${mid.length?`<details class="stops"><summary>Show the ${mid.length} stop${mid.length>1?'s':''} in between</summary><ol>${mid.map(s=>`<li>${esc(s.en)} ${esc(s.zh)}</li>`).join('')}</ol></details>`:''}
-   <div class="check">✔ ${esc(checkText(step))}</div>${L.note?`<div class="note">${esc(L.note)}</div>`:''}${tipHTML(a.id)}</div></li>`}
-function trainHTML(step){
-  const L=LN[step.line],a=ST[step.ids[0]],b=ST[step.ids[step.ids.length-1]];
-  if(L.mode)return `<li class="st" style="--c:${L.color}"><div class="rail"><span class="node"></span></div><div>
-   <div class="tt">${sname(a)} → ${sname(b)}</div><p>Check in, then immigration and security (allow ${a.board} minutes).</p>
-   <div class="board"><span class="ln" style="background:${L.color};color:${txtOn(L.color)}">${MD(L).ic}</span><span class="tw"><small>${esc(L.name)}</small><strong>${esc(b.zh)}</strong> ${esc(b.en)}</span></div>
-   <p>Ride about <b>${fmt(step.t)}</b> · departures about every ${L.every} min · about ${esc(step.fare)}.</p><div class="note">${esc(L.note||'')}</div>${tipHTML(a.id)}</div></li>`;
-  return `<li class="st" style="--c:${L.color}"><div class="rail"><span class="node"></span></div><div>
-   <div class="tt">${sname(a)} → ${sname(b)}</div>
-   ${step.first?'<p>Go through the ticket and ID check and security (be there 30 minutes before departure).</p>':''}
-   <div class="board"><span class="ln" style="background:${L.color};color:${txtOn(L.color)}">🚄</span><span class="tw"><small>${esc(L.trains)} trains · ${esc(L.name)}</small><strong>${esc(b.zh)}</strong> ${esc(b.en)}</span></div>
-   <p>Take a train that stops at <b>${esc(b.en)} ${esc(b.zh)}</b> · ride about <b>${fmt(step.t)}</b> · trains about every ${everyTxt(L)} min · about ${esc(step.fare)}.</p>
-   <div class="note">${L.note?esc(L.note)+' ':''}Trains do not all stop at every station: book in the Railway 12306 app and check your ticket.</div>${tipHTML(a.id)}</div></li>`}
-const walkLi=h=>`<li class="st walk"><div class="rail"><span class="node" style="--c:var(--mute);border-width:3px;width:16px;height:16px;margin-top:4px"></span></div><div><p style="margin:0">${h}</p></div></li>`;
-function stepLi(step){
-  if(step.k==='ride')return rideHTML(step);
-  if(step.k==='rail')return trainHTML(step);
-  if(step.k==='city'){const e=ST[step.ids[step.ids.length-1]],L=LN[step.line];return walkLi(`🚌 Take a <b>bus or taxi</b> to <b>${esc(e.en)} ${esc(e.zh)}</b> (about ${Math.round(step.t)} min). ${esc(L.note)}`)}
-  if(step.k==='bus'){const S=ST[step.to];return walkLi(`🚌 Take the bus to <b>${esc(S.en)} ${esc(S.zh)}</b> (about ${Math.round(step.t)} min). ${esc(step.note)}`)}
-  if(step.k==='taxi'){const S=ST[step.to];return walkLi(`🚕 Take a <b>taxi</b> (or local bus) to <b>${esc(S.en)} ${esc(S.zh)}</b> (about ${Math.round(step.t)} min). ${esc(step.note)}`)}
-  if(step.k==='xfer'){const F=ST[step.from],S=ST[step.to];return walkLi(`🚇 <b>Change stations</b>: ${esc(F.en)} → <b>${esc(S.en)} railway station ${esc(S.zh)}站</b> by metro or taxi (allow about ${Math.round(step.t)} min). ${esc(step.note)}`)}
-  if(step.k==='change'){const s=ST[step.at],nx=LN[step.to];
-    return walkLi(isRail(nx)?`Change trains at <b>${esc(s.en)} ${esc(s.zh)}</b> — stay inside the station and check the departures board (出发) for your next train.`
-      :`Change at <b>${esc(s.en)} ${esc(s.zh)}</b> — follow signs for ${chip(nx.id)} <b>${esc(nx.name)}</b> (换乘 ${esc(zhName(nx))}).`)}
-  if(step.k==='enter'&&ST[step.to].term){const S=ST[step.to];return walkLi(`Go to <b>${esc(S.en)} ${esc(S.zh)}</b>${step.note?' — '+esc(step.note):'.'}`)}
-  if(step.k==='enter'){const S=ST[step.to];return walkLi(`Follow signs for <b>国铁 / 火车站</b> (railway) and <b>出发</b> (departures) to <b>${esc(S.en)} railway station ${esc(S.zh)}站</b>. Ticket and ID check, then security${S.id==='R:香港西九龍'?', then Hong Kong and mainland immigration (allow 45 minutes)':''}.`)}
-  if(step.k==='exit'&&ST[step.from].term){const F=ST[step.from],S=ST[step.to];return walkLi(`Through immigration at ${esc(F.en)}, then to <b>${esc(S.en)} ${esc(S.zh)}</b>${step.note?' — '+esc(step.note):'.'}`)}
-  if(step.k==='exit'){const F=ST[step.from],S=ST[step.to];return walkLi(`At ${esc(F.en)}, follow signs for <b>出站 Exit</b> then <b>${metroSign(S)}</b> to <b>${esc(S.en)} ${esc(S.zh)}</b> (${esc(placeOf(S))}).`)}
-  if(step.k==='border'){const F=ST[step.from],S=ST[step.to];return walkLi(`🛂 <b>Cross the border</b> from ${esc(F.en)} ${esc(F.zh)} to <b>${esc(S.en)} ${esc(S.zh)}</b>. ${esc(step.note)}`)}
-  if(step.k==='walk'){const S=ST[step.to];return walkLi(`Walk to <b>${esc(S.en)} ${esc(S.zh)}</b> (about ${Math.round(step.t)} min).${step.note?' '+esc(step.note):''}`)}
-  const S=ST[step.at];return `<li class="st"><div class="rail"><span class="node" style="--c:var(--acc);background:var(--acc)"></span></div><div><div class="tt">${sname(S)}</div><p>You have arrived${ST[sel.from]&&ST[sel.from].city!==S.city?' in '+esc(CITY[S.city]):''}. 到达.</p>${exitsHTML(S.id,selPlace.to)}${luggageTrip()?luggageHTML(S.id,selPlace.to):''}${stretchHTML(S.id,selPlace.to)}</div></li>`;
-}
+/* a station sign: line badge, small text above, Chinese and English names */
+const badge=(l,n=28)=>{const s=lineIc(l,n)||esc(short(l));return `<b class="no${lineIc(l,1)?'':short(l).length>3?' xs':short(l).length>2?' sm':''}">${s}</b>`};
+const nm=(en,zh)=>`${esc(en)} <span class="zh">${esc(zh)}</span>`;
+const boardHTML=o=>`<div class="bd"${o.color?` style="${lcss(o.color)}"`:''}>${o.badge}<div><small>${o.small}</small><strong>${nm(o.en,o.zh)}</strong></div>${o.icon?`<span class="ar">${ic(o.icon,30)}</span>`:''}</div>`;
+const tp=(b,h)=>h?`<p class="tp">${b?`<b>${b}</b> `:''}${h}</p>`:'';
+// the steps as a list: a card per ride and one for the arrival, with everything else on the line in between.
+// The line is always outside the cards. s = solid (riding), d = dashed (on foot), o and f = rings.
+const legLi=(c,first,body,last)=>`<li class="cd${last?' z':''}" style="${c}"><div class="ra" aria-hidden="true">${first?'':'<i class="d"></i>'}${last?'':'<i class="s"></i>'}<i class="o"></i>${last?'':'<i class="f"></i>'}</div><div class="card leg">${body}</div></li>`;
+const linkLi=(c,first,h,bare)=>`<li class="lk${bare?' bare':''}${first?' first':''}"${c?` style="${c}"`:''}><div class="ra" aria-hidden="true">${c?'<i class="s"></i>':''}<i class="d"></i><i class="o"></i></div><div class="tx">${h}</div></li>`;
+const chgText=st=>{const nx=LN[st.to];return isRail(nx)?'Stay inside the station. Find your next train on the departures board <b>出发</b>.':`Follow the signs <b>换乘 ${esc(zhName(nx))}</b> to ${esc(nx.name)}.`};
+const legHead=(pv,first,s)=>`<h3>${pv&&pv.k==='change'?'Change at':first?'Start at':'Get on at'} ${sname(s)}</h3>`;
+function rideHTML(step,pv,first,notes){
+  const L=LN[step.line],a=ST[step.ids[0]],b=ST[step.ids[step.ids.length-1]],d=step.dir,n=step.ids.length-1,mid=step.ids.slice(1,-1).map(id=>ST[id]);
+  const say=d.loop?`Take <b>${esc(L.name)}</b>, <b>${esc(d.en)} ${esc(d.zh)}</b>.`:`Take <b>${esc(L.name)}</b> and get in the train that says <b>toward ${esc(d.en)} (往 ${esc(d.zh)})</b>.`;
+  return boardHTML({badge:badge(L),small:d.loop?'Take the train shown as':'Board the train toward 往',en:d.en,zh:d.zh,icon:'up'})+`<div class="tx">${legHead(pv,first,a)}${notes}<p>${pv&&pv.k==='change'?chgText(pv)+' ':''}${say}</p>
+   <p>Ride <b>${plu(n,'stop')}</b>, about ${fmt(step.t)}. Get off at <b>${sname(b)}</b>.</p>${tp('Right train?',esc(checkText(step)))}${tp('',L.note?esc(L.note):'')}${tp('Station tip:',TIPS[a.id]?esc(TIPS[a.id]):'')}
+   ${mid.length?`<details class="stops"><summary>Show the ${plu(mid.length,'stop')} in between</summary><ol>${mid.map(s=>`<li>${sname(s)}</li>`).join('')}</ol></details>`:''}</div>`}
+function trainHTML(step,pv,first,notes){
+  const L=LN[step.line],a=ST[step.ids[0]],b=ST[step.ids[step.ids.length-1]],tip=tp('Station tip:',TIPS[a.id]?esc(TIPS[a.id]):''),chg=pv&&pv.k==='change'?chgText(pv)+' ':'';
+  if(L.mode)return boardHTML({badge:badge(L),small:esc(L.name),en:b.en,zh:b.zh,icon:'up'})+`<div class="tx">${legHead(pv,first,a)}${notes}<p>${chg}Check in, then immigration and security (allow ${a.board} minutes).</p>
+   <p>The ride is about <b>${fmt(step.t)}</b>, about ${esc(step.fare)}. Departures about every ${L.every} min.</p>${tp('',L.note?esc(L.note):'')}${tip}</div>`;
+  return boardHTML({badge:badge(L),small:`${esc(L.trains)} train, stops at`,en:b.en,zh:b.zh,icon:'up'})+`<div class="tx">${legHead(pv,first,a)}${notes}<p>${chg}${step.first?'Go through the ticket and ID check and security (be there 30 minutes before departure). ':''}Take a train that stops at <b>${sname(b)}</b>. <span class="mute">${esc(L.name)}</span></p>
+   <p>The ride is about <b>${fmt(step.t)}</b>, about ${esc(step.fare)}. Trains run about every ${everyTxt(L)} min.</p>${tp('Tickets:',`${L.note?esc(L.note)+' ':''}Not every train stops at every station, so book in the Railway 12306 app and check your ticket.`)}${tip}</div>`}
+const min1=t=>Math.round(t)+' min',B2=s=>`<b>${sname(s)}</b>`,nt=x=>x?' '+esc(x):'';
+function linkText(step){const F=step.from&&ST[step.from],S=step.to&&ST[step.to];
+  if(step.k==='city'){const e=ST[step.ids[step.ids.length-1]];return `Take a <b>bus or taxi</b> to ${B2(e)} (about ${min1(step.t)}).${nt(LN[step.line].note)}`}
+  if(step.k==='bus')return `Take the bus to ${B2(S)} (about ${min1(step.t)}).${nt(step.note)}`;
+  if(step.k==='taxi')return `Take a <b>taxi</b> (or local bus) to ${B2(S)} (about ${min1(step.t)}).${nt(step.note)}`;
+  if(step.k==='xfer')return `<b>Change stations</b>: ${esc(F.en)} → <b>${esc(S.en)} railway station ${esc(S.zh)}站</b> by metro or taxi (allow about ${min1(step.t)}).${nt(step.note)}`;
+  if(step.k==='enter'&&S.term)return `Go to ${B2(S)}.${nt(step.note)}`;
+  if(step.k==='enter')return `Follow the signs <b>国铁 / 火车站</b> (railway), then <b>出发</b> (departures), to <b>${esc(S.en)} railway station ${esc(S.zh)}站</b>. Ticket and ID check, then security${S.id==='R:香港西九龍'?', then Hong Kong and mainland immigration (allow 45 minutes)':''}.`;
+  if(step.k==='exit'&&F.term)return `Through immigration at ${esc(F.en)}, then to ${B2(S)}.${nt(step.note)}`;
+  if(step.k==='exit')return `At ${esc(F.en)}, follow the signs <b>出站 Exit</b>, then <b>${metroSign(S)}</b>, to ${B2(S)} (${esc(placeOf(S))}).`;
+  if(step.k==='border')return `<b>Cross the border</b> from ${sname(F)} to ${B2(S)}.${nt(step.note)}`;
+  return `Walk to ${B2(S)} (about ${min1(step.t)}).${nt(step.note)}`}
+function arriveHTML(step,notes){const S=ST[step.at],F=ST[sel.from];
+  return `<div class="bd ye"><b class="no" lang="zh">出</b><div><small>You have arrived${F&&F.city!==S.city?' in '+esc(CITY[S.city]):''} 到达</small><strong>${sname(S)}</strong></div></div><div class="tx">${notes}${exitsHTML(S.id,selPlace.to)}${luggageTrip()?luggageHTML(S.id,selPlace.to):''}${stretchHTML(S.id,selPlace.to)}</div>`}
+function stepsHTML(steps,notes,now){let pend=[],prev='';const own=s=>stepNotices(s,notes);
+  return steps.map((s,i)=>{const pv=steps[i-1],nx=steps[i+1],first=!i;
+    if(s.k==='change'){pend=own(s);const L=LN[s.to];   // its words are in the next card; between the boards it is a short line as well
+      return linkLi(prev,first,`<p>${isRail(L)?'Change to the next train, <b>出发</b> Departures':`Change to ${esc(L.name)}, <b>换乘 ${esc(zhName(L))}</b>`}</p>`,true)}
+    if(s.k==='ride'||s.k==='rail'){const nh=notesHTML([...new Set([...pend,...own(s)])],now),c=lcss(LN[s.line].color);pend=[];prev=c;
+      // two rides in a row, or the last ride: a short piece of line to the next board
+      return legLi(c,first,(s.k==='ride'?rideHTML:trainHTML)(s,pv,first,nh))+(nx&&nx.k==='arrive'?linkLi(c,false,'<p>Get off here, <b>出口</b> Exit</p>',true):nx&&(nx.k==='ride'||nx.k==='rail')?linkLi(c,false,'',true):'')}
+    if(s.k==='arrive')return legLi('--c:var(--acc);--e:var(--acc)',first,arriveHTML(s,notesHTML([...new Set([...pend,...own(s)])],now)),true);
+    const c=prev;prev='';return linkLi(c,first,`<p>${linkText(s)}</p>${notesHTML(own(s),now)}`)}).join('')}
 function easyHTML(){const st=tripSt.steps,n=st.length;eIdx=Math.min(eIdx,n-1);
   return `${answerHTML(alts[altSel])}${stripHTML(alts[altSel])}${warnHTML(alts[altSel])}
   <div class="tools"><button type="button" class="btn" data-guide="0">Start guide (use on the train)</button><button type="button" class="btn ghost" data-share="1">Share trip</button></div>
@@ -1152,7 +1156,7 @@ function render(keepMap){
   const now=new Date();tripSt.notes=NOTES?noticesFor(steps,NOTES.doc,now):[];const nb=notesHTML(tripSt.notes,now);
   if(easy){box.innerHTML=easyHTML()+altsHTML();bindEasy(box)}   // the first card carries the notices
   else{box.innerHTML=`${answerHTML(tr)}${stripHTML(tr)}${nb}${warnHTML(tr)}${toolsHTML()}${timesHTML(tr,tripSt.fare)}${hasRail?'<div class="note">Times are door to door: they include time at the station before departure and an average wait. Check exact departures and buy tickets in the <b>Railway 12306</b> app (works in English). Popular trains sell out on holidays.</div>':''}
-    <ol class="steps">${steps.map(s=>withNotes(stepLi(s),notesHTML(stepNotices(s,tripSt.notes),now))).join('')}</ol>${altsHTML()}`;bindActs(box)}
+    <ol class="steps">${stepsHTML(steps,tripSt.notes,now)}</ol>${altsHTML()}`;bindActs(box)}
   box.querySelectorAll('[data-alt]').forEach(bt=>bt.onclick=()=>{altSel=+bt.dataset.alt;eIdx=0;render()});
   highlight(tr.legs,keepMap);
 }
@@ -1705,7 +1709,7 @@ function check(){
   });
 }
 installUI();
-var APPV='7cdd2c58dd',REG=null,us=function(m){$('updst').textContent=m};
+var APPV='09bf7ecc59',REG=null,us=function(m){$('updst').textContent=m};
 if(/[?&]u=\d/.test(location.search))try{history.replaceState(null,'',location.pathname+location.hash)}catch(e){}
 function curVer(){return ('caches' in window?caches.keys():Promise.resolve([])).then(function(ks){ks=ks.filter(function(k){return k.indexOf('lin-express-')===0});return ks.length?ks[ks.length-1].slice(12):''})}
 function goTo(v){try{if(v)sessionStorage.setItem('lin-upd',v);sessionStorage.setItem('lin-nointro','1')}catch(e){}}
