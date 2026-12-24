@@ -50,6 +50,9 @@ CITIES = {
         fix={'WHL3': {'seq': ['华中大', '步行街省中医院', '常青藤路', '创业街', '雄楚大道', '新竹路', '武汉职院', '光谷天地', '软件园路', '华夏学院',
                               '万科城市花园', '武大园', '华中科技园', '三园路', '城铁汤逊湖'],    # through service over L1 and L2 tracks
                       'note': 'Through service: Huazhong University to Tangxunhu over the L1 and L2 tracks.'},
+             # tram stops 2 to 5 km from the metro station of the same name
+             **{l: {'rename': {'光谷大道': ['光谷大道（有轨电车）', 'Guanggu Avenue (tram)'], '光谷四路': ['光谷四路（有轨电车）', 'Guanggu 4th Road (tram)'],
+                               '光谷五路': ['光谷五路（有轨电车）', 'Guanggu 5th Road (tram)']}} for l in ('WHL1', 'WHL2')},
              'WHKG': {'rename': {'高新二路': ['高新二路（空轨）', 'Gaoxin 2nd Road (Sky Train)'], '高新四路': ['高新四路（空轨）', 'Gaoxin 4th Road (Sky Train)']},
                       'note': 'Suspended sightseeing monorail along the Optics Valley green corridor, about 8:00–20:00. Its own fare.'},
              'en': {'华中大': 'Huazhong University (HUST)', '步行街省中医院': 'Pedestrian Street / Hubei TCM Hospital', '城铁汤逊湖': 'Tangxunhu Railway Station',
@@ -215,7 +218,8 @@ CITIES['NJ'] = dict(
     pop=[['NJ:南京南站', 'NJ:夫子庙', 'Nanjing South → Confucius Temple'], ['NJ:新街口', 'NJ:苜蓿园', 'Xinjiekou → Sun Yat-sen Mausoleum']],
     fix={'NJTHX': {'skip': True}, 'NJTQL': {'skip': True},   # the Hexi and Qilin trams: Wikidata has only a few stops; NJHX/NJQL (OSM) have them all
          'NJNCX': {'name': 'Ningchu line (Chuzhou)', 'note': 'Runs only inside Chuzhou (Anhui) for now: its Nanjing end is not open, so it does not meet the Nanjing Metro yet.'},
-         'NJHX': {'note': 'Hexi tram: Olympic Sports Center east gate (Line 2 元通 nearby) to Yuzui.'},
+         'NJHX': {'rename': {'天保街': ['天保街（有轨电车）', 'Tianbaojie (tram)']},   # 900 m from Line 2's
+                  'note': 'Hexi tram: Olympic Sports Center east gate (Line 2 元通 nearby) to Yuzui.'},
          'NJS2': {'name': 'Line S2 (to Ma\'anshan)'},
          '+': {'NJS9': {'name': 'Line S9', 'from': 'NJS1', 'color': '#f1bc1a', 'seq': ['翔宇路南',   # south of the area the city was built from (update check)
                {'zh': '铜山', 'en': 'Tongshan', 'll': [31.698252, 118.876663]}, {'zh': '石湫', 'en': 'Shiqiu', 'll': [31.642519, 118.902412]},
@@ -267,7 +271,8 @@ CITIES['CS'] = dict(
     pop=[['CS:长沙火车南站', 'CS:五一广场', 'Changsha South → Wuyi Square'], ['CS:黄花机场T1T2', 'CS:橘子洲', 'Airport → Orange Isle']],
     fix={'CSCFJC': {'name': 'Maglev Express', 'rename': {'磁浮高铁站': ['长沙火车南站', 'Changsha South Railway Station'],
                                                      '磁浮机场': ['黄花机场T1T2', 'Huanghua Airport T1 & T2'], '磁浮㮾梨': ['㮾梨', 'Langli']}},
-         'CSY1': {'name': 'Dawangshan Sky Shuttle', 'kind': 'tram', 'note': 'Small driverless suspended cars (云巴).'}},
+         'CSY1': {'name': 'Dawangshan Sky Shuttle', 'kind': 'tram', 'rename': {'大王山': ['大王山（云巴）', 'Dawangshan (Sky Shuttle)']},   # 1 km from Line 3's
+                  'note': 'Small driverless suspended cars (云巴).'}},
     map=None,
 )
 
@@ -453,7 +458,7 @@ CITIES['SX'] = dict(
     pay='In Alipay or WeChat search <b>绍兴地铁</b> for the Shaoxing ride code (乘车码). Ticket machines sell single tickets.',
     tips={'SX:姑娘桥': 'Guniangqiao: Shaoxing Line 1 meets Hangzhou Line 5 here. Change trains and pay again: Hangzhou has its own ride code.', 'SX:绍兴北站': 'Shaoxing North (high-speed trains): the Line 1 branch (1号线支线). Check the 往 sign: Line 1 trains run on two routes.'},
     pop=[['SX:火车站', 'SX:鲁迅故里', 'Shaoxing station → Lu Xun’s Hometown']],
-    fix={'SX1B': {'name': 'Line 1 (Shaoxing North branch)'}, 'SX1': {'add': [['黄酒小镇', {'zh': '张墅', 'en': 'Zhangshu', 'll': [30.055504, 120.549595]}]]}},
+    fix={'SX1B': {'name': 'Line 1 (Shaoxing North branch)'}, 'SX1': {'add': [['奥体中心', {'zh': '张墅', 'en': 'Zhangshu', 'll': [30.055504, 120.549595]}]]}},
     source='wikidata', map=None,
 )
 
@@ -585,7 +590,7 @@ CITIES['GY'] = dict(
     pay='In Alipay or WeChat search <b>贵阳地铁</b> for the Guiyang ride code (乘车码). Ticket machines sell single tickets.',
     tips={'GY:贵阳北站': 'Guiyang North (most high-speed trains): Line 1.', 'GY:龙洞堡机场': 'Longdongbao Airport: Line 2 into the city.'},
     pop=[['GY:贵阳北站', 'GY:河滨公园', 'Guiyang North → Riverside Park'], ['GY:龙洞堡机场', 'GY:贵阳火车站', 'Airport → Guiyang station']],
-    fix={'GY3': {'seq': ['洛湾', '东风', {'zh': '师范学院', 'en': 'Guizhou Education University', 'll': [26.639122, 106.791241]}, '高新路', '新添', '顺海', '茶店', '大营坡', '贵医', '北京路', '黔灵山公园', '延安西路', '松花路', '花果园', '五里冲', '太慈桥', '皂角井', '四方河', '甘荫塘', '中曹司', '十里河滩', '孔学堂', '贵州大学', '花溪公园', '学士路', '明珠大道', '花溪南站', '浪风关', '桐木岭']}},
+    fix={'GY3': {'seq': ['洛湾', '东风', {'zh': '师范学院', 'en': 'Guizhou Education University', 'll': [26.639122, 106.791241]}, '高新路', '新添', {'zh': '顺海', 'en': 'Shunhai', 'll': [26.62648, 106.74351]}, '茶店', '大营坡', '贵医', '北京路', '黔灵山公园', '延安西路', '松花路', '花果园', '五里冲', '太慈桥', '皂角井', '四方河', '甘荫塘', '中曹司', '十里河滩', '孔学堂', '贵州大学', '花溪公园', '学士路', '明珠大道', '花溪南站', '浪风关', '桐木岭']}},
     source='wikidata', map=None,
 )
 
@@ -754,6 +759,24 @@ BASEFIX = {
            'HKTRAMHV': {'note': 'Hong Kong Tramways ("ding ding") via the Happy Valley loop. Board at the back, pay HK$3.3 at the front when you get off.'},
            'HKLR751P': {'color': '#6f2c91'}},
 }
+
+# English for stations whose automatic name can't be read ("Shengrenminyiyuan", "Huayuan Road / Dong"); a name in a city's own fix wins
+EN = {
+    'NJ': {"南医大·江苏经贸学院": "Nanjing Medical University · Jiangsu Institute of Commerce", "湖南路・安工大": "Hunan Road · Anhui University of Technology", "湖北路・二中": "Hubei Road · No. 2 Middle School", "南京林业大学·新庄": "Nanjing Forestry University · Xinzhuang", "徐庄·苏宁总部": "Xuzhuang · Suning Headquarters", "保双街东": "Baoshuang Street East", "水街坊": "Shuijiefang", "河海大学·佛城西路": "Hohai University · Focheng West Road"},
+    'SUZ': {"华元路东": "Huayuan Road East", "东兴路西": "Dongxing Road West", "绣品街北": "Xiupin Street North"},
+    'TY': {"武宿1号2号航站楼": "Wusu Airport T1 & T2"},
+    'WHU': {"方特·徽州路": "Fantawild · Huizhou Road"},
+    'XA': {"建筑科技大学·李家村": "Xi'an University of Architecture and Technology · Lijiacun", "省人民医院·黄雁村": "Provincial People's Hospital · Huangyancun", "交通大学·兴庆宫": "Jiaotong University · Xingqing Palace", "西电科大南校区·未来之瞳": "Xidian University South Campus · Weilaizhitong", "西工程大·西科大": "Xi'an Polytechnic University · Xi'an University of Science and Technology", "西安工大·武德路": "Xi'an Technological University · Wude Road", "省体育馆": "Shaanxi Gymnasium"},
+    'ZZ': {"长安路北": "Chang'an Road North"},
+    'JIX': {"有轨电车庆丰路基地": "Qingfeng Road Tram Depot", "庆丰路长水路": "Qingfeng Road / Changshui Road"},
+    'HS': {"桂花路磁湖中学": "Guihua Road / Cihu Middle School", "白马路城发新时代": "Baima Road / Chengfa New Era"},
+    'XM': {"软件园二期": "Software Park Phase II"},
+    'GZ': {"香雪大道东": "Xiangxue Avenue East", "开源大道东": "Kaiyuan Avenue East"},
+    'SZ': {"站前路东": "Zhanqian Road East"},
+}
+for _c, _v in EN.items():
+    _f = CITIES[_c].setdefault('fix', {}) if _c in CITIES else BASEFIX.setdefault(_c, {})
+    _f['en'] = {**_v, **_f.get('en', {})}
 
 # Known gaps: what the app does not cover, shown on the city's Lines tab, in Help (What's missing) and when a search
 # matches one of the keywords k. '*' = everywhere, 'R' = the trains. t is the text; keep it short and say what to do instead.

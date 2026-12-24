@@ -29,6 +29,7 @@ python3 .claude/skills/lin-express-data-check/scripts/check_data.py --city XA --
 
 | Problem | Usual fix |
 |---|---|
+| Station in the wrong place, on another one's spot, or with a neighbour's English name | `station_pos.py` (needs the caches of the monthly check); a wrong name: `fix` or `EN` in `pack_meta.py` |
 | Hand-written place and a Wikidata copy, or the same place at two stations | Teach `same_place` in `source/tools/wd_places.py` the naming difference (with a test in `test_exits_places.py`); if it's a one-off, Wikidata data is wrong — leave the hand-written one |
 | Traditional characters outside Hong Kong/Macau | `simplified()` in `wd_places.py` (keeps 乾: OpenCC turns 乾清宫 into 干清宫 — check any new exception the same way) |
 | `Category:` label, Q-id, missing English | filter in `wd_places.pick_places` / `not_a_place` |

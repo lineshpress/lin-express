@@ -64,6 +64,9 @@ def main():
     by_city = defaultdict(list)
     for p in places: by_city[city_of(p[2])].append(p)
 
+    if not ONLY:     # stations: where their line stops (tools/station_pos.py), no two on one spot, no name twice on a line
+        import station_pos as SP
+        for t in SP.check(SP.region(), json.load(open(SP.OUT))): block['station in the wrong place or with the wrong name (station_pos.py)'].append(t)
     for p in places:
         en, zh, sid, words, ex, tip, m = p[:7]
         c = city_of(sid); is_auto = (en, sid) in auto; tag = f'{en} {zh} → {sid}'

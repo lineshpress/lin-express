@@ -65,6 +65,12 @@ Honour these without re-asking; they were each decided deliberately.
   `source/cities/*.json` (`add_city.py` / `osm_city.py`).
 - Maps: masters `source/maps/*.jpg` → published WebP (`maps/NAME.webp` + `NAME-pre.webp` preview, and `packs/maps/`)
   by `webp_maps.py`, called from `build.py`; it skips unchanged maps using `.sources.json` and prunes stale files.
+- **Station positions** come from OpenStreetMap's stops, line by line: `station_pos.py` writes `source/coords_true.json`, and `build_region.py` prefers it when another
+  source is over 200 m off. Positions in Wikipedia and Wikidata were often read off Chinese maps, which are shifted (Amap 600 m, Baidu 1.2 km); a phone's are not, so
+  "nearest station" was wrong at 1 in 5 exits in Shenzhen. Never paste a position from a Chinese map. `station_pos.py --check` (part of the data check) stops a release
+  with a station over 350 m from its line's stop, two on one spot, or one English name twice on a line. After a new city, line or position: `build_region.py`,
+  `station_pos.py`, `build_region.py`, then `osm_exits.py --new-streets` and `wd_places.py --cached`, and `build_region.py` once more.
+- Two stations of a city with the same name, far apart, need two names (`rename` in `pack_meta.py`: 光谷大道 and 光谷大道（有轨电车）); `build_region.py` stops when they don't have them.
 - Caches in `source/.cache/` are gitignored: a fresh session starts without them.
 
 ## The look
@@ -124,11 +130,12 @@ One look, the owner's pick after an eye test and samples: a station sign. The de
 - `FS` lists the fields (From, stops, To), `pts()` / `setPts()` read and write all places, `newTrip(places)` starts over. `sel.from` / `sel.to` are only the two ends of the form.
 - **Everything that draws a trip reads `tv`** (the trip in view: from, to, places, time), never `sel`. With more than two places `usePlan()` fills `plan` (one entry for each trip) and `render()` sets `tv` from
   `plan[planAt]`. `boardOn` = all trips on the board, `listOn` = the list is open, `planDone` = finished trips. A trip whose start isn't known (no stay given) has `tv.loose`.
+- "Next trip" and the board only look. A trip is finished when the guide's Finish is pressed, or with "Leave now" on a later trip; finishing one finishes those before it.
 - `goTrip(i)` changes the trip in view and calls `store()`; `save()` also writes Recent. Saved under `gzsz-metro`: from and to stay the ends, `via`, `stay`, `at`, `done` are extra, so older versions can still read it.
 - The map: `#route` holds the lines (other trips at .28), `#pins` the numbers; it stays still between trips unless the one in view would be shorter than 40 px.
 - Trip links: `#GZ.Tiyu-Xilu_GZ.Canton-Tower` = city code + English name in letters and dashes, plus the line when two stations share a name. **Renaming a station in English breaks old links to it**, so don't do it without a reason.
   `readLink` also looks in the names of cities that aren't downloaded. A link skips the start-up animation and the first set-up.
-- Tests: `node source/tools/stops.js SHOTS [c l b m e t r w k h v a]`.
+- Tests: `node source/tools/stops.js SHOTS [c l b m e t r w k h v a x y]`.
 - **Shelved, do not delete:** layout C, a numbered map with a row of swipe cards (one per trip). The owner likes the cards but they add scrolling, so C may come
   back one day as an option. The working copy is the sample artifact "Stop layout samples"; leave it as it is.
 

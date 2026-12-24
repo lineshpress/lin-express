@@ -21,18 +21,23 @@ from pypinyin import lazy_pinyin
 B = RL.B
 base = json.load(open(B + 'data.json'))
 ST = {}
-for s in base['stations']:
-    s = dict(s); s['city'] = s['id'].split(':')[0]; ST[s['id']] = s
-LINES = []
-for l in base['lines']:
-    l = dict(l); l['kind'] = 'metro'; LINES.append(l)
-
+# where the stations really are (tools/station_pos.py): positions read off Chinese maps are 0.6 to 1.2 km out, a phone's are not
+TRUE = json.load(open(B + 'coords_true.json'))
+def true_ll(sid, line, ll):
+    t = TRUE.get(sid, {}); p = [] if isinstance(line, str) else [t[l] for l in line if l in t] or list(t.values())     # a list of lines: the middle of the interchange
+    q = t.get(line) if isinstance(line, str) else [round(sum(x[k] for x in p) / len(p), 6) for k in (0, 1)] if p and max(hav(p[0], x) for x in p) < 1 else p[0] if p else None
+    return q if q and (not ll or hav(q, ll) > .2) else ll
 def hav(a, b):
     if not a or not b: return 9999
     R = 6371; t = math.pi / 180
     dl = (b[0] - a[0]) * t; dn = (b[1] - a[1]) * t
     h = math.sin(dl / 2) ** 2 + math.cos(a[0] * t) * math.cos(b[0] * t) * math.sin(dn / 2) ** 2
     return 2 * R * math.asin(math.sqrt(h))
+for s in base['stations']:
+    s = dict(s); s['city'] = s['id'].split(':')[0]; s['ll'] = true_ll(s['id'], s['lines'], s.get('ll')); ST[s['id']] = s
+LINES = []
+for l in base['lines']:
+    l = dict(l); l['kind'] = 'metro'; LINES.append(l)
 
 OPTS = dict(CR.candidates())
 FS2 = json.load(open(B + 'coords_links.json')).get('Line 2 (Foshan Metro)', {}) if os.path.exists(B + 'coords_links.json') else {}
@@ -77,7 +82,7 @@ def fill_missing(ids):
 for l in RL.METRO:
     city = l['city']; ids = []
     for s in l['st']:
-        zh = s['zh']; c = s.get('ll') or coord(city + ':' + zh, s['en'])
+        zh = s['zh']; c = true_ll(city + ':' + zh, l['id'], s.get('ll') or coord(city + ':' + zh, s['en']))
         if not c: c = MAPLL.get(city + ':' + zh)   # read off a georeferenced line map (Dongguan Line 1)
         if c and city in CENTRE and hav(c, CENTRE[city]) > 70: c = None          # wrong article
         match = None
@@ -91,6 +96,7 @@ for l in RL.METRO:
             ids.append(match)
         else:
             sid = f'{city}:{zh}'
+            if sid in ST: sys.exit(f"{l['id']} {zh}: {hav(c, ST[sid]['ll']):.1f} km from the station of that name on {ST[sid]['lines']}. Give one of them another name (fix, 'rename' in pack_meta.py)")
             ST[sid] = dict(id=sid, en=s['en'], zh=zh, ll=c, lines=[l['id']], city=city, **({'est': True} if not c else {}))
             ids.append(sid)
     assert len(set(ids)) == len(ids), (l['id'], ids)
@@ -133,6 +139,9 @@ for z, r in RL.R.items():
     for m in ST.values():
         if m.get('kind') != 'rail' and m.get('ll') and m['zh'] in (z, z + '站', z + '火车站'):
             s['ll'] = m['ll']; s.pop('est', None); break
+for z in RL.R:
+    s = ST['R:' + z]; t = true_ll(s['id'], 'rail', s.get('ll'))
+    if t != s.get('ll'): s['ll'] = t; s.pop('est', None)
 for s in ST.values():   # OpenStreetMap position for anything still estimated (incl. base Guangzhou / Shenzhen data)
     if s.get('est') and s['id'] in OSM: s['ll'] = OSM[s['id']]; s.pop('est', None)
 for s in RL.RAIL:
@@ -192,6 +201,8 @@ for i, a in enumerate(metro):
         if d < 0.3: link(a['id'], b['id'], 3 + d * 1000 / 70, 'walk')
 
 # ---------- search helpers ----------
+for s in ST.values():      # some OpenStreetMap names are all capitals: "ZHENGZHOU YIZHONG" (short ones are initials)
+    if re.fullmatch(r"[A-Z' ]{5,}", s['en']): s['en'] = ' '.join(w.capitalize() for w in s['en'].split(' '))
 linked = {x for l in LINKS if l[3] == 'rail' for x in l[:2]}
 for s in ST.values():
     if 'py' not in s:

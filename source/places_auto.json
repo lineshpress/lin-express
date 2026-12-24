@@ -88,7 +88,7 @@ null,
 "hospital",
 null,
 null,
-750
+950
 ],
 [
 "Revolution Museum",
@@ -102,20 +102,20 @@ null,
 [
 "Hubei University",
 "湖北大学",
-"WH:螃蟹岬",
+"WH:湖北大学",
 "university",
-"C",
 null,
-750
+null,
+null
 ],
 [
 "Wuhan Museum",
 "武汉博物馆",
-"WH:范湖",
+"WH:汉口火车站",
 "museum",
 null,
 null,
-500
+700
 ],
 [
 "Qiyi Street Mosque",
@@ -840,11 +840,11 @@ null,
 [
 "Yongdingmen",
 "永定门",
-"BJ:天桥",
+"BJ:永定门外",
 "city gate",
+"F",
 null,
-null,
-550
+650
 ],
 [
 "Central Conservatory of Music",
@@ -876,11 +876,11 @@ null,
 [
 "Beijing Chaoyang Park",
 "朝阳公园",
-"BJ:枣营",
+"BJ:朝阳公园",
 "park",
-"A",
 null,
-950
+null,
+null
 ],
 [
 "China Science and Technology Museum",
@@ -941,9 +941,9 @@ null,
 "国家自然博物馆",
 "BJ:天桥",
 "museum",
+"A",
 null,
-null,
-650
+150
 ],
 [
 "Communication University of China",
@@ -1254,11 +1254,11 @@ null,
 [
 "Shanghai Stadium",
 "上海体育场",
-"SH:上海游泳馆",
+"SH:上海体育场",
 "stadium",
-"1",
+"3",
 null,
-250
+500
 ],
 [
 "Tongji University",
@@ -1281,7 +1281,7 @@ null,
 [
 "Shanghai University",
 "上海大学",
-"SH:南陈路",
+"SH:上海大学",
 "university",
 "2",
 null,
@@ -1292,9 +1292,9 @@ null,
 "徐家汇圣依纳爵主教座堂",
 "SH:徐家汇",
 "church",
-"8",
+"3",
 null,
-400
+350
 ],
 [
 "Jade Buddha Temple",
@@ -1328,9 +1328,9 @@ null,
 "松江清真寺",
 "SH:醉白池",
 "mosque",
+"3",
 null,
-null,
-1000
+600
 ],
 [
 "Xiaotaoyuan Mosque",
@@ -1569,11 +1569,11 @@ null,
 [
 "Century Park",
 "世纪公园",
-"SH:迎春路",
+"SH:世纪公园",
 "park",
-"3",
+"1",
 null,
-600
+750
 ],
 [
 "Zhangjiang Hi-Tech Park",
@@ -1632,7 +1632,7 @@ null,
 [
 "pagoda at Xingshengjiao Temple",
 "兴圣教寺塔",
-"SH:醉白池",
+"SH:方塔北路",
 "temple",
 null,
 null,
@@ -1929,11 +1929,11 @@ null,
 [
 "Chongqing University",
 "重庆大学",
-"CQ:盘溪",
+"CQ:重庆大学",
 "university",
 null,
 null,
-950
+1500
 ],
 [
 "Raffles City Chongqing",
@@ -2532,11 +2532,11 @@ null,
 [
 "Beining Park",
 "北宁公园",
-"TJ:北站",
+"TJ:北宁公园",
 "park",
+"A",
 null,
-null,
-650
+850
 ],
 [
 "Tianjin Medical University General Hospital",
@@ -2595,9 +2595,9 @@ null,
 [
 "Changhong Park",
 "长虹公园",
-"TJ:宜宾道",
+"TJ:长虹公园",
 "park",
-"C1",
+null,
 null,
 650
 ],
@@ -3067,7 +3067,7 @@ null,
 "university",
 null,
 null,
-700
+900
 ],
 [
 "Fugan Temple",
@@ -3090,11 +3090,11 @@ null,
 [
 "Xihua University",
 "西华大学",
-"CD:大田",
+"CD:西华大学",
 "university",
 null,
 null,
-150
+400
 ],
 [
 "Jinsha Site Museum",
@@ -4078,15 +4078,6 @@ null,
 400
 ],
 [
-"China Pharmaceutical University",
-"中国药科大学",
-"NJ:玄武门",
-"university",
-"2",
-null,
-500
-],
-[
 "Gulin Park",
 "古林公园",
 "NJ:草场门·南艺·二师",
@@ -4130,15 +4121,6 @@ null,
 "1",
 null,
 600
-],
-[
-"Nanjing Tech University",
-"南京工业大学",
-"NJ:新模范马路",
-"university",
-"1",
-null,
-700
 ],
 [
 "Xu Garden",
@@ -4319,6 +4301,24 @@ null,
 "13",
 null,
 300
+],
+[
+"Nanjing Police University",
+"南京警察学院",
+"NJ:蒋王庙",
+"university",
+"1",
+null,
+300
+],
+[
+"Xiangshan Wang Family Cemetery",
+"象山王氏家族墓地",
+"NJ:幕府西路",
+"historic site",
+null,
+null,
+700
 ],
 [
 "Classical Gardens of Suzhou",
@@ -5547,11 +5547,11 @@ null,
 [
 "People's Park Zhengzhou",
 "人民公园",
-"ZZ:大石桥",
+"ZZ:人民公园",
 "park",
-"A",
 null,
-500
+null,
+600
 ],
 [
 "Zhengzhou University of Light Industry",
@@ -6501,11 +6501,11 @@ null,
 [
 "Natural Stage",
 "天然舞台",
-"NB:儿童公园",
+"NB:白鹤",
 "theatre",
 "A",
 null,
-800
+450
 ],
 [
 "The Affiliated People's Hospital of Ningbo University Medical School, Ningbo University",
@@ -6521,9 +6521,9 @@ null,
 "宁波市医疗中心李惠利医院",
 "NB:白鹤",
 "hospital",
+"B",
 null,
-null,
-400
+50
 ],
 [
 "Ningbo Women & Children's Hospital",
@@ -6978,11 +6978,11 @@ null,
 [
 "Northeastern University",
 "东北大学",
-"SY:嘉兴街",
+"SY:三好街",
 "university",
 null,
 null,
-500
+950
 ],
 [
 "Sacred Heart Cathedral of Shenyang",
@@ -6992,15 +6992,6 @@ null,
 null,
 null,
 800
-],
-[
-"Liaoning University",
-"辽宁大学",
-"SY:长江街",
-"university",
-"B",
-null,
-500
 ],
 [
 "Shenyang Botanical Garden",
@@ -7032,7 +7023,7 @@ null,
 [
 "China Medical University",
 "中国医科大学",
-"SY:铁西广场",
+"SY:云峰北街",
 "university",
 null,
 null,
@@ -7086,11 +7077,11 @@ null,
 [
 "Liaoning University of Traditional Chinese Medicine",
 "辽宁中医药大学",
-"SY:中医药大学",
+"SY:陵东街",
 "university",
-"B",
 null,
-250
+null,
+550
 ],
 [
 "Criminal Investigation Police University of China",
@@ -7104,11 +7095,11 @@ null,
 [
 "Shenyang University",
 "沈阳大学",
-"SY:洮昌街",
+"SY:沈阳大学",
 "university",
 null,
 null,
-650
+1300
 ],
 [
 "Dongguan Church",
@@ -7131,11 +7122,11 @@ null,
 [
 "Shenyang Pharmaceutical University",
 "沈阳药科大学",
-"SY:三好街",
+"SY:南塔",
 "university",
 null,
 null,
-900
+100
 ],
 [
 "Liu Laogen Grand Stage",
@@ -7167,11 +7158,11 @@ null,
 [
 "PLA Northern Theater Command General Hospital",
 "中国人民解放军北部战区总医院",
-"SY:三好街",
+"SY:中科院金属所",
 "hospital",
 null,
 null,
-750
+400
 ],
 [
 "Fourth Affiliated Hospital of China Medical University",
@@ -7234,7 +7225,7 @@ null,
 "university",
 "C1",
 null,
-500
+1000
 ],
 [
 "Northeast Army Military Academy",
@@ -7255,6 +7246,15 @@ null,
 550
 ],
 [
+"9.18 Historical Museum",
+"“九·一八”历史博物馆",
+"SY:合作街",
+"museum",
+null,
+null,
+850
+],
+[
 "Fujian Normal University",
 "福建师范大学",
 "FZ:上藤",
@@ -7270,7 +7270,7 @@ null,
 "university",
 "C",
 null,
-600
+500
 ],
 [
 "Saint Dominic's Cathedral",
@@ -7581,7 +7581,7 @@ null,
 [
 "Xianyue Hospital",
 "仙岳医院",
-"XM:育秀东路",
+"XM:人才中心",
 "hospital",
 null,
 null,
@@ -7815,11 +7815,11 @@ null,
 [
 "Dalian Jinzhou Stadium",
 "大连金州体育场",
-"DL:和平路",
+"DL:东山路",
 "stadium",
-"A",
 null,
-1300
+null,
+1200
 ],
 [
 "Dalian Sports Center",
@@ -7959,11 +7959,11 @@ null,
 [
 "Dalian Laodong Park",
 "劳动公园",
-"DL:友好广场",
+"DL:劳动公园",
 "park",
 "A",
 null,
-500
+600
 ],
 [
 "Dalian Maritime University",
@@ -8004,11 +8004,11 @@ null,
 [
 "Guangxi University",
 "广西大学",
-"NN:鲁班路",
+"NN:广西大学",
 "university",
-"D",
+"H",
 null,
-600
+650
 ],
 [
 "Nanning Mosque",
@@ -9073,15 +9073,6 @@ null,
 850
 ],
 [
-"Guizhou University",
-"贵州大学",
-"GY:学士路",
-"university",
-null,
-null,
-550
-],
-[
 "Guiyang Olympic Sports Center",
 "贵阳市奥林匹克体育中心",
 "GY:兴筑路",
@@ -9192,11 +9183,11 @@ null,
 [
 "Anhui Normal University",
 "安徽师范大学",
-"WHU:博览中心",
+"WHU:文津东路",
 "university",
 null,
 null,
-1000
+600
 ],
 [
 "Guangji Temple",
@@ -9354,11 +9345,11 @@ null,
 [
 "People's Park",
 "人民公园",
-"NC:丁公路北",
+"NC:人民公园",
 "park",
-"2",
 null,
-600
+null,
+900
 ],
 [
 "Shijiazhuang TV Tower",

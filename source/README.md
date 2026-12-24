@@ -101,6 +101,7 @@ apps fetch the new copy in the background.
 | File | What it is |
 |---|---|
 | `cities/<CODE>.json` | A city's lines from Wikidata (CC0) or OpenStreetMap (ODbL, `source: osm`), with the report. |
+| `tools/station_pos.py` | Where every station really is, from OpenStreetMap's stops by line -> `coords_true.json`; `--check` stops a release with a station out of place |
 | `tools/city_wikidata.py`, `tools/osm_extract.py`, `tools/osm_routes.py`, `tools/osm_check.py`, `tools/osm_city.py`, `tools/osm_line.py`, `tools/wd_prefetch.py`, `tools/add_city.py`, `tools/city_catalog.py`, `tools/citytrips.js` | The steps above. Python needs `pip install pyarrow pypinyin opencc-python-reimplemented`. |
 
 ## Updating the network

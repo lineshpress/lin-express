@@ -25,6 +25,7 @@
 6. Easy view: the block with what comes next shows on the last card only.
 7. Links skip the start-up animation: a friend wants the trip.
 8. Back on Android closes the "Go back" popup and the open list; it does not walk back through trips.
+9. (After the review.) "Next trip" and the board only look at a trip. A trip counts as finished when the guide's Finish is pressed, or with the small "Leave now" on a later trip; finishing one finishes those before it. Cost: somebody who never presses either keeps times counted from the start.
 
 ## Tasks
 1. `stops.js` parts: choose (c), line and trips (l), board (b), map (m), list (e), times (t), recents and restart (r), way back (w), links (k), help (h), looks: Easy view, large text, 340 px, side by side, map settings (v), Back (a). Each written before its code and seen failing.

@@ -10,7 +10,8 @@ stadiums, shopping malls, squares…), from Wikidata, each tied to its nearest m
    places: the shape of tools/places.py entries, plus the walking distance in metres. Hand-written places in
    places.py win: a place with the same English (any case) or Chinese name is left out of "places", and instead
    gets the walk, the exit and Wikidata's English name from it ("enrich").
-Rules: at least one Wikipedia article (sitelink); a station of the place's own city within 1,500 m, else the place is left out; per city
+Rules: at least one Wikipedia article (sitelink); a station of the place's own city within 1,500 m, else the place is left out (the nearest, or the
+one named after the place); per city
 clamp(round(stations / 5), 20, 80) places, most Wikipedia articles (sitelinks) first.
 Wikidata content is CC0. Needs tools/osm_exits.py's source/exits_osm.json for the best exit.
 """
@@ -128,10 +129,14 @@ def pick_places(items, stations, exits, curated, n, city=None):
         p = (it['lat'], it['lon'])
         d, s = min(((metres(p, s['ll']), s) for s in stations), key=lambda x: x[0], default=(1e9, None))
         if d > MAX_M: continue
-        ex = exits.get(s['id'])
+        own = next((x for x in stations if x.get('zh') == zh), None)    # a station named after the place is its station, also when another is nearer
+        if own:
+            d, s = metres(p, own['ll']), own
+            if d > MAX_M + 1000: continue      # another campus or branch; the station of that name is found anyway
+        ex = exits.get(s['id']) if d <= MAX_M else None
         letter = min(ex, key=lambda e: metres(p, (e[4], e[5])))[0] if ex else None
         seen.append((en, zh))
-        out.append([en, zh, s['id'], kind_word(it, en), letter, None, rnd(d)])
+        out.append([en, zh, s['id'], kind_word(it, en), letter, None, rnd(d) if d <= MAX_M else None])
         if len(out) >= n: break
     return out
 

@@ -69,6 +69,13 @@ top = pick_places([item('One', '一', 100, 0, 3), item('Two', '二', 100, 0, 7),
 assert [p[0] for p in top] == ['Two', 'Three'], top
 assert 'museum' in pick_places([item('Some Museum', '某博物馆', 100, 0, kind='museum')], [X], {}, [], 5)[0][3]
 assert pick_places([item('Long Walk', '远处', 1230, 0)], [X], {}, [], 5)[0][6] == 1200
+# a place that a station is named after belongs to that station, also when another one is nearer (Chongqing University: the nearer one is across the
+# river); when the station is far away the place is another campus or branch, and it is left out: the station itself is found under that name
+UNI = {'id': 'XA:远大', 'zh': '远大', 'll': off(X['ll'], 900, 0)}; ACR = {'id': 'XA:对岸', 'zh': '对岸', 'll': off(X['ll'], 100, 0)}
+UEX = {'XA:远大': [['C', 'north', '', '', *off(X['ll'], 880, 0)]], 'XA:对岸': [['A', 'north', '', '', *off(X['ll'], 90, 0)]]}
+assert pick_places([item('Yuan University', '远大', 0, 0, kind='university')], [ACR, UNI], UEX, [], 5)[0][2:] == ['XA:远大', 'university', 'C', None, 900]
+assert pick_places([item('Yuan University', '远大', -900, 0, kind='university')], [ACR, UNI], UEX, [], 5)[0][2:] == ['XA:远大', 'university', None, None, None]
+assert pick_places([item('Yuan University', '远大', -9000, 0, kind='university')], [dict(ACR, ll=off(X['ll'], -9000, 100)), UNI], UEX, [], 5) == []
 # hand-written places in the downloadable cities get the exit and the walk from a matching Wikidata place
 from wd_places import enrich
 cur = [('Giant Wild Goose Pagoda', '大雁塔', 'XA:大雁塔', 'big goose'), ('Bell Tower', '钟楼', 'XA:大雁塔', '', 'B'), ('Nowhere', '无处', 'XA:大雁塔', '')]

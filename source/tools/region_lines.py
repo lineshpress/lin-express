@@ -39,6 +39,8 @@ add('DG', 'DG2', 'Dongguan Line 2', 'ed1c24', P('dg/Line_2_(Dongguan_Rail_Transi
 # ---------- Guangzhou trams ----------
 add('GZ', 'GZTHZ1', 'Haizhu Tram', '43b02a', P('tram/Haizhu_Tram.wiki'), kind='tram')
 add('GZ', 'GZTHP1', 'Huangpu Tram Line 1', 'bd0000', P('tram/Huangpu_Tram_Line_1.wiki', drop=('开萝大道',)), kind='tram')
+for _s in METRO[-1]['st']:     # 1.3 km from the metro station of the same name; the stop next to that one is 地铁水西站
+    if _s['zh'] == '水西': _s['zh'], _s['en'] = '水西（有轨电车）', 'Shuixi (tram)'
 # ---------- Hong Kong (MTR) ----------
 add('HK', 'HKISL', 'Island line', '007dc5', hk('Island line'))
 add('HK', 'HKTWL', 'Tsuen Wan line', 'ed1d24', hk('Tsuen Wan line'))
