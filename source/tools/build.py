@@ -24,6 +24,8 @@ from webp_maps import export, prune
 MX = {m: export(src('maps/%s.jpg' % m), root('maps'), m) for m in MAPS}
 prune(root('maps'), MAPS)   # maps no longer built are taken off the site
 data = open(src('data_base.json')).read().replace('</', '<\\/')
+from lang import t2s
+data = data[:data.rindex('}')] + ',"ts":' + json.dumps(t2s(data), ensure_ascii=False) + '}'
 from lang import bundle
 tpl = open(src('template.html')).read().replace('/*ZH*/', json.dumps(bundle('zh')[0], ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')).replace('/*DATA*/', data)
 FONTS = [('Figtree', 'Figtree')]

@@ -90,6 +90,9 @@ One look, the owner's pick after an eye test and samples: a station sign. The de
 - Owner's rulings: station names keep both English and Chinese in the Chinese version; one name only where English also shows
   one. HK and Macau names stay in Traditional characters. The app is still called Lin Express.
 - The fare text has an English form that code reads (`fareText(tr,true)`); don't translate that one.
+- Search compares names in simplified characters (`source/lang/t2s.txt`), so 铜锣湾 finds 銅鑼灣; what is shown stays as it is.
+- Exits known only in English get Chinese in front when the OpenStreetMap entrance with the same letter is on that same street, or
+  the text names a landmark in `LAND` (lang.py). Never replace the English there: the nearest mapped street is often another one.
 - Khmer is OFF until a relative of the owner has checked it. The draft is `source/lang/km-draft.json` (not used by the app) and
   the sample artifact "Lin Express language sample"; leave both as they are.
 

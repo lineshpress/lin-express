@@ -42,7 +42,7 @@ P.l1=async t=>{
 const packs=async p=>{await p.evaluate(async()=>{for(const id of [...Object.keys(LX.PKX.cities),...Object.keys(LX.PKX.rail)])await LX.IDB.put(await (await fetch('packs/'+id+'.json')).json())});await p.reload();await p.ready()};
 // English still on the screen: not a name, not a word that is the same in Chinese
 const left=p=>p.evaluate(()=>{const N=window._N=window._N||new Set([...Object.values(LX.ST).map(s=>s.en),...LX.PLACES.map(x=>x.en||x[0]),...Object.values(LX.D.cities||{}).map(c=>c[0]),'Guangzhou','Foshan','Shenzhen','Dongguan','Hong Kong','Macau',...Object.values(LX.PKX.cities).map(c=>c.en),...Object.values(LX.PKX.provinces).map(c=>c[0])].flatMap(x=>[String(x).trim(),String(x).trim().replace(/\.$/,'')]));
-  const W=/^(Lin Express|English|Language|Wi-Fi|iPhone|iPad|Safari|Chrome|DeepSeek|Kimi|ChatGPT|Gemini|Claude|VPN|AI|MB|KB|Visa|Mastercard|Apple|Google|Rail Map Painter|railmapgen\/rmp-gallery|railmapgen|rmp-gallery|GPL-3\.0|OpenStreetMap|Wikidata|ODbL|CC0|CC BY-SA 4\.0|Alan Fan Pei|Fei0316|Raymond Lim|Inner circle|Outer circle|APM|IFS|T\.O\.P( .*)?|This Is Our Place|Mall|M-TR|MOP \d+|[0-9a-f]{10}|LED|A|G|D|C|railway station|Portas do Cerco|Metro|Tide Park|App|SRT|Macao|BRT|MTR|LRT|[A-Z]{1,3}\d{0,3}[A-Z]?|(T\d)+|[\w-]+\.(com|org|cn))$/;
+  const W=/^(Lin Express|English|Language|Wi-Fi|iPhone|iPad|Safari|Chrome|DeepSeek|Kimi|ChatGPT|Gemini|Claude|VPN|AI|MB|KB|Visa|Mastercard|Apple|Google|Rail Map Painter|railmapgen\/rmp-gallery|railmapgen|rmp-gallery|GPL-3\.0|OpenStreetMap|Wikidata|ODbL|CC0|CC BY-SA 4\.0|Alan Fan Pei|Fei0316|Raymond Lim|Inner circle|Outer circle|APM|IFS|T\.O\.P( .*)?|This Is Our Place|Mall|M-TR|MOP \d+|[0-9a-f]{4,10}|LED|A|G|D|C|railway station|Portas do Cerco|Metro|Tide Park|App|SRT|Macao|BRT|MTR|LRT|[A-Z]{1,3}\d{0,3}[A-Z]?|(T\d)+|[\w-]+\.(com|org|cn))$/;
   const out=new Set(),w=document.createTreeWalker(document.body,4);let n;while(n=w.nextNode()){const e=n.parentElement;if(!e||/SCRIPT|STYLE/.test(e.nodeName)||e.closest('#intro,svg#map,[hidden]')||!e.getClientRects().length)continue;
     const t=n.data.replace(/\s+/g,' ').trim();if(!/[A-Za-z]{2}/.test(t)||N.has(t)||e.closest('.ext'))continue;   // .ext: what is at an exit, partly known in English only
     for(const m of t.split(' · ').flatMap(y=>N.has(y.replace(/^(⇄|往) /,''))?[]:y.match(/\p{Script=Latin}[\p{Script=Latin}\d_’'.,&\/() :+–-]*/gu)||[])){const x=m.replace(/[ ,.(:+-]+$/,'').trim();if(x.length<2||N.has(t.replace(/^(⇄|往) /,''))||W.test(x)||N.has(x)||N.has(x+')')||x.split(/ railway station| - |, /).every(y=>!y||N.has(y)||W.test(y)))continue;out.add(x+' ← '+t.slice(0,70))}}
@@ -58,7 +58,7 @@ P.l2=async t=>{                                                    // a whole tr
   await p.trip('GZ:公园前','GZ:广州塔');await p.has('#res',/约¥\d/,'the fare is still worked out');
   await p.trip('GZ:公园前','SZ:福田');await p.waitForTimeout(200);await clean(p,'Guangzhou to Shenzhen');await wide(p,'trip');
   await p.has('#res',/Gongyuanqian/,'station names keep the English');await p.has('#res',/公园前/,'and the Chinese');await p.shot('trip');
-  for(const [a,z] of [['GZ:体育西路','HK:旺角'],['SZ:机场','MO:媽閣'],['GZ:公园前','GZ:杨箕'],['FS:魁奇路','DG:虹桥']])if(await p.evaluate(([a,z])=>!!LX.ST[a]&&!!LX.ST[z],[a,z])){await p.trip(a,z);await p.evaluate(()=>document.querySelectorAll('details').forEach(d=>d.open=true));await clean(p,a+' to '+z);await wide(p,a+' to '+z)}
+  for(const [a,z] of [['GZ:体育西路','HK:旺角'],['SZ:机场','MO:媽閣'],['GZ:公园前','GZ:杨箕'],['GZ:祖庙','DG:东莞火车站']]){await p.trip(a,z);await p.evaluate(()=>document.querySelectorAll('details').forEach(d=>d.open=true));await clean(p,a+' to '+z);await wide(p,a+' to '+z)}
   await p.trip('GZ:体育西路','HK:旺角');
   await p.click('[data-staffdest]');p.ok(!/Excuse me|Thank you|Show this/.test(await p.innerText('#ovl')),'the card for staff has no English lines');await p.shot('staff');await p.click('#ox');
   const say=await p.evaluate(()=>{const o=[];const S=window.SpeechSynthesisUtterance;window._say=o;window.speechSynthesis.speak=u=>o.push([u.lang,u.text]);return !!S});
@@ -101,5 +101,16 @@ P.l4=async t=>{                                                    // odd cases
   const tx=await p.innerText('#t-route');if(tx!=='路线')errs.push('offline: '+tx);console.log((tx==='路线'?'ok   ':'FAIL ')+t+' offline and reloaded, still Chinese');await o.close();
   // dark, large text, small phone: nothing cut
   p=await open(t,{ls:{...zh,'lin-text':'l'},opt:{viewport:{width:320,height:600}}});await p.trip('GZ:公园前','SZ:福田');await wide(p,'320 wide, large text');await p.shot('small');await p.click('#gear');await p.shot('gear');await p.context().close();
+};
+P.l6=async t=>{                                                    // what a mainland reader types and hears
+  const p=await open(t,{ls:zh});
+  const top=q=>p.evaluate(q=>{const r=LX.search(q).filter(x=>x.id);return r.length?r[0].id:null},q);
+  for(const [q,id] of [['铜锣湾','HK:銅鑼灣'],['中环','HK:中環'],['九龙塘','HK:九龍塘'],['关闸','MO:關閘'],['香港西九龙','R:香港西九龍'],['妈阁','MO:媽閣'],['銅鑼灣','HK:銅鑼灣'],['珠海站','R:珠海'],['韶关站','R:韶关'],['深圳北火车站','SZ:深圳北站']]){const g=await top(q);p.ok(g===id||(q.includes('深圳北')&&/深圳北/.test(g)),`typing ${q} finds ${id} (${g})`)}
+  const say=(a,z)=>p.evaluate(([a,z])=>{LX.pick('from',a,true);LX.pick('to',z,true);window._sh='';Object.defineProperty(navigator,'share',{configurable:true,value:o=>{window._sh=o.text;return Promise.resolve()}});document.querySelector('[data-share]').click();return window._sh},[a,z]);
+  const f=await say('SZ:海上世界','MO:媽閣');p.ok(f.length>60&&!/邮轮中心火车站|碼頭下车|站站|口岸口岸/.test(f)&&!/开车前30分钟/.test(f.split('\n').filter(x=>/碼頭|邮轮/.test(x)).join()),'a ferry trip does not talk about railway stations: '+f.replace(/\n/g,' / ').slice(0,420));
+  const r=await say('GZ:公园前','SZ:福田');p.ok(!/站站/.test(r),'no 站站: '+r.replace(/\n/g,' / ').slice(0,420));p.ok(/\d小时/.test(r)&&!/小时0\d分/.test(r),'2小时4分钟, not 04');
+  const x=await p.evaluate(()=>[['HK:上環','D'],['HK:銅鑼灣','A'],['GZ:珠江新城','C'],['GZ:杨箕','A']].map(([id,l])=>LX.exTxt(id,LX.EXITS[id].find(e=>e[0]===l))));
+  p.ok(/港澳碼頭/.test(x[0])&&/Shun Tak/.test(x[0]),'an exit keeps its landmark: '+x[0]);p.ok(/時代廣場/.test(x[1]),x[1]);p.ok(!/花城大道/.test(x[2]),'and is not given another street: '+x[2]);p.ok(/中山一路/.test(x[3]),x[3]);
+  await p.context().close();
 };
 (async()=>{B=await chromium.launch();await Promise.all(Object.keys(P).filter(k=>!only.length||only.includes(k)).map(k=>P[k](k).catch(e=>errs.push(k+': '+e.message.split('\n')[0]))));await B.close();console.log('ERR',JSON.stringify(errs));process.exit(errs.length?1:0)})();

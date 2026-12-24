@@ -53,7 +53,7 @@ def scan(js):
     expr(0, True); return keys
 # words put together in the code: Tk(n===1?`{0} ${w}`:`{0} ${w}s`)
 EXTRA = ['Guangzhou/Foshan metro', 'Shenzhen metro', 'Dongguan metro', 'MTR', 'Light Rail', 'Hong Kong tram', 'Macau LRT', 'tram', 'train', 'ferry', 'bridge bus', 'Macau bus', ' (Lines 18/22 cost more)',   # fareText
-         'Home', 'Hotel', 'Work', 'Other',
+         '{0} m', '{0} km', 'Home', 'Hotel', 'Work', 'Other',
          '{0} stop', '{0} stops', '{0} change', '{0} changes'] + 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split() + \
         ['north', 'south', 'east', 'west', 'north-east', 'north-west', 'south-east', 'south-west']
 def code_keys(tpl):
@@ -120,6 +120,8 @@ def names():
         for p in d['places']: N.setdefault(p[0], p[1])
     for d in ds:
         for s in d['stations']: N[s['en']] = s['zh']
+    for d in ds:                                            # a trip in a city means that city's own station (Liziba is in Chongqing and in Huai'an)
+        own = {s['en']: s['zh'] for s in d['stations']}; d.get('meta') and [N.__setitem__((x[2], n), own[n]) for x in (d['meta'].get('pop') or []) for n in x[2].split(' → ') if n in own]
     for d in ds:
         for k, v in d.get('cities', {}).items(): N[v[0]] = v[1]
     for v in base['packs']['cities'].values(): N[v['en']] = v['zh']
@@ -128,7 +130,7 @@ EXTRA_NAMES = {'Suishen': '穗深', 'Ürümqi': '乌鲁木齐', 'Tibet': '西藏
 def pattern(kind, s, N):
     n = lambda x: EXTRA_NAMES.get(x) or N.get(x) or N.get(x.replace('’', "'")) or N.get(x.replace("'", '’'))
     if kind == 'pop':
-        a = [n(x.strip()) for x in s.split('→')]; return ' → '.join(a) if all(a) else None
+        a = [N.get((s, x.strip())) or n(x.strip()) for x in s.split('→')]; return ' → '.join(a) if all(a) else None
     if kind == 'sys':
         m = re.match(r'(.+) (Metro|metro|Subway|Rail Transit|Tram)$', s); c = m and n(m[1])
         return c and c + {'Tram': '有轨电车', 'Rail Transit': '轨道交通'}.get(m[2], '地铁')
@@ -149,13 +151,36 @@ def pattern(kind, s, N):
 def load(code): return {k: v for k, v in json.load(open(src('lang/%s.json' % code))).items() if not k.startswith('_')}
 def collect():
     tpl = open(src('template.html')).read(); K = {'code': code_keys(tpl), 'page': page_keys(tpl)}; K.update(data_keys()); return K
+def t2s(text):
+    """Pairs of traditional and simplified characters for the names in the app, so that 铜锣湾 finds 銅鑼灣."""
+    t = open(src('lang/t2s.txt')).read().split('\n')[1]; used = set(text) | set(''.join(json.dumps(p['stations'], ensure_ascii=False) for p in packs()))
+    return ''.join(t[i] + t[i + 1] for i in range(0, len(t), 2) if t[i] in used)
+
+# exits: the Chinese for what the app has only in English. A street only when the OpenStreetMap entrance with the same letter is on
+# that same street; and the best-known landmarks. The English stays after it, so nothing is lost.
+LAND = {'Times Square': '時代廣場', 'Lan Kwai Fong': '蘭桂坊', 'IFC Mall': '國際金融中心商場', 'Ngong Ping 360': '昂坪360', 'Pacific Place': '太古廣場', 'Admiralty Centre': '海富中心',
+        'HK Macau Ferry Terminal': '港澳碼頭', 'Shun Tak Centre': '信德中心', 'Taxi stand': '的士站', 'Kowloon Park': '九龍公園', 'Langham Place': '朗豪坊', 'Harbour City': '海港城', 'Statue Square': '皇后像廣場',
+        'Festival Walk': '又一城', 'New Town Plaza': '新城市廣場', 'Victoria Park': '維多利亞公園', 'Hong Kong Central Library': '香港中央圖書館', 'Hong Kong Park': '香港公園', 'Ladies Market': '女人街', 'Mong Kok Computer Centre': '旺角電腦中心',
+        'Canton Fair Complex Area A': '广交会展馆A区', 'Canton Fair Complex Area B': '广交会展馆B区', 'Canton Fair Complex Area C': '广交会展馆C区', 'bus terminal': '巴士总站'}
+NUM = dict(zip('1st 2nd 3rd 4th 5th 6th'.split(), 'yi er san si wu liu'.split()))
+def street(x):
+    x = re.sub(r'\(.*?\)|（.*?）|^(north|south|east|west)(ern)? side of ', '', x.lower().replace('’', "'")); x = re.sub(r'\b(\d(?:st|nd|rd|th))\b', lambda m: NUM.get(m[1], m[1]), x)
+    for a, b in (('road', 'lu'), ('street', 'jie'), ('avenue', 'dadao'), ('boulevard', 'dadao'), ('middle', 'zhong'), ('central', 'zhong'), ('east', 'dong'), ('west', 'xi'), ('south', 'nan'), ('north', 'bei')): x = re.sub(r'\b%s\b' % a, b, x)
+    return re.sub(r"[^a-z]", '', x)
 def exit_streets():
-    """Chinese street names for exits the app has only in English: from the OpenStreetMap entrances, same station and same letter."""
     base = json.load(open(src('data_base.json'))); osm = json.load(open(src('exits_osm.json'))); out = {}
     for sid, ex in base['exits'].items():
-        o = {e[0]: e[2] for e in osm.get(sid, []) if e[2]}
+        o = {e[0]: e for e in osm.get(sid, []) if e[2]}
         for e in ex:
-            if not re.search('[\u4e00-\u9fff]', e[1]) and '(' not in e[1] and o.get(e[0]): out.setdefault(sid, {})[e[0]] = o[e[0]]
+            if re.search('[\u4e00-\u9fff]', e[1]) or e[1].startswith('('): continue
+            zh, m = [], o.get(e[0]); first = re.split(r'[,:]', e[1])[0]
+            if m:
+                name = re.match(r'[^A-Za-z]+', m[2])[0].strip() if re.match(r'[^A-Za-z]+', m[2]) else ''; latin = m[2][len(name):].strip() or m[3]
+                a, b = street(first), street(latin)
+                # "Jiangnan Avenue South" and "Jiangnan Nan Dadao" are one street: same letters, whatever the order of the direction
+                if name and a and (a == b or (sorted(a) == sorted(b) and a[:4] == b[:4])): zh.append(name)
+            zh += [v for k, v in LAND.items() if re.search(r'\b%s\b' % re.escape(k), e[1])]
+            if zh: out.setdefault(sid, {})[e[0]] = '、'.join(zh) + ' ' + e[1]
     return out
 def bundle(code='zh'):
     K, Z, N = collect(), load(code), names(); d = {}
