@@ -24,7 +24,8 @@ from webp_maps import export, prune
 MX = {m: export(src('maps/%s.jpg' % m), root('maps'), m) for m in MAPS}
 prune(root('maps'), MAPS)   # maps no longer built are taken off the site
 data = open(src('data_base.json')).read().replace('</', '<\\/')
-tpl = open(src('template.html')).read().replace('/*DATA*/', data)
+from lang import bundle
+tpl = open(src('template.html')).read().replace('/*ZH*/', json.dumps(bundle('zh')[0], ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')).replace('/*DATA*/', data)
 FONTS = [('Figtree', 'Figtree')]
 tpl = tpl.replace('/*FONTS*/', ''.join("@font-face{font-family:'%s';font-style:normal;font-weight:400 800;font-display:swap;src:url(%s) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}\n" % (n, b64('fonts/%s.woff2' % f, 'font/woff2')) for n, f in FONTS))
 def dark(css):   # @dark{...} once in looks.css, here for "the phone is dark" and for "Dark chosen in the app"
