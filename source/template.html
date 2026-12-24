@@ -50,11 +50,11 @@ var F={palace:0,market:0,porcelain:-8,ink:82,cq:-8,sz:8};   // the part of each 
 window.LXART=function(k){try{all=all||JSON.parse(document.getElementById('scenes').textContent)}catch(e){all={}}return all[k]||''};
 function mode(){var k=h.dataset.skin,m=h.dataset.pic;return k==='now'||m==='off'?'':m}
 /* one top bar: sc = how far its page is scrolled */
-function lay(hd,sc){var bp=hd.querySelector('.bp'),d=bp.firstChild,m=mode();if(!d)return;var W=hd.clientWidth,w=Math.min(W,hd.closest('#themes')?720:1400),l=(W-w)/2,f=F[h.dataset.skin]||0,E=parseFloat(getComputedStyle(hd).getPropertyValue('--E'))||0,p=E?Math.min(1,Math.max(0,sc/E)):1,s=62/104;
-var a=m==='tall'?{H:62+E,z:.88*(62+E)/108,x:w<700?w*.6:w*.66,f:f*.35}:m==='fold'?{H:E,z:E/104,x:w/2,f:0}:null,x=w<700?(w+132)/2:w*.7,g=f,H=62;
-if(a){H=a.H+(62-a.H)*p;s=a.z+(s-a.z)*p;x=a.x+(x-a.x)*p;g=a.f+(f-a.f)*p}
-var top=parseFloat(getComputedStyle(hd).paddingTop)||0;bp.style.height=H+(m==='fold'?top*p:top)+'px';d.style.transform='translateX('+(l+x-(700+g)*s)+'px) scale('+s+')';
-bp.style.setProperty('--q',m==='fold'?Math.min(1,Math.max(0,(p-.35)*2.4)):m==='tall'?Math.min(1,p*2):1);bp.style.setProperty('--t',m==='tall'?Math.min(1,2-2*p):m==='fold'?Math.min(1,p*7,2.6-2.6*p):0)}
+function lay(hd,sc){var bp=hd.querySelector('.bp'),d=bp.firstChild,m=mode();if(!d)return;var W=hd.clientWidth,w=Math.min(W,hd.closest('#themes')?720:1400),l=(W-w)/2,f=F[h.dataset.skin]||0,E=parseFloat(getComputedStyle(hd).getPropertyValue('--E'))||0,h0=parseFloat(getComputedStyle(hd).getPropertyValue('--H'))||62,p=E?Math.min(1,Math.max(0,sc/E)):1,s=h0/104;
+var a=m==='tall'?{H:h0+E,z:.88*(h0+E)/108,x:w<700?w*.6:w*.66,f:f*.35}:m==='fold'?{H:E,z:E/104,x:w/2,f:0}:null,x=w<700?(w+132)/2:w*.7,g=f,H=h0;
+if(a){H=a.H+(h0-a.H)*p;s=a.z+(s-a.z)*p;x=a.x+(x-a.x)*p;g=a.f+(f-a.f)*p}
+var top=parseFloat(getComputedStyle(hd).paddingTop)||0;bp.style.height=H+(m==='fold'?top*p:top)+'px';bp.style.setProperty('--y',(m==='fold'?H-h0-(E+top)*(1-p):0)+'px');d.style.transform='translateX('+(l+x-(700+g)*s)+'px) scale('+s+')';
+bp.style.setProperty('--q',m==='fold'?Math.min(1,Math.max(0,(p-.5)*2.4)):m==='tall'?Math.min(1,p*2):1);bp.style.setProperty('--t',m==='tall'?Math.min(1,2-2*p):m==='fold'?Math.min(1,p*7,2.6-2.6*p):0)}
 function put(hd){var m=mode(),bp=hd.querySelector('.bp'),s=m&&m!=='banner'?LXART(h.dataset.skin):'';bp.innerHTML=s?'<div>'+(innerWidth<700?s:s+s+s)+'</div>':''}
 var wide=innerWidth<700,page=function(){return q('#themes:not([hidden])')},bars=function(){lay(q('header'),scrollY);var t=page();if(t)lay(t.querySelector('.hd'),t.scrollTop)};
 window.LXSCENE=function(){var s=mode()==='banner'?LXART(h.dataset.skin):'',t=page();document.querySelectorAll('.scene').forEach(function(e){e.innerHTML=s});put(q('header'));if(t)put(t.querySelector('.hd'));bars()};
@@ -225,9 +225,9 @@ LXSCENE();q('meta[name=theme-color]').content=getComputedStyle(h).getPropertyVal
   <button type="button" role="tab" id="t-rail" aria-selected="false" data-tab="rail" data-ic="train">Trains</button>
 </nav>
 <div id="npage" role="dialog" aria-modal="true" aria-labelledby="nph" tabindex="-1" hidden></div><!-- before #themes: the first of two drawings with the same ids is the one that shows -->
-<div id="themes" role="dialog" aria-modal="true" aria-labelledby="themesh" hidden></div>
+<div id="themes" tabindex="-1" role="dialog" aria-modal="true" aria-labelledby="themesh" hidden></div>
 <div id="npop" hidden></div>
-<div id="veil" hidden><div id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheeth"></div></div>
+<div id="veil" hidden><div id="sheet" tabindex="-1" role="dialog" aria-modal="true" aria-labelledby="sheeth"></div></div>
 <div id="ovl"></div>
 <script id="data" type="application/json">/*DATA*/</script>
 <script id="lang-zh" type="application/json">/*ZH*/</script>
@@ -274,7 +274,9 @@ const lgRow=`<div class="op3 lg" role="group" aria-label="Language 语言"><h3>$
 document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-lang-set]');if(b&&!LG.set(b.dataset.langSet))toast(T`This browser can’t remember the language.`)});
 const thRow=`<div class="op3" role="group" aria-label="${T`Light or dark`}"><h3>${T`Light or dark`}</h3><div>${[['auto',T`Auto`],['light',T`Light`],['dark',T`Dark`]].map(([v,n])=>`<button type="button" data-th="${v}" aria-pressed="${v==='auto'}">${n}</button>`).join('')}</div></div>`;
 document.getElementById('sheet').innerHTML=`<div class="pt"><h2 id="sheeth">${T`Settings`}</h2><button type="button" data-done>${T`Done`}</button></div>${lgRow}${setRow('text')}<div class="op3"><button type="button" id="themesbtn" aria-haspopup="dialog"><span class="sw" aria-hidden="true"></span><span><b>${T`Themes`}</b><span class="now"></span></span><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button></div>${['corners','map','line'].map(setRow).join('')}<div class="op3"><p>${T`Easy view shows one step at a time in large text.`}</p><button type="button" class="easybtn" id="easybtn" aria-pressed="false">${T`Easy view: Off`}</button></div>`;
-document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-set]');if(b)setSet(b.dataset.set,b.dataset.v)});
+// A setting that changes sizes moves nothing: neither the button that was tapped nor the page behind. At the top of a page its whole picture shows
+document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-set]');if(!b)return;const k=b.dataset.set,bx=b.closest('#sheet,#themes'),m=document.querySelector('main'),at=x=>x.getBoundingClientRect().top,y=at(m),q=at(b);
+  setSet(k,b.dataset.v);const d=at(m)-y,c=at(b)-q;if(d&&scrollY>0)scrollBy({top:d,behavior:'instant'});if(c&&bx&&(bx.scrollTop>0||k==='text'))bx.scrollTop+=c});
 document.addEventListener('lin-set',e=>document.querySelectorAll(`[data-set=${e.detail.k}]`).forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===e.detail.v)));
 const veil=document.getElementById('veil');let setFrom=null;
 /* the themes: their own page, opened from the settings. Its top bar shows the picture the way it is chosen, and folds like the real one */
@@ -291,14 +293,16 @@ function themeNow(){document.querySelector('#themesbtn .now').textContent=SKINS.
 function openThemes(){if(!themes.innerHTML){themes.innerHTML=`<div class="hd"><div class="top"><button type="button" class="ib" data-back aria-label="${T`Back to the settings`}"><svg class="i" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button><h2 id="themesh">${T`Themes`}</h2><button type="button" class="done" data-close>${T`Done`}</button></div><div class="bp" aria-hidden="true"></div></div><div class="scene" aria-hidden="true"></div>
   <div class="in">${thRow}${tiles()}<div class="op3 setpic" role="group" aria-label="${T`Theme picture`}"><h3>${T`Theme picture`}</h3><div>${PICS.map(([v,n,d,g])=>`<button type="button" data-set="pic" data-v="${v}" aria-pressed="${getSet('pic')===v}"><svg viewBox="0 0 54 40" aria-hidden="true">${g}</svg><span><b>${n}</b><span class="d">${d}</span></span></button>`).join('')}</div></div></div>`;
     const t=document.documentElement.dataset.theme||'auto';themes.querySelectorAll('[data-th]').forEach(b=>{b.setAttribute('aria-pressed',b.dataset.th===t);b.onclick=()=>setTheme(b.dataset.th)});
-    themes.querySelector('[data-back]').onclick=()=>closeThemes();themes.querySelector('[data-close]').onclick=()=>{closeThemes();closeSettings()};themes.addEventListener('scroll',LXROLL,{passive:true})}
+    themes.querySelector('[data-back]').onclick=()=>closeThemes();themes.querySelector('[data-close]').onclick=()=>{restGear();closeThemes();closeSettings()};themes.addEventListener('scroll',LXROLL,{passive:true})}
   themes.hidden=false;veil.classList.add('under');themes.scrollTop=0;LXSCENE();themes.querySelector('[data-back]').focus()}
 function closeThemes(){themes.hidden=true;themes.querySelector('.bp').innerHTML='';veil.classList.remove('under');document.getElementById('themesbtn').focus()}
 document.getElementById('themesbtn').onclick=openThemes;
-const stay=(el,out)=>el.addEventListener('keydown',e=>{if(e.isComposing)return;if(e.key==='Escape'){e.stopPropagation();out()}
-  if(e.key==='Tab'){const f=[...el.querySelectorAll('button,input,textarea')].filter(b=>b.offsetParent),i=f.indexOf(document.activeElement),n=i<0&&e.shiftKey?f.length-1:(i+(e.shiftKey?-1:1)+f.length)%f.length;e.preventDefault();f[n].focus()}});
+const stay=(el,out)=>el.addEventListener('keydown',e=>{if(e.isComposing)return;if(e.key==='Escape'){e.preventDefault();e.stopPropagation();out()}
+  if(e.key==='Tab'){const f=[...el.querySelectorAll('button,input,textarea,a[href]')].filter(b=>b.offsetParent),i=f.indexOf(document.activeElement),n=i<0&&e.shiftKey?f.length-1:(i+(e.shiftKey?-1:1)+f.length)%f.length;e.preventDefault();f[n].focus()}});
 stay(themes,closeThemes);
 function openSettings(){setFrom=document.activeElement;veil.hidden=false;document.documentElement.classList.add('lock');document.getElementById('sheet').scrollTop=0;veil.querySelector('[data-done]').focus()}
+// Done sits where the gear is: a double tap on it must not open the settings
+function restGear(){const g=document.getElementById('gear');g.style.pointerEvents='none';setTimeout(()=>{g.style.pointerEvents=''},350)}
 function closeSettings(){if(veil.hidden)return;veil.hidden=true;document.documentElement.classList.remove('lock');(setFrom&&setFrom.isConnected&&setFrom!==document.body?setFrom:document.getElementById('gear')).focus({preventScroll:true})}
 document.getElementById('gear').onclick=openSettings;veil.onclick=e=>{if(e.target===veil||e.target.closest('[data-done]'))closeSettings()};
 stay(veil,closeSettings);
@@ -331,7 +335,9 @@ try{if(!localStorage.getItem('lin-pkmig')){const old=(localStorage.getItem('gzsz
     for(const p of ps){await IDB.put(p);HAVE[p.id]=p}localStorage.setItem('lin-pkmig','1');MIG=1}}}catch(e){}
 D.meta={};
 /* lines with an opening or closing time (new sections): use whichever apply now; stations only on unopened lines are hidden */
+let turnAt=Infinity;   // when the next line opens or closes
 {const now=Date.now(),off=l=>(l.open&&Date.parse(l.open)>now)||(l.shut&&Date.parse(l.shut)<=now),gone=new Set();
+ for(const l of [D.lines,...Object.values(HAVE).map(p=>p.lines||[])].flat())for(const t of [l.open,l.shut])if(t&&Date.parse(t)>now)turnAt=Math.min(turnAt,Date.parse(t));
  const keep=ls=>(ls||[]).filter(l=>off(l)?(gone.add(l.id),false):true);
  D.lines=keep(D.lines);for(const p of Object.values(HAVE))p.lines=keep(p.lines);
  if(gone.size){const drop=s=>s.lines&&s.lines.length&&s.lines.every(x=>gone.has(x));
@@ -360,7 +366,7 @@ const shortE=l=>AB[l.id]||(isRail(l)?l.trains.split('/')[0]:l.name.replace(/^Lin
 const txtOn=c=>{const h=c.replace('#','');const r=parseInt(h.slice(0,2),16),g=parseInt(h.slice(2,4),16),b=parseInt(h.slice(4,6),16);return (r*299+g*587+b*114)/1000>165?'#15171c':'#fff'};
 /* a line colour that still shows on the dark page (3:1 or better); used in dark only, the light page keeps the real colour */
 const LUM=v=>{const f=x=>{x/=255;return x<=.03928?x/12.92:((x+.055)/1.055)**2.4};return .2126*f(v[0])+.7152*f(v[1])+.0722*f(v[2])},LITE={};
-const lite=c=>LITE[c]||(LITE[c]=(()=>{let v=[1,3,5].map(i=>parseInt(c.slice(i,i+2),16));while((LUM(v)+.05)/(LUM([24,27,32])+.05)<3.1)v=v.map(x=>Math.min(255,Math.round(x+(255-x)*.12)+1));return '#'+v.map(x=>x.toString(16).padStart(2,'0')).join('')})());
+const lite=c=>LITE[c]||(LITE[c]=(()=>{let v=[1,3,5].map(i=>parseInt(c.slice(i,i+2),16));while((LUM(v)+.05)/(LUM([12,36,46])+.05)<3.1)v=v.map(x=>Math.min(255,Math.round(x+(255-x)*.12)+1));return '#'+v.map(x=>x.toString(16).padStart(2,'0')).join('')})());
 const lcss=c=>`--c:${c};--e:${lite(c)};--on:${txtOn(c)}`;
 const lineIc=(l,n)=>isRail(l)?ic(l.mode==='ferry'?'ferry':l.mode==='bus'?'bus':'train',n):l.kind==='bus'?ic('bus',n):'';
 const ZHN={GZAPM:'APM线',GZGF:'广佛线',SZ2:'2号线/8号线',SZ6B:'6号线支线',FSTNH1:'南海有轨电车1号线',GZTHZ1:'海珠有轨电车',GZTHP1:'黄埔有轨电车1号线',GZTHP2:'黄埔有轨电车2号线',FSTGM1:'高明有轨电车',SZTLH1:'龙华有轨电车1号线',SZTLH2:'龙华有轨电车2号线',SZPSY:'坪山云巴',HKTRAM:'香港電車',HKTRAMHV:'香港電車',HKISL:'港島綫',HKTWL:'荃灣綫',HKKTL:'觀塘綫',HKTKL:'將軍澳綫',HKTKLB:'將軍澳綫',HKTCL:'東涌綫',HKAEL:'機場快綫',HKDRL:'迪士尼綫',HKEAL:'東鐵綫',HKEALB:'東鐵綫',HKTML:'屯馬綫',HKSIL:'南港島綫',MOTPL:'氹仔線',MOSPV:'石排灣線',MOHQL:'橫琴線'};
@@ -447,7 +453,7 @@ const fmt=t=>{t=Math.round(t);const h=Math.floor(t/60),m=t%60;return t<60?T`${t}
 const legKm=lg=>{const L=LN[lg.line];let d=0;for(let i=1;i<lg.idx.length;i++)d+=hav(ST[L.st[lg.idx[i-1]]].ll,ST[L.st[lg.idx[i]]].ll)*1.05;return d};
 const mscale=km=>km<=4?2:km<=12?2+Math.ceil((km-4)/4):km<=24?4+Math.ceil((km-12)/6):6+Math.ceil((km-24)/8);
 const FSYS=l=>isRail(l)?(l.mode||'rail'):l.kind==='bus'?'mobus':l.kind==='tram'&&l.city==='HK'?(/^HKLR/.test(l.id)?'HKLR':'HKTR'):l.kind==='tram'?'tram':({GZ:'GZ',FS:'GZ',SZ:'SZ',DG:'DG',HK:'HK',MO:'MO'})[l.city]||l.city;
-const railFare=(lg,raw)=>{const L=LN[lg.line];if(L.fare)return L.fare;const hk=[L.st[lg.idx[0]],L.st[lg.idx[lg.idx.length-1]]].includes('R:香港西九龍');return '¥'+Math.max(10,Math.round(legKm(lg)*1.1*(hk?L.rate:Math.min(L.rate,0.7))/5)*5)+(raw?' (2nd class)':T` (2nd class)`)};
+const railFare=(lg,raw)=>{const L=LN[lg.line];if(L.fare)return L.fare;const hk=[L.st[lg.idx[0]],L.st[lg.idx[lg.idx.length-1]]].includes('R:香港西九龍');return '¥'+Math.max(10,Math.round(legKm(lg)*1.1*(hk?L.rate:Math.min(L.rate,0.7))/5)*5)+(/^[ZTK]/.test(L.trains)?raw?' (hard seat)':T` (hard seat)`:raw?' (2nd class)':T` (2nd class)`)};
 const MODE={train:{n:T`train`,to:T`Train that stops at · 到`,zh:'火车'},ferry:{n:T`ferry`,to:T`Ferry to · 往`,zh:'船'},bus:{n:T`bridge shuttle bus`,to:T`Shuttle bus to · 往`,zh:'港珠澳大桥穿梭巴士'}};
 const MD=L=>MODE[L.mode||'train'];
 const tierFare=(f,km)=>{for(const [k,y] of f.tiers)if(km<=k)return y;const last=f.tiers.length?f.tiers[f.tiers.length-1][0]:0;return f.top+(f.step?Math.max(0,Math.ceil((km-last)/f.step[0])-1)*f.step[1]:0)};
@@ -470,7 +476,7 @@ function fareText(tr,raw){const t=raw?x=>x:Td;
     else v=`¥${mscale(p.km)}${p.ids.some(x=>x==='GZ18'||x==='GZ22')?t(' (Lines 18/22 cost more)'):''}`;
     return `${NM[p.sys]} ≈ ${v}`}).join(' · ')||'—';
 }
-const metroSign=s=>s.city==='HK'&&s.lines.every(id=>LN[id]&&LN[id].kind==='tram')?(s.lines.some(id=>/^HKLR/.test(id))?T`輕鐵 Light Rail`:T`電車 Tram`):s.city==='HK'?T`港鐵 MTR`:s.city==='MO'?T`輕軌 LRT`:s.lines.some(id=>LN[id]&&LN[id].kind==='tram')&&!s.lines.some(id=>LN[id]&&LN[id].kind==='metro')?T`有轨电车 Tram`:T`地铁 Metro`;
+const metroSign=s=>s.city==='HK'&&s.lines.every(id=>LN[id]&&LN[id].kind==='tram')?(s.lines.some(id=>/^HKLR/.test(id))?T`輕鐵 Light Rail`:T`電車 Tram`):s.city==='HK'?T`港鐵 MTR`:s.city==='MO'?s.lines.some(id=>LN[id]&&LN[id].kind!=='bus')?T`輕軌 LRT`:T`巴士 Bus / 的士 Taxi`:s.lines.some(id=>LN[id]&&LN[id].kind==='tram')&&!s.lines.some(id=>LN[id]&&LN[id].kind==='metro')?T`有轨电车 Tram`:T`地铁 Metro`;
 const stZh=s=>/站$/.test(s.zh)?s.zh:s.zh+'站';
 /* ---------- station exits ---------- */
 function placeExit(id,place){const ex=EXITS[id];if(!ex||!place)return null;if(place.ex&&place.id===id){const h=ex.find(e=>e[0]===place.ex);if(h)return h}
@@ -485,12 +491,13 @@ const exTxt=(id,e)=>!ZH?e[1]:(LG.ex[id]&&LG.ex[id][e[0]])||e[1].replace(/^(?:nor
 function exitsHTML(id,place){const ex=EXITS[id];const hit=placeExit(id,place);
   const ph=place?`<p class="placehit">📍 ${T`For <b>${esc(place.en)} ${esc(place.zh)}</b>: ${placeHint(id,place,true)}`}</p>`:'';
   if(!ex)return ph;const li=hit?[hit,...ex.filter(e=>e!==hit)]:ex,row=e=>`<li class="${e===hit?'hit':''}"><b>${esc(e[0])}</b><span class="ext">${esc(exTxt(id,e))}${e[2]===1?` <i class="sf">♿ ${T`step-free`}</i>`:e[2]===0?` <i class="sf0">${T`steps`}</i>`:''}</span></li>`,cut=li.length>4?3:li.length;
-  return ph+`<div class="exits"><h4>${T`Which exit? 出口`}</h4><ul>${li.slice(0,cut).map(row).join('')}</ul>${cut<li.length?`<details><summary>${T`Show ${li.length-cut} more exits`}</summary><ul>${li.slice(cut).map(row).join('')}</ul></details>`:''}${stepExits(id).length?'':`<p class="mute">${LIFT}</p>`}</div>`}
+  return ph+`<div class="exits"><h4>${T`Which exit? 出口`}</h4><ul>${li.slice(0,cut).map(row).join('')}</ul>${cut<li.length?`<details><summary>${T`Show ${li.length-cut} more exits`}</summary><ul>${li.slice(cut).map(row).join('')}</ul></details>`:''}${stepExits(id).length||luggageTrip()?'':`<p class="mute">${LIFT}</p>`}</div>`}   // with luggage the next line says it
 /* ---------- step-free exits (OpenStreetMap entrance tags): a hint for travellers with luggage ---------- */
 const LIFT=T`Most stations have a lift at one exit: follow the 无障碍电梯 (accessible lift) signs.`;
 const stepExits=id=>(EXITS[id]||[]).filter(e=>e[2]===1).map(e=>e[0]);
 // trips from a railway station, ferry pier or airport usually come with luggage
-function luggageTrip(){const F=ST[sel.from];return !!F&&(F.kind==='rail'||!!F.term||/机场/.test(F.zh)||/airport/i.test(F.en)||
+const luggageAt=s=>s.kind==='rail'||!!s.term||/机场/.test(s.zh)&&!/旧址/.test(s.zh)||/airport/i.test(s.en)&&!/economic/i.test(s.en);   // not the old runway in Nanjing, not Ziyang's business park
+function luggageTrip(){const F=ST[sel.from];return !!F&&(luggageAt(F)||
   D.links.some(k=>k[3]!=='border'&&(k[0]===F.id&&ST[k[1]]&&ST[k[1]].kind==='rail'||k[1]===F.id&&ST[k[0]]&&ST[k[0]].kind==='rail')))}
 function luggageHTML(id,place){const hit=placeExit(id,place);let l=stepExits(id);if(hit&&l.includes(hit[0]))l=[hit[0],...l.filter(x=>x!==hit[0])];l=l.slice(0,2);
   return `<p class="lug"><b>${T`With luggage?`}</b> ${l.length?(x=>l.length>1?T`Exits ${x[0]} and ${x[1]} are step-free ♿ (lift or ramp).`:T`Exit ${x[0]} is step-free ♿ (lift or ramp).`)(l.map(x=>`<b class="ex">${esc(x)}</b>`)):LIFT}</p>`}
@@ -581,6 +588,9 @@ function timeline(tr){const pre=[],post=[];let prevRide=false;
   const rides=tr.legs.reduce((s,l)=>s+l.t,0),extra=pre.reduce((a,b)=>a+b,0)+post.reduce((a,b)=>a+b,0),k=extra>0?Math.max(tr.t-rides,0)/extra:0;
   let t=0;return tr.legs.map((l,i)=>{t+=pre[i]*k;const at=t;t+=l.t;const end=t;t+=post[i]*k;return {leg:l,at,end}})}
 let whenMode='now',whenT='';
+// a time after midnight says so: m counts from the midnight before the trip starts
+const dayOf=m=>Math.floor(Math.round(m)/1440),dayW=d=>d===0?'':d===1?T`next day`:d<0?T`the day before`:T`${d} days later`,
+  clkd=m=>{const w=dayW(dayOf(m));return !w?clk(m):ZH?w+clk(m):clk(m)+' '+w};
 function startMin(tr){const d=new Date(),now=d.getHours()*60+d.getMinutes();if(whenMode==='now'||!whenT)return now;
   const [h,m]=whenT.split(':').map(Number),t=h*60+m;return whenMode==='dep'?t:t-tr.t-Math.max(5,Math.round(tr.t*0.1))}
 function svcWarn(tr,t0){const out=[];
@@ -592,19 +602,19 @@ function svcWarn(tr,t0){const out=[];
     else if(l.kind==='border'){const b=BSVC[l.from+'|'+l.to]||BSVC[l.to+'|'+l.from];if(b&&!inWin(m,b))out.push(T`The <b>${esc(b[2])}</b> border crossing is open about ${hh(b[0])}–${hh(b[1])}; you would get there at about <b>${clk(m)}</b>.`)}}
   return out}
 function warnHTML(tr){const w=svcWarn(tr,startMin(tr));return w.length?`<div class="warnbox"><b>${T`⚠ Check the time.`}</b> ${w.join(' ')} ${T`Times are typical: check the posted first and last trains (首班车 / 末班车) at the station.`}</div>`:''}
-function timesHTML(tr,fare){const t0=startMin(tr),tl=timeline(tr);
-  const items=tl.filter(x=>x.leg.line||x.leg.kind==='border').map(x=>{const l=x.leg;if(!l.line)return `<li><b>${clk(t0+x.at)}</b><span>${T`Border: ${esc(one(ST[l.from]))} → ${esc(one(ST[l.to]))}`}</span></li>`;
-    const L=LN[l.line],a=ST[L.st[l.idx[0]]];return `<li><b>${clk(t0+x.at)}</b><span>${T`${isRail(L)?(L.mode?esc(lnm(L)):T`Train`):(ZH||L.name.includes(short(L))?'':esc(short(L))+' ')+esc(lnm(L))} from ${esc(one(a))}`}</span></li>`}).join('');
-  return `<details class="times"><summary>${T`Times and fares`}</summary><ol>${items}<li><b>${clk(t0+tr.t)}</b><span>${T`Arrive at ${esc(one(ST[sel.to]))}`}</span></li></ol><p class="fare">${esc(fare).replace(/ · /g,'<br>')}</p></details>`}
+function timesHTML(tr,fare){const t0=startMin(tr),tl=timeline(tr);let day=0;const nd=m=>{const d=dayOf(m),w=d===day?'':dayW(d);day=d;return w?w+' · ':''};
+  const items=tl.filter(x=>x.leg.line||x.leg.kind==='border').map(x=>{const l=x.leg;if(!l.line)return `<li><b>${clk(t0+x.at)}</b><span>${nd(t0+x.at)}${T`Border: ${esc(one(ST[l.from]))} → ${esc(one(ST[l.to]))}`}</span></li>`;
+    const L=LN[l.line],a=ST[L.st[l.idx[0]]];return `<li><b>${clk(t0+x.at)}</b><span>${nd(t0+x.at)}${T`${isRail(L)?(L.mode?esc(lnm(L)):T`Train`):(ZH||L.name.includes(short(L))?'':esc(short(L))+' ')+esc(lnm(L))} from ${esc(one(a))}`}</span></li>`}).join('');
+  return `<details class="times"><summary>${T`Times and fares`}</summary><ol>${items}<li><b>${clk(t0+tr.t)}</b><span>${nd(t0+tr.t)}${T`Arrive at ${esc(one(ST[sel.to]))}`}</span></li></ol><p class="fare">${esc(fare).replace(/ · /g,'<br>')}</p></details>`}
 /* the fare in a few words: added up only when every part is one plain price; '' when it isn't (the full text is under Times and fares) */
-function fareShort(s){const sum={};let more=false;for(const p of s.split(' · ')){const m=p.match(/≈ (¥|HK\$|MOP )(\d+(?:\.\d+)?)( \(2nd class\)| \(Lines 18\/22 cost more\))?$/);if(!m)return '';sum[m[1]]=(sum[m[1]]||0)+ +m[2];if(/more/.test(m[3]||''))more=true}
+function fareShort(s){const sum={};let more=false;for(const p of s.split(' · ')){const m=p.match(/≈ (¥|HK\$|MOP )(\d+(?:\.\d+)?)( \((?:2nd class|hard seat)\)| \(Lines 18\/22 cost more\))?$/);if(!m)return '';sum[m[1]]=(sum[m[1]]||0)+ +m[2];if(/more/.test(m[3]||''))more=true}
   const t=Object.entries(sum).map(([c,v])=>c+Math.round(v*10)/10).join(' + ');return more?T`from ${t}`:T`about ${t}`}
 const plu=(n,w)=>Tk(n===1?`{0} ${w}`:`{0} ${w}s`,n);   // the words are listed in lang.py (EXTRA)
 /* the answer: how long, when, changes, stops, fare */
 function answerHTML(tr){const t0=startMin(tr),m=Math.max(1,Math.round(tr.t)),h=Math.floor(m/60),arr=whenMode==='arr'&&whenT,rail=railLegs(tr).length>0;
   const st=tr.legs.filter(l=>l.line&&!isRail(LN[l.line])).reduce((s,l)=>s+l.idx.length-1,0),f=fareShort(fareText(tr,true)),sep=T`, `;
   const sub=[arr?T`to arrive by ${esc(whenT)}, with ${Math.max(5,Math.round(tr.t*0.1))} min spare`:whenMode==='dep'&&whenT?T`Leave at ${clk(t0)}`:'',[tr.xf?plu(tr.xf,'change'):tr.legs.some(l=>l.line)?T`No changes`:'',st&&!rail?plu(st,'stop'):'',f].filter(Boolean).join(sep)].filter(Boolean);
-  return `<div class="an${h?' lg':''}"><b>${h?`${h}<small>${T`h`}</small>${m%60?` ${m%60}<small>${T`min`}</small>`:''}`:`${m}<small>${T`min`}</small>`}</b><p><strong>${arr?T`Leave by ${clk(t0)}`:T`Arrive ${clk(t0+tr.t)}`}</strong>${sub.join('<br>')}</p></div>`}
+  return `<div class="an${h?' lg':''}"><b>${h?`${h}<small>${T`h`}</small>${m%60?` ${m%60}<small>${T`min`}</small>`:''}`:`${m}<small>${T`min`}</small>`}</b><p><strong>${arr?T`Leave by ${clkd(t0)}`:T`Arrive ${clkd(t0+tr.t)}`}</strong>${sub.join('<br>')}</p></div>`}
 /* the trip as a line diagram: a coloured piece per ride, its line number, a dot per stop, a ring where you change.
    Sizes are worked out for the narrowest case (a 360px phone with large text); rides that can't fit become a row of badges. */
 function stripHTML(tr){const rs=tr.legs.filter(l=>l.line);if(!rs.length)return '';
@@ -725,7 +735,7 @@ let trip0=null,tripSt=null,eIdx=0,alts=[],altSel=0;
 function speak(t){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang=ZH?'zh-CN':'en-GB';u.rate=0.9;speechSynthesis.speak(u)}catch(e){}}
 function bindActs(root){bindStretch(root);root.querySelectorAll('[data-say]').forEach(b=>b.onclick=()=>speak(sayText(tripSt.steps[+b.dataset.say])));
   root.querySelectorAll('[data-staff]').forEach(b=>b.onclick=()=>staffCard(tripSt.steps[+b.dataset.staff]));
-  root.querySelectorAll('[data-guide]').forEach(b=>b.onclick=()=>openGuide(+b.dataset.guide||0));
+  root.querySelectorAll('[data-guide]').forEach(b=>b.onclick=openGuide);
   root.querySelectorAll('[data-staffdest]').forEach(b=>b.onclick=()=>staffCard(null));
   root.querySelectorAll('[data-share]').forEach(b=>b.onclick=shareTrip)}
 /* staff card */
@@ -751,9 +761,8 @@ function staffCard(step){
    <div class="zh2">谢谢！</div>${ZH?'':'<div class="en">Thank you!</div>'}</div></div>`;
   document.getElementById('ox').onclick=closeOvl;document.getElementById('ox').focus();
 }
-document.addEventListener('keydown',e=>{if(e.key==='Escape'&&document.querySelector('#ovl .guide,#ovl .staff'))closeOvl()});
 function closeOvl(){clearInterval(gTick);if(gRO)gRO.disconnect();document.getElementById('ovl').innerHTML='';try{speechSynthesis.cancel()}catch(e){}}
-document.addEventListener('keydown',e=>{if(e.key==='Escape'&&document.getElementById('ovl').innerHTML)closeOvl()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&document.getElementById('ovl').innerHTML){e.preventDefault();closeOvl()}});
 /* on-train guide */
 /* ---- the guide: one card for each ride and one for what is done between them. Swipe, or Next; nothing to press at a stop ---- */
 let gC=[],gAt=0,gTick=null,gRO=null;                 // the cards {s: step, j: its place in the trip, ch: the change before it}, the one in view, the timer
@@ -796,7 +805,7 @@ function drawClock(){let say='';document.querySelectorAll('#gsw [data-clk]').for
   if(!on){if(el.dataset.v==='off')return;el.dataset.v='off';el.className='gclk';
     el.innerHTML=`<button type="button" class="btn ghost">${ic('clock',24)}<span><b>${T`About ${fmt(s.t)} on board`}</b><small>${T`Tap when it leaves to see the time left`}</small></span></button>`;
     el.firstChild.onclick=()=>{setClock({k:rideKey(s),t:Date.now()});drawClock();const x=el.querySelector('[data-stop]');if(x)x.focus({preventScroll:true})};return}
-  const k=s.ids.length-1,gone=(Date.now()-clock.t)/60000,left=s.t-gone,per=s.t/k,ride=s.k==='ride',end=endOf(s),by=new Date(clock.t+s.t*60000),hm=String(by.getHours()).padStart(2,'0')+':'+String(by.getMinutes()).padStart(2,'0');
+  const k=s.ids.length-1,gone=(Date.now()-clock.t)/60000,left=s.t-gone,per=s.t/k,ride=s.k==='ride',end=endOf(s),hm=clkd(Math.floor((clock.t+s.t*60000-new Date().setHours(0,0,0,0))/60000));
   const st=left<=.3?'now':left<=(ride?Math.max(2,Math.min(per,4)):5)?'soon':'on',at=ride&&st==='on'?ST[s.ids[Math.min(k-1,Math.floor(gone/per))]]:null;
   const b=st==='now'?T`Get off about now`:st==='soon'?T`Get ready`:T`About ${fmt(Math.max(1,left))} left`,
     t=st==='now'?T`Check that the sign says ${esc(end.zh)}`:st==='soon'?(ride?k===1?T`Yours is the next stop`:T`Yours is the next stop, or the one after`:T`Have your bags ready`):T`Get off at about ${hm}`+(at?' · '+T`now near ${sname(at)}`:'');
@@ -805,18 +814,21 @@ function drawClock(){let say='';document.querySelectorAll('#gsw [data-clk]').for
   if(el.dataset.v!==st&&el.dataset.v&&st!=='on')say=b+'. '+t;
   el.dataset.v=st;el.className='gclk on '+st;const B=el.querySelector('b'),S=el.querySelector('small');if(B.innerHTML!==b)B.innerHTML=b;if(S.innerHTML!==t)S.innerHTML=t;el.querySelector('i').style.width=Math.min(100,Math.max(2,gone/s.t*100))+'%'});
   const sr=document.getElementById('gsay');if(say&&sr)sr.innerHTML=say}
-// i: the step to open at; without one, the ride whose clock runs, or the first
-function openGuide(i){gC=guideCards();const r=i?-1:gC.findIndex(c=>clockOn(c.s));gAt=r>=0?r:Math.max(0,gC.findIndex(c=>c.j>=(i||0)));drawGuide();document.getElementById('ox').focus({preventScroll:true})}
+// it opens at the ride whose clock runs (a few minutes after its end: at what comes next), or at the start
+function openGuide(){gC=guideCards();let r=gC.findIndex(c=>clockOn(c.s));if(r>=0&&gC[r+1]&&(Date.now()-clock.t)/60000>gC[r].s.t+5)r++;gAt=Math.max(0,r);drawGuide();document.getElementById('ox').focus({preventScroll:true})}
 function drawGuide(){const o=document.getElementById('ovl'),n=tripSt.steps.length;
   const tabs=gC.map((c,i)=>{const s=c.s,L=isRide(s)?LN[s.line]:null;return `<button type="button" data-gt="${i}" style="${L?lcss(L.color):'--c:var(--plate);--on:var(--platei)'}" aria-label="${L?esc(lnm(L)):s.k==='arrive'?T`Exit`:esc(sayText(s))}">${L?lineIc(L,22)||esc(short(L)):s.k==='arrive'?T`Exit`:ic('pin',20)}</button>`}).join('');
   o.innerHTML=`<div class="ovl guide" role="dialog" aria-modal="true" aria-label="${T`Guide`}"><div class="gbar"><button type="button" class="ib" id="ox" aria-label="${T`Close the guide`}">${ic('x')}</button><div class="gtabs">${tabs}</div></div><p class="sr" id="gsay" aria-live="assertive"></p>
     <div class="gsw" id="gsw">${gC.map((c,i)=>`<section class="gc" data-gc="${i}">${isRide(c.s)?rideCard(c,i):partCard(c,n)}</section>`).join('')}</div><div class="enav"><button type="button" class="btn ghost" id="gb">${T`Back`}</button><button type="button" class="btn" id="gn"></button></div></div>`;
   const sw=document.getElementById('gsw'),gn=document.getElementById('gn'),gb=document.getElementById('gb'),tb=o.querySelector('.gtabs');let W=sw.clientWidth;
-  const mark=()=>{o.querySelectorAll('[data-gt]').forEach((b,i)=>i===gAt?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current'));const cu=o.querySelector('[aria-current]');tb.scrollLeft=cu.offsetLeft-tb.clientWidth/2+cu.offsetWidth/2;
+  // only the card in view can be reached, by keyboard or screen reader; a new one is read out once the cards stand still
+  let told=gAt,rest=0;const settle=()=>{sw.children[gAt].inert=false;clearTimeout(rest);rest=setTimeout(()=>{const c=sw.children[gAt];if(!sw.isConnected)return;[...sw.children].forEach(x=>x.inert=x!==c);if(told===gAt)return;told=gAt;
+    const h=c.querySelector('.num')?[...c.querySelectorAll('.num,.gof')]:[c.querySelector('h3')||c];document.getElementById('gsay').textContent=h.map(e=>e.innerText.replace(/\s+/g,' ')).join('. ')},200)};
+  const mark=()=>{settle();o.querySelectorAll('[data-gt]').forEach((b,i)=>i===gAt?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current'));const cu=o.querySelector('[aria-current]');tb.scrollLeft=cu.offsetLeft-tb.clientWidth/2+cu.offsetWidth/2;
     gb.disabled=!gAt;const x=gC[gAt+1];gn.textContent=!x?T`Finish`:isRide(x.s)?T`Next: ${isRail(LN[x.s.line])?MD(LN[x.s.line]).n:lnm(LN[x.s.line])}`:x.s.k==='arrive'?T`Next: the exit`:T`Next step`};
   const go=(i,slow)=>{gAt=i;mark();sw.scrollTo({left:i*sw.clientWidth,behavior:slow&&!quiet()?'smooth':'instant'})};
   // the card under the finger; while Next or a tab is moving the cards, the goal stays marked
-  let aim=-1;sw.onscroll=()=>{if(sw.clientWidth!==W)return;const x=sw.scrollLeft/W,i=Math.round(x);if(aim>=0){if(Math.abs(x-aim)<.02)aim=-1;return}if(i!==gAt&&gC[i]){gAt=i;mark()}};sw.onpointerdown=sw.ontouchstart=()=>{aim=-1};
+  let aim=-1;sw.onscroll=()=>{settle();if(sw.clientWidth!==W)return;const x=sw.scrollLeft/W,i=Math.round(x);if(aim>=0){if(Math.abs(x-aim)<.02)aim=-1;return}if(i!==gAt&&gC[i]){gAt=i;mark()}};sw.onpointerdown=sw.ontouchstart=()=>{aim=-1};
   gRO=new ResizeObserver(()=>{if(sw.clientWidth!==W){W=sw.clientWidth;aim=-1;go(gAt)}});gRO.observe(sw);
   const to=i=>{aim=Math.abs(sw.scrollLeft/W-i)<.02?-1:i;go(i,true)};
   bindActs(o);sw.querySelectorAll('[data-say]').forEach(b=>b.onclick=()=>{const c=gC.find(x=>x.j===+b.dataset.say);speak((c.ch?sayText(c.ch)+' ':'')+sayText(c.s))});
@@ -872,12 +884,12 @@ function stepsHTML(steps,notes,now){let pend=[],prev='';const own=s=>stepNotices
     const c=prev;prev='';return linkLi(c,first,`<p>${linkText(s)}</p>${notesHTML(own(s),now)}`)}).join('')}
 function easyHTML(){const st=tripSt.steps,n=st.length;eIdx=Math.min(eIdx,n-1);
   return `${answerHTML(alts[altSel])}${stripHTML(alts[altSel])}${warnHTML(alts[altSel])}
-  <div class="tools two"><button type="button" class="btn go" data-guide="0">${T`Start guide (use on the train)`}</button><button type="button" class="btn ghost" data-share="1">${T`Share trip`}</button></div>
+  <div class="tools two"><button type="button" class="btn go" data-guide>${T`Start guide (use on the train)`}</button><button type="button" class="btn ghost" data-share="1">${T`Share trip`}</button></div>
   <div class="ecard">${cardHTML(st[eIdx],eIdx,n)}</div>
   <div class="enav"><button type="button" class="btn ghost" id="eb" ${eIdx===0?'disabled':''}>${T`← Back`}</button><button type="button" class="btn" id="en" ${eIdx===n-1?'disabled':''}>${T`Next step →`}</button></div>
   <div class="dots">${st.map((_,j)=>`<i class="${j===eIdx?'on':''}"></i>`).join('')}</div>${timesHTML(alts[altSel],tripSt.fare)}`}
 function altsHTML(){return alts.length>1?`<div class="alt"><h3>${T`Other ways to go`}</h3>${alts.map((x,i)=>`<button type="button" data-alt="${i}" aria-pressed="${i===altSel}"><b>≈ ${fmt(x.t)}</b> · ${esc(viaText(x))}${i===0?' · '+T`fastest`:''}</button>`).join('')}</div>`:''}
-const toolsHTML=()=>`<div class="tools"><button type="button" class="btn go" data-guide="0">${T`Start guide`}</button><button type="button" class="btn ghost" data-staffdest="1">${T`Show to staff`}</button><button type="button" class="btn ghost" data-share="1" aria-label="${T`Share trip`}" title="${T`Share trip`}">${ic('share',22)}</button></div>`;
+const toolsHTML=()=>`<div class="tools"><button type="button" class="btn go" data-guide>${T`Start guide`}</button><button type="button" class="btn ghost" data-staffdest="1">${T`Show to staff`}</button><button type="button" class="btn ghost" data-share="1" aria-label="${T`Share trip`}" title="${T`Share trip`}">${ic('share',22)}</button></div>`;
 function shareLine(step){const z=id=>`${ST[id].en} ${ST[id].zh}`;
   if(step.k==='ride'){const L=LN[step.line],d=step.dir,n=step.ids.length-1,l=ZH?lnm(L):`${L.name} (${zhName(L)})`,ride=T`Ride ${plu(n,'stop')}, get off at ${z(step.ids[n])}.`;
     return (d.loop?T`Take ${l} ${d.en} ${d.zh}.`:T`Take ${l} toward ${d.en} 往${d.zh}.`)+' '+ride}
@@ -886,7 +898,7 @@ function shareLine(step){const z=id=>`${ST[id].en} ${ST[id].zh}`;
   if(step.k==='arrive'){const p=selPlace.to,t=p?placeHint(step.at,p,false):'';return T`Arrive at ${z(step.at)}.`+(p?' '+(t?T`For ${p.en} ${p.zh}: ${t}`:T`For ${p.en} ${p.zh}.`):'')}
   const t=step.to||step.at;return sayText(step).replace(/\s+$/,'')+(!ZH&&t&&ST[t]?` (${ST[t].zh})`:'')}
 function shareText(){const a=ST[sel.from],b=ST[sel.to],tr=alts[altSel],t0=startMin(tr);
-  return [`Lin Express: ${a.en} ${a.zh} → ${b.en} ${b.zh}`,(whenMode!=='now'&&whenT?T`About ${fmt(tr.t)} · leave ${clk(t0)}, arrive about ${clk(t0+tr.t)}`:T`About ${fmt(tr.t)}`)+` · ${tripSt.fare}`,'',...tripSt.steps.map((s,i)=>`${i+1}. ${ZH?shareLine(s).replace(/。 +/g,'。'):shareLine(s)}`)].join('\n')}
+  return [`Lin Express: ${a.en} ${a.zh} → ${b.en} ${b.zh}`,(whenMode!=='now'&&whenT?T`About ${fmt(tr.t)} · leave ${clkd(t0)}, arrive about ${clkd(t0+tr.t)}`:T`About ${fmt(tr.t)}`)+` · ${tripSt.fare}`,'',...tripSt.steps.map((s,i)=>`${i+1}. ${ZH?shareLine(s).replace(/。 +/g,'。'):shareLine(s)}`)].join('\n')}
 function toast(m){const t=document.createElement('div');t.className='toast';t.textContent=m;document.body.appendChild(t);setTimeout(()=>t.remove(),2200)}
 async function shareTrip(){const txt=shareText();
   try{if(navigator.share){await navigator.share({title:T`Lin Express trip`,text:txt});return}}catch(e){if(e&&e.name==='AbortError')return}
@@ -1108,7 +1120,7 @@ function setupField(f){
     else if(e.key==='Enter'){e.preventDefault();if(box.dataset.none)return;const b=bs[inp.value.trim()?Math.max(act,0):act];if(b)b.click()}});
 }
 // Escape, a tap or the keyboard moving anywhere else: close, and put the old station back
-document.addEventListener('keydown',e=>{if(e.key==='Escape'&&edit)closeField()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&edit){e.preventDefault();closeField()}});
 const away=e=>{if(edit&&e.target.closest&&!e.target.closest('.sug')&&!fEl(edit).parentElement.contains(e.target))closeField()};
 // a tap closes it, a drag doesn't: scrolling the page must not lose what was typed
 let down=null;document.addEventListener('pointerdown',e=>{down={x:e.clientX,y:e.clientY,target:e.target,edit}});
@@ -1164,10 +1176,10 @@ function nearMe(){const f=edit||'from',m=document.getElementById('nearmsg');clos
     pick(f,best.id);m.textContent=T`Nearest station: ${rname(best)} ${rzh(best)} — about ${bd<1?T`${Math.round(bd*1000)} m`:T`${bd.toFixed(1)} km`} in a straight line.`},
    ()=>{m.textContent=T`Location was blocked or unavailable. Allow location for this page, or type your station.`},{enableHighAccuracy:true,timeout:15000,maximumAge:60000})}catch(e){m.textContent=T`Location is blocked in this viewer. It works when you open the saved file in a browser.`}}
 /* ---------- help tab ---------- */
-const PHR=[['出口','chūkǒu',Tt('Exit')],['入口','rùkǒu',Tt('Entrance')],['进站','jìnzhàn',Tt('Enter the station')],['出站','chūzhàn',Tt('Leave the station')],['换乘','huànchéng',Tt('Transfer / change lines')],['往','wǎng',Tt('Toward (train direction)')],['下一站','xià yí zhàn',Tt('Next station')],['终点站','zhōngdiǎnzhàn',Tt('Last stop of the line')],['首班车','shǒubānchē',Tt('First train')],['末班车','mòbānchē',Tt('Last train')],['安检','ānjiǎn',Tt('Security check')],['售票','shòupiào',Tt('Tickets')],['地铁','dìtiě',Tt('Metro')],['国铁 / 火车站','guótiě / huǒchēzhàn',Tt('Railway station')],['高铁','gāotiě',Tt('High-speed rail')],['出发','chūfā',Tt('Departures')],['到达','dàodá',Tt('Arrivals')],['检票口','jiǎnpiàokǒu',Tt('Ticket gate (trains)')],['候车室','hòuchēshì',Tt('Waiting hall')],['洗手间','xǐshǒujiān',Tt('Toilets')],['无障碍电梯','wúzhàng’ài diàntī',Tt('Accessible lift (step-free)')],['电梯在哪里?','diàntī zài nǎlǐ?',Tt('Where is the lift?')],['请问','qǐngwèn',Tt('Excuse me (to ask)')],['谢谢','xièxie',Tt('Thank you')]];
+const PHR=[['出口','chūkǒu',Tt('Exit')],['入口','rùkǒu',Tt('Entrance')],['进站','jìnzhàn',Tt('Enter the station')],['出站','chūzhàn',Tt('Leave the station')],['换乘','huànchéng',Tt('Transfer / change lines')],['往','wǎng',Tt('Toward (train direction)')],['下一站','xià yí zhàn',Tt('Next station')],['终点站','zhōngdiǎnzhàn',Tt('Last stop of the line')],['首班车','shǒubānchē',Tt('First train')],['末班车','mòbānchē',Tt('Last train')],['安检','ānjiǎn',Tt('Security check')],['售票','shòupiào',Tt('Tickets')],['地铁','dìtiě',Tt('Metro')],['国铁 / 火车站','guótiě / huǒchēzhàn',Tt('Railway station')],['高铁','gāotiě',Tt('High-speed rail')],['出发','chūfā',Tt('Departures')],['到达','dàodá',Tt('Arrivals')],['检票口','jiǎnpiàokǒu',Tt('Ticket gate (trains)')],['候车室','hòuchēshì',Tt('Waiting hall')],['洗手间','xǐshǒujiān',Tt('Toilets')],['无障碍电梯','wúzhàng’ài diàntī',Tt('Accessible lift (step-free)')],['电梯在哪里？','diàntī zài nǎlǐ?',Tt('Where is the lift?')],['请问','qǐngwèn',Tt('Excuse me (to ask)')],['谢谢','xièxie',Tt('Thank you')]];
 {const pay=document.getElementById('pay');for(const c in CM)if(CM[c].pay){const d=document.createElement('div');d.innerHTML=`<h3>${esc(CM[c].en)} <span class="zh">${esc(CM[c].zh)}</span></h3><p>${Td(CM[c].pay)}</p>`;pay.insertBefore(d,pay.children[3]||null)}}
 document.getElementById('phr').innerHTML=PHR.filter(x=>!ZH||x[0]!==Td(x[2])).map(([z,p,e])=>`<div><b>${z}</b>${ZH?'':`<span>${p}</span>`}<br>${Td(e)}</div>`).join('');
-document.getElementById('liftbtn').onclick=()=>{const o=document.getElementById('ovl');o.innerHTML=`<div class="ovl" role="dialog" aria-label="${T`Where is the lift?`}"><div class="bar"><b>${T`Where is the lift?`}</b><button type="button" class="btn ghost close" id="ox">${T`Close`}</button></div><div class="inner"><p lang="zh" style="font-size:clamp(34px,10vw,56px);font-weight:800;line-height:1.2;margin:16px 0">请问,电梯在哪里?</p><p lang="zh" style="font-size:24px">我带着行李。</p>${ZH?'':'<p>Excuse me, where is the lift? I have luggage.</p>'}</div></div>`;document.getElementById('ox').onclick=closeOvl};
+document.getElementById('liftbtn').onclick=()=>{const o=document.getElementById('ovl');o.innerHTML=`<div class="ovl" role="dialog" aria-label="${T`Where is the lift?`}"><div class="bar"><b>${T`Where is the lift?`}</b><button type="button" class="btn ghost close" id="ox">${T`Close`}</button></div><div class="inner"><p lang="zh" style="font-size:clamp(34px,10vw,56px);font-weight:800;line-height:1.2;margin:16px 0">请问，无障碍电梯在哪里？</p><p lang="zh" style="font-size:24px">我带着行李。</p>${ZH?'':'<p>Excuse me, where is the lift? I have luggage.</p>'}</div></div>`;const x=document.getElementById('ox');x.onclick=closeOvl;x.focus()};
 document.getElementById('staffbtn2').onclick=()=>{if(!sel.to){document.getElementById('staffhint').textContent=T`First choose a destination in the Route planner.`;return}staffCard(null)};
 /* ---------- appearance ---------- */
 /* ---------- start-up animation + first-run setup ---------- */
@@ -1232,7 +1244,7 @@ function build(){
   svg.innerHTML=h;routeG=svg.querySelector('#route');
 }
 // Everything on the map once, with what the drawing needs to know about it. on: shown now; key: the zoom its size was set for
-let NET=null;
+let NET=null,btnR=[];   // btnR: the buttons over the map, in its pixels
 const wide=t=>{let n=0;for(const ch of t)n+=ch.charCodeAt(0)>0x2e80?1:.56;return n};   // width of a text, in font sizes
 function netOf(){const at=(e,a)=>+e.getAttribute(a),is=(e,c)=>e.classList.contains(c);
   const lbl=[...svg.querySelectorAll('#net text.lbl')].map(e=>({e,x:at(e,'x'),y:at(e,'y'),rail:is(e,'r'),major:is(e,'major'),n:wide(e.textContent),on:true}));
@@ -1256,7 +1268,9 @@ function setVB(v){
   was=wrapM.clientWidth?{W,H,t:mapPad.top,b:mapPad.bottom}:null;
   // names: the most important first; one that would cover another stays hidden
   const fs=px*12,placed=[],box=(x,y,n,f)=>[x-px*2,y-f,x+n*f+px*2,y+f*0.3],hit=b=>{for(const q of placed)if(b[0]<q[2]&&b[2]>q[0]&&b[1]<q[3]&&b[3]>q[1])return true;return false};
-  routeG.querySelectorAll('text').forEach(t=>{const b=box(+t.getAttribute('x'),+t.getAttribute('y'),wide(t.textContent),px*13);if(hit(b))t.classList.add('hid');else{t.classList.remove('hid');placed.push(b)}});
+  for(const r of btnR)placed.push([x+r[0]*px,y+r[1]*px,x+r[2]*px,y+r[3]*px]);const said=new Set();
+  routeG.querySelectorAll('text').forEach(t=>{const n=wide(t.textContent),X=+t.dataset.x,Y=+t.getAttribute('y'),f=px*13;let b=box(X+px*8,Y,n,f),l=false;if(hit(b)){const c=box(X-px*8-n*f,Y,n,f);if(c[0]>x&&!hit(c)){b=c;l=true}}
+    t.setAttribute('x',l?X-px*8:X+px*8);t.setAttribute('text-anchor',l?'end':'start');if(said.has(t.textContent)||hit(b))t.classList.add('hid');else{t.classList.remove('hid');placed.push(b);said.add(t.textContent)}});
   routeG.querySelectorAll('circle').forEach(c=>{const x=+c.getAttribute('cx'),y=+c.getAttribute('cy'),r=+c.getAttribute('r');placed.push([x-r,y-r,x+r,y+r])});
   for(const o of far?NET.far:NET.near){if((far&&!o.rail)||o.x>x+w||o.y<y||o.y>y+h+fs||o.x<x-w*0.6){show(o,false);continue}
     const f=o.major?fs*1.05:fs,b=box(o.x,o.y,o.n,f);if(hit(b)){show(o,false);continue}
@@ -1265,10 +1279,11 @@ function setVB(v){
 /* where the map sits. data-mp on .plan: behind | top | end (the Map setting), side (screens over 900px), off (Easy view, or no trip to show).
    Behind: the map reaches from under the form to under the sheet, and mapPad says how much of it is covered, so a trip is fitted in the part you see. */
 const planE=document.querySelector('.plan'),formE=document.getElementById('f'),mapCol=document.getElementById('mapcol'),resE=document.getElementById('res'),hE=document.documentElement;
-const wideM=window.matchMedia?matchMedia('(min-width:901px)'):{matches:false};
+const wideM=window.matchMedia?matchMedia('(min-width:901px),(min-width:700px) and (max-height:480px)'):{matches:false};
 let mapPad={top:0,bottom:0},was=null,fitR=null,tripR=null;   // was: size and pads at the last draw; fitR: what is fitted now (null once the user moved it); tripR: the whole trip
 const isFull=()=>hE.classList.contains('mapfull');
-function placeMap(){const s=wideM.matches?'side':easy?(document.body.classList.contains('showmap')?'end':'off'):getSet('map'),mp=s==='behind'&&!alts.length?'off':s;
+function placeMap(){place0();const w=wrapM.getBoundingClientRect();btnR=['#mapfull','.zoom'].map(q=>wrapM.querySelector(q).getBoundingClientRect()).filter(r=>r.width).map(r=>[r.left-w.left-4,r.top-w.top-4,r.right-w.left+4,r.bottom-w.top+4])}
+function place0(){const s=wideM.matches?'side':easy?(document.body.classList.contains('showmap')?'end':'off'):getSet('map'),mp=s==='behind'&&!alts.length?'off':s;
   if(planE.dataset.mp!==mp)planE.dataset.mp=mp;
   if(isFull()){mapPad={top:Math.round(wrapM.querySelector('.maphd').getBoundingClientRect().bottom),bottom:10};return}
   if(mp!=='behind'){mapCol.style.height='';mapPad={top:mp==='side'?50:0,bottom:0};return}
@@ -1325,7 +1340,7 @@ function openPop(s,cx,cy){
   pop.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{closePop();pick(b.dataset.p,s.id,true);mapTitle()});
 }
 document.addEventListener('pointerdown',e=>{if(pop&&!pop.contains(e.target)&&e.target!==svg&&!svg.contains(e.target))closePop()});
-document.addEventListener('keydown',e=>{if(e.key!=='Escape')return;if(pop)closePop();else if(isFull())fullMap(false)});
+document.addEventListener('keydown',e=>{if(e.key!=='Escape'||!pop&&!isFull())return;e.preventDefault();if(pop)closePop();else fullMap(false)});
 function openStationAction(s){
   switchTab('route');const [x,y]=P(s);placeMap();if(planE.dataset.mp==='off')fullMap(true);
   mapArea=areaOf([s.id]);pressArea();mapSync();fitBox([x-9,y-6,x+9,y+6]);
@@ -1386,8 +1401,10 @@ function cityRows(){const {k,el}=cpop,q=el.querySelector('#cq').value.trim(),cur
       +(Object.keys(PKX.cities).some(c=>!HAVE[c])?`<div class="crow"><button type="button" class="cgo" data-cmore><b>${T`More cities`}</b><small>${T`Help → Downloads`}</small></button><span class="cdl">${ic('dl',22)}</span></div>`:'')}
   box.innerHTML=h}
 function fitCity(){if(!cpop)return;const {k,el}=cpop,b=box(k.host.querySelector('.cbtn')),vv=window.visualViewport,IW=hE.clientWidth,w=Math.min(480,IW-24,Math.max(b.width,358)),z=zoomOf(el.firstChild);
-  el.style.width=w+'px';el.style.left=scrollX+Math.max(12,Math.min(b.left,IW-w-12))+'px';el.style.top=scrollY+b.bottom+4+'px';
-  const low=Math.min(vv?vv.offsetTop+vv.height:innerHeight,isFull()?innerHeight:document.querySelector('nav').getBoundingClientRect().top)-8,l=el.querySelector('.clist');l.style.maxHeight=Math.max(150,Math.min(520,(low-box(l).top)/z))+'px'}
+  el.style.width=w+'px';el.style.left=scrollX+Math.max(12,Math.min(b.left,IW-w-12))+'px';
+  // little room below the button (keyboard up, phone sideways): the list goes to the top of what is visible
+  const low=Math.min(vv?vv.offsetTop+vv.height:innerHeight,isFull()?innerHeight:document.querySelector('nav').getBoundingClientRect().top)-8,l=el.querySelector('.clist'),tight=low-b.bottom<210;
+  el.style.top=scrollY+(tight?Math.max(vv?vv.offsetTop:0,Math.min(b.bottom,low-260))+4:b.bottom+4)+'px';l.style.maxHeight=Math.max(tight?70:150,Math.min(520,(low-box(l).top)/z))+'px'}
 function openCity(k){closePop();const el=document.createElement('div'),b=k.host.querySelector('.cbtn');el.id='cpop';el.className='cpop';el.setAttribute('role','dialog');el.setAttribute('aria-label',T`Choose a city`);
   el.innerHTML=`<div><div class="csr">${ic('find',22)}<input id="cq" type="search" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="go" placeholder="${T`City or province`}" aria-label="${T`City or province`}"></div><div class="clist"></div></div>`;
   document.body.appendChild(el);cpop={k,el};b.setAttribute('aria-expanded','true');cityRows();
@@ -1398,7 +1415,7 @@ function openCity(k){closePop();const el=document.createElement('div'),b=k.host.
       l.scrollTop=y&&!q.value.trim()?y+l.scrollHeight-h:y;drawCities();fitCity();const f=[...l.querySelectorAll(`[data-pin="${c}"]`)].pop();if(f)f.focus({preventScroll:true})}   // the list grows above: keep the row under the finger
     else if(x=t('[data-cget]')){closeCity();if(isFull())fullMap(false);openGet(x.dataset.cget)}else if(t('[data-cmore]')){closeCity();if(isFull())fullMap(false);switchTab('help');openHelp('dl')}else if(x=t('[data-cgo]'))chooseCity(k,x.dataset.cgo)}}
 document.addEventListener('pointerdown',e=>{if(cpop&&!cpop.el.contains(e.target)&&!cpop.k.host.contains(e.target))closeCity()});
-document.addEventListener('keydown',e=>{if(e.key==='Escape'&&cpop){e.stopImmediatePropagation();closeCity(true)}},true);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&cpop){e.preventDefault();e.stopImmediatePropagation();closeCity(true)}},true);
 if(window.visualViewport)visualViewport.addEventListener('resize',fitCity);window.addEventListener('resize',fitCity);
 // Maps and Lines open on the city last looked at, or the one a new trip starts in: whichever came later
 let mapCity='GZ',lineCity='GZ',linesOld=false,tripFrom=null;try{const c=JSON.parse(localStorage.getItem('lin-city')||'{}')||{};if(typeof c.m==='string')mapCity=c.m;if(typeof c.l==='string')lineCity=c.l}catch(e){}
@@ -1521,7 +1538,7 @@ function closePage(){nst=[];npage.hidden=true;npage.innerHTML='';hE.classList.re
 function backPage(){nst.pop();if(nst.length)drawPage();else closePage()}
 const NGO={all:()=>openPage({k:'all'}),fb:()=>openFb(),themes:()=>{closePage();openSettings();openThemes()},settings:()=>{closePage();openSettings()}};
 for(const t of tabs)NGO[t]=()=>{closePage();switchTab(t);scrollTo(0,0)};
-npage.addEventListener('click',e=>{const t=s=>e.target.closest(s);let x;if(t('[data-back]'))backPage();else if(t('[data-x]'))closePage();else if(x=t('[data-go]'))NGO[x.dataset.go]&&NGO[x.dataset.go]();
+npage.addEventListener('click',e=>{const t=s=>e.target.closest(s);let x;if(t('[data-back]'))backPage();else if(t('[data-x]')){restGear();closePage()}else if(x=t('[data-go]'))NGO[x.dataset.go]&&NGO[x.dataset.go]();
   else if(x=t('[data-rel]')){const r=NL.find(r=>r.v===x.dataset.rel);if(r)openPage({k:'rel',r})}else if(t('[data-upd]')){closePage();document.getElementById('updgo').click()}});
 stay(npage,backPage);
 document.querySelectorAll('[data-np]').forEach(b=>b.onclick=()=>NGO[b.dataset.np]());
@@ -1546,7 +1563,9 @@ function newsStart(){let saw,go;try{saw=localStorage.getItem('lin-news');go=sess
   const off=()=>{if(nline.contains(document.activeElement)&&document.activeElement.matches(':focus-visible'))setTimeout(off,15000);else nline.hidden=true};setTimeout(off,15000)}
 // from under a trip: about that trip. From Help the trip is only offered: it may be the example, or yesterday's
 function openFb(trip){if(fb.s&&Date.now()-fb.s>6e5){fb.t='';fb.s=0;fbSave()}if(trip||!fb.t)fb.trip=!!trip;if(trip&&(!fb.t||fb.s))fb.k=0;openPage({k:'fb'})}
-/* feedback: the app sends nothing. It writes the message, shows all of it, and opens the phone's share menu (or copies it). The draft stays on the phone (lin-draft) */
+/* feedback: the app sends nothing by itself. It writes the message, shows all of it, and opens the mail app with it, addressed to the owner (or copies it).
+   The draft stays on the phone (lin-draft). The address is put together here so that programs collecting addresses don't find it as text. */
+const FBTO=['ray.lim0406','gmail.com'].join('@');
 const FBK=[[T`A problem`,T`What happened, and what did you expect?`],[T`An idea`,T`What would make the app better?`],[T`Other`,T`Anything you like`]],
   wrongHTML=()=>`<button type="button" class="linkbtn wrong" data-wrong>${T`Something wrong with this trip?`}</button>`;
 let fb={k:0,t:'',trip:false,app:true};
@@ -1562,21 +1581,38 @@ function fbHTML(){const t=fbTrip(),ck=(id,on,h,d)=>`<label class="ck"><input typ
   <h3><label for="ftext">${T`In your own words`}</label></h3><textarea id="ftext" maxlength="2000" placeholder="${FBK[fb.k][1]}">${esc(fb.t)}</textarea>
   <h3>${T`Add to the message`}</h3>${t?ck('ftrip',fb.trip,T`Your trip`,t.split('\n')[0]):''}${ck('fapp',fb.app,T`App and phone`,fbApp())}
   <h3>${T`Your message`}</h3><p class="pv" id="fmsg"></p>
-  <div class="ft">${navigator.share?`<button type="button" class="btn go" id="fsend">${T`Choose who to send it to`}</button>`:''}<button type="button" class="btn ${navigator.share?'ghost':'go'}" id="fcopy">${T`Copy the message`}</button></div>
-  <p class="why">${T`Nothing is sent by itself. Pick the chat with the person who gave you the app. If your chat app is not in the share menu, copy the message and paste it there. With no signal, your words stay here until you send them.`}</p></div>`}
-const fbMsg=()=>{const e=document.getElementById('fmsg');if(e)e.textContent=fbText()};
-async function fbCopy(){try{await navigator.clipboard.writeText(fbText());fb.s=Date.now();fbSave();toast(T`Copied. Paste it into any chat`)}catch(e){getSelection().selectAllChildren(document.getElementById('fmsg'));toast(T`Press and hold the message to copy it`)}}
+  <div class="ft"><a class="btn go" id="fsend">${T`Send by email`}</a><button type="button" class="btn ghost" id="fcopy">${T`Copy the message`}</button></div>
+  <p class="why">${T`This opens your mail app with the message ready, addressed to ${FBTO}. Press Send there. No mail app? Copy the message and send it to that address any way you like. Nothing is sent by itself, and your words stay here until you send them.`}</p></div>`}
+// the first line is the subject, the rest is the text
+const fbMail=()=>{const [h,...r]=fbText().split('\n');return `mailto:${FBTO}?subject=${encodeURIComponent(h)}&body=${encodeURIComponent(r.join('\n').trim().replace(/\n/g,'\r\n'))}`};
+const fbMsg=()=>{const e=document.getElementById('fmsg');if(!e)return;e.textContent=fbText();document.getElementById('fsend').href=fbMail()};
+async function fbCopy(){try{await navigator.clipboard.writeText(fbText());fb.s=Date.now();fbSave();toast(T`Copied. Send it to ${FBTO}`)}catch(e){getSelection().selectAllChildren(document.getElementById('fmsg'));toast(T`Press and hold the message to copy it`)}}
 npage.addEventListener('input',e=>{const i=e.target.id;if(i==='ftext'){fb.t=e.target.value;fb.s=0;fbSave()}else if(i==='ftrip')fb.trip=e.target.checked;else if(i==='fapp')fb.app=e.target.checked;fbMsg()});
-npage.addEventListener('click',async e=>{const k=e.target.closest('[data-fk]'),ta=document.getElementById('ftext');
+npage.addEventListener('click',e=>{const k=e.target.closest('[data-fk]'),ta=document.getElementById('ftext');
   if(k){fb.k=+k.dataset.fk;fbSave();npage.querySelectorAll('[data-fk]').forEach(b=>b.setAttribute('aria-pressed',b===k));ta.placeholder=FBK[fb.k][1];fbMsg();return}
   const s=e.target.closest('#fsend');if(!s&&!e.target.closest('#fcopy'))return;
-  if(!fb.t.trim()){ta.focus();toast(T`Write a few words first`);return}
+  if(!fb.t.trim()){e.preventDefault();ta.focus();toast(T`Write a few words first`);return}
   if(!s)return fbCopy();
-  try{await navigator.share({text:fbText()});fb.s=Date.now();fbSave();toast(T`Thank you!`)}catch(x){if(!x||!/^(AbortError|InvalidStateError)$/.test(x.name))fbCopy()}});
+  fb.s=Date.now();fbSave()});   // the link itself opens the mail app
 resE.addEventListener('click',e=>{if(e.target.closest('[data-wrong]'))openFb(true)});
 document.querySelectorAll('.hback').forEach(b=>b.onclick=()=>openHelp(null));
 document.getElementById('aboutbtn').onclick=()=>{switchTab('help');openHelp('about')};
 window.addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(tabs.includes(h))switchTab(h)});
+/* Back on Android: closes what is open on top, the way its × does, instead of leaving the app. While something is open one CloseWatcher waits for
+   Back; browsers without it (Safari) work as before. On a touch screen a Help page and another tab count too: Back leads to Route, and from there out. */
+const touchM=matchMedia('(pointer:coarse)'),hmenuE=document.getElementById('hmenu'),
+  LAYERS=[[()=>cpop,()=>closeCity(true)],[()=>pop,closePop],[()=>!npop.hidden,closeNewsPop],[()=>!themes.hidden,closeThemes],[()=>!npage.hidden,backPage],[()=>document.getElementById('ovl').firstChild,closeOvl],
+    [()=>!veil.hidden,closeSettings],[()=>edit,()=>closeField()],[isFull,()=>fullMap(false)]],
+  BACKTO=[[()=>touchM.matches&&curTab==='help'&&hmenuE.hidden,()=>openHelp(null)],[()=>touchM.matches&&curTab!=='route',()=>switchTab('route')]],
+  anyOpen=()=>LAYERS.some(l=>l[0]());
+// a line opened while the app was in the background: start again with it, unless something is open or being typed
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState!=='visible'||Date.now()<turnAt||anyOpen()||/^(INPUT|TEXTAREA)$/.test(document.activeElement.tagName))return;
+  try{sessionStorage.setItem('lin-nointro','1')}catch(e){}location.reload()});
+if(window.CloseWatcher){let cw=null;const L=[...LAYERS,...BACKTO],sync=()=>{const on=L.some(l=>l[0]());
+    if(on&&!cw){cw=new CloseWatcher();cw.onclose=()=>{cw=null;const l=L.find(l=>l[0]());if(l)l[1]();sync()}}else if(!on&&cw){cw.destroy();cw=null}},
+    mo=new MutationObserver(sync),at=(e,o)=>mo.observe(e,o),hid={attributes:true,attributeFilter:['hidden']},cls={attributes:true,attributeFilter:['class']};
+  at(document.body,{childList:true});at(document.getElementById('ovl'),{childList:true});at(hE,cls);at(formE,{...cls,subtree:true});at(document.querySelector('nav'),{attributes:true,attributeFilter:['aria-selected'],subtree:true});
+  for(const e of [veil,themes,npage,npop,hmenuE])at(e,hid)}
 /* ---------- boot ---------- */
 let saved={};try{saved=JSON.parse(localStorage.getItem('gzsz-metro')||'{}')||{}}catch(e){}
 recent=(Array.isArray(saved.recent)?saved.recent:[]).filter(r=>Array.isArray(r)&&r[0]!==r[1]);
@@ -1608,7 +1644,7 @@ if(navigator.onLine!==false){const old=Object.values(HAVE).filter(p=>{const x=PK
   document.getElementById('stayclear').onclick=()=>{staySet('');si.value='';toast(T`Cleared`);sv()}}
 setTimeout(loadNotices,0);window.addEventListener('online',loadNotices);
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&Date.now()-nLast>60000)loadNotices()});setInterval(loadNotices,30*60000);
-window.LX={nextNews:l=>openPage({k:'next',l}),exTxt,fareShort,lite,SETS,getSet,setSet,pick,stepExits,luggageHTML,amapURL,appleURL,pickupLine,stayGet,staySet,stretchHTML,liveNotices,routeTouch,noticesFor,stepNotices,noticeHTML,get NOTES(){return NOTES},search,trip,trips,ST,LN,G,stepsOf,fareText,viaText,D,PLACES,EXITS,placeExit,timeline,svcWarn,HAVE,PKX,IDB,OM};
+window.LX={luggageAt,metroSign,stationPop:id=>openStationAction(ST[id]),nextNews:l=>openPage({k:'next',l}),exTxt,fareShort,lite,SETS,getSet,setSet,pick,stepExits,luggageHTML,amapURL,appleURL,pickupLine,stayGet,staySet,stretchHTML,liveNotices,routeTouch,noticesFor,stepNotices,noticeHTML,get NOTES(){return NOTES},search,trip,trips,ST,LN,G,stepsOf,fareText,viaText,D,PLACES,EXITS,placeExit,timeline,svcWarn,HAVE,PKX,IDB,OM};
 })();
 </script>
 <div class="updbar" id="updbar" hidden><span>A new version of Lin Express is ready.</span><button type="button" class="btn ln2" id="updnews" hidden>What’s new</button><button type="button" class="btn" id="updgo">Update</button></div>
@@ -1637,7 +1673,7 @@ function installUI(){
     box.innerHTML='<p class="note">'+IOSTXT+'</p>';
     if(!hide){bar.innerHTML='<b>'+T`Use it offline: tap Share, then “Add to Home Screen”.`+'</b><button type="button" class="x" id="instx" aria-label="'+T`Hide`+'">×</button>';bar.hidden=false;$('instx').onclick=dismiss}
   }else{
-    box.innerHTML='<p class="note">'+T`To install: open your browser menu (⋮) and choose “Install app” or “Add to Home screen”.`+' '+IOSTXT+'</p>';
+    box.innerHTML='<p class="note">'+T`To install: open your browser menu (⋮ or ☰) and choose “Install app”, “Add to Home screen” or “Add page to”.`+' '+IOSTXT+'</p>';
   }
 }
 function dismiss(){try{localStorage.setItem('lin-insthide','1')}catch(e){}$('instbar').hidden=true}

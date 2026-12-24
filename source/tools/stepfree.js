@@ -23,7 +23,8 @@ const bad=[],ok=(c,m)=>{console.log((c?'✓ ':'✗ ')+m);if(!c)bad.push(m)};
  res=await go('GZ:体育西路',S.mixed);ok(!/With luggage/.test(res),'no luggage hint from an ordinary metro station');
  // from the railway station to a station with exits but none step-free: generic line, also under the list
  res=await go('R:广州南',S.none);ok(/With luggage\? Most stations have a lift at one exit: follow the 无障碍电梯/.test(res),'generic luggage line where none is known');
- ok(/Most stations have a lift at one exit/.test(await p.locator('#res .exits').evaluate(e=>e.textContent)),'exit list ends with the 无障碍电梯 line');
+ ok(!/Most stations have a lift/.test(await p.locator('#res .exits').evaluate(e=>e.textContent)),'and only there, not again under the list');
+ res=await go('GZ:体育西路',S.none);ok(/Most stations have a lift at one exit/.test(await p.locator('#res .exits').evaluate(e=>e.textContent)),'without luggage the exit list ends with the 无障碍电梯 line');
  // a station with no exit list at all
  res=await go('R:广州南',S.bare);ok(/With luggage\? Most stations/.test(res),'station without an exit list: generic line ('+S.bare+')');
  // the place's own step-free exit comes first
@@ -37,5 +38,5 @@ const bad=[],ok=(c,m)=>{console.log((c?'✓ ':'✗ ')+m);if(!c)bad.push(m)};
  await p.click('#t-help');await p.click('[data-h=signs]');const ph=await p.locator('#phr').innerText();
  ok(/无障碍电梯/.test(ph)&&/电梯在哪里/.test(ph),'Signs & words: 无障碍电梯 and 电梯在哪里');
  await p.click('.hsec:not([hidden]) .hback');await p.click('[data-h=ask]');await p.click('#liftbtn');await p.waitForTimeout(200);
- ok(/请问,电梯在哪里/.test(await p.locator('#ovl').innerText()),'Ask for help: Where is the lift? card');
+ ok(/请问，无障碍电梯在哪里/.test(await p.locator('#ovl').innerText()),'Ask for help: Where is the lift? card');
  await b.close();console.log(bad.length?'FAILED: '+bad.length:'all passed');console.log('ERR',JSON.stringify(errs));process.exit(bad.length||errs.length?1:0)})();

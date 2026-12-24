@@ -1,4 +1,12 @@
 [
+ {"v": "1.0.1", "date": "2026-12-24", "items": [
+   ["better", ["On Android, Back closes what is open instead of leaving the app.", "在安卓手机上，“返回”会先关闭当前打开的内容，不会直接退出应用。"]],
+   ["better", ["Feedback opens your mail app, already addressed. You only press Send.", "反馈会打开邮件应用，收件人已填好，点“发送”即可。"]],
+   ["better", ["With the phone held sideways, the map sits beside the trip.", "手机横放时，地图显示在行程旁边。"]],
+   ["better", ["Large text now also covers the settings and messages.", "大字体现在也适用于设置和提示。"]],
+   ["fixed", ["Trips that end after midnight say “next day”.", "过了午夜才到的行程会注明“次日”。"]],
+   ["fixed", ["The theme picture that folds now slides away instead of going dark.", "会收起的主题图画现在是滑走，不再提前变暗。"]],
+   ["fixed", ["Xiangxue station (Line 6) is in the right place, with its exits.", "六号线香雪站的位置已更正，并补上了出口。"]]]},
  {"v": "1.0", "date": "2026-12-24", "big": true,
   "title": ["Six themes, Chinese and a clearer guide", "六个主题、中文界面和更清楚的引导"],
   "cards": [

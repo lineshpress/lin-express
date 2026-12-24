@@ -6,7 +6,7 @@ Hong Kong, Macau, trams, and intercity / high-speed rail, joined into one networ
 Station ids: CITY:中文 (metro / tram / light rail) and R:中文 (railway stations).
 Links join stations of different systems: metro <-> railway station, border crossings, short walks.
 """
-import json, math, os, re, sys
+import json, math, os, re, sys, html
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import region_lines as RL
 import pack_meta as PM
@@ -234,7 +234,7 @@ PLACES = [list(p) for p in PL.PLACES if p[2] in ST]
 assert len(PLACES) == len(PL.PLACES), [p for p in PL.PLACES if p[2] not in ST]
 EX = json.load(open(B + 'exits_cache.json')) if os.path.exists(B + 'exits_cache.json') else {}
 def _cx(t):
-    t = re.sub(r'\(\s*\)', '', t); t = re.sub(r'(\s*,\s*)+', ', ', t); t = re.sub(r'\s+', ' ', t)
+    t = html.unescape(t).replace('\u00a0', ' '); t = re.sub(r'\(\s*\)', '', t); t = re.sub(r'(\s*,\s*)+', ', ', t); t = re.sub(r'\s+', ' ', t)
     return t.strip(' ,;')
 EXITS = {k: [[c, _cx(t)] for c, t in v if len(_cx(t)) >= 3 and not re.match(r'^(\d+px)+$|^reserved$', _cx(t), re.I)] for k, v in EX.items() if v and k in ST}
 EXITS = {k: v for k, v in EXITS.items() if v}

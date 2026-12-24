@@ -7,7 +7,7 @@ description: The working handbook for Lin Express, the offline China metro and t
 
 Lin Express is an installable web app (PWA): an offline guide to every metro, tram and intercity train in mainland China
 plus Hong Kong and Macau. Live at https://lineshpress.github.io/lin-express/ (GitHub Pages, repo `lineshpress/lin-express`),
-also kept as a private claude.ai artifact. The owner uses it on an iPhone, travelling.
+also kept as a private claude.ai artifact. The owner uses it on a Samsung Android phone (since Dec 2026), travelling; friends and family also on iPhones.
 
 ## The owner's standing decisions
 
@@ -26,7 +26,8 @@ Honour these without re-asking; they were each decided deliberately.
   "Not in Lin Express? Search it in Amap".
 - **Update names:** the first named release is **Beta 1.0**. Something new to try is the next `X.Y` (Beta 1.1); fixes and small improvements are `X.Y.Z`
   (Beta 1.1.1). It becomes "Version 1.0" only when the owner says so. After a big one the What's new page opens if the person tapped Update, else a card on
-  Route; after a small one a single line. Feedback goes through the phone's own share menu, never by itself.
+  Route; after a small one a single line. Feedback goes by email to the owner (their wish): the app opens the person's
+  mail app with the message written and addressed, and never sends anything by itself.
 - **Permissions and tools:** the owner has said "if you need any permissions just ask; I'm down for anything that'll
   improve the app and your workflow and speed". Propose access, tools or environment changes that would help — briefly,
   with the reason — rather than working around a block silently.
@@ -77,6 +78,9 @@ One look, the owner's pick after an eye test and samples: a station sign. The de
   (`lin-easy`). They are applied before the first paint. Text size is a `zoom` on the words, never on maps or the bar.
 - Searching opens a small popup under the field, never a full-screen menu; recent trips are always in view.
 - The map can always be dragged, pinched and tapped.
+- **Back on Android closes what is on top** (`LAYERS` above "boot" in template.html, a `CloseWatcher`; browsers without it work as before). Anything new that opens
+  over the page (page, popup, sheet) needs a line there, top one first, and its Escape handler calls `preventDefault()`, or one press closes two things. Tests: `small.js b1`.
+- The top bar is `--H` high (62 px, 48 on a phone held sideways, where the map also moves beside the form): use the variable, never the number.
 - Themes (`lin-skin`, drawings `lin-pic`) live in `source/tools/themes.py`; "Original" is the default. They have their own page (gear → Themes) and are in the first-time set-up.
   `lin-pic`: `bar` (default, in the 62 px bar), `tall`, `fold`, `banner`, `off`. Folding is `position:sticky` (`--E` in `looks.css`); never let a script move the page.
   Settings that belong together get their own page: the gear must fit 390 x 740 without scrolling (`sign.js t2`) Station boards (`--sign`) stay dark in every
@@ -116,7 +120,8 @@ One look, the owner's pick after an eye test and samples: a station sign. The de
   say "Beta 1.1 is ready · What's new". An old app shows only its words, so nothing new in `PICS` or the CSS can break it; don't rename the fields.
 - What a phone has seen: `lin-news` (last version; `0` = used the app before names; `off` = tests). `lin-upgo` (session) = tapped Update. New to the app: nothing shows.
 - The other suites set `lin-news` to `off` or go through the first-time set-up (where nothing shows), so a new entry never moves what they measure. `news.js` uses a list of its own, except for the text of Beta 1.0.
-- Feedback (`fb…` in template.html): what is shown is exactly what is sent; the address the person stays at is never in it; the draft stays on the phone (`lin-draft`).
+- Feedback (`fb…` in template.html): a `mailto:` link to `FBTO`, put together in the code so that address collectors don't find it as text: never write the
+  address out in the repository. What is shown is exactly what is sent; the address the person stays at is never in it; the draft stays on the phone (`lin-draft`).
   From under a trip that trip is added; from Help it is only offered (it may be the example trip).
 - Text for the owner's friends: short, what they can do now, no code words. Chinese in the same entry.
 
@@ -190,7 +195,7 @@ opencc-python-reimplemented.
   lettered OpenStreetMap entrances gets an OSM list (`exits_osm.json`, built-in cities included since Dec 2026).
 - `osm_exits.py` also writes `source/exits_step.json` `{station: {letter: 1|0}}` from the entrance's own tags:
   1 = `wheelchair` yes/designated or `elevator` yes/only (step-free); 0 = `wheelchair=no`; `limited` = not known
-  (often a staff-run stair lift). Matched to any exit
+  (often a staff-run stair lift). Several entrances with one letter: 1 if any of them is step-free, 0 only if all have steps. Matched to any exit
   list by exact letter; the app shows "♿ step-free" / "steps" and, on trips starting at a railway station (or the metro
   station linked to one), pier or airport, "With luggage? Exit X is step-free ♿". Street tram / light-rail stops never take
   an entrance when a metro station is within 600 m (they used to grab MTR exits in Central). Never infer from nearby `highway=elevator` nodes (platform or mall lifts).
@@ -221,7 +226,7 @@ in January. New-station positions come from OpenStreetMap via QLever (`coords_os
 - **Station positions** marked `est` are guesses; `build_region.py` prints them. Exits and places skip them.
 - Big Wikidata queries time out: `wd_places.ask()` splits the area into quarters. A city whose download fails keeps its
   previous places (`compute()` falls back to `places_auto.json`).
-- **The owner has an iPhone; Playwright here is only Chromium.** `source/tools/webkit.js` runs the main paths in WebKit (part of `ship.sh`, 8 s). Add a line
+- **Friends use iPhones; Playwright here is only Chromium.** `source/tools/webkit.js` runs the main paths in WebKit (part of `ship.sh`, 8 s). Add a line
   there for anything new that is sticky, folding, full-screen, or a new CSS feature. It is not a phone: notch, rubber band and address bar stay unchecked, say so.
 - **A short class name in new CSS (`.tx`) turned every travel instruction bold.** Scope new rules (`#themes .done`), and read the "looks different from the live
   version" list `ship.sh` prints (`samelook.js`): everything on it must be wanted.
@@ -233,4 +238,7 @@ in January. New-station positions come from OpenStreetMap via QLever (`coords_os
 - A test must hold for the *next* release too: use a list or a date of its own, not what is newest today (`test_news.py` would have blocked Beta 1.0.1).
 - A test that times out only in the full run is usually too many pages starting at once: measure (`one alone` against `twenty at once`), then let
   at most four start together (`turn` in `sign.js`) or wait for the thing itself. Don't rerun and hope; don't take screenshots during a release.
+- `p.click()` in Playwright can scroll the page to the top by itself before it clicks. To test that the page stays put, tap: `p.touchscreen.tap(x,y)`.
+- `#route` is the Route page AND the trip drawn on the map: in a test write `#map #route`.
+- A timer that outlives a page writes into nothing: check `isConnected` (closing the guide within 0.2 s crashed it).
 - "It failed before the change" counts only if the server was up: read the message of a failing test, not just the word FAIL.

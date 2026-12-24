@@ -56,4 +56,4 @@ Palace is "dissolved", Olympic Green a "settlement"), so don't filter on them al
 ## Reporting
 
 Tell the owner in plain words: how many problems, the two or three that matter to a traveller with an example each, and
-what you did about them. No jargon (they read on an iPhone, not a terminal).
+what you did about them. No jargon (they read on a phone, not a terminal).

@@ -120,12 +120,13 @@ def fetch_exits_places():
 
 
 def exits_places():
-    """(stations whose exits would change, places added, places left out, places whose exit, walk or extra
+    """(stations whose exits or step-free marks would change, places added, places left out, places whose exit, walk or extra
     search words would change) if remade from the downloads"""
     import osm_exits as OE, wd_places as WP
     try:
         old_x = json.load(open(OE.OUT)); new_x = OE.compute()
-        xc = sum(1 for k in set(old_x) | set(new_x) if old_x.get(k) != new_x.get(k))
+        old_s = json.load(open(OE.STEP)) if os.path.exists(OE.STEP) else {}; new_s = OE.step_flags()
+        xc = sum(1 for k in set(old_x) | set(new_x) | set(old_s) | set(new_s) if old_x.get(k) != new_x.get(k) or old_s.get(k) != new_s.get(k))
         old = json.load(open(WP.OUT)); new_p, _, new_e = WP.compute()
         op = {tuple(p[:3]): p for p in old['places']}; np_ = {tuple(p[:3]): p for p in new_p}
         changed = sum(1 for k in op.keys() & np_.keys() if list(op[k]) != list(np_[k]))

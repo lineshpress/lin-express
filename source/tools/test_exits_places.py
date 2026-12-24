@@ -1,6 +1,6 @@
 """Tests for the exits (osm_exits.py) and places (wd_places.py) helpers.
   python3 source/tools/test_exits_places.py      (prints ok)"""
-import os, sys
+import os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from osm_exits import exit_letter, side, street_pinyin, assign
 
@@ -174,10 +174,15 @@ WP.CACHE, WP.OUT = c0, o0
 import osm_exits as OE2
 cur = json.load(open(WP.OUT)); one = list(cur['places'][0]); moved = [one[:4] + ['Z9', None, 999]] + [list(p) for p in cur['places'][1:]]
 cx, cp = OE2.compute, WP.compute
-OE2.compute = lambda: json.load(open(OE2.OUT)); WP.compute = lambda: (moved, {}, cur['enrich'])
+cs = OE2.step_flags; flags = json.load(open(OE2.STEP))
+OE2.compute = lambda: json.load(open(OE2.OUT)); WP.compute = lambda: (moved, {}, cur['enrich']); OE2.step_flags = lambda: flags
 r = UC.exits_places()
-OE2.compute, WP.compute = cx, cp
+# ... and stations where only a step-free mark would change
+sid = next(iter(flags)); OE2.step_flags = lambda: {**flags, sid: {k: 1 - v for k, v in flags[sid].items()}}
+r2 = UC.exits_places()
+OE2.compute, WP.compute, OE2.step_flags = cx, cp, cs
 assert r == (0, 0, 0, 1), r
+assert r2 == (1, 0, 0, 1), r2
 # the built exit lists never show the placeholder word 'exit' (an entrance with no side or street shows its letter alone)
 DR = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'data_region.json')))
 assert not [k for k, v in DR['exits'].items() for e in v if e[1] == 'exit'], 'exit text "exit"'
@@ -191,13 +196,18 @@ e0 = OE.ENT; tf = os.path.join(tempfile.mkdtemp(), 'ent.tsv')
 open(tf, 'w').write('?e\t?ref\t?name\t?wkt\n<x>\t"A"\t""\t"POINT(113.3 23.1)"^^<wkt>\n')
 OE.ENT = tf; r = OE.read_entrances(); OE.ENT = e0
 assert len(r) == 1 and r[0]['step'] is None, r
+OE.ENT = tf; h = OE.has_flags(); OE.ENT = e0      # ... and is never used to rewrite the flags: they would all be lost
+assert not h
 open(tf, 'w').write('?e\t?ref\t?name\t?wkt\t?wh\t?lift\n<x>\t"A"\t""\t"POINT(113.3 23.1)"^^<wkt>\t"yes"\t\n')
-OE.ENT = tf; r = OE.read_entrances(); OE.ENT = e0
-assert r[0]['step'] == 1, r
-# the nearer of two same-letter entrances decides the flag
+OE.ENT = tf; r = OE.read_entrances(); h = OE.has_flags(); OE.ENT = e0
+assert r[0]['step'] == 1 and h, r
+# several entrances with one letter: step-free when any of them is; "steps" only when all of them are
 stx = [{'id': 'GZ:x', 'zh': 'x', 'll': (23.1, 113.3)}]
 a2 = assign([{'ref': 'A', 'name': '', 'lat': 23.1003, 'lon': 113.3, 'step': 0}, {'ref': 'A', 'name': '', 'lat': 23.1001, 'lon': 113.3, 'step': 1}], stx)
 assert a2['GZ:x'][0]['step'] == 1, a2
+two = lambda near, far: assign([{'ref': 'A', 'name': '', 'lat': 23.1001, 'lon': 113.3, 'step': near}, {'ref': 'A', 'name': '', 'lat': 23.1003, 'lon': 113.3, 'step': far}], stx)['GZ:x']
+for (n, f), want in {(0, 1): 1, (None, 1): 1, (0, 0): 0, (0, None): None, (None, 0): None}.items():
+    got = two(n, f); assert len(got) == 1 and got[0]['lat'] == 23.1001 and got[0]['step'] == want, (n, f, got)
 # a street tram stop never takes a metro entrance unless the entrance is named for it
 stt = [{'id': 'HK:tram', 'zh': '北街', 'll': (22.2800, 114.1300), 'tram': True}, {'id': 'HK:mtr', 'zh': '堅尼地城', 'll': (22.2815, 114.1300)}]
 a3 = assign([{'ref': 'A', 'name': '', 'lat': 22.2801, 'lon': 114.1300}, {'ref': 'B', 'name': '', 'lat': 22.2802, 'lon': 114.1300}], stt)
@@ -215,4 +225,9 @@ tramx = [k for k in DR['exits'] if k.startswith('HK:') and next(s for s in DR['s
          all(LK.get(l) == 'tram' for l in next(s for s in DR['stations'] if s['id'] == k)['lines'])]
 assert not tramx, ('HK tram / light rail stops with exit lists', tramx)
 assert 'GZ:地铁香雪站' not in DR['exits'] and any(len(e) > 2 for e in DR['exits']['HK:中環']), 'tram stops lose metro exits; metro stations keep their flags'
+# exit texts are plain text: no leftovers of web pages
+assert not [(k, e) for k, v in DR['exits'].items() for e in v if re.search(r'&\w+;|\u00a0|<', e[1])], 'web page leftovers in exit texts'
+# Xiangxue (Line 6) is where OpenStreetMap and its entrances have it, next to the tram stop of the same name
+xx = {s['id']: s['ll'] for s in DR['stations']}
+assert OE.metres(xx['GZ:香雪'], (23.175043, 113.495949)) < 60, xx['GZ:香雪']
 print('ok')

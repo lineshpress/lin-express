@@ -5,7 +5,7 @@ description: Ship Lin Express — build, run every test and the data check, put 
 
 # Ship Lin Express
 
-The owner uses the app on an iPhone from the live site, and also opens the claude.ai artifact. A change is done only when
+The owner uses the app on a Samsung Android phone from the live site, and also opens the claude.ai artifact. A change is done only when
 both show it. This skill does the whole release with one script and one artifact call, so nothing gets skipped.
 
 ## 0. Name it

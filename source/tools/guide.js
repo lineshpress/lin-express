@@ -45,7 +45,7 @@ P.g1=async t=>{
   p=await open(t,{go:false});await p.clock.install({time:new Date('2027-01-05T23:50:00')});await p.goto(U);await p.ready();
   const tr=async(a,z)=>{await p.evaluate(([a,z])=>{LX.pick('from',a,true);LX.pick('to',z,true)},[a,z]);await p.clock.runFor(300)},op=async()=>{await p.click('[data-guide]');await p.clock.runFor(700);return card(p)};
   await tr('GZ:体育西路','HK:銅鑼灣');s=await op();p.ok(/About 20 min on board/.test(s.clk)&&/when it leaves/.test(s.clk),'before: the ride time and the offer: '+s.clk);
-  await p.click('.gclk button');await p.clock.runFor(600);s=await card(p);p.ok(/About 20 min left/.test(s.clk)&&/about 00:10/.test(s.clk),'one tap starts it, over midnight: '+s.clk);await p.shot('clock');
+  await p.click('.gclk button');await p.clock.runFor(600);s=await card(p);p.ok(/About 20 min left/.test(s.clk)&&/about 00:10 next day/.test(s.clk),'one tap starts it, over midnight: '+s.clk);await p.shot('clock');
   await p.clock.runFor(5*60000);s=await card(p);p.ok(/About 15 min left/.test(s.clk)&&/near /.test(s.clk),'it counts by itself: '+s.clk);
   await p.click('#ox');await p.reload();await p.ready();await p.clock.runFor(300);s=await op();p.ok(s.i===0&&/About 1[45] min left/.test(s.clk),'closing the app does not lose it: '+s.clk);
   await p.clock.runFor(14*60000);s=await card(p);p.ok(/Get ready/.test(s.clk)&&/soon/.test(s.cls),'Get ready near the end: '+s.clk);await p.shot('ready');
@@ -103,7 +103,8 @@ P.g3=async t=>{
   // which names fit, worked out the plain way (every name on the map, best first): the fast drawing must choose the same
   const fit=p=>p.evaluate(()=>{const m=document.getElementById('map'),[vx,vy,vw,vh]=m.getAttribute('viewBox').split(' ').map(Number),px=vw/m.clientWidth,far=m.classList.contains('far'),fs=px*12,placed=[],n=(e,a)=>+e.getAttribute(a);
     const box=(x,y,t,f)=>{let w=0;for(const ch of t)w+=ch.charCodeAt(0)>0x2e80?f:f*.56;return [x-px*2,y-f,x+w+px*2,y+f*.3]},hit=b=>placed.some(q=>b[0]<q[2]&&b[2]>q[0]&&b[1]<q[3]&&b[3]>q[1]);
-    for(const t of m.querySelectorAll('g#route text')){const b=box(n(t,'x'),n(t,'y'),t.textContent,px*13);if(!hit(b))placed.push(b)}
+    const w=document.getElementById('mapwrap').getBoundingClientRect();for(const e of document.querySelectorAll('#mapfull,#mapwrap .zoom')){const r=e.getBoundingClientRect();if(r.width)placed.push([vx+(r.left-w.left-4)*px,vy+(r.top-w.top-4)*px,vx+(r.right-w.left+4)*px,vy+(r.bottom-w.top+4)*px])}
+    for(const t of m.querySelectorAll('g#route text:not(.hid)')){const b=box(n(t,'x'),n(t,'y'),t.textContent,px*13),l=t.getAttribute('text-anchor')==='end'?b[2]-b[0]-px*4:0;placed.push([b[0]-l,b[1],b[2]-l,b[3]])}
     for(const c of m.querySelectorAll('g#route circle')){const x=n(c,'cx'),y=n(c,'cy'),r=n(c,'r');placed.push([x-r,y-r,x+r,y+r])}
     const C=(t,c)=>t.classList.contains(c),rank=t=>(C(t,'r')?(far?4:1):0)+(C(t,'major')?2:0),out=[];
     for(const t of [...m.querySelectorAll('#net text.lbl')].sort((a,b)=>rank(b)-rank(a))){const x=n(t,'x'),y=n(t,'y');if((far&&C(t,'m'))||x>vx+vw||y<vy||y>vy+vh+fs||x<vx-vw*.6)continue;const b=box(x,y,t.textContent,C(t,'major')?fs*1.05:fs);if(!hit(b)){placed.push(b);if(x<vx+vw)out.push(t.textContent)}}return out.sort()});

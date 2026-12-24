@@ -7,8 +7,10 @@
   python3 source/tools/osm_exits.py --entrances    entrances again (step-free tags), street names from the cache, then write
 
 -> source/exits_osm.json  {station id: [[letter, side, street_zh, street_py, lat, lon], …]}
-   for stations of pack cities (pack_meta.CITIES) with at least 2 lettered exits. build_region.py turns each into
-   an exit line "south-east · 南大街 Nan Dajie". Built-in cities keep their own exit lists (exits_cache.json).
+   for every station with at least 2 lettered exits, built-in cities included. build_region.py turns each into an exit
+   line "south-east · 南大街 Nan Dajie"; the lists from Wikipedia (exits_cache.json: Hong Kong, some in Guangdong) win over these.
+-> source/exits_step.json  {station id: {letter: 1 step-free | 0 steps only}}, from the entrances' own tags. A letter with several
+   entrances is step-free when one of them is. Not rewritten from an old download without those tags.
 
 Entrances: railway=subway_entrance nodes; the exit letter comes from ref, or from the name ("咸宁路-C口").
 Streets: the nearest named road within 80 m of the entrance (Overture's monthly copy of OpenStreetMap roads).
@@ -90,8 +92,9 @@ def _key(letter):
 
 def assign(entrances, stations):
     """{station id: [{'letter', 'lat', 'lon'}, …]}: each entrance goes to the station it is named for (within 600 m),
-    else the nearest station within 350 m; one entrance per letter (the nearest to the station), letters in order"""
-    grid = {}
+    else the nearest station within 350 m; one entrance per letter (the nearest to the station), letters in order.
+    'step' speaks for every entrance with that letter: 1 when any is step-free, 0 when all have only steps, else None"""
+    grid = {}; steps = {}
     for s in stations: grid.setdefault((int(s['ll'][0] * 100), int(s['ll'][1] * 100)), []).append(s)
     out = {}
     for e in entrances:
@@ -109,9 +112,10 @@ def assign(entrances, stations):
         if not named and not cand: continue
         d, s = min(named, key=lambda c: c[0]) if named else min(cand, key=lambda c: c[0])
         if not named and d > NEAR: continue
-        out.setdefault(s['id'], {})
+        out.setdefault(s['id'], {}); steps.setdefault((s['id'], letter), []).append(e.get('step'))
         old = out[s['id']].get(letter)
         if not old or d < old[0]: out[s['id']][letter] = (d, {'letter': letter, 'lat': p[0], 'lon': p[1], 'step': e.get('step')})
+    for (sid, letter), fs in steps.items(): out[sid][letter][1]['step'] = 1 if 1 in fs else 0 if set(fs) == {0} else None
     return {k: [v[x][1] for x in sorted(v, key=_key)] for k, v in out.items()}
 
 
@@ -221,6 +225,11 @@ def stations():
             for s in D['stations'] if s.get('kind') != 'rail' and s.get('ll') and not s.get('est')]
 
 
+def has_flags():
+    """does the saved download have the step-free tags? (downloads from before Dec 2026 don't)"""
+    with open(ENT) as f: return '?wh' in f.readline()
+
+
 def step_flags():
     """{station id: {letter: 1|0}} for every station, from the cached entrance download"""
     out = {}
@@ -260,7 +269,10 @@ def main():
         ST = stations(); pts = sorted({(e['lat'], e['lon']) for v in assign(read_entrances(), ST).values() for e in v})
         fetch_streets(pts)
     if mode == '--fetch-only': return
-    sf = step_flags(); json.dump(sf, open(STEP, 'w'), ensure_ascii=False, separators=(',', ':'))
+    keep = not has_flags() and os.path.exists(STEP)
+    sf = json.load(open(STEP)) if keep else step_flags()
+    if keep: print('step-free flags: kept as they were (this download is from before the tags were asked for; run --entrances)')
+    else: json.dump(sf, open(STEP, 'w'), ensure_ascii=False, separators=(',', ':'))
     print(f'step-free flags: {sum(len(v) for v in sf.values())} exits at {len(sf)} stations '
           f'({sum(x for v in sf.values() for x in v.values())} step-free) -> source/exits_step.json')
     out = compute()
