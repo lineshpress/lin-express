@@ -74,7 +74,9 @@ One look, the owner's pick after an eye test and samples: a station sign. The de
   (`lin-easy`). They are applied before the first paint. Text size is a `zoom` on the words, never on maps or the bar.
 - Searching opens a small popup under the field, never a full-screen menu; recent trips are always in view.
 - The map can always be dragged, pinched and tapped.
-- Colours are variables, set only in the first two blocks of `looks.css`. Metro line colours come from the data (`lcss()`),
+- Themes (`lin-skin`, drawings `lin-pic`) live in `source/tools/themes.py`; "Original" is the default. Station boards (`--sign`) stay dark in every
+  theme; only the top bar has its own colour (`--head`). A new theme needs light and dark, a drawing, a name in `SETUI` and `LXSETS`, and `themes.js` ok.
+- Colours are variables, set only in the first two blocks of `looks.css` and in `themes.py`. Metro line colours come from the data (`lcss()`),
   and are lightened in dark (`lite()`); never theme them.
 - Labels must be able to grow and wrap: the app is also in Simplified Chinese, and Khmer (longer words) may follow.
 
@@ -109,7 +111,7 @@ Use the lin-express-ship skill to build, test and release — it runs all of thi
 ```bash
 python3 source/tools/build_region.py && python3 source/tools/build.py
 python3 -m http.server 8765        # from the repo root, in the background; many tests need it
-node source/tools/exits.js /tmp/shots       # any suite: test3 mob feat packs dlui updbtn maps swfirst exits notices stretch opening stepfree sign lang guide
+node source/tools/exits.js /tmp/shots       # any suite: test3 mob feat packs dlui updbtn maps swfirst exits notices stretch opening stepfree sign lang guide themes
 bash .claude/skills/lin-express-ship/scripts/suites.sh sign mob     # several side by side; no names = all of them, about 2 minutes
 python3 source/tools/test_exits_places.py   # and test_webp_maps.py, test_notices.py — print "ok"
 python3 source/tools/notices.py             # checks notices.json

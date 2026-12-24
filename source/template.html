@@ -13,7 +13,7 @@
 <link rel="icon" href="/*ICON*/">
 <script>(function(){var h=document.documentElement,ok=true;function g(k,d){try{return localStorage.getItem(k)||d}catch(e){return d}}
 try{localStorage.setItem('lin-t','1');localStorage.removeItem('lin-t')}catch(e){ok=false}
-var S={text:['s','m','l'],corners:['crisp','soft','round'],map:['behind','top','end'],line:['side','gap']};for(var k in S){var v=g('lin-'+k,'');h.dataset[k]=S[k].indexOf(v)<0?S[k][0]:v}window.LXSETS=S;try{localStorage.removeItem('lin-look')}catch(e){}
+var S={text:['s','m','l'],corners:['crisp','soft','round'],map:['behind','top','end'],line:['side','gap'],skin:['now','palace','market','porcelain','ink','cq','sz'],pic:['on','off']};for(var k in S){var v=g('lin-'+k,'');h.dataset[k]=S[k].indexOf(v)<0?S[k][0]:v}window.LXSETS=S;try{localStorage.removeItem('lin-look')}catch(e){}
 var lg=g('lin-lang','');window.LXLANGS=['en','zh'];if(window.LXLANGS.indexOf(lg)<0){lg=ok&&!g('lin-setup','')&&/^zh/i.test(navigator.language||'')?'zh':'en';if(ok&&!g('lin-setup',''))try{localStorage.setItem('lin-lang',lg)}catch(e){}}h.dataset.lang=lg;h.lang=lg==='zh'?'zh-Hans':lg;
 var t=g('lin-theme','auto');if(t==='light'||t==='dark')h.dataset.theme=t;
 var skip=false;try{skip=sessionStorage.getItem('lin-nointro')==='1';sessionStorage.removeItem('lin-nointro');if(/"dl":1/.test(sessionStorage.getItem('lin-after')||'')){h.dataset.resume='dl';setTimeout(function(){delete h.dataset.resume},4000)}}catch(e){}
@@ -22,6 +22,7 @@ else{var ix=g('lin-intro','M'),rm=window.matchMedia&&matchMedia('(prefers-reduce
 <style>
 /*FONTS*/
 /*LOOKS*/
+/*THEMES*/
 /*INTRO*/
 </style>
 </head>
@@ -39,6 +40,7 @@ function play(k){if(!/^[ABCDM]$/.test(k))return;el.classList.remove('out');delet
 el.addEventListener('click',end);window.LXintro=play;if(h.dataset.intro)play(h.dataset.intro)})()</script>
 <div id="setup"></div>
 <header><div class="top"><span class="logo" aria-hidden="true"><i></i><i></i><i></i><i></i></span><h1>Lin Express<small lang="zh">中国地铁与火车</small></h1><button type="button" class="ib" id="gear" aria-label="Settings" aria-haspopup="dialog"></button></div></header>
+<div class="scene" id="scene" aria-hidden="true"></div>
 <main>
 <div class="instbar" id="instbar" hidden></div>
 <section id="route">
@@ -204,6 +206,7 @@ el.addEventListener('click',end);window.LXintro=play;if(h.dataset.intro)play(h.d
 <div id="ovl"></div>
 <script id="data" type="application/json">/*DATA*/</script>
 <script id="lang-zh" type="application/json">/*ZH*/</script>
+<script id="scenes" type="application/json">/*SCENES*/</script>
 <script>
 /* ---------- languages: the English text is the key (source/lang/*.json, source/tools/lang.py). Anything without a translation shows in English.
    T`Ride ${n} stops`, Tk('{0} stops',n), Td(text from the data) ---------- */
@@ -240,12 +243,14 @@ const ic=(n,s=24)=>`<svg class="i" width="${s}" height="${s}" viewBox="0 0 24 24
 document.querySelectorAll('[data-ic]').forEach(b=>b.insertAdjacentHTML('afterbegin',ic(b.dataset.ic)));document.getElementById('gear').innerHTML=ic('gear');
 const SETUI=[['text',T`Text size`,[['s',16,T`Small`],['m',21,T`Medium`],['l',27,T`Large`]].map(([v,z,n])=>[v,`<span class="a" style="font-size:${z}px">A</span>${n}`])],
  ['corners',T`Corners`,[['crisp',0,T`Square`],['soft',7,T`Slight`],['round',16,T`Round`]].map(([v,r,n])=>[v,`<span class="sq" style="border-top-left-radius:${r}px"></span>${n}`])],
- ['map',T`Map`,[['behind',T`Behind the trip`],['top',T`Near the top`],['end',T`At the end`]]],['line',T`Connecting line`,[['side',T`Beside the boards`],['gap',T`Between the boards`]]]];
+ ['map',T`Map`,[['behind',T`Behind the trip`],['top',T`Near the top`],['end',T`At the end`]]],['line',T`Connecting line`,[['side',T`Beside the boards`],['gap',T`Between the boards`]]],
+ ['skin',T`Theme`,[['now',T`Original`],['palace',T`Palace walls`],['market',T`Night market`],['porcelain',T`Porcelain`],['ink',T`Ink mountains`],['cq',T`Chongqing nights`],['sz',T`Shenzhen nights`]].map(([v,n])=>[v,`<span class="sw"></span>${n}`])],
+ ['pic',T`Theme picture`,[['on',T`On`],['off',T`Off`]]]];
 const setRow=k=>{const [,t,o]=SETUI.find(x=>x[0]===k);return `<div class="op3 set${k}" role="group" aria-label="${t}"><h3>${t}</h3><div>${o.map(([v,h])=>`<button type="button" data-set="${k}" data-v="${v}" aria-pressed="${getSet(k)===v}">${h}</button>`).join('')}</div></div>`};
 const lgRow=`<div class="op3 lg" role="group" aria-label="Language 语言"><h3>${ZH?'语言 Language':'Language 语言'}</h3><div>${[['en','English'],['zh','简体中文']].map(([v,n])=>`<button type="button" data-lang-set="${v}" lang="${v==='zh'?'zh-Hans':v}" aria-pressed="${LG.on===v}">${n}</button>`).join('')}</div></div>`;
 document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-lang-set]');if(b&&!LG.set(b.dataset.langSet))toast(T`This browser can’t remember the language.`)});
 const thRow=`<div class="op3" role="group" aria-label="${T`Light or dark`}"><h3>${T`Light or dark`}</h3><div>${[['auto',T`Auto`],['light',T`Light`],['dark',T`Dark`]].map(([v,n])=>`<button type="button" data-th="${v}" aria-pressed="${v==='auto'}">${n}</button>`).join('')}</div></div>`;
-document.getElementById('sheet').innerHTML=`<div class="pt"><h2 id="sheeth">${T`Settings`}</h2><button type="button" data-done>${T`Done`}</button></div>${lgRow}${SETUI.map(x=>setRow(x[0])).join('')}${thRow}<div class="op3"><p>${T`Easy view shows one step at a time in large text.`}</p><button type="button" class="easybtn" id="easybtn" aria-pressed="false">${T`Easy view: Off`}</button></div>`;
+document.getElementById('sheet').innerHTML=`<div class="pt"><h2 id="sheeth">${T`Settings`}</h2><button type="button" data-done>${T`Done`}</button></div>${lgRow}${setRow('text')}${thRow}${['skin','pic','corners','map','line'].map(setRow).join('')}<div class="op3"><p>${T`Easy view shows one step at a time in large text.`}</p><button type="button" class="easybtn" id="easybtn" aria-pressed="false">${T`Easy view: Off`}</button></div>`;
 document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-set]');if(b)setSet(b.dataset.set,b.dataset.v)});
 document.addEventListener('lin-set',e=>document.querySelectorAll(`[data-set=${e.detail.k}]`).forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===e.detail.v)));
 const veil=document.getElementById('veil');let setFrom=null;
@@ -258,8 +263,12 @@ const TH=['auto','light','dark'];
 function setTheme(t){if(t==='auto')delete document.documentElement.dataset.theme;else document.documentElement.dataset.theme=t;
   paintBar();
   document.querySelectorAll('[data-th]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.th===t));try{localStorage.setItem('lin-theme',t)}catch(e){}}
-// the phone's own status bar takes the sign colour
-const paintBar=()=>{document.querySelector('meta[name=theme-color]').content=getComputedStyle(document.documentElement).getPropertyValue('--sign').trim()};
+// the phone's own status bar takes the colour of the top bar
+const paintBar=()=>{document.querySelector('meta[name=theme-color]').content=getComputedStyle(document.documentElement).getPropertyValue('--head').trim()};
+/* the picture of a theme (source/tools/themes.py): put in only when it is used; looks.css keeps its place */
+let SCENES=null;function drawScene(){const el=document.getElementById('scene'),k=getSet('skin');el.innerHTML='';if(k==='now'||getSet('pic')==='off')return;
+  try{SCENES=SCENES||JSON.parse(document.getElementById('scenes').textContent);el.innerHTML=SCENES[k]||''}catch(e){}}
+drawScene();document.addEventListener('lin-set',e=>{if(e.detail.k==='skin'||e.detail.k==='pic'){paintBar();drawScene()}});
 paintBar();matchMedia('(prefers-color-scheme:dark)').addEventListener('change',paintBar);
 document.querySelectorAll('[data-th]').forEach(b=>b.onclick=()=>setTheme(b.dataset.th));
 {let t0='auto';try{t0=localStorage.getItem('lin-theme')||'auto'}catch(e){}if(TH.includes(t0)&&t0!=='auto')setTheme(t0)}
@@ -1494,7 +1503,7 @@ var IOSTXT=T`On iPhone or iPad: open this page in Safari, tap the Share button (
 function installUI(){
   var box=$('instbox'),bar=$('instbar');box.innerHTML='';bar.hidden=true;
   if(standalone||!canSW)return;
-  var hide=localStorage.getItem('lin-insthide')==='1';
+  var hide=false;try{hide=localStorage.getItem('lin-insthide')==='1'}catch(e){}
   if(deferred){
     box.innerHTML='<button type="button" class="btn" id="instgo2">'+T`Install Lin Express`+'</button>';
     $('instgo2').onclick=go;
@@ -1506,7 +1515,7 @@ function installUI(){
     box.innerHTML='<p class="note">'+T`To install: open your browser menu (⋮) and choose “Install app” or “Add to Home screen”.`+' '+IOSTXT+'</p>';
   }
 }
-function dismiss(){localStorage.setItem('lin-insthide','1');$('instbar').hidden=true}
+function dismiss(){try{localStorage.setItem('lin-insthide','1')}catch(e){}$('instbar').hidden=true}
 function go(){if(!deferred)return;deferred.prompt();deferred.userChoice.finally(function(){deferred=null;installUI()})}
 window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();deferred=e;installUI()});
 window.addEventListener('appinstalled',function(){deferred=null;$('instbar').hidden=true;$('instbox').innerHTML='<p class="note">'+T`Installed. Open Lin Express from your home screen.`+'</p>'});

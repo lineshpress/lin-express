@@ -35,6 +35,8 @@ def dark(css):   # @dark{...} once in looks.css, here for "the phone is dark" an
     assert n == 1, 'looks.css needs one @dark block'
     return out
 tpl = tpl.replace('/*LOOKS*/', dark(open(src('looks.css')).read()))
+import themes
+tpl = tpl.replace('/*THEMES*/', themes.css()).replace('/*SCENES*/', json.dumps(themes.scenes(), ensure_ascii=False).replace('</', '<\\/'))
 tpl = tpl.replace('/*INTRO*/', open(src('intro.css')).read().replace('/*SEAL*/', b64('seal.png', 'image/png')))
 icon_inline = b64('icon.png', 'image/png')
 def page(inline):

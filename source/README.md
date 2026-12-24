@@ -46,6 +46,8 @@ worker's version is a hash of the app files.
 | `tools/test3.js`, `tools/mob.js`, `tools/feat.js` | Playwright checks against `source/build/lin-express.html`. Pass a folder for screenshots, e.g. `node source/tools/mob.js /tmp`. |
 | `tools/packs.js` | Region-pack checks (search → download → plan, remove, first-run setup, offline). Serve the repository root first: `python3 -m http.server 8765`. |
 | `tools/guide.js` | Checks of the guide (`g1`, `g4`), the city list (`g2`) and the smooth route map (`g3`). |
+| `tools/themes.py` | The six themes: their colours, light and dark, and the drawings under the top bar. `build.py` puts them in the page. |
+| `tools/themes.js` | Checks of the themes: choosing (`t1`), contrast and line colours (`t2`), every screen (`t3`). |
 | `tools/sign.js` | Checks of the look and every screen: settings, bar, form, answer, boards, map, guide, other tabs. `node source/tools/sign.js /tmp/shots t5` runs one part. |
 
 ## Region packs

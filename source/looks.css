@@ -7,7 +7,8 @@
  --sign:#111419;--sign2:#262b34;--sline:#3a404b;--signi:#ffffff;--signm:#c2c8d2;--field:#6fabff;--plate:#f3d03e;--platei:#14171d;
  --mapbg:#dfe3e8;--halo:#ffffff;--paper:#ffffff;--paperi:#000000;--paperm:#444444;
  --warn:#8a4f00;--warnl:#e0a000;--good:#13813d;--busy:rgba(26,115,232,.28);--shade:rgba(10,14,22,.28);--veil:rgba(5,7,10,.45);
- --lg1:#f3d03e;--lg2:#c4003a;--lg3:#00a03c;--lg4:#e0701a}
+ --lg1:#f3d03e;--lg2:#c4003a;--lg3:#00a03c;--lg4:#e0701a;
+ --head:var(--sign);--headi:var(--signi);--headm:var(--signm)}
 @dark{color-scheme:dark;--isl:initial;--isd: ;
  --page:#0c0e11;--card:#181b20;--soft:#22262d;--ink:#eceef2;--mute:#a5abb7;--line:#2f343d;--link:#8abaff;--ring:#4d97ff;
  --acc:#d3183a;--acci:#ffffff;--tint:#4b1722;--tinti:#ffb3c0;--pick:#eceef2;--picki:#14171d;
@@ -27,11 +28,11 @@ body{padding-bottom:calc(92px + env(safe-area-inset-bottom))}
 html.lock{overflow:hidden}
 svg.i{display:block;flex:none}
 /* ---------- header and floating bar ---------- */
-header{position:sticky;top:0;z-index:30;background:var(--sign);color:var(--signi);padding:env(safe-area-inset-top) max(8px,env(safe-area-inset-right)) 0 max(16px,env(safe-area-inset-left))}
+header{position:sticky;top:0;z-index:30;background:var(--head);color:var(--headi);padding:env(safe-area-inset-top) max(8px,env(safe-area-inset-right)) 0 max(16px,env(safe-area-inset-left))}
 .top{display:flex;align-items:center;gap:12px;max-width:1400px;margin:0 auto;padding:8px 0}
 .logo{display:flex;gap:4px}.logo i{width:8px;height:30px;border-radius:min(3px,var(--r));display:block}
 .logo i:nth-child(1){background:var(--lg1)}.logo i:nth-child(2){background:var(--lg2)}.logo i:nth-child(3){background:var(--lg3)}.logo i:nth-child(4){background:var(--lg4)}
-h1{flex:1;font-size:20px;line-height:1.15;margin:0;font-weight:800}h1 small{display:block;font-size:14px;font-weight:500;color:var(--signm)}
+h1{flex:1;font-size:20px;line-height:1.15;margin:0;font-weight:800}h1 small{display:block;font-size:14px;font-weight:500;color:var(--headm)}
 .ib{flex:none;width:46px;height:46px;display:grid;place-items:center;border:0;background:none;color:inherit;border-radius:var(--r);cursor:pointer;padding:0}
 nav{position:fixed;z-index:40;left:max(12px,env(safe-area-inset-left));right:max(12px,env(safe-area-inset-right));bottom:max(12px,env(safe-area-inset-bottom));max-width:560px;margin:0 auto;min-height:66px;padding:5px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));background:var(--card);border:1px solid var(--line);border-radius:var(--P);box-shadow:0 8px 24px var(--shade)}
 nav::before{content:"";position:absolute;top:5px;bottom:5px;left:5px;width:calc((100% - 10px)/5);transform:translateX(calc(var(--i,0)*100%));transition:transform .22s;background:var(--tint);border-radius:calc(var(--P) - 4px)}
@@ -39,7 +40,7 @@ nav button{position:relative;display:grid;justify-items:center;align-content:cen
 main{max-width:1400px;margin:0 auto;padding:14px max(16px,env(safe-area-inset-right)) 32px max(16px,env(safe-area-inset-left))}
 /* ---------- settings (the gear) ---------- */
 #veil{position:fixed;inset:0;z-index:80;background:var(--veil);display:flex;align-items:flex-end;justify-content:center}#veil[hidden]{display:none}
-#sheet{width:100%;max-width:560px;max-height:96%;overflow-y:auto;overscroll-behavior:contain;background:var(--card);color:var(--ink);border-radius:var(--R) var(--R) 0 0;padding:6px 16px calc(16px + env(safe-area-inset-bottom))}
+#sheet{width:100%;max-width:560px;max-height:calc(100% - 60px);overflow-y:auto;overscroll-behavior:contain;background:var(--card);color:var(--ink);border-radius:var(--R) var(--R) 0 0;padding:6px 16px calc(16px + env(safe-area-inset-bottom))}
 @media(min-width:901px){#veil{align-items:center}#sheet{border-radius:var(--R)}#sheet .setmap{display:none}}
 .pt{display:flex;justify-content:space-between;align-items:center;position:sticky;top:-6px;background:var(--card);z-index:1;padding:4px 0}.pt h2{font-size:22px;margin:0}.pt button{min-height:46px;padding:0 4px;font-weight:750;color:var(--link);background:none;border:0;cursor:pointer}
 .op3{padding:6px 0 8px;border-top:1px solid var(--line)}.op3 h3{font-size:16px;line-height:1.3;margin:0 0 6px}.op3 div{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:8px}.op3 p{margin:0 0 6px;font-size:14px;color:var(--mute)}
@@ -47,6 +48,10 @@ main{max-width:1400px;margin:0 auto;padding:14px max(16px,env(safe-area-inset-ri
 .op3.lg{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:10px}.op3.lg h3{margin:0}.op3.lg button{min-height:44px}
 .op3 .a{font-weight:800;line-height:1;height:26px;display:grid;align-items:end}.sq{width:34px;height:24px;border:3px solid currentColor;border-right:0;border-bottom:0}
 .easybtn{width:100%}
+/* themes: colours and drawings from tools/themes.py */
+.op3.setskin div{grid-auto-flow:row;grid-template-columns:repeat(auto-fill,minmax(96px,1fr))}.op3.setskin button{font-size:14px}.sw{width:38px;height:22px;border-radius:var(--r);border:1px solid var(--line)}
+.scene{height:104px;overflow:hidden;background:var(--s1)}.scene svg{display:block;width:100%;height:100%}@media(max-height:480px){.scene{height:64px}}
+:root[data-skin=now] .scene,:root[data-pic=off] .scene,:root[data-skin=now] .setpic{display:none}
 section[hidden]{display:none}
 .chips{display:inline-flex;gap:3px;flex-wrap:wrap}
 .chip{display:inline-block;font-size:12px;font-weight:700;line-height:1;padding:4px 6px;border-radius:4px;color:var(--signi);white-space:nowrap}
