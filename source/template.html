@@ -621,7 +621,7 @@ const plu=(n,w)=>Tk(n===1?`{0} ${w}`:`{0} ${w}s`,n);   // the words are listed i
 /* the answer: how long, when, changes, stops, fare */
 function answerHTML(tr){const t0=startMin(tr),m=Math.max(1,Math.round(tr.t)),h=Math.floor(m/60),arr=tv.mode==='arr',rail=railLegs(tr).length>0,lo=tv.loose;
   const st=tr.legs.filter(l=>l.line&&!isRail(LN[l.line])).reduce((s,l)=>s+l.idx.length-1,0),f=fareShort(fareText(tr,true)),sep=T`, `;
-  const sub=[arr?T`to arrive by ${esc(whenT)}, with ${spare(tr)} min spare`:tv.mode==='dep'?T`Leave at ${clkd(t0)}`:'',[tr.xf?plu(tr.xf,'change'):tr.legs.some(l=>l.line)?T`No changes`:'',st&&!rail?plu(st,'stop'):'',f].filter(Boolean).join(sep)].filter(Boolean);
+  const sub=[arr?T`to arrive by ${esc(whenT)}, with ${spare(tr)} min spare`:tv.mode==='dep'?T`Leave at ${clkd(t0)}`+(plan&&whenMode==='now'?` <button type="button" data-now>${T`Leave now`}</button>`:''):'',[tr.xf?plu(tr.xf,'change'):tr.legs.some(l=>l.line)?T`No changes`:'',st&&!rail?plu(st,'stop'):'',f].filter(Boolean).join(sep)].filter(Boolean);
   return `<div class="an${h?' lg':''}"><b>${h?`${h}<small>${T`h`}</small>${m%60?` ${m%60}<small>${T`min`}</small>`:''}`:`${m}<small>${T`min`}</small>`}</b><p><strong>${arr?T`Leave by ${clkd(t0)}`:lo==='arr'?T`Leave by ${clkd(t0)} or earlier`:lo==='dep'?T`Arrive ${clkd(t0+tr.t)} or later`:lo?T`Leave now, arrive ${clkd(t0+tr.t)}`:T`Arrive ${clkd(t0+tr.t)}`}</strong>${sub.join('<br>')}</p></div>`}
 /* the trip as a line diagram: a coloured piece per ride, its line number, a dot per stop, a ring where you change.
    Sizes are worked out for the narrowest case (a 360px phone with large text); rides that can't fit become a row of badges. */
@@ -824,7 +824,8 @@ function drawClock(){let say='';document.querySelectorAll('#gsw [data-clk]').for
   el.dataset.v=st;el.className='gclk on '+st;const B=el.querySelector('b'),S=el.querySelector('small');if(B.innerHTML!==b)B.innerHTML=b;if(S.innerHTML!==t)S.innerHTML=t;el.querySelector('i').style.width=Math.min(100,Math.max(2,gone/s.t*100))+'%'});
   const sr=document.getElementById('gsay');if(say&&sr)sr.innerHTML=say}
 // it opens at the ride whose clock runs (a few minutes after its end: at what comes next), or at the start
-function openGuide(at=-1){gC=guideCards();let r=gC.findIndex(c=>clockOn(c.s));if(r>=0&&gC[r+1]&&(Date.now()-clock.t)/60000>gC[r].s.t+5)r++;gAt=gC[at]?at:Math.max(0,r);drawGuide();document.getElementById('ox').focus({preventScroll:true})}
+function openGuide(at=-1){if(at<0&&plan&&planDone.has(planAt)){planDone.forEach(i=>{if(i>=planAt)planDone.delete(i)});store();render(true)}   // taken again: no longer finished
+  gC=guideCards();let r=gC.findIndex(c=>clockOn(c.s));if(r>=0&&gC[r+1]&&(Date.now()-clock.t)/60000>gC[r].s.t+5)r++;gAt=gC[at]?at:Math.max(0,r);drawGuide();document.getElementById('ox').focus({preventScroll:true})}
 function drawGuide(){const o=document.getElementById('ovl'),n=tripSt.steps.length;
   const tabs=gC.map((c,i)=>{const s=c.s,L=isRide(s)?LN[s.line]:null;return `<button type="button" data-gt="${i}" style="${L?lcss(L.color):'--c:var(--plate);--on:var(--platei)'}" aria-label="${L?esc(lnm(L)):s.k==='arrive'?T`Exit`:esc(sayText(s))}">${L?lineIc(L,22)||esc(short(L)):s.k==='arrive'?T`Exit`:ic('pin',20)}</button>`}).join('');
   o.innerHTML=`<div class="ovl guide" role="dialog" aria-modal="true" aria-label="${T`Guide`}"><div class="gbar"><button type="button" class="ib" id="ox" aria-label="${T`Close the guide`}">${ic('x')}</button><div class="gtabs">${tabs}</div></div><p class="sr" id="gsay" aria-live="assertive"></p>
@@ -938,8 +939,10 @@ function usePlan(A){const ids=A.map(p=>p.id);let k=0;while(k<ids.length&&ids[k]=
     L.t0=known||dep?t:now;L.loose=known?'':dep?'dep':'now';L.mode=known&&(dep||i>i0)?'dep':'now';if(L.tr)t+=L.tr.t;if(!L.tr||!L.b.stay)known=false;else t+=L.b.stay})}
 const viewOf=i=>{const L=plan[i];return {from:L.a.id,to:L.b.id,pf:L.a.place,pt:L.b.place,mode:L.mode,t0:L.t0,loose:L.loose}};
 const planLegs=()=>plan.flatMap((L,q)=>L.tr?L.tr.legs.map(l=>({...l,q})):[]);
-function goTrip(i,top){planAt=i;boardOn=listOn=false;eIdx=0;store();render();if(top)scrollTo(0,0)}
-function tripDone(){closeOvl();if(!plan)return;planDone.add(planAt);goTrip(Math.min(planAt+1,plan.length-1),true)}
+function goTrip(i,top){planAt=i;boardOn=listOn=false;eIdx=0;store();render();if(top){scrollTo(0,0);foldE.querySelector('[aria-current]')?.focus({preventScroll:true})}}
+// finished: the guide got to its end, or a later trip starts now. Looking through the trips finishes nothing. What lies before a finished trip is finished too
+const doneTo=n=>{for(let i=0;i<n;i++)planDone.add(i)};
+function tripDone(){closeOvl();if(!plan)return;doneTo(planAt+1);goTrip(Math.min(planAt+1,plan.length-1),true)}
 /* the search box folds to what matters now: the line with its numbers, where this trip goes, the list and one more stop */
 const nmOf=p=>p.place?`${esc(p.place.en)} <span class="zh">${esc(p.place.zh)}</span>`:sname(ST[p.id]),nm1=p=>p.place?ZH?p.place.zh||p.place.en:p.place.en:one(ST[p.id]);
 const stopsN=n=>ZH?`途经${n}处`:plu(n,'stop'),rides=L=>L.tr?L.tr.legs.filter(l=>l.line):[];
@@ -969,15 +972,15 @@ function nextHTML(){const li=(i,h,r,c='')=>`<section class="next${c}"><i aria-hi
   return li(full?'swap':'plus',T`Where next?`,(full?'':`<button type="button" class="btn ghost" data-more>${T`Choose a place`}</button>`)+(!back?'':n<2?b('data-turn',T`Back to ${esc(nm1(A[0]))}`):b('data-ask aria-expanded="false" aria-haspopup="true"',T`Go back`)+'<div class="askp" hidden></div>'))}
 const askE=()=>resE.querySelector('.askp'),askOpen=()=>{const p=askE();return !!p&&!p.hidden};
 function closeAsk(back){const p=askE();if(!p||p.hidden)return;p.hidden=true;const b=resE.querySelector('[data-ask]');b.setAttribute('aria-expanded','false');if(back)b.focus({preventScroll:true})}
-function openAsk(){const p=askE(),A=pts().filter(p=>p.id),n=A.length-1,tr=altsOf(A[n].id,A[0].id)[0],rv=A.slice(1).reduce((s,b,i)=>{const t=b.id!==A[i].id&&altsOf(b.id,A[i].id)[0];return s+(t?t.t:0)},0);
-  p.innerHTML=`<button type="button" data-turn><b>${T`Straight to ${esc(nm1(A[0]))}`}</b><small>${[plu(1,'trip'),tr?fmt(tr.t):T`No route found`].join(T`, `)}</small></button><button type="button" data-rev><b>${T`Same stops in reverse`}</b><small>${plu(n,'trip')}${T`, `}${T`about ${fmt(rv)}`}</small></button>`;
+function openAsk(){const p=askE(),A=pts().filter(p=>p.id),n=A.length-1,tr=altsOf(A[n].id,A[0].id)[0],rv=A.slice(1).reduce((s,b,i)=>s+(b.id===A[i].id?0:(altsOf(b.id,A[i].id)[0]||{t:NaN}).t),0);
+  p.innerHTML=`<button type="button" data-turn><b>${T`Straight to ${esc(nm1(A[0]))}`}</b><small>${[plu(1,'trip'),tr?fmt(tr.t):T`No route found`].join(T`, `)}</small></button><button type="button" data-rev><b>${T`Same stops in reverse`}</b><small>${plu(n,'trip')}${rv?T`, `+T`about ${fmt(rv)}`:''}</small></button>`;
   p.hidden=false;resE.querySelector('[data-ask]').setAttribute('aria-expanded','true');const r=p.getBoundingClientRect();if(r.top<barEnd()+8)scrollBy(0,r.top-barEnd()-8);p.firstChild.focus({preventScroll:true})}
 const noStay=p=>({id:p.id,place:p.place});
 function turnBack(all){const A=pts().filter(p=>p.id),n=A.length-1;newTrip(all?A.reverse():[noStay(A[n]),noStay(A[0])]);scrollTo(0,0);if(!all&&n>1)toast(T`Your ${n} trips are saved under Recent`)}
 document.addEventListener('pointerdown',e=>{if(askOpen()&&!e.target.closest('.askp,[data-ask]'))closeAsk()});
-document.addEventListener('keydown',e=>{if(e.key==='Escape'&&askOpen()&&!e.defaultPrevented){e.preventDefault();closeAsk(true)}else if(e.key==='Escape'&&plan&&listOn&&!e.defaultPrevented&&!LAYERS.slice(0,-1).some(l=>l[0]())){e.preventDefault();closeList()}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&askOpen()&&!e.defaultPrevented){e.preventDefault();closeAsk(true)}else if(e.key==='Escape'&&plan&&listOn&&curTab==='route'&&!e.defaultPrevented&&!LAYERS.slice(0,-1).some(l=>l[0]())){e.preventDefault();closeList()}});
 document.getElementById('res').addEventListener('click',e=>{const t=q=>e.target.closest(q);let b;
-  if(b=t('[data-row]'))goTrip(+b.dataset.row,true);else if(t('[data-go-trip]')){planDone.add(planAt);goTrip(planAt+1,true)}else if(t('[data-more]'))addEnd();
+  if(b=t('[data-row]'))goTrip(+b.dataset.row,true);else if(t('[data-go-trip]'))goTrip(planAt+1,true);else if(t('[data-now]')){doneTo(planAt);store();render(true);foldE.querySelector('[aria-current]')?.focus({preventScroll:true})}else if(t('[data-more]'))addEnd();
   else if(t('[data-turn]'))turnBack();else if(t('[data-rev]'))turnBack(true);else if(t('[data-ask]')){if(askOpen())closeAsk(true);else openAsk()}});
 document.getElementById('res').addEventListener('change',e=>{if(!e.target.matches('[data-stay]'))return;selStay[FS[planAt+1]]=+e.target.value;store();keepView(()=>render(true));resE.querySelector('[data-stay]')?.focus({preventScroll:true})});
 let lastKey='';
@@ -1153,7 +1156,7 @@ const fEl=f=>document.getElementById(f),bot=document.querySelector('.bot');
 const nmHTML=f=>{const s=ST[sel[f]],p=selPlace[f];return !s?'':p?`${esc(p.en)} <span class="zh">${esc(p.zh)}</span> <small>${esc(rone(s))}</small>`:`${esc(rname(s))} <span class="zh">${esc(rzh(s))}</span>`};
 const nmText=f=>{const s=ST[sel[f]],p=selPlace[f];return !s?'':p?`${ZH?p.zh||p.en:p.en} (${rone(s)})`:`${rname(s)} ${rzh(s)}`};
 const clrTxt=f=>FS.length>2?sel[f]?T`Remove ${one(ST[sel[f]])}`:T`Remove this stop`:f==='from'?T`Clear from`:T`Clear to`;
-function fillField(f){const e=fEl(f).parentElement;fEl(f).value=nmText(f);e.querySelector('.nm').innerHTML=nmHTML(f);if(edit!==f)e.querySelector('.clr').setAttribute('aria-label',clrTxt(f))}
+function fillField(f){const e=fEl(f).parentElement;if(edit!==f)fEl(f).value=nmText(f);e.querySelector('.nm').innerHTML=nmHTML(f);if(edit!==f)e.querySelector('.clr').setAttribute('aria-label',clrTxt(f))}
 const sug=()=>bot.querySelector('.sug');
 // The popup sits under the recents; once something is typed it moves up to right under the field, so the results get the room.
 // It stays above the phone's keyboard and the bar. Where that leaves too little, the page moves up (only on opening, typing or the keyboard coming up).
@@ -1174,7 +1177,11 @@ function openField(f){if(edit===f)return;if(edit)closeField();edit=f;const inp=f
   b.addEventListener('click',e=>{if(e.detail===0&&document.activeElement===document.body)(sug()?.querySelector('button')||inp.parentElement.querySelector('.clr')).focus({preventScroll:true})})}
 function closeField(restore=true){if(!edit)return;const f=edit,inp=fEl(f);edit=null;sug()?.remove();inp.parentElement.classList.remove('on');inp.parentElement.querySelector('.clr').setAttribute('aria-label',clrTxt(f));
   if(restore)fillField(f);if(document.activeElement===inp)inp.blur();
-  if(FS.length>2&&!sel[f]){const a=pts();a.splice(FS.indexOf(f),1);setPts(a);listOn=listWas;adding=false;render()}}   // a stop nobody chose: it goes, and what was open before comes back
+  if(FS.length>2&&!sel[f]){adding=false;if(tapping)late=()=>dropEmpty(f);else dropEmpty(f)}}
+// a stop nobody chose: it goes, and what was open before comes back. During a tap it waits for the click: the rows below move up, and the finger would hit something else
+let tapping=0,late=null;const tapEnd=()=>{clearTimeout(tapping);tapping=0;const f=late;late=null;if(f)f()};
+function dropEmpty(f){const i=FS.indexOf(f),g=edit?FS.indexOf(edit):-1;if(i<0||g===i||sel[f])return;const a=pts();a.splice(i,1);setPts(a);
+  if(g>=0&&!edit)fEl(FS[g>i?g-1:g]).focus();listOn=edit?FS.length>2:listWas;render()}
 /* nothing typed yet: saved places, nearest station, save a place */
 function sugHome(){const b=sug(),fs=favs.filter(f=>ST[f.id]);if(!b)return;delete b.dataset.none;b.removeAttribute('role');
   b.innerHTML=`<div id="favs">${fs.map((f,i)=>`<button type="button" data-f="${i}">${ic('star',20)}<span class="nm"><b>${esc(favL(f.label))}</b><small>${esc(rname(ST[f.id]))} ${esc(rzh(ST[f.id]))}</small></span></button>`).join('')}<button type="button" class="lk" id="near">${ic('pin',20)}<span class="nm">${T`Nearest station to me`}</span></button><button type="button" class="lk" id="fadd">${ic('plus',20)}<span class="nm">${T`Save a place`}</span></button>${favs.length?`<button type="button" class="lk" id="fedit">${ic('pen',20)}<span class="nm">${T`Edit saved places`}</span></button>`:''}</div><div id="favpanel"></div>`;
@@ -1203,8 +1210,9 @@ function setupField(f){
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&edit){e.preventDefault();closeField()}});
 const away=e=>{if(edit&&e.target.closest&&!e.target.closest('.sug')&&!fEl(edit).parentElement.contains(e.target))closeField()};
 // a tap closes it, a drag doesn't: scrolling the page must not lose what was typed
-let down=null;document.addEventListener('pointerdown',e=>{down={x:e.clientX,y:e.clientY,target:e.target,edit}});
-document.addEventListener('pointerup',e=>{if(down&&down.edit&&down.edit===edit&&Math.hypot(e.clientX-down.x,e.clientY-down.y)<10)away(down)});document.addEventListener('focusin',away);
+let down=null;document.addEventListener('pointerdown',e=>{tapEnd();tapping=setTimeout(tapEnd,5000);down={x:e.clientX,y:e.clientY,target:e.target,edit}});
+document.addEventListener('click',tapEnd,true);document.addEventListener('pointercancel',tapEnd);
+document.addEventListener('pointerup',e=>{if(down&&down.edit&&down.edit===edit&&Math.hypot(e.clientX-down.x,e.clientY-down.y)<10)away(down);clearTimeout(tapping);tapping=setTimeout(tapEnd,350)});   // a tap without a clickdocument.addEventListener('focusin',away);
 document.addEventListener('keydown',e=>{if(edit&&e.key==='Tab'&&e.shiftKey&&document.activeElement===sug()?.querySelector('button,a[href]')){e.preventDefault();fEl(edit).focus()}});
 /* the places of a trip: From, up to six stops, To. FS: their fields, in order. pts() and setPts() read and write all of them;
    sel (stations), selPlace (what was chosen there) and selStay (minutes) hold them by field */
@@ -1225,12 +1233,13 @@ function pick(f,id,silent,place){if(!FS.includes(f))return;const end=adding&&edi
   if(f==='from'&&!sel.to&&!silent)document.getElementById('to').focus();
 }
 // a place that is found later (the nearest station, a city that has to be downloaded): the empty field for it is gone by then
-const wantAt=f=>({i:FS.indexOf(f),add:FS.length>2&&!sel[f],end:adding});
+const keyNow=()=>pts().map(p=>p.id).filter(Boolean).join('>'),wantAt=f=>({i:FS.indexOf(f),add:FS.length>2&&!sel[f],end:adding,k:keyNow(),n:FS.length});   // k, n: the trip it was for
 function putAt(w,id,place){const a=pts(),i=Math.min(w.i,a.length-(w.add?0:1)),p={id,place:place||null};document.getElementById('nearmsg').textContent='';
+  if(w.k!=null&&(w.add?w.k!==keyNow():w.n!==FS.length))return;   // another trip is open by now
   if(w.add){if(a.length>=MAXP)return;a.splice(i,0,p);listOn=!w.end}else a[i]=p;setPts(a);
   if(w.end){boardOn=false;planAt=FS.length-2;planIds=pts().map(p=>p.id)}again()}
 // a whole new trip: recents, swap, popular trips, a link, the way back
-function newTrip(a){closeField(false);setPts(a);document.getElementById('nearmsg').textContent='';listOn=boardOn=false;planAt=0;planDone.clear();planIds=[];again()}
+function newTrip(a){fresh=true;closeField(false);setPts(a);document.getElementById('nearmsg').textContent='';listOn=boardOn=false;planAt=0;planDone.clear();planIds=[];again();fresh=false}
 const setTrip=(a,b,pa=null,pb=null)=>newTrip([{id:a,place:pa},{id:b,place:pb}]);
 // one more place: before the last one (id: known already), or as the new end
 function addStop(id){const a=pts();if(a.length>=MAXP)return;if(!a[0].id||!a[a.length-1].id){toast(T`Choose From and To first`);return}
@@ -1327,7 +1336,7 @@ function closeSetup(){suAgain=false;delete document.documentElement.dataset.setu
 document.getElementById('resetup').onclick=()=>{suAgain=true;openSetup()};document.getElementById('opset').onclick=openSettings;
 if(document.documentElement.dataset.setup)openSetup();
 /* ---------- persistence ---------- */
-let recent=[],lastR='';   // recent: [from, to, [the stops between]]. lastR: what this trip was called there before the last change
+let recent=[],lastR='',fresh=false;   // fresh: another trip is opened, not this one changed. recent: [from, to, [the stops between]]. lastR: what this trip was called there before the last change
 const idsOf=r=>[r[0],...(r[2]||[]),r[1]],keyR=r=>r?idsOf(r).join('>'):'';
 const cleanR=r=>{if(!Array.isArray(r)||typeof r[0]!=='string'||typeof r[1]!=='string')return null;const v=(Array.isArray(r[2])?r[2]:[]).filter(x=>typeof x==='string').slice(0,MAXP-2);return v.length?[r[0],r[1],v]:r[0]!==r[1]?[r[0],r[1]]:null};
 // what is on the screen now, so that a restart brings it back. Older versions read from, to and the first two of each recent trip
@@ -1336,15 +1345,17 @@ function store(){const A=pts().filter(p=>p.id),n=A.length-1,two=FS.length<3||n<1
 function save(){const A=pts().filter(p=>p.id).map(p=>p.id),n=A.length-1;
   if(n>1||n===1&&A[0]!==A[1]){const r=n>1?[A[0],A[n],A.slice(1,-1)]:[A[0],A[1]],k=keyR(r),part=o=>{let i=0;const q=idsOf(o);for(const x of A)if(q[i]===x)i++;return q[0]===A[0]&&i===q.length};
     // the last one makes room for its longer version, and for a new order while the list is open
-    const l=recent[0],old=l&&(part(l)||listOn&&keyR(l)===lastR)?recent.slice(1):recent;recent=[r,...old.filter(o=>keyR(o)!==k)].slice(0,4);lastR=k}
+    const l=recent[0],old=l&&!fresh&&(part(l)||listOn&&keyR(l)===lastR)?recent.slice(1):recent;recent=[r,...old.filter(o=>keyR(o)!==k)].slice(0,4);lastR=k}
   store();if(sel.from&&sel.from!==tripFrom){tripFrom=sel.from;tripCity(sel.from)}showRecent()}
 function showRecent(){const el=document.getElementById('recent'),cur=pts().filter(p=>p.id).map(p=>p.id).join('>'),rs=recent.filter(r=>idsOf(r).every(x=>ST[x])&&keyR(r)!==cur);
   if(sharedK!==cur)hideShared();
   el.innerHTML=rs.length?`<span>${T`Recent`}</span>`+rs.map((r,i)=>`<button type="button" data-r="${i}">${esc(one(ST[r[0]]))} → ${r[2]?stopsN(r[2].length)+' → ':''}${esc(one(ST[r[1]]))}</button>`).join(''):'';
   el.querySelectorAll('[data-r]').forEach(b=>b.onclick=()=>newTrip(idsOf(rs[+b.dataset.r]).map(id=>({id}))))}
 // after a restart: the plan as it was. A stop whose city is gone is left out, and the plan starts again
-function loadPlan(s,from,to){const v=(Array.isArray(s.via)?s.via:[]).map((id,i)=>({id,stay:STAYS.includes((s.stay||[])[i])?s.stay[i]:0})),ok=v.filter(p=>typeof p.id==='string'&&ST[p.id]).slice(0,MAXP-2);
-  setPts([{id:from},...ok,{id:to}]);if(!ok.length||ok.length!==v.length||from!==s.from||to!==s.to)return;
+// (s.via: older versions have none)
+const leftOf=s=>{const v=Array.isArray(s.via)?s.via:[],a=v.length?[s.from,...v,s.to].filter(id=>typeof id==='string'&&ST[id]):[];return a.length>1&&(a.length>2||a[0]!==a[1])?a:null};
+function loadPlan(s,from,to){const L=leftOf(s);if(!L)return setPts([{id:from},{id:to}]);const v=(Array.isArray(s.via)?s.via:[]).map((id,i)=>({id,stay:STAYS.includes((s.stay||[])[i])?s.stay[i]:0})),ok=v.filter(p=>typeof p.id==='string'&&ST[p.id]).slice(0,MAXP-2);
+  if(L.length!==v.length+2)return setPts(L.slice(0,MAXP).map(id=>({id})));setPts([{id:from},...ok,{id:to}]);if(!ok.length||ok.length!==v.length)return;
   planIds=pts().map(p=>p.id);const n=planIds.length-1;planAt=Number.isInteger(s.at)&&s.at>=0&&s.at<n?s.at:0;(Array.isArray(s.done)?s.done:[]).forEach(i=>{if(Number.isInteger(i)&&i>=0&&i<n)planDone.add(i)})}
 /* ---------- a trip as a link: #GZ.Tiyu-Xilu_GZ.Canton-Tower. The city's code, then the English name in letters only, so that every chat app keeps it whole ---------- */
 const SITE='https://lineshpress.github.io/lin-express/',nameL=en=>en.normalize('NFD').replace(/[^A-Za-z0-9 ]/g,'').trim().replace(/ +/g,'-'),isLink=h=>/^[A-Za-z]{1,6}\./.test(h);
@@ -1352,7 +1363,7 @@ let LKS=null;const linkIds=()=>{if(!LKS){LKS={};for(const s of D.stations){const
 // two stations with one name in a city (Xiaogang in Guangzhou): the line is added
 const linkOf=ids=>SITE+'#'+ids.map(id=>{const k=id.split(':')[0]+'.'+nameL(ST[id].en),same=linkIds()[k];return same.length>1?k+'.'+ST[id].lines[0]:k}).join('_');
 // the places of a link: {id}, or {miss: the download it is in, en, zh}. null: not a trip this app knows
-function readLink(h){try{h=decodeURIComponent(h)}catch(e){}const q=h.replace(/[^\w-]+$/,'').split('_');if(q.length<2||q.length>MAXP)return null;
+function readLink(h){try{h=decodeURIComponent(h)}catch(e){}const q=(h.match(/^[\w.-]*/)[0]).replace(/[^A-Za-z0-9]+$/,'').split('_');if(q.length<2||q.length>MAXP)return null;
   const out=q.map(k=>{const [c,n,l]=k.split('.');if(!c||!n)return null;const ids=linkIds()[c+'.'+n];if(ids)return {id:ids.find(id=>ST[id].lines.includes(l))||ids[0]};
     for(const p of c==='R'?['CNR',...Object.keys(PKX.cities)]:[c]){if(HAVE[p]||!PKX.cities[p]&&!PKX.rail[p])continue;
       for(const x of String((PKX.names||{})[p]||'').split('|')){const [en,zh]=x.split('~'),e=c==='R'?en.replace(/ railway station$/,''):en;if(e&&nameL(e)===n)return {miss:p,en,zh}}}
@@ -1360,11 +1371,12 @@ function readLink(h){try{h=decodeURIComponent(h)}catch(e){}const q=h.replace(/[^
 const sharedE=document.getElementById('shared');let sharedK='';
 function hideShared(){sharedE.hidden=true;sharedE.innerHTML='';sharedK=''}
 const isNew=()=>{try{return !localStorage.getItem('lin-setup')&&localStorage.getItem('lin-lang')!==null}catch(e){return false}};   // nothing can be kept on this phone: no set-up either
-function openLink(h){const q=readLink(h);history.replaceState(null,'',location.pathname+location.search);if(hE.dataset.setup)closeSetup();for(let i=0;i<12&&anyOpen();i++)LAYERS.find(l=>l[0]())[1]();
+function openLink(h){const q=readLink(h);ovlBack=null;history.replaceState(null,'',location.pathname+location.search);if(hE.dataset.setup)closeSetup();for(let i=0;i<12&&anyOpen();i++)LAYERS.find(l=>l[0]())[1]();
   switchTab('route');scrollTo(0,0);if(!q){toast(T`This link doesn’t name a trip this app knows. Ask for it again, or update the app.`);if(isNew())openSetup();return}
   if(q.some(x=>x.miss))return linkGet(q,h);
-  const had=recent.length>0;newTrip(q.map(x=>({id:x.id})));sharedK=q.map(x=>x.id).join('>');
-  sharedE.innerHTML=`<div><b>${T`A friend shared this trip`}</b>${isNew()?`<p>${T`Lin Express shows you the way in the metro, even with no signal.`}</p><button type="button" class="btn" data-su>${T`Set up the app`}</button>`:had&&recent.length>1?`<p>${T`Your own last trip is still under Recent.`}</p>`:''}</div><button type="button" class="x" aria-label="${T`Close`}">${ic('x',20)}</button>`;
+  const was=pts().filter(p=>p.id).map(p=>p.id).join('>'),now=q.map(x=>x.id).join('>');if(was===now){again();if(!isNew())return}   // the same link again: the day goes on where it was
+  else newTrip(q.map(x=>({id:x.id})));sharedK=now;
+  sharedE.innerHTML=`<div><b>${T`A friend shared this trip`}</b>${isNew()?`<p>${T`Lin Express shows you the way in the metro, even with no signal.`}</p><button type="button" class="btn" data-su>${T`Set up the app`}</button>`:was!==now&&recent.some(r=>keyR(r)===was)?`<p>${T`Your own last trip is still under Recent.`}</p>`:''}</div><button type="button" class="x" aria-label="${T`Close`}">${ic('x',20)}</button>`;
   sharedE.hidden=false;sharedE.querySelector('.x').onclick=hideShared;const s=sharedE.querySelector('[data-su]');if(s)s.onclick=()=>{hideShared();suAgain=true;openSetup()}}
 // the trip is in a city that isn't downloaded: say so, name the trip, and open it after the download
 function linkGet(q,h){const o=document.getElementById('ovl'),R0=PKX.rail.CNR,need=[...new Set(q.map(x=>x.miss).filter(Boolean))],cs=[...new Set(q.map(x=>x.miss||ST[x.id].city))],m=PKX.cities[need[0]];
@@ -1785,7 +1797,7 @@ window.addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(tabs
    Back; browsers without it (Safari) work as before. On a touch screen a Help page and another tab count too: Back leads to Route, and from there out. */
 const onPhone=()=>matchMedia('(pointer:coarse)').matches||/Android/.test(navigator.userAgent),hmenuE=document.getElementById('hmenu'),
   LAYERS=[[()=>suAgain,closeSetup],[()=>cpop,()=>closeCity(true)],[()=>pop,closePop],[()=>!npop.hidden,closeNewsPop],[()=>!themes.hidden,closeThemes],[()=>!npage.hidden,backPage],[()=>document.getElementById('ovl').firstChild,closeOvl],
-    [()=>!veil.hidden,closeSettings],[()=>edit,()=>closeField()],[isFull,()=>fullMap(false)],[askOpen,()=>closeAsk(true)],[()=>plan&&listOn,()=>closeList()]],
+    [()=>!veil.hidden,closeSettings],[()=>edit,()=>closeField()],[isFull,()=>fullMap(false)],[askOpen,()=>closeAsk(true)],[()=>plan&&listOn&&curTab==='route',()=>closeList()]],
   BACKTO=[[()=>onPhone()&&curTab==='help'&&hmenuE.hidden,()=>openHelp(null)],[()=>onPhone()&&curTab!=='route',()=>switchTab('route')]],
   anyOpen=()=>LAYERS.some(l=>l[0]());
 // a line opened while the app was in the background: start again with it, unless that would lose something: a page, a ride, a download, a choice
@@ -1802,7 +1814,7 @@ let saved={};try{saved=JSON.parse(localStorage.getItem('gzsz-metro')||'{}')||{}}
 recent=(Array.isArray(saved.recent)?saved.recent:[]).map(cleanR).filter(Boolean);
 if(saved.mode==='few'){mode='few';showWay()}
 renderLines();
-const f0=ST[saved.from]?saved.from:'GZ:体育西路',t0=ST[saved.to]?saved.to:'SZ:福田';
+const L0=leftOf(saved),f0=L0?L0[0]:ST[saved.from]?saved.from:'GZ:体育西路',t0=L0?L0[L0.length-1]:ST[saved.to]?saved.to:'SZ:福田';
 build();setArea(areaOf([f0]));
 tripFrom=f0;loadPlan(saved,f0,t0);
 try{const f=JSON.parse(localStorage.getItem('lin-favs')||'[]');favs=Array.isArray(f)?f.filter(x=>x&&typeof x.id==='string'&&typeof x.label==='string'):[]}catch(e){}
@@ -1812,7 +1824,7 @@ const h0=location.hash.slice(1);if(tabs.includes(h0))switchTab(h0);else if(isLin
 {let af=null;try{af=JSON.parse(sessionStorage.getItem('lin-after')||'null');sessionStorage.removeItem('lin-after')}catch(e){}
  if(af){const got=(af.got||[]).filter(id=>HAVE[id]);if(got.length)toast(T`Downloaded: ${got.map(pkName).join(T`, `)}`);else if(af.rm)toast(T`Removed ${pkName(af.rm)}`);
   if(af.link)openLink(af.link);
-  if(af.f&&af.q){const r=search(af.q).filter(x=>!x.pack);if(r[0])putAt(af.w||{i:af.f==='from'?0:FS.length-1},r[0].id,r[0].place)}
+  if(af.f&&af.q&&!isLink(h0)){const r=search(af.q).filter(x=>!x.pack);if(r[0])putAt(af.w||{i:af.f==='from'?0:FS.length-1},r[0].id,r[0].place)}
   if(af.dl){switchTab('help');openHelp('dl');const id=(af.got||[])[0]||af.rm,pv=id&&PKX.cities[id]&&PKX.cities[id].prov,
      g=pv?document.querySelector(`.dlpv[data-g="${pv}"]`):id?document.querySelector(`[data-rm="${id}"],[data-dl="${id}"]`):null;
      if(g){if(g.matches('details'))g.open=true;g.scrollIntoView({block:'center'})}}}}

@@ -369,6 +369,7 @@ main>section>h2,#hmenu h2,.hsec h2{font-size:26px;line-height:1.15;font-weight:8
 .bw{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:12px;align-items:center;width:100%;min-height:58px;padding:7px 14px;border:0;border-top:1px solid var(--sline);background:none;color:inherit;text-align:left;cursor:pointer}.bh+.bw{border-top:0}.bw.cu{background:var(--sign2)}.bw:focus-visible{outline-offset:-3px}
 .bw .n{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;border:2px solid var(--signm);font-size:15px;font-weight:800;box-sizing:border-box}.bw.cu .n{background:var(--signi);border-color:var(--signi);color:var(--sign)}.bw.ok:not(.cu){color:var(--signm)}
 .bw .w b{display:block;font-size:17px;line-height:1.25;font-weight:750}.bw .w .zh{display:inline-block}.bw small{font-size:14px;color:var(--signm)}.ls{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px;max-width:104px}.lb{display:grid;place-items:center;min-width:26px;height:26px;padding:0 5px;box-sizing:border-box;border-radius:min(7px,var(--R));background:var(--c);color:var(--on);font-size:14px;font-weight:800;line-height:1}
+.an [data-now]{margin:-12px 0 -12px 6px;padding:12px 0 12px 4px;border:0;background:none;color:var(--link);font:inherit;font-weight:700;cursor:pointer}
 .brd~.tools{margin-top:18px}.plan:is([data-mp=top],[data-mp=end],[data-mp=off]) .res>.brd{margin-top:16px}.pin text{font-size:14px;font-weight:800}
 .pop [data-ps]{flex:1 1 100%;order:3}
 /* ---------- emergency numbers, above the topics of Help ---------- */
