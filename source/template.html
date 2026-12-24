@@ -405,29 +405,33 @@ for(const l of D.lines){const n=l.st.length;
   for(let i=0;i<n;i++){const j=i+1<n?i+1:(l.loop?0:-1);if(j<0)continue;const t=hopT(l,l.st[i],l.st[j]);
     G.adj[l.id+'|'+i].push([l.id+'|'+j,t,'r']);G.adj[l.id+'|'+j].push([l.id+'|'+i,t,'r'])}}
 for(const sid in G.at){const ks=G.at[sid];for(const a of ks)for(const b of ks){const la=G.ln[a],lb=G.ln[b];if(la===lb)continue;G.adj[a].push([b,isRail(lb)?RAILX+waitOf(lb):XFER,'x'])}}
-D.links.forEach((L,li)=>{const [A,B,m]=L;for(const [X,Y] of [[A,B],[B,A]])for(const a of G.at[X]||[])for(const b of G.at[Y]||[]){const la=G.ln[a],lb=G.ln[b];
-  G.adj[a].push([b,m+(isRail(la)?ST[X].alight:0)+(isRail(lb)?ST[Y].board+waitOf(lb):2.5),'l',li])}});
+// a link joins two entrances, not two platforms: out|station is where you leave, in|station where you come in. Getting off, being early and the wait
+// lie between entrance and platform, so a trip that starts or ends on foot has none of them
+const door=(way,s)=>{const k=way+'|'+s;if(!G.adj[k]){G.adj[k]=[];G.ln[k]={};for(const a of G.at[s]||[]){const r=isRail(G.ln[a]);if(way==='out')G.adj[a].push([k,r?ST[s].alight:0,'d']);else G.adj[k].push([a,r?ST[s].board+waitOf(G.ln[a]):2.5,'d'])}}return k};
+D.links.forEach(([A,B,m],li)=>{for(const [X,Y] of [[A,B],[B,A]])G.adj[door('out',X)].push([door('in',Y),m,'l',li])});
 function dijkstra(src,xpen,ban){
   const dist={},prev={},pe={},done=new Set();
   const heap=[];const push=(k,d)=>{heap.push([d,k]);let i=heap.length-1;while(i>0){const p=(i-1)>>1;if(heap[p][0]<=heap[i][0])break;[heap[p],heap[i]]=[heap[i],heap[p]];i=p}};
   const pop=()=>{const top=heap[0],last=heap.pop();if(heap.length){heap[0]=last;let i=0;for(;;){const l=2*i+1,r=l+1;let m=i;if(l<heap.length&&heap[l][0]<heap[m][0])m=l;if(r<heap.length&&heap[r][0]<heap[m][0])m=r;if(m===i)break;[heap[m],heap[i]]=[heap[i],heap[m]];i=m}}return top};
   for(const k of G.at[src]||[]){const l=G.ln[k];if(ban.has(l.id))continue;const d0=isRail(l)?ST[src].board+waitOf(l):WAIT;dist[k]=d0;push(k,d0)}
+  if(G.adj['out|'+src]){dist['out|'+src]=0;push('out|'+src,0)}
   while(heap.length){const [d,k]=pop();if(done.has(k))continue;done.add(k);
     for(const e of G.adj[k]){const n=e[0];if(ban.has(G.ln[n].id)||(e[2]==='l'&&ban.has('L'+e[3])))continue;
-      const nd=d+e[1]+(e[2]!=='r'?xpen:0);if(dist[n]===undefined||nd<dist[n]-1e-9){dist[n]=nd;prev[n]=k;pe[n]=e;push(n,nd)}}}
+      const nd=d+e[1]+(e[2]==='x'||e[2]==='l'?xpen:0);if(dist[n]===undefined||nd<dist[n]-1e-9){dist[n]=nd;prev[n]=k;pe[n]=e;push(n,nd)}}}
   return {dist,prev,pe};
 }
-const stAt=k=>{const [lid,i]=k.split('|');return LN[lid].st[+i]};
 function trip(a,b,xpen,ban){
   if(a===b)return {t:0,legs:[],xf:0};
   const R=dijkstra(a,xpen,ban||new Set());let e=null,bt=Infinity;
   for(const k of G.at[b]||[])if(R.dist[k]!==undefined){const t=R.dist[k]+(isRail(G.ln[k])?ST[b].alight:0);if(t<bt){bt=t;e=k}}
+  if(R.dist['in|'+b]<bt){e='in|'+b;bt=R.dist[e]}
   if(!e)return null;
   const path=[];for(let k=e;k;k=R.prev[k])path.push(k);path.reverse();
   const legs=[];let cur=null;
-  path.forEach((k,i)=>{const lid=k.split('|')[0],idx=+k.split('|')[1],ed=R.pe[k];
+  path.forEach((k,i)=>{const [lid,at]=k.split('|'),idx=+at,ed=R.pe[k];
     if(ed&&ed[2]==='r'&&cur&&cur.line===lid){cur.idx.push(idx);return}
-    if(ed&&ed[2]==='l'){const L=D.links[ed[3]];legs.push({link:ed[3],from:stAt(path[i-1]),to:stAt(k),kind:L[3],t:L[2],note:L[4]||''})}
+    if(ed&&ed[2]==='l'){const L=D.links[ed[3]];legs.push({link:ed[3],from:path[i-1].split('|')[1],to:at,kind:L[3],t:L[2],note:L[4]||''})}
+    if(!LN[lid]){cur=null;return}
     cur={line:lid,idx:[idx]};legs.push(cur)});
   const out=legs.filter(l=>l.link!==undefined||l.idx.length>1).map(l=>{if(l.link!==undefined)return l;const L=LN[l.line];let t=0;for(let i=1;i<l.idx.length;i++)t+=hopT(L,L.st[l.idx[i-1]],L.st[l.idx[i]]);return {...l,t}});
   const rides=out.filter(l=>l.line);
