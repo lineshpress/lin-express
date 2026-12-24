@@ -54,7 +54,7 @@ def scan(js):
 # words put together in the code: Tk(n===1?`{0} ${w}`:`{0} ${w}s`)
 EXTRA = ['Guangzhou/Foshan metro', 'Shenzhen metro', 'Dongguan metro', 'MTR', 'Light Rail', 'Hong Kong tram', 'Macau LRT', 'tram', 'train', 'ferry', 'bridge bus', 'Macau bus', ' (Lines 18/22 cost more)',   # fareText
          '{0} m', '{0} km', 'Home', 'Hotel', 'Work', 'Other',
-         '{0} stop', '{0} stops', '{0} change', '{0} changes', '{0} line', '{0} lines'] + 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split() + \
+         '{0} stop', '{0} stops', '{0} change', '{0} changes', '{0} line', '{0} lines', '{0} trip', '{0} trips'] + 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split() + \
         ['north', 'south', 'east', 'west', 'north-east', 'north-west', 'south-east', 'south-west']
 def code_keys(tpl):
     body = tpl.replace('/*DATA*/', '').replace('/*ZH*/', ''); keys = set(EXTRA)
