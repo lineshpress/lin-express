@@ -420,9 +420,12 @@ function dijkstra(src,xpen,ban){
       const nd=d+e[1]+(e[2]==='x'||e[2]==='l'?xpen:0);if(dist[n]===undefined||nd<dist[n]-1e-9){dist[n]=nd;prev[n]=k;pe[n]=e;push(n,nd)}}}
   return {dist,prev,pe};
 }
+// airport lines with a high fare of their own: only for a trip that starts or ends at the airport, never as a quick way between two city stations
+const AIR={HKAEL:['HK:機場','HK:博覽館'],BJSDJ:['BJ:2号航站楼','BJ:3号航站楼']};
 function trip(a,b,xpen,ban){
   if(a===b)return {t:0,legs:[],xf:0};
-  const R=dijkstra(a,xpen,ban||new Set());let e=null,bt=Infinity;
+  ban=new Set(ban);for(const l in AIR)if(!AIR[l].includes(a)&&!AIR[l].includes(b))ban.add(l);
+  const R=dijkstra(a,xpen,ban);let e=null,bt=Infinity;
   for(const k of G.at[b]||[])if(R.dist[k]!==undefined){const t=R.dist[k]+(isRail(G.ln[k])?ST[b].alight:0);if(t<bt){bt=t;e=k}}
   if(R.dist['in|'+b]<bt){e='in|'+b;bt=R.dist[e]}
   if(!e)return null;

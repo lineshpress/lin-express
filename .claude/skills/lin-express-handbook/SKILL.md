@@ -73,6 +73,9 @@ Honour these without re-asking; they were each decided deliberately.
 - **Links** (`LINKS` in `region_lines.py`) join entrances, not platforms (`door()` in the template): being early and waiting count only when a train follows. Test: `ends.js`.
   A big city with two railway stations needs an `xfer` link, or people with only the train download are sent round half of China; a new train line or station: run `long.js`
   (busy trips against their real times) and add its usual times there. A railway station without a metro near a metro line gets a `taxi` link.
+- Walks between two metro stations under 300 m apart are found by position; longer ones that people really use (Central – Hong Kong station, Tsim Sha Tsui – East) are named in `LINKS`.
+  When positions change, compare the links before and after: 15 vanished once, four of them real. `AIR` in the template keeps airport lines with their own high fare
+  (Airport Express, Beijing's Capital line) out of trips that don't start or end at the airport; a new line like that goes there.
 - Station names in run-together pinyin (Guanggushengwuyuan) are what the signs show in Nanjing, Tianjin, Shenyang, Suzhou: don't "tidy" them.
 - Two stations of a city with the same name, far apart, need two names (`rename` in `pack_meta.py`: 光谷大道 and 光谷大道（有轨电车）); `build_region.py` stops when they don't have them.
 - Caches in `source/.cache/` are gitignored: a fresh session starts without them.

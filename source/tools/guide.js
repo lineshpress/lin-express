@@ -44,10 +44,10 @@ P.g1=async t=>{
   // the clock
   p=await open(t,{go:false});await p.clock.install({time:new Date('2027-01-05T23:50:00')});await p.goto(U);await p.ready();
   const tr=async(a,z)=>{await p.evaluate(([a,z])=>{LX.pick('from',a,true);LX.pick('to',z,true)},[a,z]);await p.clock.runFor(300)},op=async()=>{await p.click('[data-guide]');await p.clock.runFor(700);return card(p)};
-  await tr('GZ:体育西路','HK:銅鑼灣');s=await op();p.ok(/About 20 min on board/.test(s.clk)&&/when it leaves/.test(s.clk),'before: the ride time and the offer: '+s.clk);
-  await p.click('.gclk button');await p.clock.runFor(600);s=await card(p);p.ok(/About 20 min left/.test(s.clk)&&/about 00:10 next day/.test(s.clk),'one tap starts it, over midnight: '+s.clk);await p.shot('clock');
-  await p.clock.runFor(5*60000);s=await card(p);p.ok(/About 15 min left/.test(s.clk)&&/near /.test(s.clk),'it counts by itself: '+s.clk);
-  await p.click('#ox');await p.reload();await p.ready();await p.clock.runFor(300);s=await op();p.ok(s.i===0&&/About 1[45] min left/.test(s.clk),'closing the app does not lose it: '+s.clk);
+  await tr('GZ:体育西路','HK:銅鑼灣');s=await op();p.ok(/About 21 min on board/.test(s.clk)&&/when it leaves/.test(s.clk),'before: the ride time and the offer: '+s.clk);
+  await p.click('.gclk button');await p.clock.runFor(600);s=await card(p);p.ok(/About 21 min left/.test(s.clk)&&/about 00:10 next day/.test(s.clk),'one tap starts it, over midnight: '+s.clk);await p.shot('clock');
+  await p.clock.runFor(5*60000);s=await card(p);p.ok(/About 16 min left/.test(s.clk)&&/near /.test(s.clk),'it counts by itself: '+s.clk);
+  await p.click('#ox');await p.reload();await p.ready();await p.clock.runFor(300);s=await op();p.ok(s.i===0&&/About 1[56] min left/.test(s.clk),'closing the app does not lose it: '+s.clk);
   await p.clock.runFor(14*60000);s=await card(p);p.ok(/Get ready/.test(s.clk)&&/soon/.test(s.cls),'Get ready near the end: '+s.clk);await p.shot('ready');
   await p.clock.runFor(2*60000);s=await card(p);p.ok(/Get off about now/.test(s.clk)&&/芳村/.test(s.clk)&&/now/.test(s.cls),'then Get off about now: '+s.clk);
   await p.click('#gn');await p.clock.runFor(700);await p.click('.gc:nth-child(2) .gclk button');await p.clock.runFor(700);await p.click('#ox');s=await op();p.ok(s.i===1&&/left/.test(s.clk),'the guide opens again on the train whose clock runs: '+s.i);
@@ -137,7 +137,7 @@ P.g4=async t=>{
   // notices of other rides do not push the train down
   p=await open(t,{go:false,opt:{viewport:{width:390,height:664}}});await p.clock.install({time:new Date('2026-12-24T10:00:00+08:00')});await p.goto(U);await p.ready();await p.trip('GZ:鹤边','HK:黃泥涌道');await guide(p);const o=await p.evaluate(()=>{const c=document.querySelector('.gc'),r=[...c.querySelectorAll('.gst li')].find(e=>/Right train/.test(e.textContent)).getBoundingClientRect(),n=[...c.querySelectorAll('.gapnote')];return {b:r.bottom,max:document.querySelector('.guide .enav').getBoundingClientRect().top,above:n.filter(e=>e.getBoundingClientRect().top<r.top).length,n:n.length}});await p.shot('notice');
   p.ok(o.n>0&&o.above===0&&o.b<=o.max,'the notices of other rides come after "Right train?": '+JSON.stringify(o));await p.context().close();
-  p=await open(t,{ls:{'lin-lang':'zh'}});await p.trip('GZ:体育西路','HK:銅鑼灣');await guide(p);x=await open1(0);p.ok(/中间还有7站/.test(x)&&/乘车约20分钟/.test(x),'Chinese: stops in between, time on this ride');await shut();
+  p=await open(t,{ls:{'lin-lang':'zh'}});await p.trip('GZ:体育西路','HK:銅鑼灣');await guide(p);x=await open1(0);p.ok(/中间还有7站/.test(x)&&/乘车约21分钟/.test(x),'Chinese: stops in between, time on this ride');await shut();
   await p.click('#mapfull');
   for(const q of ['广州','佛山','廣州','guangzhou','foshan']){await p.click('.mapbar .cbtn');await p.fill('#cq',q);p.ok(await p.locator('#cpop [data-cgo=GZ]').count()===1,'the route map finds '+q);await p.keyboard.press('Escape')}
   await p.context().close();
