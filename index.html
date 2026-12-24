@@ -49,7 +49,7 @@ else{var ix=g('lin-intro','M'),rm=window.matchMedia&&matchMedia('(prefers-reduce
 :root{--R:4px;--r:3px;--P:8px}:root[data-corners=soft]{--R:12px;--r:9px;--P:18px}:root[data-corners=round]{--R:22px;--r:14px;--P:34px}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
-body{background:var(--page);color:var(--ink);font:16px/1.45 Figtree,system-ui,-apple-system,"Segoe UI",Roboto,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC","Noto Sans CJK SC",sans-serif;overflow-x:clip}
+body{background:var(--page);color:var(--ink);font:16px/1.45 Figtree,system-ui,-apple-system,"Segoe UI",Roboto,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC","Noto Sans CJK SC",sans-serif;overflow-x:clip;overflow-wrap:break-word}
 button,input,select{font:inherit;color:inherit}
 :focus-visible{outline:3px solid var(--link);outline-offset:2px}
 html{scroll-padding:76px 0 104px;-webkit-text-size-adjust:100%}
@@ -136,7 +136,7 @@ html[data-resume] body{visibility:hidden}
 .instbar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;background:var(--soft);border:1.5px solid var(--line);border-radius:var(--R);padding:10px 12px;margin:0 0 12px;font-size:15px}
 .instbar b{flex:1 1 200px}.instbar .x{border:0;background:none;color:var(--mute);font-size:20px;min-width:44px;min-height:44px;cursor:pointer}
 .offst{border-radius:var(--r);padding:10px 12px;background:var(--soft);font-weight:600;margin:0 0 10px}.offst.ok{border-left:5px solid var(--good)}
-.updbar{position:fixed;left:12px;right:12px;bottom:calc(88px + env(safe-area-inset-bottom));z-index:90;display:flex;gap:10px;align-items:center;justify-content:space-between;background:var(--ink);color:var(--card);border-radius:var(--R);padding:10px 12px;box-shadow:0 10px 30px var(--shade);max-width:560px;margin:0 auto}
+.updbar{position:fixed;left:12px;right:12px;bottom:calc(88px + env(safe-area-inset-bottom));z-index:55;display:flex;gap:10px;align-items:center;justify-content:space-between;background:var(--ink);color:var(--card);border-radius:var(--R);padding:10px 12px;box-shadow:0 10px 30px var(--shade);max-width:560px;margin:0 auto}
 .instbar[hidden],.updbar[hidden]{display:none}
 .updbar .btn{background:var(--card);color:var(--ink)}
 .fare{color:var(--mute)}
@@ -284,6 +284,10 @@ main>section>h2,#hmenu h2,.hsec h2{font-size:26px;line-height:1.15;font-weight:8
 .dep{background:var(--sign);color:var(--signi);border-radius:var(--R);overflow:hidden;margin:0 0 24px;max-width:760px}.dep details+details{border-top:1px solid var(--sline)}.dep summary::after{border-color:var(--signm)}.dep summary span{flex:1;min-width:0;font-size:18px;font-weight:750;line-height:1.25}.dep small{display:block;font-size:14px;font-weight:500;line-height:1.35;color:var(--signm)}.dep strong{font-size:18px;white-space:nowrap;color:var(--plate);font-variant-numeric:tabular-nums}
 .dep .bx{padding:0 12px 14px}.dep dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;margin:0 0 12px;font-size:16px;line-height:1.35}.dep dt{color:var(--signm)}.dep dd{margin:0}.dep .zh{display:inline-block}.dep .btn{width:100%;min-height:48px}
 .hsec h3{font-size:18px;line-height:1.3;margin:18px 0 4px}.hsec .pay h3{margin:0 0 4px}
+/* the part of the map under the form: a finger there scrolls the page */
+.plan[data-mp=behind] .mapcol::before{content:"";position:absolute;z-index:1;left:0;right:0;top:0;height:var(--cov,0);touch-action:pan-y}
+.tools.two{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr)}
+.dots{display:flex;gap:6px;justify-content:center;margin:12px 0}.dots i{width:10px;height:10px;border-radius:50%;background:var(--line)}.dots i.on{background:var(--ink)}
 
 /* ---------- start-up animations (Help → Appearance, first-run setup) ---------- */
 #intro{position:fixed;inset:0;z-index:200;display:none;align-items:center;justify-content:center;background:var(--page);color:var(--ink);cursor:pointer;-webkit-tap-highlight-color:transparent}
@@ -1090,7 +1094,7 @@ function stepsHTML(steps,notes,now){let pend=[],prev='';const own=s=>stepNotices
     const c=prev;prev='';return linkLi(c,first,`<p>${linkText(s)}</p>${notesHTML(own(s),now)}`)}).join('')}
 function easyHTML(){const st=tripSt.steps,n=st.length;eIdx=Math.min(eIdx,n-1);
   return `${answerHTML(alts[altSel])}${stripHTML(alts[altSel])}${warnHTML(alts[altSel])}
-  <div class="tools"><button type="button" class="btn" data-guide="0">Start guide (use on the train)</button><button type="button" class="btn ghost" data-share="1">Share trip</button></div>
+  <div class="tools two"><button type="button" class="btn go" data-guide="0">Start guide (use on the train)</button><button type="button" class="btn ghost" data-share="1">Share trip</button></div>
   <div class="ecard">${cardHTML(st[eIdx],eIdx,n)}</div>
   <div class="enav"><button type="button" class="btn ghost" id="eb" ${eIdx===0?'disabled':''}>← Back</button><button type="button" class="btn" id="en" ${eIdx===n-1?'disabled':''}>Next step →</button></div>
   <div class="dots">${st.map((_,j)=>`<i class="${j===eIdx?'on':''}"></i>`).join('')}</div>${timesHTML(alts[altSel],tripSt.fare)}`}
@@ -1262,6 +1266,11 @@ function renderDL(){const el=document.getElementById('dlbox');if(!el)return;
   el.querySelector('#dlmaps').onchange=e=>{try{e.target.checked?localStorage.removeItem('lin-nomaps'):localStorage.setItem('lin-nomaps','1');sessionStorage.setItem('lin-nointro','1');sessionStorage.setItem('lin-after',JSON.stringify({dl:1}))}catch(x){}location.reload()};
   el.querySelectorAll('[data-dl]').forEach(b=>b.onclick=e=>{e.preventDefault();e.stopPropagation();getPacks(b.dataset.dl.split(','),{dl:1},st,bs,b)});
   el.querySelectorAll('[data-rm]').forEach(b=>b.onclick=async()=>{bs.forEach(x=>x.disabled=true);try{await IDB.del(b.dataset.rm);sessionStorage.setItem('lin-nointro','1');sessionStorage.setItem('lin-after',JSON.stringify({dl:1,rm:b.dataset.rm}))}catch(e){}location.reload()})}
+/* Safari reports the box of enlarged text (CSS zoom, the Text size setting) divided by the zoom, other browsers don't.
+   box(e) is where the element really is on the screen, in both. */
+const plainRect=(()=>{const d=document.createElement('div');d.style.cssText='position:absolute;visibility:hidden;width:10px;height:1px;zoom:2';document.body.appendChild(d);const w=d.getBoundingClientRect().width;d.remove();return w>15})();
+const zoomOf=e=>{let z=1;for(let x=e;x;x=x.parentElement)z*=parseFloat(getComputedStyle(x).zoom)||1;return z};
+const box=e=>{const r=e.getBoundingClientRect();if(plainRect)return r;const z=zoomOf(e);return new DOMRect(r.x*z,r.y*z,r.width*z,r.height*z)};
 /* tapping a name or its × opens a search box in that field and a small popup under the recents. The trip stays on screen and
    the old station comes back unless a new one is chosen. */
 let edit=null;   // the field being searched: 'from' or 'to'
@@ -1270,13 +1279,21 @@ const nmHTML=f=>{const s=ST[sel[f]],p=selPlace[f];return !s?'':p?`${esc(p.en)} <
 const nmText=f=>{const s=ST[sel[f]],p=selPlace[f];return !s?'':p?`${p.en} (${rname(s)})`:`${rname(s)} ${s.zh}`};
 function fillField(f){fEl(f).value=nmText(f);fEl(f).parentElement.querySelector('.nm').innerHTML=nmHTML(f)}
 const sug=()=>bot.querySelector('.sug');
-function fitSug(){const b=sug();if(!b)return;const z=parseFloat(getComputedStyle(document.getElementById('f')).zoom)||1,vv=window.visualViewport,low=vv?vv.offsetTop+vv.height:innerHeight;   // stay above the phone's keyboard
-  b.style.maxHeight=Math.round(Math.max(150,Math.min(330,(low-b.getBoundingClientRect().top-8)/z)))+'px'}
-if(window.visualViewport)visualViewport.addEventListener('resize',fitSug);
+// The popup sits under the recents; once something is typed it moves up to right under the field, so the results get the room.
+// It stays above the phone's keyboard and the bar. Where that leaves too little, the page moves up (only on opening, typing or the keyboard coming up).
+function fitSug(move){const b=sug();if(!b)return;const fld=fEl(edit).parentElement,z=zoomOf(bot),vv=window.visualViewport;
+  b.style.top=fEl(edit).value.trim()?Math.round((box(fld).bottom+2-box(bot).top)/z)+'px':'';
+  const low=Math.min(vv?vv.offsetTop+vv.height:innerHeight,document.querySelector('nav').getBoundingClientRect().top),room=()=>low-box(b).top-8,want=250*z,
+    up=Math.min(want-room(),box(fld).top-document.querySelector('header').getBoundingClientRect().bottom-6);
+  if(move&&up>0)window.scrollBy(0,up);
+  b.style.maxHeight=Math.round(Math.max(96,Math.min(330,room()/z)))+'px'}
+if(window.visualViewport){visualViewport.addEventListener('resize',()=>fitSug(true));visualViewport.addEventListener('scroll',()=>fitSug())}
 function openField(f){if(edit===f)return;if(edit)closeField();edit=f;const inp=fEl(f);inp.value='';inp.parentElement.classList.add('on');
   inp.parentElement.querySelector('.clr').setAttribute('aria-label','Close the list');
   const b=document.createElement('div');b.className='sug';b.addEventListener('mousedown',e=>{if(!e.target.closest('input'))e.preventDefault()});bot.appendChild(b);sugHome();
-  const top=document.getElementById('f').getBoundingClientRect().top,hd=document.querySelector('header').offsetHeight;if(top<hd)window.scrollBy(0,top-hd-12);fitSug()}
+  const top=box(formE).top,hd=document.querySelector('header').offsetHeight;if(top<hd)window.scrollBy(0,top-hd-12);fitSug(true);
+  // with a keyboard, a choice in the popup takes its button away: keep the focus in the popup, or at the field
+  b.addEventListener('click',e=>{if(e.detail===0&&document.activeElement===document.body)(sug()?.querySelector('button')||inp.parentElement.querySelector('.clr')).focus({preventScroll:true})})}
 function closeField(restore=true){if(!edit)return;const f=edit,inp=fEl(f);edit=null;sug()?.remove();inp.parentElement.classList.remove('on');inp.parentElement.querySelector('.clr').setAttribute('aria-label','Clear '+f);
   if(restore)fillField(f);if(document.activeElement===inp)inp.blur()}
 /* nothing typed yet: saved places, nearest station, save a place */
@@ -1287,7 +1304,7 @@ function sugHome(){const b=sug(),fs=favs.filter(f=>ST[f.id]);if(!b)return;delete
 function setupField(f){
   const inp=fEl(f),x=inp.parentElement.querySelector('.clr');let list=[],act=-1;x.innerHTML=ic('x',18);
   const choose=it=>{const q=inp.value;if(it.pack){closeField();openGet(it.pack,{f,q})}else pick(f,it.id,false,it.place)};
-  const show=()=>{const box=sug(),q=inp.value.trim();if(!box)return;act=-1;if(!q){list=[];sugHome();return}list=search(q);box.scrollTop=0;delete box.dataset.none;
+  const show=()=>{const box=sug(),q=inp.value.trim();if(!box)return;act=-1;if(!q){list=[];sugHome();fitSug(true);return}list=search(q);box.scrollTop=0;delete box.dataset.none;
     if(!list.length){box.dataset.none='1';if(q.length<2){box.innerHTML='<p class="mute">Keep typing…</p>';return}
       box.innerHTML=gapHTML(gapHits(q))+noneHTML(q,f);
       box.querySelector('[data-ai]').onclick=e=>{const b=e.currentTarget;copyText(aiAsk(q,findCity(f)[0])).then(()=>{b.textContent='Copied ✓ — paste it into the chatbot'})};return}
@@ -1296,16 +1313,20 @@ function setupField(f){
       const s=it.s;if(it.place)return `<button type="button" role="option" data-i="${i}">${ic('pin',20)}<span class="nm">${esc(it.place.en)} <span class="zh">${esc(it.place.zh)}</span><small>Nearest station: ${esc(rname(s))} ${esc(s.zh)} · ${esc(placeOf(s))}</small></span></button>`;
       return `<button type="button" role="option" data-i="${i}"><span class="nm">${esc(rname(s))} <span class="zh">${esc(s.zh)}</span><small>${esc(placeOf(s))}</small></span>${s.kind==='rail'?`<span class="chip rail">${s.term==='ferry'?'Ferry':s.term==='bus'?'Bus':'Train'}</span>`:chipsFor(s)}</button>`}).join('')+gapHTML(gapHits(q));
     box.querySelectorAll('[data-i]').forEach(b=>b.onclick=()=>choose(list[+b.dataset.i]))};
-  inp.addEventListener('focus',()=>openField(f));inp.addEventListener('input',()=>{openField(f);show()});
+  inp.addEventListener('focus',()=>openField(f));inp.addEventListener('input',()=>{openField(f);show();fitSug(true)});
   x.addEventListener('mousedown',e=>e.preventDefault());x.onclick=()=>{if(edit===f)closeField();else inp.focus()};
   inp.addEventListener('keydown',e=>{const box=sug();if(!box)return;const bs=box.querySelectorAll('button[data-i],button[data-f]');
+    if(e.key==='Tab'&&!e.shiftKey){const n=box.querySelector('button,a[href]');if(n){e.preventDefault();n.focus()}return}
     if((e.key==='ArrowDown'||e.key==='ArrowUp')&&bs.length){e.preventDefault();act=act<0&&e.key==='ArrowUp'?bs.length-1:(act+(e.key==='ArrowDown'?1:-1)+bs.length)%bs.length;bs.forEach((b,i)=>b.classList.toggle('on',i===act));bs[act].scrollIntoView({block:'nearest'})}
     else if(e.key==='Enter'){e.preventDefault();if(box.dataset.none)return;const b=bs[inp.value.trim()?Math.max(act,0):act];if(b)b.click()}});
 }
 // Escape, a tap or the keyboard moving anywhere else: close, and put the old station back
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&edit)closeField()});
 const away=e=>{if(edit&&e.target.closest&&!e.target.closest('.sug')&&!fEl(edit).parentElement.contains(e.target))closeField()};
-document.addEventListener('pointerdown',away);document.addEventListener('focusin',away);
+// a tap closes it, a drag doesn't: scrolling the page must not lose what was typed
+let down=null;document.addEventListener('pointerdown',e=>{down={x:e.clientX,y:e.clientY,target:e.target,edit}});
+document.addEventListener('pointerup',e=>{if(down&&down.edit&&down.edit===edit&&Math.hypot(e.clientX-down.x,e.clientY-down.y)<10)away(down)});document.addEventListener('focusin',away);
+document.addEventListener('keydown',e=>{if(edit&&e.key==='Tab'&&e.shiftKey&&document.activeElement===sug()?.querySelector('button,a[href]')){e.preventDefault();fEl(edit).focus()}});
 const selPlace={from:null,to:null};
 function pick(f,id,silent,place){
   closeField(edit!==f);sel[f]=id;selPlace[f]=place&&id?place:null;fillField(f);document.getElementById('nearmsg').textContent='';
@@ -1460,7 +1481,7 @@ function placeMap(){const s=wideM.matches?'side':easy?(document.body.classList.c
   if(isFull()){mapPad={top:Math.round(wrapM.querySelector('.maphd').getBoundingClientRect().bottom),bottom:10};return}
   if(mp!=='behind'){mapCol.style.height='';mapPad={top:mp==='side'?50:0,bottom:0};return}
   const p=planE.getBoundingClientRect().top-14,h=Math.round(resE.getBoundingClientRect().top-p)+24;
-  mapCol.style.height=h+'px';mapPad={top:Math.round(formE.getBoundingClientRect().bottom-p),bottom:24}}
+  mapCol.style.height=h+'px';mapPad={top:Math.round(box(formE).bottom-p),bottom:24};mapCol.style.setProperty('--cov',mapPad.top+'px')}
 function fitBox(r){const W=wrapM.clientWidth,H=wrapM.clientHeight;fitR=r;if(!W||!H){setVB([r[0],r[1],r[2]-r[0],r[3]-r[1]]);was=null;return}
   const L=22,Rt=isFull()?Math.min(150,W*.34):Math.min(100,W*.24),T=mapPad.top+18,B=mapPad.bottom+14,k=Math.max((r[2]-r[0])/(W-L-Rt),(r[3]-r[1])/Math.max(40,H-T-B),6/W);
   setVB([(r[0]+r[2])/2-k*(L+W-Rt)/2,(r[1]+r[3])/2-k*(T+H-B)/2,k*W,k*H])}
@@ -1474,7 +1495,7 @@ const fitTrip=()=>fitBox(tripR||areaBox(mapArea));
 function mapTitle(){const e=document.getElementById('maptt'),a=ST[sel.from],b=ST[sel.to];e.hidden=!(a&&b&&alts.length);e.innerHTML=e.hidden?'':`${esc(rname(a))} → ${esc(rname(b))}`}
 /* the whole screen for the map */
 function fullMap(on){if(on===isFull())return;closePop();hE.classList.toggle('mapfull',on);hE.classList.toggle('lock',on);
-  document.querySelectorAll('header,nav,#f,#res,#instbar,.legend').forEach(e=>e.inert=on);wrapM.setAttribute('role',on?'dialog':'group');wrapM.setAttribute('aria-label',on?'Map, full screen':'Map');
+  document.querySelectorAll('header,nav,footer,#f,#res,#instbar,.legend').forEach(e=>e.inert=on);wrapM.setAttribute('role',on?'dialog':'group');wrapM.setAttribute('aria-label',on?'Map, full screen':'Map');
   mapTitle();placeMap();if(on)mapSync();else fitTrip();
   if(on)document.getElementById('mapx').focus();else{const b=document.getElementById('mapfull');b.focus({preventScroll:true});(planE.dataset.mp==='behind'?b:wrapM).scrollIntoView({block:'nearest'})}}
 function zoomAt(f,cx,cy){fitR=null;const [x,y,w,h]=vb;const nw=Math.min(Math.max(w*f,6),ext.ALL[2]*1.6);const k=nw/w;setVB([cx-(cx-x)*k,cy-(cy-y)*k,w*k,h*k])}
@@ -1491,7 +1512,10 @@ svg.addEventListener('pointermove',e=>{if(!drag||!ptrs.has(e.pointerId))return;p
   setVB([drag.vb[0]-dx/r.width*drag.vb[2],drag.vb[1]-dy/r.height*drag.vb[3],drag.vb[2],drag.vb[3]])});
 const up=e=>{ptrs.delete(e.pointerId);if(ptrs.size===0){if(moved<6&&e.type==='pointerup')tap(e);drag=null}else{drag={vb:vb.slice(),x:[...ptrs.values()][0][0],y:[...ptrs.values()][0][1]}}};
 svg.addEventListener('pointerup',up);svg.addEventListener('pointercancel',up);svg.addEventListener('lostpointercapture',e=>{if(ptrs.has(e.pointerId))up({pointerId:e.pointerId,type:'pointercancel'})});
+let tapAt=[0,0,0];   // time and place of the last tap: a second one there zooms in
 function tap(e){
+  const now=e.timeStamp,two=now-tapAt[0]<350&&Math.hypot(e.clientX-tapAt[1],e.clientY-tapAt[2])<30;tapAt=two?[0,0,0]:[now,e.clientX,e.clientY];
+  if(two){closePop();zoomAt(.5,...toSvg(e));return}
   const [x,y]=toSvg(e),far=vb[2]>FAR;let best=null,bd=1e9;
   for(const s of D.stations){if(far&&s.kind!=='rail')continue;const [sx,sy]=P(s);const d=Math.hypot(sx-x,sy-y)*(s.kind==='rail'&&!far?1.6:1);if(d<bd){bd=d;best=s}}
   const px=vb[2]/svg.getBoundingClientRect().width;if(!best||bd>px*22){closePop();return}
@@ -1650,7 +1674,7 @@ renderLines();
 const f0=ST[saved.from]?saved.from:'GZ:体育西路',t0=ST[saved.to]?saved.to:'SZ:福田';
 build();setArea(areaOf([f0]));
 sel.from=f0;sel.to=t0;fillField('from');fillField('to');
-try{favs=JSON.parse(localStorage.getItem('lin-favs')||'[]')||[]}catch(e){}
+try{const f=JSON.parse(localStorage.getItem('lin-favs')||'[]');favs=Array.isArray(f)?f.filter(x=>x&&typeof x.id==='string'&&typeof x.label==='string'):[]}catch(e){}
 try{if(localStorage.getItem('lin-easy')==='1'){easy=true;document.body.classList.add('easy');const eb=document.getElementById('easybtn');eb.setAttribute('aria-pressed','true');eb.textContent='Easy view: On';document.getElementById('mapbtn').hidden=false}}catch(e){}
 showRecent();render();
 const h0=location.hash.slice(1);if(tabs.includes(h0))switchTab(h0);
@@ -1713,7 +1737,7 @@ function check(){
   });
 }
 installUI();
-var APPV='670320752c',REG=null,us=function(m){$('updst').textContent=m};
+var APPV='a9d5d4553c',REG=null,us=function(m){$('updst').textContent=m};
 if(/[?&]u=\d/.test(location.search))try{history.replaceState(null,'',location.pathname+location.hash)}catch(e){}
 function curVer(){return ('caches' in window?caches.keys():Promise.resolve([])).then(function(ks){ks=ks.filter(function(k){return k.indexOf('lin-express-')===0});return ks.length?ks[ks.length-1].slice(12):''})}
 function goTo(v){try{if(v)sessionStorage.setItem('lin-upd',v);sessionStorage.setItem('lin-nointro','1')}catch(e){}}
