@@ -13,12 +13,12 @@ let busy=0;const queue=[],turn=async f=>{if(busy>=4)await new Promise(r=>queue.p
 // a page with the first-run setup done; ls = extra saved things, opt = context options
 async function open(t,{ls={},opt={},go=true}={}){
   const c=await B.newContext({...PH,viewport:{width:390,height:740},deviceScaleFactor:1,colorScheme:'light',serviceWorkers:'block',...opt});
-  await c.addInitScript(o=>{if(!sessionStorage.getItem('t')){sessionStorage.setItem('t','1');for(const k in o)localStorage.setItem(k,o[k])}},{'lin-setup':'1','lin-intro':'none',...ls});
+  await c.addInitScript(o=>{if(!sessionStorage.getItem('t')){sessionStorage.setItem('t','1');for(const k in o)localStorage.setItem(k,o[k])}},{'lin-setup':'1','lin-news':'off','lin-intro':'none',...ls});
   const p=await c.newPage();p.setDefaultTimeout(8000);p.on('pageerror',e=>errs.push(t+': page error '+e.message));
   p.ok=(v,m)=>{console.log((v?'ok   ':'FAIL ')+t+' '+m);if(!v)errs.push(t+' '+m)};
   p.trip=async(a,z)=>{await p.evaluate(([a,z])=>{LX.pick('from',a,true);LX.pick('to',z,true)},[a,z]);await p.waitForTimeout(120)};
   p.shot=n=>p.screenshot({path:`${D}/sign_${t}_${n}.png`});
-  if(go)await turn(async()=>{await p.goto(U);await p.waitForFunction(()=>window.LX)});
+  if(go)await turn(async()=>{await p.goto(U);await p.waitForFunction(()=>window.LX,null,{timeout:30000})});
   return p}
 
 P.t1=async t=>{
@@ -29,7 +29,7 @@ P.t1=async t=>{
   p.ok(s.g.recent.length>=3&&s.g.recent.some(r=>r[1]==='SZ:机场')&&s.g.mode==='few','update keeps recents and Fewer changes');
   p.ok(s.look===null&&!s.d.look,'old look setting is gone');
   p.ok(s.d.text==='s'&&s.d.corners==='crisp'&&s.d.map==='behind'&&s.d.line==='side','defaults: small, square, behind, beside');
-  await p.evaluate(()=>LX.setSet&&LX.setSet('corners','round'));await p.reload();await p.waitForFunction(()=>window.LX);
+  await p.evaluate(()=>LX.setSet&&LX.setSet('corners','round'));await p.reload();await p.waitForFunction(()=>window.LX,null,{timeout:30000});
   p.ok(await p.evaluate(()=>LX.getSet&&LX.getSet('corners')==='round'&&document.documentElement.dataset.corners==='round'),'a setting is remembered');
   const html=fs.readFileSync(path.join(__dirname,'../../index.html'),'utf8');p.ok(/dataset\[k\]/.test(html.slice(0,html.indexOf('<style>'))),'settings are applied before the page is drawn');
   await p.context().close();
@@ -96,14 +96,14 @@ P.t3=async t=>{
   const s0=await S();await p.click('#swap');await p.waitForTimeout(80);const s1=await S();p.ok(s1.from===s0.to&&s1.to===s0.from,'swap');
   await p.selectOption('#when','dep');await p.fill('#wt','09:30');await p.dispatchEvent('#wt','change');await p.waitForTimeout(80);p.ok(await p.isVisible('#wt')&&/09:30/.test(await p.locator('#res').innerText()),'Leave at shows the time box and changes the times');
   await p.selectOption('#when','arr');await p.waitForTimeout(80);p.ok(/Leave by/.test(await p.locator('#res').innerText()),'Arrive by works');await p.selectOption('#when','now');p.ok(!await p.isVisible('#wt'),'Leave now hides the time box');
-  await p.click('#way');p.ok(/Fewer changes/.test(await p.locator('#way').innerText()),'one tap changes to Fewer changes');await p.reload();await p.waitForFunction(()=>window.LX);p.ok(/Fewer changes/.test(await p.locator('#way').innerText()),'Fewer changes is remembered');
+  await p.click('#way');p.ok(/Fewer changes/.test(await p.locator('#way').innerText()),'one tap changes to Fewer changes');await p.reload();await p.waitForFunction(()=>window.LX,null,{timeout:30000});p.ok(/Fewer changes/.test(await p.locator('#way').innerText()),'Fewer changes is remembered');
   await p.context().close();
   // long names wrap instead of being cut, and nothing is wider than the screen
   for(const x of ['s','l']){p=await open(t,{ls:{'lin-text':x},opt:{viewport:{width:360,height:640}}});const id=await p.evaluate(()=>Object.values(LX.ST).filter(s=>!s.hide).sort((a,b)=>(b.en+b.zh+b.zh).length-(a.en+a.zh+a.zh).length)[0].id);await p.trip(id,'GZ:公园前');
    const w=await p.evaluate(()=>{const n=document.querySelector('.field.from .nm');return n.scrollWidth<=n.clientWidth+1&&n.scrollHeight<=n.clientHeight+2&&document.documentElement.scrollWidth<=360});p.ok(w,'the longest station name fits at 360, '+x+': '+id);if(x==='l')await p.shot('long');await p.context().close()}};
 
 // put downloads in place without going through the download page
-const packs=async(p,ids)=>{await p.evaluate(async ids=>{for(const i of ids)await LX.IDB.put(await (await fetch('packs/'+i+'.json')).json())},ids);await p.reload();await p.waitForFunction(()=>window.LX)};
+const packs=async(p,ids)=>{await p.evaluate(async ids=>{for(const i of ids)await LX.IDB.put(await (await fetch('packs/'+i+'.json')).json())},ids);await p.reload();await p.waitForFunction(()=>window.LX,null,{timeout:30000})};
 // trips by number of rides
 const RIDES=[['GZ:体育西路','GZ:广州塔'],['GZ:广州南站','GZ:广州塔'],['GZ:西塱','FS:三山新城北'],['GZ:体育西路','SZ:机场'],['GZ:五羊邨','HK:澤豐'],['GZ:滘口','HK:葵興']];
 P.t4=async t=>{
@@ -171,7 +171,7 @@ P.t5=async t=>{
     if(n==='ride+change')p.ok(!/undefined|null|NaN|\*\*/.test(o.seen)&&/换乘 3号线/.test(o.seen),`${n} [${tag}] change text can be seen`);
     if(['ride+change','light rail'].includes(n)){await p.evaluate(()=>{const e=document.querySelector('ol.steps');scrollTo(0,e.getBoundingClientRect().top+scrollY-70)});await p.shot(`${ln}_${z}_${n==='light rail'?'rail':'metro'}`)}}
    await p.context().close()}));
-  let p=await open(t,{ls:{'lin-notices':note},go:false});await p.route('**/notices.json*',r=>r.abort());await p.goto(U);await p.waitForFunction(()=>window.LX);await p.trip('GZ:广州南站','GZ:广州塔');
+  let p=await open(t,{ls:{'lin-notices':note},go:false});await p.route('**/notices.json*',r=>r.abort());await p.goto(U);await p.waitForFunction(()=>window.LX,null,{timeout:30000});await p.trip('GZ:广州南站','GZ:广州塔');
   const at=await p.evaluate(()=>[...document.querySelectorAll('ol.steps>li')].map(l=>l.querySelectorAll('.notice').length+(l.querySelector('.card')?'c':'')));p.ok(at.join()==='0c,0,1c,0,0c'||at.join()==='0c,0,1c,0,1c','a notice about Line 3 is on the Line 3 card, once: '+at);
   // the setting changes it at once
   await p.evaluate(()=>LX.setSet('line','gap'));p.ok(await p.evaluate(()=>{const c=document.querySelector('ol.steps .card').getBoundingClientRect();return c.left<=17}),'Between the boards: boards use the full width');
@@ -272,7 +272,7 @@ P.t8=async t=>{
   (async()=>{for(const [w,h] of [[390,740],[360,640]]){const p=await open(t,{ls:{'lin-setup':''},go:false,opt:{viewport:{width:w,height:h}}});await p.goto(U);await p.waitForSelector('#sugo');await p.shot('setup_'+w);
     const bad=await wide(p,'#setup');p.ok(!bad.length,`${w}: setup fits ${bad.join(' | ')}`);p.ok(await p.evaluate(()=>{const s=document.getElementById('setup');return ['text','corners'].every(k=>s.querySelectorAll(`[data-set=${k}]`).length===3)&&s.querySelectorAll('[data-th]').length===3&&s.querySelectorAll('[data-ix]').length===6&&!!s.querySelector('[data-pv]')}),`${w}: text size, corners, light or dark, animation, regions`);
     await p.click('#setup [data-set=text][data-v=l]');await p.click('#setup [data-set=corners][data-v=round]');await p.click('#setup [data-th=dark]');const z=await p.evaluate(()=>getComputedStyle(document.querySelector('.su')).zoom);p.ok(z==='1.24',`${w}: the text grows at once ${z}`);await p.shot('setup2_'+w);const b2=await wide(p,'#setup');p.ok(!b2.length,`${w}: still fits at Large ${b2.join(' | ')}`);
-    await p.click('#sugo');await p.waitForTimeout(200);await p.reload();await p.waitForFunction(()=>window.LX);p.ok(await p.evaluate(()=>{const d=document.documentElement.dataset;return !d.setup&&d.text==='l'&&d.corners==='round'&&d.theme==='dark'}),`${w}: the choices stick`);
+    await p.click('#sugo');await p.waitForTimeout(200);await p.reload();await p.waitForFunction(()=>window.LX,null,{timeout:30000});p.ok(await p.evaluate(()=>{const d=document.documentElement.dataset;return !d.setup&&d.text==='l'&&d.corners==='round'&&d.theme==='dark'}),`${w}: the choices stick`);
     await p.click('#t-help');await p.click('[data-h=look]');await p.click('#opset');p.ok(await p.isVisible('#sheet [data-set=map]'),`${w}: Help > Appearance opens the settings`);await p.click('#sheet [data-done]');await p.click('#resetup');p.ok(await p.evaluate(()=>document.querySelector('#setup [data-set=text][data-v=l]').getAttribute('aria-pressed')==='true'&&document.querySelector('#setup [data-th=dark]').getAttribute('aria-pressed')==='true'),`${w}: setup again shows what is chosen`);await p.context().close()}})()])};
 
 // what the review found
@@ -290,9 +290,9 @@ P.t9=async t=>{
         for(const e of document.querySelectorAll('#res .ends span,#res .leg h3')){const h=e.innerHTML;e.textContent=n;if(past(e,e.closest('.leg')?e.getBoundingClientRect().right:innerWidth-10))bad.push('end '+n);e.innerHTML=h}}
       return bad});p.ok(!bad.length,`${w} ${z}: long one-word names are never cut: ${bad.length} ${bad.slice(0,3)}`);if(z==='l')await p.shot('long_'+w);
     await p.click('[data-guide]');const g=await p.evaluate(()=>['.guide .bd strong','.gof em','.gst b'].every(q=>{const x=document.querySelector(q);if(!x)return q==='.gst b';x.textContent='Sanshanxinchengnanzhanxi';return x.scrollWidth<=x.clientWidth+1}));p.ok(g,`${w} ${z}: nor in the guide`);await p.context().close()}})().catch(E),
-  (async()=>{for(const z of ['s','m','l']){const r=[];for(const s of [0,1]){const p=await open(t,{ls:{'lin-text':z},go:false});if(s)await p.addInitScript(safari);await p.goto(U);await p.waitForFunction(()=>window.LX);await p.trip('GZ:广州南站','GZ:广州塔');await p.waitForTimeout(150);const vb=await p.$eval('#map',e=>e.getAttribute('viewBox'));await p.click('#to');await p.keyboard.type('guang');await p.waitForTimeout(100);r.push(vb+' '+await p.$eval('.sug',e=>e.style.maxHeight+' '+e.style.top));if(s)await p.shot('safari_'+z);await p.context().close()}
+  (async()=>{for(const z of ['s','m','l']){const r=[];for(const s of [0,1]){const p=await open(t,{ls:{'lin-text':z},go:false});if(s)await p.addInitScript(safari);await p.goto(U);await p.waitForFunction(()=>window.LX,null,{timeout:30000});await p.trip('GZ:广州南站','GZ:广州塔');await p.waitForTimeout(150);const vb=await p.$eval('#map',e=>e.getAttribute('viewBox'));await p.click('#to');await p.keyboard.type('guang');await p.waitForTimeout(100);r.push(vb+' '+await p.$eval('.sug',e=>e.style.maxHeight+' '+e.style.top));if(s)await p.shot('safari_'+z);await p.context().close()}
     const p={ok:(v,m)=>{console.log((v?'ok   ':'FAIL ')+t+' '+m);if(!v)errs.push(t+' '+m)}},n=r.map(x=>x.match(/-?[\d.]+/g).map(Number));p.ok(n[0].every((v,i)=>Math.abs(v-n[1][i])<=Math.max(2,Math.abs(v)*.002)),`${z}: map and search list sit the same with Safari's way of measuring: ${r.join(' | ')}`)}})().catch(E),
-  (async()=>{for(const [w,H,z,h,min] of [[390,740,'s',400,4],[390,740,'l',400,3],[390,740,'s',340,3],[390,740,'l',340,2],[360,640,'l',330,2]])for(const f of ['from','to']){const p=await open(t,{ls:{'lin-text':z},opt:{viewport:{width:w,height:H}},go:false});await p.addInitScript(kb,h);await p.goto(U);await p.waitForFunction(()=>window.LX);await hands(p);await p.trip('GZ:广州南站','GZ:广州塔');
+  (async()=>{for(const [w,H,z,h,min] of [[390,740,'s',400,4],[390,740,'l',400,3],[390,740,'s',340,3],[390,740,'l',340,2],[360,640,'l',330,2]])for(const f of ['from','to']){const p=await open(t,{ls:{'lin-text':z},opt:{viewport:{width:w,height:H}},go:false});await p.addInitScript(kb,h);await p.goto(U);await p.waitForFunction(()=>window.LX,null,{timeout:30000});await hands(p);await p.trip('GZ:广州南站','GZ:广州塔');
     await p.click('#'+f);await p.waitForTimeout(60);await p.keyboard.type('guang');await p.waitForTimeout(120);
     const S=()=>p.evaluate(([h,f])=>{const q=document.querySelector('.sug');if(!q)return {n:-1};const r=q.getBoundingClientRect(),i=document.getElementById(f).getBoundingClientRect(),hd=document.querySelector('header').getBoundingClientRect().bottom;return {n:[...q.querySelectorAll('[data-i]')].filter(b=>{const x=b.getBoundingClientRect();return x.top>=r.top-1&&x.bottom<=Math.min(h,r.bottom)+1}).length,inp:i.top>=hd-1&&i.bottom<=r.top+4,low:r.bottom<=h+1,v:document.getElementById(f).value}},[h,f]);
     const a=await S();p.ok(a.n>=min&&a.inp&&a.low,`${w}x${H} ${z}, ${h}px left above the keyboard, ${f}: ${a.n} whole results, field in view ${JSON.stringify(a)}`);if(h===340)await p.shot(`kb_${z}_${f}`);

@@ -1,6 +1,6 @@
 const {chromium}=require('playwright');
 const cases=[['体育西路','福田'],['西塱','机场北'],['广州东站','罗湖'],['罗湖','深圳北站'],['赤沙','广州东站'],['深圳北站','机场'],['南沙客运港','福田'],['公园前','白云文化广场'],['赤湾','溪涌']];
-(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1200,height:900}});await p.addInitScript(()=>{try{if(!localStorage.getItem("lin-setup")){localStorage.setItem("lin-setup","1");localStorage.setItem("lin-intro","none")}}catch(e){}});
+(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1200,height:900}});await p.addInitScript(()=>{try{if(!localStorage.getItem("lin-setup")){localStorage.setItem("lin-setup","1");localStorage.setItem("lin-news","off");localStorage.setItem("lin-intro","none")}}catch(e){}});
 const errs=[];p.on('pageerror',e=>errs.push(e.message));
 await p.goto('file://'+require('path').resolve(__dirname,'../build/lin-express.html'));await p.waitForTimeout(300);
 for(const [a,c] of cases){

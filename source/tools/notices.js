@@ -13,7 +13,7 @@ const DOC2={updated:'2027-01-08',notices:[...DOC.notices,N('h',{lines:['GZ1'],fr
 const has=(t,id)=>t.includes('NOTICE-'+id.toUpperCase());
 async function ctx(b,route){const c=await b.newContext({...devices['iPhone 13'],deviceScaleFactor:1,serviceWorkers:'block',timezoneId:'Asia/Shanghai'});
  await c.clock.setFixedTime(new Date('2027-01-08T10:00:00+08:00'));
- await c.addInitScript(()=>{localStorage.setItem('lin-setup','1');localStorage.setItem('lin-intro','none')});
+ await c.addInitScript(()=>{localStorage.setItem('lin-setup','1');localStorage.setItem('lin-news','off');localStorage.setItem('lin-intro','none')});
  await c.route('**/notices.json',route);return c}
 async function plan(p,a,z){for(const [f,v] of [['#from',a],['#to',z]]){await p.fill(f,v);await p.waitForTimeout(300);await p.keyboard.press('Enter');await p.waitForTimeout(300)}await p.waitForTimeout(400)}
 const texts=async(p,s)=>(await p.locator(s).allInnerTexts()).join('\n');

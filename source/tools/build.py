@@ -36,6 +36,12 @@ def dark(css):   # @dark{...} once in looks.css, here for "the phone is dark" an
     return out
 tpl = tpl.replace('/*LOOKS*/', dark(open(src('looks.css')).read()))
 import themes
+import news
+# JavaScript lets a second function take the place of the first without a word (a new openPop once broke the popup of the stations)
+for m in re.finditer(r'<script(?![^>]*json)[^>]*>(.*?)</script>', tpl, re.S):
+    fs = re.findall(r'^(?:async )?function (\w+)\(', m[1], re.M); two = sorted({f for f in fs if fs.count(f) > 1})
+    if two: sys.exit('template.html: two functions with the same name: ' + ', '.join(two))
+tpl = tpl.replace('/*NEWS*/', json.dumps(news.bundle(), ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/'))
 tpl = tpl.replace('/*THEMES*/', themes.css()).replace('/*SCENES*/', json.dumps(themes.scenes(), ensure_ascii=False).replace('</', '<\\/'))
 tpl = tpl.replace('/*INTRO*/', open(src('intro.css')).read().replace('/*SEAL*/', b64('seal.png', 'image/png')))
 icon_inline = b64('icon.png', 'image/png')
@@ -76,8 +82,11 @@ man = {"name": "Lin Express", "short_name": "Lin Express",
                  {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}]}
 open(root('manifest.webmanifest'), 'w').write(json.dumps(man, indent=2))
 
+# the list of updates as a file too: the version before reads it to say what is new (template.html, newer())
+open(root('news.json'), 'w').write(json.dumps(news.load(), ensure_ascii=False, separators=(',', ':')))
+
 # 4. Service worker; its version is a hash of the app files, so any change triggers an update on phones
-files = ['index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'] + ['maps/' + MX[m]['pre'] for m in MAPS] + ['maps/' + MX[m]['file'] for m in MAPS]
+files = ['index.html', 'news.json', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'] + ['maps/' + MX[m]['pre'] for m in MAPS] + ['maps/' + MX[m]['file'] for m in MAPS]
 ver = hashlib.sha256(b''.join(open(root(f), 'rb').read() for f in files)).hexdigest()[:10]
 # the page knows its own version, so "Check for updates" compares what is on screen, not what is cached
 assert h.count('__APPV__') == 1
@@ -85,7 +94,7 @@ open(root('index.html'), 'w').write(h.replace('__APPV__', ver))
 open(src('build/lin-express.html'), 'w').write(single.replace('__APPV__', ver))
 sw = '''// Lin Express offline cache. The version changes whenever the app changes.
 const V='lin-express-%s';
-const FILES=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./apple-touch-icon.png',%s];
+const FILES=['./','./index.html','./news.json','./manifest.webmanifest','./icon-192.png','./icon-512.png','./apple-touch-icon.png',%s];
 // the page and the small map previews first, so a first visit's Maps tab isn't waiting behind the full-size maps
 const FULL=FILES.filter(u=>/\/maps\/.*\.webp$/.test(u)&&!/-pre\.webp$/.test(u));
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(async c=>{const get=async u=>{

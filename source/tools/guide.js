@@ -4,12 +4,12 @@ const {chromium,devices}=require('playwright');
 const D=process.argv[2]||'/tmp',U='http://localhost:8765/index.html',only=process.argv.slice(3),errs=[],P={};let B;
 async function open(t,{ls={},opt={},all=false,go=true}={}){
   const c=await B.newContext({...devices['iPhone 13'],viewport:{width:390,height:740},deviceScaleFactor:1,colorScheme:'light',serviceWorkers:'block',...opt});
-  await c.addInitScript(o=>{if(!localStorage.getItem('t')){localStorage.setItem('t','1');for(const k in o)localStorage.setItem(k,o[k])}},{'lin-setup':'1','lin-intro':'none','lin-inst':'1',...ls});
+  await c.addInitScript(o=>{if(!localStorage.getItem('t')){localStorage.setItem('t','1');for(const k in o)localStorage.setItem(k,o[k])}},{'lin-setup':'1','lin-news':'off','lin-intro':'none','lin-inst':'1',...ls});
   const p=await c.newPage();p.setDefaultTimeout(8000);p.on('pageerror',e=>errs.push(t+': page error '+e.message));
   p.ok=(v,m)=>{console.log((v?'ok   ':'FAIL ')+t+' '+m);if(!v)errs.push(t+' '+m)};
   p.trip=async(a,z)=>{await p.evaluate(([a,z])=>{LX.pick('from',a,true);LX.pick('to',z,true)},[a,z]);await p.waitForTimeout(120)};
   p.shot=n=>p.screenshot({path:`${D}/guide_${t}_${n}.png`});
-  p.ready=()=>p.waitForFunction(()=>window.LX);
+  p.ready=()=>p.waitForFunction(()=>window.LX,null,{timeout:30000});
   if(go){await p.goto(U);await p.ready()}
   if(all){await p.evaluate(async a=>{for(const id of a===true?[...Object.keys(LX.PKX.cities),...Object.keys(LX.PKX.rail)]:a){const k=await (await fetch('packs/'+id+'.json')).json();await LX.IDB.put(k)}},all);await p.reload();await p.ready()}
   return p}

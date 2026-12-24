@@ -24,6 +24,9 @@ Honour these without re-asking; they were each decided deliberately.
   connection must degrade gracefully and must not be required to plan a trip.
 - **Places the app doesn't know** are handed to Amap (高德), not guessed: Help → "Finding a station" leads with
   "Not in Lin Express? Search it in Amap".
+- **Update names:** the first named release is **Beta 1.0**. Something new to try is the next `X.Y` (Beta 1.1); fixes and small improvements are `X.Y.Z`
+  (Beta 1.1.1). It becomes "Version 1.0" only when the owner says so. After a big one the What's new page opens if the person tapped Update, else a card on
+  Route; after a small one a single line. Feedback goes through the phone's own share menu, never by itself.
 - **Permissions and tools:** the owner has said "if you need any permissions just ask; I'm down for anything that'll
   improve the app and your workflow and speed". Propose access, tools or environment changes that would help — briefly,
   with the reason — rather than working around a block silently.
@@ -106,6 +109,16 @@ One look, the owner's pick after an eye test and samples: a station sign. The de
 - Khmer is OFF until a relative of the owner has checked it. The draft is `source/lang/km-draft.json` (not used by the app) and
   the sample artifact "Lin Express language sample"; leave both as they are.
 
+## Updates (What's new) and feedback
+
+- `source/news.json` is the list of releases, newest first, English and Chinese side by side; `source/tools/news.py` explains the format, checks it, and holds the
+  pictures of the cards (`PICS`). `build.py` puts it in the page and writes `/news.json`, which the version *before* reads from the waiting version's cache to
+  say "Beta 1.1 is ready · What's new". An old app shows only its words, so nothing new in `PICS` or the CSS can break it; don't rename the fields.
+- What a phone has seen: `lin-news` (last version; `0` = used the app before names; `off` = tests). `lin-upgo` (session) = tapped Update. New to the app: nothing shows.
+- Every other suite sets `lin-news` to `off`, so a new entry never moves what they measure. `news.js` uses a list of its own, except for the text of Beta 1.0.
+- Feedback (`fb…` in template.html): what is shown is exactly what is sent; the address the person stays at is never in it; the draft stays on the phone (`lin-draft`).
+- Text for the owner's friends: short, what they can do now, no code words. Chinese in the same entry.
+
 ## Build and test
 
 Use the lin-express-ship skill to build, test and release — it runs all of this in one script. For a single check:
@@ -113,9 +126,9 @@ Use the lin-express-ship skill to build, test and release — it runs all of thi
 ```bash
 python3 source/tools/build_region.py && python3 source/tools/build.py
 python3 -m http.server 8765        # from the repo root, in the background; many tests need it
-node source/tools/exits.js /tmp/shots       # any suite: test3 mob feat packs dlui updbtn maps swfirst exits notices stretch opening stepfree sign lang guide themes
+node source/tools/exits.js /tmp/shots       # any suite: test3 mob feat packs dlui updbtn maps swfirst exits notices stretch opening stepfree sign lang guide themes news
 bash .claude/skills/lin-express-ship/scripts/suites.sh sign mob     # several side by side; no names = all of them, about 2 minutes
-python3 source/tools/test_exits_places.py   # and test_webp_maps.py, test_notices.py — print "ok"
+python3 source/tools/test_exits_places.py   # and test_webp_maps.py, test_notices.py, test_news.py — print "ok"
 python3 source/tools/notices.py             # checks notices.json
 node source/tools/searchcheck.js            # every station findable, downloaded or not
 python3 source/tools/audit.py               # network reachability
@@ -202,7 +215,8 @@ in January. New-station positions come from OpenStreetMap via QLever (`coords_os
 - **A station can exist but be unroutable** (Zhangjiajie): check `audit.py` and `citytrips.js` for new cities, not just
   that the station appears in search.
 - **Update button:** the app's "Check for updates" (Help → Offline, install & updates) compares the version on screen,
-  not the cached one; the service worker version is a hash of the app files, so any app change makes a new version.
+  not the cached one; the service worker version is a hash of the app files, so any app change makes a new version
+  (and needs a new name in `source/news.json`).
 - **Station positions** marked `est` are guesses; `build_region.py` prints them. Exits and places skip them.
 - Big Wikidata queries time out: `wd_places.ask()` splits the area into quarters. A city whose download fails keeps its
   previous places (`compute()` falls back to `places_auto.json`).
@@ -213,6 +227,7 @@ in January. New-station positions come from OpenStreetMap via QLever (`coords_os
 - Measure from `barEnd()` (the folded bar), not from the header: with a folding picture the header is taller at the top of the page.
 - A drawing can be in the page and still not show (a box of zero width). Test pictures by their pixels (`themes.js t3`), and text over pictures
   by the contrast measured in a screenshot at several scroll points (`themes.js t6`).
+- **A word can break inside a button without the button overflowing** ("Updat/e" was live for weeks). `fit` in `news.js` looks at every word, at 320 px and Large.
 - A test that times out only in the full run is usually too many pages starting at once: measure (`one alone` against `twenty at once`), then let
   at most four start together (`turn` in `sign.js`) or wait for the thing itself. Don't rerun and hope; don't take screenshots during a release.
 - "It failed before the change" counts only if the server was up: read the message of a failing test, not just the word FAIL.

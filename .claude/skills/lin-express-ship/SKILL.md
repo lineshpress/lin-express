@@ -8,13 +8,19 @@ description: Ship Lin Express — build, run every test and the data check, put 
 The owner uses the app on an iPhone from the live site, and also opens the claude.ai artifact. A change is done only when
 both show it. This skill does the whole release with one script and one artifact call, so nothing gets skipped.
 
+## 0. Name it
+
+Every release that changes the app needs an entry on top of `source/news.json` (names and rules: the handbook's "Update names"; format: `source/tools/news.py`):
+something new to try = the next `X.Y` with `"big": true`, a title and cards; fixes, new data and small improvements = `X.Y.Z` with one line each
+(`new`, `better`, `fixed`, `maps`). English and Chinese, in words a friend understands, the date of the release. `ship.sh --push` refuses without it.
+
 ## 1. Check it (no push)
 
 ```bash
 bash .claude/skills/lin-express-ship/scripts/ship.sh            # add --data if place/exit/city data or build_region inputs changed
 ```
 
-It builds (`build.py`; with `--data` first `build_region.py`), runs the data check, the notices check (`notices.py`), the three Python tests, the fourteen Playwright
+It builds (`build.py`; with `--data` first `build_region.py`), runs the data check, the notices check (`notices.py`), the Python tests, the Playwright
 suites (`suites.sh`: four at a time, `updbtn` last and alone) against a local copy on port 8765 (it starts and stops its own server if none is running), then `searchcheck.js`
 and `audit.py` (`--quick` skips those two, ~2 min saved — only for quick in-between checks, never for the real ship).
 About 4 minutes. It stops at the first failure and prints the log path: read the log, fix the cause, run again.
@@ -63,20 +69,21 @@ The artifact is the single-file build `source/build/lin-express.html` (maps inli
 
 1. `list_files` on the slug → its `version` is the base version.
 2. `publish_files` with `slug`, `base_version`, `files: [{as: "index.html", path: "<repo>/source/build/lin-express.html"}]`,
-   and a short `label`. Leave `title`/`icon` out (kept).
+   and the name as `label` ("Beta 1.1"). Leave `title`/`icon` out (kept).
 3. If it reports a conflict, someone changed it: read it, keep their changes, retry.
 
 Tell the owner you "updated the artifact" — not "published" it (it stays private to them).
 
 ## 5. Tell the owner
 
-In plain words, for someone reading on a phone: what changed for them, that it's live, and that the app picks it up via
+In plain words, for someone reading on a phone: the name of the release, what changed for them, that it's live, and that the app picks it up via
 Help → "Offline, install & updates" → "Check for updates" (or reopening it). Downloaded cities whose pack changed are offered the update. Mention
 anything you left undone or decided on their behalf.
 
 ## If a release goes wrong
 
 Undo with a new commit, never by rewriting the live branch: `git revert <commit>` (on a branch), then ship again as above.
+Keep the list going forward: leave the bad release's entry out and put a new `X.Y.Z` on top that says what was taken back.
 Phones pick up the reverted version like any update. The artifact follows when you update it from the rebuilt
 `source/build/lin-express.html`. Tell the owner what broke and that it's rolled back.
 

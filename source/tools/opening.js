@@ -3,7 +3,7 @@
 const {chromium,devices}=require('playwright');const U=process.env.U||'http://localhost:8765/',D=process.argv[2]||'.';
 const bad=[],ok=(c,m)=>{console.log((c?'✓ ':'✗ ')+m);if(!c)bad.push(m)};
 async function at(b,when){const c=await b.newContext({...devices['iPhone 13'],deviceScaleFactor:1,serviceWorkers:'block',timezoneId:'Asia/Shanghai'});
- await c.clock.setFixedTime(new Date(when));await c.addInitScript(()=>{localStorage.setItem('lin-setup','1');localStorage.setItem('lin-intro','none')});
+ await c.clock.setFixedTime(new Date(when));await c.addInitScript(()=>{localStorage.setItem('lin-setup','1');localStorage.setItem('lin-news','off');localStorage.setItem('lin-intro','none')});
  await c.route('**/notices.json',r=>r.fulfill({json:{updated:'2026-12-21',notices:[]}}));
  const p=await c.newPage();p.on('pageerror',e=>errs.push(e.message));await p.goto(U);await p.waitForTimeout(800);return [c,p]}
 const errs=[];

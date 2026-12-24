@@ -48,6 +48,7 @@ worker's version is a hash of the app files.
 | `tools/guide.js` | Checks of the guide (`g1`, `g4`), the city list (`g2`) and the smooth route map (`g3`). |
 | `tools/themes.py` | The six themes: their colours, light and dark, and the drawings under the top bar. `build.py` puts them in the page. |
 | `tools/themes.js` | Checks of the themes: choosing (`t1`), contrast and line colours (`t2`), every screen (`t3`), the set-up (`t4`), the picture in the top bar (`t5`), reading over the picture (`t6`). `webkit.js`: the main paths in WebKit, Safari's engine. `samelook.js`: what looks different from the live version. |
+| `news.json`, `tools/news.py` | The releases: names, dates and what changed, English and Chinese (format in `news.py`; `test_news.py`). `tools/news.js`: who sees what after an update (`n1`, `n2`), the pages (`n3`), feedback (`n4`), sizes, words and colours (`n5`). `updbtn.js`: the update itself, with made-up releases. |
 | `tools/sign.js` | Checks of the look and every screen: settings, bar, form, answer, boards, map, guide, other tabs. `node source/tools/sign.js /tmp/shots t5` runs one part. |
 
 ## Region packs

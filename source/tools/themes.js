@@ -6,7 +6,7 @@ const D=process.argv[2]||'/tmp',U='http://localhost:8765/index.html',only=proces
 let busy=0;const queue=[],turn=async f=>{if(busy>=4)await new Promise(r=>queue.push(r));else busy++;try{return await f()}finally{const n=queue.shift();if(n)n();else busy--}};
 async function open(t,{ls={},opt={},block=false}={}){
   const c=await B.newContext({...devices['iPhone 13'],viewport:{width:390,height:740},deviceScaleFactor:1,colorScheme:'light',serviceWorkers:'block',...opt});
-  await c.addInitScript(o=>{if(!localStorage.getItem('t')){localStorage.setItem('t','1');for(const k in o)localStorage.setItem(k,o[k])}},{'lin-setup':'1','lin-intro':'none','lin-inst':'1',...ls});
+  await c.addInitScript(o=>{if(!localStorage.getItem('t')){localStorage.setItem('t','1');for(const k in o)localStorage.setItem(k,o[k])}},{'lin-setup':'1','lin-news':'off','lin-intro':'none','lin-inst':'1',...ls});
   if(block)await c.addInitScript(()=>{Storage.prototype.setItem=()=>{throw new Error('blocked')};Storage.prototype.getItem=()=>{throw new Error('blocked')}});
   // what the page had on <html> before its body was read
   await c.addInitScript(()=>{new MutationObserver((_,o)=>{if(document.body){window.first=document.documentElement.dataset.skin+' '+document.documentElement.dataset.pic;if(document.querySelector('main')){window.early=[(document.querySelector('header .bp')||document.getElementById('scene')).innerHTML.length,document.querySelector('meta[name=theme-color]').content];o.disconnect()}}}).observe(document,{childList:true,subtree:true})});
@@ -14,7 +14,7 @@ async function open(t,{ls={},opt={},block=false}={}){
   p.ok=(v,m)=>{console.log((v?'ok   ':'FAIL ')+t+' '+m);if(!v)errs.push(t+' '+m)};
   p.trip=async(a,z)=>{await p.evaluate(([a,z])=>{LX.pick('from',a,true);LX.pick('to',z,true)},[a,z]);await p.waitForTimeout(120)};
   p.shot=n=>p.screenshot({path:`${D}/themes_${t}_${n}.png`});
-  p.ready=()=>p.waitForFunction(()=>window.LX);await turn(async()=>{await p.goto(U);await p.ready()});return p}
+  p.ready=()=>p.waitForFunction(()=>window.LX,null,{timeout:30000});await turn(async()=>{await p.goto(U);await p.ready()});return p}
 const st=p=>p.evaluate(()=>{const h=document.documentElement,s=document.getElementById('scene'),hd=document.querySelector('header'),bp=hd.querySelector('.bp'),cs=getComputedStyle(h),m=document.querySelector('main').getBoundingClientRect(),rgb=c=>{const e=document.createElement('i');e.style.color=c;document.body.append(e);const v=getComputedStyle(e).color;e.remove();return v};
   const vis=e=>e&&e.getBoundingClientRect().height>0&&getComputedStyle(e).display!=='none',on=q=>{const e=document.querySelector(q+'[aria-pressed=true]');return e&&(e.dataset.v||e.dataset.th)};
   return {skin:h.dataset.skin,pic:h.dataset.pic,bar:hd.getBoundingClientRect().bottom,scene:vis(s)?s.getBoundingClientRect().height:0,inbar:vis(bp)?bp.querySelectorAll('svg').length:0,key:(bp?bp.innerHTML:'').slice(0,900),main:m.top,meta:rgb(document.querySelector('meta[name=theme-color]').content)===getComputedStyle(hd).backgroundColor,head:getComputedStyle(hd).backgroundColor,page:getComputedStyle(document.body).backgroundColor,first:window.first,

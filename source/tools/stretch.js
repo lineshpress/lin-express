@@ -4,7 +4,7 @@ const {chromium,devices}=require('playwright');const U=process.env.U||'http://lo
 const bad=[],ok=(c,m)=>{console.log((c?'✓ ':'✗ ')+m);if(!c)bad.push(m)};
 async function plan(p,a,z){for(const [f,v] of [['#from',a],['#to',z]]){await p.fill(f,v);await p.waitForTimeout(300);await p.keyboard.press('Enter');await p.waitForTimeout(300)}await p.waitForTimeout(400)}
 (async()=>{const b=await chromium.launch();const c=await b.newContext({...devices['iPhone 13'],deviceScaleFactor:1,serviceWorkers:'block'});
- await c.addInitScript(()=>{localStorage.setItem('lin-setup','1');localStorage.setItem('lin-intro','none');
+ await c.addInitScript(()=>{localStorage.setItem('lin-setup','1');localStorage.setItem('lin-news','off');localStorage.setItem('lin-intro','none');
   Object.defineProperty(navigator,'clipboard',{value:{writeText:async t=>{window.__copied=t}}});Object.defineProperty(navigator,'share',{value:undefined})});
  await c.route('**/notices.json',r=>r.fulfill({json:{updated:'2026-12-21',notices:[]}}));
  const p=await c.newPage();const errs=[];p.on('pageerror',e=>errs.push(e.message));

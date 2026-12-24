@@ -9,7 +9,7 @@ const st=p=>p.evaluate(()=>{const i=document.getElementById('oimg'),l=document.g
 async function hold(p,file){let release;const gate=new Promise(r=>release=r);
   await p.route('**/maps/'+file+'*',async r=>{if(r.request().url().split('?')[0].endsWith('/'+file)){await gate;await r.continue().catch(()=>{})}else await r.continue()});return ()=>release()}
 async function page(b,init){const c=await b.newContext({...devices['iPhone 13'],deviceScaleFactor:1,serviceWorkers:'block'});
-  await c.addInitScript(init||(()=>{}));await c.addInitScript(()=>{localStorage.setItem('lin-setup','1');localStorage.setItem('lin-intro','none')});
+  await c.addInitScript(init||(()=>{}));await c.addInitScript(()=>{localStorage.setItem('lin-setup','1');localStorage.setItem('lin-news','off');localStorage.setItem('lin-intro','none')});
   const p=await c.newPage();p.errs=[];p.on('pageerror',e=>p.errs.push(e.message));return [c,p]}
 const city=async(p,c)=>{await p.click('#omsel .cbtn');await p.click(`#cpop [data-cgo=${c}]`)};
 (async()=>{const b=await chromium.launch();const errs=[];

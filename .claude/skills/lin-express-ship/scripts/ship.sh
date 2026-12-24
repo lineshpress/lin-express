@@ -15,6 +15,8 @@ LIVE_BRANCH='main-/-(root)'; SITE='https://lineshpress.github.io/lin-express'; R
 LOGS=${LOGS:-/tmp/lin-ship}; SHOTS=${SHOTS:-$LOGS/shots}; mkdir -p "$LOGS" "$SHOTS"
 DATA=0; PUSH=0; QUICK=0
 for a in "$@"; do case $a in --data) DATA=1;; --push) PUSH=1;; --quick) QUICK=1;; *) echo "unknown option $a"; exit 2;; esac; done
+# one at a time: two runs at once share the logs and the computer, and fail for no reason
+exec 9> "$LOGS/.lock"; flock -n 9 || { echo 'SHIP STOPPED: another ship.sh is still running'; exit 1; }
 say() { printf '\n== %s\n' "$*"; }
 fail() { printf '\nSHIP STOPPED: %s\n' "$*"; exit 1; }
 
@@ -23,6 +25,11 @@ if [ $DATA = 1 ]; then say 'data_region.json'; python3 source/tools/build_region
 say 'build'
 python3 source/tools/build.py > "$LOGS/build.log" 2>&1 || { tail -20 "$LOGS/build.log"; fail 'build.py'; }
 VER=$(grep -o "lin-express-[0-9a-f]*" sw.js | head -1); echo "built $VER"
+
+# the name of this version (source/news.json): a changed app needs a new one
+say 'the name of this version'
+git fetch -q origin "refs/heads/$LIVE_BRANCH" && { git show FETCH_HEAD:news.json > "$LOGS/live-news.json" 2>/dev/null || echo '[]' > "$LOGS/live-news.json"; git show FETCH_HEAD:sw.js > "$LOGS/live-sw.js"; } || fail 'could not fetch the live version'
+python3 source/tools/news.py --named "$LOGS/live-news.json" "$LOGS/live-sw.js" sw.js || { [ $PUSH = 0 ] || fail 'it needs a name'; }
 
 # 2. data check -------------------------------------------------------------------------------------------
 say 'data check'
@@ -38,13 +45,13 @@ python3 source/tools/notices.py || fail 'notices.json has problems (see above)'
 
 # 3. tests ------------------------------------------------------------------------------------------------
 say 'python tests'
-for t in test_webp_maps test_exits_places test_notices; do
+for t in test_webp_maps test_exits_places test_notices test_news; do
   python3 source/tools/$t.py > "$LOGS/$t.log" 2>&1 && tail -1 "$LOGS/$t.log" | grep -qx ok && echo "$t ok" || { tail -15 "$LOGS/$t.log"; fail "$t"; }
 done
 
 SERVER=
 if ! curl -s -o /dev/null -m 3 http://localhost:8765/index.html; then
-  python3 -m http.server 8765 > /dev/null 2>&1 & SERVER=$!; sleep 1
+  python3 -m http.server 8765 > /dev/null 2>&1 9>&- & SERVER=$!; sleep 1
 fi
 trap '[ -n "$SERVER" ] && kill $SERVER 2>/dev/null' EXIT
 

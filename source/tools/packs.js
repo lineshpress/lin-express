@@ -5,7 +5,7 @@ const U=process.env.U||'http://localhost:8765/',D=process.argv[2]||'.';
 (async()=>{const b=await chromium.launch();const errs=[];const ok=(c,m)=>{console.log((c?'✓ ':'✗ ')+m);if(!c)errs.push(m)};
  let c=await b.newContext({...devices['iPhone 13'],deviceScaleFactor:1});let p=await c.newPage();
  p.on('pageerror',e=>errs.push(e.message));
- await p.addInitScript(()=>{if(!localStorage.getItem('lin-setup')){localStorage.setItem('lin-setup','1');localStorage.setItem('lin-intro','none')}});
+ await p.addInitScript(()=>{if(!localStorage.getItem('lin-setup')){localStorage.setItem('lin-setup','1');localStorage.setItem('lin-news','off');localStorage.setItem('lin-intro','none')}});
  await p.goto(U);await p.waitForTimeout(800);
  ok((await p.evaluate(()=>Object.keys(LX.HAVE).length))===0,'nothing downloaded at first');
  await p.fill('#to','Jianghan Road');await p.waitForTimeout(300);

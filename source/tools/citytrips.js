@@ -6,7 +6,7 @@
 const {chromium}=require('playwright');
 const U=process.env.U||'http://localhost:8765/',[codes,...pairs]=process.argv.slice(2),code=codes.split(',')[0];   // BJ,SH,CNR loads several packs
 (async()=>{const b=await chromium.launch(),p=await b.newPage(),errs=[];p.on('pageerror',e=>errs.push(e.message));
- await p.addInitScript(()=>{localStorage.setItem('lin-setup','1');localStorage.setItem('lin-intro','none')});
+ await p.addInitScript(()=>{localStorage.setItem('lin-setup','1');localStorage.setItem('lin-news','off');localStorage.setItem('lin-intro','none')});
  await p.goto(U);await p.waitForTimeout(600);
  for(const c of codes.split(','))await p.evaluate(async c=>{const pk=await (await fetch('packs/'+c+'.json',{cache:'no-store'})).json();
    await new Promise((ok,no)=>{const r=indexedDB.open('lin-packs');r.onsuccess=()=>{const t=r.result.transaction('packs','readwrite');
