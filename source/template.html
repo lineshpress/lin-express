@@ -42,9 +42,9 @@ el.addEventListener('click',end);window.LXintro=play;if(h.dataset.intro)play(h.d
 <header><div class="top"><span class="logo" aria-hidden="true"><i></i><i></i><i></i><i></i></span><h1>Lin Express<small lang="zh">中国地铁与火车</small></h1><button type="button" class="ib" id="gear" aria-label="Settings" aria-haspopup="dialog"></button></div></header>
 <div class="scene" id="scene" aria-hidden="true"></div>
 <script id="scenes" type="application/json">/*SCENES*/</script>
-<script>/* the theme's picture and the phone's status bar, before the rest of the page is read */
-(function(){var h=document.documentElement,all;window.LXSCENE=function(){var el=document.getElementById('scene'),k=h.dataset.skin;el.innerHTML='';if(k==='now'||h.dataset.pic==='off')return;
-try{all=all||JSON.parse(document.getElementById('scenes').textContent);el.innerHTML=all[k]||''}catch(e){}};LXSCENE();
+<script>/* the theme's picture (under the top bar, and in the set-up) and the phone's status bar, before the rest of the page is read */
+(function(){var h=document.documentElement,all;window.LXSCENE=function(){var k=h.dataset.skin,v='';if(k!=='now'&&h.dataset.pic!=='off')try{all=all||JSON.parse(document.getElementById('scenes').textContent);v=all[k]||''}catch(e){}
+document.querySelectorAll('.scene').forEach(function(el){el.innerHTML=v})};LXSCENE();
 document.querySelector('meta[name=theme-color]').content=getComputedStyle(h).getPropertyValue('--head').trim()})()</script>
 <main>
 <div class="instbar" id="instbar" hidden></div>
@@ -1143,13 +1143,13 @@ introPicker(document.getElementById('ixhelp'));
 function openSetup(){const h=document.documentElement,el=document.getElementById('setup');let th='auto';try{th=localStorage.getItem('lin-theme')||'auto'}catch(e){}
   el.innerHTML=`<div class="su" role="dialog" aria-modal="true" aria-labelledby="suh"><div class="lg" aria-hidden="true"><i style="background:#f3d03e"></i><i style="background:#c5003e"></i><i style="background:#00ab39"></i><i style="background:#db6d1c"></i></div>
    <h1 id="suh">${T`Welcome to Lin Express`}</h1><p class="lead">${T`The offline metro and train guide for China. Choose how it looks and which regions you want. You can change all of this later: the gear at the top has the look, and <b>Help</b> has the rest.`}</p>
-   <section>${lgRow}${setRow('text')}${setRow('corners')}${thRow}</section>
+   <section>${lgRow}${setRow('text')}${setRow('corners')}${thRow}${setRow('skin')}${setRow('pic')}<div class="scene" aria-hidden="true"></div></section>
    <section><h2>${T`Start-up animation`}</h2><p>${T`Plays each time the app opens. Tap it to skip.`}</p><div id="suix"></div></section>
    <section><h2>${T`More regions`} <span class="opt">${T`optional`}</span></h2><p>${T`Guangdong, Hong Kong and Macau are built in. Add other cities now, or later in Help → Downloads. The app also offers them when you search for a place there.`}</p><div id="suregions"></div><p class="mute" id="sust"></p></section>
    <button type="button" class="btn go" id="sugo">${T`Start using Lin Express`}</button></div>`;
   el.querySelectorAll('[data-th]').forEach(b=>{b.setAttribute('aria-pressed',b.dataset.th===th);b.onclick=()=>setTheme(b.dataset.th)});
   introPicker(el.querySelector('#suix'));regionPicker(el.querySelector('#suregions'));
-  h.dataset.setup='1';el.scrollTop=0;
+  h.dataset.setup='1';el.scrollTop=0;LXSCENE();
   el.querySelector('#sugo').onclick=async()=>{try{localStorage.setItem('lin-setup','1')}catch(e){}
     const ids=pickedRegions(el.querySelector('#suregions')),go=el.querySelector('#sugo');if(ids.length){go.disabled=true;go.textContent=T`Downloading…`;if(await getPacks(ids,{},el.querySelector('#sust')))return;go.disabled=false;go.textContent=T`Start using Lin Express`;toast(T`Download failed: add regions later in Help → Downloads`)}
     delete h.dataset.setup;el.innerHTML='';window.scrollTo(0,0);

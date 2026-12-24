@@ -74,7 +74,7 @@ One look, the owner's pick after an eye test and samples: a station sign. The de
   (`lin-easy`). They are applied before the first paint. Text size is a `zoom` on the words, never on maps or the bar.
 - Searching opens a small popup under the field, never a full-screen menu; recent trips are always in view.
 - The map can always be dragged, pinched and tapped.
-- Themes (`lin-skin`, drawings `lin-pic`) live in `source/tools/themes.py`; "Original" is the default. Station boards (`--sign`) stay dark in every
+- Themes (`lin-skin`, drawings `lin-pic`) live in `source/tools/themes.py`; "Original" is the default. They are in the gear and the first-time set-up. Station boards (`--sign`) stay dark in every
   theme; only the top bar has its own colour (`--head`). A new theme needs light and dark, a drawing, a name in `SETUI` and `LXSETS`, and `themes.js` ok.
 - Colours are variables, set only in the first two blocks of `looks.css` and in `themes.py`. Metro line colours come from the data (`lcss()`),
   and are lightened in dark (`lite()`); never theme them.

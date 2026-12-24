@@ -74,3 +74,4 @@ html[data-setup] #setup{display:block}html[data-setup] body{overflow:hidden}
 .su .go{width:100%;font-size:18px;min-height:54px;border-radius:var(--R);margin-top:6px}
 .su .op3:first-child{border-top:0;padding-top:0}.su .op3:last-child{padding-bottom:0}.su .ixre{min-height:44px;padding:0 14px}
 @media (prefers-reduced-motion:reduce){.iv *{animation-duration:.01s!important;animation-delay:0s!important}}
+@media(max-width:340px){.su{padding-left:10px;padding-right:10px}.su section{padding-left:8px;padding-right:8px}.su .op3.lg{display:block}}

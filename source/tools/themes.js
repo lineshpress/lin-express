@@ -1,4 +1,4 @@
-// The themes: choosing (t1), colours (t2), every screen (t3).
+// The themes: choosing (t1), colours (t2), every screen (t3), the set-up (t4).
 // Needs the site served from the repository root: python3 -m http.server 8765   then   node source/tools/themes.js [shots-folder] [part ...]
 const {chromium,devices}=require('playwright');
 const D=process.argv[2]||'/tmp',U='http://localhost:8765/index.html',only=process.argv.slice(3),errs=[],P={},K=['palace','market','porcelain','ink','cq','sz'];let B;
@@ -53,5 +53,15 @@ P.t3=async t=>{
     if(ls['lin-lang']==='zh')p.ok(!/[A-Za-z]{3}/.test(await p.innerText('#sheet .setskin')+await p.innerText('#sheet .setpic')),'the theme settings are Chinese');
     await p.click('#sheet [data-done]');await p.click('[data-guide]');await p.waitForTimeout(80);p.ok(await p.evaluate(()=>{const r=document.querySelector('.ovl').getBoundingClientRect(),e=document.elementFromPoint(innerWidth/2,90);return r.top<=0&&!!e.closest('.ovl')}),`${w}: the guide covers the picture`);await p.shot(w+'guide');await p.context().close()}));
 };
+// the theme is part of the first-time set-up
+P.t4=async t=>{await Promise.all([[390,740,{}],[320,568,{'lin-text':'l','lin-corners':'round'}],[360,640,{'lin-lang':'zh'}]].map(async([w,h,ls])=>{
+  const p=await open(t,{ls:{'lin-setup':'',...ls},opt:{viewport:{width:w,height:h}}}),q='#setup ',n=await p.locator(q+'[data-set=skin]').count();p.ok(n===7,`${w}: every theme can be chosen in the set-up ${n}`);if(n!==7)return p.context().close();
+  const see=()=>p.evaluate(()=>{const s=document.querySelector('#setup .scene'),x=document.querySelector('#setup .setpic'),su=document.getElementById('setup');return {pic:s.getBoundingClientRect().height,svg:s.innerHTML.length,row:x.offsetHeight>0,on:document.querySelector('#setup [data-set=skin][aria-pressed=true]').dataset.v,side:su.scrollWidth<=su.clientWidth&&![...su.querySelectorAll('button')].some(b=>b.offsetParent&&(b.scrollWidth>b.clientWidth+1||b.getBoundingClientRect().right>innerWidth))}});
+  let s=await see();p.ok(s.on==='now'&&!s.pic&&!s.row,`${w}: Original to begin with, no picture`);
+  for(const k of ['market','cq']){await p.click(q+`[data-v=${k}]`);s=await see();p.ok(s.on===k&&s.pic>60&&s.svg>1500&&s.row&&s.side,`${w}: ${k} shows at once with its picture, and fits ${JSON.stringify(s)}`)}
+  await p.locator(q+'.setskin').scrollIntoViewIfNeeded();await p.shot('setup'+w);if(ls['lin-lang'])p.ok(!/[A-Za-z]{3}/.test(await p.innerText(q+'.setskin')+await p.innerText(q+'.setpic')),'in Chinese');
+  await p.click(q+'[data-set=pic][data-v=off]');p.ok(!(await see()).pic,`${w}: the picture can be turned off`);await p.click(q+'[data-set=pic][data-v=on]');
+  await p.click('#sugo');await p.waitForTimeout(100);const m=await st(p);p.ok(m.skin==='cq'&&m.h>=90&&m.svg>1500&&m.bar&&await p.locator('.scene').count()===1,`${w}: the app opens in it`);
+  await p.reload();await p.ready();p.ok((await st(p)).first==='cq on',`${w}: and keeps it`);await p.click('#t-help');await p.click('[data-h=look]');await p.click('#resetup');p.ok((await see()).on==='cq'&&(await see()).svg>1500,`${w}: the set-up again shows what is chosen`);await p.context().close()}))};
 (async()=>{B=await chromium.launch();await Promise.all(Object.keys(P).filter(k=>!only.length||only.includes(k)).map(k=>P[k](k).catch(e=>{errs.push(k+': '+e.message.split('\n').slice(0,3).join(' '));console.log('FAIL',k,e.message.split('\n')[0],(e.stack||'').match(/themes\.js:\d+/)?.[0])})));
 console.log('ERR',JSON.stringify(errs));await B.close();process.exit(errs.length?1:0)})();
