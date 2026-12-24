@@ -22,4 +22,4 @@ the default; the settings get short again: a Themes button opens a page only for
 5. Original exactly as before; the drawings are only put in when shown; scrolling stays smooth.
 
 ## Tasks
-- [x] 1. Tests, failing. - [x] 2. Page, bar, styles, Chinese. - [x] 3. Notes, screenshots. - [ ] 4. Review, fixes, ship.
+- [x] 1. Tests, failing. - [x] 2. Page, bar, styles, Chinese. - [x] 3. Notes, screenshots. - [x] 4. Review, fixes, ship.

@@ -21,4 +21,4 @@ they tapped Update, else a card on Route; after a small update one line; feedbac
 5. The bar of an old version showing the list of a newer one: no layout or script it does not have.
 
 ## Tasks
-- [x] 1. Tests, failing. - [x] 2. Names, page, card, line, list, feedback, Chinese. - [x] 3. Ship check for the name, skills, screenshots. - [ ] 4. Review, fixes, ship, artifact.
+- [x] 1. Tests, failing. - [x] 2. Names, page, card, line, list, feedback, Chinese. - [x] 3. Ship check for the name, skills, screenshots. - [x] 4. Review, fixes, ship, artifact.
