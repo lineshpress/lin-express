@@ -118,6 +118,12 @@ One look, the owner's pick after an eye test and samples: a station sign. The de
 - Khmer is OFF until a relative of the owner has checked it. The draft is `source/lang/km-draft.json` (not used by the app) and
   the sample artifact "Lin Express language sample"; leave both as they are.
 
+## Trips with several stops (design, not built yet)
+
+- The owner finds a screen that grows with every stop confusing and ugly: show each place once, one trip at a time, and keep the Route tab the same height.
+- **Shelved, do not delete:** layout C, a numbered map with a row of swipe cards (one per trip). The owner likes the cards but they add scrolling, so C may come
+  back one day as an option. The working copy is the sample artifact "Stop layout samples"; leave it as it is.
+
 ## Updates (What's new) and feedback
 
 - `source/news.json` is the list of releases, newest first, English and Chinese side by side; `source/tools/news.py` explains the format, checks it, and holds the
