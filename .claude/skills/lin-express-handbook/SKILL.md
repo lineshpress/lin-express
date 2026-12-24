@@ -76,7 +76,22 @@ One look, the owner's pick after an eye test and samples: a station sign. The de
 - The map can always be dragged, pinched and tapped.
 - Colours are variables, set only in the first two blocks of `looks.css`. Metro line colours come from the data (`lcss()`),
   and are lightened in dark (`lite()`); never theme them.
-- Labels must be able to grow and wrap: other languages are coming (Simplified Chinese, Khmer).
+- Labels must be able to grow and wrap: the app is also in Simplified Chinese, and Khmer (longer words) may follow.
+
+## Languages
+
+- The English text is the key; `source/lang/zh.json` holds the Chinese. In code write T`Ride ${n} stops` (key `Ride {0} stops`),
+  `Td(text)` for text from the data, `one(s)` where there is room for one name, `lnm(l)` for a line's name. Anything without
+  Chinese shows in English, never blank.
+- After ANY change to wording, a note, a tip or a new city: `python3 source/tools/lang.py` lists what has no Chinese yet and
+  `--check` must print `ok` (the ship script stops otherwise). Usual wordings (ride-code text, map credits, "Some Line 1 trains
+  run to ...", rail lines, popular trips) are translated by `pattern()` in `lang.py`, so check there before adding a line by hand.
+- `node source/tools/lang.js` looks for English left on every screen and in a trip in every city.
+- Owner's rulings: station names keep both English and Chinese in the Chinese version; one name only where English also shows
+  one. HK and Macau names stay in Traditional characters. The app is still called Lin Express.
+- The fare text has an English form that code reads (`fareText(tr,true)`); don't translate that one.
+- Khmer is OFF until a relative of the owner has checked it. The draft is `source/lang/km-draft.json` (not used by the app) and
+  the sample artifact "Lin Express language sample"; leave both as they are.
 
 ## Build and test
 

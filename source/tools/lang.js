@@ -38,4 +38,68 @@ P.l1=async t=>{
   await p.click('#sugo');await p.waitForTimeout(100);await p.reload();await p.ready();await p.has('#t-route',/^路线$/,'still Chinese after set-up');await p.context().close();
   p=await open(t,{setup:true,opt:{locale:'fr-FR'}});await p.has('#suh',/Welcome/,'any other phone starts in English');await p.context().close();
 };
+// every city and the trains between regions, straight into the app's storage
+const packs=async p=>{await p.evaluate(async()=>{for(const id of [...Object.keys(LX.PKX.cities),...Object.keys(LX.PKX.rail)])await LX.IDB.put(await (await fetch('packs/'+id+'.json')).json())});await p.reload();await p.ready()};
+// English still on the screen: not a name, not a word that is the same in Chinese
+const left=p=>p.evaluate(()=>{const N=window._N=window._N||new Set([...Object.values(LX.ST).map(s=>s.en),...LX.PLACES.map(x=>x.en||x[0]),...Object.values(LX.D.cities||{}).map(c=>c[0]),'Guangzhou','Foshan','Shenzhen','Dongguan','Hong Kong','Macau',...Object.values(LX.PKX.cities).map(c=>c.en),...Object.values(LX.PKX.provinces).map(c=>c[0])].flatMap(x=>[String(x).trim(),String(x).trim().replace(/\.$/,'')]));
+  const W=/^(Lin Express|English|Language|Wi-Fi|iPhone|iPad|Safari|Chrome|DeepSeek|Kimi|ChatGPT|Gemini|Claude|VPN|AI|MB|KB|Visa|Mastercard|Apple|Google|Rail Map Painter|railmapgen\/rmp-gallery|railmapgen|rmp-gallery|GPL-3\.0|OpenStreetMap|Wikidata|ODbL|CC0|CC BY-SA 4\.0|Alan Fan Pei|Fei0316|Raymond Lim|Inner circle|Outer circle|APM|IFS|T\.O\.P( .*)?|This Is Our Place|Mall|M-TR|MOP \d+|[0-9a-f]{10}|LED|A|G|D|C|railway station|Portas do Cerco|Metro|Tide Park|App|SRT|Macao|BRT|MTR|LRT|[A-Z]{1,3}\d{0,3}[A-Z]?|(T\d)+|[\w-]+\.(com|org|cn))$/;
+  const out=new Set(),w=document.createTreeWalker(document.body,4);let n;while(n=w.nextNode()){const e=n.parentElement;if(!e||/SCRIPT|STYLE/.test(e.nodeName)||e.closest('#intro,svg#map,[hidden]')||!e.getClientRects().length)continue;
+    const t=n.data.replace(/\s+/g,' ').trim();if(!/[A-Za-z]{2}/.test(t)||N.has(t)||e.closest('.ext'))continue;   // .ext: what is at an exit, partly known in English only
+    for(const m of t.split(' · ').flatMap(y=>N.has(y.replace(/^(⇄|往) /,''))?[]:y.match(/\p{Script=Latin}[\p{Script=Latin}\d_’'.,&\/() :+–-]*/gu)||[])){const x=m.replace(/[ ,.(:+-]+$/,'').trim();if(x.length<2||N.has(t.replace(/^(⇄|往) /,''))||W.test(x)||N.has(x)||N.has(x+')')||x.split(/ railway station| - |, /).every(y=>!y||N.has(y)||W.test(y)))continue;out.add(x+' ← '+t.slice(0,70))}}
+  for(const e of document.querySelectorAll('[aria-label],[placeholder],[title]'))for(const a of ['aria-label','placeholder','title']){const v=e.getAttribute(a);if(v&&/[A-Za-z]{3}/.test(v)&&!/[\u4e00-\u9fff]/.test(v)&&!N.has(v)&&!W.test(v)&&!e.closest('svg#map,#intro'))out.add(a+': '+v)}
+  return [...out]});
+const clean=async(p,m)=>{const x=await left(p);p.ok(!x.length,`${m}: no English left${x.length?` (${x.length}) `+JSON.stringify(x.slice(0,12)):''}`)};
+const wide=async(p,m)=>p.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),m+': nothing wider than the screen');
+const zh={'lin-lang':'zh'};
+
+P.l2=async t=>{                                                    // a whole trip
+  const p=await open(t,{ls:{...zh,'gzsz-metro':JSON.stringify({recent:[['GZ:体育西路','SZ:机场']]})},opt:{permissions:['clipboard-read','clipboard-write']}});
+  await clean(p,'start');await p.has('.recent',/体育西路 → 机场/,'recent trips use the Chinese names');
+  await p.trip('GZ:公园前','GZ:广州塔');await p.has('#res',/约¥\d/,'the fare is still worked out');
+  await p.trip('GZ:公园前','SZ:福田');await p.waitForTimeout(200);await clean(p,'Guangzhou to Shenzhen');await wide(p,'trip');
+  await p.has('#res',/Gongyuanqian/,'station names keep the English');await p.has('#res',/公园前/,'and the Chinese');await p.shot('trip');
+  for(const [a,z] of [['GZ:体育西路','HK:旺角'],['SZ:机场','MO:媽閣'],['GZ:公园前','GZ:杨箕'],['FS:魁奇路','DG:虹桥']])if(await p.evaluate(([a,z])=>!!LX.ST[a]&&!!LX.ST[z],[a,z])){await p.trip(a,z);await p.evaluate(()=>document.querySelectorAll('details').forEach(d=>d.open=true));await clean(p,a+' to '+z);await wide(p,a+' to '+z)}
+  await p.trip('GZ:体育西路','HK:旺角');
+  await p.click('[data-staffdest]');p.ok(!/Excuse me|Thank you|Show this/.test(await p.innerText('#ovl')),'the card for staff has no English lines');await p.shot('staff');await p.click('#ox');
+  const say=await p.evaluate(()=>{const o=[];const S=window.SpeechSynthesisUtterance;window._say=o;window.speechSynthesis.speak=u=>o.push([u.lang,u.text]);return !!S});
+  await p.click('[data-guide]');let steps=0;for(let i=0;i<80&&await p.locator('#gn').count();i++){const x=await left(p);if(x.length){p.ok(false,'guide step '+i+' '+JSON.stringify(x.slice(0,5)));break}
+    if(await p.locator('#ovl [data-say]').count())await p.locator('#ovl [data-say]').first().click().catch(()=>{});await p.click('#gn');steps++}
+  p.ok(steps>8,`the guide runs to the end in Chinese (${steps} presses)`);
+  const sp=await p.evaluate(()=>window._say);p.ok(sp.length&&sp.every(x=>x[0]==='zh-CN'&&!/[A-Za-z]{3}/.test(x[1])),`read aloud speaks Chinese (${sp.length}) `+JSON.stringify(sp.find(x=>/[A-Za-z]{3}/.test(x[1]))||sp[0]||''));
+  await p.evaluate(()=>{window._sh='';navigator.share=o=>{window._sh=o.text;return Promise.resolve()};Object.defineProperty(navigator,'share',{value:o=>{window._sh=o.text;return Promise.resolve()}})});
+  await p.click('[data-share]');await p.waitForTimeout(100);const sh=await p.evaluate(()=>window._sh||navigator.clipboard.readText());
+  p.ok(/乘坐/.test(sh)&&!/\b(Take|Change|Arrive|Ride|About)\b/.test(sh),'shared text is Chinese: '+sh.split('\n').slice(0,5).join(' / '));
+  const miss=await p.evaluate(()=>[...LG.miss]);p.ok(!miss.length,'nothing asked for that has no Chinese '+JSON.stringify(miss.slice(0,8)));await p.context().close();
+};
+P.l3=async t=>{                                                    // every screen, with every city downloaded
+  const p=await open(t,{ls:zh});await packs(p);
+  await p.click('#t-help');for(const k of await p.$$eval('[data-h]',x=>x.map(e=>e.dataset.h))){await p.click(`[data-h="${k}"]`);await p.evaluate(()=>document.querySelectorAll('#help details').forEach(d=>d.open=true));await p.waitForTimeout(30);await clean(p,'help '+k);await wide(p,'help '+k);await p.click('#t-help')}
+  await p.click('#t-lines');
+  const n=await p.locator('#lines .citytabs button').count();for(let i=0;i<n;i++){await p.locator('#lines .citytabs button').nth(i).evaluate(b=>b.click());await p.evaluate(()=>document.querySelectorAll('#lines details').forEach(d=>d.open=true));const x=await left(p);if(x.length)p.ok(false,'lines '+i+' '+JSON.stringify(x.slice(0,6)))}p.ok(n>40,'looked at the lines of '+n+' cities');
+  await p.click('#t-maps');const m=await p.locator('#maps .citytabs button').count();for(let i=0;i<m;i++){await p.locator('#maps .citytabs button').nth(i).evaluate(b=>b.click());const x=await left(p);if(x.length)p.ok(false,'maps '+i+' '+JSON.stringify(x.slice(0,6)))}p.ok(m>30,'looked at '+m+' maps');await p.shot('maps');
+  await p.click('#t-rail');await p.evaluate(()=>document.querySelectorAll('#rail details').forEach(d=>d.open=true));await p.waitForTimeout(400);await clean(p,'trains');await wide(p,'trains');await p.shot('rail');
+  const miss=await p.evaluate(()=>[...LG.miss]);p.ok(!miss.length,'nothing asked for that has no Chinese '+JSON.stringify(miss.slice(0,8)));await p.context().close();
+};
+P.l5=async t=>{                                                    // a trip in every city
+  const p=await open(t,{ls:zh});await packs(p);
+  await p.click('#t-route');const ids=await p.evaluate(()=>{const o=[];for(const c of Object.keys(LX.PKX.cities)){const s=Object.values(LX.ST).filter(s=>s.city===c&&s.kind!=='rail');if(s.length)o.push([c,s[0].id,s[s.length-1].id])}return o});
+  for(const [c,a,z] of ids){await p.trip(a,z);const x=await left(p);if(x.length)p.ok(false,'trip in '+c+' '+JSON.stringify(x.slice(0,6)))}p.ok(ids.length>40,'a trip in each of '+ids.length+' cities');
+  await p.trip('GZ:公园前','BJ:西直门');await clean(p,'Guangzhou to Beijing');await p.shot('beijing');
+  const miss=await p.evaluate(()=>[...LG.miss]);p.ok(!miss.length,'nothing asked for that has no Chinese '+JSON.stringify(miss.slice(0,8)));await p.context().close();
+};
+P.l4=async t=>{                                                    // odd cases
+  let p=await open(t,{ls:{'lin-lang':'km'}});await p.has('#t-route',/^Route$/,'a language that is not offered gives English');await p.context().close();
+  p=await open(t,{ls:{'lin-lang':'zz<b>'}});await p.has('#t-route',/^Route$/,'junk gives English');await p.context().close();
+  // storage blocked: no reload loop, a message instead
+  const c=await B.newContext({...PH,serviceWorkers:'block'});await c.addInitScript(()=>{Storage.prototype.setItem=function(){throw new Error('blocked')}});p=await c.newPage();let loads=0;p.on('load',()=>loads++);p.on('pageerror',e=>errs.push(t+': page error '+e.message));await p.goto(U);await p.waitForFunction(()=>window.LX);
+  await p.evaluate(()=>document.querySelector('[data-lang-set=zh]').click());await p.waitForTimeout(500);if(loads!==1)errs.push('storage blocked: reloaded '+loads);console.log((loads===1?'ok   ':'FAIL ')+t+' storage blocked: no reload loop');await c.close();
+  // a city whose text has no Chinese yet: English, never blank
+  p=await open(t,{ls:zh});await p.evaluate(async()=>{const k=await (await fetch('packs/WH.json')).json();k.lines[0].note='Brand new note.';k.meta.pay='Pay somehow.';await LX.IDB.put(k)});await p.reload();await p.ready();
+  await p.click('#t-help');await p.evaluate(()=>document.querySelector('[data-h=pay]').click()).catch(()=>{});p.ok(/Pay somehow\./.test(await p.evaluate(()=>document.getElementById('pay').textContent)),'text without a translation shows in English');await p.context().close();
+  // asleep on the train: offline, reloaded, still Chinese
+  const o=await B.newContext({...PH,locale:'zh-CN'});p=await o.newPage();await p.goto(U);await p.waitForFunction(()=>window.LX);await p.evaluate(()=>{localStorage.setItem('lin-setup','1')});await p.evaluate(()=>navigator.serviceWorker.ready);await p.waitForTimeout(2500);await o.setOffline(true);await p.reload();await p.waitForFunction(()=>window.LX);
+  const tx=await p.innerText('#t-route');if(tx!=='路线')errs.push('offline: '+tx);console.log((tx==='路线'?'ok   ':'FAIL ')+t+' offline and reloaded, still Chinese');await o.close();
+  // dark, large text, small phone: nothing cut
+  p=await open(t,{ls:{...zh,'lin-text':'l'},opt:{viewport:{width:320,height:600}}});await p.trip('GZ:公园前','SZ:福田');await wide(p,'320 wide, large text');await p.shot('small');await p.click('#gear');await p.shot('gear');await p.context().close();
+};
 (async()=>{B=await chromium.launch();await Promise.all(Object.keys(P).filter(k=>!only.length||only.includes(k)).map(k=>P[k](k).catch(e=>errs.push(k+': '+e.message.split('\n')[0]))));await B.close();console.log('ERR',JSON.stringify(errs));process.exit(errs.length?1:0)})();

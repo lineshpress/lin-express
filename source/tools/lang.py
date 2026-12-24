@@ -4,7 +4,7 @@
   python3 source/tools/lang.py --check    prints "ok", or what is missing, left over or doesn't match
 
 Where text comes from:
-  code   T`Ride ${n} stops`  Tk('{0} stops',n)  Td('text')   in source/template.html  -> "Ride {0} stops"
+  code   T`Ride ${n} stops`  Tk('{0} stops',n)  Td('text')  Tt('text')   in source/template.html  -> "Ride {0} stops"
   page   every block of text (and aria-label, placeholder, title) in the page itself
   data   notes, tips, payment text, line names ... in source/data_base.json and packs/*.json
 In a translation "=" means "the same as the English". PATTERNS turn usual wordings into Chinese, so a new city needs no new entry.
@@ -38,7 +38,7 @@ def scan(js):
                 if m: i += m.end(); continue
             if c in '\'"':
                 m = re.match(r"'(?:\\.|[^'\\\n])*'|\"(?:\\.|[^\"\\\n])*\"", js[i:]); s = m[0]
-                if re.search(r'\bT[kd]\($', js[max(0, i - 4):i]): keys.add(re.sub(r'\\(.)', r'\1', s[1:-1]))
+                if re.search(r'\bT[kdt]\($', js[max(0, i - 4):i]): keys.add(re.sub(r'\\(.)', r'\1', s[1:-1]))
                 i += len(s); continue
             if c == '`':
                 tagged = re.search(r'(?<![\w$.])T$', js[max(0, i - 2):i]); k, i = template(i + 1)
@@ -52,7 +52,9 @@ def scan(js):
         return i
     expr(0, True); return keys
 # words put together in the code: Tk(n===1?`{0} ${w}`:`{0} ${w}s`)
-EXTRA = ['{0} stop', '{0} stops', '{0} change', '{0} changes'] + 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split() + \
+EXTRA = ['Guangzhou/Foshan metro', 'Shenzhen metro', 'Dongguan metro', 'MTR', 'Light Rail', 'Hong Kong tram', 'Macau LRT', 'tram', 'train', 'ferry', 'bridge bus', 'Macau bus', ' (Lines 18/22 cost more)',   # fareText
+         'Home', 'Hotel', 'Work', 'Other',
+         '{0} stop', '{0} stops', '{0} change', '{0} changes'] + 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split() + \
         ['north', 'south', 'east', 'west', 'north-east', 'north-west', 'south-east', 'south-west']
 def code_keys(tpl):
     body = tpl.replace('/*DATA*/', '').replace('/*ZH*/', ''); keys = set(EXTRA)
@@ -82,7 +84,7 @@ def page_keys(tpl):
     body = re.sub(r'<script.*?</script>|<div id="intro".*?\n</div>\n', '', tpl[tpl.index('<body>'):], flags=re.S); p = Page(); p.feed(body); keys = set()
     def walk(n):
         if n['a'].get('lang') == 'zh': return
-        for a in ('aria-label', 'placeholder', 'title'):
+        for a in ('aria-label', 'placeholder', 'title', 'alt'):
             if re.search('[A-Za-z]', n['a'].get(a) or ''): keys.add(n['a'][a])
         if any(isinstance(k, str) and re.search('[A-Za-z]', k) for k in n['k']): keys.add(ws(inner(n))); return
         for k in n['k']:
@@ -96,7 +98,7 @@ def data_keys():
     def add(kind, v):
         if v and isinstance(v, str) and re.search('[A-Za-z]', v): K.setdefault(kind, set()).add(v)
     for d in [base] + packs():
-        for l in d['lines']: add('note', l.get('note')); l['kind'] == 'rail' and add('rail', l['name'])
+        for l in d['lines']: add('note', l.get('note')); l['kind'] in ('rail', 'bus') and add('rail', l['name'])
         for k in d['links']: add('link', k[4] if len(k) > 4 else '')
         for p in d['places']: add('tip', p[5] if len(p) > 5 else '')
         m = d.get('meta') or {}
@@ -137,6 +139,9 @@ def pattern(kind, s, N):
     if kind == 'pay':
         m = re.match(r'In Alipay or WeChat search <b>([^<]+)</b> for the (.+?) ride code \(乘车码\)\. Ticket machines sell single tickets(?:, and the (\S+) card works too)?\.$', s)
         return m and '在支付宝或微信搜索<b>%s</b>，领取乘车码。售票机出售单程票%s。' % (m[1], '，也可以刷%s' % (m[3] if m[3].endswith('卡') else m[3] + '卡') if m[3] else '')
+    if kind == 'note':
+        m = re.match(r'Some Line (\S+) trains run to .+ \((.+)\), others along the main line: check the 往 sign\.$', s)
+        return m and '部分%s号线列车开往%s，其他列车走主线：请看“往”字指示牌。' % (m[1], m[2])
     if kind == 'rail':
         m = re.match(r'(.+?) (?:(intercity|high-speed) )?(rail|railway|intercity)$', s); a = m and [n(x) for x in re.split(r' ?– ?', m[1])]
         return '%s%s' % ('—'.join(a), {'intercity': '城际铁路', 'high-speed': '高铁'}.get(m[2] or m[3], '铁路')) if a and all(a) else None

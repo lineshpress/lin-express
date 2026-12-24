@@ -30,6 +30,9 @@ python3 .claude/skills/lin-express-data-check/scripts/check_data.py > "$LOGS/dat
 grep -E '^## ' "$LOGS/data_check.md"
 [ $rc = 0 ] || { grep -A20 '^## BLOCKING' "$LOGS/data_check.md" | head -20; fail "data check found blocking problems (full report: $LOGS/data_check.md)"; }
 
+say 'languages'
+python3 source/tools/lang.py --check || fail 'Chinese is missing or out of step (see above): add it to source/lang/zh.json'
+
 say 'service notices'
 python3 source/tools/notices.py || fail 'notices.json has problems (see above)'
 

@@ -27,8 +27,8 @@ built by `source/tools/lang.py` from `source/lang/zh.json` plus patterns and inl
 5. Offline (service worker) reload in Chinese → still Chinese.
 
 ## Tasks
-- [ ] 1 Engine: `lang.py`, `LG`, page text, settings row, set-up row, reload. Test `lang.js l1`.
-- [ ] 2 Every phrase in the scripts through T/Td; names and lines. Tests: old suites, `lang.js l2` (trip, guide, staff card, share, speech).
-- [ ] 3 The Chinese: `source/lang/zh.json` for the app and the data; `lang.py --check` ok; `lang.js l3` (every tab, no English left).
-- [ ] 4 Khmer draft kept; handbook, README, ship script run both checks.
+- [x] 1 Engine: `lang.py`, `LG`, page text, settings row, set-up row, reload. Test `lang.js l1`.
+- [x] 2 Every phrase in the scripts through T/Td; names and lines. Tests: old suites, `lang.js l2` (trip, guide, staff card, share, speech).
+- [x] 3 The Chinese: `source/lang/zh.json` for the app and the data; `lang.py --check` ok; `lang.js l3` (every tab, no English left).
+- [x] 4 Khmer draft kept; handbook, README, ship script run both checks.
 - [ ] 5 Review, one fix pass, ship, update the artifact.
