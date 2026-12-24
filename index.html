@@ -87,7 +87,7 @@ section[hidden]{display:none}
 .btn.ghost{background:none;border:1.5px solid var(--line);color:var(--ink)}
 .res{margin-top:16px}
 .note{font-size:14px;color:var(--mute);background:var(--soft);border-radius:8px;padding:8px 10px;margin-top:8px}
-.stretch{margin-top:14px;border-top:1px solid var(--line);padding-top:10px}.stretch h4{margin:0 0 4px;font-size:17px}.stretch .sx{margin:10px 0}.stretch .sx p{margin:0 0 6px;font-size:16px}
+.stretch{margin-top:14px;border-top:1px solid var(--line);padding-top:10px}.stretch .sx{margin:10px 0}.stretch .sx p{margin:0 0 6px;font-size:16px}
 .sxb{display:flex;gap:8px;flex-wrap:wrap}.sxb .btn{min-height:40px;padding:8px 12px;text-decoration:none;display:inline-flex;align-items:center}
 .sx-else input,.stayin{display:block;width:100%;max-width:420px;margin-top:4px;font-size:16px;padding:10px;border:1.5px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
 .notice a{white-space:nowrap}.ndate{margin:10px 0 0;font-weight:700;font-size:14px}
@@ -148,8 +148,6 @@ html[data-resume] body{visibility:hidden}
 .updbar{position:fixed;left:12px;right:12px;bottom:calc(88px + env(safe-area-inset-bottom));z-index:90;display:flex;gap:10px;align-items:center;justify-content:space-between;background:var(--ink);color:var(--card);border-radius:12px;padding:10px 12px;box-shadow:0 10px 30px var(--shade);max-width:560px;margin:0 auto}
 .instbar[hidden],.updbar[hidden]{display:none}
 .updbar .btn{background:var(--card);color:var(--ink)}
-.tipbox{border-left:4px solid var(--link);background:var(--soft);border-radius:8px;padding:8px 10px;margin-top:8px;font-size:14px}
-.check{font-size:15px;margin-top:6px}
 .fare{color:var(--mute)}
 .linkbtn{border:0;background:none;color:var(--link);cursor:pointer;padding:6px 0;min-height:36px;font-size:14px;text-align:left}
 .looks{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:10px;margin-bottom:26px}
@@ -158,45 +156,17 @@ html[data-resume] body{visibility:hidden}
 .looks b{font-size:17px}.looks button>span:last-child{font-size:14px;color:var(--mute)}
 .looks .sw{display:flex;height:34px;border-radius:9px;overflow:hidden;margin-bottom:4px;border:1px solid var(--line)}.looks .sw i{flex:1}
 /* easy cards */
-.ecard{border:2px solid var(--line);border-radius:16px;padding:18px;background:var(--card)}
-.ecard .num{font-size:15px;color:var(--mute);font-weight:700}
-.ecard h3{font-size:clamp(24px,6vw,32px);line-height:1.15;margin:6px 0 12px}
-.ecard p{font-size:19px;margin:8px 0}
-.ecard .big{font-size:clamp(26px,7vw,36px);font-weight:800;line-height:1.15}
-.sign{display:flex;align-items:stretch;border-radius:12px;overflow:hidden;background:var(--sign);color:var(--signi);margin:10px 0;border:2px solid var(--sline)}
-.sign .ln{min-width:72px;display:flex;align-items:center;justify-content:center;font-size:30px;font-weight:800;padding:0 10px}
-.sign .tw{padding:10px 14px;line-height:1.15}
-.sign .tw small{display:block;font-size:15px;color:var(--signm)}
-.sign .tw strong{font-size:clamp(30px,8vw,42px)}
-.sign .tw span{display:block;font-size:18px}
-.look{font-weight:800;font-size:17px;margin-top:12px}
-.enav{display:flex;gap:10px;margin-top:14px}
-.enav .btn{flex:1;min-height:56px;font-size:18px}
-.eacts{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
-.eacts .btn{min-height:48px}
 .dots{display:flex;gap:6px;justify-content:center;margin-top:12px}.dots i{width:10px;height:10px;border-radius:50%;background:var(--line)}.dots i.on{background:var(--ink)}
 /* overlays */
 .ovl{position:fixed;inset:0;z-index:100;background:var(--card);overflow:auto;padding:max(16px,env(safe-area-inset-top)) 16px max(24px,env(safe-area-inset-bottom))}
 .ovl .bar{display:flex;justify-content:space-between;align-items:center;gap:8px;max-width:720px;margin:0 auto 12px}
 .ovl .inner{max-width:720px;margin:0 auto}
 .ovl .close{min-height:48px}
-.track{list-style:none;padding:0;margin:12px 0}
-.track li{display:flex;gap:12px;align-items:center;padding:8px 0;font-size:18px;color:var(--mute)}
-.track li i{width:18px;height:18px;border-radius:50%;border:4px solid var(--c);flex:none;background:var(--card)}
-.track li.done{opacity:.45}
-.track li.now{color:var(--ink);font-weight:800;font-size:22px}
-.track li.now i{background:var(--c)}
-.track li.goal{color:var(--ink);font-weight:800}
-.alert{background:var(--acc);color:var(--signi);border-radius:12px;padding:14px;font-size:22px;font-weight:800;margin:10px 0;text-align:center}
 .staff{background:var(--paper);color:var(--paperi)}
 .staff .zh1{font-size:clamp(40px,11vw,84px);font-weight:800;line-height:1.2;margin:10px 0}
 .staff .zh2{font-size:clamp(28px,7vw,52px);font-weight:700;line-height:1.25;margin:14px 0}
 .staff .en{font-size:18px;color:var(--paperm)}
 /* easy view global */
-body.easy{font-size:19px}
-body.easy .btn,body.easy .seg button{min-height:52px;font-size:17px}
-body.easy h2{font-size:30px}
-body.easy .lead{font-size:19px}
 .phr{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:10px;margin-bottom:24px}
 .phr div{border:1px solid var(--line);border-radius:10px;padding:10px 12px}
 .phr b{font-size:26px;display:block;line-height:1.2}
@@ -286,7 +256,7 @@ footer{border-top:1px solid var(--line);color:var(--mute);font-size:13px;padding
 .leg .tx{padding:12px 14px;display:grid;gap:8px}.leg h3,.leg h4{font-size:18px;font-weight:750;line-height:1.3;margin:0}.steps p{margin:0}.leg .tx>.notice{margin:0}
 .tp{color:var(--mute);font-size:15px;padding-top:8px;border-top:1px solid var(--line)}.tp b{color:var(--ink)}
 .stops{margin:0 0 -8px}.stops ol{list-style:none;margin:0;padding:2px 0 8px}.stops li{position:relative;padding:0 0 10px 28px}.stops li::before{content:"";position:absolute;left:6px;top:10px;bottom:-10px;width:6px;background:var(--l)}.stops li:last-child::before{display:none}.stops li::after{content:"";position:absolute;left:1px;top:3px;width:16px;height:16px;border-radius:50%;background:var(--card);border:4px solid var(--l)}
-.exits{display:grid;gap:4px}.exits ul{list-style:none;margin:0;padding:0}.exits li{display:flex;gap:12px;align-items:center;min-height:44px;padding:4px 0;line-height:1.3}.exits li b{flex:none;min-width:36px;min-height:36px;padding:0 6px;display:grid;place-items:center;background:var(--plate);color:var(--platei);font-size:18px;font-weight:800;border-radius:min(8px,var(--r))}.exits li.hit span{font-weight:700}
+.exits{display:grid;gap:4px}.exits h4,.stretch h4{margin:0;font-size:18px;line-height:1.3;font-weight:750}.ecard .exits{margin-top:14px}.ecard .zh,.guide .zh{display:inline-block}.exits ul{list-style:none;margin:0;padding:0}.exits li{display:flex;gap:12px;align-items:center;min-height:44px;padding:4px 0;line-height:1.3}.exits li b{flex:none;min-width:36px;min-height:36px;padding:0 6px;display:grid;place-items:center;background:var(--plate);color:var(--platei);font-size:18px;font-weight:800;border-radius:min(8px,var(--r))}.exits li.hit span{font-weight:700}
 .exits .sf{font-style:normal;font-weight:700;white-space:nowrap;background:var(--soft);border-radius:var(--r);padding:0 5px}.exits .sf0{font-style:normal;color:var(--mute);white-space:nowrap}
 b.ex{background:var(--plate);color:var(--platei);border-radius:min(6px,var(--r));padding:0 6px}
 .steps{list-style:none;margin:12px 0 0;padding:0}.steps>li{position:relative}
@@ -318,6 +288,19 @@ b.ex{background:var(--plate);color:var(--platei);border-radius:min(6px,var(--r))
 .mapbar{overflow:hidden}.mapbar .citysel{max-width:100%;overflow-x:auto;scrollbar-width:none;border-radius:var(--r)}.mapbar .citysel::-webkit-scrollbar{display:none}.mapbar .citysel button{min-height:44px;white-space:nowrap;border-radius:var(--r)}
 .mapfull .plan #mapwrap{position:fixed;inset:0;z-index:60;height:auto!important;border:0;border-radius:0}.mapfull #mapfull{display:none}.mapfull .maphd{top:max(12px,env(safe-area-inset-top));left:max(12px,env(safe-area-inset-left));right:calc(70px + env(safe-area-inset-right))}.mapfull #mapwrap .zoom{top:max(12px,env(safe-area-inset-top));right:max(12px,env(safe-area-inset-right));bottom:auto}
 .pop{position:absolute;z-index:70;background:var(--card);border:1px solid var(--line);border-radius:var(--R);box-shadow:0 12px 30px var(--shade);width:min(300px,calc(100% - 16px))}.pop>div{zoom:var(--z);padding:12px}.pop h4{margin:0;font-size:18px;line-height:1.3}.pop .city{color:var(--mute);font-size:14px;margin:0 0 6px}.pop .r{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}.pop .btn{min-height:46px;padding:0 6px;font-size:16px}
+/* ---------- Easy view, the guide and the staff card ---------- */
+.ecard{background:var(--card);border:1px solid var(--line);border-radius:var(--R);padding:14px;margin-top:14px}.ecard h3,.guide h3{font-size:22px;line-height:1.2;margin:4px 0 10px}.ecard p{font-size:16px;margin:8px 0}.ecard .tp{font-size:15px;margin-top:10px}
+.num{font-size:14px;font-weight:700;color:var(--mute)}.look{font-weight:750;margin-top:10px}.ecard .big{font-size:26px;font-weight:800;line-height:1.2}
+.bd.xl{margin:10px 0;border-radius:var(--R);border-bottom-width:12px;gap:14px;padding:14px;grid-template-columns:auto minmax(0,1fr)}.bd.xl .no{min-width:70px;height:70px;font-size:38px;border-radius:min(18px,var(--R))}.bd.xl .no.sm{font-size:26px}.bd.xl .no.xs{font-size:16px}.bd.xl strong{font-size:32px;line-height:1.15;font-weight:800}.bd.xl em{display:block;font-style:normal;font-size:18px;line-height:1.25;font-weight:600}
+.eacts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}.eacts .btn{min-height:48px;padding:0 6px;display:flex;align-items:center;justify-content:center;gap:6px;font-size:15px;line-height:1.2}
+.enav{display:grid;grid-template-columns:1fr 2fr;gap:8px;margin-top:12px}.enav .btn{min-height:52px;font-size:17px;line-height:1.2;padding:6px 10px}.enav #gn,.enav #en{background:var(--acc);color:var(--acci)}.enav :disabled{opacity:.4;cursor:default}
+.ovl.guide{display:flex;flex-direction:column;padding:0;overflow:hidden;background:var(--page)}
+.gbar{flex:none;display:flex;gap:6px;background:var(--sign);color:var(--signi);padding:calc(10px + env(safe-area-inset-top)) max(12px,env(safe-area-inset-right)) 10px max(12px,env(safe-area-inset-left))}
+.gtabs{position:relative;flex:1;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(44px,1fr);gap:4px;overflow-x:auto;scrollbar-width:none}.gtabs::-webkit-scrollbar{display:none}.gtabs button{min-height:46px;padding:0 4px;display:grid;place-items:center;border:0;border-radius:var(--r);background:var(--sign2);color:var(--signm);font-weight:750;font-size:15px;white-space:nowrap;cursor:pointer}.gtabs [aria-current]{background:var(--c);color:var(--on)}
+.gscr{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:0 max(16px,env(safe-area-inset-right)) 16px max(16px,env(safe-area-inset-left))}.gscr>.inner{zoom:var(--z);padding-top:12px}.gscr .ecard{margin-top:0}.gscr p{font-size:17px}
+.guide>.enav{flex:none;width:100%;max-width:752px;margin:0 auto;padding:10px max(16px,env(safe-area-inset-right)) max(12px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left));border-top:1px solid var(--line)}
+.alert{background:var(--acc);color:var(--acci);border-radius:var(--R);padding:14px;margin:10px 0;font-size:26px;line-height:1.25;font-weight:800}
+.track{list-style:none;margin:14px 0 0;padding:0}.track li{position:relative;padding:0 0 14px 34px;font-size:17px;line-height:1.35;--l:var(--isd,var(--c)) var(--isl,var(--e))}.track li::before{content:"";position:absolute;left:8px;top:12px;bottom:-12px;width:8px;background:var(--l)}.track li:last-child::before{display:none}.track li i{position:absolute;left:2px;top:2px;width:20px;height:20px;border-radius:50%;background:var(--page);border:5px solid var(--l)}.track .done{color:var(--mute)}.track .now{font-weight:800;font-size:20px}.track .now i{background:var(--l)}.track .goal{font-weight:750}
 
 /* ---------- start-up animations (Help → Appearance, first-run setup) ---------- */
 #intro{position:fixed;inset:0;z-index:200;display:none;align-items:center;justify-content:center;background:var(--page);color:var(--ink);cursor:pointer;-webkit-tap-highlight-color:transparent}
@@ -786,7 +769,7 @@ const stepExits=id=>(EXITS[id]||[]).filter(e=>e[2]===1).map(e=>e[0]);
 function luggageTrip(){const F=ST[sel.from];return !!F&&(F.kind==='rail'||!!F.term||/机场/.test(F.zh)||/airport/i.test(F.en)||
   D.links.some(k=>k[3]!=='border'&&(k[0]===F.id&&ST[k[1]]&&ST[k[1]].kind==='rail'||k[1]===F.id&&ST[k[0]]&&ST[k[0]].kind==='rail')))}
 function luggageHTML(id,place){const hit=placeExit(id,place);let l=stepExits(id);if(hit&&l.includes(hit[0]))l=[hit[0],...l.filter(x=>x!==hit[0])];l=l.slice(0,2);
-  return `<p class="lug">🧳 With luggage? ${l.length?`${l.length>1?'Exits':'Exit'} ${l.map(x=>`<b class="ex">${esc(x)}</b>`).join(' and ')} ${l.length>1?'are':'is'} step-free ♿ (lift or ramp).`:LIFT}</p>`}
+  return `<p class="lug"><b>With luggage?</b> ${l.length?`${l.length>1?'Exits':'Exit'} ${l.map(x=>`<b class="ex">${esc(x)}</b>`).join(' and ')} ${l.length>1?'are':'is'} step-free ♿ (lift or ramp).`:LIFT}</p>`}
 /* ---------- the last stretch: hand over to Amap / Apple Maps by name, and a pickup line for a ride ---------- */
 const amapURL=(q,cz)=>`https://uri.amap.com/search?keyword=${encodeURIComponent(q)}${cz?'&city='+encodeURIComponent(cz):''}&callnative=1&src=linexpress`;
 const appleURL=(q,ll)=>`https://maps.apple.com/?daddr=${encodeURIComponent(q)}&dirflg=w${ll?'&sll='+ll[0]+','+ll[1]:''}`;
@@ -936,7 +919,7 @@ const TIPS={
  'MO:橫琴':'Hengqin LRT station is inside the Hengqin border crossing building, next to the Hengqin intercity railway station.',
  'R:广州':'Guangzhou railway station is in the city centre (metro Lines 2 and 5, 广州火车站). Trains to Zhanjiang and Qingyuan leave from here.'};
 for(const c in CM)Object.assign(TIPS,CM[c].tips||{});
-const tipHTML=id=>TIPS[id]?`<div class="tipbox"><b>Station tip:</b> ${esc(TIPS[id])}</div>`:'';
+const tipHTML=id=>TIPS[id]?tp('Station tip:',esc(TIPS[id])):'';
 /* ---------- steps (shared by detailed view, Easy view, guide, staff card) ---------- */
 function stepsOf(tr,b){const out=[],L=tr.legs;
   L.forEach((lg,i)=>{const nx=L[i+1];
@@ -947,10 +930,10 @@ function stepsOf(tr,b){const out=[],L=tr.legs;
       if(lg.kind==='border')k='border';else if(lg.kind==='bus')k='bus';else if(lg.kind==='xfer')k='xfer';else if(lg.kind==='taxi')k='taxi';else if(to.kind==='rail'&&fr.kind!=='rail')k='enter';else if(fr.kind==='rail'&&to.kind!=='rail')k='exit';
       out.push({k,from:lg.from,to:lg.to,t:lg.t,note:lg.note})}});
   out.push({k:'arrive',at:b});return out}
-function signHTML(step){const L=LN[step.line],d=step.dir;
-  return `<div class="sign"><span class="ln" style="background:${L.color};color:${txtOn(L.color)}">${esc(short(L))}</span><span class="tw"><small>${d.loop?'Train shows':'往 toward'}</small><strong>${esc(d.zh)}</strong><span>${esc(d.en)}</span></span></div>`}
-function trainSign(step){const L=LN[step.line],e=ST[step.ids[step.ids.length-1]];
-  return `<div class="sign"><span class="ln" style="background:${L.color};color:${txtOn(L.color)}">${MD(L).ic} ${esc(L.mode?'':L.trains)}</span><span class="tw"><small>${MD(L).to}</small><strong>${esc(e.zh)}</strong><span>${esc(e.en)}</span></span></div>`}
+// the sign to look for on the platform, large: Chinese first, as it is on the real one
+const bigSign=(l,small,zh,en)=>`<div class="bd xl" style="${lcss(l.color)}">${badge(l,46)}<div><small>${small}</small><strong lang="zh">${esc(zh)}</strong><em>${esc(en)}</em></div></div>`;
+function signHTML(step){const d=step.dir;return bigSign(LN[step.line],d.loop?'Train shows':'Train says toward 往',d.zh,d.en)}
+function trainSign(step){const L=LN[step.line],e=ST[step.ids[step.ids.length-1]];return bigSign(L,L.mode?MD(L).to:`${esc(L.trains)} train, stops at 到`,e.zh,e.en)}
 function checkText(step){const n=step.ids.length-1,f=ST[step.ids[1]];
   return n===1?`The very next stop is ${f.en} ${f.zh} — get off there.`:`The first stop after you get on should be ${f.en} ${f.zh}. If it is a different station, you are going the wrong way: get off and take the train on the other side of the platform.`}
 const everyTxt=l=>l.every<10?'5–10':l.every;
@@ -973,41 +956,41 @@ function sayText(step){
 function cardHTML(step,i,n){
   const head=`<div class="num">Step ${i+1} of ${n}</div>`;let h='';
   if(step.k==='ride'){const L=LN[step.line],a=ST[step.ids[0]],e=ST[step.ids[step.ids.length-1]],k=step.ids.length-1;
-    h=`${head}<h3>At ${esc(a.en)} ${esc(a.zh)}: take ${esc(L.name)}</h3>
+    h=`${head}<h3>At ${sname(a)}: take ${esc(L.name)}</h3>
     <div class="look">Look for this sign on the platform:</div>${signHTML(step)}
     <p>Ride <b>${k} stop${k>1?'s':''}</b> (about ${fmt(step.t)}).</p><p>Get off at:</p><div class="big">${esc(e.zh)} ${esc(e.en)}</div>
-    <div class="check">✔ ${esc(checkText(step))}</div>${L.note?`<div class="warnbox"><b>⚠ Note:</b> ${esc(L.note)}</div>`:''}${tipHTML(a.id)}`}
+    ${tp('Right train?',esc(checkText(step)))}${tp('',L.note?esc(L.note):'')}${tipHTML(a.id)}`}
   else if(step.k==='change'){const L=LN[step.to],s=ST[step.at];
-    h=isRail(L)?`${head}<h3>Change trains at ${esc(s.en)} ${esc(s.zh)}</h3><p>Stay inside the station. Find your next train on the departures board (出发):</p>${trainSign({line:step.to,ids:[step.at,step.toEnd]})}<p>If you need a new ticket, buy it before you travel in the 12306 app.</p>${tipHTML(s.id)}`
-    :`${head}<h3>Get off at ${esc(s.en)} ${esc(s.zh)} and change trains</h3><p>Follow the signs for:</p>
-    <div class="sign"><span class="ln" style="background:${L.color};color:${txtOn(L.color)}">${esc(short(L))}</span><span class="tw"><small>换乘 Transfer</small><strong>${esc(zhName(L))}</strong><span>${esc(L.name)}</span></span></div>${tipHTML(s.id)}`}
+    h=isRail(L)?`${head}<h3>Change trains at ${sname(s)}</h3><p>Stay inside the station. Find your next train on the departures board (出发):</p>${trainSign({line:step.to,ids:[step.at,step.toEnd]})}<p>If you need a new ticket, buy it before you travel in the 12306 app.</p>${tipHTML(s.id)}`
+    :`${head}<h3>Get off at ${sname(s)} and change trains</h3><p>Follow the signs for:</p>
+    ${bigSign(L,'换乘 Transfer',zhName(L),L.name)}${tipHTML(s.id)}`}
   else if(step.k==='rail'&&LN[step.line].mode){const L=LN[step.line],a=ST[step.ids[0]],e=ST[step.ids[step.ids.length-1]];
     h=`${head}<h3>Take the ${MD(L).n} from ${esc(a.en)}</h3><p>Check in, then go through immigration and security. Be there <b>${a.board} minutes</b> before it leaves.</p>
     ${trainSign(step)}<p>The ride is about <b>${fmt(step.t)}</b>. Departures about every ${L.every} min · about ${esc(step.fare)}.</p><p>Get off at:</p><div class="big">${esc(e.zh)} ${esc(e.en)}</div>
     <div class="note">${esc(L.note||'')}</div>${tipHTML(a.id)}`}
   else if(step.k==='city'){const e=ST[step.ids[step.ids.length-1]];
     h=`${head}<h3>Take a bus or taxi to ${esc(e.en)}</h3><p>About <b>${fmt(step.t)}</b>. Show the driver:</p><div class="big">${esc(e.zh)}</div><div class="note">${esc(LN[step.line].note)}</div>`}
-  else if(step.k==='bus'){const S=ST[step.to];h=`${head}<h3>Take the bus to ${esc(S.en)} ${esc(S.zh)}</h3><p>About ${Math.round(step.t)} minutes.</p><div class="note">${esc(step.note)}</div>`}
-  else if(step.k==='taxi'){const S=ST[step.to];h=`${head}<h3>Take a taxi to ${esc(S.en)} ${esc(S.zh)}</h3><p>There is no rail link here. Allow about <b>${fmt(step.t)}</b>. Show the driver:</p><div class="big">${esc(S.kind==='rail'?S.zh+'站':stZh(S))}</div><div class="note">${esc(step.note)}</div>`}
+  else if(step.k==='bus'){const S=ST[step.to];h=`${head}<h3>Take the bus to ${sname(S)}</h3><p>About ${Math.round(step.t)} minutes.</p><div class="note">${esc(step.note)}</div>`}
+  else if(step.k==='taxi'){const S=ST[step.to];h=`${head}<h3>Take a taxi to ${sname(S)}</h3><p>There is no rail link here. Allow about <b>${fmt(step.t)}</b>. Show the driver:</p><div class="big">${esc(S.kind==='rail'?S.zh+'站':stZh(S))}</div><div class="note">${esc(step.note)}</div>`}
   else if(step.k==='xfer'){const F=ST[step.from],S=ST[step.to];h=`${head}<h3>Change stations: ${esc(F.en)} → ${esc(S.en)} railway station</h3><p>This is a different station in the same city. Go by metro or taxi and allow about <b>${fmt(step.t)}</b>. Show a taxi driver:</p><div class="big">${esc(S.zh)}站</div><div class="note">${esc(step.note)}</div>`}
   else if(step.k==='rail'){const L=LN[step.line],a=ST[step.ids[0]],e=ST[step.ids[step.ids.length-1]];
-    h=`${head}<h3>Take a train from ${esc(a.en)} ${esc(a.zh)}</h3>${step.first?'<p>Show your passport or ID at the ticket gate and go through security. Be there <b>30 minutes</b> before the train leaves.</p>':''}
+    h=`${head}<h3>Take a train from ${sname(a)}</h3>${step.first?'<p>Show your passport or ID at the ticket gate and go through security. Be there <b>30 minutes</b> before the train leaves.</p>':''}
     <div class="look">On the departures board, find a train that stops at:</div>${trainSign(step)}
     <p>The ride is about <b>${fmt(step.t)}</b>. Trains about every ${everyTxt(L)} min · about ${esc(step.fare)}.</p><p>Get off at:</p><div class="big">${esc(e.zh)} ${esc(e.en)}</div>
     <div class="note">${esc(L.name)}. Trains do not stop at every station: check that yours stops at ${esc(e.en)} (it is printed on your ticket in the 12306 app).</div>${tipHTML(a.id)}`}
   else if(step.k==='enter'&&ST[step.to].term){const S=ST[step.to];
     h=`${head}<h3>Go to ${esc(S.en)}</h3><p>Follow the signs:</p><div class="big">${S.term==='ferry'?'碼頭 / 码头 Ferry':'口岸 / 巴士 Bridge port'}</div><p>Allow <b>${S.board} minutes</b> for tickets and immigration.</p>${tipHTML(S.id)}`}
   else if(step.k==='enter'){const S=ST[step.to];
-    h=`${head}<h3>Go to the railway station: ${esc(S.en)} ${esc(S.zh)}站</h3><p>Follow the signs:</p><div class="big">国铁 / 火车站 → 出发</div><p>(Railway → Departures)</p>
+    h=`${head}<h3>Go to the railway station: ${sname(S)}站</h3><p>Follow the signs:</p><div class="big">国铁 / 火车站 → 出发</div><p>(Railway → Departures)</p>
     <p>Show your passport or ID and go through security. Be there <b>30 minutes</b> before the train leaves${S.id==='R:香港西九龍'?' — 45 minutes at West Kowloon, where you also clear immigration':''}.</p>${tipHTML(S.id)}`}
   else if(step.k==='exit'){const F=ST[step.from],S=ST[step.to];
-    h=`${head}<h3>${F.term?'Go through immigration at':'Leave the train at'} ${esc(F.en)} ${esc(F.zh)}</h3><p>Follow the signs:</p><div class="big">出站 Exit → ${metroSign(S)}</div><p>Go to <b>${esc(S.en)} ${esc(S.zh)}</b> (${esc(placeOf(S))}).</p>${tipHTML(S.id)}`}
+    h=`${head}<h3>${F.term?'Go through immigration at':'Leave the train at'} ${sname(F)}</h3><p>Follow the signs:</p><div class="big">出站 Exit → ${metroSign(S)}</div><p>Go to <b>${sname(S)}</b> (${esc(placeOf(S))}).</p>${tipHTML(S.id)}`}
   else if(step.k==='border'){const F=ST[step.from],S=ST[step.to];
     h=`${head}<h3>Cross the border: ${esc(F.en)} → ${esc(S.en)}</h3><div class="big">口岸 / 出境 → 入境</div><p>${esc(step.note)}</p><p>Have your <b>passport or permit</b> ready, and the arrival card if asked.</p>${tipHTML(F.id)}`}
-  else if(step.k==='walk'){const S=ST[step.to];h=`${head}<h3>Walk to ${esc(S.en)} ${esc(S.zh)}</h3><p>About ${Math.round(step.t)} minutes on foot.${step.note?' '+esc(step.note):''}</p>`}
+  else if(step.k==='walk'){const S=ST[step.to];h=`${head}<h3>Walk to ${sname(S)}</h3><p>About ${Math.round(step.t)} minutes on foot.${step.note?' '+esc(step.note):''}</p>`}
   else{const S=ST[step.at];h=`${head}<h3>You have arrived</h3><div class="big">${esc(S.zh)} ${esc(S.en)}</div><p>到达 — you are at your destination.</p>${exitsHTML(S.id,selPlace.to)}${luggageTrip()?luggageHTML(S.id,selPlace.to):''}${stretchHTML(S.id,selPlace.to)}`}
   const nl=tripSt&&tripSt.notes||[],nh=notesHTML(i===0?nl:stepNotices(step,nl),new Date());
-  return h+nh+`<div class="eacts">${'speechSynthesis' in window?`<button type="button" class="btn ghost" data-say="${i}">🔊 Read aloud</button>`:''}<button type="button" class="btn ghost" data-staff="${i}">Show to staff</button></div>`;
+  return h+nh+`<div class="eacts">${'speechSynthesis' in window?`<button type="button" class="btn ghost" data-say="${i}">${ic('sound',20)} Read aloud</button>`:''}<button type="button" class="btn ghost" data-staff="${i}">Show to staff</button></div>`;
 }
 let trip0=null,tripSt=null,eIdx=0,alts=[],altSel=0;
 function speak(t){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-GB';u.rate=0.9;speechSynthesis.speak(u)}catch(e){}}
@@ -1039,27 +1022,32 @@ function staffCard(step){
    <div class="zh2">谢谢！</div><div class="en">Thank you!</div></div></div>`;
   document.getElementById('ox').onclick=closeOvl;document.getElementById('ox').focus();
 }
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&document.querySelector('#ovl .guide,#ovl .staff'))closeOvl()});
 function closeOvl(){document.getElementById('ovl').innerHTML='';try{speechSynthesis.cancel()}catch(e){}}
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&document.getElementById('ovl').innerHTML)closeOvl()});
 /* on-train guide */
 let g={i:0,pos:-1};
-function openGuide(i){g={i,pos:-1};drawGuide()}
+function openGuide(i){g={i,pos:-1};drawGuide();document.getElementById('ox').focus()}
 function drawGuide(){
-  const st=tripSt.steps,step=st[g.i],n=st.length,o=document.getElementById('ovl');let body='';
+  const st=tripSt.steps,step=st[g.i],n=st.length,o=document.getElementById('ovl');let body='',nav='';
   if(step.k==='ride'&&g.pos>=0){const L=LN[step.line],k=step.ids.length-1,left=k-g.pos;
     const nx=ST[step.ids[Math.min(g.pos+1,k)]],goal=ST[step.ids[k]];
     body=`<div class="num">Step ${g.i+1} of ${n} · on ${esc(L.name)}</div>
-     ${left===0?`<div class="alert">Get off now! 下车<br>${esc(goal.zh)} ${esc(goal.en)}</div>`:left===1?`<div class="alert">Get off at the NEXT stop:<br>${esc(goal.zh)} ${esc(goal.en)}</div>`:`<h3 style="font-size:26px;margin:8px 0">${left} stops to go</h3>`}
-     ${left>0?`<p style="font-size:19px">Next stop: <b>${esc(nx.zh)} ${esc(nx.en)}</b></p>`:''}
-     <ol class="track" style="--c:${L.color}">${step.ids.map((id,j)=>`<li class="${j<g.pos?'done':j===g.pos?'now':''}${j===k?' goal':''}"><i></i>${esc(ST[id].zh)} ${esc(ST[id].en)}${j===k?' — get off':''}${j===g.pos?' ← you are here':''}</li>`).join('')}</ol>
-     <div class="enav"><button type="button" class="btn ghost" id="gb">Back</button>${left>0?`<button type="button" class="btn" id="gn">Train stopped at ${esc(nx.en)}</button>`:`<button type="button" class="btn" id="gn">I got off — next step</button>`}</div>`}
+     ${left===0?`<div class="alert">Get off now! 下车<br>${esc(goal.zh)} ${esc(goal.en)}</div>`:left===1?`<div class="alert">Get off at the NEXT stop:<br>${esc(goal.zh)} ${esc(goal.en)}</div>`:`<h3>${left} stops to go</h3>`}
+     ${left>0?`<p>Next stop: <b>${esc(nx.zh)} ${esc(nx.en)}</b></p>`:''}
+     <ol class="track" style="${lcss(L.color)}">${step.ids.map((id,j)=>`<li class="${j<g.pos?'done':j===g.pos?'now':''}${j===k?' goal':''}"><i></i>${esc(ST[id].zh)} ${esc(ST[id].en)}${j===k?' — get off':''}${j===g.pos?' ← you are here':''}</li>`).join('')}</ol>`;nav=`<button type="button" class="btn ghost" id="gb">Back</button>${left>0?`<button type="button" class="btn" id="gn">Train stopped at ${esc(nx.en)}</button>`:`<button type="button" class="btn" id="gn">I got off — next step</button>`}`}
   else if(step.k==='rail'&&g.pos>=0){const goal=ST[step.ids[step.ids.length-1]];
-    body=`<div class="num">Step ${g.i+1} of ${n} · on the ${MD(LN[step.line]).n}</div><h3 style="font-size:24px;margin:8px 0">Your stop:</h3><div class="alert">${esc(goal.zh)} ${esc(goal.en)}</div>
-     <p style="font-size:19px">About <b>${fmt(step.t)}</b>. ${LN[step.line].mode?'Watch for':'Trains skip some stations, so watch the screens and listen for'} <b>${esc(goal.zh)}</b> (${esc(goal.en)}). The doors open shortly before; be ready with your bags.</p>
-     <div class="enav"><button type="button" class="btn ghost" id="gb">Back</button><button type="button" class="btn" id="gn">I got off — next step</button></div>`}
-  else{body=`<div class="ecard">${cardHTML(step,g.i,n)}</div>
-     <div class="enav"><button type="button" class="btn ghost" id="gb" ${g.i===0?'disabled':''}>Back</button>${step.k==='ride'||step.k==='rail'?`<button type="button" class="btn" id="gn">I'm on the train</button>`:g.i<n-1?`<button type="button" class="btn" id="gn">Next step</button>`:`<button type="button" class="btn" id="gn">Finish</button>`}</div>`}
-  o.innerHTML=`<div class="ovl" role="dialog" aria-label="Step-by-step guide"><div class="bar"><b>Step-by-step guide</b><button type="button" class="btn ghost close" id="ox">Close</button></div><div class="inner">${body}<div class="dots">${st.map((_,j)=>`<i class="${j===g.i?'on':''}"></i>`).join('')}</div></div></div>`;
+    body=`<div class="num">Step ${g.i+1} of ${n} · on the ${MD(LN[step.line]).n}</div><h3>Your stop:</h3><div class="alert">${esc(goal.zh)} ${esc(goal.en)}</div>
+     <p>About <b>${fmt(step.t)}</b>. ${LN[step.line].mode?'Watch for':'Trains skip some stations, so watch the screens and listen for'} <b>${esc(goal.zh)}</b> (${esc(goal.en)}). The doors open shortly before; be ready with your bags.</p>`;nav=`<button type="button" class="btn ghost" id="gb">Back</button><button type="button" class="btn" id="gn">I got off — next step</button>`}
+  else{body=`<div class="ecard">${cardHTML(step,g.i,n)}</div>`;nav=`<button type="button" class="btn ghost" id="gb" ${g.i===0?'disabled':''}>Back</button>${step.k==='ride'||step.k==='rail'?`<button type="button" class="btn" id="gn">I'm on the train</button>`:g.i<n-1?`<button type="button" class="btn" id="gn">Next step</button>`:`<button type="button" class="btn" id="gn">Finish</button>`}`}
+  // a tab per ride and one for the exit; the steps before a ride (a change, the way to the platform) belong to it
+  const rs=st.map((s,j)=>[s,j]).filter(x=>x[0].k==='ride'||x[0].k==='rail'),at=rs.findIndex(x=>x[1]>=g.i),many=rs.length>2;
+  const tabs=rs.map(([s,j],i)=>{const L=LN[s.line];return `<button type="button" data-gstep="${j}" style="${lcss(L.color)}"${i===at?' aria-current="step"':''} aria-label="${esc(L.name)}">${lineIc(L,22)||(many||!/^\d/.test(short(L))?esc(short(L)):'Line '+esc(short(L)))}</button>`}).join('')+`<button type="button" data-gstep="${n-1}" style="--c:var(--plate);--on:var(--platei)"${at<0?' aria-current="step"':''}>Exit</button>`;
+  const was=o.querySelector('.guide')&&o.contains(document.activeElement)?document.activeElement.id||'ox':'';
+  o.innerHTML=`<div class="ovl guide" role="dialog" aria-modal="true" aria-label="Step-by-step guide"><div class="gbar"><button type="button" class="ib" id="ox" aria-label="Close the guide">${ic('x')}</button><div class="gtabs">${tabs}</div></div><div class="gscr" tabindex="-1"><div class="inner">${body}</div></div><div class="enav">${nav}</div></div>`;
+  if(was)(document.getElementById(was)||document.getElementById('ox')).focus();
+  const cu=o.querySelector('[aria-current]'),tb=cu.parentElement;tb.scrollLeft=cu.offsetLeft-tb.clientWidth/2+cu.offsetWidth/2;
+  o.querySelectorAll('[data-gstep]').forEach(b=>b.onclick=()=>{g={i:+b.dataset.gstep,pos:-1};drawGuide()});
   bindActs(o);document.getElementById('ox').onclick=closeOvl;
   const onTrain=step.k==='ride'||step.k==='rail';
   document.getElementById('gb').onclick=()=>{if(onTrain&&g.pos>0&&step.k==='ride')g.pos--;else if(onTrain&&g.pos>=0)g.pos=-1;else if(g.i>0){g.i--;g.pos=-1}drawGuide()};
@@ -1067,7 +1055,7 @@ function drawGuide(){
     if(step.k==='ride'){const k=step.ids.length-1;if(g.pos<k){g.pos++;if(g.pos===k-1||g.pos===k)try{navigator.vibrate&&navigator.vibrate(200)}catch(e){}}else{g.i++;g.pos=-1}}
     else if(step.k==='rail'){if(g.pos<0)g.pos=0;else{g.i++;g.pos=-1}}
     else if(g.i<n-1){g.i++;g.pos=-1}else{closeOvl();return}
-    if(g.i>=n){closeOvl();return}drawGuide();o.scrollTop=0};
+    if(g.i>=n){closeOvl();return}drawGuide()};
 }
 /* ---------- results ---------- */
 /* a station sign: line badge, small text above, Chinese and English names */
@@ -1741,7 +1729,7 @@ function check(){
   });
 }
 installUI();
-var APPV='81fe4dc836',REG=null,us=function(m){$('updst').textContent=m};
+var APPV='1691714175',REG=null,us=function(m){$('updst').textContent=m};
 if(/[?&]u=\d/.test(location.search))try{history.replaceState(null,'',location.pathname+location.hash)}catch(e){}
 function curVer(){return ('caches' in window?caches.keys():Promise.resolve([])).then(function(ks){ks=ks.filter(function(k){return k.indexOf('lin-express-')===0});return ks.length?ks[ks.length-1].slice(12):''})}
 function goTo(v){try{if(v)sessionStorage.setItem('lin-upd',v);sessionStorage.setItem('lin-nointro','1')}catch(e){}}
