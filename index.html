@@ -77,8 +77,6 @@ main{max-width:1400px;margin:0 auto;padding:14px max(16px,env(safe-area-inset-ri
 .op3 .a{font-weight:800;line-height:1;height:26px;display:grid;align-items:end}.sq{width:34px;height:24px;border:3px solid currentColor;border-right:0;border-bottom:0}
 .easybtn{width:100%}
 section[hidden]{display:none}
-.plan{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:22px;align-items:start}
-@media(max-width:900px){.plan{grid-template-columns:minmax(0,1fr)}}
 .chips{display:inline-flex;gap:3px;flex-wrap:wrap}
 .chip{display:inline-block;font-size:12px;font-weight:700;line-height:1;padding:4px 6px;border-radius:4px;color:var(--signi);white-space:nowrap}
 .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
@@ -100,10 +98,7 @@ section[hidden]{display:none}
 .alt button{display:block;width:100%;text-align:left;border:1.5px solid var(--line);background:var(--card);border-radius:10px;padding:10px 12px;margin-bottom:8px;cursor:pointer}
 .alt button[aria-pressed=true]{border-color:var(--ink)}
 .mapwrap{position:relative;background:var(--mapbg);border-radius:14px;overflow:hidden;height:min(78vh,760px);min-height:420px;border:1px solid var(--line);touch-action:none}
-@media(max-width:900px){.mapwrap{height:68vh}}
-.mapwrap svg{width:100%;height:100%;display:block;cursor:grab;user-select:none}
-.mapbar{position:absolute;top:10px;left:10px;right:10px;display:flex;justify-content:space-between;gap:8px;pointer-events:none}
-.mapbar>*{pointer-events:auto}
+#map{width:100%;height:100%;display:block;cursor:grab;user-select:none;-webkit-user-select:none}#map:active{cursor:grabbing}
 .zoom{display:flex;flex-direction:column;gap:6px;position:absolute;right:10px;bottom:10px}
 .zoom button{width:44px;height:44px;border-radius:10px;border:1px solid var(--line);background:var(--card);font-size:20px;cursor:pointer;box-shadow:0 2px 8px var(--shade)}
 .lbl{fill:var(--ink);paint-order:stroke;stroke:var(--mapbg);stroke-linejoin:round;pointer-events:none}
@@ -111,16 +106,10 @@ section[hidden]{display:none}
 .lbl.hid{display:none}
 .far .stn.m{display:none}.ln-path.dash{stroke-dasharray:4 3;stroke-linecap:butt}.ln-path.rl{stroke-dasharray:none;opacity:.9}.lbl.r{font-style:italic}
 .chip.rail{background:var(--ink);color:var(--card)}
-.mapbar .citysel{max-width:calc(100% - 4px);overflow-x:auto;scrollbar-width:none}.mapbar .citysel::-webkit-scrollbar{display:none}
 .citytabs{max-width:100%;overflow-x:auto;scrollbar-width:thin}
 .seg .zh{font-weight:500;opacity:.8}
-.pop .city{color:var(--mute);font-size:13px;margin:-2px 0 4px}
 .strip .city{color:var(--mute);font-size:12px;font-weight:500}
 .dim .ln-path{opacity:.16}.dim .stn{opacity:.2}.dim #net .lbl{opacity:.15}
-.pop{position:absolute;z-index:20;background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 12px 30px var(--shade);padding:12px;width:240px}
-.pop h4{margin:0 0 2px;font-size:17px}
-.pop .r{display:flex;gap:6px;margin-top:10px}
-.pop .r button{flex:1}
 .viewer{background:var(--paper);cursor:grab}.oload{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:15px;box-shadow:0 4px 14px var(--shade);z-index:2;pointer-events:none;text-align:center;max-width:80%}.viewer.loading img{opacity:.35}.oload.chip{top:auto;bottom:12px;transform:translateX(-50%);padding:5px 12px;font-size:13px}.viewer img{position:absolute;left:0;top:0;transform-origin:0 0;user-select:none;-webkit-user-drag:none;max-width:none;pointer-events:none}
 .getbox h2{margin:6px 0 8px}.getopts{display:flex;flex-direction:column;gap:10px;margin:16px 0}.getopts .btn{width:100%;justify-content:center}
 .dlmaps{margin:16px 0 4px}
@@ -206,16 +195,12 @@ html[data-resume] body{visibility:hidden}
 /* easy view global */
 body.easy{font-size:19px}
 body.easy .btn,body.easy .seg button{min-height:52px;font-size:17px}
-body.easy .plan{grid-template-columns:minmax(0,1fr);max-width:760px}
-body.easy .plan>div:nth-child(2){display:none}
-body.easy.showmap .plan>div:nth-child(2){display:block}
 body.easy h2{font-size:30px}
 body.easy .lead{font-size:19px}
 .phr{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:10px;margin-bottom:24px}
 .phr div{border:1px solid var(--line);border-radius:10px;padding:10px 12px}
 .phr b{font-size:26px;display:block;line-height:1.2}
 .phr span{color:var(--mute);font-size:14px}
-.legend{font-size:13px;color:var(--mute);margin-top:8px}
 .lines{display:grid;align-items:start;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:12px}
 .lcard{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--card)}
 .lcard summary{list-style:none;cursor:pointer;padding:12px 14px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;align-items:center}
@@ -275,7 +260,7 @@ footer{border-top:1px solid var(--line);color:var(--mute);font-size:13px;padding
 .panel{padding:12px;display:grid;gap:10px}.panel .row{flex-wrap:nowrap}.panel .row .btn{flex:1;padding:0 8px;font-size:15px;line-height:1.2;border-top:0}.panel .row [data-fdel]{flex:none;padding:0 14px}.panel .btn.ghost{border:1.5px solid var(--line)!important}
 /* ---------- the answer and the line diagram ---------- */
 /* a line's colour as drawn on the page: --c in light, the lighter --e in dark (--isd is empty in dark, --isl is empty in light) */
-.strip *,.cd,.lk,.ra,.bd{--l:var(--isd,var(--c)) var(--isl,var(--e))}
+.strip *,.cd,.lk,.ra,.bd,.mc{--l:var(--isd,var(--c)) var(--isl,var(--e))}
 .an{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:4px 10px}.an b{font-size:60px;line-height:.95;font-weight:800;letter-spacing:-.035em;white-space:nowrap;font-variant-numeric:tabular-nums}.an b small{font-size:24px;letter-spacing:0;margin-left:5px}.an p{flex:1 1 104px;margin:0;text-align:right;font-size:15px;line-height:1.35;color:var(--mute)}
 .an.lg b{font-size:44px}.an.lg b small{font-size:20px;margin:0 2px 0 3px}.an strong{display:block;font-size:20px;line-height:1.25;color:var(--ink);font-weight:750}
 .chg{display:flex;margin-top:10px;font-size:14px;font-weight:650;line-height:1.2;text-align:center}.chg i{min-width:0}
@@ -295,7 +280,7 @@ footer{border-top:1px solid var(--line);color:var(--mute);font-size:13px;padding
 .card{background:var(--card);border:1px solid var(--line);border-radius:var(--R)}
 .leg{overflow:hidden}
 .bd{background:var(--sign);color:var(--signi);display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 14px;border-bottom:6px solid var(--l)}
-.bd small{display:block;font-size:14px;line-height:1.35;color:var(--signm)}.bd strong{display:block;font-size:20px;line-height:1.2;font-weight:750}.bd .zh,.leg .tx .zh{display:inline-block}
+.bd small{display:block;font-size:14px;line-height:1.35;color:var(--signm)}.bd strong{display:block;font-size:20px;line-height:1.2;font-weight:750}.bd .zh,.leg .tx .zh,.pop .zh{display:inline-block}
 .no{display:grid;place-items:center;min-width:46px;height:46px;border-radius:min(12px,var(--r));background:var(--c);color:var(--on);font-size:24px;line-height:1;font-weight:800;padding:0 6px}.no.sm{font-size:18px}.no.xs{font-size:14px;max-width:84px;text-align:center}
 .bd.ye{border-color:var(--plate)}.bd.ye .no{background:var(--plate);color:var(--platei)}
 .leg .tx{padding:12px 14px;display:grid;gap:8px}.leg h3,.leg h4{font-size:18px;font-weight:750;line-height:1.3;margin:0}.steps p{margin:0}.leg .tx>.notice{margin:0}
@@ -315,6 +300,24 @@ b.ex{background:var(--plate);color:var(--platei);border-radius:min(6px,var(--r))
 /* between the boards */
 [data-line=gap] .cd .ra{display:none}[data-line=gap] .lk .ra{position:absolute;left:27px;top:0;bottom:0;width:20px}[data-line=gap] .lk{min-height:62px;padding:14px 8px 14px 62px;display:grid;align-items:center}
 [data-line=gap] .lk .s{left:6px;width:8px;top:0;height:24px}[data-line=gap] .lk .d{left:7px;top:0;bottom:0}[data-line=gap] .lk .s+.d,[data-line=gap] .lk.first .d{top:24px}[data-line=gap] .lk .o{left:0;top:14px;width:20px;height:20px;border:5px solid var(--mute)}[data-line=gap] .lk .s~.o{border-color:var(--l)}
+/* ---------- the map: behind the trip, near the top, at the end, or beside it ---------- */
+.plan{position:relative}.legend{font-size:14px;line-height:1.4;color:var(--mute);margin:8px 0 0}
+#mapwrap .maphd,#mapwrap .zoom{display:none}
+#mapwrap button{border-radius:var(--r)}
+#mapfull{position:absolute;right:10px;bottom:10px;width:46px;height:46px;display:grid;place-items:center;padding:0;background:var(--card);color:var(--ink);border:1px solid var(--line);box-shadow:0 2px 8px var(--shade);cursor:pointer}
+.zoom button{display:grid;place-items:center;width:46px;height:46px;padding:0;color:var(--ink);border-radius:var(--r)}.zoom{gap:8px}
+.plan[data-mp=off] .mapcol{display:none}
+.plan[data-mp=behind] .mapcol{position:absolute;top:-14px;left:-16px;right:-16px}.plan[data-mp=behind] #mapwrap{height:100%;min-height:0;border:0;border-radius:0}.plan[data-mp=behind] .legend{display:none}.plan[data-mp=behind] #mapfull{right:16px;bottom:34px}
+.plan[data-mp=behind] .res{position:relative;z-index:1;margin:138px -16px 0;padding:14px 16px 0;background:var(--page);border-radius:var(--R) var(--R) 0 0;box-shadow:0 -6px 20px var(--shade)}
+.plan[data-mp=top]{display:flex;flex-direction:column}.plan[data-mp=top] .res{display:contents}.plan[data-mp=top] .res>*,.plan[data-mp=top] .mapcol{order:3}.plan[data-mp=top] .res>:is(.an,.chg,.strip,.ends,.notice,.warnbox,.tools,.empty){order:1}.plan[data-mp=top] .mapcol{order:2;margin:12px 0 4px}.plan[data-mp=top] .res>.an,.plan[data-mp=top] .res>.empty{margin-top:16px}
+.plan[data-mp=top] #mapwrap,.plan[data-mp=end] #mapwrap{height:240px;min-height:0;border-radius:var(--R)}.plan[data-mp=end] .mapcol{margin-top:20px}.plan[data-mp=end] #mapwrap{height:300px}
+.plan[data-mp=side]{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);grid-template-rows:auto 1fr;column-gap:22px}.plan[data-mp=side] .mapcol{grid-area:1/2/3/3;position:sticky;top:76px;align-self:start}.plan[data-mp=side] #mapwrap{height:calc(100vh - 270px);min-height:380px;border-radius:var(--R)}.plan[data-mp=side] #mapfull,.plan[data-mp=side] #mapx,.plan[data-mp=side] #maptt{display:none}
+.plan[data-mp=side] .maphd,.plan[data-mp=side] .zoom,.mapfull #mapwrap .zoom{display:flex!important}.mapfull #mapwrap .maphd{display:grid!important}
+.maphd{position:absolute;left:12px;right:12px;top:12px;gap:8px;justify-content:start;pointer-events:none}.maphd>*{pointer-events:auto;max-width:100%}
+#maptt{margin:0;background:var(--sign);color:var(--signi);font-weight:700;padding:11px 14px;border-radius:var(--r);line-height:1.3;justify-self:start;pointer-events:none}
+.mapbar{overflow:hidden}.mapbar .citysel{max-width:100%;overflow-x:auto;scrollbar-width:none;border-radius:var(--r)}.mapbar .citysel::-webkit-scrollbar{display:none}.mapbar .citysel button{min-height:44px;white-space:nowrap;border-radius:var(--r)}
+.mapfull .plan #mapwrap{position:fixed;inset:0;z-index:60;height:auto!important;border:0;border-radius:0}.mapfull #mapfull{display:none}.mapfull .maphd{top:max(12px,env(safe-area-inset-top));left:max(12px,env(safe-area-inset-left));right:calc(70px + env(safe-area-inset-right))}.mapfull #mapwrap .zoom{top:max(12px,env(safe-area-inset-top));right:max(12px,env(safe-area-inset-right));bottom:auto}
+.pop{position:absolute;z-index:70;background:var(--card);border:1px solid var(--line);border-radius:var(--R);box-shadow:0 12px 30px var(--shade);width:min(300px,calc(100% - 16px))}.pop>div{zoom:var(--z);padding:12px}.pop h4{margin:0;font-size:18px;line-height:1.3}.pop .city{color:var(--mute);font-size:14px;margin:0 0 6px}.pop .r{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}.pop .btn{min-height:46px;padding:0 6px;font-size:16px}
 
 /* ---------- start-up animations (Help → Appearance, first-run setup) ---------- */
 #intro{position:fixed;inset:0;z-index:200;display:none;align-items:center;justify-content:center;background:var(--page);color:var(--ink);cursor:pointer;-webkit-tap-highlight-color:transparent}
@@ -412,8 +415,7 @@ el.addEventListener('click',end);window.LXintro=play;if(h.dataset.intro)play(h.d
 <main>
 <div class="instbar" id="instbar" hidden></div>
 <section id="route">
-  <div class="plan">
-    <div>
+  <div class="plan" data-mp="off">
       <form class="form" id="f" autocomplete="off">
         <div class="pair"><div class="fields">
         <div class="field from"><label for="from">From</label><span class="nm" aria-hidden="true"></span><input id="from" type="text" placeholder="Station or place" enterkeyhint="search" autocorrect="off" autocapitalize="off" spellcheck="false" aria-label="From: station or place"><button type="button" class="clr" data-clr="from" aria-label="Clear from"></button></div>
@@ -429,15 +431,13 @@ el.addEventListener('click',end);window.LXintro=play;if(h.dataset.intro)play(h.d
         </div>
       </form>
       <div class="res" id="res" aria-live="polite"></div>
-    </div>
-    <div>
-      <div class="mapwrap" id="mapwrap">
+      <div class="mapcol" id="mapcol"><div class="mapwrap" id="mapwrap">
         <svg id="map" aria-label="Metro and train map"></svg>
-        <div class="mapbar"><div class="seg citysel" role="group" aria-label="Map area"></div></div>
-        <div class="zoom"><button type="button" id="zin" aria-label="Zoom in">+</button><button type="button" id="zout" aria-label="Zoom out">−</button><button type="button" id="zfit" aria-label="Show whole network">⤢</button></div>
+        <div class="maphd"><p id="maptt" hidden></p><div class="mapbar"><div class="seg citysel" role="group" aria-label="Map area"></div></div></div>
+        <div class="zoom"><button type="button" id="mapx" data-ic="x" aria-label="Close the map"></button><button type="button" id="zin" data-ic="plus" aria-label="Zoom in"></button><button type="button" id="zout" data-ic="minus" aria-label="Zoom out"></button><button type="button" id="zfit" data-ic="fit" aria-label="Show the whole trip"></button></div>
+        <button type="button" id="mapfull" data-ic="big" aria-label="Open the map full screen"></button>
       </div>
-      <div class="legend">Tap a station on the map to start or end a trip there. Drag to move, pinch or scroll to zoom. Positions are geographic; a few stations are placed approximately between neighbours. Zoom out (or choose All) to see the train lines across Guangdong.</div>
-    </div>
+      <p class="legend">Tap a station to start or end a trip there. Drag to move, pinch to zoom. A few stations are placed approximately.</p></div>
   </div>
 </section>
 
@@ -1357,9 +1357,9 @@ wt.addEventListener('change',()=>{whenT=wt.value;if(sel.from&&sel.to)render(true
 /* ---------- easy view ---------- */
 let easy=false;
 function setEasy(v){easy=v;document.body.classList.toggle('easy',v);const b=document.getElementById('easybtn');b.setAttribute('aria-pressed',v);b.textContent='Easy view: '+(v?'On':'Off');
-  document.getElementById('mapbtn').hidden=!v;try{localStorage.setItem('lin-easy',v?'1':'0')}catch(e){}if(sel.from)render();if(!v)document.body.classList.remove('showmap')}
+  document.getElementById('mapbtn').hidden=!v;try{localStorage.setItem('lin-easy',v?'1':'0')}catch(e){}if(!v){document.body.classList.remove('showmap');document.getElementById('mapbtn').textContent='Show map'}if(sel.from)render()}
 document.getElementById('easybtn').onclick=()=>setEasy(!easy);
-document.getElementById('mapbtn').onclick=()=>{const on=document.body.classList.toggle('showmap');document.getElementById('mapbtn').textContent=on?'Hide map':'Show map';if(on&&vb)setVB(vb)};
+document.getElementById('mapbtn').onclick=()=>{const on=document.body.classList.toggle('showmap');document.getElementById('mapbtn').textContent=on?'Hide map':'Show map';mapSync()};
 /* ---------- favourites ---------- */
 let favs=[];
 function saveFavs(){try{localStorage.setItem('lin-favs',JSON.stringify(favs))}catch(e){}}
@@ -1462,7 +1462,7 @@ function setVB(v){
   routeG.querySelectorAll('[data-w]').forEach(p=>p.setAttribute('stroke-width',(px*+p.dataset.w).toFixed(3)));
   routeG.querySelectorAll('[data-r]').forEach(c=>c.setAttribute('r',(px*+c.dataset.r).toFixed(3)));
   routeG.querySelectorAll('[data-rt]').forEach(t=>{t.setAttribute('x',+t.dataset.x+px*8);t.setAttribute('y',+t.dataset.y+px*4);t.setAttribute('font-size',px*13);t.setAttribute('stroke-width',px*3)});
-  declutter(px,far);
+  was=wrapM.clientWidth?{W,H,t:mapPad.top,b:mapPad.bottom}:null;declutter(px,far);
 }
 function declutter(px,far){
   const fs=px*12,placed=[],[vx,vy,vw,vh]=vb;
@@ -1477,15 +1477,45 @@ function declutter(px,far){
     const b=box(x,y,t.textContent,t.classList.contains('major')?fs*1.05:fs);
     if(hit(b))t.classList.add('hid');else{t.classList.remove('hid');placed.push(b)}}
 }
-function zoomAt(f,cx,cy){const [x,y,w,h]=vb;const nw=Math.min(Math.max(w*f,6),ext.ALL[2]*1.6);const k=nw/w;setVB([cx-(cx-x)*k,cy-(cy-y)*k,w*k,h*k])}
+/* where the map sits. data-mp on .plan: behind | top | end (the Map setting), side (screens over 900px), off (Easy view, or no trip to show).
+   Behind: the map reaches from under the form to under the sheet, and mapPad says how much of it is covered, so a trip is fitted in the part you see. */
+const planE=document.querySelector('.plan'),formE=document.getElementById('f'),mapCol=document.getElementById('mapcol'),resE=document.getElementById('res'),hE=document.documentElement;
+const wideM=window.matchMedia?matchMedia('(min-width:901px)'):{matches:false};
+let mapPad={top:0,bottom:0},was=null,fitR=null,tripR=null;   // was: size and pads at the last draw; fitR: what is fitted now (null once the user moved it); tripR: the whole trip
+const isFull=()=>hE.classList.contains('mapfull');
+function placeMap(){const s=wideM.matches?'side':easy?(document.body.classList.contains('showmap')?'end':'off'):getSet('map'),mp=s==='behind'&&!alts.length?'off':s;
+  if(planE.dataset.mp!==mp)planE.dataset.mp=mp;
+  if(isFull()){mapPad={top:Math.round(wrapM.querySelector('.maphd').getBoundingClientRect().bottom),bottom:10};return}
+  if(mp!=='behind'){mapCol.style.height='';mapPad={top:mp==='side'?50:0,bottom:0};return}
+  const p=planE.getBoundingClientRect().top-14,h=Math.round(resE.getBoundingClientRect().top-p)+24;
+  mapCol.style.height=h+'px';mapPad={top:Math.round(formE.getBoundingClientRect().bottom-p),bottom:24}}
+function fitBox(r){const W=wrapM.clientWidth,H=wrapM.clientHeight;fitR=r;if(!W||!H){setVB([r[0],r[1],r[2]-r[0],r[3]-r[1]]);was=null;return}
+  const L=22,Rt=isFull()?Math.min(150,W*.34):Math.min(100,W*.24),T=mapPad.top+18,B=mapPad.bottom+14,k=Math.max((r[2]-r[0])/(W-L-Rt),(r[3]-r[1])/Math.max(40,H-T-B),6/W);
+  setVB([(r[0]+r[2])/2-k*(L+W-Rt)/2,(r[1]+r[3])/2-k*(T+H-B)/2,k*W,k*H])}
+// the map changed size or place: fit again what was fitted, or keep the scale and the middle of the part you see
+function mapSync(){if(!vb)return;placeMap();const W=wrapM.clientWidth,H=wrapM.clientHeight;if(!W||!H)return;
+  if(was&&was.W===W&&was.H===H&&was.t===mapPad.top&&was.b===mapPad.bottom)return;
+  if(fitR||!was)return fitBox(fitR||tripR||areaBox(mapArea));
+  const k=vb[2]/was.W,cx=vb[0]+vb[2]/2,cy=vb[1]+k*(was.t+was.H-was.b)/2;setVB([cx-k*W/2,cy-k*(mapPad.top+H-mapPad.bottom)/2,k*W,k*H])}
+const areaBox=a=>[ext[a][0],ext[a][1],ext[a][0]+ext[a][2],ext[a][1]+ext[a][3]];
+const fitTrip=()=>fitBox(tripR||areaBox(mapArea));
+function mapTitle(){const e=document.getElementById('maptt'),a=ST[sel.from],b=ST[sel.to];e.hidden=!(a&&b&&alts.length);e.innerHTML=e.hidden?'':`${esc(rname(a))} → ${esc(rname(b))}`}
+/* the whole screen for the map */
+function fullMap(on){if(on===isFull())return;closePop();hE.classList.toggle('mapfull',on);hE.classList.toggle('lock',on);
+  document.querySelectorAll('header,nav,#f,#res,#instbar,.legend').forEach(e=>e.inert=on);wrapM.setAttribute('role',on?'dialog':'group');wrapM.setAttribute('aria-label',on?'Map, full screen':'Map');
+  mapTitle();placeMap();if(on)mapSync();else fitTrip();
+  if(on)document.getElementById('mapx').focus();else{const b=document.getElementById('mapfull');b.focus({preventScroll:true});(planE.dataset.mp==='behind'?b:wrapM).scrollIntoView({block:'nearest'})}}
+function zoomAt(f,cx,cy){fitR=null;const [x,y,w,h]=vb;const nw=Math.min(Math.max(w*f,6),ext.ALL[2]*1.6);const k=nw/w;setVB([cx-(cx-x)*k,cy-(cy-y)*k,w*k,h*k])}
+// + and − zoom around the middle of the part you see
+const zoomMid=f=>{const k=vb[2]/(wrapM.clientWidth||1);zoomAt(f,vb[0]+vb[2]/2,vb[1]+k*(mapPad.top+wrapM.clientHeight-mapPad.bottom)/2)};
 function toSvg(e){const r=svg.getBoundingClientRect();return [vb[0]+(e.clientX-r.left)/r.width*vb[2],vb[1]+(e.clientY-r.top)/r.height*vb[3]]}
 let wheelT=0;svg.addEventListener('wheel',e=>{e.preventDefault();const [cx,cy]=toSvg(e);zoomAt(Math.exp(e.deltaY*0.0015),cx,cy)},{passive:false});
 const ptrs=new Map();let drag=null,moved=0;
 svg.addEventListener('pointerdown',e=>{if(e.isPrimary||e.pointerType==='mouse')ptrs.clear();try{svg.setPointerCapture(e.pointerId)}catch(_){}ptrs.set(e.pointerId,[e.clientX,e.clientY]);moved=0;drag={vb:vb.slice(),x:e.clientX,y:e.clientY,d:null,mid:null};
   if(ptrs.size===2){const [p,q]=[...ptrs.values()];drag.d=Math.hypot(p[0]-q[0],p[1]-q[1]);drag.mid=toSvg({clientX:(p[0]+q[0])/2,clientY:(p[1]+q[1])/2})}});
 svg.addEventListener('pointermove',e=>{if(!drag||!ptrs.has(e.pointerId))return;ptrs.set(e.pointerId,[e.clientX,e.clientY]);const r=svg.getBoundingClientRect();
-  if(ptrs.size===2&&drag.d){const [p,q]=[...ptrs.values()];const d=Math.hypot(p[0]-q[0],p[1]-q[1]);const k=drag.d/d;const [x,y,w,h]=drag.vb;const [cx,cy]=drag.mid;setVB([cx-(cx-x)*k,cy-(cy-y)*k,w*k,h*k]);moved=99;return}
-  const dx=e.clientX-drag.x,dy=e.clientY-drag.y;moved=Math.max(moved,Math.abs(dx)+Math.abs(dy));
+  if(ptrs.size===2&&drag.d){const [p,q]=[...ptrs.values()];const d=Math.hypot(p[0]-q[0],p[1]-q[1]);const k=drag.d/d;const [x,y,w,h]=drag.vb;const [cx,cy]=drag.mid;fitR=null;setVB([cx-(cx-x)*k,cy-(cy-y)*k,w*k,h*k]);moved=99;closePop();return}
+  const dx=e.clientX-drag.x,dy=e.clientY-drag.y;moved=Math.max(moved,Math.abs(dx)+Math.abs(dy));if(moved<6)return;fitR=null;closePop();
   setVB([drag.vb[0]-dx/r.width*drag.vb[2],drag.vb[1]-dy/r.height*drag.vb[3],drag.vb[2],drag.vb[3]])});
 const up=e=>{ptrs.delete(e.pointerId);if(ptrs.size===0){if(moved<6&&e.type==='pointerup')tap(e);drag=null}else{drag={vb:vb.slice(),x:[...ptrs.values()][0][0],y:[...ptrs.values()][0][1]}}};
 svg.addEventListener('pointerup',up);svg.addEventListener('pointercancel',up);svg.addEventListener('lostpointercapture',e=>{if(ptrs.has(e.pointerId))up({pointerId:e.pointerId,type:'pointercancel'})});
@@ -1498,23 +1528,27 @@ function tap(e){
 let pop=null;
 function closePop(){pop?.remove();pop=null}
 function openPop(s,cx,cy){
-  closePop();const r=wrapM.getBoundingClientRect();pop=document.createElement('div');pop.className='pop';
-  pop.innerHTML=`<h4>${s.kind==='rail'?(s.term==='ferry'?'⛴ ':s.term==='bus'?'🚌 ':'🚄 '):''}${esc(rname(s))} ${esc(s.zh)}</h4><div class="city">${esc(placeOf(s))}</div>${s.kind==='rail'?'':chipsFor(s)}<div class="r"><button type="button" class="btn ghost" data-p="from">Start here</button><button type="button" class="btn" data-p="to">Go here</button></div>`;
-  wrapM.appendChild(pop);
-  const x=Math.min(Math.max(cx-r.left-120,8),r.width-248),y=Math.min(cy-r.top+14,r.height-pop.offsetHeight-8);
-  pop.style.left=x+'px';pop.style.top=Math.max(y,56)+'px';
-  pop.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{pick(b.dataset.p,s.id,true);closePop()});
+  closePop();pop=document.createElement('div');pop.className='pop';pop.setAttribute('role','dialog');pop.setAttribute('aria-label',rname(s));
+  pop.innerHTML=`<div><h4>${esc(rname(s))} <span class="zh">${esc(s.zh)}</span></h4><div class="city">${esc(placeOf(s))}</div>${s.kind==='rail'?`<span class="chip rail">${s.term==='ferry'?'Ferry':s.term==='bus'?'Bus':'Train'}</span>`:chipsFor(s)}<div class="r"><button type="button" class="btn ghost" data-p="from">Start here</button><button type="button" class="btn go" data-p="to">Go here</button></div></div>`;
+  document.body.appendChild(pop);   // outside the map, so a small map can't cut it off
+  const r=pop.getBoundingClientRect(),lo=isFull()?mapPad.top+4:document.querySelector('header').getBoundingClientRect().bottom+8,hi=isFull()?innerHeight-12:document.querySelector('nav').getBoundingClientRect().top-8;
+  let y=cy+16;if(y+r.height>hi)y=cy-16-r.height;y=Math.max(lo,Math.min(y,hi-r.height));
+  pop.style.left=scrollX+Math.max(8,Math.min(cx-r.width/2,innerWidth-r.width-8))+'px';pop.style.top=scrollY+y+'px';
+  pop.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{closePop();pick(b.dataset.p,s.id,true);mapTitle()});
 }
+document.addEventListener('pointerdown',e=>{if(pop&&!pop.contains(e.target)&&e.target!==svg&&!svg.contains(e.target))closePop()});
+document.addEventListener('keydown',e=>{if(e.key!=='Escape')return;if(pop)closePop();else if(isFull())fullMap(false)});
 function openStationAction(s){
-  switchTab('route');const [x,y]=P(s);setArea(areaOf([s.id]),true);setVB([x-14,y-10,28,20]);
-  const r=svg.getBoundingClientRect();openPop(s,r.left+(x-vb[0])/vb[2]*r.width,r.top+(y-vb[1])/vb[3]*r.height);
-  wrapM.scrollIntoView({block:'nearest'});
+  switchTab('route');const [x,y]=P(s);placeMap();if(planE.dataset.mp==='off')fullMap(true);
+  mapArea=areaOf([s.id]);pressArea();mapSync();fitBox([x-9,y-6,x+9,y+6]);
+  const k=()=>{const r=svg.getBoundingClientRect();return [r.left+(x-vb[0])/vb[2]*r.width,r.top+(y-vb[1])/vb[3]*r.height]};
+  if(!isFull())window.scrollTo(0,Math.max(0,scrollY+k()[1]-innerHeight*.45));openPop(s,...k());
 }
 function areaOf(ids){for(const [k,,,cs] of AREAS){if(cs&&ids.every(id=>cs.includes(ST[id].city)))return k}return 'ALL'}
 function pressArea(){document.querySelectorAll('.citysel button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.city===mapArea))}
 function highlight(legs,keep){
   svg.classList.toggle('dim',!!(legs&&legs.length));
-  if(!routeG)return;routeG.innerHTML='';
+  if(!routeG)return;routeG.innerHTML='';tripR=null;placeMap();mapTitle();
   const ids=[sel.from,sel.to].filter(Boolean);
   if(!legs||!legs.length){markEnds(ids);return}
   let h='';const pts=[],used=[];
@@ -1523,30 +1557,28 @@ function highlight(legs,keep){
       h+=`<polyline points="${a.join(',')} ${b.join(',')}" fill="none" stroke="var(--ink)" data-w="4" stroke-dasharray="1 1.4" stroke-linecap="round" pathLength="10"/>`;continue}
     const L=LN[lg.line];const ps=lg.idx.map(i=>P(ST[L.st[i]]));pts.push(...ps);used.push(...lg.idx.map(i=>L.st[i]));
     const pp=ps.map(p=>p.join(',')).join(' ');
-    h+=`<polyline points="${pp}" fill="none" stroke="var(--card)" data-w="11" stroke-linejoin="round" stroke-linecap="round"/><polyline points="${pp}" fill="none" stroke="${L.color}" data-w="7" stroke-linejoin="round" stroke-linecap="round"/>`;
+    h+=`<polyline points="${pp}" fill="none" stroke="var(--halo)" data-w="11" stroke-linejoin="round" stroke-linecap="round"/><polyline class="mc" style="${lcss(L.color)}" points="${pp}" fill="none" stroke="var(--l)" data-w="7" stroke-linejoin="round" stroke-linecap="round"/>`;
     const show=isRail(L)?[lg.idx[0],lg.idx[lg.idx.length-1]]:lg.idx;
-    for(const i of show){const [x,y]=P(ST[L.st[i]]);h+=`<circle cx="${x}" cy="${y}" data-r="3.2" fill="var(--card)" stroke="${L.color}" data-w="1.6"/>`}}
+    for(const i of show){const [x,y]=P(ST[L.st[i]]);h+=`<circle cx="${x}" cy="${y}" data-r="3.2" fill="var(--card)" class="mc" style="${lcss(L.color)}" stroke="var(--l)" data-w="1.6"/>`}}
   const ends=new Set([sel.from,sel.to].filter(Boolean));legs.forEach(lg=>{if(lg.line===undefined){ends.add(lg.from);ends.add(lg.to)}else{const L=LN[lg.line];ends.add(L.st[lg.idx[0]]);ends.add(L.st[lg.idx[lg.idx.length-1]])}});
   for(const id of ends){const t=ST[id],[x,y]=P(t);h+=`<text class="lbl major" data-x="${x}" data-y="${y}" data-rt="1">${esc(t.zh)} ${esc(t.en)}</text>`}
   routeG.innerHTML=h;markEnds(ids,true);
+  const xs=pts.map(p=>p[0]),ys=pts.map(p=>p[1]);tripR=[Math.min(...xs),Math.min(...ys),Math.max(...xs),Math.max(...ys)];
   if(keep)return setVB(vb);
-  mapArea=areaOf(used);pressArea();
-  const xs=pts.map(p=>p[0]),ys=pts.map(p=>p[1]);const pad=Math.max((Math.max(...xs)-Math.min(...xs)),(Math.max(...ys)-Math.min(...ys)))*0.18+3;
-  const sp=Math.max(Math.max(...xs)-Math.min(...xs),Math.max(...ys)-Math.min(...ys));
-  setVB([Math.min(...xs)-pad,Math.min(...ys)-pad,Math.max(...xs)-Math.min(...xs)+pad*2+sp*0.35,Math.max(...ys)-Math.min(...ys)+pad*2]);
+  mapArea=areaOf(used);pressArea();fitTrip();
 }
 function markEnds(ids,keep){
   if(!routeG)return;let h='';
   for(const id of ids){if(!id)continue;const [x,y]=P(ST[id]);const isTo=id===sel.to;h+=`<circle cx="${x}" cy="${y}" data-r="7" fill="${isTo?'var(--acc)':'var(--ink)'}" stroke="var(--card)" data-w="2.5"/>`}
-  routeG.insertAdjacentHTML('beforeend',h);if(vb)setVB(vb);
+  routeG.insertAdjacentHTML('beforeend',h);if(vb&&!keep)setVB(vb);
 }
-function setArea(a,quiet){mapArea=a;pressArea();closePop();setVB(ext[a].slice())}
+function setArea(a,quiet){mapArea=a;pressArea();closePop();fitBox(areaBox(a))}
 document.querySelector('.citysel').innerHTML=AREAS.map(([k,en,zh])=>`<button type="button" data-city="${k}" aria-pressed="false">${en} <span class="zh">${zh}</span></button>`).join('');
 document.querySelectorAll('.citysel button').forEach(b=>b.onclick=()=>setArea(b.dataset.city));
-document.getElementById('zin').onclick=()=>zoomAt(0.6,vb[0]+vb[2]/2,vb[1]+vb[3]/2);
-document.getElementById('zout').onclick=()=>zoomAt(1.6,vb[0]+vb[2]/2,vb[1]+vb[3]/2);
-document.getElementById('zfit').onclick=()=>setVB(ext[mapArea].slice());
-const mapRO=new ResizeObserver(()=>vb&&setVB(vb));mapRO.observe(wrapM);
+document.getElementById('zin').onclick=()=>zoomMid(0.6);document.getElementById('zout').onclick=()=>zoomMid(1.6);
+document.getElementById('zfit').onclick=()=>{closePop();fitTrip()};document.getElementById('mapfull').onclick=()=>fullMap(true);document.getElementById('mapx').onclick=()=>fullMap(false);
+document.addEventListener('lin-set',mapSync);if(wideM.addEventListener)wideM.addEventListener('change',()=>{if(isFull())fullMap(false);mapSync()});
+const mapRO=new ResizeObserver(mapSync);mapRO.observe(wrapM);mapRO.observe(formE);
 /* ---------- lines tab ---------- */
 const LCITIES=[['GZ','Guangzhou','广州'],['FS','Foshan','佛山'],['SZ','Shenzhen','深圳'],['DG','Dongguan','东莞'],['HK','Hong Kong','香港'],['MO','Macau','澳門'],['R','Trains','火车']];
 LCITIES.splice(LCITIES.length-1,0,...Object.keys(CM).map(c=>[c,CM[c].en,CM[c].zh]));
@@ -1629,7 +1661,7 @@ const tabs=['route','lines','maps','help','rail'];
 const quiet=()=>!!window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches,tabY={};let curTab='route';
 function switchTab(t){const back=t!==curTab;if(back){tabY[curTab]=scrollY;curTab=t}document.querySelector('nav').style.setProperty('--i',tabs.indexOf(t));
   tabs.forEach(x=>{document.getElementById(x).hidden=x!==t;document.getElementById('t-'+x).setAttribute('aria-selected',x===t)});
-  if(t==='route'&&vb)setVB(vb);if(t==='maps')omShow(omCity,true);if(t==='rail')renderRail();if(location.hash.slice(1)!==t)history.replaceState(null,'',t==='route'?location.pathname+location.search:'#'+t);
+  closePop();if(t==='route')mapSync();if(t==='maps')omShow(omCity,true);if(t==='rail')renderRail();if(location.hash.slice(1)!==t)history.replaceState(null,'',t==='route'?location.pathname+location.search:'#'+t);
   if(back)window.scrollTo(0,tabY[t]||0)}
 document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{const t=b.dataset.tab;if(t!==curTab){switchTab(t);if(t==='help')openHelp(null);return}
   if(t==='help'&&document.getElementById('hmenu').hidden)openHelp(null);else window.scrollTo({top:0,behavior:quiet()?'auto':'smooth'})});
@@ -1709,7 +1741,7 @@ function check(){
   });
 }
 installUI();
-var APPV='09bf7ecc59',REG=null,us=function(m){$('updst').textContent=m};
+var APPV='81fe4dc836',REG=null,us=function(m){$('updst').textContent=m};
 if(/[?&]u=\d/.test(location.search))try{history.replaceState(null,'',location.pathname+location.hash)}catch(e){}
 function curVer(){return ('caches' in window?caches.keys():Promise.resolve([])).then(function(ks){ks=ks.filter(function(k){return k.indexOf('lin-express-')===0});return ks.length?ks[ks.length-1].slice(12):''})}
 function goTo(v){try{if(v)sessionStorage.setItem('lin-upd',v);sessionStorage.setItem('lin-nointro','1')}catch(e){}}

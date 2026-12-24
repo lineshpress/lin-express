@@ -41,8 +41,7 @@ el.addEventListener('click',end);window.LXintro=play;if(h.dataset.intro)play(h.d
 <main>
 <div class="instbar" id="instbar" hidden></div>
 <section id="route">
-  <div class="plan">
-    <div>
+  <div class="plan" data-mp="off">
       <form class="form" id="f" autocomplete="off">
         <div class="pair"><div class="fields">
         <div class="field from"><label for="from">From</label><span class="nm" aria-hidden="true"></span><input id="from" type="text" placeholder="Station or place" enterkeyhint="search" autocorrect="off" autocapitalize="off" spellcheck="false" aria-label="From: station or place"><button type="button" class="clr" data-clr="from" aria-label="Clear from"></button></div>
@@ -58,15 +57,13 @@ el.addEventListener('click',end);window.LXintro=play;if(h.dataset.intro)play(h.d
         </div>
       </form>
       <div class="res" id="res" aria-live="polite"></div>
-    </div>
-    <div>
-      <div class="mapwrap" id="mapwrap">
+      <div class="mapcol" id="mapcol"><div class="mapwrap" id="mapwrap">
         <svg id="map" aria-label="Metro and train map"></svg>
-        <div class="mapbar"><div class="seg citysel" role="group" aria-label="Map area"></div></div>
-        <div class="zoom"><button type="button" id="zin" aria-label="Zoom in">+</button><button type="button" id="zout" aria-label="Zoom out">−</button><button type="button" id="zfit" aria-label="Show whole network">⤢</button></div>
+        <div class="maphd"><p id="maptt" hidden></p><div class="mapbar"><div class="seg citysel" role="group" aria-label="Map area"></div></div></div>
+        <div class="zoom"><button type="button" id="mapx" data-ic="x" aria-label="Close the map"></button><button type="button" id="zin" data-ic="plus" aria-label="Zoom in"></button><button type="button" id="zout" data-ic="minus" aria-label="Zoom out"></button><button type="button" id="zfit" data-ic="fit" aria-label="Show the whole trip"></button></div>
+        <button type="button" id="mapfull" data-ic="big" aria-label="Open the map full screen"></button>
       </div>
-      <div class="legend">Tap a station on the map to start or end a trip there. Drag to move, pinch or scroll to zoom. Positions are geographic; a few stations are placed approximately between neighbours. Zoom out (or choose All) to see the train lines across Guangdong.</div>
-    </div>
+      <p class="legend">Tap a station to start or end a trip there. Drag to move, pinch to zoom. A few stations are placed approximately.</p></div>
   </div>
 </section>
 
@@ -986,9 +983,9 @@ wt.addEventListener('change',()=>{whenT=wt.value;if(sel.from&&sel.to)render(true
 /* ---------- easy view ---------- */
 let easy=false;
 function setEasy(v){easy=v;document.body.classList.toggle('easy',v);const b=document.getElementById('easybtn');b.setAttribute('aria-pressed',v);b.textContent='Easy view: '+(v?'On':'Off');
-  document.getElementById('mapbtn').hidden=!v;try{localStorage.setItem('lin-easy',v?'1':'0')}catch(e){}if(sel.from)render();if(!v)document.body.classList.remove('showmap')}
+  document.getElementById('mapbtn').hidden=!v;try{localStorage.setItem('lin-easy',v?'1':'0')}catch(e){}if(!v){document.body.classList.remove('showmap');document.getElementById('mapbtn').textContent='Show map'}if(sel.from)render()}
 document.getElementById('easybtn').onclick=()=>setEasy(!easy);
-document.getElementById('mapbtn').onclick=()=>{const on=document.body.classList.toggle('showmap');document.getElementById('mapbtn').textContent=on?'Hide map':'Show map';if(on&&vb)setVB(vb)};
+document.getElementById('mapbtn').onclick=()=>{const on=document.body.classList.toggle('showmap');document.getElementById('mapbtn').textContent=on?'Hide map':'Show map';mapSync()};
 /* ---------- favourites ---------- */
 let favs=[];
 function saveFavs(){try{localStorage.setItem('lin-favs',JSON.stringify(favs))}catch(e){}}
@@ -1091,7 +1088,7 @@ function setVB(v){
   routeG.querySelectorAll('[data-w]').forEach(p=>p.setAttribute('stroke-width',(px*+p.dataset.w).toFixed(3)));
   routeG.querySelectorAll('[data-r]').forEach(c=>c.setAttribute('r',(px*+c.dataset.r).toFixed(3)));
   routeG.querySelectorAll('[data-rt]').forEach(t=>{t.setAttribute('x',+t.dataset.x+px*8);t.setAttribute('y',+t.dataset.y+px*4);t.setAttribute('font-size',px*13);t.setAttribute('stroke-width',px*3)});
-  declutter(px,far);
+  was=wrapM.clientWidth?{W,H,t:mapPad.top,b:mapPad.bottom}:null;declutter(px,far);
 }
 function declutter(px,far){
   const fs=px*12,placed=[],[vx,vy,vw,vh]=vb;
@@ -1106,15 +1103,45 @@ function declutter(px,far){
     const b=box(x,y,t.textContent,t.classList.contains('major')?fs*1.05:fs);
     if(hit(b))t.classList.add('hid');else{t.classList.remove('hid');placed.push(b)}}
 }
-function zoomAt(f,cx,cy){const [x,y,w,h]=vb;const nw=Math.min(Math.max(w*f,6),ext.ALL[2]*1.6);const k=nw/w;setVB([cx-(cx-x)*k,cy-(cy-y)*k,w*k,h*k])}
+/* where the map sits. data-mp on .plan: behind | top | end (the Map setting), side (screens over 900px), off (Easy view, or no trip to show).
+   Behind: the map reaches from under the form to under the sheet, and mapPad says how much of it is covered, so a trip is fitted in the part you see. */
+const planE=document.querySelector('.plan'),formE=document.getElementById('f'),mapCol=document.getElementById('mapcol'),resE=document.getElementById('res'),hE=document.documentElement;
+const wideM=window.matchMedia?matchMedia('(min-width:901px)'):{matches:false};
+let mapPad={top:0,bottom:0},was=null,fitR=null,tripR=null;   // was: size and pads at the last draw; fitR: what is fitted now (null once the user moved it); tripR: the whole trip
+const isFull=()=>hE.classList.contains('mapfull');
+function placeMap(){const s=wideM.matches?'side':easy?(document.body.classList.contains('showmap')?'end':'off'):getSet('map'),mp=s==='behind'&&!alts.length?'off':s;
+  if(planE.dataset.mp!==mp)planE.dataset.mp=mp;
+  if(isFull()){mapPad={top:Math.round(wrapM.querySelector('.maphd').getBoundingClientRect().bottom),bottom:10};return}
+  if(mp!=='behind'){mapCol.style.height='';mapPad={top:mp==='side'?50:0,bottom:0};return}
+  const p=planE.getBoundingClientRect().top-14,h=Math.round(resE.getBoundingClientRect().top-p)+24;
+  mapCol.style.height=h+'px';mapPad={top:Math.round(formE.getBoundingClientRect().bottom-p),bottom:24}}
+function fitBox(r){const W=wrapM.clientWidth,H=wrapM.clientHeight;fitR=r;if(!W||!H){setVB([r[0],r[1],r[2]-r[0],r[3]-r[1]]);was=null;return}
+  const L=22,Rt=isFull()?Math.min(150,W*.34):Math.min(100,W*.24),T=mapPad.top+18,B=mapPad.bottom+14,k=Math.max((r[2]-r[0])/(W-L-Rt),(r[3]-r[1])/Math.max(40,H-T-B),6/W);
+  setVB([(r[0]+r[2])/2-k*(L+W-Rt)/2,(r[1]+r[3])/2-k*(T+H-B)/2,k*W,k*H])}
+// the map changed size or place: fit again what was fitted, or keep the scale and the middle of the part you see
+function mapSync(){if(!vb)return;placeMap();const W=wrapM.clientWidth,H=wrapM.clientHeight;if(!W||!H)return;
+  if(was&&was.W===W&&was.H===H&&was.t===mapPad.top&&was.b===mapPad.bottom)return;
+  if(fitR||!was)return fitBox(fitR||tripR||areaBox(mapArea));
+  const k=vb[2]/was.W,cx=vb[0]+vb[2]/2,cy=vb[1]+k*(was.t+was.H-was.b)/2;setVB([cx-k*W/2,cy-k*(mapPad.top+H-mapPad.bottom)/2,k*W,k*H])}
+const areaBox=a=>[ext[a][0],ext[a][1],ext[a][0]+ext[a][2],ext[a][1]+ext[a][3]];
+const fitTrip=()=>fitBox(tripR||areaBox(mapArea));
+function mapTitle(){const e=document.getElementById('maptt'),a=ST[sel.from],b=ST[sel.to];e.hidden=!(a&&b&&alts.length);e.innerHTML=e.hidden?'':`${esc(rname(a))} → ${esc(rname(b))}`}
+/* the whole screen for the map */
+function fullMap(on){if(on===isFull())return;closePop();hE.classList.toggle('mapfull',on);hE.classList.toggle('lock',on);
+  document.querySelectorAll('header,nav,#f,#res,#instbar,.legend').forEach(e=>e.inert=on);wrapM.setAttribute('role',on?'dialog':'group');wrapM.setAttribute('aria-label',on?'Map, full screen':'Map');
+  mapTitle();placeMap();if(on)mapSync();else fitTrip();
+  if(on)document.getElementById('mapx').focus();else{const b=document.getElementById('mapfull');b.focus({preventScroll:true});(planE.dataset.mp==='behind'?b:wrapM).scrollIntoView({block:'nearest'})}}
+function zoomAt(f,cx,cy){fitR=null;const [x,y,w,h]=vb;const nw=Math.min(Math.max(w*f,6),ext.ALL[2]*1.6);const k=nw/w;setVB([cx-(cx-x)*k,cy-(cy-y)*k,w*k,h*k])}
+// + and − zoom around the middle of the part you see
+const zoomMid=f=>{const k=vb[2]/(wrapM.clientWidth||1);zoomAt(f,vb[0]+vb[2]/2,vb[1]+k*(mapPad.top+wrapM.clientHeight-mapPad.bottom)/2)};
 function toSvg(e){const r=svg.getBoundingClientRect();return [vb[0]+(e.clientX-r.left)/r.width*vb[2],vb[1]+(e.clientY-r.top)/r.height*vb[3]]}
 let wheelT=0;svg.addEventListener('wheel',e=>{e.preventDefault();const [cx,cy]=toSvg(e);zoomAt(Math.exp(e.deltaY*0.0015),cx,cy)},{passive:false});
 const ptrs=new Map();let drag=null,moved=0;
 svg.addEventListener('pointerdown',e=>{if(e.isPrimary||e.pointerType==='mouse')ptrs.clear();try{svg.setPointerCapture(e.pointerId)}catch(_){}ptrs.set(e.pointerId,[e.clientX,e.clientY]);moved=0;drag={vb:vb.slice(),x:e.clientX,y:e.clientY,d:null,mid:null};
   if(ptrs.size===2){const [p,q]=[...ptrs.values()];drag.d=Math.hypot(p[0]-q[0],p[1]-q[1]);drag.mid=toSvg({clientX:(p[0]+q[0])/2,clientY:(p[1]+q[1])/2})}});
 svg.addEventListener('pointermove',e=>{if(!drag||!ptrs.has(e.pointerId))return;ptrs.set(e.pointerId,[e.clientX,e.clientY]);const r=svg.getBoundingClientRect();
-  if(ptrs.size===2&&drag.d){const [p,q]=[...ptrs.values()];const d=Math.hypot(p[0]-q[0],p[1]-q[1]);const k=drag.d/d;const [x,y,w,h]=drag.vb;const [cx,cy]=drag.mid;setVB([cx-(cx-x)*k,cy-(cy-y)*k,w*k,h*k]);moved=99;return}
-  const dx=e.clientX-drag.x,dy=e.clientY-drag.y;moved=Math.max(moved,Math.abs(dx)+Math.abs(dy));
+  if(ptrs.size===2&&drag.d){const [p,q]=[...ptrs.values()];const d=Math.hypot(p[0]-q[0],p[1]-q[1]);const k=drag.d/d;const [x,y,w,h]=drag.vb;const [cx,cy]=drag.mid;fitR=null;setVB([cx-(cx-x)*k,cy-(cy-y)*k,w*k,h*k]);moved=99;closePop();return}
+  const dx=e.clientX-drag.x,dy=e.clientY-drag.y;moved=Math.max(moved,Math.abs(dx)+Math.abs(dy));if(moved<6)return;fitR=null;closePop();
   setVB([drag.vb[0]-dx/r.width*drag.vb[2],drag.vb[1]-dy/r.height*drag.vb[3],drag.vb[2],drag.vb[3]])});
 const up=e=>{ptrs.delete(e.pointerId);if(ptrs.size===0){if(moved<6&&e.type==='pointerup')tap(e);drag=null}else{drag={vb:vb.slice(),x:[...ptrs.values()][0][0],y:[...ptrs.values()][0][1]}}};
 svg.addEventListener('pointerup',up);svg.addEventListener('pointercancel',up);svg.addEventListener('lostpointercapture',e=>{if(ptrs.has(e.pointerId))up({pointerId:e.pointerId,type:'pointercancel'})});
@@ -1127,23 +1154,27 @@ function tap(e){
 let pop=null;
 function closePop(){pop?.remove();pop=null}
 function openPop(s,cx,cy){
-  closePop();const r=wrapM.getBoundingClientRect();pop=document.createElement('div');pop.className='pop';
-  pop.innerHTML=`<h4>${s.kind==='rail'?(s.term==='ferry'?'⛴ ':s.term==='bus'?'🚌 ':'🚄 '):''}${esc(rname(s))} ${esc(s.zh)}</h4><div class="city">${esc(placeOf(s))}</div>${s.kind==='rail'?'':chipsFor(s)}<div class="r"><button type="button" class="btn ghost" data-p="from">Start here</button><button type="button" class="btn" data-p="to">Go here</button></div>`;
-  wrapM.appendChild(pop);
-  const x=Math.min(Math.max(cx-r.left-120,8),r.width-248),y=Math.min(cy-r.top+14,r.height-pop.offsetHeight-8);
-  pop.style.left=x+'px';pop.style.top=Math.max(y,56)+'px';
-  pop.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{pick(b.dataset.p,s.id,true);closePop()});
+  closePop();pop=document.createElement('div');pop.className='pop';pop.setAttribute('role','dialog');pop.setAttribute('aria-label',rname(s));
+  pop.innerHTML=`<div><h4>${esc(rname(s))} <span class="zh">${esc(s.zh)}</span></h4><div class="city">${esc(placeOf(s))}</div>${s.kind==='rail'?`<span class="chip rail">${s.term==='ferry'?'Ferry':s.term==='bus'?'Bus':'Train'}</span>`:chipsFor(s)}<div class="r"><button type="button" class="btn ghost" data-p="from">Start here</button><button type="button" class="btn go" data-p="to">Go here</button></div></div>`;
+  document.body.appendChild(pop);   // outside the map, so a small map can't cut it off
+  const r=pop.getBoundingClientRect(),lo=isFull()?mapPad.top+4:document.querySelector('header').getBoundingClientRect().bottom+8,hi=isFull()?innerHeight-12:document.querySelector('nav').getBoundingClientRect().top-8;
+  let y=cy+16;if(y+r.height>hi)y=cy-16-r.height;y=Math.max(lo,Math.min(y,hi-r.height));
+  pop.style.left=scrollX+Math.max(8,Math.min(cx-r.width/2,innerWidth-r.width-8))+'px';pop.style.top=scrollY+y+'px';
+  pop.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{closePop();pick(b.dataset.p,s.id,true);mapTitle()});
 }
+document.addEventListener('pointerdown',e=>{if(pop&&!pop.contains(e.target)&&e.target!==svg&&!svg.contains(e.target))closePop()});
+document.addEventListener('keydown',e=>{if(e.key!=='Escape')return;if(pop)closePop();else if(isFull())fullMap(false)});
 function openStationAction(s){
-  switchTab('route');const [x,y]=P(s);setArea(areaOf([s.id]),true);setVB([x-14,y-10,28,20]);
-  const r=svg.getBoundingClientRect();openPop(s,r.left+(x-vb[0])/vb[2]*r.width,r.top+(y-vb[1])/vb[3]*r.height);
-  wrapM.scrollIntoView({block:'nearest'});
+  switchTab('route');const [x,y]=P(s);placeMap();if(planE.dataset.mp==='off')fullMap(true);
+  mapArea=areaOf([s.id]);pressArea();mapSync();fitBox([x-9,y-6,x+9,y+6]);
+  const k=()=>{const r=svg.getBoundingClientRect();return [r.left+(x-vb[0])/vb[2]*r.width,r.top+(y-vb[1])/vb[3]*r.height]};
+  if(!isFull())window.scrollTo(0,Math.max(0,scrollY+k()[1]-innerHeight*.45));openPop(s,...k());
 }
 function areaOf(ids){for(const [k,,,cs] of AREAS){if(cs&&ids.every(id=>cs.includes(ST[id].city)))return k}return 'ALL'}
 function pressArea(){document.querySelectorAll('.citysel button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.city===mapArea))}
 function highlight(legs,keep){
   svg.classList.toggle('dim',!!(legs&&legs.length));
-  if(!routeG)return;routeG.innerHTML='';
+  if(!routeG)return;routeG.innerHTML='';tripR=null;placeMap();mapTitle();
   const ids=[sel.from,sel.to].filter(Boolean);
   if(!legs||!legs.length){markEnds(ids);return}
   let h='';const pts=[],used=[];
@@ -1152,30 +1183,28 @@ function highlight(legs,keep){
       h+=`<polyline points="${a.join(',')} ${b.join(',')}" fill="none" stroke="var(--ink)" data-w="4" stroke-dasharray="1 1.4" stroke-linecap="round" pathLength="10"/>`;continue}
     const L=LN[lg.line];const ps=lg.idx.map(i=>P(ST[L.st[i]]));pts.push(...ps);used.push(...lg.idx.map(i=>L.st[i]));
     const pp=ps.map(p=>p.join(',')).join(' ');
-    h+=`<polyline points="${pp}" fill="none" stroke="var(--card)" data-w="11" stroke-linejoin="round" stroke-linecap="round"/><polyline points="${pp}" fill="none" stroke="${L.color}" data-w="7" stroke-linejoin="round" stroke-linecap="round"/>`;
+    h+=`<polyline points="${pp}" fill="none" stroke="var(--halo)" data-w="11" stroke-linejoin="round" stroke-linecap="round"/><polyline class="mc" style="${lcss(L.color)}" points="${pp}" fill="none" stroke="var(--l)" data-w="7" stroke-linejoin="round" stroke-linecap="round"/>`;
     const show=isRail(L)?[lg.idx[0],lg.idx[lg.idx.length-1]]:lg.idx;
-    for(const i of show){const [x,y]=P(ST[L.st[i]]);h+=`<circle cx="${x}" cy="${y}" data-r="3.2" fill="var(--card)" stroke="${L.color}" data-w="1.6"/>`}}
+    for(const i of show){const [x,y]=P(ST[L.st[i]]);h+=`<circle cx="${x}" cy="${y}" data-r="3.2" fill="var(--card)" class="mc" style="${lcss(L.color)}" stroke="var(--l)" data-w="1.6"/>`}}
   const ends=new Set([sel.from,sel.to].filter(Boolean));legs.forEach(lg=>{if(lg.line===undefined){ends.add(lg.from);ends.add(lg.to)}else{const L=LN[lg.line];ends.add(L.st[lg.idx[0]]);ends.add(L.st[lg.idx[lg.idx.length-1]])}});
   for(const id of ends){const t=ST[id],[x,y]=P(t);h+=`<text class="lbl major" data-x="${x}" data-y="${y}" data-rt="1">${esc(t.zh)} ${esc(t.en)}</text>`}
   routeG.innerHTML=h;markEnds(ids,true);
+  const xs=pts.map(p=>p[0]),ys=pts.map(p=>p[1]);tripR=[Math.min(...xs),Math.min(...ys),Math.max(...xs),Math.max(...ys)];
   if(keep)return setVB(vb);
-  mapArea=areaOf(used);pressArea();
-  const xs=pts.map(p=>p[0]),ys=pts.map(p=>p[1]);const pad=Math.max((Math.max(...xs)-Math.min(...xs)),(Math.max(...ys)-Math.min(...ys)))*0.18+3;
-  const sp=Math.max(Math.max(...xs)-Math.min(...xs),Math.max(...ys)-Math.min(...ys));
-  setVB([Math.min(...xs)-pad,Math.min(...ys)-pad,Math.max(...xs)-Math.min(...xs)+pad*2+sp*0.35,Math.max(...ys)-Math.min(...ys)+pad*2]);
+  mapArea=areaOf(used);pressArea();fitTrip();
 }
 function markEnds(ids,keep){
   if(!routeG)return;let h='';
   for(const id of ids){if(!id)continue;const [x,y]=P(ST[id]);const isTo=id===sel.to;h+=`<circle cx="${x}" cy="${y}" data-r="7" fill="${isTo?'var(--acc)':'var(--ink)'}" stroke="var(--card)" data-w="2.5"/>`}
-  routeG.insertAdjacentHTML('beforeend',h);if(vb)setVB(vb);
+  routeG.insertAdjacentHTML('beforeend',h);if(vb&&!keep)setVB(vb);
 }
-function setArea(a,quiet){mapArea=a;pressArea();closePop();setVB(ext[a].slice())}
+function setArea(a,quiet){mapArea=a;pressArea();closePop();fitBox(areaBox(a))}
 document.querySelector('.citysel').innerHTML=AREAS.map(([k,en,zh])=>`<button type="button" data-city="${k}" aria-pressed="false">${en} <span class="zh">${zh}</span></button>`).join('');
 document.querySelectorAll('.citysel button').forEach(b=>b.onclick=()=>setArea(b.dataset.city));
-document.getElementById('zin').onclick=()=>zoomAt(0.6,vb[0]+vb[2]/2,vb[1]+vb[3]/2);
-document.getElementById('zout').onclick=()=>zoomAt(1.6,vb[0]+vb[2]/2,vb[1]+vb[3]/2);
-document.getElementById('zfit').onclick=()=>setVB(ext[mapArea].slice());
-const mapRO=new ResizeObserver(()=>vb&&setVB(vb));mapRO.observe(wrapM);
+document.getElementById('zin').onclick=()=>zoomMid(0.6);document.getElementById('zout').onclick=()=>zoomMid(1.6);
+document.getElementById('zfit').onclick=()=>{closePop();fitTrip()};document.getElementById('mapfull').onclick=()=>fullMap(true);document.getElementById('mapx').onclick=()=>fullMap(false);
+document.addEventListener('lin-set',mapSync);if(wideM.addEventListener)wideM.addEventListener('change',()=>{if(isFull())fullMap(false);mapSync()});
+const mapRO=new ResizeObserver(mapSync);mapRO.observe(wrapM);mapRO.observe(formE);
 /* ---------- lines tab ---------- */
 const LCITIES=[['GZ','Guangzhou','广州'],['FS','Foshan','佛山'],['SZ','Shenzhen','深圳'],['DG','Dongguan','东莞'],['HK','Hong Kong','香港'],['MO','Macau','澳門'],['R','Trains','火车']];
 LCITIES.splice(LCITIES.length-1,0,...Object.keys(CM).map(c=>[c,CM[c].en,CM[c].zh]));
@@ -1258,7 +1287,7 @@ const tabs=['route','lines','maps','help','rail'];
 const quiet=()=>!!window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches,tabY={};let curTab='route';
 function switchTab(t){const back=t!==curTab;if(back){tabY[curTab]=scrollY;curTab=t}document.querySelector('nav').style.setProperty('--i',tabs.indexOf(t));
   tabs.forEach(x=>{document.getElementById(x).hidden=x!==t;document.getElementById('t-'+x).setAttribute('aria-selected',x===t)});
-  if(t==='route'&&vb)setVB(vb);if(t==='maps')omShow(omCity,true);if(t==='rail')renderRail();if(location.hash.slice(1)!==t)history.replaceState(null,'',t==='route'?location.pathname+location.search:'#'+t);
+  closePop();if(t==='route')mapSync();if(t==='maps')omShow(omCity,true);if(t==='rail')renderRail();if(location.hash.slice(1)!==t)history.replaceState(null,'',t==='route'?location.pathname+location.search:'#'+t);
   if(back)window.scrollTo(0,tabY[t]||0)}
 document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{const t=b.dataset.tab;if(t!==curTab){switchTab(t);if(t==='help')openHelp(null);return}
   if(t==='help'&&document.getElementById('hmenu').hidden)openHelp(null);else window.scrollTo({top:0,behavior:quiet()?'auto':'smooth'})});
