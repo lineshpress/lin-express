@@ -58,7 +58,7 @@ async function plan(p,a,z){for(const [f,v] of [['#from',a],['#to',z]]){await p.f
  ok(await p.evaluate(()=>localStorage.getItem('lin-stay'))==='My flat','Return in the box saves');await p.click('#stayclear');
  ok(await p.evaluate(()=>localStorage.getItem('lin-stay'))===null&&await p.inputValue('#stayin')==='','Clear removes it');
  // step-by-step view: the last card
- await p.click('#t-route');await p.click('#easybtn');await p.waitForTimeout(300);
+ await p.click('#t-route');await p.click('#gear');await p.click('#easybtn');await p.click('#sheet [data-done]');await p.waitForTimeout(300);
  for(let i=0;i<12&&await p.locator('#en:not([disabled])').count();i++){await p.click('#en');await p.waitForTimeout(100)}
  ok(await p.locator('#res .ecard .stretch').count()===1,'step-by-step: last card has the last stretch');await p.screenshot({path:D+'/stretch_easy.png',fullPage:true});
  await b.close();console.log(bad.length?'FAILED: '+bad.length:'all passed');console.log('ERR',JSON.stringify(errs));process.exit(bad.length||errs.length?1:0)})();

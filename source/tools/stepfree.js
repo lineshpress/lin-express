@@ -30,9 +30,9 @@ const bad=[],ok=(c,m)=>{console.log((c?'✓ ':'✗ ')+m);if(!c)bad.push(m)};
  const h=await p.evaluate(S=>LX.luggageHTML(S.two,{en:'X',zh:'X',id:S.two,ex:S.t1[S.t1.length-1]}),S);
  ok(new RegExp('Exits '+S.t1[S.t1.length-1]+' and .*step-free').test(h.replace(/<[^>]+>/g,'')),'the place’s exit is named first: '+h.replace(/<[^>]+>/g,''));
  // step-by-step view: last card
- await go('R:广州南',S.mixed);await p.click('#easybtn');await p.waitForTimeout(300);
+ await go('R:广州南',S.mixed);await p.click('#gear');await p.click('#easybtn');await p.click('#sheet [data-done]');await p.waitForTimeout(300);
  for(let i=0;i<15&&await p.locator('#en:not([disabled])').count();i++){await p.click('#en');await p.waitForTimeout(80)}
- ok(/With luggage/.test(await p.locator('#res .ecard').innerText()),'step-by-step: last card has the hint');await p.click('#easybtn');
+ ok(/With luggage/.test(await p.locator('#res .ecard').innerText()),'step-by-step: last card has the hint');await p.click('#gear');await p.click('#easybtn');await p.click('#sheet [data-done]');
  // phrases and the staff card
  await p.click('#t-help');await p.click('[data-h=signs]');const ph=await p.locator('#phr').innerText();
  ok(/无障碍电梯/.test(ph)&&/电梯在哪里/.test(ph),'Signs & words: 无障碍电梯 and 电梯在哪里');

@@ -41,6 +41,28 @@ P.t1=async t=>{
   const raw=css.match(/#[0-9a-f]{3,8}\b(?=[;,}\s)])/gi)||[];p.ok(!raw.length&&/@dark\{/.test(fs.readFileSync(path.join(__dirname,'../looks.css'),'utf8')),'no loose colours outside the two colour blocks '+raw.slice(0,5));
   await p.context().close()};
 
+P.t2=async t=>{
+  let p=await open(t);const top=()=>p.evaluate(()=>Math.round(scrollY)),tabs=['lines','maps','help','rail','route'];
+  const seen=async()=>p.evaluate(()=>{const r=document.querySelector('nav').getBoundingClientRect();return r.top>innerHeight*.75&&r.bottom<=innerHeight&&r.width>300&&[...document.querySelectorAll('nav button')].every(b=>{const q=b.getBoundingClientRect(),e=document.elementFromPoint(q.x+q.width/2,q.y+q.height/2);return q.height>=44&&b.contains(e)})});
+  let all=true;for(const n of tabs){await p.click('#t-'+n);await p.waitForTimeout(60);const v=await p.isVisible('#'+n);await p.evaluate(()=>scrollTo(0,9e6));await p.waitForTimeout(60);const b=await seen();const clear=await p.evaluate(n=>{const l=document.querySelector('footer').getBoundingClientRect(),b=document.querySelector('nav').getBoundingClientRect();return l.bottom<=b.top+30},n);if(!v||!b||!clear){all=false;console.log('   ',n,v,b,clear)}}
+  p.ok(all,'every tab opens from the bar, which stays in view at the end of every page');
+  await p.click('#t-lines');await p.evaluate(()=>scrollTo(0,700));await p.waitForTimeout(60);const y1=await top();await p.click('#t-route');await p.click('#t-lines');await p.waitForTimeout(80);
+  p.ok(y1>300&&Math.abs(await top()-y1)<4,'a tab comes back to where it was scrolled: '+y1);
+  await p.click('#t-lines');await p.waitForFunction(()=>scrollY===0,null,{timeout:2000}).catch(()=>{});p.ok(await top()===0,'tapping the open tab goes to the top');
+  const open1=async()=>{await p.click('#gear');await p.waitForTimeout(60);return p.evaluate(()=>{const s=document.getElementById('sheet');return !!s&&s.getBoundingClientRect().height>200&&s.contains(document.activeElement)})},shut=()=>p.evaluate(()=>{const s=document.getElementById('sheet');return s.getBoundingClientRect().height===0&&document.activeElement.id==='gear'});
+  p.ok(await open1(),'the gear opens the settings and focus moves in');await p.keyboard.press('Escape');p.ok(await shut(),'Escape closes it');
+  await open1();await p.click('#sheet [data-done]');p.ok(await shut(),'Done closes it');await open1();await p.mouse.click(195,30);p.ok(await shut(),'tapping outside closes it');
+  await open1();await p.shot('sheet');p.ok(await p.evaluate(()=>{const s=document.getElementById('sheet');return s.scrollHeight<=s.clientHeight+1&&s.scrollWidth<=s.clientWidth}),'the settings fit without scrolling at 390 by 740');
+  for(let i=0;i<30;i++)await p.keyboard.press('Tab');p.ok(await p.evaluate(()=>document.getElementById('sheet').contains(document.activeElement)),'the keyboard stays inside while it is open');
+  let bad=[];for(const [k,vs] of Object.entries({text:['m','l','s'],corners:['soft','round','crisp'],map:['top','end','behind'],line:['gap','side']}))for(const v of vs){await p.click(`#sheet [data-set=${k}][data-v=${v}]`);const g=await p.evaluate(([k,v])=>document.documentElement.dataset[k]===v&&localStorage.getItem('lin-'+k)===v&&[...document.querySelectorAll(`[data-set=${k}]`)].every(b=>(b.getAttribute('aria-pressed')==='true')===(b.dataset.v===v)),[k,v]);if(!g)bad.push(k+v)}
+  p.ok(!bad.length,'every choice applies at once, is saved and shows as chosen '+bad);
+  await p.click('#sheet [data-th=dark]');p.ok(await p.evaluate(()=>getComputedStyle(document.body).backgroundColor==='rgb(12, 14, 17)'&&localStorage.getItem('lin-theme')==='dark'),'Dark applies');await p.shot('sheet_dark');await p.click('#sheet [data-th=auto]');
+  await p.click('#easybtn');p.ok(await p.evaluate(()=>document.body.classList.contains('easy')&&document.getElementById('easybtn').getAttribute('aria-pressed')==='true'&&localStorage.getItem('lin-easy')==='1'),'Easy view turns on');await p.click('#easybtn');await p.click('#sheet [data-done]');
+  await p.evaluate(()=>{document.body.insertAdjacentHTML('beforeend','<div class="toast">Hello</div><div class="updbar" id="u9">New version</div><div class="updbar dlbar" id="d9">Downloading</div>')});
+  p.ok(await p.evaluate(()=>{const n=document.querySelector('nav').getBoundingClientRect().top;return ['.toast','#u9','#d9'].every(q=>document.querySelector(q).getBoundingClientRect().bottom<=n)}),'messages sit above the bar');
+  await p.context().close();
+  p=await open(t,{opt:{viewport:{width:360,height:640}},ls:{'lin-text':'l'}});p.ok(await p.evaluate(()=>{const n=document.querySelector('nav');return [...n.querySelectorAll('button')].every(b=>b.scrollWidth<=b.clientWidth+1)&&document.documentElement.scrollWidth<=360}),'the bar labels fit at 360');await p.context().close()};
+
 (async()=>{B=await chromium.launch();
   await Promise.all(Object.keys(P).filter(k=>!only.length||only.includes(k)).map(k=>P[k](k).catch(e=>{errs.push(k+': '+e.message.split('\n')[0]);console.log('FAIL '+k+' stopped: '+e.message.split('\n').slice(0,4).join(' | '))})));
   console.log('ERR',errs);await B.close();process.exit(errs.length?1:0)})();

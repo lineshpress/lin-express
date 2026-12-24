@@ -40,10 +40,10 @@ const texts=async(p,s)=>(await p.locator(s).allInnerTexts()).join('\n');
  ok(await p.evaluate(()=>{try{return LX.noticesFor([{k:'arrive',at:'XA:钟楼'},{k:'ride',line:'XA2',ids:['XA:钟楼','XA:北大街']}],LX.NOTES.doc,new Date()).length>=0}catch(e){return false}}),'unknown ids don\'t throw');
  ok(JSON.parse(await p.evaluate(()=>localStorage.getItem('lin-notices'))||'{}').doc?.notices?.length===8,'saved for offline use (well-formed notices only)');
  // step-by-step view: the first card carries the notices
- await p.click('#easybtn');await p.waitForTimeout(400);
+ await p.click('#gear');await p.click('#easybtn');await p.click('#sheet [data-done]');await p.waitForTimeout(400);
  const card=await texts(p,'#res .ecard');ok(has(card,'a')&&has(card,'b'),'step-by-step: first card shows the notices');
  ok(await p.locator('#res > .notice').count()===0,'step-by-step: no second copy above the card');
- await p.click('#easybtn');await p.waitForTimeout(300);
+ await p.click('#gear');await p.click('#easybtn');await p.click('#sheet [data-done]');await p.waitForTimeout(300);
  // coming back to the app re-checks (installed apps are resumed, not restarted)
  mode='doc2';await c.clock.setFixedTime(new Date('2027-01-08T10:05:00+08:00'));
  await p.evaluate(()=>{Object.defineProperty(document,'visibilityState',{value:'visible',configurable:true});document.dispatchEvent(new Event('visibilitychange'))});

@@ -12,7 +12,7 @@ console.log((await p.locator('#res').innerText()).slice(0,400));
 // favourites
 await p.click('#fadd');await p.click('[data-l=Hotel]');await p.click('#fsv');console.log('favs:',await p.locator('#favs').innerText());
 // easy view
-await p.click('#easybtn');await p.waitForTimeout(300);await p.screenshot({path:D+'/f2.png'});
+await p.click('#gear');await p.click('#easybtn');await p.click('#sheet [data-done]');await p.waitForTimeout(300);await p.screenshot({path:D+'/f2.png'});
 await p.click('#en');await p.waitForTimeout(200);await p.screenshot({path:D+'/f3.png'});
 // guide
 await p.click('[data-guide]');await p.waitForTimeout(200);await p.screenshot({path:D+'/f4.png'});
@@ -20,5 +20,5 @@ await p.click('#gn');await p.click('#gn');await p.waitForTimeout(100);await p.sc
 await p.click('#ox');
 await p.click('[data-staff]');await p.waitForTimeout(200);await p.screenshot({path:D+'/f6.png'});await p.click('#ox');
 await p.click('#t-help');await p.waitForTimeout(200);await p.screenshot({path:D+'/f7.png'});
-await p.reload();await p.waitForTimeout(400);console.log('easy persists:',await p.locator('#easybtn').innerText(),'favs:',await p.locator('#favs').innerText());
+await p.reload();await p.waitForTimeout(400);console.log('easy persists:',await p.evaluate(()=>document.getElementById('easybtn').textContent+document.body.classList.contains('easy')),'favs:',await p.locator('#favs').innerText());
 console.log('W',await p.evaluate(()=>document.documentElement.scrollWidth),'ERR',errs);await b.close()})();
