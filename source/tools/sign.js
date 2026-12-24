@@ -8,6 +8,8 @@ const lum=([r,g,b])=>{const f=v=>{v/=255;return v<=.03928?v/12.92:((v+.055)/1.05
 const ratio=(a,b)=>{const x=lum(a),y=lum(b);return (Math.max(x,y)+.05)/(Math.min(x,y)+.05)};
 const P={};
 let B;
+// at most four pages start at the same time: starting is the heavy part, and a busy computer would run into the time limit
+let busy=0;const queue=[],turn=async f=>{if(busy>=4)await new Promise(r=>queue.push(r));else busy++;try{return await f()}finally{const n=queue.shift();if(n)n();else busy--}};
 // a page with the first-run setup done; ls = extra saved things, opt = context options
 async function open(t,{ls={},opt={},go=true}={}){
   const c=await B.newContext({...PH,viewport:{width:390,height:740},deviceScaleFactor:1,colorScheme:'light',serviceWorkers:'block',...opt});
@@ -16,7 +18,7 @@ async function open(t,{ls={},opt={},go=true}={}){
   p.ok=(v,m)=>{console.log((v?'ok   ':'FAIL ')+t+' '+m);if(!v)errs.push(t+' '+m)};
   p.trip=async(a,z)=>{await p.evaluate(([a,z])=>{LX.pick('from',a,true);LX.pick('to',z,true)},[a,z]);await p.waitForTimeout(120)};
   p.shot=n=>p.screenshot({path:`${D}/sign_${t}_${n}.png`});
-  if(go){await p.goto(U);await p.waitForFunction(()=>window.LX)}
+  if(go)await turn(async()=>{await p.goto(U);await p.waitForFunction(()=>window.LX)});
   return p}
 
 P.t1=async t=>{
