@@ -1,16 +1,16 @@
 /* ---------- start-up animations (Help → Appearance, first-run setup) ---------- */
-#intro{position:fixed;inset:0;z-index:200;display:none;align-items:center;justify-content:center;background:var(--page,var(--ld7));color:var(--ld1);cursor:pointer;-webkit-tap-highlight-color:transparent}
+#intro{position:fixed;inset:0;z-index:200;display:none;align-items:center;justify-content:center;background:var(--page);color:var(--ink);cursor:pointer;-webkit-tap-highlight-color:transparent}
 html[data-intro] #intro{display:flex;animation:ixgone .4s 4.5s forwards}
 @keyframes ixgone{to{opacity:0;visibility:hidden;pointer-events:none}}
 #intro.out{animation:ixout .6s cubic-bezier(.4,0,.2,1) forwards}
 @keyframes ixout{to{opacity:0;filter:blur(6px);transform:scale(1.03)}}
-.iv{display:none;flex-direction:column;align-items:center;justify-content:center;width:100%;font-family:var(--ff,'Figtree'),system-ui,sans-serif;color:var(--ld1)}
+.iv{display:none;flex-direction:column;align-items:center;justify-content:center;width:100%;font-family:var(--ff,'Figtree'),system-ui,sans-serif;color:var(--ink)}
 html[data-intro=A] #intro>.iv.A,html[data-intro=B] #intro>.iv.B,html[data-intro=C] #intro>.iv.C,html[data-intro=D] #intro>.iv.D,html[data-intro=M] #intro>.iv.M,.ixbox>.iv{display:flex}
 .iv .lg{display:flex;gap:6px}.iv .lg i{width:12px;height:38px;border-radius:6px;display:block}
 .iv .lg i:nth-child(1){background:#f3d03e}.iv .lg i:nth-child(2){background:#c5003e}.iv .lg i:nth-child(3){background:#00ab39}.iv .lg i:nth-child(4){background:#db6d1c}
 .iv .wd{font-size:40px;font-weight:800;letter-spacing:-.5px;line-height:1.1}
-.iv .by{display:flex;align-items:center;gap:12px;color:var(--ld2);font-size:17px}
-.iv .by b{color:var(--ld1);font-weight:600}.iv .zh{font-size:20px;color:var(--ld1);letter-spacing:2px}
+.iv .by{display:flex;align-items:center;gap:12px;color:var(--mute);font-size:17px}
+.iv .by b{color:var(--ink);font-weight:600}.iv .zh{font-size:20px;color:var(--ink);letter-spacing:2px}
 .iv .sl{display:block;width:56px;height:56px;background:url(/*SEAL*/) center/contain no-repeat;flex:none}
 .iv>*+*{margin-top:18px}
 @keyframes ixup{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
@@ -32,7 +32,7 @@ html[data-intro=A] #intro>.iv.A,html[data-intro=B] #intro>.iv.B,html[data-intro=
 /* B · Route line */
 .iv .ln{width:min(72%,340px);height:26px}.iv .ln svg{width:100%;height:100%;overflow:visible;display:block}
 .B .ln path{fill:none;stroke:#c5003e;stroke-width:8;stroke-linecap:round;stroke-dasharray:400;stroke-dashoffset:400;animation:ixdraw 1s cubic-bezier(.6,0,.2,1) both}
-.iv .ln circle{fill:var(--page,var(--ld7));stroke-width:3.5;transform-box:fill-box;transform-origin:center;animation:ixpop .3s cubic-bezier(.3,1.6,.5,1) both}
+.iv .ln circle{fill:var(--page);stroke-width:3.5;transform-box:fill-box;transform-origin:center;animation:ixpop .3s cubic-bezier(.3,1.6,.5,1) both}
 .B .ln circle{stroke:#c5003e}.B .ln .c1{animation-delay:.05s}.B .ln .c2{animation-delay:.45s}.B .ln .c3{animation-delay:.85s}
 .B .wd{animation:ixwipe .8s .55s cubic-bezier(.6,0,.2,1) both}
 .B .by{animation:ixup .6s 1.3s ease both}
@@ -48,7 +48,7 @@ html[data-intro=A] #intro>.iv.A,html[data-intro=B] #intro>.iv.B,html[data-intro=
 .M .ln{margin-bottom:4px}
 .M .sg{fill:none;stroke-width:7;stroke-linecap:round;stroke-dasharray:80;stroke-dashoffset:80;animation:ixdraw .32s cubic-bezier(.55,0,.35,1) both}
 .M .s1{stroke:#f3d03e;animation-delay:.05s}.M .s2{stroke:#c5003e;animation-delay:.3s}.M .s3{stroke:#00ab39;animation-delay:.55s}.M .s4{stroke:#db6d1c;animation-delay:.8s}
-.M .ln circle{stroke:var(--ld1);stroke-width:3.2}.M .c1{animation-delay:0s}.M .c2{animation-delay:.3s}.M .c3{animation-delay:.55s}.M .c4{animation-delay:.8s}.M .c5{animation-delay:1.05s}
+.M .ln circle{stroke:var(--ink);stroke-width:3.2}.M .c1{animation-delay:0s}.M .c2{animation-delay:.3s}.M .c3{animation-delay:.55s}.M .c4{animation-delay:.8s}.M .c5{animation-delay:1.05s}
 .M .wd{animation:ixwipe .9s .45s cubic-bezier(.6,0,.2,1) both}
 .M .by{gap:14px;margin-top:24px}
 .M .sb{position:relative}.M .sl{width:60px;height:60px;animation:ixstamp .5s 1.3s cubic-bezier(.3,1.35,.5,1) both}
@@ -56,20 +56,20 @@ html[data-intro=A] #intro>.iv.A,html[data-intro=B] #intro>.iv.B,html[data-intro=
 .M .nm{display:flex;flex-direction:column;line-height:1.25;animation:ixslide .6s 1.6s cubic-bezier(.2,.8,.2,1) both}
 .M .nm small{font-size:14px}.M .nm b{font-size:18px}
 /* preview boxes in setup and Help */
-.ixbox{position:relative;height:270px;border-radius:18px;overflow:hidden;background:var(--page,var(--ld7));border:1.5px solid var(--line);display:flex;align-items:center;justify-content:center;margin:10px 0}
+.ixbox{position:relative;height:270px;border-radius:18px;overflow:hidden;background:var(--page);border:1.5px solid var(--line);display:flex;align-items:center;justify-content:center;margin:10px 0}
 .ixbox .iv .wd{font-size:32px}.ixbox .ixnone{color:var(--mute);font-size:16px}
-.ixbox .ixre{position:absolute;right:10px;bottom:10px;font:inherit;font-size:14px;border:1.5px solid var(--line);border-radius:999px;padding:6px 12px;background:var(--bg);color:var(--ink);cursor:pointer}
+.ixbox .ixre{position:absolute;right:10px;bottom:10px;font:inherit;font-size:14px;border:1.5px solid var(--line);border-radius:999px;padding:6px 12px;background:var(--card);color:var(--ink);cursor:pointer}
 .ixopts{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
-.ixopts button{text-align:left;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:12px;padding:10px 12px;cursor:pointer;min-height:44px;font:inherit}
+.ixopts button{text-align:left;border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;padding:10px 12px;cursor:pointer;min-height:44px;font:inherit}
 .ixopts button b{display:block;font-size:16px}.ixopts button span{display:block;color:var(--mute);font-size:13px;margin-top:2px}
 .ixopts button[aria-pressed=true]{border-color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
 /* first-run setup */
-#setup{position:fixed;inset:0;z-index:150;overflow:auto;background:var(--page,var(--ld7));color:var(--ink);display:none;-webkit-overflow-scrolling:touch}
+#setup{position:fixed;inset:0;z-index:150;overflow:auto;background:var(--page);color:var(--ink);display:none;-webkit-overflow-scrolling:touch}
 html[data-setup] #setup{display:block}html[data-setup] body{overflow:hidden}
 .su{max-width:640px;margin:0 auto;padding:calc(env(safe-area-inset-top) + 28px) 18px calc(env(safe-area-inset-bottom) + 40px)}
 .su .lg{display:flex;gap:6px}.su .lg i{width:10px;height:30px;border-radius:5px;display:block}
 .su h1{font-size:30px;margin:14px 0 6px;letter-spacing:-.3px}.su .lead{color:var(--mute);margin:0 0 18px;font-size:16px}
-.su section{background:var(--ld0);border:1px solid var(--line);border-radius:18px;padding:14px 16px 16px;margin:0 0 14px;box-shadow:var(--sh,none)}
+.su section{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 16px 16px;margin:0 0 14px;box-shadow:var(--sh,none)}
 .su h2{font-size:18px;margin:0 0 4px}.su h2 small{color:var(--mute);font-weight:500;font-size:14px;margin-left:6px}.su section>p{color:var(--mute);margin:0 0 10px;font-size:15px}
 .su .go{width:100%;font-size:18px;min-height:54px;border-radius:14px;margin-top:6px}
 .su .seg{display:flex}.su .seg button{flex:1}

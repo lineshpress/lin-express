@@ -46,11 +46,7 @@ fi
 trap '[ -n "$SERVER" ] && kill $SERVER 2>/dev/null' EXIT
 
 say 'app tests (Playwright, local copy at http://localhost:8765)'
-for t in test3 mob feat packs dlui updbtn maps swfirst exits notices stretch opening stepfree; do
-  timeout 900 node source/tools/$t.js "$SHOTS" > "$LOGS/$t.log" 2>&1; rc=$?
-  if [ $rc = 0 ] && grep -q 'ERR \[\]' "$LOGS/$t.log" && ! grep -q 'ERR \[.\+\]' "$LOGS/$t.log"; then echo "$t ok"
-  else tail -15 "$LOGS/$t.log"; fail "$t.js (log: $LOGS/$t.log)"; fi
-done
+LOGS="$LOGS" SHOTS="$SHOTS" bash .claude/skills/lin-express-ship/scripts/suites.sh || fail 'an app test (see above)'
 if [ $QUICK = 0 ]; then
   say 'search check (every station findable) and network audit'
   timeout 900 node source/tools/searchcheck.js > "$LOGS/searchcheck.log" 2>&1
