@@ -72,8 +72,9 @@ P.g2=async t=>{
   await p.fill('#cq','chengdu');p.ok(await p.locator(`${pop} [data-cget=CD]`).count()===1,'a city that is not downloaded is offered');await p.click(`${pop} [data-cget=CD]`);await p.waitForTimeout(150);p.ok(/Chengdu/.test(await p.innerText('#ovl'))&&!await p.locator(pop).count(),'and opens its download');await p.click('#ox');
   await p.click(btn);await p.fill('#cq','zzzz');p.ok(/No city called/.test(await txt()),'nothing found says so');await p.fill('#cq','');
   await p.click(`${pop} [data-pin=SH]`);await p.click(`${pop} [data-pin=CQ]`);x=await txt();p.ok(/Pinned Shanghai.*Chongqing.*All cities/.test(x)&&await p.isVisible(pop),'pinning keeps the list open: '+x.slice(0,120));await p.shot('pinned');
-  await p.click(`${pop} [data-cgo=BJ] >> nth=0`);await p.waitForTimeout(500);p.ok(!await p.locator(pop).count()&&/Beijing/.test(await name('#omsel'))&&await img()==='BJ','a city opens its map and the list closes');
-  p.ok((await p.locator('#omsel .cpin button').allInnerTexts()).join().replace(/\s/g,'')==='Shanghai,Chongqing','pinned cities under the button');await p.click('#omsel .cpin [data-cgo=SH]');await p.waitForTimeout(400);p.ok(await img()==='SH','one tap for a pinned city');
+  const till=async c=>{for(let i=0;i<50&&await img()!==c;i++)await p.waitForTimeout(100)};   // the picture can take a while on a busy computer
+  await p.click(`${pop} [data-cgo=BJ] >> nth=0`);await till('BJ');p.ok(!await p.locator(pop).count()&&/Beijing/.test(await name('#omsel'))&&await img()==='BJ','a city opens its map and the list closes');
+  p.ok((await p.locator('#omsel .cpin button').allInnerTexts()).join().replace(/\s/g,'')==='Shanghai,Chongqing','pinned cities under the button');await p.click('#omsel .cpin [data-cgo=SH]');await till('SH');p.ok(await img()==='SH','one tap for a pinned city');
   await p.click(btn);x=await txt();p.ok(/Recent Beijing.*Guangzhou.*All cities/.test(x),'recent cities, newest first: '+x.slice(0,140));
   await p.keyboard.press('Escape');p.ok(!await p.locator(pop).count()&&await p.evaluate(()=>document.activeElement.matches('#omsel .cbtn')),'Escape closes, back on the button');
   await p.click(btn);await p.mouse.click(200,20);p.ok(!await p.locator(pop).count(),'a tap outside closes');await p.click(btn);await p.click(btn);p.ok(!await p.locator(pop).count(),'so does the button');
