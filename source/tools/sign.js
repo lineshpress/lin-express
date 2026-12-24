@@ -12,7 +12,7 @@ let B;
 async function open(t,{ls={},opt={},go=true}={}){
   const c=await B.newContext({...PH,viewport:{width:390,height:740},deviceScaleFactor:1,colorScheme:'light',serviceWorkers:'block',...opt});
   await c.addInitScript(o=>{if(!sessionStorage.getItem('t')){sessionStorage.setItem('t','1');for(const k in o)localStorage.setItem(k,o[k])}},{'lin-setup':'1','lin-intro':'none',...ls});
-  const p=await c.newPage();p.on('pageerror',e=>errs.push(t+': page error '+e.message));
+  const p=await c.newPage();p.setDefaultTimeout(8000);p.on('pageerror',e=>errs.push(t+': page error '+e.message));
   p.ok=(v,m)=>{console.log((v?'ok   ':'FAIL ')+t+' '+m);if(!v)errs.push(t+' '+m)};
   p.trip=async(a,z)=>{await p.evaluate(([a,z])=>{LX.pick('from',a,true);LX.pick('to',z,true)},[a,z]);await p.waitForTimeout(120)};
   p.shot=n=>p.screenshot({path:`${D}/sign_${t}_${n}.png`});
@@ -99,6 +99,42 @@ P.t3=async t=>{
   // long names wrap instead of being cut, and nothing is wider than the screen
   for(const x of ['s','l']){p=await open(t,{ls:{'lin-text':x},opt:{viewport:{width:360,height:640}}});const id=await p.evaluate(()=>Object.values(LX.ST).filter(s=>!s.hide).sort((a,b)=>(b.en+b.zh+b.zh).length-(a.en+a.zh+a.zh).length)[0].id);await p.trip(id,'GZ:公园前');
    const w=await p.evaluate(()=>{const n=document.querySelector('.field.from .nm');return n.scrollWidth<=n.clientWidth+1&&n.scrollHeight<=n.clientHeight+2&&document.documentElement.scrollWidth<=360});p.ok(w,'the longest station name fits at 360, '+x+': '+id);if(x==='l')await p.shot('long');await p.context().close()}};
+
+// put downloads in place without going through the download page
+const packs=async(p,ids)=>{await p.evaluate(async ids=>{for(const i of ids)await LX.IDB.put(await (await fetch('packs/'+i+'.json')).json())},ids);await p.reload();await p.waitForFunction(()=>window.LX)};
+// trips by number of rides
+const RIDES=[['GZ:体育西路','GZ:广州塔'],['GZ:广州南站','GZ:广州塔'],['GZ:西塱','FS:三山新城北'],['GZ:体育西路','SZ:机场'],['GZ:五羊邨','HK:澤豐'],['GZ:滘口','HK:葵興']];
+P.t4=async t=>{
+  let p=await open(t);const A=()=>p.evaluate(()=>{const v=e=>!!e&&e.checkVisibility({contentVisibilityAuto:true}),q=s=>document.querySelector('#res '+s);return {an:q('.an')&&q('.an').innerText.replace(/\s+/g,' '),lab:q('.strip')&&q('.strip').getAttribute('aria-label'),b:[...document.querySelectorAll('#res .strip b')].map(x=>x.innerText.trim()||(x.querySelector('svg')?'icon':'')),tf:q('details.times')&&q('details.times').textContent,open:q('details.times')&&q('details.times').open,fareSeen:[...document.querySelectorAll('#res details.times .fare')].some(v),txt:document.getElementById('res').innerText}});
+  await p.selectOption('#when','dep');await p.fill('#wt','09:30');await p.dispatchEvent('#wt','change');
+  await p.trip('GZ:广州南站','GZ:广州塔');let a=await A();await p.shot('two');
+  p.ok(/^\d+ ?min/.test(a.an)&&/1 change\b/.test(a.an)&&/10 stops/.test(a.an)&&/¥6/.test(a.an),'time, changes, stops and fare: '+a.an);
+  p.ok(/09:30/.test(a.an)&&/Arrive \d\d:\d\d/.test(a.an),'leaving and arriving times');
+  p.ok(a.b.join()==='7,3','the diagram shows Lines 7 and 3: '+a.b);p.ok(/Line 7/.test(a.lab)&&/Line 3/.test(a.lab)&&/Hanxi/.test(a.lab)&&/Canton Tower/.test(a.lab)&&/stops/.test(a.lab),'the diagram can be read out: '+a.lab);
+  p.ok(/Guangzhou\/Foshan metro ≈ ¥6/.test(a.tf)&&!a.open&&!a.fareSeen,'the full fare is under Times and fares');p.ok(/Arrive at Canton Tower/.test(a.tf)&&/Line 7/.test(a.tf),'and so are the times along the way');
+  await p.trip('GZ:体育西路','SZ:机场');a=await A();await p.shot('four');p.ok(/^\d+ ?h ?\d+ ?min/.test(a.an),'a long trip shows hours and minutes: '+a.an);p.ok(a.b.length===4&&a.b.includes('icon'),'four rides, the train as a picture: '+a.b);p.ok(/from ¥94/.test(a.an),'fares in the same money are added up, "from" when a line costs extra');p.ok(/Railway 12306/.test(a.txt)&&/before departure/.test(a.txt),'train times note still there');
+  // fares that can't be added up are not
+  const f=await p.evaluate(()=>['Guangzhou/Foshan metro ≈ ¥7 · train ≈ ¥80 (2nd class)','train ≈ ¥80 (2nd class) · MTR ≈ HK$12','ferry ≈ HK$175','bridge bus ≈ HK$65 / ¥60 · MTR ≈ HK$12','Beijing metro ≈ ¥5 + Capital Airport Express ¥25','tram ≈ own sightseeing fare','Macau LRT ≈ MOP 6','Hong Kong tram ≈ HK$3.3','—'].map(LX.fareShort));
+  p.ok(JSON.stringify(f)===JSON.stringify(['about ¥87','about ¥80 + HK$12','about HK$175','','','','about MOP 6','about HK$3.3','']),'fare in short: '+JSON.stringify(f));
+  // warnings without opening anything
+  await p.fill('#wt','03:10');await p.dispatchEvent('#wt','change');await p.trip('GZ:广州南站','GZ:广州塔');p.ok(await p.isVisible('#res .warnbox')&&/Check the time/.test(await p.locator('#res .warnbox').innerText()),'Check the time is in view');
+  await p.selectOption('#when','arr');await p.fill('#wt','18:00');await p.dispatchEvent('#wt','change');await p.waitForTimeout(60);a=await A();p.ok(/Leave by \d\d:\d\d/.test(a.an)&&/18:00/.test(a.an)&&/spare/.test(a.an),'Arrive by: '+a.an);
+  await p.selectOption('#when','now');
+  // other ways, and the three buttons
+  await p.trip('GZ:陈家祠','SZ:红山');const n=await p.locator('[data-alt]').count();const x=(await A()).lab;p.ok(n>1,'other ways to go: '+n);await p.locator('[data-alt]').nth(1).click();await p.waitForTimeout(80);p.ok((await A()).lab!==x&&await p.locator('[data-alt]').nth(1).getAttribute('aria-pressed')==='true','another way changes the trip');
+  p.ok(await p.evaluate(()=>['[data-guide]','[data-staffdest]','[data-share]'].every(s=>{const r=document.querySelector('#res .tools '+s).getBoundingClientRect();return r.height>=44&&r.width>=44})),'guide, staff and share buttons');
+  await p.trip('HK:羅湖','SZ:罗湖');a=await A();p.ok(!a.b.length&&/min/.test(a.an),'a walk over the border has no empty diagram: '+a.an);
+  await p.context().close();
+  // everything stays on the page, for 1 to 6 rides and more, and with names instead of numbers
+  await Promise.all(['s','l'].map(async z=>{const p=await open(t,{ls:{'lin-text':z},opt:{viewport:{width:360,height:740}}});await packs(p,['BJ']);
+   for(const [i,r] of [...RIDES,['HK:柏架山道','GZ:白云东平'],['GZ:鹤边','HK:黃泥涌道'],['GZ:北师大实验学校','GZ:广州塔'],'BJ','BJ2'].entries()){let q=r;
+    if(typeof r==='string')q=await p.evaluate(k=>{const L=LX.LN[k==='BJ'?'BJCP':'BJSDJ'],M=LX.LN[k==='BJ'?'BJYZ':'BJDXJ'];return [L.st[0],M.st[M.st.length-1]]},r);
+    await p.trip(q[0],q[1]);const o=await p.evaluate(()=>{const s=document.querySelector('#res .strip');if(!s)return {bad:['no diagram']};const W=innerWidth,bad=[],b=[...s.querySelectorAll('b')],R=b.map(e=>e.getBoundingClientRect());
+     for(const e of document.querySelectorAll('#res .an *,#res .strip,#res .strip *,#res .ends *,#res .chg *')){const r=e.getBoundingClientRect();if(r.width&&(r.left<0||r.right>W+.5))bad.push(e.tagName+' '+Math.round(r.left)+'-'+Math.round(r.right))}
+     R.forEach((r,i)=>{if(i&&!s.classList.contains('many')&&r.left<R[i-1].right-.5)bad.push('badges '+i+' touch');if(b[i].scrollWidth>b[i].clientWidth+1)bad.push('badge '+b[i].innerText+' cut')});if(document.documentElement.scrollWidth>W)bad.push('sideways');
+     return {bad,n:b.length,rides:LX.trips(...JSON.parse(localStorage.getItem('gzsz-metro')).recent[0],0)[0].legs.filter(l=>l.line).length,row:s.classList.contains('many'),t:b.map(x=>x.innerText.trim()).join()}});
+    p.ok(!o.bad.length&&o.n>0&&o.n===o.rides,`fits at 360, ${z}, ${o.n} rides${o.row?' in a row':''}: ${o.t} ${o.bad}`);if([3,5,7,8].includes(i))await p.shot('w'+z+i)}
+   await p.context().close()}))};
 
 (async()=>{B=await chromium.launch();
   await Promise.all(Object.keys(P).filter(k=>!only.length||only.includes(k)).map(k=>P[k](k).catch(e=>{errs.push(k+': '+e.message.split('\n')[0]);console.log('FAIL '+k+' stopped: '+e.message.split('\n').slice(0,4).join(' | '))})));
