@@ -63,8 +63,8 @@ P.l2=async t=>{                                                    // a whole tr
   await p.click('[data-staffdest]');p.ok(!/Excuse me|Thank you|Show this/.test(await p.innerText('#ovl')),'the card for staff has no English lines');await p.shot('staff');await p.click('#ox');
   const say=await p.evaluate(()=>{const o=[];const S=window.SpeechSynthesisUtterance;window._say=o;window.speechSynthesis.speak=u=>o.push([u.lang,u.text]);return !!S});
   await p.click('[data-guide]');let steps=0;for(let i=0;i<80&&await p.locator('#gn').count();i++){const x=await left(p);if(x.length){p.ok(false,'guide step '+i+' '+JSON.stringify(x.slice(0,5)));break}
-    if(await p.locator('#ovl [data-say]').count())await p.locator('#ovl [data-say]').first().click().catch(()=>{});await p.click('#gn');steps++}
-  p.ok(steps>8,`the guide runs to the end in Chinese (${steps} presses)`);
+    if(await p.locator('#ovl [data-say]').count())for(const b of await p.locator('#ovl [data-say]').all())await b.evaluate(e=>e.click());await p.click('#gn');steps++}
+  p.ok(steps>6,`the guide runs to the end in Chinese (${steps} presses)`);
   const sp=await p.evaluate(()=>window._say);p.ok(sp.length&&sp.every(x=>x[0]==='zh-CN'&&!/[A-Za-z]{3}/.test(x[1])),`read aloud speaks Chinese (${sp.length}) `+JSON.stringify(sp.find(x=>/[A-Za-z]{3}/.test(x[1]))||sp[0]||''));
   await p.evaluate(()=>{window._sh='';navigator.share=o=>{window._sh=o.text;return Promise.resolve()};Object.defineProperty(navigator,'share',{value:o=>{window._sh=o.text;return Promise.resolve()}})});
   await p.click('[data-share]');await p.waitForTimeout(100);const sh=await p.evaluate(()=>window._sh||navigator.clipboard.readText());
@@ -75,8 +75,10 @@ P.l3=async t=>{                                                    // every scre
   const p=await open(t,{ls:zh});await packs(p);
   await p.click('#t-help');for(const k of await p.$$eval('[data-h]',x=>x.map(e=>e.dataset.h))){await p.click(`[data-h="${k}"]`);await p.evaluate(()=>document.querySelectorAll('#help details').forEach(d=>d.open=true));await p.waitForTimeout(30);await clean(p,'help '+k);await wide(p,'help '+k);await p.click('#t-help')}
   await p.click('#t-lines');
-  const n=await p.locator('#lines .citytabs button').count();for(let i=0;i<n;i++){await p.locator('#lines .citytabs button').nth(i).evaluate(b=>b.click());await p.evaluate(()=>document.querySelectorAll('#lines details').forEach(d=>d.open=true));const x=await left(p);if(x.length)p.ok(false,'lines '+i+' '+JSON.stringify(x.slice(0,6)))}p.ok(n>40,'looked at the lines of '+n+' cities');
-  await p.click('#t-maps');const m=await p.locator('#maps .citytabs button').count();for(let i=0;i<m;i++){await p.locator('#maps .citytabs button').nth(i).evaluate(b=>b.click());const x=await left(p);if(x.length)p.ok(false,'maps '+i+' '+JSON.stringify(x.slice(0,6)))}p.ok(m>30,'looked at '+m+' maps');await p.shot('maps');
+  const cities=async(h,m)=>{await p.click(h+' .cbtn');const x=await left(p);if(x.length)p.ok(false,m+' list '+JSON.stringify(x.slice(0,6)));const l=await p.evaluate(()=>[...new Set([...document.querySelectorAll('#cpop [data-cgo]')].map(b=>b.dataset.cgo))]);await p.keyboard.press('Escape');
+    for(const c of l){await p.evaluate(([h,c])=>{document.querySelector(h+' .cbtn').click();document.querySelector(`#cpop [data-cgo="${c}"]`).click();document.querySelectorAll('#lines details').forEach(d=>d.open=true)},[h,c]);const x=await left(p);if(x.length)p.ok(false,m+' '+c+' '+JSON.stringify(x.slice(0,6)))}return l.length};
+  const n=await cities('.citysel2','lines');p.ok(n>40,'looked at the lines of '+n+' cities');
+  await p.click('#t-maps');const m=await cities('#omsel','maps');p.ok(m>30,'looked at '+m+' maps');await p.shot('maps');
   await p.click('#t-rail');await p.evaluate(()=>document.querySelectorAll('#rail details').forEach(d=>d.open=true));await p.waitForTimeout(400);await clean(p,'trains');await wide(p,'trains');await p.shot('rail');
   const miss=await p.evaluate(()=>[...LG.miss]);p.ok(!miss.length,'nothing asked for that has no Chinese '+JSON.stringify(miss.slice(0,8)));await p.context().close();
 };

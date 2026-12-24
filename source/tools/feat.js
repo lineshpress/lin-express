@@ -16,7 +16,7 @@ await p.click('#gear');await p.click('#easybtn');await p.click('#sheet [data-don
 await p.click('#en');await p.waitForTimeout(200);await p.screenshot({path:D+'/f3.png'});
 // guide
 await p.click('[data-guide]');await p.waitForTimeout(200);await p.screenshot({path:D+'/f4.png'});
-await p.click('#gn');await p.click('#gn');await p.waitForTimeout(100);await p.screenshot({path:D+'/f5.png'});
+await p.click('#gn');await p.waitForTimeout(500);await p.screenshot({path:D+'/f5.png'});
 await p.click('#ox');
 await p.click('[data-staff]');await p.waitForTimeout(200);await p.screenshot({path:D+'/f6.png'});await p.click('#ox');
 await p.click('#t-help');await p.waitForTimeout(200);await p.screenshot({path:D+'/f7.png'});

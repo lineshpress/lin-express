@@ -93,6 +93,11 @@ One look, the owner's pick after an eye test and samples: a station sign. The de
 - Search compares names in simplified characters (`source/lang/t2s.txt`), so 铜锣湾 finds 銅鑼灣; what is shown stays as it is.
 - Exits known only in English get Chinese in front when the OpenStreetMap entrance with the same letter is on that same street, or
   the text names a landmark in `LAND` (lang.py). Never replace the English there: the nearest mapped street is often another one.
+- Guide (`openGuide`, `rideCard`): one card per ride, swiped; nothing to press at a stop (the owner's words). "Right train?" stays on the card, never folded.
+  The clock (`lin-clock`) is optional and only an estimate: always say "about". Tests: `guide.js g1`.
+- Cities: `cityPick` makes the button, the pinned cities and the one shared list (`#cpop`) on Maps, Lines and the full-screen map (`lin-pins`, `lin-cities`, `lin-city`).
+  Never go back to a row of 50 buttons. Tests: `g2`.
+- Route map: `setVB` runs on every finger move. It must only touch what is on the screen (`g3` counts the changes with every city downloaded).
 - Khmer is OFF until a relative of the owner has checked it. The draft is `source/lang/km-draft.json` (not used by the app) and
   the sample artifact "Lin Express language sample"; leave both as they are.
 
