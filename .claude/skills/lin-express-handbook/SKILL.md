@@ -93,7 +93,8 @@ One look, the owner's pick after an eye test and samples: a station sign. The de
 - Search compares names in simplified characters (`source/lang/t2s.txt`), so 铜锣湾 finds 銅鑼灣; what is shown stays as it is.
 - Exits known only in English get Chinese in front when the OpenStreetMap entrance with the same letter is on that same street, or
   the text names a landmark in `LAND` (lang.py). Never replace the English there: the nearest mapped street is often another one.
-- Guide (`openGuide`, `rideCard`): one card per ride, swiped; nothing to press at a stop (the owner's words). "Right train?" stays on the card, never folded.
+- Guide (`openGuide`, `rideCard`): one card per ride, swiped; nothing to press at a stop (the owner's words). "Right train?" stays on the card, never folded,
+  and so does a line's note about expresses, branches or short runs (`trainNotes`): an express that skips the first stop is still the right train.
   The clock (`lin-clock`) is optional and only an estimate: always say "about". Tests: `guide.js g1`.
 - Cities: `cityPick` makes the button, the pinned cities and the one shared list (`#cpop`) on Maps, Lines and the full-screen map (`lin-pins`, `lin-cities`, `lin-city`).
   Never go back to a row of 50 buttons. Tests: `g2`.
@@ -108,8 +109,8 @@ Use the lin-express-ship skill to build, test and release — it runs all of thi
 ```bash
 python3 source/tools/build_region.py && python3 source/tools/build.py
 python3 -m http.server 8765        # from the repo root, in the background; many tests need it
-node source/tools/exits.js /tmp/shots       # any suite: test3 mob feat packs dlui updbtn maps swfirst exits notices stretch opening stepfree sign
-bash .claude/skills/lin-express-ship/scripts/suites.sh sign mob     # several side by side; no names = all 14, under 2 minutes
+node source/tools/exits.js /tmp/shots       # any suite: test3 mob feat packs dlui updbtn maps swfirst exits notices stretch opening stepfree sign lang guide
+bash .claude/skills/lin-express-ship/scripts/suites.sh sign mob     # several side by side; no names = all of them, about 2 minutes
 python3 source/tools/test_exits_places.py   # and test_webp_maps.py, test_notices.py — print "ok"
 python3 source/tools/notices.py             # checks notices.json
 node source/tools/searchcheck.js            # every station findable, downloaded or not

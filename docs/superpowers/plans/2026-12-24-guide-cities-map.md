@@ -35,4 +35,4 @@ Built inline, tests first, one independent review at the end.
 5. Labels and lines on the map after rotating, theme change, new trip, "Go here", every city downloaded.
 
 ## Tasks
-- [x] 1 Map drawing + `guide.js g3`   - [x] 2 Guide + `g1`   - [x] 3 City list + `g2`   - [ ] 4 Chinese, notice, docs, review, ship
+- [x] 1 Map drawing + `guide.js g3`   - [x] 2 Guide + `g1`   - [x] 3 City list + `g2`   - [x] 4 Chinese, notice, docs, review, ship

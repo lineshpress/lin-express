@@ -1,4 +1,4 @@
-// The glance-card guide (g1), the city list (g2) and the smooth map (g3).
+// The glance-card guide (g1, g4), the city list (g2) and the smooth map (g3).
 // Needs the site served from the repository root: python3 -m http.server 8765   then   node source/tools/guide.js [shots-folder] [part ...]
 const {chromium,devices}=require('playwright');
 const D=process.argv[2]||'/tmp',U='http://localhost:8765/index.html',only=process.argv.slice(3),errs=[],P={};let B;
@@ -117,6 +117,28 @@ P.g3=async t=>{
   const a=await drag(),s=await same(p,'after a drag');p.ok(a<400,`all cities, one move of the finger changes ${Math.round(a)} things (was about 39,000)`);p.ok(!s.miss&&!s.size,'and new stations appear as they come in');await p.shot('drag');
   for(let i=0;i<5;i++)await p.click('#zout');const b=await drag();p.ok(b<2500,`zoomed out: ${Math.round(b)}`);await same(p,'zoomed out');
   await p.click('#zfit');const f=await st(p);p.ok(!f.miss&&!f.size&&f.lab.length>3,'back to the whole trip');await p.setViewportSize({width:740,height:390});await p.waitForTimeout(200);const r=await st(p);p.ok(!r.miss&&!r.size,'turned sideways');await p.context().close();
+};
+// found by the review: advice that must not send anybody off the right train, both names, closing in any way
+P.g4=async t=>{
+  let p=await open(t);const open1=q=>p.evaluate(q=>{const c=document.querySelectorAll('.gc')[q].cloneNode(true);c.querySelectorAll('details').forEach(d=>d.remove());return c.textContent.replace(/\s+/g,' ')},q),shut=async()=>{await p.click('#ox')};
+  const id=(l,n)=>p.evaluate(([l,n])=>LX.LN[l].st.find(i=>LX.ST[i].zh===n),[l,n]);
+  await p.trip(await id('GZ18','磨碟沙'),await id('GZ18','番禺广场'));await guide(p);let x=await open1(0);await p.shot('express');
+  p.ok(/Express trains skip Longtan/.test(x)&&/express train may skip/.test(x)&&!/If it is another one, get off/.test(x),'an express is not called the wrong train: '+x.slice(60,420));await shut();
+  for(const [l,z] of [['HKTKLB','康城'],['HKTKL','寶琳']]){await p.trip(await id(l,'北角'),await id(l,z));await guide(p);x=await open1(0);p.ok(/Check the 往 sign/.test(x),`the branch warning is on the card to ${z}`);await shut()}
+  await p.trip('GZ:花地湾','GZ:陈家祠');await guide(p);x=await open1(0);p.ok(/If it is another one, get off/.test(x)&&!/express/i.test(x),'other lines keep the plain advice');
+  await p.click('[data-gt="0"]');await p.evaluate(()=>{const w=document.getElementById('gsw');w.scrollTo({left:w.clientWidth,behavior:'instant'})});await p.waitForTimeout(200);p.ok((await card(p)).cur===1,'pressing the tab of the card in view does not hold it');
+  const n0=errs.length;await p.keyboard.press('Escape');await p.waitForTimeout(150);await p.setViewportSize({width:380,height:700});await p.waitForTimeout(150);p.ok(!await p.locator('.ovl').count()&&errs.length===n0,'Escape closes it without a mistake');
+  // both names, whatever comes next
+  let bad=[];for(const [a,z] of [['GZ:体育西路','HK:銅鑼灣'],['SZ:机场','MO:媽閣'],['GZ:公园前','MO:媽閣'],['GZ:体育西路','DG:东莞火车站']]){await p.trip(a,z);await guide(p);bad.push(...await p.evaluate(()=>[...document.querySelectorAll('.gth')].map(e=>e.innerText.replace(/\s+/g,' ')).filter(x=>/^Then (go to [^t]|walk|take|change st|change to a)/.test(x)&&!/[\u4e00-\u9fff]/.test(x))));
+    bad.push(...await p.evaluate(()=>[...document.querySelectorAll('.glc .tp')].filter(e=>!e.closest('details')).map(e=>e.textContent).filter(x=>/check that yours stops at/.test(x)&&!/yours stops at [^(]*[\u4e00-\u9fff]/.test(x))));await shut()}
+  p.ok(!bad.length,'stations keep both names '+bad.slice(0,3));await p.context().close();
+  // notices of other rides do not push the train down
+  p=await open(t,{go:false,opt:{viewport:{width:390,height:664}}});await p.clock.install({time:new Date('2026-12-24T10:00:00+08:00')});await p.goto(U);await p.ready();await p.trip('GZ:鹤边','HK:黃泥涌道');await guide(p);const o=await p.evaluate(()=>{const c=document.querySelector('.gc'),r=[...c.querySelectorAll('.gst li')].find(e=>/Right train/.test(e.textContent)).getBoundingClientRect(),n=[...c.querySelectorAll('.gapnote')];return {b:r.bottom,max:document.querySelector('.guide .enav').getBoundingClientRect().top,above:n.filter(e=>e.getBoundingClientRect().top<r.top).length,n:n.length}});await p.shot('notice');
+  p.ok(o.n>0&&o.above===0&&o.b<=o.max,'the notices of other rides come after "Right train?": '+JSON.stringify(o));await p.context().close();
+  p=await open(t,{ls:{'lin-lang':'zh'}});await p.trip('GZ:体育西路','HK:銅鑼灣');await guide(p);x=await open1(0);p.ok(/中间还有7站/.test(x)&&/乘车约20分钟/.test(x),'Chinese: stops in between, time on this ride');await shut();
+  await p.click('#mapfull');
+  for(const q of ['广州','佛山','廣州','guangzhou','foshan']){await p.click('.mapbar .cbtn');await p.fill('#cq',q);p.ok(await p.locator('#cpop [data-cgo=GZ]').count()===1,'the route map finds '+q);await p.keyboard.press('Escape')}
+  await p.context().close();
 };
 (async()=>{B=await chromium.launch();await Promise.all(Object.keys(P).filter(k=>!only.length||only.includes(k)).map(k=>P[k](k).catch(e=>{errs.push(k+': '+e.message.split('\n').slice(0,3).join(' '));console.log('FAIL',k,e.message.split('\n')[0],(e.stack||'').match(/guide\.js:\d+/)?.[0])})));
 console.log('ERR',JSON.stringify(errs));await B.close();process.exit(errs.length?1:0)})();

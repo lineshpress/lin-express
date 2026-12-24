@@ -703,11 +703,11 @@ function staffCard(step){
   document.getElementById('ox').onclick=closeOvl;document.getElementById('ox').focus();
 }
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&document.querySelector('#ovl .guide,#ovl .staff'))closeOvl()});
-function closeOvl(){document.getElementById('ovl').innerHTML='';try{speechSynthesis.cancel()}catch(e){}}
+function closeOvl(){clearInterval(gTick);if(gRO)gRO.disconnect();document.getElementById('ovl').innerHTML='';try{speechSynthesis.cancel()}catch(e){}}
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&document.getElementById('ovl').innerHTML)closeOvl()});
 /* on-train guide */
 /* ---- the guide: one card for each ride and one for what is done between them. Swipe, or Next; nothing to press at a stop ---- */
-let gC=[],gAt=0,gTick=null;                 // the cards {s: step, j: its place in the trip, ch: the change before it}, the one in view, the timer
+let gC=[],gAt=0,gTick=null,gRO=null;                 // the cards {s: step, j: its place in the trip, ch: the change before it}, the one in view, the timer
 let clock=null;try{const c=JSON.parse(localStorage.getItem('lin-clock')||'null');if(c&&typeof c.k==='string'&&c.t>0)clock=c}catch(e){}   // the ride whose clock runs: {k: which, t: started}
 const isRide=s=>s.k==='ride'||s.k==='rail',endOf=s=>ST[s.ids[s.ids.length-1]],rideKey=s=>s.line+'|'+s.ids[0]+'|'+s.ids[s.ids.length-1];
 const setClock=c=>{clock=c;try{c?localStorage.setItem('lin-clock',JSON.stringify(c)):localStorage.removeItem('lin-clock')}catch(e){}};
@@ -717,26 +717,28 @@ function thenHTML(i){const st=tripSt.steps,n=st[gC[i].j+1],r=st[gC[i].j+2];if(!n
   if(n.k==='change'){const L=LN[n.to];if(isRail(L)){b=T`Then change to a train`;t=T`Stay inside the station. It goes to ${sname(endOf(r))}`}
     else{b=T`Then change to ${esc(lnm(L))}`;t=r.dir.loop?T`Follow the signs 换乘 ${esc(zhName(L))}, then take ${esc(ZH?r.dir.zh:r.dir.en)}`:T`Follow the signs 换乘 ${esc(zhName(L))}, then the train toward ${sname(r.dir)}`}}
   else if(n.k==='arrive'){b=T`Then you are there`;t=T`Follow the signs 出口 Exit`}
-  else if(n.k==='enter'){b=ST[n.to].term?T`Then go to ${esc(one(ST[n.to]))}`:T`Then go to the railway station`;t=ST[n.to].term?'':sname(ST[n.to])}
+  else if(n.k==='enter'){b=ST[n.to].term?T`Then go to ${sname(ST[n.to])}`:T`Then go to the railway station`;t=ST[n.to].term?'':sname(ST[n.to])}
   else if(n.k==='exit'){const F=ST[n.from];b=F.term?T`Then go through immigration`:T`Then leave the station`;t=F.term?'':T`Follow the signs 出站, then the metro signs`}
   else if(n.k==='border'){b=T`Then cross the border`;t=T`Have your passport or permit ready`}
-  else{b=T`Then`;t=esc(sayText(n))}
+  else{const w=ST[n.to||n.ids[n.ids.length-1]];b=n.k==='walk'?T`Then walk`:n.k==='bus'?T`Then take the bus`:n.k==='xfer'?T`Then change stations`:T`Then take a bus or taxi`;t=sname(w)+' · '+T`about ${fmt(n.t)}`}
   return `<div class="gth">${ic('next',22)}<div><b>${b}</b>${t?`<span>${t}</span>`:''}</div></div>`}
+// what a line's note says about which train to take: expresses, branches, short runs. It stays on the card; a branch's note counts for its main line too
+const EXPR=/express trains/i,trainNotes=L=>[...new Set([L,LN[L.id+'B']].map(l=>l&&l.note||'').filter(x=>/express trains|check the|some trains|nearer terminus|separate services|^trains (go )?to /i.test(x)))];
 function rideCard(c,i){const s=c.s,L=LN[s.line],m=s.k==='ride',e=endOf(s),a=ST[s.ids[0]],k=s.ids.length-1,rides=gC.filter(x=>isRide(x.s)),nl=tripSt.notes||[];
-  const li=(cls,small,big,after)=>`<li class="${cls}"><small>${small}</small>${big?`<b>${big}</b>`:''}${after?`<small>${after}</small>`:''}</li>`,wrong=T`If it is another one, get off and take the train on the other side of the platform.`;
+  const li=(cls,small,big,after)=>`<li class="${cls}"><small>${small}</small>${big?`<b>${big}</b>`:''}${after?`<small>${after}</small>`:''}</li>`,tn=m?trainNotes(L):[],wrong=[tn.some(x=>EXPR.test(x))?T`An express train may skip it and still be right: check the 往 sign.`:T`If it is another one, get off and take the train on the other side of the platform.`,...tn.map(x=>esc(Td(x)))].join('<br>');
   const board=m?boardHTML({color:L.color,badge:badge(L),small:s.dir.loop?T`Train shows`:T`Train says toward 往`,en:s.dir.en,zh:s.dir.zh}):boardHTML({color:L.color,badge:badge(L),small:L.mode?MD(L).to:T`${esc(L.trains)} train, stops at 到`,en:e.en,zh:e.zh});
-  const more=k-3,line=m?`<ol class="gst">${k===1?li('end',T`Right train? Yours is the very next stop`,sname(e)):
+  const more=k-3,line=m?`<ol class="gst">${k===1?li('end',T`Right train? Yours is the very next stop`,sname(e),tn.map(x=>esc(Td(x))).join('<br>')):
       li('one',k===2?T`Right train? The first stop, just before yours, is`:T`Right train? The first stop is`,sname(ST[s.ids[1]]),wrong)
       +(more>0?li('dot',more===1?T`1 more stop`:T`${more} more stops`):'')+(k>2?li('',T`The stop just before yours`,sname(ST[s.ids[k-1]])):'')+li('end',T`Stop ${k}: get off`,sname(e))}</ol>`
     :L.mode?`<p class="gsk">${T`It goes straight there, with no stops on the way.`}</p>`
-    :tp(T`Right train?`,T`${esc(lnm(L))}. Trains do not stop at every station: check that yours stops at ${esc(one(e))} (it is printed on your ticket in the 12306 app).`)+`<p class="gsk">${T`Do not count the stops: watch the screen in the train for the name above.`}</p>`;
+    :tp(T`Right train?`,T`${esc(lnm(L))}. Trains do not stop at every station: check that yours stops at ${sname(e)} (it is printed on your ticket in the 12306 app).`)+`<p class="gsk">${T`Do not count the stops: watch the screen in the train for the name above.`}</p>`;
   const before=m?'':L.mode?`<p class="gsk">${T`Check in, then go through immigration and security. Be there <b>${a.board} minutes</b> before it leaves.`}</p>`:s.first?`<p class="gsk">${T`Show your passport or ID at the ticket gate and go through security. Be there <b>30 minutes</b> before the train leaves.`}</p>`:'';
   const every=m?'':L.mode?T`The ride is about <b>${fmt(s.t)}</b>. Departures about every ${L.every} min · about ${esc(s.fare)}.`:T`The ride is about <b>${fmt(s.t)}</b>. Trains about every ${everyTxt(L)} min · about ${esc(s.fare)}.`;
-  const tips=tp('',L.note?esc(Td(L.note)):'')+tipHTML(a.id);
-  const nt=[...new Set([...(c.j===0||c.ch&&c.j===1?nl:[]),...(c.ch?stepNotices(c.ch,nl):[]),...stepNotices(s,nl)])];
+  const tips=tp('',L.note&&!tn.includes(L.note)?esc(Td(L.note)):'')+tipHTML(a.id);
+  const nt=[...new Set([...(c.ch?stepNotices(c.ch,nl):[]),...stepNotices(s,nl)])],rest=i?[]:nl.filter(n=>!nt.includes(n));   // the first card has the notices of the whole trip, lower down
   return `<div class="glc" style="${lcss(L.color)}"><div class="num">${T`Ride ${rides.indexOf(c)+1} of ${rides.length} · get on at ${sname(a)}`}</div>${notesHTML(nt,new Date())}${m||L.mode?'':`<div class="look">${T`On the departures board, find a train that stops at:`}</div>`}${board}
     <div class="gof"><small>${L.mode==='ferry'?T`Get off the ferry at:`:T`Get off at:`}</small><strong lang="zh">${esc(e.zh)}</strong><em>${esc(e.en)}</em></div>${before}${line}
-    <div class="gclk" data-clk="${i}"></div>${thenHTML(i)}
+    <div class="gclk" data-clk="${i}"></div>${thenHTML(i)}${notesHTML(rest,new Date())}
     <div class="eacts">${'speechSynthesis' in window?`<button type="button" class="btn ghost" data-say="${c.j}">${ic('sound',20)} ${T`Read aloud`}</button>`:''}<button type="button" class="btn ghost" data-staff="${c.j}">${T`Show to staff`}</button></div>
     ${m||every||tips?`<details class="gmo"><summary>${m?T`All stops and tips`:T`More about this ride`}</summary>${m?`<div class="stops"><ol>${s.ids.map(id=>`<li>${sname(ST[id])}</li>`).join('')}</ol></div>`:`<p class="gsk">${every}</p>${c.ch?`<p class="gsk">${T`If you need a new ticket, buy it before you travel in the 12306 app.`}</p>`:''}`}${tips}</details>`:''}</div>`}
 const partCard=(c,n)=>`<div class="ecard">${cardHTML(c.s,c.j,n).replace(/<div class="num">.*?<\/div>/,'')}</div>`;
@@ -764,14 +766,13 @@ function drawGuide(){const o=document.getElementById('ovl'),n=tripSt.steps.lengt
   const mark=()=>{o.querySelectorAll('[data-gt]').forEach((b,i)=>i===gAt?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current'));const cu=o.querySelector('[aria-current]');tb.scrollLeft=cu.offsetLeft-tb.clientWidth/2+cu.offsetWidth/2;
     gb.disabled=!gAt;const x=gC[gAt+1];gn.textContent=!x?T`Finish`:isRide(x.s)?T`Next: ${isRail(LN[x.s.line])?MD(LN[x.s.line]).n:lnm(LN[x.s.line])}`:x.s.k==='arrive'?T`Next: the exit`:T`Next step`};
   const go=(i,slow)=>{gAt=i;mark();sw.scrollTo({left:i*sw.clientWidth,behavior:slow&&!quiet()?'smooth':'instant'})};
-  const close=()=>{clearInterval(gTick);gRO.disconnect();closeOvl()};
   // the card under the finger; while Next or a tab is moving the cards, the goal stays marked
   let aim=-1;sw.onscroll=()=>{if(sw.clientWidth!==W)return;const x=sw.scrollLeft/W,i=Math.round(x);if(aim>=0){if(Math.abs(x-aim)<.02)aim=-1;return}if(i!==gAt&&gC[i]){gAt=i;mark()}};sw.onpointerdown=sw.ontouchstart=()=>{aim=-1};
-  const gRO=new ResizeObserver(()=>{if(sw.clientWidth!==W){W=sw.clientWidth;aim=-1;go(gAt)}});gRO.observe(sw);
-  const to=i=>{aim=i;go(i,true)};
+  gRO=new ResizeObserver(()=>{if(sw.clientWidth!==W){W=sw.clientWidth;aim=-1;go(gAt)}});gRO.observe(sw);
+  const to=i=>{aim=Math.abs(sw.scrollLeft/W-i)<.02?-1:i;go(i,true)};
   bindActs(o);sw.querySelectorAll('[data-say]').forEach(b=>b.onclick=()=>{const c=gC.find(x=>x.j===+b.dataset.say);speak((c.ch?sayText(c.ch)+' ':'')+sayText(c.s))});
   sw.querySelectorAll('[data-staff]').forEach(b=>{const f=b.onclick;b.onclick=()=>{clearInterval(gTick);gRO.disconnect();f()}});
-  o.querySelectorAll('[data-gt]').forEach(b=>b.onclick=()=>to(+b.dataset.gt));gb.onclick=()=>to(Math.max(0,gAt-1));gn.onclick=()=>gAt+1<gC.length?to(gAt+1):close();document.getElementById('ox').onclick=close;
+  o.querySelectorAll('[data-gt]').forEach(b=>b.onclick=()=>to(+b.dataset.gt));gb.onclick=()=>to(Math.max(0,gAt-1));gn.onclick=()=>gAt+1<gC.length?to(gAt+1):closeOvl();document.getElementById('ox').onclick=closeOvl;
   drawClock();go(gAt);clearInterval(gTick);gTick=setInterval(()=>{if(!document.getElementById('gsw')){clearInterval(gTick);return}if(clock)drawClock()},1000)}
 /* ---------- results ---------- */
 /* a station sign: line badge, small text above, Chinese and English names */
@@ -1313,7 +1314,7 @@ let pins=readL('lin-pins'),cseen=readL('lin-cities'),cpop=null;const PICK=[];
 const PINIC=f=>`<svg class="i" width="22" height="22" viewBox="0 0 24 24" fill="${f?'currentColor':'none'}" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M8 3h8l-1.2 7 3.2 4H6l3.2-4z"/><path d="M12 14v7" fill="none"/></svg>`;
 // [code, English, Chinese, the cities in it]. ALL and R are no cities: no pin, first in the list
 function cityInfo([c,en,zh,cs]){const p=PKX.cities[c],P0=p?PKX.provinces[p.prov]||['','']:c==='HK'||c==='MO'?['','']:['Guangdong','广东'],odd=c==='ALL'||c==='R',set=cs||[c];
-  return {c,en,zh,odd,pv:odd||P0[0]===en?'':P0[0],pz:odd||P0[0]===en?'':P0[1],n:odd?0:D.lines.filter(l=>set.includes(l.city)&&!isRail(l)).length}}
+  return {c,en,zh,odd,also:(cs||[]).filter(x=>CZ[x]).map(x=>sz(CZ[x])),pv:odd||P0[0]===en?'':P0[0],pz:odd||P0[0]===en?'':P0[1],n:odd?0:D.lines.filter(l=>set.includes(l.city)&&!isRail(l)).length}}
 const cityTxt=x=>tabN(x.c,esc(x.en),esc(x.zh)),drawCities=()=>PICK.forEach(drawCity);
 function drawCity(k){const x=k.by[k.cur()],b=k.host.querySelector('.cbtn'),pn=k.host.querySelector('.cpin'),ps=pins.filter(c=>k.by[c]&&c!==x.c);
   b.innerHTML=`<span><small>${T`City`}</small><strong>${cityTxt(x)}</strong></span><em>${T`Change`}</em><i></i>`;pn.hidden=!ps.length;
@@ -1325,7 +1326,7 @@ function chooseCity(k,c){const old=k.cur();closeCity(true);if(!k.by[c].odd){csee
 function closeCity(back){if(!cpop)return;const b=cpop.k.host.querySelector('.cbtn');cpop.el.remove();cpop=null;b.setAttribute('aria-expanded','false');if(back===true)b.focus({preventScroll:true})}
 function cityRows(){const {k,el}=cpop,q=el.querySelector('#cq').value.trim(),cur=k.cur(),box=el.querySelector('.clist');let h='';
   const row=x=>`<div class="crow${x.c===cur?' cur':''}"><button type="button" class="cgo" data-cgo="${x.c}"${x.c===cur?' aria-current="true"':''}><b>${cityTxt(x)}</b>${x.odd?'':`<small>${x.pv?esc(ZH?x.pz:x.pv)+' · ':''}${plu(x.n,'line')}</small>`}</button>${x.odd?'':`<button type="button" class="cpn" data-pin="${x.c}" aria-pressed="${pins.includes(x.c)}" aria-label="${T`Pin ${esc(ZH?x.zh:x.en)}`}">${PINIC(pins.includes(x.c))}</button>`}</div>`;
-  if(q){const n=norm(q),z=sz(q),rank=x=>{const e=norm(x.en),c=sz(x.zh);return e.startsWith(n)&&n||c.startsWith(z)?0:n&&e.includes(n)||c.includes(z)?1:n.length>2&&norm(x.pv).includes(n)||x.pz&&sz(x.pz).includes(z)?2:9},hit=l=>l.map(x=>[rank(x),x]).filter(r=>r[0]<9).sort((a,b)=>a[0]-b[0]).map(r=>r[1]);
+  if(q){const n=norm(q),z=sz(q),rank=x=>{const e=norm(x.en),c=sz(x.zh);return e.startsWith(n)&&n||c.startsWith(z)?0:n&&e.includes(n)||c.includes(z)||(x.also||[]).some(a=>a.startsWith(z))?1:n.length>2&&norm(x.pv).includes(n)||x.pz&&sz(x.pz).includes(z)?2:9},hit=l=>l.map(x=>[rank(x),x]).filter(r=>r[0]<9).sort((a,b)=>a[0]-b[0]).map(r=>r[1]);
     const more=hit(Object.keys(PKX.cities).filter(c=>!HAVE[c]).map(c=>{const p=PKX.cities[c],v=PKX.provinces[p.prov]||['',''];return {c,en:p.en,zh:p.zh,pv:v[0],pz:v[1]}}));
     h=hit([...k.all,...k.odd]).map(row).join('')+more.map(x=>`<div class="crow"><button type="button" class="cgo" data-cget="${x.c}"><b>${cityTxt(x)}</b><small>${T`not downloaded yet · tap to add it`}</small></button><span class="cdl">${ic('dl',22)}</span></div>`).join('')||`<p class="cno">${T`No city called “${esc(q)}”.`}</p>`}
   else{const p=pins.filter(c=>k.by[c]).map(c=>k.by[c]),r=cseen.filter(c=>k.by[c]&&c!==cur&&!pins.includes(c)).slice(0,4).map(c=>k.by[c]);

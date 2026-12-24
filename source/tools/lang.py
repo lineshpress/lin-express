@@ -154,7 +154,7 @@ def collect():
 def t2s(text):
     """Pairs of traditional and simplified characters for the names in the app, so that 铜锣湾 finds 銅鑼灣."""
     t = open(src('lang/t2s.txt')).read().split('\n')[1]; used = set(text) | set(''.join(json.dumps(p['stations'], ensure_ascii=False) for p in packs()))
-    return ''.join(t[i] + t[i + 1] for i in range(0, len(t), 2) if t[i] in used)
+    return ''.join(t[i] + t[i + 1] for i in range(0, len(t), 2) if t[i] in used or t[i + 1] in used)   # and what somebody in Hong Kong types for a mainland name: 廣州
 
 # exits: the Chinese for what the app has only in English. A street only when the OpenStreetMap entrance with the same letter is on
 # that same street; and the best-known landmarks. The English stays after it, so nothing is lost.
