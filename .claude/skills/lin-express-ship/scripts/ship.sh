@@ -50,6 +50,13 @@ trap '[ -n "$SERVER" ] && kill $SERVER 2>/dev/null' EXIT
 
 say 'app tests (Playwright, local copy at http://localhost:8765)'
 LOGS="$LOGS" SHOTS="$SHOTS" bash .claude/skills/lin-express-ship/scripts/suites.sh || fail 'an app test (see above)'
+say 'what looks different from the live version (default look)'
+git fetch -q origin "refs/heads/$LIVE_BRANCH" && git show FETCH_HEAD:index.html > "$LOGS/live.html" && timeout 100 node source/tools/samelook.js "$LOGS/live.html" 2>&1 | cut -c1-500 | tee "$LOGS/samelook.log" || echo 'NOT COMPARED with the live version'
+say "the engine of Safari on the iPhone (WebKit)"
+if command -v WebKitWebDriver >/dev/null && command -v Xvfb >/dev/null; then
+  timeout 120 node source/tools/webkit.js "$SHOTS" > "$LOGS/webkit.log" 2>&1 || { grep '^FAIL\|^ERR' "$LOGS/webkit.log"; fail 'webkit.js'; }
+  echo "webkit ok ($(grep -c '^ok' "$LOGS/webkit.log") checks)"
+else echo 'NOT CHECKED: WebKit is missing. apt-get update; apt-get install -y --no-install-recommends webkit2gtk-driver xvfb. Then run ship again, or tell the owner it was skipped.'; fi
 if [ $QUICK = 0 ]; then
   say 'search check (every station findable) and network audit'
   timeout 900 node source/tools/searchcheck.js > "$LOGS/searchcheck.log" 2>&1

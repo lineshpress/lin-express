@@ -283,7 +283,7 @@ const PICS=[['bar',T`In the top bar`,T`Small, beside the name. No extra space.`,
  ['off',T`No picture`,T`Only the colours.`,'<path class="h" d="M0 0h54v10H0z"/>']];
 const themes=document.getElementById('themes');
 function themeNow(){document.querySelector('#themesbtn .now').textContent=SKINS.find(x=>x[0]===getSet('skin'))[1]}themeNow();
-function openThemes(){if(!themes.innerHTML){themes.innerHTML=`<div class="hd"><div class="top"><button type="button" class="ib" data-back aria-label="${T`Back to the settings`}"><svg class="i" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button><h2 id="themesh">${T`Themes`}</h2><button type="button" class="tx" data-close>${T`Done`}</button></div><div class="bp" aria-hidden="true"></div></div><div class="scene" aria-hidden="true"></div>
+function openThemes(){if(!themes.innerHTML){themes.innerHTML=`<div class="hd"><div class="top"><button type="button" class="ib" data-back aria-label="${T`Back to the settings`}"><svg class="i" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button><h2 id="themesh">${T`Themes`}</h2><button type="button" class="done" data-close>${T`Done`}</button></div><div class="bp" aria-hidden="true"></div></div><div class="scene" aria-hidden="true"></div>
   <div class="in">${thRow}${tiles()}<div class="op3 setpic" role="group" aria-label="${T`Theme picture`}"><h3>${T`Theme picture`}</h3><div>${PICS.map(([v,n,d,g])=>`<button type="button" data-set="pic" data-v="${v}" aria-pressed="${getSet('pic')===v}"><svg viewBox="0 0 54 40" aria-hidden="true">${g}</svg><span><b>${n}</b><span class="d">${d}</span></span></button>`).join('')}</div></div></div>`;
     const t=document.documentElement.dataset.theme||'auto';themes.querySelectorAll('[data-th]').forEach(b=>{b.setAttribute('aria-pressed',b.dataset.th===t);b.onclick=()=>setTheme(b.dataset.th)});
     themes.querySelector('[data-back]').onclick=()=>closeThemes();themes.querySelector('[data-close]').onclick=()=>{closeThemes();closeSettings()};themes.addEventListener('scroll',LXROLL,{passive:true})}
@@ -1063,14 +1063,16 @@ const sug=()=>bot.querySelector('.sug');
 function fitSug(move){const b=sug();if(!b)return;const fld=fEl(edit).parentElement,z=zoomOf(bot),vv=window.visualViewport;
   b.style.top=fEl(edit).value.trim()?Math.round((box(fld).bottom+2-box(bot).top)/z)+'px':'';
   const low=Math.min(vv?vv.offsetTop+vv.height:innerHeight,document.querySelector('nav').getBoundingClientRect().top),room=()=>low-box(b).top-8,want=250*z,
-    up=Math.min(want-room(),box(fld).top-document.querySelector('header').getBoundingClientRect().bottom-6);
+    up=Math.min(want-room(),box(fld).top-barEnd()-6);
   if(move&&up>0)window.scrollBy(0,up);
   b.style.maxHeight=Math.round(Math.max(96,Math.min(330,room()/z)))+'px'}
 if(window.visualViewport){visualViewport.addEventListener('resize',()=>fitSug(true));visualViewport.addEventListener('scroll',()=>fitSug())}
+// where the top bar ends once it is folded: a picture that folds (data-pic tall, fold) makes the bar itself taller at the top of the page
+function barEnd(){return document.querySelector('header .top').getBoundingClientRect().bottom}
 function openField(f){if(edit===f)return;if(edit)closeField();edit=f;const inp=fEl(f);inp.value='';inp.parentElement.classList.add('on');
   inp.parentElement.querySelector('.clr').setAttribute('aria-label',T`Close the list`);
   const b=document.createElement('div');b.className='sug';b.addEventListener('mousedown',e=>{if(!e.target.closest('input'))e.preventDefault()});bot.appendChild(b);sugHome();
-  const top=box(formE).top,hd=document.querySelector('header').offsetHeight;if(top<hd)window.scrollBy(0,top-hd-12);fitSug(true);
+  const top=box(formE).top,hd=barEnd();if(top<hd)window.scrollBy(0,top-hd-12);fitSug(true);
   // with a keyboard, a choice in the popup takes its button away: keep the focus in the popup, or at the field
   b.addEventListener('click',e=>{if(e.detail===0&&document.activeElement===document.body)(sug()?.querySelector('button')||inp.parentElement.querySelector('.clr')).focus({preventScroll:true})})}
 function closeField(restore=true){if(!edit)return;const f=edit,inp=fEl(f);edit=null;sug()?.remove();inp.parentElement.classList.remove('on');inp.parentElement.querySelector('.clr').setAttribute('aria-label',f==='from'?T`Clear from`:T`Clear to`);
@@ -1383,7 +1385,7 @@ function fitCity(){if(!cpop)return;const {k,el}=cpop,b=box(k.host.querySelector(
 function openCity(k){closePop();const el=document.createElement('div'),b=k.host.querySelector('.cbtn');el.id='cpop';el.className='cpop';el.setAttribute('role','dialog');el.setAttribute('aria-label',T`Choose a city`);
   el.innerHTML=`<div><div class="csr">${ic('find',22)}<input id="cq" type="search" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="go" placeholder="${T`City or province`}" aria-label="${T`City or province`}"></div><div class="clist"></div></div>`;
   document.body.appendChild(el);cpop={k,el};b.setAttribute('aria-expanded','true');cityRows();
-  if(!wrapM.contains(k.host))scrollBy(0,box(b).top-document.querySelector('header').getBoundingClientRect().bottom-8);
+  if(!wrapM.contains(k.host))scrollBy(0,box(b).top-barEnd()-8);
   fitCity();const q=el.querySelector('#cq'),l=el.querySelector('.clist');(l.querySelector('[aria-current]')||l.querySelector('button')).focus({preventScroll:true});
   q.oninput=()=>{cityRows();l.scrollTop=0};q.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();const f=q.value.trim()&&l.querySelector('.cgo');if(f)f.click()}};
   l.onclick=e=>{const t=s=>e.target.closest(s);let x;if(x=t('[data-pin]')){const c=x.dataset.pin,y=l.scrollTop,h=l.scrollHeight;pins=pins.includes(c)?pins.filter(v=>v!==c):[...pins,c];keepL('lin-pins',pins);cityRows();

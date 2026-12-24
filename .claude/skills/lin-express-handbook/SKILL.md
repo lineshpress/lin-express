@@ -206,6 +206,11 @@ in January. New-station positions come from OpenStreetMap via QLever (`coords_os
 - **Station positions** marked `est` are guesses; `build_region.py` prints them. Exits and places skip them.
 - Big Wikidata queries time out: `wd_places.ask()` splits the area into quarters. A city whose download fails keeps its
   previous places (`compute()` falls back to `places_auto.json`).
+- **The owner has an iPhone; Playwright here is only Chromium.** `source/tools/webkit.js` runs the main paths in WebKit (part of `ship.sh`, 8 s). Add a line
+  there for anything new that is sticky, folding, full-screen, or a new CSS feature. It is not a phone: notch, rubber band and address bar stay unchecked, say so.
+- **A short class name in new CSS (`.tx`) turned every travel instruction bold.** Scope new rules (`#themes .done`), and read the "looks different from the live
+  version" list `ship.sh` prints (`samelook.js`): everything on it must be wanted.
+- Measure from `barEnd()` (the folded bar), not from the header: with a folding picture the header is taller at the top of the page.
 - A drawing can be in the page and still not show (a box of zero width). Test pictures by their pixels (`themes.js t3`), and text over pictures
   by the contrast measured in a screenshot at several scroll points (`themes.js t6`).
 - A test that times out only in the full run is usually too many pages starting at once: measure (`one alone` against `twenty at once`), then let

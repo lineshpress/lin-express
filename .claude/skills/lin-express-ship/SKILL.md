@@ -84,4 +84,5 @@ Phones pick up the reverted version like any update. The artifact follows when y
 
 The Playwright suites use the machine's preinstalled Chromium through `require('playwright')` — don't run
 `playwright install`. Python needs pillow, pypinyin, pyarrow and opencc-python-reimplemented (the cloud environment's
-setup script installs the last three; `pip install` any that are missing).
+setup script installs the last three; `pip install` any that are missing). The Safari-engine check needs `webkit2gtk-driver` and `xvfb` (apt; also in the
+setup script).
