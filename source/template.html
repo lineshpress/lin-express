@@ -13,7 +13,7 @@
 <link rel="icon" href="/*ICON*/">
 <script>(function(){var h=document.documentElement,ok=true;function g(k,d){try{return localStorage.getItem(k)||d}catch(e){return d}}
 try{localStorage.setItem('lin-t','1');localStorage.removeItem('lin-t')}catch(e){ok=false}
-var S={text:['s','m','l'],corners:['crisp','soft','round'],map:['behind','top','end'],line:['side','gap'],skin:['now','palace','market','porcelain','ink','cq','sz'],pic:['on','off']};for(var k in S){var v=g('lin-'+k,'');h.dataset[k]=S[k].indexOf(v)<0?S[k][0]:v}window.LXSETS=S;try{localStorage.removeItem('lin-look')}catch(e){}
+var S={text:['s','m','l'],corners:['crisp','soft','round'],map:['behind','top','end'],line:['side','gap'],skin:['now','palace','market','porcelain','ink','cq','sz'],pic:['bar','tall','fold','banner','off']};for(var k in S){var v=g('lin-'+k,'');h.dataset[k]=S[k].indexOf(v)<0?S[k][0]:v}window.LXSETS=S;try{localStorage.removeItem('lin-look')}catch(e){}
 var lg=g('lin-lang','');window.LXLANGS=['en','zh'];if(window.LXLANGS.indexOf(lg)<0){lg=ok&&!g('lin-setup','')&&/^zh/i.test(navigator.language||'')?'zh':'en';if(ok&&!g('lin-setup',''))try{localStorage.setItem('lin-lang',lg)}catch(e){}}h.dataset.lang=lg;h.lang=lg==='zh'?'zh-Hans':lg;
 var t=g('lin-theme','auto');if(t==='light'||t==='dark')h.dataset.theme=t;
 var skip=false;try{skip=sessionStorage.getItem('lin-nointro')==='1';sessionStorage.removeItem('lin-nointro');if(/"dl":1/.test(sessionStorage.getItem('lin-after')||'')){h.dataset.resume='dl';setTimeout(function(){delete h.dataset.resume},4000)}}catch(e){}
@@ -39,13 +39,28 @@ function end(){if(done)return;done=true;clearTimeout(tm);el.classList.add('out')
 function play(k){if(!/^[ABCDM]$/.test(k))return;el.classList.remove('out');delete h.dataset.intro;void el.offsetWidth;h.dataset.intro=k;done=false;clearTimeout(tm);tm=setTimeout(end,k==='C'?2300:2600)}
 el.addEventListener('click',end);window.LXintro=play;if(h.dataset.intro)play(h.dataset.intro)})()</script>
 <div id="setup"></div>
-<header><div class="top"><span class="logo" aria-hidden="true"><i></i><i></i><i></i><i></i></span><h1>Lin Express<small lang="zh">中国地铁与火车</small></h1><button type="button" class="ib" id="gear" aria-label="Settings" aria-haspopup="dialog"></button></div></header>
+<header class="hd"><div class="top"><span class="logo" aria-hidden="true"><i></i><i></i><i></i><i></i></span><h1>Lin Express<small lang="zh">中国地铁与火车</small></h1><button type="button" class="ib" id="gear" aria-label="Settings" aria-haspopup="dialog"></button></div><div class="bp" aria-hidden="true"></div></header>
 <div class="scene" id="scene" aria-hidden="true"></div>
 <script id="scenes" type="application/json">/*SCENES*/</script>
-<script>/* the theme's picture (under the top bar, and in the set-up) and the phone's status bar, before the rest of the page is read */
-(function(){var h=document.documentElement,all;window.LXSCENE=function(){var k=h.dataset.skin,v='';if(k!=='now'&&h.dataset.pic!=='off')try{all=all||JSON.parse(document.getElementById('scenes').textContent);v=all[k]||''}catch(e){}
-document.querySelectorAll('.scene').forEach(function(el){el.innerHTML=v})};LXSCENE();
-document.querySelector('meta[name=theme-color]').content=getComputedStyle(h).getPropertyValue('--head').trim()})()</script>
+<script>/* The theme's picture and the phone's status bar, before the rest of the page is read.
+   data-pic: bar (in the top bar), tall and fold (a higher bar that folds while scrolling), banner (#scene, scrolls away), off.
+   The folding itself is position:sticky (looks.css, --E = how much higher the bar starts); here the drawing only grows and shrinks with it. */
+(function(){var h=document.documentElement,all,q=function(s){return document.querySelector(s)};
+var F={palace:0,market:0,porcelain:-8,ink:82,cq:-8,sz:8};   // the part of each drawing that sits beside the name, from its middle
+window.LXART=function(k){try{all=all||JSON.parse(document.getElementById('scenes').textContent)}catch(e){all={}}return all[k]||''};
+function mode(){var k=h.dataset.skin,m=h.dataset.pic;return k==='now'||m==='off'?'':m}
+/* one top bar: sc = how far its page is scrolled */
+function lay(hd,sc){var bp=hd.querySelector('.bp'),d=bp.firstChild,m=mode();if(!d)return;var W=hd.clientWidth,w=Math.min(W,hd.closest('#themes')?720:1400),l=(W-w)/2,f=F[h.dataset.skin]||0,E=parseFloat(getComputedStyle(hd).getPropertyValue('--E'))||0,p=E?Math.min(1,Math.max(0,sc/E)):1,s=62/104;
+var a=m==='tall'?{H:62+E,z:.88*(62+E)/108,x:w<700?w*.6:w*.66,f:f*.35}:m==='fold'?{H:E,z:E/104,x:w/2,f:0}:null,x=w<700?(w+132)/2:w*.7,g=f,H=62;
+if(a){H=a.H+(62-a.H)*p;s=a.z+(s-a.z)*p;x=a.x+(x-a.x)*p;g=a.f+(f-a.f)*p}
+var top=parseFloat(getComputedStyle(hd).paddingTop)||0;bp.style.height=H+(m==='fold'?top*p:top)+'px';d.style.transform='translateX('+(l+x-(700+g)*s)+'px) scale('+s+')';
+bp.style.setProperty('--q',m==='fold'?Math.min(1,Math.max(0,(p-.35)*2.4)):m==='tall'?Math.min(1,p*2):1);bp.style.setProperty('--t',m==='tall'?Math.min(1,2-2*p):m==='fold'?Math.min(1,p*7,2.6-2.6*p):0)}
+function put(hd){var m=mode(),bp=hd.querySelector('.bp'),s=m&&m!=='banner'?LXART(h.dataset.skin):'';bp.innerHTML=s?'<div>'+(innerWidth<700?s:s+s+s)+'</div>':''}
+var wide=innerWidth<700,page=function(){return q('#themes:not([hidden])')},bars=function(){lay(q('header'),scrollY);var t=page();if(t)lay(t.querySelector('.hd'),t.scrollTop)};
+window.LXSCENE=function(){var s=mode()==='banner'?LXART(h.dataset.skin):'',t=page();document.querySelectorAll('.scene').forEach(function(e){e.innerHTML=s});put(q('header'));if(t)put(t.querySelector('.hd'));bars()};
+var wait=0;window.LXROLL=function(){if(!wait)wait=requestAnimationFrame(function(){wait=0;bars()})};
+addEventListener('scroll',LXROLL,{passive:true});addEventListener('resize',function(){if(wide!==innerWidth<700){wide=innerWidth<700;LXSCENE()}else LXROLL()});
+LXSCENE();q('meta[name=theme-color]').content=getComputedStyle(h).getPropertyValue('--head').trim()})()</script>
 <main>
 <div class="instbar" id="instbar" hidden></div>
 <section id="route">
@@ -207,6 +222,7 @@ document.querySelector('meta[name=theme-color]').content=getComputedStyle(h).get
   <button type="button" role="tab" id="t-help" aria-selected="false" data-tab="help" data-ic="help">Help</button>
   <button type="button" role="tab" id="t-rail" aria-selected="false" data-tab="rail" data-ic="train">Trains</button>
 </nav>
+<div id="themes" role="dialog" aria-modal="true" aria-labelledby="themesh" hidden></div>
 <div id="veil" hidden><div id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheeth"></div></div>
 <div id="ovl"></div>
 <script id="data" type="application/json">/*DATA*/</script>
@@ -247,30 +263,47 @@ const ic=(n,s=24)=>`<svg class="i" width="${s}" height="${s}" viewBox="0 0 24 24
 document.querySelectorAll('[data-ic]').forEach(b=>b.insertAdjacentHTML('afterbegin',ic(b.dataset.ic)));document.getElementById('gear').innerHTML=ic('gear');
 const SETUI=[['text',T`Text size`,[['s',16,T`Small`],['m',21,T`Medium`],['l',27,T`Large`]].map(([v,z,n])=>[v,`<span class="a" style="font-size:${z}px">A</span>${n}`])],
  ['corners',T`Corners`,[['crisp',0,T`Square`],['soft',7,T`Slight`],['round',16,T`Round`]].map(([v,r,n])=>[v,`<span class="sq" style="border-top-left-radius:${r}px"></span>${n}`])],
- ['map',T`Map`,[['behind',T`Behind the trip`],['top',T`Near the top`],['end',T`At the end`]]],['line',T`Connecting line`,[['side',T`Beside the boards`],['gap',T`Between the boards`]]],
- ['skin',T`Theme`,[['now',T`Original`],['palace',T`Palace walls`],['market',T`Night market`],['porcelain',T`Porcelain`],['ink',T`Ink mountains`],['cq',T`Chongqing nights`],['sz',T`Shenzhen nights`]].map(([v,n])=>[v,`<span class="sw"></span>${n}`])],
- ['pic',T`Theme picture`,[['on',T`On`],['off',T`Off`]]]];
+ ['map',T`Map`,[['behind',T`Behind the trip`],['top',T`Near the top`],['end',T`At the end`]]],['line',T`Connecting line`,[['side',T`Beside the boards`],['gap',T`Between the boards`]]]];
 const setRow=k=>{const [,t,o]=SETUI.find(x=>x[0]===k);return `<div class="op3 set${k}" role="group" aria-label="${t}"><h3>${t}</h3><div>${o.map(([v,h])=>`<button type="button" data-set="${k}" data-v="${v}" aria-pressed="${getSet(k)===v}">${h}</button>`).join('')}</div></div>`};
 const lgRow=`<div class="op3 lg" role="group" aria-label="Language 语言"><h3>${ZH?'语言 Language':'Language 语言'}</h3><div>${[['en','English'],['zh','简体中文']].map(([v,n])=>`<button type="button" data-lang-set="${v}" lang="${v==='zh'?'zh-Hans':v}" aria-pressed="${LG.on===v}">${n}</button>`).join('')}</div></div>`;
 document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-lang-set]');if(b&&!LG.set(b.dataset.langSet))toast(T`This browser can’t remember the language.`)});
 const thRow=`<div class="op3" role="group" aria-label="${T`Light or dark`}"><h3>${T`Light or dark`}</h3><div>${[['auto',T`Auto`],['light',T`Light`],['dark',T`Dark`]].map(([v,n])=>`<button type="button" data-th="${v}" aria-pressed="${v==='auto'}">${n}</button>`).join('')}</div></div>`;
-document.getElementById('sheet').innerHTML=`<div class="pt"><h2 id="sheeth">${T`Settings`}</h2><button type="button" data-done>${T`Done`}</button></div>${lgRow}${setRow('text')}${thRow}${['skin','pic','corners','map','line'].map(setRow).join('')}<div class="op3"><p>${T`Easy view shows one step at a time in large text.`}</p><button type="button" class="easybtn" id="easybtn" aria-pressed="false">${T`Easy view: Off`}</button></div>`;
+document.getElementById('sheet').innerHTML=`<div class="pt"><h2 id="sheeth">${T`Settings`}</h2><button type="button" data-done>${T`Done`}</button></div>${lgRow}${setRow('text')}<div class="op3"><button type="button" id="themesbtn" aria-haspopup="dialog"><span class="sw" aria-hidden="true"></span><span><b>${T`Themes`}</b><span class="now"></span></span><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button></div>${['corners','map','line'].map(setRow).join('')}<div class="op3"><p>${T`Easy view shows one step at a time in large text.`}</p><button type="button" class="easybtn" id="easybtn" aria-pressed="false">${T`Easy view: Off`}</button></div>`;
 document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-set]');if(b)setSet(b.dataset.set,b.dataset.v)});
 document.addEventListener('lin-set',e=>document.querySelectorAll(`[data-set=${e.detail.k}]`).forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===e.detail.v)));
 const veil=document.getElementById('veil');let setFrom=null;
+/* the themes: their own page, opened from the settings. Its top bar shows the picture the way it is chosen, and folds like the real one */
+const SKINS=[['now',T`Original`],['palace',T`Palace walls`],['market',T`Night market`],['porcelain',T`Porcelain`],['ink',T`Ink mountains`],['cq',T`Chongqing nights`],['sz',T`Shenzhen nights`]];
+function tiles(){return `<div class="op3 setskin" role="group" aria-label="${T`Theme`}"><h3>${T`Theme`}</h3><div>${SKINS.map(([v,n])=>`<button type="button" class="tile" data-set="skin" data-v="${v}" aria-pressed="${getSet('skin')===v}"><span class="art" aria-hidden="true">${v==='now'?'<span class="logo"><i></i><i></i><i></i><i></i></span>':LXART(v)}</span><span class="n">${n}</span></button>`).join('')}</div></div>`}
+// little drawings of the top bar (dark) with the picture (colour) and where it goes
+const PICS=[['bar',T`In the top bar`,T`Small, beside the name. No extra space.`,'<path class="h" d="M0 0h54v10H0z"/><path class="p" d="M26 0h20v10H26z"/>'],
+ ['tall',T`Tall top bar`,T`Bigger. It folds as you scroll.`,'<path class="h" d="M0 0h54v18H0z"/><path class="p" d="M0 10 18 8l10-6h26v16H0z"/><path class="a" d="M27 33v-9m-4 4 4-4 4 4"/>'],
+ ['fold',T`Banner that folds`,T`A full banner that slides into the top bar as you scroll.`,'<path class="h" d="M0 0h54v10H0z"/><path class="p" d="M0 10h54v13H0z"/><path class="a" d="M27 36v-9m-4 4 4-4 4 4"/>'],
+ ['banner',T`Banner that scrolls away`,T`A full banner. The top bar stays plain.`,'<path class="h" d="M0 0h54v10H0z"/><path class="p" d="M0 10h54v13H0z"/>'],
+ ['off',T`No picture`,T`Only the colours.`,'<path class="h" d="M0 0h54v10H0z"/>']];
+const themes=document.getElementById('themes');
+function themeNow(){document.querySelector('#themesbtn .now').textContent=SKINS.find(x=>x[0]===getSet('skin'))[1]}themeNow();
+function openThemes(){if(!themes.innerHTML){themes.innerHTML=`<div class="hd"><div class="top"><button type="button" class="ib" data-back aria-label="${T`Back to the settings`}"><svg class="i" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button><h2 id="themesh">${T`Themes`}</h2><button type="button" class="tx" data-close>${T`Done`}</button></div><div class="bp" aria-hidden="true"></div></div><div class="scene" aria-hidden="true"></div>
+  <div class="in">${thRow}${tiles()}<div class="op3 setpic" role="group" aria-label="${T`Theme picture`}"><h3>${T`Theme picture`}</h3><div>${PICS.map(([v,n,d,g])=>`<button type="button" data-set="pic" data-v="${v}" aria-pressed="${getSet('pic')===v}"><svg viewBox="0 0 54 40" aria-hidden="true">${g}</svg><span><b>${n}</b><span class="d">${d}</span></span></button>`).join('')}</div></div></div>`;
+    const t=document.documentElement.dataset.theme||'auto';themes.querySelectorAll('[data-th]').forEach(b=>{b.setAttribute('aria-pressed',b.dataset.th===t);b.onclick=()=>setTheme(b.dataset.th)});
+    themes.querySelector('[data-back]').onclick=()=>closeThemes();themes.querySelector('[data-close]').onclick=()=>{closeThemes();closeSettings()};themes.addEventListener('scroll',LXROLL,{passive:true})}
+  themes.hidden=false;veil.classList.add('under');themes.scrollTop=0;LXSCENE();themes.querySelector('[data-back]').focus()}
+function closeThemes(){themes.hidden=true;themes.querySelector('.bp').innerHTML='';veil.classList.remove('under');document.getElementById('themesbtn').focus()}
+document.getElementById('themesbtn').onclick=openThemes;
+const stay=(el,out)=>el.addEventListener('keydown',e=>{if(e.key==='Escape'){e.stopPropagation();out()}
+  if(e.key==='Tab'){const f=[...el.querySelectorAll('button')].filter(b=>b.offsetParent),i=f.indexOf(document.activeElement),n=(i+(e.shiftKey?-1:1)+f.length)%f.length;e.preventDefault();f[n].focus()}});
+stay(themes,closeThemes);
 function openSettings(){setFrom=document.activeElement;veil.hidden=false;document.documentElement.classList.add('lock');document.getElementById('sheet').scrollTop=0;veil.querySelector('[data-done]').focus()}
 function closeSettings(){if(veil.hidden)return;veil.hidden=true;document.documentElement.classList.remove('lock');(setFrom&&setFrom.isConnected&&setFrom!==document.body?setFrom:document.getElementById('gear')).focus({preventScroll:true})}
 document.getElementById('gear').onclick=openSettings;veil.onclick=e=>{if(e.target===veil||e.target.closest('[data-done]'))closeSettings()};
-veil.addEventListener('keydown',e=>{if(e.key==='Escape'){e.stopPropagation();closeSettings()}
-  if(e.key==='Tab'){const f=[...veil.querySelectorAll('button')].filter(b=>b.offsetParent),i=f.indexOf(document.activeElement),n=(i+(e.shiftKey?-1:1)+f.length)%f.length;e.preventDefault();f[n].focus()}});
+stay(veil,closeSettings);
 const TH=['auto','light','dark'];
 function setTheme(t){if(t==='auto')delete document.documentElement.dataset.theme;else document.documentElement.dataset.theme=t;
   paintBar();
   document.querySelectorAll('[data-th]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.th===t));try{localStorage.setItem('lin-theme',t)}catch(e){}}
 // the phone's own status bar takes the colour of the top bar
 const paintBar=()=>{document.querySelector('meta[name=theme-color]').content=getComputedStyle(document.documentElement).getPropertyValue('--head').trim()};
-/* the picture of a theme: drawn at once by the script right after #scene; looks.css keeps its place */
-document.addEventListener('lin-set',e=>{if(e.detail.k==='skin'||e.detail.k==='pic'){paintBar();LXSCENE()}});
+document.addEventListener('lin-set',e=>{if(e.detail.k==='skin'||e.detail.k==='pic'){paintBar();LXSCENE();themeNow()}});
 paintBar();matchMedia('(prefers-color-scheme:dark)').addEventListener('change',paintBar);
 document.querySelectorAll('[data-th]').forEach(b=>b.onclick=()=>setTheme(b.dataset.th));
 {let t0='auto';try{t0=localStorage.getItem('lin-theme')||'auto'}catch(e){}if(TH.includes(t0)&&t0!=='auto')setTheme(t0)}
@@ -1143,13 +1176,13 @@ introPicker(document.getElementById('ixhelp'));
 function openSetup(){const h=document.documentElement,el=document.getElementById('setup');let th='auto';try{th=localStorage.getItem('lin-theme')||'auto'}catch(e){}
   el.innerHTML=`<div class="su" role="dialog" aria-modal="true" aria-labelledby="suh"><div class="lg" aria-hidden="true"><i style="background:#f3d03e"></i><i style="background:#c5003e"></i><i style="background:#00ab39"></i><i style="background:#db6d1c"></i></div>
    <h1 id="suh">${T`Welcome to Lin Express`}</h1><p class="lead">${T`The offline metro and train guide for China. Choose how it looks and which regions you want. You can change all of this later: the gear at the top has the look, and <b>Help</b> has the rest.`}</p>
-   <section>${lgRow}${setRow('text')}${setRow('corners')}${thRow}${setRow('skin')}${setRow('pic')}<div class="scene" aria-hidden="true"></div></section>
+   <section>${lgRow}${setRow('text')}${setRow('corners')}${thRow}${tiles()}</section>
    <section><h2>${T`Start-up animation`}</h2><p>${T`Plays each time the app opens. Tap it to skip.`}</p><div id="suix"></div></section>
    <section><h2>${T`More regions`} <span class="opt">${T`optional`}</span></h2><p>${T`Guangdong, Hong Kong and Macau are built in. Add other cities now, or later in Help → Downloads. The app also offers them when you search for a place there.`}</p><div id="suregions"></div><p class="mute" id="sust"></p></section>
    <button type="button" class="btn go" id="sugo">${T`Start using Lin Express`}</button></div>`;
   el.querySelectorAll('[data-th]').forEach(b=>{b.setAttribute('aria-pressed',b.dataset.th===th);b.onclick=()=>setTheme(b.dataset.th)});
   introPicker(el.querySelector('#suix'));regionPicker(el.querySelector('#suregions'));
-  h.dataset.setup='1';el.scrollTop=0;LXSCENE();
+  h.dataset.setup='1';el.scrollTop=0;
   el.querySelector('#sugo').onclick=async()=>{try{localStorage.setItem('lin-setup','1')}catch(e){}
     const ids=pickedRegions(el.querySelector('#suregions')),go=el.querySelector('#sugo');if(ids.length){go.disabled=true;go.textContent=T`Downloading…`;if(await getPacks(ids,{},el.querySelector('#sust')))return;go.disabled=false;go.textContent=T`Start using Lin Express`;toast(T`Download failed: add regions later in Help → Downloads`)}
     delete h.dataset.setup;el.innerHTML='';window.scrollTo(0,0);

@@ -27,10 +27,13 @@ T = {
  P('#080b22 #141a3d #1f2754 #edf0ff #a4aedb #343e78 #6fe3ff #52dcff #06122b #4a1c52 #ffc2df #6fe3ff #0f1540 #04061a #1d2656 #3c4786 #f5f7ff #b7c1ee #6fe3ff #6fe3ff #0f1540 #0c1130 #0c1130 #0f1545 #ffffff #c2ccf5 #5fe0ff #ff5fae #a58bff #5fe0ff',s1='#0c1138',s2='#1a225a',s3='#45d9ff',s4='#ff4fa6',s5='#e2f9ff',s6='#9678ff',s7='#070a26')),
 }
 def css():
-    v = lambda d: ''.join('--%s:%s;' % x for x in d.items()); o = '[data-v=now] .sw{background:linear-gradient(90deg,#111419 60%,#f3d03e 60%)}\n'
+    """The colours of a theme go on the page (data-skin) and on its tile in the list of themes (.tile[data-v=...])."""
+    v = lambda d: ''.join('--%s:%s;' % x for x in d.items())
+    o = '.tile[data-v=now]{--s1:#111419;--head:#111419;--headi:#ffffff;--lg1:#f3d03e;--lg2:#c4003a;--lg3:#00a03c;--lg4:#e0701a}\n'
     for k, (l, d) in T.items():
-        o += ':root[data-skin=%s]{%s}\n@media (prefers-color-scheme:dark){:root[data-skin=%s]:not([data-theme=light]){%s}}\n:root[data-skin=%s][data-theme=dark]{%s}\n' % (k, v(l), k, v(d), k, v(d))
-        o += '[data-v=%s] .sw{background:linear-gradient(90deg,%s 60%%,%s 60%%)}\n' % (k, l['page'] if k == 'ink' else l['head'] if k != 'porcelain' else l['card'], l['acc'])
+        o += ':root[data-skin=%s],.tile[data-v=%s]{%s}\n' % (k, k, v(l))
+        o += '@media (prefers-color-scheme:dark){:root[data-skin=%s]:not([data-theme=light]),:root:not([data-theme=light]) .tile[data-v=%s]{%s}}\n' % (k, k, v(d))
+        o += ':root[data-skin=%s][data-theme=dark],:root[data-theme=dark] .tile[data-v=%s]{%s}\n' % (k, k, v(d))
     return o
 
 # ---------- drawings: 1400 x 104, the middle 340 is what a phone shows; repeated parts are drawn once (<use>) ----------

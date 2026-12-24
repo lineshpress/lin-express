@@ -74,7 +74,9 @@ One look, the owner's pick after an eye test and samples: a station sign. The de
   (`lin-easy`). They are applied before the first paint. Text size is a `zoom` on the words, never on maps or the bar.
 - Searching opens a small popup under the field, never a full-screen menu; recent trips are always in view.
 - The map can always be dragged, pinched and tapped.
-- Themes (`lin-skin`, drawings `lin-pic`) live in `source/tools/themes.py`; "Original" is the default. They are in the gear and the first-time set-up. Station boards (`--sign`) stay dark in every
+- Themes (`lin-skin`, drawings `lin-pic`) live in `source/tools/themes.py`; "Original" is the default. They have their own page (gear → Themes) and are in the first-time set-up.
+  `lin-pic`: `bar` (default, in the 62 px bar), `tall`, `fold`, `banner`, `off`. Folding is `position:sticky` (`--E` in `looks.css`); never let a script move the page.
+  Settings that belong together get their own page: the gear must fit 390 x 740 without scrolling (`sign.js t2`) Station boards (`--sign`) stay dark in every
   theme; only the top bar has its own colour (`--head`). A new theme needs light and dark, a drawing, a name in `SETUI` and `LXSETS`, and `themes.js` ok.
 - Colours are variables, set only in the first two blocks of `looks.css` and in `themes.py`. Metro line colours come from the data (`lcss()`),
   and are lightened in dark (`lite()`); never theme them.
@@ -204,3 +206,8 @@ in January. New-station positions come from OpenStreetMap via QLever (`coords_os
 - **Station positions** marked `est` are guesses; `build_region.py` prints them. Exits and places skip them.
 - Big Wikidata queries time out: `wd_places.ask()` splits the area into quarters. A city whose download fails keeps its
   previous places (`compute()` falls back to `places_auto.json`).
+- A drawing can be in the page and still not show (a box of zero width). Test pictures by their pixels (`themes.js t3`), and text over pictures
+  by the contrast measured in a screenshot at several scroll points (`themes.js t6`).
+- A test that times out only in the full run is usually too many pages starting at once: measure (`one alone` against `twenty at once`), then let
+  at most four start together (`turn` in `sign.js`) or wait for the thing itself. Don't rerun and hope; don't take screenshots during a release.
+- "It failed before the change" counts only if the server was up: read the message of a failing test, not just the word FAIL.
