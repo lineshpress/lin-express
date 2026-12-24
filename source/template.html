@@ -275,8 +275,9 @@ document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest
 const thRow=`<div class="op3" role="group" aria-label="${T`Light or dark`}"><h3>${T`Light or dark`}</h3><div>${[['auto',T`Auto`],['light',T`Light`],['dark',T`Dark`]].map(([v,n])=>`<button type="button" data-th="${v}" aria-pressed="${v==='auto'}">${n}</button>`).join('')}</div></div>`;
 document.getElementById('sheet').innerHTML=`<div class="pt"><h2 id="sheeth">${T`Settings`}</h2><button type="button" data-done>${T`Done`}</button></div>${lgRow}${setRow('text')}<div class="op3"><button type="button" id="themesbtn" aria-haspopup="dialog"><span class="sw" aria-hidden="true"></span><span><b>${T`Themes`}</b><span class="now"></span></span><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button></div>${['corners','map','line'].map(setRow).join('')}<div class="op3"><p>${T`Easy view shows one step at a time in large text.`}</p><button type="button" class="easybtn" id="easybtn" aria-pressed="false">${T`Easy view: Off`}</button></div>`;
 // A setting that changes sizes moves nothing: neither the button that was tapped nor the page behind. At the top of a page its whole picture shows
-document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-set]');if(!b)return;const k=b.dataset.set,bx=b.closest('#sheet,#themes'),m=document.querySelector('main'),at=x=>x.getBoundingClientRect().top,y=at(m),q=at(b);
-  setSet(k,b.dataset.v);const d=at(m)-y,c=at(b)-q;if(d&&scrollY>0)scrollBy({top:d,behavior:'instant'});if(c&&bx&&(bx.scrollTop>0||k==='text'))bx.scrollTop+=c});
+document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-set]');if(!b)return;const k=b.dataset.set,sh=k==='text'&&b.closest('#sheet'),bx=b.closest('#sheet,#themes,#setup'),m=document.querySelector('main'),at=x=>x.getBoundingClientRect().top,y=at(m),q=at(b);
+  if(sh)sh.style.height=sh.offsetHeight+'px';setSet(k,b.dataset.v);const d=at(m)-y,c=at(b)-q;if(d&&scrollY>0)scrollBy({top:d,behavior:'instant'});if(c&&bx&&(bx.scrollTop>0||k==='text'))bx.scrollTop+=c;
+  const r=sh?at(b)-q:0;if(Math.abs(r)>1)sh.style.height=sh.offsetHeight+r*(getComputedStyle(veil).alignItems==='center'?2:1)+'px'});
 document.addEventListener('lin-set',e=>document.querySelectorAll(`[data-set=${e.detail.k}]`).forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===e.detail.v)));
 const veil=document.getElementById('veil');let setFrom=null;
 /* the themes: their own page, opened from the settings. Its top bar shows the picture the way it is chosen, and folds like the real one */
@@ -300,8 +301,8 @@ document.getElementById('themesbtn').onclick=openThemes;
 const stay=(el,out)=>el.addEventListener('keydown',e=>{if(e.isComposing)return;if(e.key==='Escape'){e.preventDefault();e.stopPropagation();out()}
   if(e.key==='Tab'){const f=[...el.querySelectorAll('button,input,textarea,a[href]')].filter(b=>b.offsetParent),i=f.indexOf(document.activeElement),n=i<0&&e.shiftKey?f.length-1:(i+(e.shiftKey?-1:1)+f.length)%f.length;e.preventDefault();f[n].focus()}});
 stay(themes,closeThemes);
-function openSettings(){setFrom=document.activeElement;veil.hidden=false;document.documentElement.classList.add('lock');document.getElementById('sheet').scrollTop=0;veil.querySelector('[data-done]').focus()}
-// Done sits where the gear is: a double tap on it must not open the settings
+function openSettings(){setFrom=document.activeElement;veil.hidden=false;document.documentElement.classList.add('lock');const s=document.getElementById('sheet');s.style.height='';s.scrollTop=0;veil.querySelector('[data-done]').focus()}
+// Done, and the × of the map, sit where the gear is: a double tap on them must not open the settings
 function restGear(){const g=document.getElementById('gear');g.style.pointerEvents='none';setTimeout(()=>{g.style.pointerEvents=''},350)}
 function closeSettings(){if(veil.hidden)return;veil.hidden=true;document.documentElement.classList.remove('lock');(setFrom&&setFrom.isConnected&&setFrom!==document.body?setFrom:document.getElementById('gear')).focus({preventScroll:true})}
 document.getElementById('gear').onclick=openSettings;veil.onclick=e=>{if(e.target===veil||e.target.closest('[data-done]'))closeSettings()};
@@ -735,7 +736,7 @@ let trip0=null,tripSt=null,eIdx=0,alts=[],altSel=0;
 function speak(t){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang=ZH?'zh-CN':'en-GB';u.rate=0.9;speechSynthesis.speak(u)}catch(e){}}
 function bindActs(root){bindStretch(root);root.querySelectorAll('[data-say]').forEach(b=>b.onclick=()=>speak(sayText(tripSt.steps[+b.dataset.say])));
   root.querySelectorAll('[data-staff]').forEach(b=>b.onclick=()=>staffCard(tripSt.steps[+b.dataset.staff]));
-  root.querySelectorAll('[data-guide]').forEach(b=>b.onclick=openGuide);
+  root.querySelectorAll('[data-guide]').forEach(b=>b.onclick=()=>openGuide());
   root.querySelectorAll('[data-staffdest]').forEach(b=>b.onclick=()=>staffCard(null));
   root.querySelectorAll('[data-share]').forEach(b=>b.onclick=shareTrip)}
 /* staff card */
@@ -761,7 +762,8 @@ function staffCard(step){
    <div class="zh2">谢谢！</div>${ZH?'':'<div class="en">Thank you!</div>'}</div></div>`;
   document.getElementById('ox').onclick=closeOvl;document.getElementById('ox').focus();
 }
-function closeOvl(){clearInterval(gTick);if(gRO)gRO.disconnect();document.getElementById('ovl').innerHTML='';try{speechSynthesis.cancel()}catch(e){}}
+let ovlBack=null;   // what was under the page that closes: the guide, under its staff card
+function closeOvl(){clearInterval(gTick);if(gRO)gRO.disconnect();document.getElementById('ovl').innerHTML='';try{speechSynthesis.cancel()}catch(e){}const b=ovlBack;ovlBack=null;if(b)b()}
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&document.getElementById('ovl').innerHTML){e.preventDefault();closeOvl()}});
 /* on-train guide */
 /* ---- the guide: one card for each ride and one for what is done between them. Swipe, or Next; nothing to press at a stop ---- */
@@ -815,7 +817,7 @@ function drawClock(){let say='';document.querySelectorAll('#gsw [data-clk]').for
   el.dataset.v=st;el.className='gclk on '+st;const B=el.querySelector('b'),S=el.querySelector('small');if(B.innerHTML!==b)B.innerHTML=b;if(S.innerHTML!==t)S.innerHTML=t;el.querySelector('i').style.width=Math.min(100,Math.max(2,gone/s.t*100))+'%'});
   const sr=document.getElementById('gsay');if(say&&sr)sr.innerHTML=say}
 // it opens at the ride whose clock runs (a few minutes after its end: at what comes next), or at the start
-function openGuide(){gC=guideCards();let r=gC.findIndex(c=>clockOn(c.s));if(r>=0&&gC[r+1]&&(Date.now()-clock.t)/60000>gC[r].s.t+5)r++;gAt=Math.max(0,r);drawGuide();document.getElementById('ox').focus({preventScroll:true})}
+function openGuide(at=-1){gC=guideCards();let r=gC.findIndex(c=>clockOn(c.s));if(r>=0&&gC[r+1]&&(Date.now()-clock.t)/60000>gC[r].s.t+5)r++;gAt=gC[at]?at:Math.max(0,r);drawGuide();document.getElementById('ox').focus({preventScroll:true})}
 function drawGuide(){const o=document.getElementById('ovl'),n=tripSt.steps.length;
   const tabs=gC.map((c,i)=>{const s=c.s,L=isRide(s)?LN[s.line]:null;return `<button type="button" data-gt="${i}" style="${L?lcss(L.color):'--c:var(--plate);--on:var(--platei)'}" aria-label="${L?esc(lnm(L)):s.k==='arrive'?T`Exit`:esc(sayText(s))}">${L?lineIc(L,22)||esc(short(L)):s.k==='arrive'?T`Exit`:ic('pin',20)}</button>`}).join('');
   o.innerHTML=`<div class="ovl guide" role="dialog" aria-modal="true" aria-label="${T`Guide`}"><div class="gbar"><button type="button" class="ib" id="ox" aria-label="${T`Close the guide`}">${ic('x')}</button><div class="gtabs">${tabs}</div></div><p class="sr" id="gsay" aria-live="assertive"></p>
@@ -832,7 +834,7 @@ function drawGuide(){const o=document.getElementById('ovl'),n=tripSt.steps.lengt
   gRO=new ResizeObserver(()=>{if(sw.clientWidth!==W){W=sw.clientWidth;aim=-1;go(gAt)}});gRO.observe(sw);
   const to=i=>{aim=Math.abs(sw.scrollLeft/W-i)<.02?-1:i;go(i,true)};
   bindActs(o);sw.querySelectorAll('[data-say]').forEach(b=>b.onclick=()=>{const c=gC.find(x=>x.j===+b.dataset.say);speak((c.ch?sayText(c.ch)+' ':'')+sayText(c.s))});
-  sw.querySelectorAll('[data-staff]').forEach(b=>{const f=b.onclick;b.onclick=()=>{clearInterval(gTick);gRO.disconnect();f()}});
+  sw.querySelectorAll('[data-staff]').forEach(b=>{const f=b.onclick;b.onclick=()=>{const at=gAt;clearInterval(gTick);gRO.disconnect();f();ovlBack=()=>openGuide(at)}});
   o.querySelectorAll('[data-gt]').forEach(b=>b.onclick=()=>to(+b.dataset.gt));gb.onclick=()=>to(Math.max(0,gAt-1));gn.onclick=()=>gAt+1<gC.length?to(gAt+1):closeOvl();document.getElementById('ox').onclick=closeOvl;
   drawClock();go(gAt);clearInterval(gTick);gTick=setInterval(()=>{if(!document.getElementById('gsw')){clearInterval(gTick);return}if(clock)drawClock()},1000)}
 /* ---------- results ---------- */
@@ -995,15 +997,16 @@ async function addMaps(p,on){const x=!NOMAP&&PKX.cities[p.id];if(!x||!x.map)retu
 const pkKB=id=>{const x=PKX.cities[id]||PKX.rail[id]||{};return x.kb||1};   // kb already includes the map when maps are saved (see NOMAP above)
 function dlBar(msg,pct,err){let b=document.getElementById('dlbar');if(!b){b=document.createElement('div');b.id='dlbar';b.className='updbar dlbar';b.setAttribute('role','status');b.setAttribute('aria-live','polite');document.body.appendChild(b)}
   b.classList.toggle('err',!!err);b.innerHTML=`<span class="spin" aria-hidden="true"></span><span>${esc(msg)}</span>${pct!=null?`<span class="pct">${pct}%</span>`:''}`;b.hidden=false;clearTimeout(b.t);if(err)b.t=setTimeout(()=>b.hidden=true,5000)}
+let packing=false;   // a download is running
 async function getPacks(ids,ctx,stEl,btns,src){ids=[...new Set(ids)].filter(id=>PKX.cities[id]||PKX.rail[id]);if(!ids.length)return true;
   (btns||[]).forEach(b=>b.disabled=true);const lab=src&&src.textContent;if(src){src.classList.add('busy');src.setAttribute('aria-busy','true')}
   const total=ids.reduce((t,id)=>t+pkKB(id),0)*1024;let got=0,msg='',last=-1;
   const show=()=>{const pct=Math.min(99,Math.floor(got*100/total));if(pct===last)return;last=pct;if(src){src.textContent=T`Downloading… ${pct}%`;src.style.setProperty('--p',pct+'%')}dlBar(msg,pct);if(stEl)stEl.textContent=msg+' '+pct+'%'};
-  try{for(const [i,id] of ids.entries()){msg=ids.length>1?T`Downloading ${pkName(id)} (${i+1} of ${ids.length})…`:T`Downloading ${pkName(id)}…`;last=-1;show();
+  packing=true;try{for(const [i,id] of ids.entries()){msg=ids.length>1?T`Downloading ${pkName(id)} (${i+1} of ${ids.length})…`:T`Downloading ${pkName(id)}…`;last=-1;show();
       const before=got;await IDB.put(await fetchPack(id,n=>{got+=n;show()}));got=Math.max(got,before+pkKB(id)*1024*0.98);show()}
     try{sessionStorage.setItem('lin-nointro','1');sessionStorage.setItem('lin-after',JSON.stringify({...(ctx||{}),got:ids}))}catch(e){}
     msg=T`Downloaded. Opening…`;if(src){src.textContent='✓ '+T`Downloaded`;src.style.setProperty('--p','100%')}dlBar(msg,100);if(stEl)stEl.textContent=msg;location.reload();return true}
-  catch(e){const m=navigator.onLine===false?T`You are offline. Connect to the internet and try again.`:T`The download did not work. Check your connection and try again.`;
+  catch(e){packing=false;const m=navigator.onLine===false?T`You are offline. Connect to the internet and try again.`:T`The download did not work. Check your connection and try again.`;
     if(stEl)stEl.textContent=m;dlBar(m,null,true);(btns||[]).forEach(b=>b.disabled=false);if(src){src.textContent=lab;src.classList.remove('busy');src.style.removeProperty('--p');src.removeAttribute('aria-busy')}return false}}
 function provCities(pv){return Object.keys(PKX.cities).filter(k=>PKX.cities[k].prov===pv).sort((a,b)=>PKX.cities[a].en.localeCompare(PKX.cities[b].en))}
 function openGet(c,ctx){const o=document.getElementById('ovl'),m=c&&PKX.cities[c],R0=PKX.rail.CNR;
@@ -1205,9 +1208,11 @@ function openSetup(){const h=document.documentElement,el=document.getElementById
   h.dataset.setup='1';el.scrollTop=0;
   el.querySelector('#sugo').onclick=async()=>{try{localStorage.setItem('lin-setup','1')}catch(e){}
     const ids=pickedRegions(el.querySelector('#suregions')),go=el.querySelector('#sugo');if(ids.length){go.disabled=true;go.textContent=T`Downloading…`;if(await getPacks(ids,{},el.querySelector('#sust')))return;go.disabled=false;go.textContent=T`Start using Lin Express`;toast(T`Download failed: add regions later in Help → Downloads`)}
-    delete h.dataset.setup;el.innerHTML='';window.scrollTo(0,0);
+    if(!h.dataset.setup)return;closeSetup();window.scrollTo(0,0);
     const k=curIntro(),rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;if(k!=='none'&&!rm&&window.LXintro)window.LXintro(k)}}
-document.getElementById('resetup').onclick=openSetup;document.getElementById('opset').onclick=openSettings;
+let suAgain=false;   // opened again from Help: Back closes it. The first time Back leaves the app
+function closeSetup(){suAgain=false;delete document.documentElement.dataset.setup;document.getElementById('setup').innerHTML=''}
+document.getElementById('resetup').onclick=()=>{suAgain=true;openSetup()};document.getElementById('opset').onclick=openSettings;
 if(document.documentElement.dataset.setup)openSetup();
 /* ---------- persistence ---------- */
 let recent=[];
@@ -1269,8 +1274,11 @@ function setVB(v){
   // names: the most important first; one that would cover another stays hidden
   const fs=px*12,placed=[],box=(x,y,n,f)=>[x-px*2,y-f,x+n*f+px*2,y+f*0.3],hit=b=>{for(const q of placed)if(b[0]<q[2]&&b[2]>q[0]&&b[1]<q[3]&&b[3]>q[1])return true;return false};
   for(const r of btnR)placed.push([x+r[0]*px,y+r[1]*px,x+r[2]*px,y+r[3]*px]);const said=new Set();
-  routeG.querySelectorAll('text').forEach(t=>{const n=wide(t.textContent),X=+t.dataset.x,Y=+t.getAttribute('y'),f=px*13;let b=box(X+px*8,Y,n,f),l=false;if(hit(b)){const c=box(X-px*8-n*f,Y,n,f);if(c[0]>x&&!hit(c)){b=c;l=true}}
-    t.setAttribute('x',l?X-px*8:X+px*8);t.setAttribute('text-anchor',l?'end':'start');if(said.has(t.textContent)||hit(b))t.classList.add('hid');else{t.classList.remove('hid');placed.push(b);said.add(t.textContent)}});
+  // on the trip: to the right of the ring, else to the left. Start and destination always show: also above or below, or only in Chinese
+  const mid=(X,Y)=>X>x&&X<x+w&&Y>y&&Y<y+h,spots=(s,X,Y,f)=>{const n=wide(s)*f;return [[X+px*8,Y+px*4,'start',0],[X-px*8,Y+px*4,'end',n],[X,Y-px*12,'middle',n/2],[X,Y+px*21,'middle',n/2]].map(([a,b,at,d])=>({s,a,b,at,q:box(a-d,b,wide(s),f)}))};
+  routeG.querySelectorAll('text').forEach(t=>{const X=+t.dataset.x,Y=+t.dataset.y,f=px*13,all=t.dataset.n,key=all.replace('站 ',' '),end='end' in t.dataset,L=spots(all,X,Y,f),free=o=>!hit(o.q)&&(!mid(X,Y)||o.q[0]>=x&&o.q[2]<=x+w);
+    const o=said.has(key)?null:end?[...L,...spots(t.dataset.z,X,Y,f)].find(free)||L.find(o=>!hit(o.q))||L[0]:L.slice(0,2).find(free)||(hit(L[0].q)?null:L[0]);
+    t.classList.toggle('hid',!o);if(!o)return;if(t.textContent!==o.s)t.textContent=o.s;t.setAttribute('x',o.a);t.setAttribute('y',o.b);t.setAttribute('text-anchor',o.at);placed.push(o.q);said.add(key)});
   routeG.querySelectorAll('circle').forEach(c=>{const x=+c.getAttribute('cx'),y=+c.getAttribute('cy'),r=+c.getAttribute('r');placed.push([x-r,y-r,x+r,y+r])});
   for(const o of far?NET.far:NET.near){if((far&&!o.rail)||o.x>x+w||o.y<y||o.y>y+h+fs||o.x<x-w*0.6){show(o,false);continue}
     const f=o.major?fs*1.05:fs,b=box(o.x,o.y,o.n,f);if(hit(b)){show(o,false);continue}
@@ -1279,7 +1287,7 @@ function setVB(v){
 /* where the map sits. data-mp on .plan: behind | top | end (the Map setting), side (screens over 900px), off (Easy view, or no trip to show).
    Behind: the map reaches from under the form to under the sheet, and mapPad says how much of it is covered, so a trip is fitted in the part you see. */
 const planE=document.querySelector('.plan'),formE=document.getElementById('f'),mapCol=document.getElementById('mapcol'),resE=document.getElementById('res'),hE=document.documentElement;
-const wideM=window.matchMedia?matchMedia('(min-width:901px),(min-width:700px) and (max-height:480px)'):{matches:false};
+const wideM=window.matchMedia?matchMedia('(min-width:901px),(min-width:700px) and (max-height:480px)'):{matches:false},bigM=window.matchMedia?matchMedia('(min-width:901px) and (min-height:481px)'):{matches:false};   // bigM: a computer or tablet, where the map beside the trip is the big one
 let mapPad={top:0,bottom:0},was=null,fitR=null,tripR=null;   // was: size and pads at the last draw; fitR: what is fitted now (null once the user moved it); tripR: the whole trip
 const isFull=()=>hE.classList.contains('mapfull');
 function placeMap(){place0();const w=wrapM.getBoundingClientRect();btnR=['#mapfull','.zoom'].map(q=>wrapM.querySelector(q).getBoundingClientRect()).filter(r=>r.width).map(r=>[r.left-w.left-4,r.top-w.top-4,r.right-w.left+4,r.bottom-w.top+4])}
@@ -1364,7 +1372,7 @@ function highlight(legs,keep){
     const show=isRail(L)?[lg.idx[0],lg.idx[lg.idx.length-1]]:lg.idx;
     for(const i of show){const [x,y]=P(ST[L.st[i]]);h+=`<circle cx="${x}" cy="${y}" data-r="3.2" fill="var(--card)" class="mc" style="${lcss(L.color)}" stroke="var(--l)" data-w="1.6"/>`}}
   const ends=new Set([sel.from,sel.to].filter(Boolean));legs.forEach(lg=>{if(lg.line===undefined){ends.add(lg.from);ends.add(lg.to)}else{const L=LN[lg.line];ends.add(L.st[lg.idx[0]]);ends.add(L.st[lg.idx[lg.idx.length-1]])}});
-  for(const id of ends){const t=ST[id],[x,y]=P(t);h+=`<text class="lbl major" data-x="${x}" data-y="${y}" data-rt="1">${esc(t.zh)} ${esc(t.en)}</text>`}
+  for(const id of ends){const t=ST[id],[x,y]=P(t);h+=`<text class="lbl major" data-x="${x}" data-y="${y}" data-rt="1" data-n="${esc(t.zh)} ${esc(t.en)}" data-z="${esc(t.zh)}"${ids.includes(id)?' data-end':''}>${esc(t.zh)} ${esc(t.en)}</text>`}
   routeG.innerHTML=h;markEnds(ids,true);
   const xs=pts.map(p=>p[0]),ys=pts.map(p=>p[1]);tripR=[Math.min(...xs),Math.min(...ys),Math.max(...xs),Math.max(...ys)];
   if(keep)return setVB(vb);
@@ -1424,8 +1432,8 @@ function tripCity(id){const c=(ST[id]||{}).city;if(!c||!OMI[c]&&!CM[c])return;if
 function setArea(a,quiet){mapArea=a;pressArea();closePop();fitBox(areaBox(a))}
 cityPick(document.querySelector('.citysel'),AREAS,()=>mapArea,setArea);
 document.getElementById('zin').onclick=()=>zoomMid(0.6);document.getElementById('zout').onclick=()=>zoomMid(1.6);
-document.getElementById('zfit').onclick=()=>{closePop();fitTrip()};document.getElementById('mapfull').onclick=()=>fullMap(true);document.getElementById('mapx').onclick=()=>fullMap(false);
-document.addEventListener('lin-set',mapSync);if(wideM.addEventListener)wideM.addEventListener('change',()=>{if(isFull())fullMap(false);mapSync()});
+document.getElementById('zfit').onclick=()=>{closePop();fitTrip()};document.getElementById('mapfull').onclick=()=>fullMap(true);document.getElementById('mapx').onclick=()=>{restGear();fullMap(false)};
+document.addEventListener('lin-set',mapSync);if(wideM.addEventListener)wideM.addEventListener('change',()=>{if(isFull()&&bigM.matches)fullMap(false);mapSync()});
 const mapRO=new ResizeObserver(mapSync);mapRO.observe(wrapM);mapRO.observe(formE);
 /* ---------- lines tab ---------- */
 const LCITIES=[['GZ','Guangzhou','广州'],['FS','Foshan','佛山'],['SZ','Shenzhen','深圳'],['DG','Dongguan','东莞'],['HK','Hong Kong','香港'],['MO','Macau','澳門'],['R','Trains','火车']];
@@ -1562,14 +1570,14 @@ function newsStart(){let saw,go;try{saw=localStorage.getItem('lin-news');go=sess
   nline.querySelector('[data-pop]').onclick=()=>newsPop(un);nline.querySelector('.x').onclick=()=>{nline.hidden=true};
   const off=()=>{if(nline.contains(document.activeElement)&&document.activeElement.matches(':focus-visible'))setTimeout(off,15000);else nline.hidden=true};setTimeout(off,15000)}
 // from under a trip: about that trip. From Help the trip is only offered: it may be the example, or yesterday's
-function openFb(trip){if(fb.s&&Date.now()-fb.s>6e5){fb.t='';fb.s=0;fbSave()}if(trip||!fb.t)fb.trip=!!trip;if(trip&&(!fb.t||fb.s))fb.k=0;openPage({k:'fb'})}
+function openFb(trip){if(trip||!fb.t)fb.trip=!!trip;if(trip&&(!fb.t||fb.s))fb.k=0;openPage({k:'fb'})}
 /* feedback: the app sends nothing by itself. It writes the message, shows all of it, and opens the mail app with it, addressed to the owner (or copies it).
    The draft stays on the phone (lin-draft). The address is put together here so that programs collecting addresses don't find it as text. */
 const FBTO=['ray.lim0406','gmail.com'].join('@');
 const FBK=[[T`A problem`,T`What happened, and what did you expect?`],[T`An idea`,T`What would make the app better?`],[T`Other`,T`Anything you like`]],
   wrongHTML=()=>`<button type="button" class="linkbtn wrong" data-wrong>${T`Something wrong with this trip?`}</button>`;
 let fb={k:0,t:'',trip:false,app:true};
-try{const o=JSON.parse(localStorage.getItem('lin-draft')||'null');if(o&&typeof o.t==='string'&&!(o.s&&Date.now()-o.s>6e5))fb={...fb,t:o.t.slice(0,2000),k:FBK[o.k]?o.k:0,s:o.s||0}}catch(e){}
+try{const o=JSON.parse(localStorage.getItem('lin-draft')||'null');if(o&&typeof o.t==='string')fb={...fb,t:o.t.slice(0,2000),k:FBK[o.k]?o.k:0,s:o.s||0}}catch(e){}
 const fbSave=()=>{try{fb.t?localStorage.setItem('lin-draft',JSON.stringify({t:fb.t,k:fb.k,s:fb.s||0})):localStorage.removeItem('lin-draft')}catch(e){}};
 function fbTrip(){const a=ST[sel.from],b=ST[sel.to];if(!a||!b||a===b)return '';const tr=alts[altSel],w=whenMode!=='now'&&whenT?(whenMode==='dep'?T`leave at ${whenT}`:T`arrive by ${whenT}`):'';
   return `${a.en} ${a.zh} → ${b.en} ${b.zh}\n`+[mode==='few'?T`Fewer changes`:T`Fastest`,w,tr?T`About ${fmt(tr.t)}`:T`No route found`,''].filter(Boolean).join(' · ')+(tr?'\n'+tr.legs.filter(l=>l.line).map(l=>lnm(LN[l.line])).join(' → '):'')}
@@ -1578,40 +1586,43 @@ function fbApp(){const u=navigator.userAgent,p=/iPhone/.test(u)?'iPhone':/iPad/.
 function fbText(){const t=fbTrip();return `${T`Lin Express feedback: ${FBK[fb.k][0]}`}\n\n${fb.t.trim()||'…'}`+(t&&fb.trip?`\n\n${t}`:'')+(fb.app?`${t&&fb.trip?'\n':'\n\n'}${fbApp()}`:'')}
 function fbHTML(){const t=fbTrip(),ck=(id,on,h,d)=>`<label class="ck"><input type="checkbox" id="${id}"${on?' checked':''}><span><b>${h}</b><small>${esc(d)}</small></span></label>`;
   return `<div class="in fb"><h3>${T`What is it about?`}</h3><div class="kd" role="group" aria-label="${T`What is it about?`}">${FBK.map((k,i)=>`<button type="button" data-fk="${i}" aria-pressed="${i===fb.k}">${k[0]}</button>`).join('')}</div>
-  <h3><label for="ftext">${T`In your own words`}</label></h3><textarea id="ftext" maxlength="2000" placeholder="${FBK[fb.k][1]}">${esc(fb.t)}</textarea>
+  <h3><label for="ftext">${T`In your own words`}</label></h3><textarea id="ftext" maxlength="2000" placeholder="${FBK[fb.k][1]}">${esc(fb.t)}</textarea><button type="button" class="linkbtn" id="fnew" hidden>${T`Already sent? Start a new message`}</button>
   <h3>${T`Add to the message`}</h3>${t?ck('ftrip',fb.trip,T`Your trip`,t.split('\n')[0]):''}${ck('fapp',fb.app,T`App and phone`,fbApp())}
   <h3>${T`Your message`}</h3><p class="pv" id="fmsg"></p>
   <div class="ft"><a class="btn go" id="fsend">${T`Send by email`}</a><button type="button" class="btn ghost" id="fcopy">${T`Copy the message`}</button></div>
   <p class="why">${T`This opens your mail app with the message ready, addressed to ${FBTO}. Press Send there. No mail app? Copy the message and send it to that address any way you like. Nothing is sent by itself, and your words stay here until you send them.`}</p></div>`}
 // the first line is the subject, the rest is the text
-const fbMail=()=>{const [h,...r]=fbText().split('\n');return `mailto:${FBTO}?subject=${encodeURIComponent(h)}&body=${encodeURIComponent(r.join('\n').trim().replace(/\n/g,'\r\n'))}`};
-const fbMsg=()=>{const e=document.getElementById('fmsg');if(!e)return;e.textContent=fbText();document.getElementById('fsend').href=fbMail()};
-async function fbCopy(){try{await navigator.clipboard.writeText(fbText());fb.s=Date.now();fbSave();toast(T`Copied. Send it to ${FBTO}`)}catch(e){getSelection().selectAllChildren(document.getElementById('fmsg'));toast(T`Press and hold the message to copy it`)}}
+const enc=s=>encodeURIComponent([...s].filter(c=>c.length>1||c<'\ud800'||c>'\udfff').join(''));   // half an emoji would stop it
+const fbMail=()=>{const [h,...r]=fbText().split('\n');return `mailto:${FBTO}?subject=${enc(h)}&body=${enc(r.join('\n').trim().replace(/\n/g,'\r\n'))}`};
+const fbMsg=()=>{const e=document.getElementById('fmsg');if(!e)return;e.textContent=fbText();document.getElementById('fsend').href=fbMail();document.getElementById('fnew').hidden=!(fb.s&&fb.t.trim())};   // fb.s: Send or Copy was tapped. Whether it was sent, the app can't know
+async function fbCopy(){try{await navigator.clipboard.writeText(fbText());fb.s=Date.now();fbSave();fbMsg();toast(T`Copied. Send it to ${FBTO}`)}catch(e){getSelection().selectAllChildren(document.getElementById('fmsg'));toast(T`Press and hold the message to copy it`)}}
 npage.addEventListener('input',e=>{const i=e.target.id;if(i==='ftext'){fb.t=e.target.value;fb.s=0;fbSave()}else if(i==='ftrip')fb.trip=e.target.checked;else if(i==='fapp')fb.app=e.target.checked;fbMsg()});
 npage.addEventListener('click',e=>{const k=e.target.closest('[data-fk]'),ta=document.getElementById('ftext');
   if(k){fb.k=+k.dataset.fk;fbSave();npage.querySelectorAll('[data-fk]').forEach(b=>b.setAttribute('aria-pressed',b===k));ta.placeholder=FBK[fb.k][1];fbMsg();return}
+  if(e.target.closest('#fnew')){fb.t=ta.value='';fb.s=0;fbSave();fbMsg();ta.focus();return}
   const s=e.target.closest('#fsend');if(!s&&!e.target.closest('#fcopy'))return;
   if(!fb.t.trim()){e.preventDefault();ta.focus();toast(T`Write a few words first`);return}
   if(!s)return fbCopy();
-  fb.s=Date.now();fbSave()});   // the link itself opens the mail app
+  fb.s=Date.now();fbSave();fbMsg()});   // the link itself opens the mail app
 resE.addEventListener('click',e=>{if(e.target.closest('[data-wrong]'))openFb(true)});
 document.querySelectorAll('.hback').forEach(b=>b.onclick=()=>openHelp(null));
 document.getElementById('aboutbtn').onclick=()=>{switchTab('help');openHelp('about')};
 window.addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(tabs.includes(h))switchTab(h)});
 /* Back on Android: closes what is open on top, the way its × does, instead of leaving the app. While something is open one CloseWatcher waits for
    Back; browsers without it (Safari) work as before. On a touch screen a Help page and another tab count too: Back leads to Route, and from there out. */
-const touchM=matchMedia('(pointer:coarse)'),hmenuE=document.getElementById('hmenu'),
-  LAYERS=[[()=>cpop,()=>closeCity(true)],[()=>pop,closePop],[()=>!npop.hidden,closeNewsPop],[()=>!themes.hidden,closeThemes],[()=>!npage.hidden,backPage],[()=>document.getElementById('ovl').firstChild,closeOvl],
+const onPhone=()=>matchMedia('(pointer:coarse)').matches||/Android/.test(navigator.userAgent),hmenuE=document.getElementById('hmenu'),
+  LAYERS=[[()=>suAgain,closeSetup],[()=>cpop,()=>closeCity(true)],[()=>pop,closePop],[()=>!npop.hidden,closeNewsPop],[()=>!themes.hidden,closeThemes],[()=>!npage.hidden,backPage],[()=>document.getElementById('ovl').firstChild,closeOvl],
     [()=>!veil.hidden,closeSettings],[()=>edit,()=>closeField()],[isFull,()=>fullMap(false)]],
-  BACKTO=[[()=>touchM.matches&&curTab==='help'&&hmenuE.hidden,()=>openHelp(null)],[()=>touchM.matches&&curTab!=='route',()=>switchTab('route')]],
+  BACKTO=[[()=>onPhone()&&curTab==='help'&&hmenuE.hidden,()=>openHelp(null)],[()=>onPhone()&&curTab!=='route',()=>switchTab('route')]],
   anyOpen=()=>LAYERS.some(l=>l[0]());
-// a line opened while the app was in the background: start again with it, unless something is open or being typed
-document.addEventListener('visibilitychange',()=>{if(document.visibilityState!=='visible'||Date.now()<turnAt||anyOpen()||/^(INPUT|TEXTAREA)$/.test(document.activeElement.tagName))return;
+// a line opened while the app was in the background: start again with it, unless that would lose something: a page, a ride, a download, a choice
+const inUse=()=>anyOpen()||packing||hE.dataset.setup||whenMode!=='now'||altSel>0||clock&&tripSt&&guideCards().some(c=>clockOn(c.s))||/^(INPUT|TEXTAREA)$/.test(document.activeElement.tagName);
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState!=='visible'||Date.now()<turnAt||inUse())return;
   try{sessionStorage.setItem('lin-nointro','1')}catch(e){}location.reload()});
 if(window.CloseWatcher){let cw=null;const L=[...LAYERS,...BACKTO],sync=()=>{const on=L.some(l=>l[0]());
     if(on&&!cw){cw=new CloseWatcher();cw.onclose=()=>{cw=null;const l=L.find(l=>l[0]());if(l)l[1]();sync()}}else if(!on&&cw){cw.destroy();cw=null}},
     mo=new MutationObserver(sync),at=(e,o)=>mo.observe(e,o),hid={attributes:true,attributeFilter:['hidden']},cls={attributes:true,attributeFilter:['class']};
-  at(document.body,{childList:true});at(document.getElementById('ovl'),{childList:true});at(hE,cls);at(formE,{...cls,subtree:true});at(document.querySelector('nav'),{attributes:true,attributeFilter:['aria-selected'],subtree:true});
+  at(document.body,{childList:true});at(document.getElementById('ovl'),{childList:true});at(hE,{attributes:true,attributeFilter:['class','data-setup']});at(formE,{...cls,subtree:true});at(document.querySelector('nav'),{attributes:true,attributeFilter:['aria-selected'],subtree:true});
   for(const e of [veil,themes,npage,npop,hmenuE])at(e,hid)}
 /* ---------- boot ---------- */
 let saved={};try{saved=JSON.parse(localStorage.getItem('gzsz-metro')||'{}')||{}}catch(e){}
@@ -1644,7 +1655,7 @@ if(navigator.onLine!==false){const old=Object.values(HAVE).filter(p=>{const x=PK
   document.getElementById('stayclear').onclick=()=>{staySet('');si.value='';toast(T`Cleared`);sv()}}
 setTimeout(loadNotices,0);window.addEventListener('online',loadNotices);
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&Date.now()-nLast>60000)loadNotices()});setInterval(loadNotices,30*60000);
-window.LX={luggageAt,metroSign,stationPop:id=>openStationAction(ST[id]),nextNews:l=>openPage({k:'next',l}),exTxt,fareShort,lite,SETS,getSet,setSet,pick,stepExits,luggageHTML,amapURL,appleURL,pickupLine,stayGet,staySet,stretchHTML,liveNotices,routeTouch,noticesFor,stepNotices,noticeHTML,get NOTES(){return NOTES},search,trip,trips,ST,LN,G,stepsOf,fareText,viaText,D,PLACES,EXITS,placeExit,timeline,svcWarn,HAVE,PKX,IDB,OM};
+window.LX={getPacks,luggageAt,metroSign,stationPop:id=>openStationAction(ST[id]),nextNews:l=>openPage({k:'next',l}),exTxt,fareShort,lite,SETS,getSet,setSet,pick,stepExits,luggageHTML,amapURL,appleURL,pickupLine,stayGet,staySet,stretchHTML,liveNotices,routeTouch,noticesFor,stepNotices,noticeHTML,get NOTES(){return NOTES},search,trip,trips,ST,LN,G,stepsOf,fareText,viaText,D,PLACES,EXITS,placeExit,timeline,svcWarn,HAVE,PKX,IDB,OM};
 })();
 </script>
 <div class="updbar" id="updbar" hidden><span>A new version of Lin Express is ready.</span><button type="button" class="btn ln2" id="updnews" hidden>What’s new</button><button type="button" class="btn" id="updgo">Update</button></div>

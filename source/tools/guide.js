@@ -104,7 +104,7 @@ P.g3=async t=>{
   const fit=p=>p.evaluate(()=>{const m=document.getElementById('map'),[vx,vy,vw,vh]=m.getAttribute('viewBox').split(' ').map(Number),px=vw/m.clientWidth,far=m.classList.contains('far'),fs=px*12,placed=[],n=(e,a)=>+e.getAttribute(a);
     const box=(x,y,t,f)=>{let w=0;for(const ch of t)w+=ch.charCodeAt(0)>0x2e80?f:f*.56;return [x-px*2,y-f,x+w+px*2,y+f*.3]},hit=b=>placed.some(q=>b[0]<q[2]&&b[2]>q[0]&&b[1]<q[3]&&b[3]>q[1]);
     const w=document.getElementById('mapwrap').getBoundingClientRect();for(const e of document.querySelectorAll('#mapfull,#mapwrap .zoom')){const r=e.getBoundingClientRect();if(r.width)placed.push([vx+(r.left-w.left-4)*px,vy+(r.top-w.top-4)*px,vx+(r.right-w.left+4)*px,vy+(r.bottom-w.top+4)*px])}
-    for(const t of m.querySelectorAll('g#route text:not(.hid)')){const b=box(n(t,'x'),n(t,'y'),t.textContent,px*13),l=t.getAttribute('text-anchor')==='end'?b[2]-b[0]-px*4:0;placed.push([b[0]-l,b[1],b[2]-l,b[3]])}
+    for(const t of m.querySelectorAll('g#route text:not(.hid)')){const b=box(n(t,'x'),n(t,'y'),t.textContent,px*13),l=(b[2]-b[0]-px*4)*({end:1,middle:.5}[t.getAttribute('text-anchor')]||0);placed.push([b[0]-l,b[1],b[2]-l,b[3]])}
     for(const c of m.querySelectorAll('g#route circle')){const x=n(c,'cx'),y=n(c,'cy'),r=n(c,'r');placed.push([x-r,y-r,x+r,y+r])}
     const C=(t,c)=>t.classList.contains(c),rank=t=>(C(t,'r')?(far?4:1):0)+(C(t,'major')?2:0),out=[];
     for(const t of [...m.querySelectorAll('#net text.lbl')].sort((a,b)=>rank(b)-rank(a))){const x=n(t,'x'),y=n(t,'y');if((far&&C(t,'m'))||x>vx+vw||y<vy||y>vy+vh+fs||x<vx-vw*.6)continue;const b=box(x,y,t.textContent,C(t,'major')?fs*1.05:fs);if(!hit(b)){placed.push(b);if(x<vx+vw)out.push(t.textContent)}}return out.sort()});

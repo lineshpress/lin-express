@@ -240,5 +240,9 @@ in January. New-station positions come from OpenStreetMap via QLever (`coords_os
   at most four start together (`turn` in `sign.js`) or wait for the thing itself. Don't rerun and hope; don't take screenshots during a release.
 - `p.click()` in Playwright can scroll the page to the top by itself before it clicks. To test that the page stays put, tap: `p.touchscreen.tap(x,y)`.
 - `#route` is the Route page AND the trip drawn on the map: in a test write `#map #route`.
+- `elementFromPoint` skips what is `inert`, but people still see it: a map drawn under the form passed as "on top". Take `inert` off first, and look at the picture.
+- A `position:sticky` box traps the `z-index` of what is inside it. The full-screen map needs its column `static`.
+- The app can't know whether a mail was sent: never delete the person's words because a button was tapped.
+- Test at the owner's phone size too (412 x 891): the settings sheet is shorter than the screen there, and only there it moved.
 - A timer that outlives a page writes into nothing: check `isConnected` (closing the guide within 0.2 s crashed it).
 - "It failed before the change" counts only if the server was up: read the message of a failing test, not just the word FAIL.
