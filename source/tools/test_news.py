@@ -3,6 +3,7 @@ import copy, json, os, subprocess, sys, tempfile
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import news
 L = news.load(); assert news.check(L) == [], news.check(L)
+L = [r for r in L if r['v'] in ('1.0', '')]                                # the rest is about the rules, not about what is newest today
 def bad(change, word):
     x = copy.deepcopy(L); change(x); e = news.check(x); assert any(word in s for s in e), (word, e)
 bad(lambda x: x[0].update(v='1'), 'name'); bad(lambda x: x[0].update(v='1.0.0.1'), 'name')
@@ -14,13 +15,14 @@ bad(lambda x: x[0]['title'].__setitem__(1, 'Six themes'), 'Chinese'); bad(lambda
 bad(lambda x: x[0]['cards'][0].update(go='nowhere'), 'go'); bad(lambda x: x[0]['cards'][0].update(pic='nothing'), 'picture')
 bad(lambda x: x[0]['items'].append(['odd', ['a', '甲']]), 'tag')
 assert news.key('1.10') > news.key('1.9.9') > news.key('1.9') > news.key('0')
-# ship: a changed app needs a new name
+# ship: a changed app needs a new name (against the real list, whatever is on top)
+R = news.load()
 d = tempfile.mkdtemp(); live, sw, here = (os.path.join(d, n) for n in ('news.json', 'live-sw.js', 'sw.js'))
 def named(l, a, b):
     json.dump(l, open(live, 'w')); open(sw, 'w').write("const V='lin-express-%s';" % a); open(here, 'w').write("const V='lin-express-%s';" % b)
     r = subprocess.run([sys.executable, news.__file__, '--named', live, sw, here], capture_output=True, text=True); return r.returncode, r.stdout
 assert named([], 'aaaaaaaaaa', 'bbbbbbbbbb')[0] == 0                       # the first named one
-assert named(L, 'aaaaaaaaaa', 'aaaaaaaaaa')[0] == 0                        # nothing changed
-assert named(L, 'aaaaaaaaaa', 'bbbbbbbbbb')[0] == 1                        # changed, same name
-assert named([dict(L[0], v='1.2')] + L, 'aaaaaaaaaa', 'bbbbbbbbbb')[0] == 1  # older than the live one
+assert named(R, 'aaaaaaaaaa', 'aaaaaaaaaa')[0] == 0                        # nothing changed
+assert named(R, 'aaaaaaaaaa', 'bbbbbbbbbb')[0] == 1                        # changed, same name
+assert named([dict(L[0], v='99.0')] + R, 'aaaaaaaaaa', 'bbbbbbbbbb')[0] == 1  # older than the live one
 print('ok')

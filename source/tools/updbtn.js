@@ -46,4 +46,8 @@ const bad=[],ok=(c,m)=>{console.log((c?'✓ ':'✗ ')+m);if(!c)bad.push(m)};
  publish('abc0000006',{add:big('92.0')});await fetchNew(true);await p.waitForTimeout(800);await p.goto('about:blank');await p.goto('http://localhost:8765/');await p.waitForFunction(()=>window.LX,null,{timeout:30000});ok(await appv()==='abc0000006'&&await seen('#ncard')&&!await seen('#npage')&&/Beta 92\.0/.test(await txt('#ncard')),'H a card');
  // I: only the data changed, same name: the plain words, no list
  publish('abc0000007');await fetchNew();await p.waitForSelector('#updbar:not([hidden])');ok(/A new version of Lin Express is ready/.test(await txt('#updbar'))&&!await seen('#updnews'),'I same name');
+ // J: a release is taken back while it waits: the bar does not keep its name
+ publish('abc0000008',{add:big('93.0')});await fetchNew();await p.waitForFunction(()=>/Beta.93\.0/.test(document.getElementById('updbar').textContent),null,{timeout:8000}).catch(()=>{});ok(/Beta 93\.0 is ready/.test(await txt('#updbar')),'J waiting: '+(await txt('#updbar')).replace(/\n/g,' | '));
+ await p.waitForTimeout(1100);   // the test server compares whole seconds
+ L=L.slice(1);publish('abc0000009');await p.evaluate(async()=>{const r=await navigator.serviceWorker.getRegistration(),o=r.waiting;await r.update();for(let i=0;i<60&&(!r.waiting||r.waiting===o);i++)await new Promise(f=>setTimeout(f,100))});await p.waitForTimeout(500);ok(!/93/.test(await txt('#updbar'))&&!await seen('#updnews'),'J taken back: '+(await txt('#updbar')).replace(/\n/g,' | '));
  console.log('ERR',errs);await b.close();restore();process.exit(bad.length||errs.length?1:0)})().catch(e=>{restore();console.error(e);process.exit(1)});

@@ -224,8 +224,8 @@ LXSCENE();q('meta[name=theme-color]').content=getComputedStyle(h).getPropertyVal
   <button type="button" role="tab" id="t-help" aria-selected="false" data-tab="help" data-ic="help">Help</button>
   <button type="button" role="tab" id="t-rail" aria-selected="false" data-tab="rail" data-ic="train">Trains</button>
 </nav>
+<div id="npage" role="dialog" aria-modal="true" aria-labelledby="nph" tabindex="-1" hidden></div><!-- before #themes: the first of two drawings with the same ids is the one that shows -->
 <div id="themes" role="dialog" aria-modal="true" aria-labelledby="themesh" hidden></div>
-<div id="npage" role="dialog" aria-modal="true" aria-labelledby="nph" tabindex="-1" hidden></div>
 <div id="npop" hidden></div>
 <div id="veil" hidden><div id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheeth"></div></div>
 <div id="ovl"></div>
@@ -295,7 +295,7 @@ function openThemes(){if(!themes.innerHTML){themes.innerHTML=`<div class="hd"><d
   themes.hidden=false;veil.classList.add('under');themes.scrollTop=0;LXSCENE();themes.querySelector('[data-back]').focus()}
 function closeThemes(){themes.hidden=true;themes.querySelector('.bp').innerHTML='';veil.classList.remove('under');document.getElementById('themesbtn').focus()}
 document.getElementById('themesbtn').onclick=openThemes;
-const stay=(el,out)=>el.addEventListener('keydown',e=>{if(e.key==='Escape'){e.stopPropagation();out()}
+const stay=(el,out)=>el.addEventListener('keydown',e=>{if(e.isComposing)return;if(e.key==='Escape'){e.stopPropagation();out()}
   if(e.key==='Tab'){const f=[...el.querySelectorAll('button,input,textarea')].filter(b=>b.offsetParent),i=f.indexOf(document.activeElement),n=i<0&&e.shiftKey?f.length-1:(i+(e.shiftKey?-1:1)+f.length)%f.length;e.preventDefault();f[n].focus()}});
 stay(themes,closeThemes);
 function openSettings(){setFrom=document.activeElement;veil.hidden=false;document.documentElement.classList.add('lock');document.getElementById('sheet').scrollTop=0;veil.querySelector('[data-done]').focus()}
@@ -1519,7 +1519,7 @@ function openPage(v){if(!nst.length){nfrom=document.activeElement;hE.classList.a
   nst.push(v);if(v.k!=='next'&&v.k!=='fb')newsSeen();drawPage()}
 function closePage(){nst=[];npage.hidden=true;npage.innerHTML='';hE.classList.remove('lock');const f=nfrom;(f&&f.isConnected&&f!==document.body&&f.offsetParent?f:document.getElementById('gear')).focus({preventScroll:true})}
 function backPage(){nst.pop();if(nst.length)drawPage();else closePage()}
-const NGO={all:()=>openPage({k:'all'}),fb:()=>openPage({k:'fb'}),themes:()=>{closePage();openSettings();openThemes()},settings:()=>{closePage();openSettings()}};
+const NGO={all:()=>openPage({k:'all'}),fb:()=>openFb(),themes:()=>{closePage();openSettings();openThemes()},settings:()=>{closePage();openSettings()}};
 for(const t of tabs)NGO[t]=()=>{closePage();switchTab(t);scrollTo(0,0)};
 npage.addEventListener('click',e=>{const t=s=>e.target.closest(s);let x;if(t('[data-back]'))backPage();else if(t('[data-x]'))closePage();else if(x=t('[data-go]'))NGO[x.dataset.go]&&NGO[x.dataset.go]();
   else if(x=t('[data-rel]')){const r=NL.find(r=>r.v===x.dataset.rel);if(r)openPage({k:'rel',r})}else if(t('[data-upd]')){closePage();document.getElementById('updgo').click()}});
@@ -1527,7 +1527,7 @@ stay(npage,backPage);
 document.querySelectorAll('[data-np]').forEach(b=>b.onclick=()=>NGO[b.dataset.np]());
 document.getElementById('aboutv').textContent=`${BETA} · ${nday(NL[0].date)}`;
 // fixes and small improvements: a popup at the bottom
-function newsPop(l){nfrom=document.activeElement;nline.hidden=true;npop.innerHTML=`<div role="dialog" aria-modal="true" aria-labelledby="npoph"><h3 id="npoph">${BETA}<small>${esc(nday(NL[0].date))}</small></h3>${nitems(l.flatMap(r=>r.items||[]))}<div class="r"><button type="button" class="btn ghost" data-all>${T`All updates`}</button><button type="button" class="btn go" data-x>${T`OK`}</button></div></div>`;
+function newsPop(l){nfrom=document.activeElement;nline.hidden=true;npop.innerHTML=`<div role="dialog" aria-modal="true" aria-labelledby="npoph" tabindex="-1"><h3 id="npoph">${BETA}<small>${esc(nday(NL[0].date))}</small></h3>${nitems(l.flatMap(r=>r.items||[]))}<div class="r"><button type="button" class="btn ghost" data-all>${T`All updates`}</button><button type="button" class="btn go" data-x>${T`OK`}</button></div></div>`;
   npop.hidden=false;hE.classList.add('lock');npop.querySelector('[data-x]').focus({preventScroll:true})}
 function closeNewsPop(){npop.hidden=true;npop.innerHTML='';closePage()}
 npop.addEventListener('click',e=>{if(e.target===npop||e.target.closest('[data-x]'))closeNewsPop();else if(e.target.closest('[data-all]')){closeNewsPop();NGO.all()}});stay(npop,closeNewsPop);
@@ -1540,14 +1540,16 @@ function newsStart(){let saw,go;try{saw=localStorage.getItem('lin-news');go=sess
   const un=NL.filter(r=>r.v&&vkey(r.v)>vkey(saw)),big=un.find(r=>r.big);if(!un.length)return;
   if(big&&go)return openPage({k:'rel',r:big});
   if(big){ncard.innerHTML=`<button type="button" class="go"><b>${T`You now have ${BETAS}`}</b><small>${T`See what’s new`}</small></button><button type="button" class="x" aria-label="${T`Close`}">${ic('x',20)}</button>`;
-    ncard.hidden=false;ncard.querySelector('.go').onclick=()=>openPage({k:'rel',r:big});ncard.querySelector('.x').onclick=()=>{newsSeen();document.getElementById('from').closest('form').querySelector('button').focus({preventScroll:true})};return}
+    ncard.hidden=false;ncard.querySelector('.go').onclick=()=>openPage({k:'rel',r:big});ncard.querySelector('.x').onclick=()=>{newsSeen();document.getElementById('gear').focus({preventScroll:true})};return}
   newsSeen();nline.innerHTML=`<span>${T`Updated to ${BETAS}`}</span><button type="button" class="btn" data-pop>${T`What changed`}</button><button type="button" class="x" aria-label="${T`Close`}">${ic('x',20)}</button>`;nline.hidden=false;
   nline.querySelector('[data-pop]').onclick=()=>newsPop(un);nline.querySelector('.x').onclick=()=>{nline.hidden=true};
   const off=()=>{if(nline.contains(document.activeElement)&&document.activeElement.matches(':focus-visible'))setTimeout(off,15000);else nline.hidden=true};setTimeout(off,15000)}
+// from under a trip: about that trip. From Help the trip is only offered: it may be the example, or yesterday's
+function openFb(trip){if(fb.s&&Date.now()-fb.s>6e5){fb.t='';fb.s=0;fbSave()}if(trip||!fb.t)fb.trip=!!trip;if(trip&&(!fb.t||fb.s))fb.k=0;openPage({k:'fb'})}
 /* feedback: the app sends nothing. It writes the message, shows all of it, and opens the phone's share menu (or copies it). The draft stays on the phone (lin-draft) */
 const FBK=[[T`A problem`,T`What happened, and what did you expect?`],[T`An idea`,T`What would make the app better?`],[T`Other`,T`Anything you like`]],
   wrongHTML=()=>`<button type="button" class="linkbtn wrong" data-wrong>${T`Something wrong with this trip?`}</button>`;
-let fb={k:0,t:'',trip:true,app:true};
+let fb={k:0,t:'',trip:false,app:true};
 try{const o=JSON.parse(localStorage.getItem('lin-draft')||'null');if(o&&typeof o.t==='string'&&!(o.s&&Date.now()-o.s>6e5))fb={...fb,t:o.t.slice(0,2000),k:FBK[o.k]?o.k:0,s:o.s||0}}catch(e){}
 const fbSave=()=>{try{fb.t?localStorage.setItem('lin-draft',JSON.stringify({t:fb.t,k:fb.k,s:fb.s||0})):localStorage.removeItem('lin-draft')}catch(e){}};
 function fbTrip(){const a=ST[sel.from],b=ST[sel.to];if(!a||!b||a===b)return '';const tr=alts[altSel],w=whenMode!=='now'&&whenT?(whenMode==='dep'?T`leave at ${whenT}`:T`arrive by ${whenT}`):'';
@@ -1570,8 +1572,8 @@ npage.addEventListener('click',async e=>{const k=e.target.closest('[data-fk]'),t
   const s=e.target.closest('#fsend');if(!s&&!e.target.closest('#fcopy'))return;
   if(!fb.t.trim()){ta.focus();toast(T`Write a few words first`);return}
   if(!s)return fbCopy();
-  try{await navigator.share({text:fbText()});fb.s=Date.now();fbSave();toast(T`Thank you!`)}catch(x){if(!x||x.name!=='AbortError')fbCopy()}});
-resE.addEventListener('click',e=>{if(e.target.closest('[data-wrong]'))openPage({k:'fb'})});
+  try{await navigator.share({text:fbText()});fb.s=Date.now();fbSave();toast(T`Thank you!`)}catch(x){if(!x||!/^(AbortError|InvalidStateError)$/.test(x.name))fbCopy()}});
+resE.addEventListener('click',e=>{if(e.target.closest('[data-wrong]'))openFb(true)});
 document.querySelectorAll('.hback').forEach(b=>b.onclick=()=>openHelp(null));
 document.getElementById('aboutbtn').onclick=()=>{switchTab('help');openHelp('about')};
 window.addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(tabs.includes(h))switchTab(h)});
@@ -1695,7 +1697,7 @@ var asked=false;
 function newer(){var k=function(v){return String(v).split('.').reduce(function(a,x,i){return a+(+x||0)*1e6/Math.pow(1e3,i)},0)};
   return caches.keys().then(function(ks){ks=ks.filter(function(x){return x.indexOf('lin-express-')===0&&x!=='lin-express-'+APPV});return ks.length?caches.open(ks[ks.length-1]).then(function(c){return c.match(new URL('news.json',location.href).href,{ignoreSearch:true})}):null})
     .then(function(r){return r?r.json():[]}).then(function(l){return l.filter(function(r){return r&&r.v&&k(r.v)>k(MINE)})}).catch(function(){return []})}
-function ready(go){$('updgo').onclick=go;newer().then(function(l){var b=$('updnews');b.hidden=!l.length;if(l.length){$('updbar').querySelector('span').textContent=T`${'Beta\u00a0'+l[0].v} is ready`;b.onclick=function(){if(window.LX)LX.nextNews(l)}}$('updbar').hidden=false})}
+function ready(go){$('updgo').onclick=go;newer().then(function(l){var b=$('updnews');b.hidden=!l.length;$('updbar').querySelector('span').textContent=l.length?T`${'Beta\u00a0'+l[0].v} is ready`:T`A new version of Lin Express is ready.`;if(l.length){b.onclick=function(){if(window.LX)LX.nextNews(l)}}$('updbar').hidden=false})}
 function offer(w){ready(function(){asked=true;w.postMessage('skip')})}
 navigator.serviceWorker.addEventListener('controllerchange',function(){if(asked){goTo();location.reload()}else{check();curVer().then(function(v){if(v&&v!==APPV){ready(function(){goTo(v);location.reload()})}})}});
 navigator.serviceWorker.register('sw.js').then(function(reg){REG=reg;

@@ -115,8 +115,9 @@ One look, the owner's pick after an eye test and samples: a station sign. The de
   pictures of the cards (`PICS`). `build.py` puts it in the page and writes `/news.json`, which the version *before* reads from the waiting version's cache to
   say "Beta 1.1 is ready · What's new". An old app shows only its words, so nothing new in `PICS` or the CSS can break it; don't rename the fields.
 - What a phone has seen: `lin-news` (last version; `0` = used the app before names; `off` = tests). `lin-upgo` (session) = tapped Update. New to the app: nothing shows.
-- Every other suite sets `lin-news` to `off`, so a new entry never moves what they measure. `news.js` uses a list of its own, except for the text of Beta 1.0.
+- The other suites set `lin-news` to `off` or go through the first-time set-up (where nothing shows), so a new entry never moves what they measure. `news.js` uses a list of its own, except for the text of Beta 1.0.
 - Feedback (`fb…` in template.html): what is shown is exactly what is sent; the address the person stays at is never in it; the draft stays on the phone (`lin-draft`).
+  From under a trip that trip is added; from Help it is only offered (it may be the example trip).
 - Text for the owner's friends: short, what they can do now, no code words. Chinese in the same entry.
 
 ## Build and test
@@ -228,6 +229,8 @@ in January. New-station positions come from OpenStreetMap via QLever (`coords_os
 - A drawing can be in the page and still not show (a box of zero width). Test pictures by their pixels (`themes.js t3`), and text over pictures
   by the contrast measured in a screenshot at several scroll points (`themes.js t6`).
 - **A word can break inside a button without the button overflowing** ("Updat/e" was live for weeks). `fit` in `news.js` looks at every word, at 320 px and Large.
+- Two drawings with the same SVG ids: in Chromium the first in the page wins, and if that one is hidden the second loses parts. `#npage` stands before `#themes`.
+- A test must hold for the *next* release too: use a list or a date of its own, not what is newest today (`test_news.py` would have blocked Beta 1.0.1).
 - A test that times out only in the full run is usually too many pages starting at once: measure (`one alone` against `twenty at once`), then let
   at most four start together (`turn` in `sign.js`) or wait for the thing itself. Don't rerun and hope; don't take screenshots during a release.
 - "It failed before the change" counts only if the server was up: read the message of a failing test, not just the word FAIL.
