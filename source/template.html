@@ -45,18 +45,17 @@ el.addEventListener('click',end);window.LXintro=play;if(h.dataset.intro)play(h.d
     <div>
       <form class="form" id="f" autocomplete="off">
         <div class="pair"><div class="fields">
-        <div class="field from"><label for="from">From — your station <button type="button" class="linkbtn" id="near" style="float:right;padding:0;min-height:0">Nearest station to me</button></label><span class="dot"></span><input id="from" placeholder="Station or place, e.g. Tiyu Xilu, 体育西路, Canton Tower" enterkeyhint="next"><button type="button" class="clr" data-clr="from" aria-label="Clear start">×</button></div>
-        <div class="field to"><label for="to">To — destination</label><span class="dot"></span><input id="to" placeholder="Station, place or city, e.g. Disneyland, Zhuhai, 中環" enterkeyhint="go"><button type="button" class="clr" data-clr="to" aria-label="Clear destination">×</button></div>
-        </div><button type="button" class="swap" id="swap" aria-label="Swap start and destination" title="Swap">⇅</button></div>
-        <div class="row">
-          <div class="seg" role="group" aria-label="Route preference"><button type="button" id="m-fast" aria-pressed="true">Fastest</button><button type="button" id="m-few" aria-pressed="false">Fewer changes</button></div>
+        <div class="field from"><label for="from">From</label><span class="nm" aria-hidden="true"></span><input id="from" type="text" placeholder="Station or place" enterkeyhint="search" autocorrect="off" autocapitalize="off" spellcheck="false" aria-label="From: station or place"><button type="button" class="clr" data-clr="from" aria-label="Clear from"></button></div>
+        <div class="field to"><label for="to">To</label><span class="nm" aria-hidden="true"></span><input id="to" type="text" placeholder="Station, place or city" enterkeyhint="search" autocorrect="off" autocapitalize="off" spellcheck="false" aria-label="To: station, place or city"><button type="button" class="clr" data-clr="to" aria-label="Clear to"></button></div>
+        </div><button type="button" class="swap" id="swap" aria-label="Swap from and to" title="Swap"></button></div>
+        <div class="recent" id="recent" role="group" aria-label="Recent trips"></div>
+        <div id="nearmsg" role="status"></div>
+        <div class="bot">
+          <div class="op"><button type="button" id="way"></button>
+          <label class="when"><select id="when" aria-label="When"><option value="now">Leave now</option><option value="dep">Leave at</option><option value="arr">Arrive by</option></select></label>
+          <input type="time" id="wt" aria-label="Time" hidden></div>
+          <button type="button" class="linkbtn" id="mapbtn" hidden>Show map</button>
         </div>
-        <div class="row when"><div class="seg" role="group" aria-label="When" id="whenseg"><button type="button" data-w="now" aria-pressed="true">Leave now</button><button type="button" data-w="dep" aria-pressed="false">Leave at</button><button type="button" data-w="arr" aria-pressed="false">Arrive by</button></div><input type="time" id="wt" aria-label="Time" hidden></div>
-        <div class="favs" id="favs"></div>
-        <div id="favpanel"></div>
-        <div class="recent" id="recent"></div>
-        <div id="nearmsg" class="recent"></div>
-        <button type="button" class="linkbtn" id="mapbtn" hidden>Show map</button>
       </form>
       <div class="res" id="res" aria-live="polite"></div>
     </div>
@@ -889,44 +888,69 @@ function renderDL(){const el=document.getElementById('dlbox');if(!el)return;
   el.querySelector('#dlmaps').onchange=e=>{try{e.target.checked?localStorage.removeItem('lin-nomaps'):localStorage.setItem('lin-nomaps','1');sessionStorage.setItem('lin-nointro','1');sessionStorage.setItem('lin-after',JSON.stringify({dl:1}))}catch(x){}location.reload()};
   el.querySelectorAll('[data-dl]').forEach(b=>b.onclick=e=>{e.preventDefault();e.stopPropagation();getPacks(b.dataset.dl.split(','),{dl:1},st,bs,b)});
   el.querySelectorAll('[data-rm]').forEach(b=>b.onclick=async()=>{bs.forEach(x=>x.disabled=true);try{await IDB.del(b.dataset.rm);sessionStorage.setItem('lin-nointro','1');sessionStorage.setItem('lin-after',JSON.stringify({dl:1,rm:b.dataset.rm}))}catch(e){}location.reload()})}
+/* tapping a name or its × opens a search box in that field and a small popup under the recents. The trip stays on screen and
+   the old station comes back unless a new one is chosen. */
+let edit=null;   // the field being searched: 'from' or 'to'
+const fEl=f=>document.getElementById(f),bot=document.querySelector('.bot');
+const nmHTML=f=>{const s=ST[sel[f]],p=selPlace[f];return !s?'':p?`${esc(p.en)} <span class="zh">${esc(p.zh)}</span> <small>${esc(rname(s))}</small>`:`${esc(rname(s))} <span class="zh">${esc(s.zh)}</span>`};
+const nmText=f=>{const s=ST[sel[f]],p=selPlace[f];return !s?'':p?`${p.en} (${rname(s)})`:`${rname(s)} ${s.zh}`};
+function fillField(f){fEl(f).value=nmText(f);fEl(f).parentElement.querySelector('.nm').innerHTML=nmHTML(f)}
+const sug=()=>bot.querySelector('.sug');
+function fitSug(){const b=sug();if(!b)return;const z=parseFloat(getComputedStyle(document.getElementById('f')).zoom)||1,vv=window.visualViewport,low=vv?vv.offsetTop+vv.height:innerHeight;   // stay above the phone's keyboard
+  b.style.maxHeight=Math.round(Math.max(150,Math.min(330,(low-b.getBoundingClientRect().top-8)/z)))+'px'}
+if(window.visualViewport)visualViewport.addEventListener('resize',fitSug);
+function openField(f){if(edit===f)return;if(edit)closeField();edit=f;const inp=fEl(f);inp.value='';inp.parentElement.classList.add('on');
+  inp.parentElement.querySelector('.clr').setAttribute('aria-label','Close the list');
+  const b=document.createElement('div');b.className='sug';b.addEventListener('mousedown',e=>{if(!e.target.closest('input'))e.preventDefault()});bot.appendChild(b);sugHome();
+  const top=document.getElementById('f').getBoundingClientRect().top,hd=document.querySelector('header').offsetHeight;if(top<hd)window.scrollBy(0,top-hd-12);fitSug()}
+function closeField(restore=true){if(!edit)return;const f=edit,inp=fEl(f);edit=null;sug()?.remove();inp.parentElement.classList.remove('on');inp.parentElement.querySelector('.clr').setAttribute('aria-label','Clear '+f);
+  if(restore)fillField(f);if(document.activeElement===inp)inp.blur()}
+/* nothing typed yet: saved places, nearest station, save a place */
+function sugHome(){const b=sug(),fs=favs.filter(f=>ST[f.id]);if(!b)return;delete b.dataset.none;b.removeAttribute('role');
+  b.innerHTML=`<div id="favs">${fs.map((f,i)=>`<button type="button" data-f="${i}">${ic('star',20)}<span class="nm"><b>${esc(f.label)}</b><small>${esc(rname(ST[f.id]))} ${esc(ST[f.id].zh)}</small></span></button>`).join('')}<button type="button" class="lk" id="near">${ic('pin',20)}<span class="nm">Nearest station to me</span></button><button type="button" class="lk" id="fadd">${ic('plus',20)}<span class="nm">Save a place</span></button>${favs.length?`<button type="button" class="lk" id="fedit">${ic('pen',20)}<span class="nm">Edit saved places</span></button>`:''}</div><div id="favpanel"></div>`;
+  b.scrollTop=0;b.querySelectorAll('[data-f]').forEach(x=>x.onclick=()=>pick(edit,fs[+x.dataset.f].id));   // the place itself, not its number in a shorter list
+  b.querySelector('#near').onclick=nearMe;b.querySelector('#fadd').onclick=favAdd;const e=b.querySelector('#fedit');if(e)e.onclick=favEdit}
 function setupField(f){
-  const inp=document.getElementById(f),wrap=inp.parentElement;let box=null,list=[],act=-1;
-  const close=()=>{box?.remove();box=null;act=-1};
-  const show=()=>{list=search(inp.value);close();const q=inp.value.trim();
-    if(!list.length){if(q.length<2||q.startsWith('📍'))return;box=document.createElement('div');box.className='sug';box.dataset.none='1';box.innerHTML=gapHTML(gapHits(q))+noneHTML(q,f);
-      box.addEventListener('mousedown',e=>e.preventDefault());
-      box.querySelector('[data-ai]').onclick=e=>{const b=e.currentTarget;copyText(aiAsk(q,findCity(f)[0])).then(()=>{b.textContent='Copied ✓ — paste it into the chatbot'})};
-      wrap.appendChild(box);return}
-    box=document.createElement('div');box.className='sug';box.setAttribute('role','listbox');
-    box.innerHTML=list.map((it,i)=>{if(it.pack){const m=PKX.cities[it.pack],r=PKX.rail[it.pack],w=m?`In ${esc(m.en)} ${esc(m.zh)}`:`In trains between regions ${esc(r?r.zh:'')}`;return `<button type="button" role="option" data-i="${i}" class="pk"><span class="nm">⬇️ ${esc(it.hit)}<br><span class="pl">${w} · not downloaded yet · tap to add it</span></span></button>`}
-      const s=it.s;if(it.place)return `<button type="button" role="option" data-i="${i}"><span class="nm">📍 ${esc(it.place.en)} <b>${esc(it.place.zh)}</b><br><span class="pl">Nearest station: ${esc(rname(s))} ${esc(s.zh)} · ${esc(placeOf(s))}</span></span></button>`;
-      return `<button type="button" role="option" data-i="${i}"><span class="nm">${s.kind==='rail'?(s.term==='ferry'?'⛴ ':s.term==='bus'?'🚌 ':'🚄 '):''}${esc(rname(s))} <b>${esc(s.zh)}</b><br><span class="city">${esc(placeOf(s))}</span></span>${s.kind==='rail'?`<span class="chips"><span class="chip rail">${s.term==='ferry'?'Ferry':s.term==='bus'?'Bus':'Train'}</span></span>`:chipsFor(s)}</button>`}).join('')+gapHTML(gapHits(q));
-    box.addEventListener('mousedown',e=>e.preventDefault());
-    box.querySelectorAll('button').forEach(b=>b.onclick=()=>{const it=list[+b.dataset.i];close();if(it.pack){inp.blur();openGet(it.pack,{f,q:inp.value})}else pick(f,it.id,false,it.place)});wrap.appendChild(box)};
-  inp.addEventListener('input',()=>{sel[f]=null;show()});
-  inp.addEventListener('focus',()=>{if(!sel[f]&&inp.value)show()});
-  inp.addEventListener('blur',()=>setTimeout(close,120));
-  inp.addEventListener('keydown',e=>{if(!box)return;if(box.dataset.none){if(e.key==='Escape')close();return}const bs=box.querySelectorAll('button');
-    if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();act=(act+(e.key==='ArrowDown'?1:-1)+bs.length)%bs.length;bs.forEach((b,i)=>b.classList.toggle('on',i===act));bs[act].scrollIntoView({block:'nearest'})}
-    else if(e.key==='Enter'){e.preventDefault();const it=list[Math.max(act,0)];close();if(it.pack){inp.blur();openGet(it.pack,{f,q:inp.value})}else pick(f,it.id,false,it.place)}else if(e.key==='Escape')close()});
+  const inp=fEl(f),x=inp.parentElement.querySelector('.clr');let list=[],act=-1;x.innerHTML=ic('x',18);
+  const choose=it=>{const q=inp.value;if(it.pack){closeField();openGet(it.pack,{f,q})}else pick(f,it.id,false,it.place)};
+  const show=()=>{const box=sug(),q=inp.value.trim();if(!box)return;act=-1;if(!q){list=[];sugHome();return}list=search(q);box.scrollTop=0;delete box.dataset.none;
+    if(!list.length){box.dataset.none='1';if(q.length<2){box.innerHTML='<p class="mute">Keep typing…</p>';return}
+      box.innerHTML=gapHTML(gapHits(q))+noneHTML(q,f);
+      box.querySelector('[data-ai]').onclick=e=>{const b=e.currentTarget;copyText(aiAsk(q,findCity(f)[0])).then(()=>{b.textContent='Copied ✓ — paste it into the chatbot'})};return}
+    box.setAttribute('role','listbox');
+    box.innerHTML=list.map((it,i)=>{if(it.pack){const m=PKX.cities[it.pack],r=PKX.rail[it.pack],w=m?`In ${esc(m.en)} ${esc(m.zh)}`:`In trains between regions ${esc(r?r.zh:'')}`;return `<button type="button" role="option" data-i="${i}" class="pk">${ic('dl',20)}<span class="nm">${esc(it.hit)}<small>${w} · not downloaded yet · tap to add it</small></span></button>`}
+      const s=it.s;if(it.place)return `<button type="button" role="option" data-i="${i}">${ic('pin',20)}<span class="nm">${esc(it.place.en)} <span class="zh">${esc(it.place.zh)}</span><small>Nearest station: ${esc(rname(s))} ${esc(s.zh)} · ${esc(placeOf(s))}</small></span></button>`;
+      return `<button type="button" role="option" data-i="${i}"><span class="nm">${esc(rname(s))} <span class="zh">${esc(s.zh)}</span><small>${esc(placeOf(s))}</small></span>${s.kind==='rail'?`<span class="chip rail">${s.term==='ferry'?'Ferry':s.term==='bus'?'Bus':'Train'}</span>`:chipsFor(s)}</button>`}).join('')+gapHTML(gapHits(q));
+    box.querySelectorAll('[data-i]').forEach(b=>b.onclick=()=>choose(list[+b.dataset.i]))};
+  inp.addEventListener('focus',()=>openField(f));inp.addEventListener('input',()=>{openField(f);show()});
+  x.addEventListener('mousedown',e=>e.preventDefault());x.onclick=()=>{if(edit===f)closeField();else inp.focus()};
+  inp.addEventListener('keydown',e=>{const box=sug();if(!box)return;const bs=box.querySelectorAll('button[data-i],button[data-f]');
+    if((e.key==='ArrowDown'||e.key==='ArrowUp')&&bs.length){e.preventDefault();act=act<0&&e.key==='ArrowUp'?bs.length-1:(act+(e.key==='ArrowDown'?1:-1)+bs.length)%bs.length;bs.forEach((b,i)=>b.classList.toggle('on',i===act));bs[act].scrollIntoView({block:'nearest'})}
+    else if(e.key==='Enter'){e.preventDefault();if(box.dataset.none)return;const b=bs[inp.value.trim()?Math.max(act,0):act];if(b)b.click()}});
 }
+// Escape, a tap or the keyboard moving anywhere else: close, and put the old station back
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&edit)closeField()});
+const away=e=>{if(edit&&e.target.closest&&!e.target.closest('.sug')&&!fEl(edit).parentElement.contains(e.target))closeField()};
+document.addEventListener('pointerdown',away);document.addEventListener('focusin',away);
 const selPlace={from:null,to:null};
 function pick(f,id,silent,place){
-  sel[f]=id;selPlace[f]=place&&id?place:null;const s=ST[id];document.getElementById(f).value=id?(place?`📍 ${place.en} (${rname(s)})`:`${rname(s)} ${s.zh}`):'';
+  closeField(edit!==f);sel[f]=id;selPlace[f]=place&&id?place:null;fillField(f);document.getElementById('nearmsg').textContent='';
   altSel=0;eIdx=0;save();render();
   if(f==='from'&&!sel.to&&!silent)document.getElementById('to').focus();
 }
+// both ends at once: recents, swap, popular trips
+function setTrip(a,b,pa=null,pb=null){closeField(false);sel.from=a;sel.to=b;selPlace.from=pa;selPlace.to=pb;fillField('from');fillField('to');document.getElementById('nearmsg').textContent='';altSel=0;eIdx=0;save();render()}
 setupField('from');setupField('to');
 document.getElementById('f').onsubmit=e=>e.preventDefault();
-document.querySelectorAll('[data-clr]').forEach(b=>b.onclick=()=>{pick(b.dataset.clr,null,true);document.getElementById(b.dataset.clr).focus()});
-document.getElementById('swap').onclick=()=>{const a=sel.from,b=sel.to;pick('from',b,true);pick('to',a,true)};
-const mb={fast:document.getElementById('m-fast'),few:document.getElementById('m-few')};
-for(const k in mb)mb[k].onclick=()=>{mode=k;for(const j in mb)mb[j].setAttribute('aria-pressed',j===k);save();render()};
-const wseg=document.getElementById('whenseg'),wt=document.getElementById('wt');
-function setWhen(k){whenMode=k;wseg.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.w===k));wt.hidden=k==='now';
+document.getElementById('swap').innerHTML=ic('swap',22);document.getElementById('swap').onclick=()=>setTrip(sel.to,sel.from,selPlace.to,selPlace.from);
+const wayB=document.getElementById('way'),CHEV='<svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M8 9l4-4 4 4M8 15l4 4 4-4"/></svg>';
+function showWay(){const few=mode==='few';wayB.innerHTML=`<span>${few?'Fewer changes':'Fastest'}</span>${CHEV}`;wayB.setAttribute('aria-label',few?'Fewer changes. Tap for the fastest way':'Fastest. Tap for fewer changes')}
+wayB.onclick=()=>{mode=mode==='few'?'fast':'few';showWay();save();render()};showWay();
+const whenS=document.getElementById('when'),wt=document.getElementById('wt');whenS.insertAdjacentHTML('afterend',CHEV);
+function setWhen(k){whenMode=k;whenS.value=k;wt.hidden=k==='now';
   if(k!=='now'&&!wt.value){const d=new Date(Date.now()+(k==='arr'?60:0)*60000);wt.value=`${String(d.getHours()).padStart(2,'0')}:${String(Math.floor(d.getMinutes()/5)*5).padStart(2,'0')}`}
   whenT=k==='now'?'':wt.value;if(sel.from&&sel.to)render(true)}
-wseg.querySelectorAll('button').forEach(b=>b.onclick=()=>setWhen(b.dataset.w));
+whenS.value='now';whenS.onchange=()=>setWhen(whenS.value);
 wt.addEventListener('change',()=>{whenT=wt.value;if(sel.from&&sel.to)render(true)});
 /* ---------- easy view ---------- */
 let easy=false;
@@ -936,30 +960,27 @@ document.getElementById('easybtn').onclick=()=>setEasy(!easy);
 document.getElementById('mapbtn').onclick=()=>{const on=document.body.classList.toggle('showmap');document.getElementById('mapbtn').textContent=on?'Hide map':'Show map';if(on&&vb)setVB(vb)};
 /* ---------- favourites ---------- */
 let favs=[];
-function saveFavs(){try{localStorage.setItem('lin-favs',JSON.stringify(favs))}catch(e){}showFavs()}
-function showFavs(){const el=document.getElementById('favs');
-  el.innerHTML='<span>Favourites</span>'+favs.filter(f=>ST[f.id]).map((f,i)=>`<button type="button" data-f="${i}">★ ${esc(f.label)}: ${esc(ST[f.id].en)}</button>`).join('')+`<button type="button" class="add" id="fadd">+ Save a place</button>`;
-  el.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>favMenu(+b.dataset.f));document.getElementById('fadd').onclick=favAdd}
-function favMenu(i){const f=favs[i],p=document.getElementById('favpanel');
-  p.innerHTML=`<div class="panel"><b>★ ${esc(f.label)}: ${esc(ST[f.id].en)} ${esc(ST[f.id].zh)}</b><div class="row"><button type="button" class="btn ghost" data-fp="from">Start here</button><button type="button" class="btn" data-fp="to">Go here</button><button type="button" class="btn ghost" data-fp="del">Remove</button><button type="button" class="btn ghost" data-fp="x">Cancel</button></div></div>`;
-  p.querySelectorAll('[data-fp]').forEach(b=>b.onclick=()=>{const k=b.dataset.fp;p.innerHTML='';if(k==='del'){favs.splice(i,1);saveFavs()}else if(k!=='x')pick(k,f.id,true)})}
-function favAdd(){const p=document.getElementById('favpanel');const opts=[['from',sel.from],['to',sel.to]].filter(x=>x[1]);
-  if(!opts.length){p.innerHTML='<div class="panel">Choose a station in From or To first, then save it.</div>';return}
+function saveFavs(){try{localStorage.setItem('lin-favs',JSON.stringify(favs))}catch(e){}}
+function favPanel(html){document.getElementById('favs').hidden=true;const p=document.getElementById('favpanel');p.innerHTML=html;p.querySelectorAll('[data-fx]').forEach(b=>b.onclick=sugHome);sug().scrollTop=0;return p}
+function favEdit(){if(!favs.length)return sugHome();
+  const p=favPanel(`<div class="panel"><b>Saved places</b>${favs.map((f,i)=>`<div class="row"><span class="nm"><b>${esc(f.label)}</b><small>${ST[f.id]?esc(rname(ST[f.id]))+' '+esc(ST[f.id].zh):'In a city that isn’t downloaded'}</small></span><button type="button" class="btn ghost" data-fdel="${i}">Remove</button></div>`).join('')}<button type="button" class="btn" data-fx>Done</button></div>`);
+  p.querySelectorAll('[data-fdel]').forEach(b=>b.onclick=()=>{favs.splice(+b.dataset.fdel,1);saveFavs();favEdit()})}
+function favAdd(){const opts=[['from',sel.from],['to',sel.to]].filter(x=>x[1]);
+  if(!opts.length){favPanel('<div class="panel">Choose a station in From or To first, then save it.<button type="button" class="btn" data-fx>Back</button></div>');return}
   let lab='Home',which=opts[opts.length-1][0];
-  const draw=()=>{p.innerHTML=`<div class="panel"><b>Save a place</b><div class="row">${['Home','Hotel','Work','Other'].map(l=>`<button type="button" class="btn ${l===lab?'':'ghost'}" data-l="${l}">${l}</button>`).join('')}</div>
-   <div class="row">${opts.map(([k,id])=>`<button type="button" class="btn ${k===which?'':'ghost'}" data-w="${k}">${esc(ST[id].en)}</button>`).join('')}</div>
-   <div class="row"><button type="button" class="btn" id="fsv">Save</button><button type="button" class="btn ghost" id="fcx">Cancel</button></div></div>`;
+  const draw=()=>{const p=favPanel(`<div class="panel"><b>Save a place</b><div class="row">${opts.map(([k,id])=>`<button type="button" class="btn ${k===which?'':'ghost'}" data-w="${k}" aria-pressed="${k===which}">${esc(ST[id].en)}</button>`).join('')}</div>
+   <div class="row">${['Home','Hotel','Work','Other'].map(l=>`<button type="button" class="btn ${l===lab?'':'ghost'}" data-l="${l}" aria-pressed="${l===lab}">${l}</button>`).join('')}</div>
+   <div class="row"><button type="button" class="btn go" id="fsv">Save</button><button type="button" class="btn ghost" data-fx>Cancel</button></div></div>`);
    p.querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>{lab=b.dataset.l;draw()});p.querySelectorAll('[data-w]').forEach(b=>b.onclick=()=>{which=b.dataset.w;draw()});
-   document.getElementById('fcx').onclick=()=>p.innerHTML='';
-   document.getElementById('fsv').onclick=()=>{const id=sel[which];favs=favs.filter(f=>!(f.label===lab&&lab!=='Other'));favs.push({label:lab,id});p.innerHTML='';saveFavs()}};draw()}
+   document.getElementById('fsv').onclick=()=>{const id=sel[which];favs=favs.filter(f=>!(f.label===lab&&lab!=='Other'));favs.push({label:lab,id});saveFavs();sugHome()}};draw()}
 /* ---------- nearest station ---------- */
-document.getElementById('near').onclick=()=>{const m=document.getElementById('nearmsg');m.textContent='Finding your location…';
+function nearMe(){const f=edit||'from',m=document.getElementById('nearmsg');closeField();m.textContent='Finding your location…';
   if(!navigator.geolocation){m.textContent='Location is not available on this device.';return}
   try{navigator.geolocation.getCurrentPosition(pos=>{const me=[pos.coords.latitude,pos.coords.longitude];let best=null,bd=1e9;
     for(const s of D.stations){if(s.est||s.hide||!s.ll)continue;const d=hav(me,s.ll);if(d<bd){bd=d;best=s}}
     if(!best||bd>60){m.textContent='You seem to be far from any station in this guide (Guangdong, Hong Kong, Macau and the cities you have downloaded). Add cities in Help → Downloads.';return}
-    m.textContent=`Nearest station: ${rname(best)} ${best.zh} — about ${bd<1?Math.round(bd*1000)+' m':bd.toFixed(1)+' km'} in a straight line.`;pick('from',best.id)},
-   ()=>{m.textContent='Location was blocked or unavailable. Allow location for this page, or type your station.'},{enableHighAccuracy:true,timeout:15000,maximumAge:60000})}catch(e){m.textContent='Location is blocked in this viewer. It works when you open the saved file in a browser.'}};
+    pick(f,best.id);m.textContent=`Nearest station: ${rname(best)} ${best.zh} — about ${bd<1?Math.round(bd*1000)+' m':bd.toFixed(1)+' km'} in a straight line.`},
+   ()=>{m.textContent='Location was blocked or unavailable. Allow location for this page, or type your station.'},{enableHighAccuracy:true,timeout:15000,maximumAge:60000})}catch(e){m.textContent='Location is blocked in this viewer. It works when you open the saved file in a browser.'}}
 /* ---------- help tab ---------- */
 const PHR=[['出口','chūkǒu','Exit'],['入口','rùkǒu','Entrance'],['进站','jìnzhàn','Enter the station'],['出站','chūzhàn','Leave the station'],['换乘','huànchéng','Transfer / change lines'],['往','wǎng','Toward (train direction)'],['下一站','xià yí zhàn','Next station'],['终点站','zhōngdiǎnzhàn','Last stop of the line'],['首班车','shǒubānchē','First train'],['末班车','mòbānchē','Last train'],['安检','ānjiǎn','Security check'],['售票','shòupiào','Tickets'],['地铁','dìtiě','Metro'],['国铁 / 火车站','guótiě / huǒchēzhàn','Railway station'],['高铁','gāotiě','High-speed rail'],['出发','chūfā','Departures'],['到达','dàodá','Arrivals'],['检票口','jiǎnpiàokǒu','Ticket gate (trains)'],['候车室','hòuchēshì','Waiting hall'],['洗手间','xǐshǒujiān','Toilets'],['无障碍电梯','wúzhàng’ài diàntī','Accessible lift (step-free)'],['电梯在哪里?','diàntī zài nǎlǐ?','Where is the lift?'],['请问','qǐngwèn','Excuse me (to ask)'],['谢谢','xièxie','Thank you']];
 {const pay=document.getElementById('pay');for(const c in CM)if(CM[c].pay){const d=document.createElement('div');d.innerHTML=`<h3>${esc(CM[c].en)} <span class="zh">${esc(CM[c].zh)}</span></h3><p>${CM[c].pay}</p>`;pay.insertBefore(d,pay.children[3]||null)}}
@@ -999,7 +1020,7 @@ let recent=[];
 function save(){try{if(sel.from&&sel.to&&sel.from!==sel.to){recent=[[sel.from,sel.to],...recent.filter(r=>!(r[0]===sel.from&&r[1]===sel.to))].slice(0,4)}localStorage.setItem('gzsz-metro',JSON.stringify({from:sel.from,to:sel.to,mode,recent}))}catch(e){}showRecent()}
 function showRecent(){const el=document.getElementById('recent');const rs=recent.filter(r=>ST[r[0]]&&ST[r[1]]&&!(r[0]===sel.from&&r[1]===sel.to));
   el.innerHTML=rs.length?'<span>Recent</span>'+rs.map((r,i)=>`<button type="button" data-r="${i}">${esc(ST[r[0]].en)} → ${esc(ST[r[1]].en)}</button>`).join(''):'';
-  el.querySelectorAll('[data-r]').forEach(b=>b.onclick=()=>{const r=rs[+b.dataset.r];pick('from',r[0],true);pick('to',r[1],true)})}
+  el.querySelectorAll('[data-r]').forEach(b=>b.onclick=()=>{setTrip(...rs[+b.dataset.r])})}
 /* ---------- map (one projection for the whole region) ---------- */
 const svg=document.getElementById('map'),wrapM=document.getElementById('mapwrap');
 let mapArea='GZ',vb=null,full=null,routeG=null;
@@ -1155,7 +1176,7 @@ function renderRail(){if(popDone)return;popDone=true;
   el.innerHTML=POP.map(([a,b,t],i)=>{const tr=trip(a,b,0);if(!tr)return '';return `<div class="rc"><h3>${esc(t)}</h3><div class="big">≈ ${fmt(tr.t)}</div>
    <dl><dt>From</dt><dd>${esc(rname(ST[a]))} ${esc(ST[a].zh)}</dd><dt>To</dt><dd>${esc(rname(ST[b]))} ${esc(ST[b].zh)}</dd><dt>Route</dt><dd>${esc(viaText(tr))}</dd><dt>Fare</dt><dd>${esc(fareText(tr))}</dd></dl>
    <div class="tools" style="margin:10px 0 0"><button type="button" class="btn" data-pop="${i}">Show directions</button></div></div>`}).join('');
-  el.querySelectorAll('[data-pop]').forEach(b=>b.onclick=()=>{const p=POP[+b.dataset.pop];pick('from',p[0],true);pick('to',p[1],true);switchTab('route');window.scrollTo(0,0)});
+  el.querySelectorAll('[data-pop]').forEach(b=>b.onclick=()=>{const p=POP[+b.dataset.pop];setTrip(p[0],p[1]);switchTab('route');window.scrollTo(0,0)});
 }
 /* ---------- official maps ---------- */
 const OM=[['GZ','Guangzhou 广州','/*MAP_GZ*/','Guangzhou Metro network (including Guangfo line and Foshan connections). Map by Alan Fan Pei, Wikimedia Commons, CC BY-SA 4.0 — updated February 2026.'],
@@ -1218,12 +1239,12 @@ window.addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(tabs
 /* ---------- boot ---------- */
 let saved={};try{saved=JSON.parse(localStorage.getItem('gzsz-metro')||'{}')||{}}catch(e){}
 recent=(Array.isArray(saved.recent)?saved.recent:[]).filter(r=>Array.isArray(r)&&r[0]!==r[1]);
-if(saved.mode==='few'){mode='few';mb.few.setAttribute('aria-pressed','true');mb.fast.setAttribute('aria-pressed','false')}
+if(saved.mode==='few'){mode='few';showWay()}
 renderLines();
 const f0=ST[saved.from]?saved.from:'GZ:体育西路',t0=ST[saved.to]?saved.to:'SZ:福田';
 build();setArea(areaOf([f0]));
-sel.from=f0;sel.to=t0;document.getElementById('from').value=`${rname(ST[f0])} ${ST[f0].zh}`;document.getElementById('to').value=`${rname(ST[t0])} ${ST[t0].zh}`;
-try{favs=JSON.parse(localStorage.getItem('lin-favs')||'[]')||[]}catch(e){}showFavs();
+sel.from=f0;sel.to=t0;fillField('from');fillField('to');
+try{favs=JSON.parse(localStorage.getItem('lin-favs')||'[]')||[]}catch(e){}
 try{if(localStorage.getItem('lin-easy')==='1'){easy=true;document.body.classList.add('easy');const eb=document.getElementById('easybtn');eb.setAttribute('aria-pressed','true');eb.textContent='Easy view: On';document.getElementById('mapbtn').hidden=false}}catch(e){}
 showRecent();render();
 const h0=location.hash.slice(1);if(tabs.includes(h0))switchTab(h0);
