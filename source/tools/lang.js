@@ -112,7 +112,9 @@ P.l6=async t=>{                                                    // what a mai
   const f=await say('SZ:海上世界','MO:媽閣');p.ok(f.length>60&&!/邮轮中心火车站|碼頭下车|站站|口岸口岸/.test(f)&&!/开车前30分钟/.test(f.split('\n').filter(x=>/碼頭|邮轮/.test(x)).join()),'a ferry trip does not talk about railway stations: '+f.replace(/\n/g,' / ').slice(0,420));
   const r=await say('GZ:公园前','SZ:福田');p.ok(!/站站/.test(r),'no 站站: '+r.replace(/\n/g,' / ').slice(0,420));p.ok(/\d小时/.test(r)&&!/小时0\d分/.test(r),'2小时4分钟, not 04');
   const x=await p.evaluate(()=>[['HK:上環','D'],['HK:銅鑼灣','A'],['GZ:珠江新城','C'],['GZ:杨箕','A']].map(([id,l])=>LX.exTxt(id,LX.EXITS[id].find(e=>e[0]===l))));
-  p.ok(/港澳碼頭/.test(x[0])&&/Shun Tak/.test(x[0]),'an exit keeps its landmark: '+x[0]);p.ok(/時代廣場/.test(x[1]),x[1]);p.ok(!/花城大道/.test(x[2]),'and is not given another street: '+x[2]);p.ok(/中山一路/.test(x[3]),x[3]);
+  p.ok(/港澳/.test(x[0])&&/信德中心/.test(x[0]),'an exit keeps its landmark: '+x[0]);p.ok(/時代廣場/.test(x[1]),x[1]);p.ok(!/花城大道/.test(x[2]),'and is not given another street: '+x[2]);p.ok(x[3]==='中山一路',x[3]);
+  const en=await p.evaluate(()=>{const o=[];let n=0;for(const id in LX.EXITS)for(const e of LX.EXITS[id]){const s=LX.exTxt(id,e);if(!s)continue;n++;if(!/[\u4e00-\u9fff]/.test(s))o.push(id+' '+e[0]+' '+s)}return [n,o]});
+  p.ok(en[0]>1500&&en[1].length<60,`exits only in English: ${en[1].length} of ${en[0]} ${en[1].slice(0,3).join(' | ')}`);
   await p.context().close();
 };
 (async()=>{B=await chromium.launch();await Promise.all(Object.keys(P).filter(k=>!only.length||only.includes(k)).map(k=>P[k](k).catch(e=>errs.push(k+': '+e.message.split('\n')[0]))));await B.close();console.log('ERR',JSON.stringify(errs));process.exit(errs.length?1:0)})();

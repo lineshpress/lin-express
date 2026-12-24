@@ -102,7 +102,12 @@ One look, the owner's pick after an eye test and samples: a station sign. The de
   one. HK and Macau names stay in Traditional characters. The app is still called Lin Express.
 - The fare text has an English form that code reads (`fareText(tr,true)`); don't translate that one.
 - Search compares names in simplified characters (`source/lang/t2s.txt`), so 铜锣湾 finds 銅鑼灣; what is shown stays as it is.
-- Exits known only in English get Chinese in front when the OpenStreetMap entrance with the same letter is on that same street, or
+- Exits known only in English (Guangdong, Hong Kong) show in Chinese what the exit sign says: `source/exits_zh.json`, written by
+  `exits_zh.py` from the stations' Chinese Wikipedia articles, exit by exit. `+` in front = the article has only the sign, so the English
+  stays behind it. An exit whose street differs from the English list is left out; `SAME`/`NOT` in the script are the ones looked at by
+  hand. Stations share names (there are two 东平 37 km apart): the article must lie within 2.5 km. After a new exit list run
+  `exits_zh.py -v` (`--fresh` downloads again), read what it lists, then `build.py`, then `test_exits_zh.py`.
+- For the rest, the older way: Chinese in front when the OpenStreetMap entrance with the same letter is on that same street, or
   the text names a landmark in `LAND` (lang.py). Never replace the English there: the nearest mapped street is often another one.
 - Guide (`openGuide`, `rideCard`): one card per ride, swiped; nothing to press at a stop (the owner's words). "Right train?" stays on the card, never folded,
   and so does a line's note about expresses, branches or short runs (`trainNotes`): an express that skips the first stop is still the right train.
@@ -134,7 +139,7 @@ python3 source/tools/build_region.py && python3 source/tools/build.py
 python3 -m http.server 8765        # from the repo root, in the background; many tests need it
 node source/tools/exits.js /tmp/shots       # any suite: test3 mob feat packs dlui updbtn maps swfirst exits notices stretch opening stepfree sign lang guide themes news
 bash .claude/skills/lin-express-ship/scripts/suites.sh sign mob     # several side by side; no names = all of them, about 2 minutes
-python3 source/tools/test_exits_places.py   # and test_webp_maps.py, test_notices.py, test_news.py — print "ok"
+python3 source/tools/test_exits_places.py   # and test_exits_zh.py, test_webp_maps.py, test_notices.py, test_news.py — print "ok"
 python3 source/tools/notices.py             # checks notices.json
 node source/tools/searchcheck.js            # every station findable, downloaded or not
 python3 source/tools/audit.py               # network reachability
@@ -191,7 +196,7 @@ opencc-python-reimplemented.
 
 ## Exits: step-free flags and where exit lists come from
 
-- Exit lists: hand-made (Wikipedia, `exits_cache.json`) win for Guangdong/HK/Macau; every other station with at least two
+- Exit lists: hand-made (Wikipedia, `exits_cache.json`; corrections in `EXFIX`, build_region.py, only when two sources agree) win for Guangdong/HK/Macau; every other station with at least two
   lettered OpenStreetMap entrances gets an OSM list (`exits_osm.json`, built-in cities included since Dec 2026).
 - `osm_exits.py` also writes `source/exits_step.json` `{station: {letter: 1|0}}` from the entrance's own tags:
   1 = `wheelchair` yes/designated or `elevator` yes/only (step-free); 0 = `wheelchair=no`; `limited` = not known

@@ -156,7 +156,7 @@ def t2s(text):
     t = open(src('lang/t2s.txt')).read().split('\n')[1]; used = set(text) | set(''.join(json.dumps(p['stations'], ensure_ascii=False) for p in packs()))
     return ''.join(t[i] + t[i + 1] for i in range(0, len(t), 2) if t[i] in used or t[i + 1] in used)   # and what somebody in Hong Kong types for a mainland name: 廣州
 
-# exits: the Chinese for what the app has only in English. A street only when the OpenStreetMap entrance with the same letter is on
+# exits: the Chinese for what the app has only in English: what the exit sign says (exits_zh.py). Where that isn't known, a street only when the OpenStreetMap entrance with the same letter is on
 # that same street; and the best-known landmarks. The English stays after it, so nothing is lost.
 LAND = {'Times Square': '時代廣場', 'Lan Kwai Fong': '蘭桂坊', 'IFC Mall': '國際金融中心商場', 'Ngong Ping 360': '昂坪360', 'Pacific Place': '太古廣場', 'Admiralty Centre': '海富中心',
         'HK Macau Ferry Terminal': '港澳碼頭', 'Shun Tak Centre': '信德中心', 'Taxi stand': '的士站', 'Kowloon Park': '九龍公園', 'Langham Place': '朗豪坊', 'Harbour City': '海港城', 'Statue Square': '皇后像廣場',
@@ -168,11 +168,13 @@ def street(x):
     for a, b in (('road', 'lu'), ('street', 'jie'), ('avenue', 'dadao'), ('boulevard', 'dadao'), ('middle', 'zhong'), ('central', 'zhong'), ('east', 'dong'), ('west', 'xi'), ('south', 'nan'), ('north', 'bei')): x = re.sub(r'\b%s\b' % a, b, x)
     return re.sub(r"[^a-z]", '', x)
 def exit_streets():
-    base = json.load(open(src('data_base.json'))); osm = json.load(open(src('exits_osm.json'))); out = {}
+    base = json.load(open(src('data_base.json'))); osm = json.load(open(src('exits_osm.json'))); out = {}; sign = json.load(open(src('exits_zh.json')))
     for sid, ex in base['exits'].items():
         o = {e[0]: e for e in osm.get(sid, []) if e[2]}
         for e in ex:
             if re.search('[\u4e00-\u9fff]', e[1]) or e[1].startswith('('): continue
+            z = sign.get(sid, {}).get(e[0])
+            if z: out.setdefault(sid, {})[e[0]] = z[1:] + ' ' + e[1] if z[0] == '+' else z; continue
             zh, m = [], o.get(e[0]); first = re.split(r'[,:]', e[1])[0]
             if m:
                 name = re.match(r'[^A-Za-z]+', m[2])[0].strip() if re.match(r'[^A-Za-z]+', m[2]) else ''; latin = m[2][len(name):].strip() or m[3]

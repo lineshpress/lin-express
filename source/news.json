@@ -1,4 +1,7 @@
 [
+ {"v": "1.0.2", "date": "2026-12-24", "items": [
+   ["better", ["In Chinese, nearly 1,200 exits in Guangdong and Hong Kong now show what the sign says.", "中文界面里，广东和香港的近1200个出口现在显示指示牌上的内容。"]],
+   ["fixed", ["Eight exits that named the wrong street or showed stray code.", "更正了八个出口的街道名称和混入的代码。"]]]},
  {"v": "1.0.1", "date": "2026-12-24", "items": [
    ["better", ["On Android, Back closes what is open instead of leaving the app.", "在安卓手机上，“返回”会先关闭当前打开的内容，不会直接退出应用。"]],
    ["better", ["Feedback opens your mail app, already addressed. You only press Send.", "反馈会打开邮件应用，收件人已填好，点“发送”即可。"]],

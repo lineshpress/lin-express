@@ -22,7 +22,7 @@ const bad=[],ok=(c,m)=>{console.log((c?'✓ ':'✗ ')+m);if(!c)bad.push(m)};
  ok(ex.length>=2&&ex.some(t=>/(north|south|east|west)/.test(t)),'station exit list: '+ex.slice(0,3).join(' | '));
  // built-in data exactly as before
  const bi=await p.evaluate(()=>[JSON.stringify(LX.EXITS['GZ:杨箕']),JSON.stringify((LX.PLACES.find(x=>x.en==='Canton Tower')||{}).id)]);
- ok(bi[0]==='[["A","Zhongshan Yilu"],["B","Zhongshan Yilu Interchange"],["C","Zhongshan Yilu"],["D","Zhongshan Yilu"],["F","Gonghe Donglu"]]','built-in exits unchanged: '+bi[0]);
+ ok(bi[0]==='[["A","Zhongshan Yilu"],["B","Zhongshan Yilu Interchange"],["C","Zhongshan Yilu"],["D","Zhongshan Yilu"],["F","Gonghe Lu"]]','built-in exits as they should be: '+bi[0]);
  ok(bi[1]==='"GZ:广州塔"','built-in place unchanged: '+bi[1]);
  // Help: Amap first; What's missing names cities without exit data
  await p.click('#t-help');await p.click('[data-h=find]');await p.waitForTimeout(200);

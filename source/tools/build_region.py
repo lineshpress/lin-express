@@ -234,8 +234,12 @@ PLACES = [list(p) for p in PL.PLACES if p[2] in ST]
 assert len(PLACES) == len(PL.PLACES), [p for p in PL.PLACES if p[2] not in ST]
 EX = json.load(open(B + 'exits_cache.json')) if os.path.exists(B + 'exits_cache.json') else {}
 def _cx(t):
-    t = html.unescape(t).replace('\u00a0', ' '); t = re.sub(r'\(\s*\)', '', t); t = re.sub(r'(\s*,\s*)+', ', ', t); t = re.sub(r'\s+', ' ', t)
+    t = html.unescape(t).replace('\u00a0', ' '); t = re.sub(r'(\d+x)?\d+px\b\s*(-{2,})?|\bthumb\|.*$|\|thumb\b.*$', '', t); t = re.sub(r'\(\s*\)', '', t); t = re.sub(r'(\s*,\s*)+', ', ', t); t = re.sub(r'\s+', ' ', t)
     return t.strip(' ,;')
+# the English list is wrong or old there: the sign (Chinese Wikipedia) and the street on the map (OpenStreetMap) agree on another one
+EXFIX = {('GZ:文化公园', 'D'): "Zhen'an Road", ('GZ:文化公园', 'E'): "Liu'ersan Road", ('SZ:机场东', 'D'): "Bao'an Boulevard (W)", ('GZ:杨箕', 'F'): 'Gonghe Lu', ('HK:落馬洲', 'A'): 'Ha Wan Tsuen',
+         ('GZ:琶洲', 'E'): 'Yuejiang Middle Road, Huizhan East Road: Canton Fair Complex Area B, Canton Fair Complex East station'}
+for (k, c), t in EXFIX.items(): EX[k] = [[a, t if a == c else b] for a, b in EX[k]]
 EXITS = {k: [[c, _cx(t)] for c, t in v if len(_cx(t)) >= 3 and not re.match(r'^(\d+px)+$|^reserved$', _cx(t), re.I)] for k, v in EX.items() if v and k in ST}
 EXITS = {k: v for k, v in EXITS.items() if v}
 # downloadable cities: exits from OpenStreetMap entrances (tools/osm_exits.py), "south-east · 南大街 Nan Dajie";
