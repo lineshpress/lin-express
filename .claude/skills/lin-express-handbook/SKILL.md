@@ -48,7 +48,8 @@ Honour these without re-asking; they were each decided deliberately.
 
 `source/README.md` is the detailed map (adding a city step by step, every tool, credits). Essentials:
 
-- `source/template.html` — the whole app (HTML, CSS, JS). Built by `source/tools/build.py` into `index.html`, `sw.js`,
+- `source/template.html` (HTML and JS), `source/looks.css` (the stylesheet) and `source/intro.css` (start-up animation,
+  first-run setup) — the whole app. Built by `source/tools/build.py` into `index.html`, `sw.js`,
   `packs/*.json`, `source/data_base.json` and the single-file `source/build/lin-express.html` (gitignored; the artifact).
 - Data pipeline: `source/tools/build_region.py` → `source/data_region.json` (everything routable) → `build.py` (runs
   `build_packs.py`) → built-in data + one pack per city + `packs/CNR.json` (national trains).
@@ -62,6 +63,21 @@ Honour these without re-asking; they were each decided deliberately.
   by `webp_maps.py`, called from `build.py`; it skips unchanged maps using `.sources.json` and prunes stale files.
 - Caches in `source/.cache/` are gitignored: a fresh session starts without them.
 
+## The look
+
+One look, the owner's pick after an eye test and samples: a station sign. The design is
+`docs/superpowers/specs/2026-12-24-station-sign-look-design.md`; the look before it is on the branch `old-design`. Rules:
+
+- **Station boards are separate cards, and the line that joins them stays outside them.** It never crosses a board.
+- Settings live behind the gear, each with every option kept: text size (`lin-text` s m l), corners (`lin-corners` crisp soft
+  round), map (`lin-map` behind top end), connecting line (`lin-line` side gap), light or dark (`lin-theme`), Easy view
+  (`lin-easy`). They are applied before the first paint. Text size is a `zoom` on the words, never on maps or the bar.
+- Searching opens a small popup under the field, never a full-screen menu; recent trips are always in view.
+- The map can always be dragged, pinched and tapped.
+- Colours are variables, set only in the first two blocks of `looks.css`. Metro line colours come from the data (`lcss()`),
+  and are lightened in dark (`lite()`); never theme them.
+- Labels must be able to grow and wrap: other languages are coming (Simplified Chinese, Khmer).
+
 ## Build and test
 
 Use the lin-express-ship skill to build, test and release — it runs all of this in one script. For a single check:
@@ -69,7 +85,8 @@ Use the lin-express-ship skill to build, test and release — it runs all of thi
 ```bash
 python3 source/tools/build_region.py && python3 source/tools/build.py
 python3 -m http.server 8765        # from the repo root, in the background; many tests need it
-node source/tools/exits.js /tmp/shots       # any suite: test3 mob feat packs dlui updbtn maps swfirst exits notices stretch opening stepfree
+node source/tools/exits.js /tmp/shots       # any suite: test3 mob feat packs dlui updbtn maps swfirst exits notices stretch opening stepfree sign
+bash .claude/skills/lin-express-ship/scripts/suites.sh sign mob     # several side by side; no names = all 14, under 2 minutes
 python3 source/tools/test_exits_places.py   # and test_webp_maps.py, test_notices.py — print "ok"
 python3 source/tools/notices.py             # checks notices.json
 node source/tools/searchcheck.js            # every station findable, downloaded or not
