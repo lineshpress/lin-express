@@ -20,12 +20,12 @@ something new to try = the next `X.Y` with `"big": true`, a title and cards; fix
 bash .claude/skills/lin-express-ship/scripts/ship.sh            # add --data if place/exit/city data or build_region inputs changed
 ```
 
-It builds (`build.py`; with `--data` first `build_region.py`), runs the data check, the notices check (`notices.py`), the Python tests, the Playwright
+It builds (`build.py`; with `--data` first `build_region.py`), runs the data check, the check that every line and station is really in use (`line_status.py`; when it stops the release, look the line up and answer it as the handbook's "Is it running?" says), the notices check (`notices.py`), the Python tests, the Playwright
 suites (`suites.sh`: four at a time, `updbtn` last and alone) against a local copy on port 8765 (it starts and stops its own server if none is running), then `searchcheck.js`
 and `audit.py` (`--quick` skips those two, ~2 min saved — only for quick in-between checks, never for the real ship).
 About 4 minutes. It stops at the first failure and prints the log path: read the log, fix the cause, run again.
 
-A failure is information, not an obstacle: never loosen a test or the data check to get through. If a test is wrong
+A failure is information, not an obstacle: never loosen a test, the data check or the line status check to get through. If a test is wrong
 because the app intentionally changed, update the test in its own clearly described change and say so to the owner.
 
 Run it while you work as often as you like. Once everything is committed you can go straight to step 3 — the `--push`

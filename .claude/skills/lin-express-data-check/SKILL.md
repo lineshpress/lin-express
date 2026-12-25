@@ -23,6 +23,8 @@ python3 .claude/skills/lin-express-data-check/scripts/check_data.py --city XA --
   before applying it. It writes nothing.
 - It exits 1 on a blocking problem. It takes about a second.
 
+This check is about names, positions and exits. Whether a line or station is **open** is another one: `python3 source/tools/line_status.py` (handbook, "Is it running?"). Run both after any change to stations or lines.
+
 ## What it reports and what to do
 
 **Blocking (fix, then rebuild):**

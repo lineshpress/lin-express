@@ -154,7 +154,8 @@ One look, the owner's pick after an eye test and samples: a station sign. The de
 - The tip under a trip (`taxiOf`, `taxHTML`, `openTax`): only when the quickest way by train still takes 45 minutes more than the car **and** twice as long, up to 45 km, on the same side of the border, and not over open water
   (`WATER`: the mouth of the Pearl River, the strait before Hainan). Of nearby train stations about 1 pair in 5 gets it, of metro stations 1 in 60. The time by car is our own estimate (`taxiMin`), so always "about".
 - The popup says why, and the map moves closer with a dashed line (the owner's choice); it stands above the menu so that the map stays in view and movable. Not on the board; in Easy view on the first card only.
-- Tests: `node source/tools/taxi.js SHOTS [r p m s w e g b]`. Samples: "Taxi tip …" and "DiDi tip sample" artifacts; leave them as they are.
+- The 45 minutes and “twice as long” are real times (with the wait), not the weights the planner uses to prefer fewer changes. Closing the popup never moves the page. In Hong Kong the railway is 港鐵, not 地铁.
+- Tests: `node source/tools/taxi.js SHOTS [r p m s w e g b v]`. Samples: "Taxi tip …" and "DiDi tip sample" artifacts; leave them as they are.
 
 ## Updates (What's new) and feedback
 
@@ -177,7 +178,8 @@ python3 source/tools/build_region.py && python3 source/tools/build.py
 python3 -m http.server 8765        # from the repo root, in the background; many tests need it
 node source/tools/exits.js /tmp/shots       # any suite: taxi stops ends test3 mob feat packs dlui updbtn maps swfirst exits notices stretch opening stepfree sign lang guide themes news
 bash .claude/skills/lin-express-ship/scripts/suites.sh sign mob     # several side by side; no names = all of them, about 2 minutes
-python3 source/tools/test_exits_places.py   # and test_exits_zh.py, test_webp_maps.py, test_notices.py, test_news.py — print "ok"
+python3 source/tools/test_exits_places.py   # and test_exits_zh.py, test_webp_maps.py, test_notices.py, test_news.py, test_line_status.py — print "ok"
+python3 source/tools/line_status.py         # has every line and station proof that it is running?
 python3 source/tools/notices.py             # checks notices.json
 node source/tools/searchcheck.js            # every station findable, downloaded or not
 python3 source/tools/audit.py               # network reachability
@@ -211,10 +213,25 @@ A scheduled task ("Lin Express monthly update check", id `trig_01MjpfocYXGcmqLtD
 update_trigger tool) runs on the 1st of each month (20:31 Shanghai time) in a fresh cloud session and sends the owner a
 plain-English summary as a phone notification. It runs
 `python3 source/tools/update_check.py`, which downloads OpenStreetMap routes and stops, exits and places, and the Rail Map
-Painter gallery, then writes `source/.cache/update_report.md`, then the data check with `--fresh` on what the downloads would give, and drafts suggested service notices (closures, openings, holiday timetables in the next ~6 weeks, each with a source) as ready-to-paste JSON. It reports only — no changes, no `--accept`, no push.
+Painter gallery, then writes `source/.cache/update_report.md`, then `line_status.py` on fresh Wikipedia pages (what needs an answer is in the report), then the data check with `--fresh` on what the downloads would give, and drafts suggested service notices (closures, openings, holiday timetables in the next ~6 weeks, each with a source) as ready-to-paste JSON. It reports only — no changes, no `--accept`, no push.
 When the owner asks to act on a report: fix, rebuild, test, ship, then `update_check.py --cached --accept` to record the
-new baseline (`source/update_known.json`). The environment's setup script installs pyarrow, pypinyin and
+new baseline (`source/update_known.json`; a new difference needs a reason there under `why`) and to confirm the lines. The environment's setup script installs pyarrow, pypinyin and
 opencc-python-reimplemented.
+
+## Is it running? Every line and station needs proof
+
+The owner asked for this in December 2026, after the app turned out to send people to about 40 stations that were shut or had never opened (Guangzhou Airport South for seven months), and to lack more than 50 open ones.
+
+- **A line or station goes into the app only with proof that people can use it today**, and comes out the day it can't. Drawn on a map, in OpenStreetMap, or in last year's plan is no proof.
+- `source/line_status.json` is the register and `source/tools/line_status.py` the check (its first lines explain every part). It is part of every release: no proof, no release. Never get past it by
+  writing an answer you haven't looked up. An answer says why, from where and when.
+- What stops a release: a sign on a line's Wikipedia page without an answer (grey row, 暂缓开通, 停用 …), `+` a station in its table that the app lacks, `?` a table that couldn't be compared (do it by hand),
+  something that opened or closed according to the year's list, anything from `shut` in the app, a date in `again` that has come, a line not confirmed for four months, and a difference from OpenStreetMap without a reason (`why` in `update_known.json`).
+- **When `again` stops a release:** look the thing up. If it's open: add it, and drop the date. If not: a new date. `again` is also the list of what to add next.
+- A station that is shut goes under `shut`, so that it can't come back with the next import. Take it out of there when it opens.
+- Wikipedia is late with small lines that stop: **search the news every month** for trams, Sky Shuttles and trackless trams (停运, 暂停运营). Lines without a page of their own (13 of them) are confirmed only that way: put the date and source under `lines` yourself.
+- An airport, museum or railway station that moves is the same kind of mistake: look at `places.py`, the `tips` in `pack_meta.py` and `LINKS` too.
+- It lowers the risk, it is no promise: say "checked on …", not "always right". Closures of a day or two are notices, not data.
 
 ## Service notices and the last stretch
 
