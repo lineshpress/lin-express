@@ -131,6 +131,21 @@ One look, the owner's pick after an eye test and samples: a station sign. The de
 - Khmer is OFF until a relative of the owner has checked it. The draft is `source/lang/km-draft.json` (not used by the app) and
   the sample artifact "Lin Express language sample"; leave both as they are.
 
+## Train times, fares and which trains exist
+
+- Every national (and Guangdong) railway carries `at` (minutes per stop) and `yu` (yuan per stop), worked out by `rail_cn.py: table()` from published timetables:
+  `source/rail_times.json` (`[trains a day, fastest, usual, slowest, 2nd class fare]` for each pair of stations), written by `rail_times.py --save` from the pages of
+  trains.ctrip.com it has read. "Usual" = a third of the trains are this quick. Never type a time by hand unless no page has it (`TIMES`, `FARES`, with the source).
+- To add or check trains: `rail_times.py guangzhou-liuzhou` (pinyin of the two cities, at most 2 processes, one page per 2 s; the site is sometimes slow: run it in the background),
+  then `--save`, a line in `SERVICES` (stops in order, `every` = 16 hours / trains a day), its Wikipedia title in `_R` of `line_status.py`, Chinese for its name and note.
+- Two railways between the same two stations (Shantou – Shanwei): put the pair in `OTHERWAY`, or its times pull the clock of the wrong one.
+- Checks: `test_rail_times.py` (every railway against every published time and fare, no jumps, no zigzag), `long.js` (every pair with 8 trains a day or more, as the app plans it).
+  Both only know pages that were read. `gaps.js` looks for what nobody read: stations on no line together where the app takes far longer than the distance explains. Most are
+  true gaps on the ground; look the likely ones up. Run it after adding a railway or a station. (It found Shangrao – Fuzhou, 68 trains a day, shown as 5 hours.)
+- Waiting: before the first booked train at most 10 minutes count (`seatWait`: people come for their train), between two trains half the interval, at most 45 (`waitOf`).
+  A line with a few trains a day only drops in the order of the ways (`rareOf`); that is never part of the time shown.
+- Tickets to or from Hong Kong West Kowloon have a price of their own (`railFare`).
+
 ## Trips with several stops
 
 - The owner finds a screen that grows with every stop confusing and ugly: show each place once, one trip at a time, and keep the Route tab the same height. A back button never adds a stop.
@@ -181,11 +196,12 @@ python3 source/tools/build_region.py && python3 source/tools/build.py
 python3 -m http.server 8765        # from the repo root, in the background; many tests need it
 node source/tools/exits.js /tmp/shots       # any suite: taxi stops ends test3 mob feat packs dlui updbtn maps swfirst exits notices stretch opening stepfree sign lang guide themes news
 bash .claude/skills/lin-express-ship/scripts/suites.sh sign mob     # several side by side; no names = all of them, about 2 minutes
-python3 source/tools/test_exits_places.py   # and test_exits_zh.py, test_webp_maps.py, test_notices.py, test_news.py, test_line_status.py — print "ok"
+python3 source/tools/test_exits_places.py   # and test_exits_zh.py, test_webp_maps.py, test_notices.py, test_news.py, test_line_status.py, test_rail_times.py — print "ok"
 python3 source/tools/line_status.py         # has every line and station proof that it is running?
 python3 source/tools/notices.py             # checks notices.json
 node source/tools/searchcheck.js            # every station findable, downloaded or not
 python3 source/tools/audit.py               # network reachability
+node source/tools/long.js                   # busy train trips against the timetable; gaps.js: railways the app doesn't know
 node source/tools/citytrips.js XA "钟楼>北客站"   # plan real trips in a city with the real app
 ```
 
@@ -314,7 +330,12 @@ in January. New-station positions come from OpenStreetMap via QLever (`coords_os
 ## For the January 2027 update (agreed with the owner on 25 December 2026; delete this part once it is live)
 
 - What opened or closed around New Year: the `again` dates in `source/line_status.json` and the report of the monthly check on 1 January. Look each one up first.
-- This year's new high-speed lines are not in `packs/CNR.json` yet (`source/tools/rail_cn.py`).
-- Beihai station is missing.
-- Guangzhou South – Liuzhou shows about 280 minutes, should be about 200. The times of the national trains are estimates (one average speed for each service), so others can be off too.
-- Linchang – Chahe in Nanjing gives two times in one step: 22 minutes, and "about 20 minutes" in the note. The other links by taxi in `source/tools/region_lines.py` are written the same way.
+- Already done on the branch `beta-1.1.3` (December 2026), waiting for that release: real times and fares for every railway, about 95 more services, this year's new lines, Beihai,
+  the changes between two stations of one city, one time only in the steps by car, room for eight numbers on a narrow phone.
+- Lines expected at the end of December that were not open on the 25th: 济滨, 南珠 (玉林北 – 岑溪东), 衡港, 银巴, 杭州 – 德清 (Line 10), Beijing 22, Shijiazhuang 1, Guangzhou 12 and 13.
+  The whole 渝昆 line is expected in June 2027.
+- Draft of the What's new entry (first in `source/news.json` when it ships; add what opened, check every example once more against the app):
+
+```json
+{"v": "1.1.3", "date": "2027-01-??", "items": [["fixed", ["National trains now show real travel times and ticket prices, taken from the published timetables. Many were wrong: Guangzhou to Liuzhou takes about 3 h 20, not 4 h 40.", "全国列车的行程时间和票价现已按公布的时刻表更正。以前不少是错的，例如广州到柳州约3小时20分钟，不是4小时40分钟。"]], ["new", ["About 95 more direct trains, among them Guangzhou and Shenzhen to Meizhou, Shenzhen to Shantou, Shanghai to Hefei and Wuhan, and the lines that opened in 2026.", "新增约95条直达列车线路，例如广州、深圳到梅州，深圳到汕头，上海到合肥、武汉，以及2026年新开通的线路。"]], ["fixed", ["Trains that leave from another station than the app said: Guangzhou to Haikou leaves from Guangzhou Baiyun, Beijing to Taiyuan from Beijing Fengtai.", "更正了部分列车的出发站：广州去海口在广州白云站上车，北京去太原在北京丰台站上车。"]], ["better", ["Changing between two stations of one city, in Jinan, Harbin, Tianjin and others, now has its own step by metro.", "在济南、哈尔滨、天津等城市的两座火车站之间换乘时，现在会写明怎么坐地铁。"]], ["fixed", ["A trip with eight places on a small phone: the numbers no longer lie on top of each other.", "在小屏手机上，八个地点的行程，编号不再互相重叠。"]]]}
+```

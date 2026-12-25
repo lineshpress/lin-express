@@ -50,7 +50,7 @@ HUAIBENG 淮宿蚌城际铁路|HUAIFU 淮阜高速铁路|ZHENGFU 郑阜高速铁
 HAMU 哈牡客运专线|HAQI 哈齐客运专线|HAYI 哈伊高速铁路|DANDA 丹大铁路|SHENDAN 沈丹客运专线|JINQIN 津秦客运专线,秦沈客运专线|JINGQIN 京唐城际铁路,津秦客运专线|CHENGKUN 成昆铁路|ANLIU 沪昆高速铁路,安六客运专线
 DUNHUANG 兰新客运专线,敦煌铁路|TAIJIAO 郑太高速铁路|WUJIU 武九客运专线|CHANGJIU 昌九城际铁路|JINJIAN 杭黄高速铁路,金建高速铁路|LANYU 兰渝铁路,西成客运专线
 HUNING2 沪宁城际铁路|HUSUTONG2 沪苏通铁路|HUHE 京沪高速铁路,合宁铁路|HUWU 京沪高速铁路,合宁铁路,合武铁路|HUKUN2 沪昆高速铁路|HUSUHU2 沪苏湖高速铁路,商合杭高速铁路|HUCHANG 沪苏湖高速铁路,杭黄高速铁路,昌景黄高速铁路,昌赣高速铁路,赣深高速铁路
-HANGFU 沪昆高速铁路,金温铁路,杭深铁路|FUXIA 福厦高速铁路|XIASHEN2 厦深铁路|XIALONG 龙厦铁路|CHENGYU2 成渝高速铁路|YUGUANG 渝贵铁路,贵广客运专线|JINGJIN2 京津城际铁路|JINGXING 津兴城际铁路|SHANTOU 厦深铁路|SHANGFU 合福高速铁路|JIWEI 济青高速铁路,莱荣高速铁路|JIWEI2 胶济客运专线,莱荣高速铁路|JINCHANG 津秦客运专线,秦沈客运专线,哈大客运专线
+HANGFU 沪昆高速铁路,金温铁路,杭深铁路|FUXIA 福厦高速铁路|XIASHEN2 厦深铁路|XIALONG 龙厦铁路|CHENGYU2 成渝高速铁路|YUGUANG 渝贵铁路,贵广客运专线|JINGJIN2 京津城际铁路|JINGXING 津兴城际铁路|SHANTOU 厦深铁路|GUANGLIU 南广铁路,柳梧铁路|HADA2 哈大客运专线|NINGYANG 连镇铁路|CHENGGUI2 成贵客运专线|GANSHEN2 赣深高速铁路|JILIAN 济青高速铁路,青盐铁路|JINGQING 京沪高速铁路,济青高速铁路|SHANGFU 合福高速铁路|JIWEI 济青高速铁路,莱荣高速铁路|JIWEI2 胶济客运专线,莱荣高速铁路|JINCHANG 津秦客运专线,秦沈客运专线,哈大客运专线
 JIAOJI2 京沪高速铁路,胶济客运专线|JIZHENG2 济郑高速铁路|JIZHENG3 济郑高速铁路|JIQING2 济青高速铁路|HEFU 郑阜高速铁路,商合杭高速铁路|HEHANG 商合杭高速铁路|WUGUANG3 京广高速铁路|XIYAN2 西延高速铁路|ZHONGLAO2 昆玉铁路,玉磨铁路'''
 RAIL = {a: b.split(',') for a, b in (x.split(' ') for x in re.split(r'[|\n]', _R))}
 BAD = r'暂缓|缓开|未开通|未启用|未开放|预留|未投入|停用|停运|停办|停止营运|停止运营|停止客运|暂停|临时关闭|不停靠|甩站|兴建中|建设中|施工中|在建|规划中|远期|拆除|废止'

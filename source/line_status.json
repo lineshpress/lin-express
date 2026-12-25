@@ -2347,6 +2347,30 @@
 "JIWEI2": [
 "2026-12-25",
 "zh.wikipedia: 胶济客运专线、潍荣高速铁路"
+],
+"GUANGLIU": [
+"2026-12-25",
+"zh.wikipedia: 南广铁路、柳梧铁路"
+],
+"HADA2": [
+"2026-12-25",
+"zh.wikipedia: 哈大高速铁路"
+],
+"NINGYANG": [
+"2026-12-25",
+"zh.wikipedia: 连镇铁路"
+],
+"CHENGGUI2": [
+"2026-12-25",
+"zh.wikipedia: 成貴客運專線"
+],
+"GANSHEN2": [
+"2026-12-25",
+"zh.wikipedia: 赣深高速铁路"
+],
+"JILIAN": [
+"2026-12-25",
+"zh.wikipedia: 济青高速铁路、青盐铁路"
 ]
 },
 "signs": {
@@ -4151,6 +4175,12 @@
 "R:沥林北@GZHZ": [
 "沥林北站是广惠城际铁路的地面车站，位于中国广东省惠州市惠城区沥林镇、京九铁路已关闭的沥林站旁，为广惠城际进入惠州的第一站"
 ],
+"R:济南东@JILIAN": [
+"开通后，济南东至青岛北间，若中途不停靠其他站，列车运行时间为1小时26分"
+],
+"R:济南东@JINGQING": [
+"开通后，济南东至青岛北间，若中途不停靠其他站，列车运行时间为1小时26分"
+],
 "R:济南东@JIQING": [
 "开通后，济南东至青岛北间，若中途不停靠其他站，列车运行时间为1小时26分"
 ],
@@ -4162,6 +4192,9 @@
 ],
 "R:济南东@JIYAN": [
 "开通后，济南东至青岛北间，若中途不停靠其他站，列车运行时间为1小时26分"
+],
+"R:深圳@GANSHEN2": [
+"its name is in slanted letters: not open"
 ],
 "R:深圳北@GANSHEN": [
 "而既有平南铁路深圳西站取消办理客运服务并拆除，同时将深圳西站的客运职能转移至同线的深圳西丽站"
@@ -4289,6 +4322,9 @@
 "R:青岛@JIQING2": [
 "its name is in slanted letters: not open",
 "ssmall}}（规划中）",
+"按业务性质为客货运站"
+],
+"R:青岛@YANHAI": [
 "按业务性质为客货运站"
 ],
 "R:顺德@GZJM": [
@@ -10306,6 +10342,30 @@
 [
 "2025年10月28日起烟台南站封闭施工，停办客运业务且正线中断运营，外界往来牟平、威海、荣成方向列车需经由莱荣高速铁路运行，计划2027年6月30日竣工",
 "因规划中的荣成存车场尚未动工，城铁由于缺乏动车运用设施，导致荣成站夜间所有站台停满过夜动车组列车"
+]
+],
+"R:济南东@JILIAN": [
+"about travel time; trains.ctrip.com, 25 December 2026: 10 trains a day Jinan East - Qingdao West",
+[
+"开通后，济南东至青岛北间，若中途不停靠其他站，列车运行时间为1小时26分"
+]
+],
+"R:济南东@JINGQING": [
+"about travel time; trains.ctrip.com, 25 December 2026: 12 trains a day Beijing South - Jinan East",
+[
+"开通后，济南东至青岛北间，若中途不停靠其他站，列车运行时间为1小时26分"
+]
+],
+"R:深圳@GANSHEN2": [
+"slanted because it is off the main line; trains.ctrip.com, 25 December 2026: 13 trains a day Shenzhen - Huizhou North",
+[
+"its name is in slanted letters: not open"
+]
+],
+"R:青岛@YANHAI": [
+"a passenger and goods station, in use; trains.ctrip.com, 25 December 2026: 10 trains a day Qingdao - Lianyungang",
+[
+"按业务性质为客货运站"
 ]
 ]
 },

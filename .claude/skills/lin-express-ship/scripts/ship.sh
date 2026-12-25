@@ -49,7 +49,7 @@ python3 source/tools/notices.py || fail 'notices.json has problems (see above)'
 
 # 3. tests ------------------------------------------------------------------------------------------------
 say 'python tests'
-for t in test_webp_maps test_exits_places test_exits_zh test_notices test_news test_line_status; do
+for t in test_webp_maps test_exits_places test_exits_zh test_notices test_news test_line_status test_rail_times; do
   python3 source/tools/$t.py > "$LOGS/$t.log" 2>&1 && tail -1 "$LOGS/$t.log" | grep -qx ok && echo "$t ok" || { tail -15 "$LOGS/$t.log"; fail "$t"; }
 done
 
