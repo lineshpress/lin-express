@@ -398,9 +398,9 @@ const hav=(a,b)=>{const R=6371,t=Math.PI/180,dl=(b[0]-a[0])*t,dn=(b[1]-a[1])*t;c
 // at: minutes from the first stop, as the usual trains run, and yu: the 2nd class fare from there (rail_cn.py); a line without them goes by distance
 const hopT=(l,a,b)=>{if(l.mins)return l.mins;if(l.at)return Math.abs(l.at[l.st.indexOf(a)]-l.at[l.st.indexOf(b)]);const d=hav(ST[a].ll,ST[b].ll);if(isRail(l))return d*1.15/l.speed*60+1.5;const dd=Math.min(Math.max(d*1.05,0.6),30);return dd/(SPEED[l.id]||(l.kind==='tram'?20:45))*60+0.5};
 const WAIT=3.5,XFER=4.5,RAILX=12;
-const waitOf=l=>isRail(l)?Math.min(l.every/2,45):2.5;
-// ways are compared with the whole wait, so frequent trains win; but a seat is booked, and people leave home for their train: of the wait for the first one, the time shown has 10 minutes at most
-const spareWait=l=>l&&isRail(l)?Math.max(0,waitOf(l)-10):0;
+// a wait between two trains in one station: half the time to the next one, 45 minutes at most. Coming from outside, the seat is booked and people
+// leave for their train: 10 minutes at most. rareOf: ways with a train that goes only a few times a day come a little later in the list; no part of the time shown
+const waitOf=l=>isRail(l)?Math.min(l.every/2,45):2.5,seatWait=l=>isRail(l)?Math.min(l.every/2,10):2.5,rareOf=l=>isRail(l)?Math.min(Math.max(l.every-60,0)/9,20):0;
 /* ---------- one graph for every line, train and walking link ---------- */
 const G={adj:{},at:{},ln:{}};
 for(const l of D.lines){const n=l.st.length;
@@ -410,13 +410,13 @@ for(const l of D.lines){const n=l.st.length;
 for(const sid in G.at){const ks=G.at[sid];for(const a of ks)for(const b of ks){const la=G.ln[a],lb=G.ln[b];if(la===lb)continue;G.adj[a].push([b,isRail(lb)?RAILX+waitOf(lb):XFER,'x'])}}
 // a link joins two entrances, not two platforms: out|station is where you leave, in|station where you come in. Getting off, being early and the wait
 // lie between entrance and platform, so a trip that starts or ends on foot has none of them
-const door=(way,s)=>{const k=way+'|'+s;if(!G.adj[k]){G.adj[k]=[];G.ln[k]={};for(const a of G.at[s]||[]){const r=isRail(G.ln[a]);if(way==='out')G.adj[a].push([k,r?ST[s].alight:0,'d']);else G.adj[k].push([a,r?ST[s].board+waitOf(G.ln[a]):2.5,'d'])}}return k};
+const door=(way,s)=>{const k=way+'|'+s;if(!G.adj[k]){G.adj[k]=[];G.ln[k]={};for(const a of G.at[s]||[]){const r=isRail(G.ln[a]);if(way==='out')G.adj[a].push([k,r?ST[s].alight:0,'d']);else G.adj[k].push([a,r?ST[s].board+seatWait(G.ln[a])+rareOf(G.ln[a]):2.5,'d'])}}return k};
 D.links.forEach(([A,B,m],li)=>{for(const [X,Y] of [[A,B],[B,A]])G.adj[door('out',X)].push([door('in',Y),m,'l',li])});
 function dijkstra(src,xpen,ban){
   const dist={},prev={},pe={},done=new Set();
   const heap=[];const push=(k,d)=>{heap.push([d,k]);let i=heap.length-1;while(i>0){const p=(i-1)>>1;if(heap[p][0]<=heap[i][0])break;[heap[p],heap[i]]=[heap[i],heap[p]];i=p}};
   const pop=()=>{const top=heap[0],last=heap.pop();if(heap.length){heap[0]=last;let i=0;for(;;){const l=2*i+1,r=l+1;let m=i;if(l<heap.length&&heap[l][0]<heap[m][0])m=l;if(r<heap.length&&heap[r][0]<heap[m][0])m=r;if(m===i)break;[heap[m],heap[i]]=[heap[i],heap[m]];i=m}}return top};
-  for(const k of G.at[src]||[]){const l=G.ln[k];if(ban.has(l.id))continue;const d0=isRail(l)?ST[src].board+waitOf(l):WAIT;dist[k]=d0;push(k,d0)}
+  for(const k of G.at[src]||[]){const l=G.ln[k];if(ban.has(l.id))continue;const d0=isRail(l)?ST[src].board+seatWait(l)+rareOf(l):WAIT;dist[k]=d0;push(k,d0)}
   if(G.adj['out|'+src]){dist['out|'+src]=0;push('out|'+src,0)}
   while(heap.length){const [d,k]=pop();if(done.has(k))continue;done.add(k);
     for(const e of G.adj[k]){const n=e[0];if(ban.has(G.ln[n].id)||(e[2]==='l'&&ban.has('L'+e[3])))continue;
@@ -443,7 +443,8 @@ function trip(a,b,xpen,ban){
   const rides=out.filter(l=>l.line);
   // w: what the ways are compared by, with the 14 minutes that "Fewer changes" adds to every change; t: how long it takes
   const pen=xpen*path.filter(k=>R.pe[k]&&/[xl]/.test(R.pe[k][2])).length;
-  return {t:bt-pen-spareWait(LN[(rides.find(l=>isRail(LN[l.line]))||{}).line]),w:bt,legs:out,xf:Math.max(rides.length-1,0)};
+  const rare=path.reduce((s,k)=>s+(!R.prev[k]||R.prev[k].startsWith('in|')?rareOf(G.ln[k]):0),0);
+  return {t:bt-pen-rare,w:bt,legs:out,xf:Math.max(rides.length-1,0)};
 }
 function dirOf(leg){
   const L=LN[leg.line],n=L.st.length,a=leg.idx[0],b=leg.idx[1];
@@ -635,7 +636,7 @@ const clk=m=>{m=((Math.round(m)%1440)+1440)%1440;return `${String(Math.floor(m/6
 /* when each leg starts, spreading waits and station time over the trip estimate */
 function timeline(tr){const pre=[],post=[];let prevRide=false;
   tr.legs.forEach((l,i)=>{let p=0,q=0;
-    if(l.line){const L=LN[l.line];if(isRail(L)){const a=ST[L.st[l.idx[0]]];p=(a.board||20)+waitOf(L);q=ST[L.st[l.idx[l.idx.length-1]]].alight||5}else p=prevRide?4.5:2.5;prevRide=true}
+    if(l.line){const L=LN[l.line];if(isRail(L)){const a=ST[L.st[l.idx[0]]];p=(a.board||20)+seatWait(L);q=ST[L.st[l.idx[l.idx.length-1]]].alight||5}else p=prevRide?4.5:2.5;prevRide=true}
     else prevRide=false;pre.push(p);post.push(q)});
   const rides=tr.legs.reduce((s,l)=>s+l.t,0),extra=pre.reduce((a,b)=>a+b,0)+post.reduce((a,b)=>a+b,0),k=extra>0?Math.max(tr.t-rides,0)/extra:0;
   let t=0;return tr.legs.map((l,i)=>{t+=pre[i]*k;const at=t;t+=l.t;const end=t;t+=post[i]*k;return {leg:l,at,end}})}

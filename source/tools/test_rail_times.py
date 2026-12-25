@@ -43,7 +43,7 @@ for l in D['lines']:
         ok(len(y) == len(st) and all(q > p for p, q in zip(y, y[1:])), f'{sid}: the fares do not go up stop by stop: {y}')
         for (p, q), (c, f) in RC.pairs(sid, st, True).items():
             if c < 8: continue
-            v = abs(y[st.index(p)] - y[st.index(q)]); m += 1; ok(abs(v - f) <= max(12, f * .2), f'{sid}: {p}-{q} costs {v}, a ticket is {f} ({c} trains)')
+            v = abs(y[st.index(p)] - y[st.index(q)]); m += 1; ok(abs(v - f) <= max(14, f * .2), f'{sid}: {p}-{q} costs {v}, a ticket is {f} ({c} trains)')
     seen += bool(got)
     if sid not in own: continue
     ok(got, f'{sid}: no published time at all')

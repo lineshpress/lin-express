@@ -194,7 +194,7 @@ SERVICES = [
       '无锡东', '苏州北', '昆山南', '上海虹桥'],
      'Beijing South to Shanghai Hongqiao in 4½ to 6 hours. Book ahead at weekends and holidays.' + C12306),
     ('JINGHE', 'Beijing – Hefei – Fuzhou high-speed rail', 'G', 40, 260, 0.47,
-     ['北京南', '济南西', '徐州东', '蚌埠南', '合肥南', '巢湖东', '黄山北', '武夷山北', '南平市', '福州'],
+     ['北京南', '济南西', '徐州东', '蚌埠南', '合肥南', '巢湖东', '黄山北', '上饶', '武夷山北', '南平市', '福州'],
      'Via Huangshan North (for Mount Huangshan) and Wuyishan.' + C12306),
     ('JINGJIN', 'Beijing – Tianjin intercity', 'C', 10, 220, 0.44, ['北京南', '天津'],
      'About 35 minutes, trains every few minutes. Some continue to Tianjin West or Binhai.'),
@@ -214,7 +214,7 @@ SERVICES = [
       '贵阳北', '安顺西', '昆明南'],
      'The long east–west line: Shanghai to Changsha in about 4½ hours, to Kunming in about 11.' + C12306),
     ('HANGSHEN', 'Hangzhou – Ningbo – Fuzhou – Xiamen – Shenzhen coast line', 'G/D', 30, 210, 0.4,
-     ['杭州东', '绍兴北', '宁波', '台州西', '温州南', '福州南', '莆田', '泉州', '厦门北', '潮汕', '深圳北'],
+     ['杭州东', '绍兴北', '宁波', '台州西', '温州南', '福州南', '莆田', '泉州', '厦门北', '漳州', '饶平', '潮汕', '深圳北'],
      'Down the coast: Hangzhou to Xiamen about 5 hours, Xiamen to Shenzhen about 3½.' + C12306),
     ('HURONG', 'Shanghai – Nanjing – Hefei – Wuhan – Chongqing – Chengdu', 'G/D', 30, 230, 0.4,
      ['上海虹桥', '南京南', '合肥南', '六安', '汉口', '宜昌东', '恩施', '利川', '涪陵北', '重庆北', '成都东'],
@@ -224,7 +224,7 @@ SERVICES = [
      ['杭州东', '富阳', '桐庐', '建德', '千岛湖', '绩溪北', '黄山北'],
      'Through the hills to Qiandao Lake and Huangshan North (buses to Mount Huangshan, about 1 hour). Some trains start at Shanghai Hongqiao.' + C12306),
     ('JINGGANG', 'Hefei – Nanchang – Ganzhou – Shenzhen high-speed rail', 'G', 90, 250, 0.54,
-     ['合肥南', '安庆', '庐山', '南昌西', '吉安西', '赣州西', '河源东', '惠州北', '深圳北'],
+     ['合肥南', '安庆', '庐山', '南昌西', '吉安西', '赣州西', '龙川西', '河源东', '惠州北', '深圳北'],
      'Part of the Beijing–Hong Kong line through Jiangxi.' + C12306),
     ('XULAN', 'Xuzhou – Zhengzhou – Xi’an – Lanzhou high-speed rail', 'G', 40, 265, 0.44,
      ['徐州东', '商丘', '开封北', '郑州东', '洛阳龙门', '三门峡南', '华山北', '西安北', '宝鸡南', '天水南', '兰州西'],
@@ -238,11 +238,11 @@ SERVICES = [
      'About 1½ to 2 hours to Chongqing North. Trains to Chongqing West are quicker, about 1½ hours.' + C12306),
     ('CHENGGUI', 'Chengdu – Yibin – Guiyang high-speed rail', 'G/D', 30, 220, 0.46,
      ['成都东', '乐山', '宜宾西', '贵阳东'], C12306.strip()),
-    ('CHENGLE', 'Chengdu – Leshan – Emeishan intercity', 'D', 30, 180, 0.39, ['成都东', '乐山', '峨眉山'],
+    ('CHENGLE', 'Chengdu – Leshan – Emeishan intercity', 'D', 30, 180, 0.39, ['成都东', '乐山', '峨眉', '峨眉山'],
      'For the Leshan Giant Buddha (bus from Leshan station, about 30 minutes) and Mount Emei (bus from Emeishan station).' + C12306),
     ('YUGUI', 'Chongqing – Guiyang high-speed rail', 'G/D', 20, 200, 0.36, ['重庆西', '遵义', '贵阳北'], C12306.strip()),
     ('GUIGUANG2', 'Guiyang – Guilin – Guangzhou high-speed rail', 'G/D', 40, 230, 0.41,
-     ['贵阳北', '都匀东', '桂林西', '阳朔', '贺州', '广州南'],
+     ['贵阳北', '都匀东', '桂林西', '阳朔', '贺州', '怀集', '广州南'],
      'Guilin West and Yangshuo for the Li River. Guangzhou South to Guilin about 2½ hours.' + C12306),
     ('GUILIN', 'Guangzhou – Yangshuo – Guilin high-speed rail', 'G/D', 30, 230, 0.41,
      ['广州南', '贺州', '阳朔', '桂林北'],
@@ -250,7 +250,7 @@ SERVICES = [
     ('HENGLIU', 'Changsha – Guilin – Nanning railway', 'G/D', 60, 200, 0.37,
      ['长沙南', '衡阳东', '桂林北', '桂林', '柳州', '南宁东', '南宁'], C12306.strip()),
     ('NANGUANG2', 'Nanning – Guangzhou high-speed rail', 'G/D', 20, 220, 0.43,
-     ['南宁', '南宁东', '贵港', '梧州南', '广州南'], 'About 3½ hours.' + C12306),
+     ['南宁', '南宁东', '贵港', '梧州南', '郁南', '广州南'], 'About 3½ hours.' + C12306),
     ('YUNGUI', 'Kunming – Nanning high-speed rail', 'D', 40, 200, 0.38, ['昆明', '昆明南', '百色', '南宁', '南宁东'], C12306.strip()),
     ('DALI', 'Kunming – Dali – Lijiang railway', 'D', 120, 150, 0.42, ['昆明', '大理', '丽江'],
      'Leaves from Kunming station (not Kunming South). Dali about 2 hours, Lijiang about 4.'),
@@ -369,7 +369,7 @@ SERVICES = [
      ['青岛北', '烟台'],
      C12306.strip()),
     ('QINGWEI', 'Qingdao – Weihai railway', 'G/D', 120, 150, 0.4,
-     ['青岛北', '威海'],
+     ['青岛北', '荣成', '威海'],
      C12306.strip()),
     ('QINGRONG', 'Qingdao – Rongcheng high-speed rail', 'G/D', 90, 170, 0.36,
      ['青岛北', '荣成'],
@@ -486,7 +486,10 @@ SERVICES = [
     ('HUCHANG', 'Shanghai – Huangshan – Nanchang – Shenzhen high-speed rail', 'G', 60, 240, 0.48,
      ['上海虹桥', '苏州南', '杭州西', '千岛湖', '黄山北', '南昌东', '赣州西', '深圳北'],
      'Huangshan North is for Mount Huangshan (buses, about 1 hour).' + C12306),
-    ('HANGFU', 'Hangzhou – Jinhua – Fuzhou – Xiamen', 'G/D', 120, 220, 0.42, ['杭州东', '义乌', '金华', '福州', '厦门北'], C12306.strip()),
+    ('HANGFU', 'Hangzhou – Jinhua – Fuzhou – Xiamen', 'G/D', 120, 220, 0.42, ['杭州东', '义乌', '金华', '上饶', '福州', '厦门北'], C12306.strip()),
+    ('SHANGFU', 'Shangrao – Wuyishan – Fuzhou – Xiamen high-speed rail', 'G/D', 25, 230, 0.45, ['上饶', '武夷山北', '南平市', '福州', '福州南', '厦门北'], C12306.strip()),
+    ('JIWEI', 'Jinan East – Rongcheng – Weihai high-speed rail', 'G/D', 80, 190, 0.4, ['济南东', '荣成', '威海'], C12306.strip()),
+    ('JIWEI2', 'Jinan – Rongcheng – Weihai', 'G/D', 80, 150, 0.4, ['济南', '荣成', '威海'], C12306.strip()),
     ('FUXIA', 'Fuzhou – Xiamen high-speed rail', 'G/D', 15, 240, 0.45, ['福州', '福州南', '厦门北', '厦门'],
      'Most trains stop at Xiamen North; about one in four goes on to Xiamen station in the city.' + C12306),
     ('XIASHEN2', 'Xiamen – Zhangzhou – Shenzhen', 'G/D', 120, 200, 0.42, ['厦门', '漳州', '深圳北'],
@@ -522,6 +525,8 @@ OTHERWAY = {('HURONG', '汉口', '重庆北'), ('HANYU', '汉口', '重庆北'),
             ('HUNING2', '上海虹桥', '南京南'),                             # most of these take the high-speed line by Suzhou North
             ('HAINANW', '美兰', '三亚'), ('HAINANW', '海口东', '三亚'), ('HAINANW', '美兰', '东方'),   # most go down the east coast
             ('HUKUN2', '上海南', '金华'),                                 # half of them on the old line: slower and cheaper
+            ('SHANTOU', '汕头', '汕尾'),                                  # most take the new line by Shantou South
+            ('GUANGSHAN', '汕头', '陆丰南'),                              # only the slowest trains stop in Lufeng South
             ('JINGHA', '阜新', '沈阳')}                                       # the fast trains don't stop in Fuxin
 # ... or the usual time by this way, read from the list of trains
 TIMES = {
@@ -600,4 +605,6 @@ POP = [['R:北京南', 'R:上海虹桥', 'Beijing → Shanghai'], ['R:北京西'
        ['R:成都东', 'R:重庆北', 'Chengdu → Chongqing'], ['R:成都东', 'R:乐山', 'Chengdu → Leshan'],
        ['R:昆明', 'R:大理', 'Kunming → Dali'], ['R:昆明', 'R:丽江', 'Kunming → Lijiang'],
        ['R:长沙', 'R:张家界西', 'Changsha → Zhangjiajie'], ['R:北京朝阳', 'R:哈尔滨西', 'Beijing → Harbin'],
-       ['R:海口东', 'R:三亚', 'Haikou → Sanya'], ['R:广州南', 'R:海口', 'Guangzhou → Haikou'], ['R:西宁', 'R:拉萨', 'Xining → Lhasa']]
+       ['R:海口东', 'R:三亚', 'Haikou → Sanya'], ['R:广州南', 'R:海口', 'Guangzhou → Haikou'], ['R:西宁', 'R:拉萨', 'Xining → Lhasa'],
+       ['R:北京北', 'R:大同南', 'Beijing → Datong'], ['R:成都东', 'R:黄龙九寨', 'Chengdu → Jiuzhaigou'],
+       ['R:昆明', 'R:西双版纳', 'Kunming → Xishuangbanna'], ['R:南宁东', 'R:北海', 'Nanning → Beihai']]

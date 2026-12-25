@@ -185,6 +185,9 @@ svc('GUANGSHAN', 'Guangzhou – Shanwei – Shantou high-speed railway', 'G', 40
 svc('XIASHEN', 'Xiamen–Shenzhen railway (east coast)', 'G/D', 15, 210, 0.42,
     ['深圳北', '深圳坪山', '惠州南', '汕尾', '陆丰', '普宁', '潮阳', '潮汕', '饶平'],
     note='East coast line to Shanwei and the Chaoshan region (Shantou, Chaozhou, Jieyang). Trains continue to Xiamen.')
+svc('SHANTOU', 'Shenzhen – Chaoshan – Shantou', 'G/D', 30, 200, 0.42,
+    ['深圳北', '汕尾', '陆丰', '潮汕', '汕头'],
+    note='To Shantou station in the city. Chaoshan station is near Chaozhou, 25 km from Shantou.')
 svc('GZCS', 'Guangzhou South – Chaoshan (via Shenzhen North)', 'G', 30, 210, 0.46,
     ['广州南', '虎门', '深圳北', '惠州南', '汕尾', '普宁', '潮汕'])
 svc('GANSHEN', 'Ganzhou–Shenzhen high-speed railway', 'G', 40, 250, 0.55,
@@ -294,8 +297,8 @@ LINKS = [
     ('R:成都东', 'R:成都南', 30, 'xfer', 'Chengdu Metro Line 7 runs between the two stations, about 15 minutes.'),
     ('R:合肥', 'R:合肥南', 32, 'xfer', 'Hefei Metro Line 1 runs between the two stations, about 20 minutes.'),
     ('R:合肥西', 'R:合肥南', 45, 'xfer', 'Hefei Metro: Line 3, Line 6, then Line 5, about 35 minutes; a taxi takes about 25.'),
-    ('R:济南', 'R:济南西', 35, 'xfer', 'No metro reaches Jinan station yet: a taxi takes about 25 minutes. Some trains stop at both.'),
-    ('R:济南', 'R:济南东', 45, 'xfer', 'No metro reaches Jinan station yet: a taxi takes about 35 minutes.'),
+    ('R:济南', 'R:济南西', 35, 'xfer', 'A taxi takes about 25 minutes. By metro: Line 2 from Jinanzhan Bei (济南站北) to Lashan (腊山), then Line 4, about 45 minutes. Some trains stop at both.'),
+    ('R:济南', 'R:济南东', 45, 'xfer', 'A taxi takes about 35 minutes. By metro: Line 2 from Jinanzhan Bei (济南站北) to Bajianpu (八涧堡), then Line 3, about 55 minutes.'),
     ('R:济南东', 'R:济南西', 65, 'xfer', 'Jinan Metro: Line 3 to Bajianpu (八涧堡), Line 2 to Lashan (腊山), then Line 4, about an hour.'),
     ('R:兰州', 'R:兰州西', 37, 'xfer', 'Lanzhou Metro: Line 2 to Dongfanghong Square (东方红广场), then Line 1, about 25 minutes.'),
     ('R:南宁', 'R:南宁东', 42, 'xfer', 'Nanning Metro Line 1 runs between the two stations, about 30 minutes.'),
