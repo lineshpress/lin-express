@@ -2,6 +2,8 @@
 
   python3 source/tools/rail_times.py guangzhou-liuzhou ...     print the trains between two cities
   python3 source/tools/rail_times.py --save                    everything read so far -> source/rail_times.json
+  python3 source/tools/rail_times.py --again                   reads every page in source/rail_pages.txt again (551 pages, about half an hour), then lists what
+                                                               changed. Writes nothing: --save does, and refuses when only a part was read
   as a module: trains('guangzhou', 'liuzhou') -> [{'no','from','to','min','fare'}]
 
 Pages are kept in source/.cache/ctrip/ for 20 days. The app's train times come from rail_times.json (rail_cn.py: clock).
@@ -47,10 +49,22 @@ def usual(T):
     t = sorted(x['min'] for x in fast(T)); return t[int(len(t) * .3)] if t else None
 
 
-def save():
-    """every train on the pages read so far, between two stations of the app -> source/rail_times.json"""
+FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'rail_times.json')
+
+
+def saved():
     import json
-    here = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, here); import region_lines as RL
+    return json.load(open(FILE))['pairs']
+
+
+def pages():
+    """the pages that together show every train between two stations of the app: [(from, to, kind)]"""
+    return [re.match(r'(.*)-(.*)-(\w+)$', x).groups() for x in open(os.path.join(os.path.dirname(FILE), 'rail_pages.txt')).read().split()]
+
+
+def table():
+    """every train on the pages read so far, between two stations of the app: {'a-b': [trains a day, fastest, usual, slowest, fare]}"""
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import region_lines as RL
     D = {}
     for f in sorted(os.listdir(CACHE)):
         a, b, k = re.match(r'(.*)-(.*)-(\w+)\.html', f).groups()
@@ -61,13 +75,52 @@ def save():
     for (a, b), L in sorted(D.items()):
         L = fast(list(L.values())); t = sorted(x['min'] for x in L); f = sorted(x['fare'] for x in L if x['fare'])
         out[f'{a}-{b}'] = [len(L), t[0], usual(L), t[-1], round(f[len(f) // 2]) if f else 0]
-    F = os.path.join(here, '..', 'rail_times.json')
+    return out
+
+
+def whole(old, new): return len(set(old) & set(new)) >= .95 * len(old)
+
+
+def changes(old, new):
+    """what a traveller would notice, one line for each pair of stations"""
+    out = []
+    for z in sorted(set(old) | set(new)):
+        o, n = old.get(z), new.get(z)
+        if not n: out += [f'{z}: no train any more ({o[0]} a day before)'] if o[0] >= 4 else []; continue
+        if not o: out += [f'{z}: new, {n[0]} trains a day, usually {n[2]} minutes, {n[4]} yuan'] if n[0] >= 10 else []; continue
+        w = []
+        if max(o[0], n[0]) >= 4 and abs(n[2] - o[2]) > max(10, o[2] * .1): w.append(f'usually {o[2]} -> {n[2]} minutes')
+        if max(o[0], n[0]) >= 10 and not .5 < n[0] / o[0] < 2: w.append(f'{o[0]} -> {n[0]} trains a day')
+        if o[4] and n[4] and abs(n[4] - o[4]) > max(5, o[4] * .1): w.append(f'{o[4]} -> {n[4]} yuan')
+        if w: out.append(f'{z}: ' + ', '.join(w))
+    return out
+
+
+def again():
+    P = pages(); bad = []
+    for i, q in enumerate(P):
+        try: got = trains(*q)
+        except Exception: got = []
+        if not got: bad.append('-'.join(q))
+        if i % 50 == 49: print(f'{i + 1} of {len(P)} pages read, {len(bad)} without a train', flush=True)
+    old, new = saved(), table(); all_ = whole(old, new)
+    print(f'{len(P) - len(bad)} of {len(P)} pages gave trains; {len(new)} pairs of stations, {len(old)} saved')
+    if all_: print('\n'.join(changes(old, new)) or 'nothing changed')
+    if bad: print('no train on: ' + ' '.join(bad))
+    print('complete: --save would write this' if all_ else 'ONLY A PART WAS READ, so nothing is compared. Run it again later; --save would refuse'); return all_
+
+
+def save():
+    import json
+    out = table()
+    if not whole(saved(), out): sys.exit(f'not saved: only {len(out)} pairs of stations were read, {len(saved())} are known. Run --again first')
     head = '{"what": "trains a day, then minutes on board: fastest, usual, slowest; then the 2nd class fare", "from": "trains.ctrip.com", "read": "%s", "pairs": {\n' % time.strftime('%Y-%m-%d')
-    open(F, 'w').write(head + ',\n'.join(json.dumps(k, ensure_ascii=False) + ': ' + json.dumps(v) for k, v in out.items()) + '\n}}\n'); print(len(out), 'pairs of stations saved')
+    open(FILE, 'w').write(head + ',\n'.join(json.dumps(k, ensure_ascii=False) + ': ' + json.dumps(v) for k, v in out.items()) + '\n}}\n'); print(len(out), 'pairs of stations saved')
 
 
 if __name__ == '__main__':
     if sys.argv[1:] == ['--save']: save(); sys.exit()
+    if sys.argv[1:] == ['--again']: sys.exit(0 if again() else 1)
     for q in sys.argv[1:]:
         T = trains(*q.split('-')); by = {}
         for x in T: by.setdefault((x['from'], x['to']), []).append(x)

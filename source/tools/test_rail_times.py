@@ -12,6 +12,18 @@ ok(at[0] == 0 and abs(at[2] - 90) <= 2 and abs(at[3] - 150) <= 2, 'published tim
 ok(25 <= at[1] <= 35, 'a stop in between: about a third of the way: %s' % at)
 e = RC.clock(['a', 'b', 'c', 'd'], LL, 200, {('b', 'a'): (9, 25), ('b', 'c'): (9, 70)})
 ok(abs(e[1] - 25) <= 2 and abs(e[2] - 95) <= 3 and 25 <= e[3] - e[2] <= 50, 'times from the other direction and from a later stop count too; after the last one, by speed: %s' % e)
+# reading all pages again (rail_times.py --again): what changed is listed, and a part of the pages can never replace the whole
+import rail_times as RT
+O = {'a-b': [40, 50, 60, 90, 100], 'a-c': [30, 50, 60, 90, 100], 'a-d': [12, 50, 60, 90, 100], 'a-e': [2, 50, 60, 90, 100], 'a-f': [20, 50, 60, 90, 100]}
+N = {'a-b': [38, 50, 62, 90, 104], 'a-c': [30, 40, 45, 90, 100], 'a-e': [1, 50, 60, 90, 100], 'a-f': [8, 50, 60, 90, 130], 'a-g': [11, 20, 30, 40, 50], 'a-h': [3, 20, 30, 40, 50]}
+C = RT.changes(O, N); has = lambda z: [x for x in C if x.startswith(z + ':')]
+ok(not has('a-b') and not has('a-e'), 'small differences are not news: %s' % C)
+ok(has('a-c') and '60' in has('a-c')[0] and '45' in has('a-c')[0], 'another time: %s' % C)
+ok(has('a-d') and 'no train' in has('a-d')[0], 'no train any more: %s' % C)
+ok(has('a-f') and '20' in has('a-f')[0] and '130' in has('a-f')[0], 'far fewer trains, another fare: %s' % C)
+ok(has('a-g') and not has('a-h'), 'a new direct train is news from 10 a day: %s' % C)
+ok(RT.whole(O, O) and not RT.whole({str(i): 0 for i in range(100)}, {str(i): 0 for i in range(94)}) and RT.whole({str(i): 0 for i in range(100)}, {str(i): 0 for i in range(96)}), 'less than 95 % of the pairs is only a part')
+ok(len(RT.pages()) > 500 and all(len(x) == 3 for x in RT.pages()), 'the list of pages to read')
 # every railway in the app against every published time between two of its stops
 import region_lines as RL
 D = json.load(open(os.path.join(T, '..', 'data_region.json'))); ST = {s['id']: s for s in D['stations']}; LN = {l['id']: l for l in D['lines']}

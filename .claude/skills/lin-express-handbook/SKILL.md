@@ -226,16 +226,21 @@ node source/tools/citytrips.js XA "钟楼>北客站"   # plan real trips in a ci
 Read `references/data-sources.md` before fetching anything — it lists which services answer, which refuse this machine
 (zh.wikipedia and QLever's Wikidata endpoint rate-limit it), the queries that work, and how each tool caches.
 
-## The monthly update check
+## The checks on the 1st and the 15th
 
-A scheduled task ("Lin Express monthly update check", id `trig_01MjpfocYXGcmqLtDRb7JZEw`, change it with the
-update_trigger tool) runs on the 1st of each month (20:31 Shanghai time) in a fresh cloud session and sends the owner a
-plain-English summary as a phone notification. It runs
-`python3 source/tools/update_check.py`, which downloads OpenStreetMap routes and stops, exits and places, and the Rail Map
-Painter gallery, then writes `source/.cache/update_report.md`, then `line_status.py` on fresh Wikipedia pages (what needs an answer is in the report), then the data check with `--fresh` on what the downloads would give, and drafts suggested service notices (closures, openings, holiday timetables in the next ~6 weeks, each with a source) as ready-to-paste JSON. It reports only — no changes, no `--accept`, no push.
-When the owner asks to act on a report: fix, rebuild, test, ship, then `update_check.py --cached --accept` to record the
-new baseline (`source/update_known.json`; a new difference needs a reason there under `why`) and to confirm the lines. The environment's setup script installs pyarrow, pypinyin and
-opencc-python-reimplemented.
+Agreed with the owner on 25 December 2026. Two scheduled tasks, each in a fresh cloud session at 20:31 Shanghai time ("Lin Express monthly update check" on the 1st, id
+`trig_01MjpfocYXGcmqLtDRb7JZEw`, and "Lin Express mid-month check" on the 15th). What they do, step by step, is in the tasks themselves: read it with get_trigger, change it with update_trigger.
+
+- **1st, the thorough one:** `update_check.py` (OpenStreetMap, exits, places, map gallery, `line_status.py` on fresh Wikipedia pages), the data check with `--fresh`, all train times again
+  (`rail_times.py --again`), service notices for the next six weeks, and a sixth of the cities in turn (metro travel times, exits, places).
+- **15th, the light one:** openings and closures, `again` dates, service notices, and a few less frequent direct trains.
+- **They prepare, the owner decides.** Fixes with a source are tested (`ship.sh` without `--push`) and pushed to a branch `check-YYYY-MM-DD`, never to `main-/-(root)`, which is the live app. The owner answers
+  in the conversation of that check; only then is it released. A new check goes on from the newest `check-*` branch that isn't live yet, so nothing is lost or done twice.
+- A fixed list, no open-ended hunt, no features, no change of looks, no replacing of official maps. Nothing found: one line, no message to the owner.
+- `rail_times.py --save` writes only when all pages were read (`source/rail_pages.txt`, half an hour): it refuses a part, which would wipe the other times.
+- After a release: `update_check.py --cached --accept` records the new baseline (`source/update_known.json`; a new difference needs a reason there under `why`) and confirms the lines.
+
+The environment's setup script installs pyarrow, pypinyin, opencc-python-reimplemented and WebKit.
 
 ## Is it running? Every line and station needs proof
 
@@ -259,7 +264,7 @@ The owner asked for this in December 2026, after the app turned out to send peop
   `kind` is closure | opening | hours | other; `to` empty = open-ended (shown 30 days from `from`); `lines`/`stations` are
   the app's own ids (empty both = city-wide, shown on every route in that city — use sparingly).
 - Every notice needs a real source (`src`, https) and English and Chinese text. **Never invent one; an empty list is
-  fine.** The owner approves each notice before it ships (the monthly check only drafts them). Remove expired ones when
+  fine.** The owner approves each notice before it ships (the checks on the 1st and 15th put them on their branch). Remove expired ones when
   adding new ones (`notices.py` warns about them).
 - `python3 source/tools/notices.py` checks ids, dates, languages and sources; the ship script runs it. The app fetches
   the file network-only after start and when back online, keeps the last copy (localStorage `lin-notices`), and filters
@@ -334,6 +339,6 @@ in January. New-station positions come from OpenStreetMap via QLever (`coords_os
 
 ## For the January 2027 update (agreed with the owner on 25 December 2026; delete this part once it is live)
 
-- What opened or closed around New Year: the `again` dates in `source/line_status.json` and the report of the monthly check on 1 January. Look each one up first.
+- What opened or closed around New Year: the `again` dates in `source/line_status.json` and the report of the check on 1 January. Look each one up first. Positions already collected: `references/openings-2027-01.md`.
 - Lines expected at the end of December that were not open on the 25th: 济滨, 南珠 (玉林北 – 岑溪东), 衡港, 银巴, 杭州 – 德清 (Line 10), Beijing 22, Shijiazhuang 1, Guangzhou 12 and 13.
   The whole 渝昆 line is expected in June 2027.
