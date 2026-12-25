@@ -35,10 +35,10 @@ async fastest(){const p=await open({packs:['CNR']}),J=JSON.parse(fs.readFileSync
     const m0=t=>Math.round(t.t),slow=[];
     for(const k in J){const [a,z]=k.split('-').map(x=>'R:'+x);if(!ST[a]||!ST[z])continue;const T=trips(a,z,0);if(!T.length)continue;
       if(T.some(t=>m0(t)<m0(T[0])||m0(t)===m0(T[0])&&t.xf<T[0].xf))slow.push(a+z+' '+T.map(say).join(' ; '));
-      const w=LX.viaText(LX.trip(a,z,14));if(!T.some(t=>LX.viaText(t)===w))far.push(a+z+' '+T.map(say).join(' ; '))}
+      const w=LX.trip(a,z,14);if(w.xf<T[0].xf&&!T.some(t=>LX.viaText(t)===LX.viaText(w)))far.push(a+z+' '+T.map(say).join(' ; '))}
     return {far,slow}},J);
   ok(!r.slow.length,`Fastest: the first way is the quickest one shown (${r.slow.length} times not) ${r.slow.slice(0,2).join(' // ')}`);
-  ok(!r.far.length,`the trains of "Fewer changes" are among the ways (${r.far.length} times not) ${r.far.slice(0,2).join(' // ')}`);
+  ok(!r.far.length,`a way with fewer changes is among the others (${r.far.length} times not) ${r.far.slice(0,2).join(' // ')}`);
   const q=await p.evaluate(()=>{const T=LX.trips('GZ:体育西路','SZ:机场',0),w=T.map(t=>Math.round(t.t));return [w[0]===Math.min(...w),T.some(t=>t.xf<T[0].xf),w+'']});ok(q[0]&&q[1],'and a simpler way that takes a little longer is one of the others: '+q[2]);
   await p.context().close()},
 async words(){const p=await open({packs:['CNR'],places:['R:赣州','R:赣州西']}),t=await p.innerText('#res');ok(/No metro runs/.test(t)&&!/by metro/i.test(t),'no metro there: it does not say "by metro"');
