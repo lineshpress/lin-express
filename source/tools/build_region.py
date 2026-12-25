@@ -235,6 +235,8 @@ CITIES = {'GZ': ['Guangzhou', '广州'], 'FS': ['Foshan', '佛山'], 'SZ': ['She
           **{k: list(v) for k, v in RL.RC.TOWNS.items()}}
 
 # ---------- checks ----------
+_ids = [l['id'] for l in LINES]
+assert len(set(_ids)) == len(_ids), ('two lines with one id: the app would only know the last or the first', sorted({i for i in _ids if _ids.count(i) > 1}))
 warn = []
 for l in LINES:
     if l['kind'] != 'rail': continue

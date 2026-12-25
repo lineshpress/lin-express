@@ -2371,6 +2371,10 @@
 "JILIAN": [
 "2026-12-25",
 "zh.wikipedia: 济青高速铁路、青盐铁路"
+],
+"JINGQING2": [
+"2026-12-25",
+"zh.wikipedia: 京沪高速铁路、济青高速铁路"
 ]
 },
 "signs": {
@@ -4178,7 +4182,7 @@
 "R:济南东@JILIAN": [
 "开通后，济南东至青岛北间，若中途不停靠其他站，列车运行时间为1小时26分"
 ],
-"R:济南东@JINGQING": [
+"R:济南东@JINGQING2": [
 "开通后，济南东至青岛北间，若中途不停靠其他站，列车运行时间为1小时26分"
 ],
 "R:济南东@JIQING": [
@@ -4315,6 +4319,9 @@
 "按业务性质为客货运站"
 ],
 "R:青岛@JINGQING": [
+"按业务性质为客货运站"
+],
+"R:青岛@JINGQING2": [
 "its name is in slanted letters: not open",
 "ssmall}}（规划中）",
 "按业务性质为客货运站"
@@ -10365,6 +10372,20 @@
 "R:青岛@YANHAI": [
 "a passenger and goods station, in use; trains.ctrip.com, 25 December 2026: 10 trains a day Qingdao - Lianyungang",
 [
+"按业务性质为客货运站"
+]
+],
+"R:济南东@JINGQING2": [
+"about travel time; trains.ctrip.com, 25 December 2026: 12 trains a day Beijing South - Jinan East",
+[
+"开通后，济南东至青岛北间，若中途不停靠其他站，列车运行时间为1小时26分"
+]
+],
+"R:青岛@JINGQING2": [
+"an old passenger and goods station, in use, off the main line; trains.ctrip.com, 25 December 2026: 5 of these trains a day end in Qingdao",
+[
+"its name is in slanted letters: not open",
+"ssmall}}（规划中）",
 "按业务性质为客货运站"
 ]
 ]

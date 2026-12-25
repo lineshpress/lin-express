@@ -493,7 +493,7 @@ SERVICES = [
     ('CHENGGUI2', 'Chengdu South – Leshan – Yibin', 'G/D', 80, 200, 0.42, ['成都南', '乐山', '宜宾西'], C12306.strip()),
     ('GANSHEN2', 'Shenzhen – Huizhou – Ganzhou high-speed rail', 'G', 75, 230, 0.55, ['深圳', '惠州北', '龙川西', '赣州西'], 'From Shenzhen station in Luohu.' + C12306),
     ('JILIAN', 'Jinan East – Qingdao West – Lianyungang', 'G/D', 95, 190, 0.42, ['济南东', '潍坊北', '青岛西', '日照西', '连云港'], C12306.strip()),
-    ('JINGQING', 'Beijing South – Jinan East – Weifang North – Qingdao', 'G', 80, 220, 0.45, ['北京南', '济南东', '潍坊北', '青岛'], C12306.strip()),
+    ('JINGQING2', 'Beijing South – Jinan East – Weifang North – Qingdao', 'G', 80, 220, 0.45, ['北京南', '济南东', '潍坊北', '青岛'], C12306.strip()),
     ('SHANGFU', 'Shangrao – Wuyishan – Fuzhou – Xiamen high-speed rail', 'G/D', 25, 230, 0.45, ['上饶', '武夷山北', '南平市', '福州', '福州南', '厦门北'], C12306.strip()),
     ('JIWEI', 'Jinan East – Rongcheng – Weihai high-speed rail', 'G/D', 80, 190, 0.4, ['济南东', '荣成', '威海'], C12306.strip()),
     ('JIWEI2', 'Jinan – Rongcheng – Weihai', 'G/D', 80, 150, 0.4, ['济南', '荣成', '威海'], C12306.strip()),

@@ -36,7 +36,7 @@ TITLE = {'GZGF': '广佛地铁', 'GZAPM': '广州地铁APM线', 'GZ3N': '广州�
 # railways: the page of each railway that the trains of this line run on
 _R = '''XRL 广深港高速铁路|XRLHK 广深港高速铁路|XRLGZHK 广深港高速铁路|GSR 广深铁路|SUISHEN 穗深城际铁路|GZZH 广珠城际铁路|GZJM 广珠城际铁路|JZR 江湛铁路|GZHZ 广肇城际铁路,广惠城际铁路|GZDH 广州东环城际铁路|GZPL 琶莲城际铁路|GZQY 广清城际铁路
 WUGUANG 京广高速铁路|GUIGUANG 贵广客运专线|NANGUANG 南广铁路|GUANGZHAN 广湛高速铁路|GUANGSHAN 广汕高速铁路,汕汕高速铁路|XIASHEN 厦深铁路|GZCS 厦深铁路|GANSHEN 赣深高速铁路|MEISHAN 梅汕客运专线|JINGGUANG 京广高速铁路
-JINGSHEN 京广高速铁路,广深港高速铁路|JINGXI 京广高速铁路,徐兰高速铁路|JINGHU 京沪高速铁路|JINGHE 京沪高速铁路,合福高速铁路|JINGJIN 京津城际铁路|JINGQING 京沪高速铁路,济青高速铁路|HUNING 沪宁城际铁路|HUHANG 沪杭高速铁路|NINGHANG 宁杭高速铁路
+JINGSHEN 京广高速铁路,广深港高速铁路|JINGXI 京广高速铁路,徐兰高速铁路|JINGHU 京沪高速铁路|JINGHE 京沪高速铁路,合福高速铁路|JINGJIN 京津城际铁路|JINGQING2 京沪高速铁路,济青高速铁路|HUNING 沪宁城际铁路|HUHANG 沪杭高速铁路|NINGHANG 宁杭高速铁路
 HUSUTONG 沪苏通铁路|HUKUN 沪昆高速铁路|HANGSHEN 杭深铁路|HURONG 沪蓉高速铁路|SHANGHE 商合杭高速铁路|HANGHUANG 杭黄高速铁路|JINGGANG 昌九城际铁路,昌赣高速铁路,赣深高速铁路|XULAN 徐兰高速铁路|LANXIN 兰新客运专线|XICHENG 西成客运专线
 CHENGYU 成渝高速铁路|CHENGGUI 成贵高速铁路|CHENGLE 成绵乐城际铁路|YUGUI 渝贵铁路|GUIGUANG2 贵广客运专线|GUILIN 贵广客运专线|HENGLIU 湘桂铁路|NANGUANG2 南广铁路|YUNGUI 云桂铁路|DALI 广大铁路,大丽铁路|ZHENGWAN 郑渝高速铁路
 CHANGZHANG 常益长高速铁路,张吉怀高速铁路|SHITAI 石太客运专线|JINGBAO 京张高速铁路,张呼高速铁路|JINGHA 京哈高速铁路|HADA 哈大客运专线|HAINANE 海南东环铁路|HAINANW 海南西环铁路|QIONGZHOU 粤海铁路|QINGZANG 青藏铁路|WUHUANG 武冈城际铁路,武石城际铁路
@@ -50,7 +50,7 @@ HUAIBENG 淮宿蚌城际铁路|HUAIFU 淮阜高速铁路|ZHENGFU 郑阜高速铁
 HAMU 哈牡客运专线|HAQI 哈齐客运专线|HAYI 哈伊高速铁路|DANDA 丹大铁路|SHENDAN 沈丹客运专线|JINQIN 津秦客运专线,秦沈客运专线|JINGQIN 京唐城际铁路,津秦客运专线|CHENGKUN 成昆铁路|ANLIU 沪昆高速铁路,安六客运专线
 DUNHUANG 兰新客运专线,敦煌铁路|TAIJIAO 郑太高速铁路|WUJIU 武九客运专线|CHANGJIU 昌九城际铁路|JINJIAN 杭黄高速铁路,金建高速铁路|LANYU 兰渝铁路,西成客运专线
 HUNING2 沪宁城际铁路|HUSUTONG2 沪苏通铁路|HUHE 京沪高速铁路,合宁铁路|HUWU 京沪高速铁路,合宁铁路,合武铁路|HUKUN2 沪昆高速铁路|HUSUHU2 沪苏湖高速铁路,商合杭高速铁路|HUCHANG 沪苏湖高速铁路,杭黄高速铁路,昌景黄高速铁路,昌赣高速铁路,赣深高速铁路
-HANGFU 沪昆高速铁路,金温铁路,杭深铁路|FUXIA 福厦高速铁路|XIASHEN2 厦深铁路|XIALONG 龙厦铁路|CHENGYU2 成渝高速铁路|YUGUANG 渝贵铁路,贵广客运专线|JINGJIN2 京津城际铁路|JINGXING 津兴城际铁路|SHANTOU 厦深铁路|GUANGLIU 南广铁路,柳梧铁路|HADA2 哈大客运专线|NINGYANG 连镇铁路|CHENGGUI2 成贵客运专线|GANSHEN2 赣深高速铁路|JILIAN 济青高速铁路,青盐铁路|JINGQING 京沪高速铁路,济青高速铁路|SHANGFU 合福高速铁路|JIWEI 济青高速铁路,莱荣高速铁路|JIWEI2 胶济客运专线,莱荣高速铁路|JINCHANG 津秦客运专线,秦沈客运专线,哈大客运专线
+HANGFU 沪昆高速铁路,金温铁路,杭深铁路|FUXIA 福厦高速铁路|XIASHEN2 厦深铁路|XIALONG 龙厦铁路|CHENGYU2 成渝高速铁路|YUGUANG 渝贵铁路,贵广客运专线|JINGJIN2 京津城际铁路|JINGXING 津兴城际铁路|SHANTOU 厦深铁路|GUANGLIU 南广铁路,柳梧铁路|HADA2 哈大客运专线|NINGYANG 连镇铁路|CHENGGUI2 成贵客运专线|GANSHEN2 赣深高速铁路|JILIAN 济青高速铁路,青盐铁路|JINGQING2 京沪高速铁路,济青高速铁路|SHANGFU 合福高速铁路|JIWEI 济青高速铁路,莱荣高速铁路|JIWEI2 胶济客运专线,莱荣高速铁路|JINCHANG 津秦客运专线,秦沈客运专线,哈大客运专线
 JIAOJI2 京沪高速铁路,胶济客运专线|JIZHENG2 济郑高速铁路|JIZHENG3 济郑高速铁路|JIQING2 济青高速铁路|HEFU 郑阜高速铁路,商合杭高速铁路|HEHANG 商合杭高速铁路|WUGUANG3 京广高速铁路|XIYAN2 西延高速铁路|ZHONGLAO2 昆玉铁路,玉磨铁路'''
 RAIL = {a: b.split(',') for a, b in (x.split(' ') for x in re.split(r'[|\n]', _R))}
 BAD = r'暂缓|缓开|未开通|未启用|未开放|预留|未投入|停用|停运|停办|停止营运|停止运营|停止客运|暂停|临时关闭|不停靠|甩站|兴建中|建设中|施工中|在建|规划中|远期|拆除|废止'
