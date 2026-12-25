@@ -1,36 +1,111 @@
 {
-  "updated": "2026-12-23",
-  "notices": [
-    {
-      "id": "gz12-middle-2026-12",
-      "from": "2026-12-30",
-      "to": "",
-      "city": "GZ",
-      "lines": [
-        "GZ12W",
-        "GZ12E",
-        "GZ12"
-      ],
-      "stations": [],
-      "kind": "opening",
-      "en": "Line 12's middle section, Guangzhou Gymnasium – Ersha Island, opens at 12:00 on 30 Dec and joins Line 12 into one line. Lin Express switches to the full line by itself after that time (reopen the app).",
-      "zh": "12月30日12时起，十二号线中段（广州体育馆至二沙岛）开通，十二号线全线贯通。开通后请重新打开 Lin Express，应用会自动显示新线路。",
-      "src": "https://m.gmw.cn/2026-12/18/content_1304596353.htm"
-    },
-    {
-      "id": "gz13-west-2026-12",
-      "from": "2026-12-30",
-      "to": "",
-      "city": "GZ",
-      "lines": [
-        "GZ13S",
-        "GZ13"
-      ],
-      "stations": [],
-      "kind": "opening",
-      "en": "Line 13's west section, Yagang – Tianhe Park (19 stations), opens at 12:00 on 30 Dec. Lin Express adds it by itself after that time (reopen the app).",
-      "zh": "12月30日12时起，十三号线二期西段（鸦岗至天河公园）开通，与既有十三号线贯通运营。开通后请重新打开 Lin Express，应用会自动显示新线路。",
-      "src": "https://m.gmw.cn/2026-12/18/content_1304596353.htm"
-    }
-  ]
+ "updated": "2026-12-25",
+ "notices": [
+  {
+   "id": "gz12-middle-2026-12",
+   "from": "2026-12-30",
+   "to": "",
+   "city": "GZ",
+   "lines": [
+    "GZ12W",
+    "GZ12E",
+    "GZ12"
+   ],
+   "stations": [],
+   "kind": "opening",
+   "en": "Line 12's middle section, Guangzhou Gymnasium – Ersha Island, opens at 12:00 on 30 Dec and joins Line 12 into one line. Lin Express switches to the full line by itself after that time (reopen the app).",
+   "zh": "12月30日12时起，十二号线中段（广州体育馆至二沙岛）开通，十二号线全线贯通。开通后请重新打开 Lin Express，应用会自动显示新线路。",
+   "src": "https://m.gmw.cn/2026-12/18/content_1304596353.htm"
+  },
+  {
+   "id": "gz13-west-2026-12",
+   "from": "2026-12-30",
+   "to": "",
+   "city": "GZ",
+   "lines": [
+    "GZ13S",
+    "GZ13"
+   ],
+   "stations": [],
+   "kind": "opening",
+   "en": "Line 13's west section, Yagang – Tianhe Park (19 stations), opens at 12:00 on 30 Dec. Lin Express adds it by itself after that time (reopen the app).",
+   "zh": "12月30日12时起，十三号线二期西段（鸦岗至天河公园）开通，与既有十三号线贯通运营。开通后请重新打开 Lin Express，应用会自动显示新线路。",
+   "src": "https://m.gmw.cn/2026-12/18/content_1304596353.htm"
+  },
+  {
+   "id": "sjz1-ends-2026-12",
+   "from": "2026-12-26",
+   "to": "",
+   "city": "SJZ",
+   "lines": [
+    "SJZ1"
+   ],
+   "stations": [],
+   "kind": "opening",
+   "en": "Line 1 grows at both ends on 26 Dec: Huai’an Xilu and Shangzhuang beyond Xiwang, Dongshangze and Dongyang beyond Fuze. The new stations are not in Lin Express yet.",
+   "zh": "12月26日，1号线两端延长：西王以西新增上庄、槐安西路，福泽以东新增东上泽、东洋。Lin Express 暂未收录这些新车站。",
+   "src": "https://www.thepaper.cn/newsDetail_forward_34779386"
+  },
+  {
+   "id": "bj22-2026-12",
+   "from": "2026-12-26",
+   "to": "",
+   "city": "BJ",
+   "lines": [
+    "BJ14",
+    "BJ6"
+   ],
+   "stations": [],
+   "kind": "opening",
+   "en": "Line 22 to Yanjiao and Pinggu opens on 26 Dec, together with Hongmiao station on Line 14. Tongzhou Beiguan on Line 6 is renamed 运河商务区. These are not in Lin Express yet.",
+   "zh": "12月26日，22号线（平谷线，经燕郊到平谷）和14号线红庙站开通，6号线通州北关站更名为运河商务区站。Lin Express 暂未收录这些变化。",
+   "src": "https://www.thepaper.cn/newsDetail_forward_34783303"
+  },
+  {
+   "id": "hgh10-deqing-2026-12",
+   "from": "2026-12-30",
+   "to": "",
+   "city": "HGH",
+   "lines": [
+    "HGH10"
+   ],
+   "stations": [],
+   "kind": "opening",
+   "en": "Line 10 is due to run on from Yisheng Road to Deqing from 30 Dec. The new stations are not in Lin Express yet.",
+   "zh": "10号线预计12月30日起从逸盛路延长到德清。Lin Express 暂未收录新车站。",
+   "src": "https://hznews.hangzhou.com.cn/chengshi/content/2026-12/22/content_9440861.htm"
+  },
+  {
+   "id": "xm-airport-2027-01",
+   "from": "2027-01-21",
+   "to": "",
+   "city": "XM",
+   "lines": [
+    "XM1",
+    "XM2",
+    "XM3",
+    "XM4",
+    "XM6"
+   ],
+   "stations": [],
+   "kind": "other",
+   "en": "Xiamen’s flights move to the new Xiang’an Airport on 21 Jan 2027, when Gaoqi Airport closes. Line 3 is expected to reach it by then, but that isn’t confirmed and isn’t in Lin Express yet. Check your ticket and allow more time.",
+   "zh": "2027年1月21日零时起，厦门航班全部转到新的翔安机场，高崎机场同时关闭。3号线预计届时通到新机场，但尚未正式公布，Lin Express 也暂未收录。请核对机票，并多留些时间。",
+   "src": "https://news.qq.com/rain/a/20261212A0624V00"
+  },
+  {
+   "id": "csy1-ice-2026-12",
+   "from": "2026-12-16",
+   "to": "2027-01-31",
+   "city": "CS",
+   "lines": [
+    "CSY1"
+   ],
+   "stations": [],
+   "kind": "closure",
+   "en": "The Dawangshan Sky Shuttle has stopped since 16 Dec because of snow and ice. No date for its return has been given: check before you go.",
+   "zh": "因雨雪冰冻天气，大王山云巴自12月16日起暂停运营，恢复时间另行通知。出行前请先确认。",
+   "src": "https://www.sohu.com/a/1115453705_120914498"
+  }
+ ]
 }

@@ -24,9 +24,9 @@ def add(city, id, name, color, stations, **kw):
 # ---------------- Guangzhou ----------------
 add('GZ','GZ1','Line 1','f3d03e',flat(gz%1))
 add('GZ','GZ2','Line 2','00629b',flat(gz%2,0,0))
-r3=segs(gz%3)[0][0]
+r3=segs(gz%3)[0][0]     # 机场南 (Airport South): closed since 7 May 2026 with Terminal 1 (line_status.json)
 add('GZ','GZ3','Line 3','eca154',r3[0]+r3[1], note='If a train shows a nearer terminus than the one named here, it still works as long as that terminus is past your stop.')
-add('GZ','GZ3N','Line 3 (North branch)','eca154',[r3[0][-1]]+r3[2], note='Line 3 runs as two separate services: the main line (Haibang ↔ Tianhe Coach Terminal) and this north branch (Tiyu Xilu ↔ Airport North). To go between them, change trains at Tiyu Xilu (体育西路).')
+add('GZ','GZ3N','Line 3 (North branch)','eca154',[r3[0][-1]]+r3[2], drop=['机场南'], note='Line 3 runs as two separate services: the main line (Haibang ↔ Tianhe Coach Terminal) and this north branch (Tiyu Xilu ↔ Airport North). To go between them, change trains at Tiyu Xilu (体育西路).')
 add('GZ','GZ4','Line 4','00843d',flat(gz%4), drop=['官桥'])
 add('GZ','GZ5','Line 5','c5003e',flat(gz%5))
 add('GZ','GZ6','Line 6','80225f',flat(gz%6))

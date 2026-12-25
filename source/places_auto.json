@@ -1713,7 +1713,7 @@ null,
 [
 "Shanghai University of Finance and Economics",
 "上海财经大学",
-"SH:政立路",
+"SH:上海财经大学",
 "university",
 "1",
 null,
@@ -3799,6 +3799,15 @@ null,
 500
 ],
 [
+"Ruins of Imperial Street of Southern Song Dynasty at Middle Zhongshan Road",
+"中山中路御街遗址",
+"HGH:定安路",
+"historic site",
+"D",
+null,
+500
+],
+[
 "Nanjing University",
 "南京大学",
 "NJ:珠江路",
@@ -5185,24 +5194,6 @@ null,
 250
 ],
 [
-"Anyuanmen",
-"安远门",
-"XA:安远门",
-"city gate",
-"C",
-null,
-550
-],
-[
-"Shangwumen",
-"尚武门",
-"XA:洒金桥",
-"city gate",
-"D",
-null,
-650
-],
-[
 "Mawangdui",
 "马王堆汉墓",
 "CS:火炬村",
@@ -5480,15 +5471,6 @@ null,
 null,
 null,
 600
-],
-[
-"Xiangya Hospital, Central South University",
-"中南大学湘雅医院",
-"CS:湘雅医院",
-"hospital",
-null,
-null,
-400
 ],
 [
 "Erligang culture",
@@ -6636,7 +6618,7 @@ null,
 [
 "Hefei University",
 "合肥大学",
-"HF:清潭路",
+"HF:合肥大学",
 "university",
 null,
 null,
@@ -10036,10 +10018,10 @@ null,
 1100
 ],
 [
-"Luhuitou Park",
-"鹿回头",
-"SYA:建港路",
-"park",
+"Houjie Mosque",
+"后街清真寺",
+"TS:兰天广场",
+"mosque",
 null,
 null,
 1100
@@ -10472,6 +10454,11 @@ null,
 ],
 "Hebei Museum|SJZ:博物院": [
 "B",
+600,
+""
+],
+"Inner Mongolia Museum|HET:呼和浩特东站": [
+"F",
 600,
 ""
 ]

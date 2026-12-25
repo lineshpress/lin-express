@@ -88,7 +88,7 @@ for v in S.values():
     v['ll']=[round(v['ll'][0],5),round(v['ll'][1],5)] if v['ll'] else None
 from pypinyin import lazy_pinyin
 AL={'GZ:广州南站':['gz south','guangzhou south railway station','canton south'],'GZ:广州东站':['gz east','guangzhou east railway station'],
-'GZ:广州火车站':['guangzhou railway station','guangzhou station','gz station'],'GZ:机场南':['baiyun airport terminal 1','gz airport','canton airport','airport'],
+'GZ:广州火车站':['guangzhou railway station','guangzhou station','gz station'],
 'GZ:机场北':['baiyun airport terminal 2','gz airport','canton airport','airport'],'GZ:广州塔':['canton tower'],'GZ:广州白云站':['baiyun railway station'],
 'GZ:庆盛':['nansha north railway station','nanshabei'],'SZ:深圳北站':['sz north','shenzhen north railway station'],
 'SZ:罗湖':['shenzhen railway station','shenzhen station','luohu port','luohu border'],'SZ:福田口岸':['futian port','futian border'],

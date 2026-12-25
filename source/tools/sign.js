@@ -147,7 +147,7 @@ const KINDS=[
  ['bus',['T:香港口岸','HK:東涌'],['bus','arrive'],[/Take the bus to Tung Chung 東涌 \(about \d+ min\)/]],
  ['border',['HK:羅湖','SZ:罗湖'],['border','arrive'],[/Cross the border from Lo Wu 羅湖 to Luohu 罗湖/,/in Shenzhen/]],
  ['bridge bus, city',['MO:關閘','HK:東涌'],['city','rail','bus'],[/Take a bus or taxi to .+\(about \d+ min\)/,/bridge|Bridge/]],
- ['taxi',['FS:南庄','FS:阮埇'],['taxi','arrive'],[/Take a DiDi, taxi or local bus to .+ \(about \d+ min\)/]],
+ ['taxi',['R:淮安东','HUA:古末口'],['taxi','arrive'],[/Take a DiDi, taxi or local bus to .+ \(about \d+ min\)/]],
  ['walk',['GZ:中大','GZ:中大南门'],['walk','arrive'],[/Walk to .+中大南门 \(about \d+ min\)/]],
  ['station change',['R:苏州','R:苏州北'],['xfer','arrive'],[/Change stations: Suzhou → Suzhou North railway station 苏州北站 by metro or DiDi \(allow about 30 min\)/]],
  ['light rail',['HK:青松','DG:市民中心'],['ride','enter','rail','exit','change','arrive'],[/Hong Kong and mainland immigration/]]];
@@ -155,7 +155,7 @@ P.t5=async t=>{
   const note=JSON.stringify({t:Date.now(),doc:{notices:[{id:'x',city:'GZ',lines:['GZ3'],from:'2020-01-01',to:'2099-01-01',en:'Test notice on Line 3.',zh:'测试'}]}});
   // the text of every kind of step, and the shape of the list
   await Promise.all([['s','side',390,'light'],['l','side',360,'dark'],['s','gap',360,'dark'],['l','gap',390,'light']].map(async([z,ln,w,th])=>{const tag=`${ln}, ${z}, ${w}, ${th}`;
-   const p=await open(t,{ls:{'lin-text':z,'lin-line':ln,'lin-theme':th},opt:{viewport:{width:w,height:740}}});await p.route('**/notices.json*',r=>r.abort());await packs(p,['CNR']);
+   const p=await open(t,{ls:{'lin-text':z,'lin-line':ln,'lin-theme':th},opt:{viewport:{width:w,height:740}}});await p.route('**/notices.json*',r=>r.abort());await packs(p,['CNR','HUA']);
    for(const [n,q,kinds,want] of KINDS){await p.trip(...q);
     const o=await p.evaluate(()=>{const R=e=>e.getBoundingClientRect(),bad=[],ol=document.querySelector('#res ol.steps');if(!ol)return {bad:['no steps'],txt:'',k:[],rides:0,cards:0};
       const cards=[...ol.querySelectorAll('.card')].map(R),ps=[...ol.querySelectorAll('.ra i')].filter(e=>R(e).height>0);
@@ -230,7 +230,7 @@ P.t7=async t=>{
   const S=p=>p.evaluate(()=>{const o=document.getElementById('ovl'),q=x=>o.querySelector(x),R=e=>e&&e.getBoundingClientRect(),n=R(q('#gn')),b=R(q('#gb')),W=innerWidth,H=innerHeight,sw=q('#gsw'),c=sw?sw.children[Math.round(sw.scrollLeft/sw.clientWidth)]:o;return {tabs:[...o.querySelectorAll('[data-gt]')].map(e=>e.innerText.trim()||e.getAttribute('aria-label')),cur:[...o.querySelectorAll('[data-gt]')].findIndex(e=>e.getAttribute('aria-current')==='step'),txt:c.innerText.replace(/\s+/g,' '),
     fit:!!n&&!!b&&n.bottom<=H&&n.height>=48&&b.height>=48&&[...o.querySelectorAll('[data-gt],#ox')].every(e=>{const r=R(e);return r.height>=44&&r.width>=36})&&[...c.querySelectorAll('*')].every(e=>{const r=R(e);return !r.width||(r.left>=-.5&&r.right<=W+.5)}),cover:!!R(q('.ovl'))&&R(q('.ovl')).height>=H}});
   const nx=async p=>{await p.click('#gn');await p.waitForTimeout(450)};
-  await Promise.all([['s',390,'light'],['l',360,'dark']].map(async([z,w,th])=>{const p=await open(t,{ls:{'lin-text':z,'lin-theme':th},opt:{viewport:{width:w,height:680}}});await p.evaluate(()=>{window.said=[];speechSynthesis.speak=u=>said.push(u.text)});
+  await Promise.all([['s',390,'light'],['l',360,'dark']].map(async([z,w,th])=>{const p=await open(t,{ls:{'lin-text':z,'lin-theme':th},opt:{viewport:{width:w,height:680}}});await packs(p,['CNR','HUA']);await p.evaluate(()=>{window.said=[];speechSynthesis.speak=u=>said.push(u.text)});
     await p.trip('GZ:广州南站','GZ:广州塔');await p.click('[data-guide]');let s=await S(p);await p.shot('guide_'+z);
     p.ok(s.tabs.length===3&&/7/.test(s.tabs[0])&&/3/.test(s.tabs[1])&&/Exit/.test(s.tabs[2])&&s.cur===0,`${z}: a tab per ride and Exit: ${s.tabs}`);p.ok(s.fit&&s.cover,`${z}: fits, buttons in view`);p.ok(/燕山/.test(s.txt)&&/Yanshan/.test(s.txt)&&/汉溪长隆/.test(s.txt)&&/Right train\?/.test(s.txt),`${z}: the board, where to get off and the right-train check`);
     await p.click('[data-say]');p.ok((await p.evaluate(()=>said)).some(x=>/Take Line 7/.test(x)),`${z}: Read aloud`);

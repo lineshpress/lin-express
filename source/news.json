@@ -3,6 +3,11 @@
    ["new", ["Two stations close together, but the train goes a long way round? A line under the trip says a DiDi is quicker. Tap it to see why.", "两站很近，但坐火车要绕远路时，行程下方会提示打车更快，点开可以看原因。"]],
    ["better", ["Where a trip needs a car, copy the station’s name for DiDi, open it in Amap, or show it to a taxi driver.", "行程中需要打车时，可以复制站名粘贴到滴滴、在高德中打开，或给出租车司机看。"]],
    ["better", ["Help, Signs & words: the question a DiDi driver may ask, 手机尾号？", "帮助里新增滴滴司机可能会问的一句话：手机尾号？"]],
+   ["fixed", ["Every line and station checked: about 40 that are closed or not open yet no longer come up. Guangzhou Airport South is one: Terminal 1 closed in May.", "逐条核对了所有线路和车站：约40个已停用或尚未开通的车站不再出现，例如广州的机场南站（T1航站楼5月已关闭）。"]],
+   ["better", ["More than 50 open stations that were missing, in Wuxi, Tianshui, Hangzhou and other cities, and new names where a station was renamed.", "补上了50多个已开通的车站（无锡、天水、杭州等），并更新了改名车站的站名。"]],
+   ["new", ["Trains to Guangzhou Airport Terminal 3, and Shanghai’s direct line between its two airports.", "新增通往广州白云机场T3航站楼的城际列车，以及连接上海两座机场的市域机场线。"]],
+   ["fixed", ["From Changsha, trains to Zhangjiajie leave from Changsha station, not Changsha West.", "从长沙去张家界的列车在长沙站上车，不是长沙西站。"]],
+   ["fixed", ["Under “Fewer changes”, some travel times were too long.", "“少换乘”方案里，部分行程时间算得偏长，已更正。"]],
    ["fixed", ["In the guide, Copy now shows that it worked.", "在引导里点“复制”后，现在会显示复制成功。"]]]},
  {"v": "1.1", "date": "2026-12-24", "big": true, "title": ["Trips with stops, and links to share", "多站行程和可分享的链接"],
   "cards": [

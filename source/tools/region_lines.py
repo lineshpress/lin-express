@@ -37,7 +37,7 @@ add('FS', 'FSTNH1', 'Nanhai Tram Line 1', '5eb3e4', P('fs/Nanhai_Tram_Line_1.wik
 add('DG', 'DG1', 'Dongguan Line 1', '034ea2', P('dg/Line_1_(Dongguan_Rail_Transit).wiki', '东莞西站', '梅塘'))
 add('DG', 'DG2', 'Dongguan Line 2', 'ed1c24', P('dg/Line_2_(Dongguan_Rail_Transit).wiki'))
 # ---------- Guangzhou trams ----------
-add('GZ', 'GZTHZ1', 'Haizhu Tram', '43b02a', P('tram/Haizhu_Tram.wiki'), kind='tram')
+add('GZ', 'GZTHZ1', 'Haizhu Tram', '43b02a', P('tram/Haizhu_Tram.wiki', drop=('会展西',)), kind='tram')     # 会展西: closed since 18 May 2025 for a tunnel (line_status.json)
 add('GZ', 'GZTHP1', 'Huangpu Tram Line 1', 'bd0000', P('tram/Huangpu_Tram_Line_1.wiki', drop=('开萝大道',)), kind='tram')
 for _s in METRO[-1]['st']:     # 1.3 km from the metro station of the same name; the stop next to that one is 地铁水西站
     if _s['zh'] == '水西': _s['zh'], _s['en'] = '水西（有轨电车）', 'Shuixi (tram)'
@@ -73,7 +73,7 @@ add('WH', 'WH4', 'Line 4', 'a6d30b', wh('Line_4_(Wuhan_Metro)'),
     note='Links Wuhan station (武汉火车站), Wuchang station and Hanyang. Some trains turn back before the ends: check the 往 sign.')
 add('WH', 'WH5', 'Line 5', 'a43034', wh('Line_5_(Wuhan_Metro)'))
 add('WH', 'WH6', 'Line 6', '007128', wh('Line_6_(Wuhan_Metro)'))
-add('WH', 'WH7', 'Line 7', 'eb7c16', wh('Line_7_(Wuhan_Metro)'))
+add('WH', 'WH7', 'Line 7', 'eb7c16', [s for s in wh('Line_7_(Wuhan_Metro)') if s['zh'] != '余彭塆'])   # reserved, never opened
 add('WH', 'WH8', 'Line 8', '9dabaa', wh('Line_8_(Wuhan_Metro)'))
 add('WH', 'WH11', 'Line 11', 'f6d300', wh('Line_11_(Wuhan_Metro)', start='江安路'))   # Huangjinkou–Jiang'an Road still under construction
 add('WH', 'WH12', 'Line 12', '00a3e9', wh('Line_12_(Wuhan_Metro)'), loop=True)
@@ -141,10 +141,11 @@ svc('GSR', 'Guangzhou–Shenzhen railway', 'C/D', 20, 120, 0.54,
     ['广州东', '东莞', '常平', '樟木头', '深圳'],
     note='City-centre to city-centre: Guangzhou East to Shenzhen station at Luohu (next to the Luohu border crossing).')
 svc('SUISHEN', 'Guangzhou–Shenzhen intercity railway (Suishen)', 'C', 30, 120, 0.5,
-    [x['zh'] for x in parse2.rows(B + 'rail/Guangzhou–Shenzhen_intercity_railway.wiki') if x['zh'] != '超级总部'],
+    [x['zh'] for x in parse2.rows(B + 'rail/Guangzhou–Shenzhen_intercity_railway.wiki', end='深圳机场')],   # 西乡, 宝安, 前海 (at the metro's 前海湾) are to open around the end of 2026, 皇岗口岸 later: add them then
     note='Runs from north-east Guangzhou through Dongguan to Shenzhen Airport (T3).')
 svc('GZZH', 'Guangzhou–Zhuhai intercity railway', 'C', 15, 150, 0.45,
-    ['广州南', '碧江', '北滘', '顺德', '顺德学院', '容桂', '南头', '小榄', '东升', '中山北', '中山', '南朗', '翠亨', '珠海北', '唐家湾', '明珠', '前山', '珠海',
+    ['广州南', '北滘', '顺德', '顺德学院', '容桂', '南头', '小榄', '中山北', '中山', '南朗', '翠亨', '珠海北',   # 碧江 and 东升: no trains since 2020-21
+     '唐家湾', '明珠', '前山', '珠海',
      '湾仔北', '十字门', '横琴', '珠海长隆', '三灶东', '珠海机场'],
     note='Many trains run on past Zhuhai station to Hengqin (for Macau) and Zhuhai Airport. Zhuhai station is next to the Gongbei border crossing to Macau.')
 svc('GZJM', 'Guangzhou–Zhuhai intercity railway (Jiangmen branch)', 'C', 30, 150, 0.45,
@@ -158,7 +159,12 @@ svc('GZHZ', 'Zhaoqing – Foshan – Dongguan – Huizhou intercity railway', 'C
      '樟木头东', '银瓶', '沥林北', '陈江南', '惠环', '龙丰', '西湖东', '云山', '小金口', '惠州北'],
     note='One long intercity line across the Pearl River Delta. Not every train runs the whole way: check the destination on the board.')
 svc('GZQY', 'Guangzhou–Qingyuan intercity railway', 'C', 30, 120, 0.45,
-    ['广州', '广州白云', '白云湖', '江高', '花都', '乐同', '狮岭', '银盏', '龙塘镇', '燕湖', '洲心', '飞霞'])
+    ['广州白云', '白云湖', '江高', '神山', '花都', '乐同', '狮岭', '银盏', '龙塘镇', '清城', '燕湖', '洲心', '飞霞'])
+svc('GZDH', 'Guangzhou East Ring intercity railway (Baiyun Airport)', 'C', 15, 120, 0.66,
+    ['花都', '花城街', '花山镇', '白云机场北', '白云机场东', '竹料', '帽峰山', '大源', '龙洞', '岑村', '科韵路', '琶洲', '广州大学城', '大石东', '番禺'],   # 白云机场南: closed since 7 May 2026 with Terminal 1
+    note='The railway to Baiyun Airport: Baiyun Airport East (白云机场东) is Terminal 3, Baiyun Airport North (白云机场北) is Terminal 2. Fast trains skip some stations: check the board.')
+svc('GZPL', 'Pazhou – Lianhuashan intercity railway', 'C', 30, 120, 0.66, ['琶洲', '深井', '化龙', '广州莲花山'],
+    note='Trains come from Baiyun Airport or Huadu and run on towards Dongguan and Huizhou. Fast trains stop only at Pazhou and Guangzhou Lianhuashan: check the board.')
 svc('WUGUANG', 'Wuhan–Guangzhou high-speed railway (north)', 'G', 15, 230, 0.47,
     ['广州南', '广州北', '清远', '英德西', '韶关', '乐昌东'],
     note='Northbound trains to Shaoguan continue to Changsha, Wuhan and Beijing.')
@@ -167,10 +173,10 @@ svc('GUIGUANG', 'Guiyang–Guangzhou high-speed railway (west)', 'G/D', 30, 200,
 svc('NANGUANG', 'Nanning–Guangzhou high-speed railway (west)', 'D', 30, 200, 0.4,
     ['广州南', '佛山西', '三水南', '肇庆东', '云浮东', '南江口', '郁南'])
 svc('GUANGZHAN', 'Guangzhou–Zhanjiang high-speed railway', 'G', 45, 250, 0.47,
-    ['广州', '佛山', '佛肇', '新兴南', '阳春东', '阳江北', '阳西', '马踏', '茂名南', '湛江北'],
-    note='Opened December 2025. Trains leave from Guangzhou railway station (not Guangzhou South).')
+    ['广州', '佛山', '新兴南', '阳春东', '阳江北', '马踏', '茂名南', '吴川', '湛江北'],   # 佛肇 is being built; 阳西 has no trains on this line yet (JZR stops there)
+    note='Trains leave from Guangzhou railway station (not Guangzhou South).')
 svc('GUANGSHAN', 'Guangzhou – Shanwei – Shantou high-speed railway', 'G', 60, 230, 0.47,
-    ['广州东', '广州新塘', '增城', '罗浮山', '博罗', '惠州南', '惠东', '深汕', '汕尾', '陆丰南', '陆丰东', '惠来', '潮南', '汕头南', '汕头'])
+    ['广州东', '广州新塘', '增城', '罗浮山', '博罗', '惠州南', '惠东', '汕尾', '陆丰南', '陆丰东', '惠来', '潮南', '汕头南', '汕头'])
 svc('XIASHEN', 'Xiamen–Shenzhen railway (east coast)', 'G/D', 30, 210, 0.42,
     ['深圳北', '深圳坪山', '惠州南', '汕尾', '陆丰', '普宁', '潮阳', '潮汕', '饶平'],
     note='East coast line to Shanwei and the Chaoshan region (Shantou, Chaozhou, Jieyang). Trains continue to Xiamen.')
@@ -206,7 +212,10 @@ EXTRA = {
  '陈江南': ('Chenjiang South', 'HZ'), '惠环': ('Huihuan', 'HZ'), '龙丰': ('Longfeng', 'HZ'), '西湖东': ('Xihu East', 'HZ'), '云山': ('Yunshan', 'HZ'),
  '小金口': ('Xiaojinkou', 'HZ'), '白云湖': ('Baiyunhu', 'GZ'), '江高': ('Jianggao', 'GZ'), '花都': ('Huadu', 'GZ'), '乐同': ('Letong', 'GZ'),
  '狮岭': ('Shiling', 'GZ'), '银盏': ('Yinzhan', 'QY'), '龙塘镇': ('Longtangzhen', 'QY'), '燕湖': ('Yanhu', 'QY'), '洲心': ('Zhouxin', 'QY'),
- '飞霞': ('Feixia', 'QY'), '英德西': ('Yingde West', 'QY'), '乐昌东': ('Lechang East', 'SG'), '广宁': ('Guangning', 'ZQ'), '怀集': ('Huaiji', 'ZQ'),
+ '飞霞': ('Feixia', 'QY'), '清城': ('Qingcheng', 'QY'), '神山': ('Shenshan', 'GZ'), '花城街': ('Huachengjie', 'GZ'), '花山镇': ('Huashanzhen', 'GZ'),
+ '白云机场北': ('Baiyun Airport North (T2)', 'GZ'), '白云机场东': ('Baiyun Airport East (T3)', 'GZ'), '帽峰山': ('Maofengshan', 'GZ'), '大源': ('Dayuan', 'GZ'),
+ '龙洞': ('Longdong', 'GZ'), '岑村': ('Cencun', 'GZ'), '科韵路': ('Keyun Lu', 'GZ'), '琶洲': ('Pazhou', 'GZ'), '广州大学城': ('Guangzhou Higher Education Mega Center', 'GZ'),
+ '大石东': ('Dashi East', 'GZ'), '深井': ('Shenjing', 'GZ'), '化龙': ('Hualong', 'GZ'), '英德西': ('Yingde West', 'QY'), '乐昌东': ('Lechang East', 'SG'), '广宁': ('Guangning', 'ZQ'), '怀集': ('Huaiji', 'ZQ'),
  '南江口': ('Nanjiangkou', 'YF'), '郁南': ('Yunan', 'YF'), '佛肇': ('Fozhao', 'ZQ'), '新兴南': ('Xinxing South', 'YF'), '阳春东': ('Yangchun East', 'YJ'),
  '罗浮山': ('Luofushan', 'HZ'), '博罗': ('Boluo', 'HZ'), '惠东': ('Huidong', 'HZ'), '深汕': ('Shenshan', 'SW'), '陆丰南': ('Lufeng South', 'SW'),
  '陆丰东': ('Lufeng East', 'SW'), '惠来': ('Huilai', 'JY'), '潮南': ('Chaonan', 'ST'), '陆丰': ('Lufeng', 'SW'), '普宁': ('Puning', 'JY'),
@@ -224,7 +233,7 @@ for s in RAIL:
             else:
                 # Suishen stations come with English names from the article
                 en = next((x['en'] for x in parse2.rows(B + 'rail/Guangzhou–Shenzhen_intercity_railway.wiki') if x['zh'] == z), z)
-                c = 'GZ' if z in ('竹料', '钟落潭东', '九佛', '佛塱', '新龙', '镇龙', '永宁北', '永宁南', '新塘南') else ('SZ' if z in ('沙井西', '福海西', '深圳机场北') else 'DG')
+                c = 'GZ' if z in ('竹料', '钟落潭东', '九佛', '佛塱', '新龙', '镇龙', '永宁北', '永宁南', '新塘南') else ('SZ' if z in ('沙井西', '福海西', '深圳机场北', '西乡', '宝安', '前海', '皇岗口岸') else 'DG')
             rs(z, en, c, TITLES.get(z))
 
 # Cross-system walking links not found by name or distance: (station id A, station id B, minutes, kind, note)
@@ -236,16 +245,13 @@ LINKS = [
     ('WH:汉口火车站', 'WH:汉口站北广场', 8, 'walk', 'Line 2 is under the south square of Hankou station, Line 12 under the north square: walk through the station concourse.'),
     ('WH:武昌火车站', 'WH:武昌站东广场', 7, 'walk', 'Lines 4 and 7 are on the west side of Wuchang station, Lines 11 and 12 on the east side.'),
     # no rail link: a taxi (or local bus) to the nearest station, so these lines can still be reached
-    ('R:天水南', 'TS:市一中', 12, 'taxi', 'Tianshui South station is about 1.7 km from the tram’s No. 1 Middle School stop (市一中): a short taxi ride or a 25-minute walk.'),
     ('R:淮安东', 'HUA:古末口', 18, 'taxi', 'The tram does not reach Huai’an East station: a taxi to Gumokou (古末口) takes about 15 minutes.'),
-    ('FS:南庄', 'FS:阮埇', 30, 'taxi', 'The Gaoming tram has no rail link yet: a taxi from Nanzhuang (Line 2) to Ruanyong (阮埇), the tram’s east end, takes about 25 minutes.'),
     ('TJ:东海路', 'TJ:北塘', 18, 'taxi', 'Line Z4 does not meet the other lines yet: a taxi between Donghai Road (Line 9) and Beitang (北塘) takes about 15 minutes.'),
-    ('XA:斗门', 'XA:东滨码头', 12, 'taxi', 'The Kunming Lake trackless tram is about 3 km from Doumen (Line 5): a taxi takes about 10 minutes.'),
     ('NJ:林场', 'NJ:汊河', 22, 'taxi', 'The Ningchu line does not meet the Nanjing Metro: a taxi between Linchang (Line 3) and Chahe (汊河) takes about 20 minutes.'),
     ('R:贵阳东', 'GY:北京路', 30, 'taxi', 'No metro reaches Guiyang East station: a taxi from Beijing Road (北京路, Lines 1 and 3) takes about 25 minutes.'),
     ('R:昆山南', 'SUZ:玉山广场', 14, 'taxi', 'Line 11 does not stop at Kunshan South station: a taxi to Yushanguangchang (玉山广场) takes about 10 minutes.'),
     # changing between two big railway stations in one city (works without the city's metro download)
-    ('R:长沙南', 'R:长沙西', 55, 'xfer', 'Changsha Metro Line 2 runs between the two stations (长沙火车南站 – 长沙火车西站), about 45 minutes; a taxi takes about 40.'),
+    ('R:长沙南', 'R:长沙', 35, 'xfer', 'Changsha Metro Line 2 runs between the two stations (长沙火车南站 – 长沙火车站), about 20 minutes.'),
     ('R:昆明', 'R:昆明南', 55, 'xfer', 'Kunming Metro Line 1 runs between Kunming station (昆明火车站) and Kunming South (昆明南火车站), about 45 minutes.'),
     ('R:武汉', 'R:汉口', 55, 'xfer', 'Wuhan Metro: Line 4 to Yuanlin Road (园林路), then Line 12 to Hankou station, about 45 minutes.'),
     ('R:福州', 'R:福州南', 55, 'xfer', 'Fuzhou Metro Line 1 runs between the two stations, about 45 minutes.'),
@@ -275,10 +281,14 @@ LINKS = [
     ('HK:尖沙咀', 'HK:尖東', 8, 'walk', 'Tsim Sha Tsui and East Tsim Sha Tsui are joined by underground walkways: follow the signs, about 7 minutes.'),
     ('SZ:红树湾', 'SZ:红树湾南', 8.5, 'walk', ''),
     ('SZ:民乐', 'SZ:梅林关', 10, 'walk', ''),
+    ('R:清远', 'R:洲心', 8, 'walk', ''),          # side by side: 0.2 and 0.3 km
+    ('R:肇庆东', 'R:鼎湖东', 9, 'walk', ''),
+    ('R:沙井西', 'SZ:蚝乡', 16, 'walk', ''),
     ('GZ:中大', 'GZ:中大南门', 9.5, 'walk', ''),
     ('GZ:冼村', 'GZ:黄埔大道', 9, 'walk', ''),
     ('WH:武汉火车站', 'WH:武汉站西广场', 8, 'walk', 'Wuhan station: Line 4 is underneath the station, Line 19 under the west square.'),
     ('JN:济南西站', 'JN:济南西站西广场', 9, 'walk', 'Jinan West station: Line 1 is on the east side, Line 4 under the west square. Walk through the station.'),
+    ('R:大石东', 'GZ:大石', 6, 'rail', ''),
     ('R:番禺', 'GZ:广州南站', 10, 'rail', 'Panyu intercity station is beside Guangzhou South station: follow the signs.'),
     ('WH:光谷四路', 'WH:高新大道', 8, 'walk', 'Optics Valley Sky Train: Gaoxin Avenue station is a short walk from Line 11’s Guanggu 4th Road station.'),
     ('WH:武汉站西广场', 'WH:武汉站东广场', 10, 'walk', 'Wuhan station: Line 5 is under the east square, Line 19 under the west square, Line 4 underneath the station.'),
@@ -333,7 +343,7 @@ LINKS += [
 
 # ---------- cities made by tools/city_wikidata.py (source/cities/<CODE>.json) ----------
 # Fixes that must survive a fresh download live in pack_meta.CITIES[code]['fix']:
-#   {'LINE_ID': {'drop': [zh, …], 'add': [[after_zh, {'zh', 'en', 'll'} or a zh name of the city], …], 'rename': {zh: [new_zh, new_en]}, 'skip': True,
+#   {'LINE_ID': {'drop': [zh, …], 'add': [[after_zh (None: at the start), {'zh', 'en', 'll'} or a zh name of the city], …], 'rename': {zh: [new_zh, new_en]}, 'skip': True,
 #                'seq': [zh or {'zh','en','ll'}, …]  (the whole station order, e.g. to take a branch out)},
 #    '+': {'NEW_ID': {'name', 'zh', 'from': LINE_ID (colour, kind), 'seq': [...]}}}   (extra lines, e.g. a branch)
 #    'en': {zh: English name}, 'names': {zh: [new_zh, new_en]}   (for every line of the city)
@@ -377,7 +387,7 @@ for _code, _C, _fix in _srcs:
             if s['zh'] in _fix.get('names', {}): s['zh'], s['en'] = _fix['names'][s['zh']]   # city-wide renames: {'names': {zh: [zh, en]}}
             if s['zh'] in _fix.get('en', {}): s['en'] = _fix['en'][s['zh']]     # city-wide English names: {'en': {zh: en}}
         for _after, _new in _x.get('add', []):
-            _st.insert([s['zh'] for s in _st].index(_after) + 1, dict(_pool[_new]) if isinstance(_new, str) else dict(_new))
+            _st.insert([s['zh'] for s in _st].index(_after) + 1 if _after else 0, dict(_pool[_new]) if isinstance(_new, str) else dict(_new))
         add(_code, _l['id'], _x.get('name', _l['name']), _x.get('color', _l['color']).lstrip('#'), _dedup(_st),
             **{**{k: _l[k] for k in ('loop', 'note', 'kind') if k in _l}, **{k: _x[k] for k in ('note', 'kind') if k in _x}})
 

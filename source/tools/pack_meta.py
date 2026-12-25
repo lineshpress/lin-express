@@ -88,6 +88,7 @@ CITIES['BJ'] = dict(
     pop=[],
     fix={'BJDX': {'add': [['义和庄', {'zh': '生物医药基地', 'en': 'Biomedical Base', 'll': [39.685106, 116.315674]}]]},   # Wikidata lacks it (update check, Dec 2026)
          'BJ1': {'drop': ['53号']}, 'BJ17': {'add': [['红军营', '望京西']]}, 'BJBT': {'skip': True}, 'BJ3': {'drop': ['甘家口']},
+         'BJ13': {'drop': ['东北旺', '回龙观西大街']},   # Line 18's, not Line 13's
          'BJT1': {'kind': 'tram'}, 'BJXJ': {'kind': 'tram'}},
     map=None,
 )
@@ -95,24 +96,28 @@ CITIES['BJ'] = dict(
 CITIES['SH'] = dict(
     prov='SH', en='Shanghai', zh='上海', sys='Shanghai Metro', source='wikidata:Q462201',
     fare=dict(tiers=[[6, 3]], top=4, step=[10, 1]),
-    farenote={'SHCFS': 'Maglev ¥50 one way, ¥40 with a same-day air ticket'},
+    farenote={'SHCFS': 'Maglev ¥50 one way, ¥40 with a same-day air ticket', 'SHJCX': 'Airport Link Line ¥4–26 by distance'},
     hours=[5.5, 23],
-    speed={'SHCFS': 200, 'SH16': 65, 'SH17': 55, 'SH11': 50, 'SH2': 42, 'SH5': 45, 'SH18': 40, 'SHPJ': 25, 'SHT1': 20, 'SHT2': 20},
-    ab={'SHCFS': 'MAG', 'SHPJ': 'PJ', 'SHT1': 'T1', 'SHT2': 'T2'},
-    zhn={'SHCFS': '磁浮线', 'SHPJ': '浦江线', 'SH5B': '5号线支线', 'SH10B': '10号线支线', 'SH11B': '11号线支线', 'SHT1': '松江有轨电车T1', 'SHT2': '松江有轨电车T2'},
+    speed={'SHCFS': 200, 'SHJCX': 105, 'SH16': 65, 'SH17': 55, 'SH11': 50, 'SH2': 42, 'SH5': 45, 'SH18': 40, 'SHPJ': 25, 'SHT1': 20, 'SHT2': 20},
+    ab={'SHCFS': 'MAG', 'SHJCX': 'AL', 'SHPJ': 'PJ', 'SHT1': 'T1', 'SHT2': 'T2'},
+    zhn={'SHCFS': '磁浮线', 'SHJCX': '市域机场线', 'SHPJ': '浦江线', 'SH5B': '5号线支线', 'SH10B': '10号线支线', 'SH11B': '11号线支线', 'SHT1': '松江有轨电车T1', 'SHT2': '松江有轨电车T2'},
     pay='In Alipay or WeChat, search <b>上海地铁</b> (or use the Metro大都会 app) for the Shanghai ride code (乘车码). '
         'Ticket machines sell single tickets, the 上海公共交通卡 card works, and gates marked with a card logo take contactless bank cards. '
         'The Maglev sells its own tickets at its stations.',
     tips={
         'SH:浦东1号2号航站楼': 'Pudong Airport: Line 2 is slow to the city (about 1 hour 15 minutes to People’s Square). The Maglev runs to '
-                            'Longyang Road in about 8 minutes, then change to Lines 2, 7, 16 or 18.',
+                            'Longyang Road in about 8 minutes, then change to Lines 2, 7, 16 or 18. The Airport Link Line (市域机场线) goes to Hongqiao in about 40 minutes.',
         'SH:虹桥火车站': 'Hongqiao railway station and Hongqiao Airport Terminal 2 are next to each other, one stop apart on Lines 2 and 10.',
     },
     pop=[['SH:人民广场', 'SH:迪士尼', 'People’s Square → Disneyland'], ['SH:虹桥火车站', 'SH:南京东路', 'Hongqiao station → the Bund']],
-    fix={'SH11': {'rename': {'陈翔路': ['陈翔公路', 'Chenxiang Highway']}, 'seq': ['嘉定北', '嘉定西', '白银路', '嘉定新城', '马陆', '陈翔路', '南翔', '桃浦新村', '武威路', '祁连山路', '李子园',
+    fix={'names': {'政立路': ['上海财经大学', 'Shanghai University of Finance and Economics']},
+         'SH11': {'rename': {'陈翔路': ['陈翔公路', 'Chenxiang Highway']}, 'seq': ['嘉定北', '嘉定西', '白银路', '嘉定新城', '马陆', '陈翔路', '南翔', '桃浦新村', '武威路', '祁连山路', '李子园',
                           '上海西站', '真如', '枫桥路', '曹杨路', '隆德路', '江苏路', '交通大学', '徐家汇', '上海游泳馆', '龙华', '云锦路',
                           '龙耀路', '东方体育中心', '三林', '三林东', '浦三路', '康恒路', '御桥', '罗山路', '秀沿路', '康新公路', '迪士尼']},
-         '+': {'SH11B': dict(name='Line 11 (branch to Huaqiao)', **{'from': 'SH11'}, seq=[
+         'SHJCX': {'note': 'The fast line between the two airports: Hongqiao Terminal 2 to Pudong Terminals 1 and 2 in about 40 minutes, with a train about every 15 minutes.'},
+         '+': {'SHJCX': dict(name='Airport Link Line', color='#3d6b8a', **{'from': 'SH16'}, seq=['虹桥2号航站楼', '中春路', '景洪路', {'zh': '三林南', 'en': "South Sanlin", 'll': [31.128013, 121.482021]}, {'zh': '康桥东', 'en': "East Kangqiao", 'll': [31.148434, 121.612788]},
+                                                                                             {'zh': '上海国际旅游度假区', 'en': "Shanghai International Resort", 'll': [31.158524, 121.675912]}, '浦东1号2号航站楼']),
+               'SH11B': dict(name='Line 11 (branch to Huaqiao)', **{'from': 'SH11'}, seq=[
              '花桥', '光明路', '兆丰路', '安亭', '上海汽车城', '昌吉东路',
              {'zh': '上海赛车场', 'en': 'Shanghai Circuit', 'll': [31.33385, 121.22166]}, '嘉定新城'])}},
     map=None,
@@ -178,13 +183,15 @@ CITIES['CD'] = dict(
     pay='In Alipay or WeChat, search <b>成都地铁</b> (or use the 天府通 app) for the Chengdu ride code (乘车码). '
         'Ticket machines sell single tickets, and the 天府通 card works too.',
     tips={'CD:天府机场1号2号航站楼': 'Tianfu Airport: Line 18 to the city. Some Line 18 trains are expresses that run non-stop to '
-                                '火车南站 (Chengdu South), about 35 minutes.'},
+                                '火车南站 (Chengdu South), about 35 minutes. Line 19 goes to Shuangliu Airport.'},
     pop=[['CD:春熙路', 'CD:熊猫大道', 'Chunxi Road → Panda Base'], ['CD:天府机场1号2号航站楼', 'CD:春熙路', 'Tianfu Airport → Chunxi Road']],
-    fix={'CD18': {'drop': ['倪家桥']},   # the northern extension isn't open: OSM's Line 18 starts at 火车南站
-         'CD30': {'drop': ['石羊'],     # no links on Line 30: a future interchange
-                  'add': [['玉石', {'zh': '分水', 'en': 'Fenshui', 'll': [30.614206, 104.174797]}],
-                          ['分水', {'zh': '玉虹路', 'en': 'Yuhong Road', 'll': [30.609324, 104.183556]}]]},
-         'CD6': {'add': [['钓鱼嘴', {'zh': '芦角', 'en': 'Lujiao', 'll': [30.43409, 104.035294]}]]}},   # 分水, 玉虹路, 芦角: found by the update check (OSM + map gallery)
+    fix={'CD2': {'add': [['成都行政学院', {'zh': '龙泉驿火车站', 'en': 'Longquanyi Railway Station', 'll': [30.597628, 104.194153]}]]},   # new since 30 October 2026
+         'CD19': {'add': [['蓝家店', {'zh': '天府（仅换乘）', 'en': 'Tianfu (change trains only)', 'll': [30.392792, 104.148605]}], ['天府（仅换乘）', '三岔'], ['三岔', '福田'], ['福田', '天府机场1号2号航站楼'], ['天府机场1号2号航站楼', '天府机场北']],
+                  'note': 'Some trains end at Tianfu (天府): for Tianfu Airport, take one that goes to 天府机场北. A few direct trains link the two airports in about 30 minutes.'},   # runs on over Line 18's tracks
+         'CD18': {'drop': ['倪家桥'], 'add': [['三岔', {'zh': '天府（仅换乘）', 'en': 'Tianfu (change trains only)', 'll': [30.392792, 104.148605]}]]},   # the northern extension isn't open: OSM's Line 18 starts at 火车南站
+         'CD30': {'drop': ['石羊']},     # no links on Line 30: a future interchange. 分水 (after 玉石) and 玉虹路 are built but not open (line_status.json)
+         'CD10': {'drop': ['文翁石室']},   # Line 10 ends at 武侯祠
+         'CD6': {'add': [['钓鱼嘴', {'zh': '芦角', 'en': 'Lujiao', 'll': [30.43409, 104.035294]}]]}},   # 芦角: found by the update check (OSM + map gallery)
     map=None,
 )
 
@@ -201,7 +208,8 @@ CITIES['HGH'] = dict(
                           'Hangzhou West. Lines 1 and 7 also stop here, more slowly.',
           'HGH:龙翔桥': 'For West Lake (西湖): take exit B or C and walk west for 5 minutes to the lakeside.'},
     pop=[['HGH:火车东站', 'HGH:龙翔桥', 'Hangzhou East → West Lake'], ['HGH:萧山国际机场', 'HGH:武林广场', 'Airport → Wulin Square']],
-    fix={'HGHHHCJ': {'name': 'Hanghai Intercity'}},
+    fix={'HGHHHCJ': {'name': 'Hanghai Intercity'}, 'HGH9': {'add': [['御道', {'zh': '五堡', 'en': "Wubao", 'll': [30.28288, 120.237391]}], ['五堡', {'zh': '六堡', 'en': "Liubao", 'll': [30.288649, 120.246524]}]]},
+         'HGH4': {'add': [['平安桥', {'zh': '独城生态公园', 'en': "Ducheng Ecological Park", 'll': [30.359497, 120.157472]}]]}},   # open since 26 July 2025
     map=None,
 )
 
@@ -239,6 +247,9 @@ CITIES['SUZ'] = dict(
           'SUZ:苏州火车站': 'Suzhou station: Lines 2 and 4. For the old town take Line 4 south to 乐桥, or walk 15 minutes.'},
     pop=[['SUZ:苏州火车站', 'SUZ:拙政园苏博', 'Suzhou station → Humble Administrator’s Garden'], ['SUZ:东方之门', 'SUZ:山塘街', 'Gate of the Orient → Shantang Street']],
     fix={'SUZT2B': {'note': 'Line 2 trains run either to Suzhou New District station or to Wenchang Road. Check the destination.'},
+         'SUZ4B': {'skip': True},   # this branch has been part of Line 7 since December 2024
+         'SUZ7': {'drop': ['白荡南'], 'add': [['常楼', {'zh': '登云', 'en': "Dengyun", 'll': [31.403173, 120.642127]}], ['积翠桥', '中央公园'], ['惹云桥', '黄天荡'], ['红庄', '蠡墅'], ['蠡墅', '石湖莫舍'], ['石湖莫舍', '越溪'], ['越溪', '文溪路'], ['文溪路', '天鹅荡路'], ['天鹅荡路', '苏州湾北'], ['苏州湾北', '木里']],
+                  'note': 'On weekday mornings and evenings a few trains run through between Line 4 and Muli (木里): check the 往 sign.'}, 'names': {'东兴路西': ['群力', 'Qunli']},   # 白荡南 is built but not open
          'SUZ11': {'note': 'Line 11 runs from Hengshan (横山) over Line 3’s tracks to Kunshan and Huaqiao (花桥), where it meets Shanghai Line 11.'}},
     map=None,
 )
@@ -247,21 +258,21 @@ CITIES['XA'] = dict(
     prov='SN', en='Xi\'an', zh='西安', sys='Xi\'an Metro', source='osm',
     fare=dict(tiers=[[6, 2], [11, 3], [16, 4], [23, 5], [30, 6]], top=7, step=[9, 1]),
     hours=[6, 23.5],
-    speed={'XA14': 60, 'XA16': 55, 'XAXAGX': 32, 'XATCLYG': 20},
-    ab={'XAXAGX': 'YB', 'XATCLYG': 'ART'}, zhn={'XAXAGX': '高新云巴', 'XATCLYG': '昆明池智轨'},
+    speed={'XA14': 60, 'XA16': 55, 'XAXAGX': 32},
+    ab={'XAXAGX': 'YB'}, zhn={'XAXAGX': '高新云巴'},
     pay='In Alipay or WeChat search <b>西安地铁</b> for the Xi\'an ride code (乘车码). Ticket machines sell single tickets, and the 长安通 card works too.',
     tips={'XA:西安北站': 'Xi\'an North (high-speed trains): Lines 2, 4 and 14. Line 14 goes to Xianyang Airport in about 30 minutes.',
           'XA:秦陵西': 'For the Terracotta Army: the museum is about 2 km from the station. Take a shuttle bus or taxi from outside.'},
     pop=[['XA:西安北站', 'XA:钟楼', 'Xi\'an North → Bell Tower'], ['XA:钟楼', 'XA:大雁塔', 'Bell Tower → Big Wild Goose Pagoda']],
-    fix={'XAXAGX': {'name': 'Gaoxin Sky Shuttle', 'kind': 'tram', 'note': 'Small driverless suspended cars (云巴).'},
-         'XATCLYG': {'name': 'Kunming Lake ART', 'kind': 'tram', 'note': 'Trackless tram (智轨) for visitors around Kunming Lake.'}},
+    fix={'XAXAGX': {'name': 'Gaoxin Sky Shuttle', 'kind': 'tram', 'note': 'Small driverless trains on a raised track (云巴).'},
+         'XATCLYG': {'skip': True}},   # the lake's trackless tram: its sister line stopped in January 2026 and nobody could confirm that this one still runs
     map=None,
 )
 
 CITIES['CS'] = dict(
     prov='HN', en='Changsha', zh='长沙', sys='Changsha Metro', source='osm',
     fare=dict(tiers=[[4, 2], [8, 3], [12, 4], [18, 5], [24, 6]], top=7, step=[8, 1]),
-    farenote={'CSCFJC': 'Maglev ¥20 one way'},
+    farenote={'CSCFJC': 'Maglev ¥20 one way', 'CSY1': 'Dawangshan Sky Shuttle ¥20 a ride'},
     hours=[6.5, 23],
     speed={'CSCFJC': 100, 'CSY1': 25, 'CS6': 50},
     ab={'CSCFJC': 'Mag', 'CSY1': 'Y1'}, zhn={'CSCFJC': '磁浮快线', 'CSY1': '大王山云巴'},
@@ -269,10 +280,11 @@ CITIES['CS'] = dict(
     tips={'CS:长沙火车南站': 'Changsha South (high-speed trains): Lines 2 and 4, and the Maglev to the airport (8 minutes, ¥20).',
           'CS:黄花机场T1T2': 'Huanghua Airport: the Maglev to Changsha South is fastest; Line 6 goes straight into the city centre.'},
     pop=[['CS:长沙火车南站', 'CS:五一广场', 'Changsha South → Wuyi Square'], ['CS:黄花机场T1T2', 'CS:橘子洲', 'Airport → Orange Isle']],
-    fix={'CSCFJC': {'name': 'Maglev Express', 'rename': {'磁浮高铁站': ['长沙火车南站', 'Changsha South Railway Station'],
+    fix={'CS2': {'drop': ['邵家湾', '长沙火车西站']},   # built but not open (line_status.json)
+         'CSCFJC': {'name': 'Maglev Express', 'rename': {'磁浮高铁站': ['长沙火车南站', 'Changsha South Railway Station'],
                                                      '磁浮机场': ['黄花机场T1T2', 'Huanghua Airport T1 & T2'], '磁浮㮾梨': ['㮾梨', 'Langli']}},
-         'CSY1': {'name': 'Dawangshan Sky Shuttle', 'kind': 'tram', 'rename': {'大王山': ['大王山（云巴）', 'Dawangshan (Sky Shuttle)']},   # 1 km from Line 3's
-                  'note': 'Small driverless suspended cars (云巴).'}},
+         'CSY1': {'name': 'Dawangshan Sky Shuttle', 'kind': 'tram', 'drop': ['植物公园'], 'rename': {'大王山': ['欢乐海洋公园', 'Joy Ocean Park']},   # Line 3's 大王山 is 1 km away
+                  'note': 'Small driverless trains on a raised track (云巴), about every 30 minutes on weekdays, 7:00–20:00. ¥20 a ride. They stop in snow and ice.'}},
     map=None,
 )
 
@@ -286,7 +298,9 @@ CITIES['ZZ'] = dict(
     tips={'ZZ:郑州东站': 'Zhengzhou East (high-speed trains): Lines 1, 5 and 8.',
           'ZZ:新郑机场': 'Xinzheng Airport: Line 9 (城郊线) north to the city, changing at 南四环 for Line 2; the Zhengxu line runs south to Xuchang.'},
     pop=[['ZZ:郑州东站', 'ZZ:二七广场', 'Zhengzhou East → Erqi Square'], ['ZZ:新郑机场', 'ZZ:郑州火车站', 'Airport → Zhengzhou station']],
-    fix={'ZZ5': {'color': '#4ba946'}, 'ZZZXX': {'name': 'Zhengxu Line (to Xuchang)'}, 'en': {'新郑机场': 'Xinzheng Airport'}},
+    fix={'names': {'后胡': ['双湖大道', 'Shuanghu Avenue']}, 'ZZ5': {'color': '#4ba946'}, 'ZZ4': {'add': [['龙湖北', {'zh': '金融岛北', 'en': "Financial Island North", 'll': [34.8174, 113.7291]}]]},
+         'ZZ9': {'add': [['港区会展', {'zh': '郑州航空港站', 'en': "Zhengzhou Hangkonggang Railway Station", 'll': [34.488467, 113.926769]}]]},
+         'ZZZXX': {'name': 'Zhengxu Line (to Xuchang)', 'add': [['新郑机场', {'zh': '长安路南', 'en': "Chang'an Road South", 'll': [34.53382, 113.82678]}]]}, 'en': {'新郑机场': 'Xinzheng Airport'}},
     map=None,
 )
 
@@ -313,7 +327,9 @@ CITIES['WX'] = dict(
     tips={'WX:无锡东站': 'Wuxi East (high-speed trains to Shanghai and Nanjing): Line 2.',
           'WX:硕放机场': 'Sunan Shuofang Airport: Line 3 to Wuxi station (无锡火车站) in about 40 minutes.'},
     pop=[['WX:无锡火车站', 'WX:南禅寺', 'Wuxi station → Nanchan Temple'], ['WX:无锡东站', 'WX:三阳广场', 'Wuxi East → Sanyang Square']],
-    fix={'WX4': {'drop': ['锡士路', '无锡新区', '新安', '交响音乐厅', '华庄', '瑞景道']},   # not on OSM's Line 4, which ends at 博览中心
+    fix={'WXS1': {'drop': ['霞客湾科学城']},   # still being built
+         'WX4': {'drop': ['锡士路', '无锡新区', '新安', '交响音乐厅', '华庄', '瑞景道'], 'add': [[None, {'zh': '瑞景道', 'en': "Ruijing Road", 'll': [31.481935, 120.332651]}], [None, {'zh': '华庄', 'en': "Huazhuang", 'll': [31.483924, 120.342916]}], [None, {'zh': '交响音乐厅', 'en': "Symphony Hall", 'll': [31.486773, 120.358523]}],
+                 [None, {'zh': '新安', 'en': "Xin'an", 'll': [31.489978, 120.370663]}], [None, {'zh': '无锡新区', 'en': "Wuxi New District", 'll': [31.4996, 120.387502]}], [None, {'zh': '锡士路', 'en': "Xishi Road", 'll': [31.509875, 120.396417]}]]},   # open since 14 December 2026; Wikidata has them without a position
          'names': {'无锡东': ['无锡东站', 'Wuxi East Railway Station']}},
     map=None,
 )
@@ -339,9 +355,11 @@ CITIES['HF'] = dict(
           'HF:新桥2号航站楼': 'Xinqiao Airport: Line S1 to Hefei West station (合肥西站) and the city.'},
     pop=[['HF:合肥南站', 'HF:包公园', 'Hefei South → Baogong Park'], ['HF:合肥火车站', 'HF:三孝口', 'Hefei station → Sanxiaokou']],
     fix={'HF7': {'seq': [{'zh': '徽富路', 'en': 'Huifu Road', 'll': [31.742689, 117.318672]}, '嵩山路', '紫庐', {'zh': '广西路', 'en': 'Guangxi Road', 'll': [31.742691, 117.285866]}, '要素大市场', {'zh': '习友路', 'en': 'Xiyou Road', 'll': [31.757969, 117.264786]}, {'zh': '清潭路', 'en': 'Qingtan Road', 'll': [31.755411, 117.254227]}, {'zh': '耕耘路', 'en': 'Gengyun Road', 'll': [31.761831, 117.244736]}, {'zh': '石门路', 'en': 'Shimen Road', 'll': [31.772827, 117.244827]}, '天都路', {'zh': '莲花路', 'en': 'Lianhua Road', 'll': [31.77833, 117.225861]}, '徽园', '繁华大道', '翡翠公园']},   # Wikidata mixes in another alignment: the stations follow OSM's Line 7
-         'HF6': {'seq': ['青龙岗', '合肥七中', '量子科学中心', '科大先研院', '北雁湖', '开福寺', '梦城', '松荫桥', '洪岗', '陆军兵种大学', '南七里', '市第三医院', '卫岗', '朱岗', '尧渡河路', '市儿童医院', {'zh': '市博物馆', 'en': 'Hefei Museum', 'll': [31.831986, 117.361588]}, '钢红', '大兴集', '伏龙', '龙塘']},
+         'HF6': {'seq': ['青龙岗', '合肥七中', '量子科学中心', '科大先研院', '北雁湖', '开福寺', '梦城', '松荫桥', '洪岗', '陆军兵种大学', '南七里', '市第三医院', '卫岗', '朱岗', '尧渡河路', '唐大楼', '市儿童医院', '钢红', '大兴集', '伏龙', '龙塘']},   # 市博物馆 (after 市儿童医院) is built but not open (line_status.json)
          'HF8': {'drop': ['四牌楼', '望湖城西', '南站南广场', '清水冲', '九联圩']},   # future extension: no links on Line 8
-         'names': {'丙子埠': ['丙子铺', 'Bingzipu'], '省行政中心东': ['省政务中心东', 'Provincial Government Center East']}},
+         # HF7's names in OpenStreetMap and Wikidata are the ones from the building time; these are on the signs since it opened on 1 July 2026
+         'names': {'莲花路': ['明珠广场', 'Mingzhu Square'], '石门路': ['南艳湖北', 'Nanyan Lake North'], '耕耘路': ['一六八中学', 'No. 168 High School'], '清潭路': ['合肥大学', 'Hefei University'],
+                   '习友路': ['南艳湖南', 'Nanyan Lake South'], '广西路': ['滨湖医院', 'Binhu Hospital'], '徽富路': ['省文化和非遗馆', 'Provincial Culture and Heritage Hall'], '丙子埠': ['丙子铺', 'Bingzipu'], '省行政中心东': ['省政务中心东', 'Provincial Government Center East']}},
     map=None,
 )
 
@@ -354,7 +372,7 @@ CITIES['JN'] = dict(
           'JN:济南东站': 'Jinan East (high-speed trains): Lines 3 and 6 and the Jiyang line.'},
     pop=[['JN:济南西站', 'JN:千佛山', 'Jinan West → Thousand Buddha Mountain'], ['JN:机场南', 'JN:济南东站', 'Airport → Jinan East']],
     fix={'JNYB': {'note': 'Jinan Sky Shuttle (云巴): a loop of small driverless cars through the Gaoxin and Tangye districts in the east.'},
-         'names': {'茂陵山': ['茂岭山', 'Maolingshan'], '凤凰路': ['凤凰北路', 'Fenghuang North Road'], '春风悦动公园': ['春风跃动公园', 'Chunfeng Yuedong Park']}},
+         'names': {'大杨庄': ['大杨', 'Dayang'], '春暄路': ['春喧路', 'Chunxuan Road'], '茂陵山': ['茂岭山', 'Maolingshan'], '凤凰路': ['凤凰北路', 'Fenghuang North Road'], '春风悦动公园': ['春风跃动公园', 'Chunfeng Yuedong Park']}},
     map=None,
 )
 
@@ -378,7 +396,7 @@ CITIES['FZ'] = dict(
     tips={'FZ:福州火车南站': 'Fuzhou South (most high-speed trains): Lines 1 and 5.',
           'FZ:机场': 'Changle Airport: the Binhai Express to Fuzhou station (福州火车站) via the city centre.'},
     pop=[['FZ:福州火车南站', 'FZ:东街口', 'Fuzhou South → Dongjiekou'], ['FZ:机场', 'FZ:福州火车站', 'Airport → Fuzhou station']],
-    fix={'FZ6': {'seq': ['十八孔闸', {'zh': '金滨路', 'en': 'Jinbin Road', 'll': [25.874387, 119.600148]}, '沙尾', '滨海中央商务区', {'zh': '万沙·滨海三中', 'en': 'Wansha', 'll': [25.898266, 119.606178]}, '万寿', '下吴', '沙京', '鹤上', '吴航', '十洋', '郑和', '航城', '营前', '下洋', '梁厝', '樟岚', '林浦', '潘墩']}, 'FZBHK': {'name': 'Binhai Express (airport)'}},
+    fix={'FZ6': {'seq': ['十八孔闸', {'zh': '文武砂·国际学校', 'en': 'Wenwusha / International School', 'll': [25.874387, 119.600148]}, '沙尾', '滨海中央商务区', {'zh': '万沙·三中滨海', 'en': 'Wansha', 'll': [25.898266, 119.606178]}, '万寿', '下吴', '沙京', '鹤上', '吴航', '十洋', '郑和', '航城', '营前', '下洋', '梁厝', '樟岚', '林浦', '潘墩']}, 'FZBHK': {'name': 'Binhai Express (airport)'}},
     map=None,
 )
 
@@ -458,7 +476,7 @@ CITIES['SX'] = dict(
     pay='In Alipay or WeChat search <b>绍兴地铁</b> for the Shaoxing ride code (乘车码). Ticket machines sell single tickets.',
     tips={'SX:姑娘桥': 'Guniangqiao: Shaoxing Line 1 meets Hangzhou Line 5 here. Change trains and pay again: Hangzhou has its own ride code.', 'SX:绍兴北站': 'Shaoxing North (high-speed trains): the Line 1 branch (1号线支线). Check the 往 sign: Line 1 trains run on two routes.'},
     pop=[['SX:火车站', 'SX:鲁迅故里', 'Shaoxing station → Lu Xun’s Hometown']],
-    fix={'SX1B': {'name': 'Line 1 (Shaoxing North branch)'}, 'SX1': {'add': [['奥体中心', {'zh': '张墅', 'en': 'Zhangshu', 'll': [30.055504, 120.549595]}]]}},
+    fix={'SX1B': {'name': 'Line 1 (Shaoxing North branch)'}},   # 张墅 on Line 1 is built but not open
     source='wikidata', map=None,
 )
 
@@ -573,6 +591,8 @@ CITIES['CC'] = dict(
     pop=[['CC:长春站', 'CC:人民广场', 'Changchun station → People’s Square'], ['CC:长春站', 'CC:长影世纪城', 'Changchun station → Changying Century City']],
     fix={'CCT54': {'note': 'Historic street tram (1941) from Xi’an Avenue to Gongnong Avenue.'},
          'CCT55': {'note': 'Street tram from Changchun West station along Nanyang Road to Gongnong Avenue, sharing tram 54’s track east of Nanyang Road.'},
+         'CC1': {'add': [[None, {'zh': '红石', 'en': "Hongshi", 'll': [43.771929, 125.320692]}], [None, {'zh': '兴创路（国际博览中心北）', 'en': "Xingchuang Road (Expo Centre North)", 'll': [43.760565, 125.32091]}],
+                         [None, {'zh': '兴博路（国际博览中心南）', 'en': "Xingbo Road (Expo Centre South)", 'll': [43.754307, 125.321073]}], [None, {'zh': '兴启路（国医中心）', 'en': "Xingqi Road", 'll': [43.745557, 125.321305]}]]},   # new since 21 December 2026
          'CC5': {'add': [['红旗街', {'zh': '长影旧址博物馆', 'en': 'Changchun Film Studio Museum', 'll': [43.857438, 125.288795]}]]}, 'CC6': {'add': [['樱花街', {'zh': '亚泰足球基地', 'en': 'Yatai Football Base', 'll': [43.770103, 125.388554]}]]}},
     source='wikidata', map=None,
 )
@@ -618,7 +638,7 @@ CITIES['NC'] = dict(
     pay='In Alipay or WeChat search <b>南昌地铁</b> for the Nanchang ride code (乘车码). Ticket machines sell single tickets.',
     tips={'NC:南昌西站': 'Nanchang West (most high-speed trains): Lines 2 and 4.', 'NC:昌北机场': 'Changbei Airport: Line 1 to the city centre (八一广场) in about 50 minutes.'},
     pop=[['NC:南昌西站', 'NC:八一广场', 'Nanchang West → Bayi Square'], ['NC:八一广场', 'NC:滕王阁', 'Bayi Square → Tengwang Pavilion']],
-    fix={'NC1': {'drop': ['建业大道', '瑶湖定修段']}, 'names': {'斗柏路': ['柏岗', 'Baigang'], '振兴大道': ['复兴大道东', 'Fuxing Avenue East'], '岱山': ['邓埠', 'Dengbu'], '二七北路': ['上沙沟', 'Shangshagou']}},
+    fix={'NC1': {'drop': ['瑶湖定修段']}, 'names': {'斗柏路': ['柏岗', 'Baigang'], '振兴大道': ['复兴大道东', 'Fuxing Avenue East'], '岱山': ['邓埠', 'Dengbu'], '二七北路': ['上沙沟', 'Shangshagou']}},
     source='wikidata', map=None,
 )
 
@@ -644,6 +664,7 @@ CITIES['TY'] = dict(
     fare={'tiers': [[6, 2], [11, 3], [17, 4], [24, 5], [32, 6]], 'top': 7, 'step': [9, 1]},
     hours=[6, 22.5],
     pay='In Alipay or WeChat search <b>太原地铁</b> for the Taiyuan ride code (乘车码). Ticket machines sell single tickets.',
+    fix={'TY2': {'add': [['通达街', {'zh': '化章西街', 'en': "Huazhang West Street", 'll': [37.717921, 112.561809]}]]}},   # open since 25 May 2025
     tips={'TY:太原南站': 'Taiyuan South (high-speed trains): Line 1.', 'TY:武宿1号2号航站楼': 'Wusu Airport: Line 1 to the city centre.'},
     pop=[['TY:太原南站', 'TY:双塔', 'Taiyuan South → Twin Pagodas'], ['TY:武宿1号2号航站楼', 'TY:五一广场', 'Airport → Wuyi Square']],
     source='wikidata', map=None,
@@ -686,7 +707,8 @@ CITIES['HET'] = dict(
     fare={'tiers': [[6, 2], [11, 3], [17, 4], [24, 5], [32, 6]], 'top': 7, 'step': [9, 1]},
     hours=[6.5, 22],
     pay='In Alipay or WeChat search <b>呼和浩特地铁</b> for the Hohhot ride code (乘车码). Ticket machines sell single tickets.',
-    tips={'HET:呼和浩特东站': 'Hohhot East (high-speed trains): Line 1.'},
+    fix={'names': {'内蒙古博物院': ['内蒙古大剧院', 'Inner Mongolia Grand Theatre'], '坝堰': ['白塔', 'Baita']}},   # new names since 26 November 2026: the museum and the airport moved
+    tips={'HET:呼和浩特东站': 'Hohhot East (high-speed trains): Line 1. The new Shengle Airport has no metro yet: airport express buses leave from the south square here.'},
     pop=[['HET:呼和浩特东站', 'HET:新华广场', 'Hohhot East → Xinhua Square']],
     source='wikidata', map=None,
 )
@@ -700,7 +722,10 @@ CITIES['HS'] = dict(
     pay=_TRAMPAY,
     tips={'HS:黄石北站': 'Huangshi North (high-speed trains from Wuhan, about 35 minutes): the tram stop is outside the station.'},
     pop=[['HS:黄石北站', 'HS:奥体中心', 'Huangshi North → Olympic Sports Center']],
-    fix={'HST1': {'seq': ['黄石大道', '湖北师范大学', '桂花路磁湖中学', '江家湾', '楠竹林', '饶家垄', '未苏湾', '理工学院', '黄石北站', '大泉路', '杭州西路',
+    # eight stops were renamed on 16 May 2024
+    fix={'names': {'桂林南路': ['老年大学', 'University for the Elderly'], '理工学院': ['湖北理工学院', 'Hubei Polytechnic University'], '湖北师范大学': ['湖北师范大学', 'Hubei Normal University'],
+                   '黄石二中': ['黄石二中', 'Huangshi No. 2 High School'], '华侨城恐龙奇域': ['华侨城恐龙奇域', 'OCT Dinosaur Park'], '华侨城恐龙水世界': ['华侨城恐龙水世界', 'OCT Dinosaur Water Park']},
+         'HST1': {'seq': ['黄石大道', '湖北师范大学', '桂花路磁湖中学', '江家湾', '楠竹林', '饶家垄', '未苏湾', '理工学院', '黄石北站', '大泉路', '杭州西路',
                           '磁湖路', '大畈路', '白马路城发新时代', '黄石二中', '桂林南路', '黄石西站', '胡家湾', '钟山大道', '金山大道', '鹏程大道', '科技城',
                           '奥体中心', '经三路', '园博大道', '华侨城恐龙奇域', '华侨城恐龙水世界', '市民之家', '奥体公园'],
                   'note': 'Modern tram from Huangshi Avenue via Huangshi North station to the Olympic Park in Daye.'}},
@@ -712,16 +737,22 @@ CITIES['SYA'] = dict(
     pay=_TRAMPAY,
     tips={'SYA:三亚火车站': 'Sanya station (trains round Hainan, and the ferry-train from the mainland): the tram starts outside.'},
     pop=[['SYA:三亚火车站', 'SYA:解放路', 'Sanya station → Jiefang Road (city centre)']],
-    fix={'SYAT1': {'note': 'Tram from Sanya railway station along the Sanya River to Jiangang Road, near Sanya Bay.'}},
+    fix={'SYAT1': {'drop': ['跃进街', '建港路'], 'note': 'Tram from Sanya railway station along the Sanya River to Guangming Street, near Sanya Bay. The last two stops, Yuejin Street and Jiangang Road, are closed while a tunnel is built.'}},
     start='SYA:三亚火车站', map=None,
 )
 CITIES['TS'] = dict(
     prov='GS', en='Tianshui', zh='天水', sys='Tianshui Tram', source='osm', hours=[6.5, 21.5],
-    ab={'TST1': 'T1'}, zhn={'TST1': '有轨电车1号线'}, speed={'TST1': 22},
+    ab={'TST1': 'T1', 'TST1B': 'T1'}, zhn={'TST1': '有轨电车1号线', 'TST1B': '有轨电车1号线（天水火车站—阳坡东）'}, speed={'TST1': 19, 'TST1B': 19},
     pay=_TRAMPAY,
-    tips={'TS:天水火车站': 'Tianshui station (old line) in Maiji district. High-speed trains stop at Tianshui South (天水南), across the city: take a taxi.'},
-    pop=[['TS:天水火车站', 'TS:五里铺', 'Tianshui station → Wulipu']],
-    fix={'TST1': {'note': 'Tram along the Wei River from Tianshui station to Wulipu. For Maijishan Grottoes take a bus from the station.'}},
+    tips={'TS:天水火车站': 'Tianshui station (old line) in Maiji district. High-speed trains stop at Tianshui South (天水南): take the tram and change at Yangpo East (阳坡东).'},
+    pop=[['TS:天水南站', 'TS:伏羲庙', 'Tianshui South → Fuxi Temple'], ['TS:天水火车站', 'TS:伏羲庙', 'Tianshui station → Fuxi Temple']],
+    # the second part opened on 18 June 2025 and 26 September 2025, and the trams run on two routes since then. 高铁新城 (between 天水机场 and 天水南站) is only reserved. 分路口 and 花牛 aren't in OpenStreetMap: placed along its tracks
+    fix={'TST1': {'name': 'Tianshui Tram (Jingkun Xijun – Fenlukou)', 'note': 'Tram through the city past the Fuxi Temple, Tianshui South (high-speed trains) and the airport. For Tianshui railway station, change at Yangpo East (阳坡东).',
+                  'seq': [{'zh': '分路口', 'en': 'Fenlukou', 'll': [34.5423, 105.9112]}, {'zh': '花牛', 'en': 'Huaniu', 'll': [34.5447, 105.8845]}, {'zh': '天水机场', 'en': 'Tianshui Airport', 'll': [34.55529, 105.86354]}, {'zh': '天水南站', 'en': 'Tianshui South Railway Station', 'll': [34.55255, 105.85379]}, {'zh': '白崖村', 'en': 'Baiyacun', 'll': [34.56085, 105.84384]}, {'zh': '东二十里铺', 'en': 'Dongershilipu', 'll': [34.56286, 105.8362]},
+                         '阳坡东', '藉河景观公园', '天秀大桥', '成纪新城', '县家路', '闫河村', '五里铺',
+                         {'zh': '工业博物馆', 'en': 'Industrial Museum', 'll': [34.57767, 105.75755]}, {'zh': '诸葛军垒', 'en': 'Zhuge Junlei', 'll': [34.57388, 105.7418]}, {'zh': '农发行', 'en': 'Nongfahang', 'll': [34.57711, 105.73015]}, {'zh': '兰天广场', 'en': 'Lantian Square', 'll': [34.5753, 105.72174]}, {'zh': '伏羲庙', 'en': 'Fuxi Temple', 'll': [34.57143, 105.70825]}, {'zh': '天水师大', 'en': 'Tianshui Normal University', 'll': [34.57401, 105.69446]}, {'zh': '赤峪路', 'en': 'Chiyu Road', 'll': [34.57228, 105.6803]}, {'zh': '西十里', 'en': 'Xishili', 'll': [34.56881, 105.67048]}, {'zh': '机电学院', 'en': 'Jidian College', 'll': [34.56825, 105.6623]}, {'zh': '景坤西郡三中', 'en': 'Jingkun Xijun (No. 3 Middle School)', 'll': [34.56727, 105.65059]}]},
+         'TST1B': {'note': 'Tram from Tianshui railway station to Yangpo East (阳坡东), where you change for the city, Tianshui South and the airport. For Maijishan Grottoes take a bus from the station.'},
+         '+': {'TST1B': dict(name='Tianshui Tram (Tianshui station – Yangpo East)', **{'from': 'TST1'}, seq=['天水火车站', '麦积公交总站', '成纪新家园', '市一中', '铺经九路', '阳坡东'])}},
     start='TS:天水火车站', map=None,
 )
 CITIES['WYS'] = dict(
@@ -730,7 +761,7 @@ CITIES['WYS'] = dict(
     pay=_TRAMPAY,
     tips={'WYS:南平市高铁站': 'Nanping City station (high-speed trains from Fuzhou, Xiamen and Shanghai) is next to the tram terminus.'},
     pop=[['WYS:南平市高铁站', 'WYS:武夷山', 'Nanping City station → Wuyishan scenic area']],
-    fix={'WYST1': {'note': 'Tourist tram from Nanping City (high-speed) station to the Wuyishan scenic area, about 40 minutes.'}},
+    fix={'WYST1': {'drop': ['固县'], 'note': 'Tourist tram from Nanping City (high-speed) station to the Wuyishan scenic area, about 40 minutes.'}},
     start='WYS:南平市高铁站', map=None,
 )
 CITIES['HUA'] = dict(
@@ -763,7 +794,7 @@ BASEFIX = {
 # English for stations whose automatic name can't be read ("Shengrenminyiyuan", "Huayuan Road / Dong"); a name in a city's own fix wins
 EN = {
     'NJ': {"南医大·江苏经贸学院": "Nanjing Medical University · Jiangsu Institute of Commerce", "湖南路・安工大": "Hunan Road · Anhui University of Technology", "湖北路・二中": "Hubei Road · No. 2 Middle School", "南京林业大学·新庄": "Nanjing Forestry University · Xinzhuang", "徐庄·苏宁总部": "Xuzhuang · Suning Headquarters", "保双街东": "Baoshuang Street East", "水街坊": "Shuijiefang", "河海大学·佛城西路": "Hohai University · Focheng West Road"},
-    'SUZ': {"华元路东": "Huayuan Road East", "东兴路西": "Dongxing Road West", "绣品街北": "Xiupin Street North"},
+    'SUZ': {"华元路东": "Huayuan Road East", "绣品街北": "Xiupin Street North"},
     'TY': {"武宿1号2号航站楼": "Wusu Airport T1 & T2"},
     'WHU': {"方特·徽州路": "Fantawild · Huizhou Road"},
     'XA': {"建筑科技大学·李家村": "Xi'an University of Architecture and Technology · Lijiacun", "省人民医院·黄雁村": "Provincial People's Hospital · Huangyancun", "交通大学·兴庆宫": "Jiaotong University · Xingqing Palace", "西电科大南校区·未来之瞳": "Xidian University South Campus · Weilaizhitong", "西工程大·西科大": "Xi'an Polytechnic University · Xi'an University of Science and Technology", "西安工大·武德路": "Xi'an Technological University · Wude Road", "省体育馆": "Shaanxi Gymnasium"},
@@ -789,7 +820,11 @@ GAPS = {
     'R': [dict(t='Trains between regions are simplified: the main high-speed corridors and a few scenic lines, with their main stops. '
                  'Smaller stations and slower trains are left out: check your train in the Railway 12306 app.', k=['12306'])],
     'BJ': [dict(t='The Qianmen Street sightseeing tram (前门大街有轨电车, Qianmen to Zhushikou, about 1 km) is not included: walk along Qianmen Street instead.',
-                k=['qianmen tram', '前门大街有轨电车', '前门有轨电车'])],
+                k=['qianmen tram', '前门大街有轨电车', '前门有轨电车']),
+           dict(t='Beijing’s suburban railways (市郊铁路: S2 to Badaling and Yanqing, the Sub-Centre, Huairou–Miyun and Tongzhou–Miyun lines) are not included. They have few trains a day: check the Railway 12306 app.',
+                k=['suburban', '市郊铁路', 's2线', 'badaling', '八达岭', 'yanqing', '延庆'])],
+    'SH': [dict(t='The Jinshan Railway (金山铁路, Shanghai South – Jinshanwei) is not included.', k=['jinshan', '金山铁路', '金山卫'])],
+    'GY': [dict(t='Guiyang’s suburban ring railway (贵阳市域快铁) is not included: check the Railway 12306 app.', k=['市域快铁', 'suburban', '环城快铁'])],
     'CQ': [dict(t='The Yangtze River Cableway (长江索道) is not included. Its north station is a short walk from Xiaoshizi (小什字), Lines 1 and 6.',
                 k=['cableway', '长江索道', '索道'])],
     'CD': [dict(t='The Dujiangyan M-TR sightseeing line (都江堰M-TR旅游客运专线) is not included.', k=['m-tr', 'mtr dujiangyan', '旅游客运专线']),
@@ -797,6 +832,8 @@ GAPS = {
     'DL': [dict(t='Tram 201 (Haizhiyun Park – Xinggong Street, via Dalian station and Zhongshan Square) is not included yet; tram 202 is.',
                 k=['201', 'tram 201', '201路', '海之韵'])],
     'SY': [dict(t='Hunnan tram Lines 1, 2, 3, 4 and 6 are suspended, so only tram Line 5 is included.', k=['浑南有轨电车', 'hunnan tram'])],
+    'XA': [dict(t='The Xi’an–Huxian suburban railway (西户铁路) is not included.', k=['huxian', '西户', '鄠邑', '户县']),
+           dict(t='The trackless trams at Kunming Lake (昆明池智轨) are not included: the line from Doumen stopped in January 2026.', k=['kunming lake', '昆明池', '智轨'])],
     'DG': [dict(t='The Huawei Songshan Lake campus trams are for staff and invited visitors, so they are not included.', k=['huawei', '华为', '松山湖'])],
     'HK': [dict(t='The Peak Tram (山頂纜車, a funicular from Garden Road to Victoria Peak) and the Ngong Ping 360 cable car (from Tung Chung) are not included.',
                 k=['peak tram', '山頂纜車', '山顶缆车', 'victoria peak', '太平山', 'ngong ping', '昂坪', '360'])],

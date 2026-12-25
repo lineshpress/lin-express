@@ -423,7 +423,7 @@ function dijkstra(src,xpen,ban){
 // airport lines with a high fare of their own: only for a trip that starts or ends at the airport, never as a quick way between two city stations
 const AIR={HKAEL:['HK:機場','HK:博覽館'],BJSDJ:['BJ:2号航站楼','BJ:3号航站楼']};
 function trip(a,b,xpen,ban){
-  if(a===b)return {t:0,legs:[],xf:0};
+  if(a===b)return {t:0,w:0,legs:[],xf:0};
   ban=new Set(ban);for(const l in AIR)if(!AIR[l].includes(a)&&!AIR[l].includes(b))ban.add(l);
   const R=dijkstra(a,xpen,ban);let e=null,bt=Infinity;
   for(const k of G.at[b]||[])if(R.dist[k]!==undefined){const t=R.dist[k]+(isRail(G.ln[k])?ST[b].alight:0);if(t<bt){bt=t;e=k}}
@@ -438,7 +438,9 @@ function trip(a,b,xpen,ban){
     cur={line:lid,idx:[idx]};legs.push(cur)});
   const out=legs.filter(l=>l.link!==undefined||l.idx.length>1).map(l=>{if(l.link!==undefined)return l;const L=LN[l.line];let t=0;for(let i=1;i<l.idx.length;i++)t+=hopT(L,L.st[l.idx[i-1]],L.st[l.idx[i]]);return {...l,t}});
   const rides=out.filter(l=>l.line);
-  return {t:bt,legs:out,xf:Math.max(rides.length-1,0)};
+  // w: what the ways are compared by, with the 14 minutes that "Fewer changes" adds to every change; t: how long it takes
+  const pen=xpen*path.filter(k=>R.pe[k]&&/[xl]/.test(R.pe[k][2])).length;
+  return {t:bt-pen,w:bt,legs:out,xf:Math.max(rides.length-1,0)};
 }
 function dirOf(leg){
   const L=LN[leg.line],n=L.st.length,a=leg.idx[0],b=leg.idx[1];
@@ -455,7 +457,7 @@ function trips(a,b,xpen){
   const seen=new Set([sigOf(best)]);
   const alt=ban0=>{const ban=new Set(ban0);for(let n=0;n<5;n++){const t=trip(a,b,xpen,ban);if(!t)return null;const s=sigOf(t);if(!seen.has(s)){seen.add(s);out.push(t);return t}keysOf(t).forEach(k=>ban.add(k))}return null};
   for(const k of keysOf(best)){const t=alt([k]);if(t&&out.length<5)for(const k2 of keysOf(t)){if(out.length>=5)break;alt([k,k2])}}
-  out.sort((x,y)=>x.t-y.t);return out.slice(0,5);
+  out.sort((x,y)=>x.w-y.w);return out.slice(0,5);
 }
 const viaText=t=>{const r=railLegs(t);if(r.length){const L=LN[r[0].line],a=ST[L.st[r[0].idx[0]]],b0=r[r.length-1],L2=LN[b0.line],b=ST[L2.st[b0.idx[b0.idx.length-1]]];return T`via ${one(a)} → ${one(b)}`}
   const bd=t.legs.find(l=>l.kind==='border');return bd?T`via ${one(ST[bd.from])} border crossing`:T`by metro`};
@@ -515,25 +517,26 @@ function luggageHTML(id,place){const hit=placeExit(id,place);let l=stepExits(id)
 /* ---------- the last stretch: hand over to Amap / Apple Maps by name, and a pickup line for a ride ---------- */
 const amapURL=(q,cz)=>`https://uri.amap.com/search?keyword=${encodeURIComponent(q)}${cz?'&city='+encodeURIComponent(cz):''}&callnative=1&src=linexpress`;
 const appleURL=(q,ll)=>`https://maps.apple.com/?daddr=${encodeURIComponent(q)}&dirflg=w${ll?'&sll='+ll[0]+','+ll[1]:''}`;
-// what a driver or DiDi understands: 地铁{站}站{X}口 at a metro station, the station's own name anywhere else
+// what a driver or DiDi understands: 地铁{站}站{X}口 at a metro station (港鐵 in Hong Kong, 輕軌 in Macau), the station's own name anywhere else
 function pickupLine(id,ex){const S=ST[id];if(!S)return '';
   const metro=!S.term&&S.kind!=='rail'&&S.lines.some(l=>LN[l]&&LN[l].kind==='metro');if(!metro)return S.term?S.zh:stZh(S);
-  const x=String(ex||'').split('/')[0].trim();return '地铁'+stZh(S)+(x?(/^\d+$/.test(x)?x+'号口':x+'口'):'')}
+  const x=String(ex||'').split('/')[0].trim();return ({HK:'港鐵',MO:'輕軌'}[zoneOf(S)]||'地铁')+stZh(S)+(x?(/^\d+$/.test(x)?x+'号口':x+'口'):'')}
 /* ---------- by car: a DiDi (a taxi in Hong Kong and Macau) when two stations are close but the train takes a long way round ---------- */
 // An estimate: roads are about 1.35 times the straight line; 8 minutes to get a car, 28 km/h for the first 10 km, then 50; to the nearest 5 minutes
 const taxiMin=km=>{const r=km*1.35;return Math.max(10,Math.round((8+Math.min(r,10)/28*60+Math.max(0,r-10)/50*60)/5)*5)};
 // open water, where a straight line says nothing about the road: the mouth of the Pearl River, and the strait before Hainan (ferry only)
 const WATER=[[[22.80,113.61],[22.60,113.70],[22.35,113.77],[22.00,113.80]],[[20.15,109.60],[20.15,111.00]]];
 const sideOf=(p,q,r)=>(q[1]-p[1])*(r[0]-p[0])-(q[0]-p[0])*(r[1]-p[1]),meets=(a,b,c,d)=>sideOf(a,b,c)*sideOf(a,b,d)<0&&sideOf(c,d,a)*sideOf(c,d,b)<0;
+const NOCAR=['HK:羅湖'];   // in the closed area at the border: only the train goes there
 const zoneOf=s=>s.city==='HK'||s.city==='MO'?s.city:'CN';   // a taxi doesn't take you over these borders
 // L: every way there. The quickest one decides: a tip only when it still takes 45 minutes more than the taxi, and twice as long
-function taxiOf(a,b,L){const A=ST[a],B=ST[b];if(!A||!B||!A.ll||!B.ll||zoneOf(A)!==zoneOf(B)||!L.length||!L.every(t=>t.legs.some(l=>l.line)))return null;
-  const km=hav(A.ll,B.ll),m=taxiMin(km),t=Math.min(...L.map(x=>x.t));if(km>45||t-m<45||t<2*m||WATER.some(w=>w.some((p,i)=>i&&meets(A.ll,B.ll,w[i-1],p))))return null;
-  return {km:Math.max(1,Math.round(km)),m,direct:L.some(t=>t.legs.filter(l=>l.line).length===1)}}
+function taxiOf(a,b,L){const A=ST[a],B=ST[b];if(!A||!B||!A.ll||!B.ll||zoneOf(A)!==zoneOf(B)||NOCAR.includes(a)||NOCAR.includes(b)||!L.length||!L.every(t=>t.legs.some(l=>l.line)))return null;
+  const km=hav(A.ll,B.ll),m=taxiMin(km),t=Math.min(...L.map(x=>x.t));if(km<1||km>45||t-m<45||t<2*m||WATER.some(w=>w.some((p,i)=>i&&meets(A.ll,B.ll,w[i-1],p))))return null;
+  return {km:Math.round(km),raw:km,m,direct:L.some(t=>t.legs.filter(l=>l.line).length===1)}}
 // how far the train really goes, and the change that is furthest out of the way (a railway station says more than a metro one)
 function detourOf(tr){const rs=tr.legs.filter(l=>l.line),A=ST[tv.from].ll,B=ST[tv.to].ll,k=rs.reduce((s,l)=>s+legKm(l),0),off=S=>hav(A,S.ll)+hav(S.ll,B);
   const ch=tr.legs.slice(0,-1).filter(l=>l.line).map(l=>ST[LN[l.line].st[l.idx[l.idx.length-1]]]).filter(S=>S.ll),ra=ch.filter(S=>S.kind==='rail');
-  return {rs,km:k<20?Math.round(k):Math.round(k/5)*5,via:(ra.length?ra:ch).sort((x,y)=>off(y)-off(x))[0]}}
+  return {rs,raw:k,ride:rs.reduce((s,l)=>s+l.t,0),km:k<20?Math.round(k):Math.round(k/5)*5,via:(ra.length?ra:ch).sort((x,y)=>off(y)-off(x))[0]}}
 // where to, for whoever drives: the name to paste into DiDi or Amap, and on a full screen for the driver of a street taxi
 const carTo=(id,place)=>{const S=ST[id];return {zh:place?place.zh||place.en:S.kind==='rail'&&!S.term?S.zh+'站':pickupLine(id),en:place?place.en||place.zh:rname(S),cz:CZ[S.city]||'',cab:zoneOf(S)!=='CN'}};
 function carHTML(id,place){const x=carTo(id,place),d=`data-id="${esc(id)}"${place?` data-pz="${esc(place.zh||'')}" data-pe="${esc(place.en||'')}"`:''}`,am=`<a class="btn ghost" href="${esc(amapURL(x.zh,x.cz))}" target="_blank" rel="noopener">${T`Open Amap 高德`}</a>`;
@@ -542,13 +545,13 @@ function cabCard(x,back){const o=document.getElementById('ovl');o.innerHTML=`<di
    <div class="zh1" lang="zh">${x.cab?'請':'请'}到<br>${esc(x.zh)}</div>${ZH?'':`<div class="en">Please take me to ${esc(x.en)}.</div>`}<div class="zh2" lang="zh">${x.cab?'謝謝':'谢谢'}！</div>${ZH?'':'<div class="en">Thank you!</div>'}</div></div>`;ovlBack=back;const c=document.getElementById('ox');c.onclick=closeOvl;c.focus()}
 document.addEventListener('click',async e=>{let b=e.target.closest('[data-tcp]');if(b){try{await navigator.clipboard.writeText(b.dataset.tcp);toast(T`Copied — paste it as the destination`)}catch(e){toast(T`Copy didn’t work: press and hold the name to copy it`)}return}
   b=e.target.closest('[data-cab]');if(!b)return;const g=b.closest('.guide'),at=gAt;if(g){clearInterval(gTick);gRO.disconnect()}
-  cabCard(carTo(b.dataset.id,b.dataset.pe!==undefined?{zh:b.dataset.pz,en:b.dataset.pe}:null),g?()=>openGuide(at):()=>{if(b.isConnected)b.focus({preventScroll:true})})});
+  cabCard(carTo(b.dataset.id,b.dataset.pe!==undefined?{zh:b.dataset.pz,en:b.dataset.pe}:null),g?()=>openGuide(at):()=>(b.isConnected?b:taxOpen()?taxE():null)?.focus({preventScroll:true}))});   // the page may have been drawn again
 let tax=null;   // the tip under the trip in view: what taxiOf says, and the trip
 const nbKm=s=>s.replace(/(\d) (km|公里)/g,'$1\u00a0$2');
-function taxHTML(tr){tax=null;const x=taxiOf(tv.from,tv.to,alts);if(!x||!tr.legs.some(l=>l.line))return '';tax={...x,tr};
-  const d=detourOf(tr),cab=zoneOf(ST[tv.to])!=='CN',round=x.direct||!d.via;
-  const why=round?T`The two stations are only ${x.km} km apart, but the train takes a long way round: about ${d.km} km.`:T`The two stations are only ${x.km} km apart, but no train runs straight between them. You would ride about ${d.km} km, round by ${esc(one(d.via))}.`;
-  return `<div class="tax"><button type="button" class="tb" data-tx aria-haspopup="dialog" aria-expanded="false">${ic('car',24)}<span><b>${cab?T`A taxi is quicker: about ${fmt(x.m)}`:T`A DiDi is quicker: about ${fmt(x.m)}`}</b>${round?T`Only ${x.km} km away, but the train goes a long way round`:T`Only ${x.km} km away, but no direct train`}</span>${ic('next',20)}</button>
+function taxHTML(tr){tax=null;const x=taxiOf(tv.from,tv.to,altsOf(tv.from,tv.to,'fast'));if(!x||!tr.legs.some(l=>l.line))return '';tax={...x,tr};
+  const d=detourOf(tr),cab=zoneOf(ST[tv.to])!=='CN',round=x.direct||!d.via,near=d.raw<1.5*x.raw,slow=near&&d.ride>tr.t/2;   // near: the train hardly goes round, so its time goes on something else
+  const why=slow?T`The two stations are only ${x.km} km apart, but the ride is slow, with many stops on the way.`:near?tr.xf?T`The two stations are only ${x.km} km apart. The train hardly goes round, but most of the time goes on changing trains and waiting.`:T`The two stations are only ${x.km} km apart. The train hardly goes round, but most of the time goes on getting into the station and waiting for it.`:round?T`The two stations are only ${x.km} km apart, but the train takes a long way round: about ${d.km} km.`:T`The two stations are only ${x.km} km apart, but no train runs straight between them. You would ride about ${d.km} km, round by ${esc(one(d.via))}.`;
+  return `<div class="tax"><button type="button" class="tb" data-tx aria-haspopup="dialog" aria-expanded="false">${ic('car',24)}<span><b>${cab?T`A taxi is quicker: about ${fmt(x.m)}`:T`A DiDi is quicker: about ${fmt(x.m)}`}</b>${slow?T`Only ${x.km} km away, but the ride is slow`:near?T`Only ${x.km} km away, but most of the time is waiting`:round?T`Only ${x.km} km away, but the train goes a long way round`:T`Only ${x.km} km away, but no direct train`}</span>${ic('next',20)}</button>
   <div class="txp" role="dialog" aria-label="${cab?T`Why a taxi?`:T`Why a DiDi?`}" tabindex="-1" hidden><div class="why"><h4>${cab?T`Why a taxi?`:T`Why a DiDi?`}</h4><button type="button" class="x" data-tc aria-label="${T`Close`}">${ic('x',20)}</button><p>${nbKm(why)}</p>
   <dl><div><dt><u></u>${cab?T`Taxi`:T`DiDi`}</dt><dd><b>${T`about ${fmt(x.m)}`}</b></dd></div><div class="r"><dt><em>${d.rs.map(l=>`<i style="flex:${Math.max(1,legKm(l)).toFixed(1)};${lcss(LN[l.line].color)}"></i>`).join('')}</em>${d.rs.some(l=>isRail(LN[l.line]))?T`Train`:ZH?'地铁':'Metro'}</dt><dd><b>${fmt(tr.t)}</b>${tr.xf?T`, `+plu(tr.xf,'change').replace(' ','\u00a0'):''}</dd></div></dl></div>
   ${carHTML(tv.to,tv.pt)}
@@ -932,14 +935,14 @@ function stepsHTML(steps,notes,now){let pend=[],prev='';const own=s=>stepNotices
       // two rides in a row, or the last ride: a short piece of line to the next board
       return legLi(c,first,(s.k==='ride'?rideHTML:trainHTML)(s,pv,first,nh))+(nx&&nx.k==='arrive'?linkLi(c,false,`<p>${T`Get off here, <b>出口</b> Exit`}</p>`,true):nx&&(nx.k==='ride'||nx.k==='rail')?linkLi(c,false,'',true):'')}
     if(s.k==='arrive')return legLi('--c:var(--acc);--e:var(--acc)',first,arriveHTML(s,notesHTML([...new Set([...pend,...own(s)])],now)),true);
-    const c=prev;prev='';return linkLi(c,first,`<p>${linkText(s)}</p>${notesHTML(own(s),now)}`)}).join('')}
+    const c=prev;prev='';return linkLi(c,first,`<p>${linkText(s)}</p>${s.k==='taxi'||s.k==='xfer'?`<details class="carx"><summary>${T`Name for DiDi or the driver`}</summary><div class="car">${carHTML(s.to)}</div></details>`:''}${notesHTML(own(s),now)}`)}).join('')}
 function easyHTML(){const st=tripSt.steps,n=st.length;eIdx=Math.min(eIdx,n-1);
   return `${answerHTML(alts[altSel])}${stripHTML(alts[altSel])}${eIdx?'':taxHTML(alts[altSel])}${warnHTML(alts[altSel])}
   <div class="tools two"><button type="button" class="btn go" data-guide>${T`Start guide (use on the train)`}</button><button type="button" class="btn ghost" data-share="1">${T`Share trip`}</button></div>
   <div class="ecard">${cardHTML(st[eIdx],eIdx,n)}</div>
   <div class="enav"><button type="button" class="btn ghost" id="eb" ${eIdx===0?'disabled':''}>${T`← Back`}</button><button type="button" class="btn" id="en" ${eIdx===n-1?'disabled':''}>${T`Next step →`}</button></div>
   <div class="dots">${st.map((_,j)=>`<i class="${j===eIdx?'on':''}"></i>`).join('')}</div>${timesHTML(alts[altSel],tripSt.fare)}`}
-function altsHTML(){return alts.length>1?`<div class="alt"><h3>${T`Other ways to go`}</h3>${alts.map((x,i)=>`<button type="button" data-alt="${i}" aria-pressed="${i===altSel}"><b>≈ ${fmt(x.t)}</b> · ${esc(viaText(x))}${i===0?' · '+T`fastest`:''}</button>`).join('')}</div>`:''}
+function altsHTML(){const best=alts.reduce((k,x,i)=>x.t<alts[k].t?i:k,0);return alts.length>1?`<div class="alt"><h3>${T`Other ways to go`}</h3>${alts.map((x,i)=>`<button type="button" data-alt="${i}" aria-pressed="${i===altSel}"><b>≈ ${fmt(x.t)}</b> · ${esc(viaText(x))}${i===best?' · '+T`fastest`:''}</button>`).join('')}</div>`:''}
 const toolsHTML=()=>`<div class="tools"><button type="button" class="btn go" data-guide>${T`Start guide`}</button><button type="button" class="btn ghost" data-staffdest="1">${T`Show to staff`}</button><button type="button" class="btn ghost" data-share="1" aria-label="${T`Share trip`}" title="${T`Share trip`}">${ic('share',22)}</button></div>`;
 function shareLine(step){const z=id=>`${ST[id].en} ${ST[id].zh}`;
   if(step.k==='ride'){const L=LN[step.line],d=step.dir,n=step.ids.length-1,l=ZH?lnm(L):`${L.name} (${zhName(L)})`,ride=T`Ride ${plu(n,'stop')}, get off at ${z(step.ids[n])}.`;
@@ -967,7 +970,7 @@ function buildSteps(){return tripSt}
 /* ---------- a trip with stops is a plan: one trip for each piece, and one of them in view at a time ---------- */
 let plan=null,planIds=[],planAt=0,boardOn=false,listOn=false,listWas=false,adding=false;const planDone=new Set(),picks=new Map(),altC=new Map(),foldE=document.getElementById('foldb');
 // plan: [{a, b: the places; al: ways to go; k: the one chosen; tr: that one; t0, loose: see tv}]. boardOn: all of them on the board. listOn: the list is open. adding: a new end is being chosen
-const altsOf=(a,b)=>{const k=a+'>'+b+'>'+mode;if(!altC.has(k)){if(altC.size>80)altC.clear();altC.set(k,trips(a,b,mode==='few'?14:0))}return altC.get(k)};
+const altsOf=(a,b,m=mode)=>{const k=a+'>'+b+'>'+m;if(!altC.has(k)){if(altC.size>80)altC.clear();altC.set(k,trips(a,b,m==='few'?14:0))}return altC.get(k)};
 const pickKey=i=>planIds[i]+'>'+planIds[i+1]+'>'+mode,oneTrip=()=>!!plan&&!boardOn&&!listOn;
 function usePlan(A){const ids=A.map(p=>p.id);let k=0;while(k<ids.length&&ids[k]===planIds[k])k++;
   if(k<ids.length||k<planIds.length){planDone.forEach(i=>{if(i+1>=k)planDone.delete(i)});planAt=Math.min(planAt,Math.max(0,k-1));planIds=ids}   // as far as the first places are the same, nothing changes
@@ -1017,21 +1020,22 @@ function openAsk(){const p=askE(),A=pts().filter(p=>p.id),n=A.length-1,tr=altsOf
   p.innerHTML=`<button type="button" data-turn><b>${T`Straight to ${esc(nm1(A[0]))}`}</b><small>${[plu(1,'trip'),tr?fmt(tr.t):T`No route found`].join(T`, `)}</small></button><button type="button" data-rev><b>${T`Same stops in reverse`}</b><small>${plu(n,'trip')}${rv?T`, `+T`about ${fmt(rv)}`:''}</small></button>`;
   p.hidden=false;resE.querySelector('[data-ask]').setAttribute('aria-expanded','true');const r=p.getBoundingClientRect();if(r.top<barEnd()+8)scrollBy(0,r.top-barEnd()-8);p.firstChild.focus({preventScroll:true})}
 /* Why a taxi? On a phone the popup stands just above the menu, so that the map stays in view above it, with the straight way there as a dashed line */
-const taxE=()=>resE.querySelector('.txp'),taxOpen=()=>{const p=taxE();return !!p&&!p.hidden};let taxY=null;   // where the page was before, and where opening it went
-function closeTax(back){const p=taxE();if(!p||p.hidden)return;p.hidden=true;const b=resE.querySelector('[data-tx]');b.setAttribute('aria-expanded','false');highlight(plan?planLegs():tax.tr.legs);
-  if(taxY&&Math.abs(scrollY-taxY[1])<4)scrollTo({top:taxY[0],behavior:'instant'});taxY=null;if(back)b.focus({preventScroll:true})}
+const taxE=()=>resE.querySelector('.txp'),taxOpen=()=>{const p=taxE();return !!p&&!p.hidden};let taxY=null,taxV=null;   // where the page was before, and where opening it went; the piece of map that was in view
+// back: closed on purpose. After a tap somewhere else the page stays where it is, or the finger would come up on another button
+function closeTax(back){const p=taxE();if(!p||p.hidden)return;p.hidden=true;const b=resE.querySelector('[data-tx]');b.setAttribute('aria-expanded','false');highlight(plan?planLegs():tax.tr.legs);if(taxV)setVB(taxV);taxV=null;
+  if(back&&taxY&&Math.abs(scrollY-taxY[1])<4)scrollTo({top:taxY[0],behavior:'instant'});taxY=null;if(back)b.focus({preventScroll:true})}
 function placeTax(){const p=taxE(),mp=planE.dataset.mp,low=innerWidth<760&&mp!=='side',z=parseFloat(getComputedStyle(hE).getPropertyValue('--z'))||1,nav=document.querySelector('nav').getBoundingClientRect().top-8,top=barEnd()+8,r=()=>p.getBoundingClientRect(),go=d=>{if(d)scrollBy({top:d,behavior:'instant'})};
   p.classList.toggle('low',low);p.style.bottom=low?(innerHeight-nav)/z+'px':'';p.style.maxHeight=Math.max(130,nav-top-(low?mp==='off'||mp==='end'?0:130:0))/z+'px';
   if(!low)return go(Math.ceil(r().bottom-nav)>0?Math.ceil(r().bottom-nav):Math.min(0,Math.floor(r().top-top)));
   const y=mp==='behind'?resE.getBoundingClientRect().top:mp==='top'?wrapM.getBoundingClientRect().bottom:null;if(y!==null)go(Math.round(y-r().top))}
 const tipLegs=()=>[...(plan?planLegs():tax.tr.legs).map(l=>({...l,fade:1})),{kind:'taxi',tip:1,from:tv.from,to:tv.to,t:tax.m,q:planAt}];
-function openTax(again){const p=taxE();if(!p||!tax)return;const y=again&&taxY?taxY[0]:scrollY;p.hidden=false;resE.querySelector('[data-tx]').setAttribute('aria-expanded','true');placeTax();taxY=[y,scrollY];p.scrollTop=0;
-  highlight(tipLegs());p.focus({preventScroll:true})}
+function openTax(again){const p=taxE();if(!p||!tax)return;const y=again&&taxY?taxY[0]:scrollY;if(!again)taxV=vb&&[...vb];p.hidden=false;resE.querySelector('[data-tx]').setAttribute('aria-expanded','true');placeTax();taxY=[y,scrollY];p.scrollTop=0;
+  highlight(tipLegs());if(!again||!document.getElementById('ovl').innerHTML)p.focus({preventScroll:true})}
 const noStay=p=>({id:p.id,place:p.place});
 function turnBack(all){const A=pts().filter(p=>p.id),n=A.length-1;newTrip(all?A.reverse():[noStay(A[n]),noStay(A[0])]);scrollTo(0,0);if(!all&&n>1)toast(T`Your ${n} trips are saved under Recent`)}
 document.addEventListener('pointerdown',e=>{if(askOpen()&&!e.target.closest('.askp,[data-ask]'))closeAsk();if(taxOpen()&&!e.target.closest('.txp,[data-tx],#mapwrap,.pop,.ovl'))closeTax()});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!e.defaultPrevented&&taxOpen()&&LAYERS.find(l=>l[0]())[0]===taxOpen){e.preventDefault();closeTax(true)}});
-window.addEventListener('resize',()=>requestAnimationFrame(()=>{if(taxOpen()&&!isFull()){placeTax();taxY=null;highlight(tipLegs())}}));
+window.addEventListener('resize',()=>requestAnimationFrame(()=>{if(taxOpen()&&!isFull()){placeTax();taxY=taxV=null;highlight(tipLegs())}}));
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&askOpen()&&!e.defaultPrevented){e.preventDefault();closeAsk(true)}else if(e.key==='Escape'&&plan&&listOn&&curTab==='route'&&!e.defaultPrevented&&!LAYERS.slice(0,-1).some(l=>l[0]())){e.preventDefault();closeList()}});
 document.getElementById('res').addEventListener('click',e=>{const t=q=>e.target.closest(q);let b;
   if(b=t('[data-row]'))goTrip(+b.dataset.row,true);else if(t('[data-go-trip]'))goTrip(planAt+1,true);else if(t('[data-now]')){doneTo(planAt);store();render(true);foldE.querySelector('[aria-current]')?.focus({preventScroll:true})}else if(t('[data-more]'))addEnd();

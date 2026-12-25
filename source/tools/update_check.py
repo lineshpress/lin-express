@@ -3,7 +3,8 @@ and newer system maps. Nothing in the app is changed: the report says what to lo
 
   python3 source/tools/update_check.py             download the latest OpenStreetMap data and map gallery, then report
   python3 source/tools/update_check.py --cached    report from the data already downloaded
-  python3 source/tools/update_check.py --accept    record what is found now as known (after reviewing and fixing)
+  python3 source/tools/update_check.py --accept    record what is found now as known (after reviewing and fixing). Every difference needs a reason:
+                                                   new ones are put under "why" → "?" in update_known.json; move each to a reason, or the app can’t be shipped
 
 Report: source/.cache/update_report.md (also printed). Known findings: source/update_known.json (committed).
 
@@ -17,6 +18,8 @@ How it works
   4. The Rail Map Painter gallery: maps updated since ours were made, and maps for cities that had none.
   5. Station exits (tools/osm_exits.py) and places (tools/wd_places.py) for the downloadable cities: how many would
      change if they were made again from the new downloads.
+  6. Is every line and station really in use? tools/line_status.py reads the Chinese Wikipedia page of every line and railway
+     station again. What it finds needs an answer in source/line_status.json (see its first lines).
 Typical next steps: a city from OSM (pack_meta source='osm') is rebuilt with tools/osm_city.py CODE; others get
 a fix in pack_meta.CITIES[CODE]['fix'] or are rebuilt with tools/add_city.py CODE. Then build, test, and
 run this with --cached --accept.
@@ -26,7 +29,7 @@ T = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, T)
 SRC = os.path.join(T, '..'); CACHE = os.path.join(SRC, '.cache')
 KNOWN = os.path.join(SRC, 'update_known.json')
 GALLERY = os.path.join(CACHE, 'rmp-gallery')
-import pack_meta as PM, osm_check as OC, rmp_maps as RM
+import pack_meta as PM, osm_check as OC, rmp_maps as RM, line_status as LS
 
 BUILT_IN = {'GZ': 'Guangzhou', 'SZ': 'Shenzhen', 'FS': 'Foshan', 'DG': 'Dongguan', 'HK': 'Hong Kong', 'MO': 'Macau'}
 CITIES = {**BUILT_IN, **{c: m['en'] for c, m in PM.CITIES.items()}}
@@ -53,14 +56,14 @@ def boxes():
 
 
 def fetch():
-    print('1/4 OpenStreetMap routes (weekly planet file)…', flush=True)
+    print('1/5 OpenStreetMap routes (weekly planet file)…', flush=True)
     run(os.path.join(T, 'osm_routes.py'))
-    print('2/4 stop names for every city (Overture extract of OpenStreetMap)…', flush=True)
+    print('2/5 stop names for every city (Overture extract of OpenStreetMap)…', flush=True)
     f = os.path.join(CACHE, 'update_boxes.json'); json.dump(boxes(), open(f, 'w'))
     run(os.path.join(T, 'osm_extract.py'), '--boxes', f)
-    print('3/4 station exits and places (OpenStreetMap entrances, Wikidata)…', flush=True)
+    print('3/5 station exits and places (OpenStreetMap entrances, Wikidata)…', flush=True)
     fetch_exits_places()
-    print('4/4 Rail Map Painter gallery…', flush=True)
+    print('4/5 Rail Map Painter gallery…', flush=True)
     g = ['git', '-c', 'gc.auto=0', '-c', 'maintenance.auto=0']
     if os.path.isdir(os.path.join(GALLERY, '.git')):
         subprocess.run(g + ['fetch', '-q', '--depth', '1', 'origin', 'main'], cwd=GALLERY, check=True)
@@ -68,6 +71,8 @@ def fetch():
     else:
         subprocess.run(g + ['clone', '-q', '--depth', '1', '--filter=blob:none', '--no-checkout',
                             'https://github.com/railmapgen/rmp-gallery.git', GALLERY], check=True)
+    print('5/5 is every line running? (Chinese Wikipedia)…', flush=True)
+    LS.fetch()
 
 
 def networks():
@@ -148,10 +153,12 @@ def main():
     if os.path.isdir(GALLERY): now['maps'] = gallery_maps()
     src = json.load(open(os.path.join(CACHE, 'osm_routes.json'))).get('source', '')
     if accept:
-        now['checked'] = datetime.date.today().isoformat(); now['osm'] = src
+        now = dict(checked=datetime.date.today().isoformat(), osm=src, why=LS.keep(known.get('why', {}), now['cities']), **now)
         json.dump(now, open(KNOWN, 'w'), ensure_ascii=False, indent=0)
         print(f'Recorded {sum(map(len, now["cities"].values()))} known findings for {len(now["cities"])} cities, '
               f'{len(now["networks"])} networks and {len(now["maps"])} maps in source/update_known.json')
+        if os.path.exists(LS.PAGES): LS.look_again(accept=True)
+        if '?' in now['why']: print(f'{len(now["why"]["?"])} of them need a reason: in update_known.json, move each from "why" → "?" to a reason'); sys.exit(1)
         return
     K = known.get('cities', {})
     lines = {}
@@ -194,10 +201,15 @@ def main():
         body += ['## Station exits and places', f'- {xc} station(s) would get different exits, {pa} place(s) would be added, {pg} left out '
                  f'and {pc} would get a different exit, walk or search word.',
                  '- To apply: `python3 source/tools/osm_exits.py --cached` and `python3 source/tools/wd_places.py --cached`, then build and test.', '']
-    md.append(f'**{n_new} new findings**, {len(newnet)} new networks, {len(upd)} updated maps, {len(fresh)} new gallery maps, '
-              f'{xc + pa + pg + pc} exit/place changes.' if body else '**Nothing new.**')
-    md += [''] + body
-    if body: md += ['---', 'After reviewing and fixing: build, test, then `python3 source/tools/update_check.py --cached --accept`.']
+    if os.path.exists(LS.PAGES): LS.look_again()
+    st = LS.check(say=lambda *a: None)
+    if st:
+        body += ['## Lines and stations: is it running, is it open?', '_Look each up, put the app right, then answer it in source/line_status.json (tools/line_status.py explains how)._', ''] + [f'- {x}' for x in st] + ['']
+    body += ['## By hand, every month', '- Search the news for trams, Sky Shuttles and trackless trams that stopped (停运, 暂停运营): Wikipedia is often late with these. '
+             'Lines without a page of their own (see "lines" in line_status.json) are only confirmed this way.', '']
+    md.append(f'**{n_new} new findings**, {len(st)} lines or stations without proof, {len(newnet)} new networks, {len(upd)} updated maps, {len(fresh)} new gallery maps, '
+              f'{xc + pa + pg + pc} exit/place changes.')
+    md += [''] + body + ['---', 'After reviewing and fixing: build, test, then `python3 source/tools/update_check.py --cached --accept`.']
     out = '\n'.join(md)
     open(os.path.join(CACHE, 'update_report.md'), 'w').write(out)
     print(out)

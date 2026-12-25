@@ -3,8 +3,8 @@
 PLACES = [
  # ---- Guangzhou ----
  ('Canton Tower', '广州塔', 'GZ:广州塔', 'guangzhou tower'),
- ('Baiyun Airport Terminal 1', '白云机场T1航站楼', 'GZ:机场南', 'can airport t1 guangzhou airport'),
- ('Baiyun Airport Terminal 2', '白云机场T2航站楼', 'GZ:机场北', 'can airport t2 guangzhou airport'),
+ ('Baiyun Airport Terminal 2', '白云机场T2航站楼', 'GZ:机场北', 'can airport t2 t1 terminal 1 T1航站楼 guangzhou airport', '', 'Terminal 1 has been closed since May 2026: check your ticket for Terminal 2 or 3.'),
+ ('Baiyun Airport Terminal 3', '白云机场T3航站楼', 'R:白云机场东', 'can airport t3 guangzhou airport', '', 'Terminal 3 is about 4 km from Terminal 2: check your ticket for the terminal.'),
  ('Chimelong Safari Park / Paradise', '长隆野生动物世界', 'GZ:汉溪长隆', 'chimelong zoo'),
  ('Shamian Island', '沙面', 'GZ:黄沙', 'shamian'),
  ('Beijing Road Pedestrian Street', '北京路步行街', 'GZ:北京路', 'beijing lu'),
@@ -451,10 +451,17 @@ PLACES = [
     # Urumqi
     ('International Grand Bazaar', '国际大巴扎', 'URC:二道桥', 'grand bazaar erdaoqiao'),
     ('Xinjiang Museum', '新疆博物馆', 'URC:小西沟', 'xinjiang museum', '', 'about 10 minutes’ walk.'),
-    ('Ürümqi Diwopu Airport', '乌鲁木齐地窝堡国际机场', 'URC:国际机场', 'urumqi diwopu airport urc'),
+    ('Ürümqi Tianshan Airport T4', '乌鲁木齐天山国际机场T4航站楼', 'URC:国际机场北', 'urumqi tianshan diwopu airport urc terminal 4 t4 地窝堡'),
+    ('Ürümqi Tianshan Airport T2, T3', '乌鲁木齐天山国际机场T2、T3航站楼', 'URC:国际机场', 'urumqi tianshan diwopu airport urc terminal 2 3 地窝堡', '', 'most flights use Terminal 4: check your ticket.'),
     ('Ürümqi railway station', '乌鲁木齐站', 'URC:乌鲁木齐站', 'urumqi railway station'),
+    # Tianshui
+    ('Fuxi Temple', '伏羲庙', 'TS:伏羲庙', 'tianshui fuxi temple'),
+    ('Tianshui Maijishan Airport', '天水麦积山机场', 'TS:天水机场', 'tianshui airport'),
+    ('Tianshui South railway station', '天水南站', 'TS:天水南站', 'tianshui south railway station high speed'),
+    ('Tianshui railway station', '天水站', 'TS:天水火车站', 'tianshui railway station'),
     # Hohhot
-    ('Inner Mongolia Museum', '内蒙古博物院', 'HET:内蒙古博物院', 'inner mongolia museum'),
+    ('Inner Mongolia Museum', '内蒙古博物院', 'HET:呼和浩特东站', 'inner mongolia museum', 'F', 'about 10 minutes’ walk (new building since 2025). Closed on Mondays; book ahead.'),
+    ('Hohhot Shengle Airport', '盛乐国际机场', 'HET:呼和浩特东站', 'hohhot airport shengle baita 机场', '', 'no metro yet: take the airport express bus from the south square (about 50 minutes).'),
     ('Dazhao Temple', '大召寺', 'HET:将军衙署', 'dazhao temple', '', 'about 15 minutes’ walk south.'),
     ('Hohhot East railway station', '呼和浩特东站', 'HET:呼和浩特东站', 'hohhot east railway station high speed'),
     ('Hohhot railway station', '呼和浩特站', 'HET:呼和浩特站', 'hohhot railway station'),

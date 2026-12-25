@@ -1,28 +1,501 @@
 {
+"checked": "2026-12-25",
+"osm": "osm-pds/2026/planet-261214.orc",
+"why": {
+"In the app on another line or part of the line (branches and through trains are lines of their own).": [
+"BJ also BJ4 义和庄",
+"BJ also BJ4 天宫院",
+"BJ also BJ4 枣园",
+"BJ also BJ4 清源路",
+"BJ also BJ4 生物医药基地",
+"BJ also BJ4 西红门",
+"BJ also BJ4 高米店北",
+"BJ also BJ4 高米店南",
+"BJ also BJ4 黄村火车",
+"BJ also BJ4 黄村西大街",
+"CQ also CQ6 茶园",
+"CQ also CQ6 邱家湾",
+"CQ also CQ6 长生桥",
+"DL also DL3 保税区",
+"DL also DL3 双D港",
+"DL also DL3 小窑湾",
+"DL also DL3 金石滩",
+"TS also TST1 天水火车",
+"TS also TST1 市一中",
+"TS also TST1 成纪新家园",
+"TS also TST1 铺经九路",
+"TS also TST1 麦积公交总"
+],
+"Not for the app: another city’s lines at the edge of the area, a factory tram, or an extra through train.": [
+"CQ route 重庆轨道交通4–环–5直通快速：唐家沱 → 跳磴 12 stops: 唐家沱 … 跳磴",
+"DG route 华为松山湖有轨电车1号线 7 stops: J区弗里堡 … H区克伦诺夫",
+"DG route 华为松山湖有轨电车2号线 13 stops: J区弗里堡 … D区温德米尔",
+"DG route 华为松山湖有轨电车3号线 15 stops: J区弗里堡 … A区牛津北",
+"FS route 地铁 3号线：机场北 → 海傍 15 stops: 京溪南方医院 … 市桥",
+"HGH route 1号线：会展中心 -> 芳泉 13 stops: 会展中心 … 城市广场",
+"NJ route 南京地铁S1-S7贯通特快: 南京南站→无想山 7 stops: 南京南 … 无想山",
+"SZ route Light Rail 706 輕鐵706綫 (天水圍循環綫 Tin Shui Wai Circular) 16 stops: 天水圍TinShuiWai … 天水圍TinShuiWai",
+"SZ route 輕鐵705綫 Light Rail 705 (天水圍循環綫 Tin Shui Wai Circular) 16 stops: 天水圍TinShuiWai … 天水圍TinShuiWai",
+"SZ route 輕鐵751P綫 Light Rail 751P (天逸 Tin Yat → 天水圍 Tin Shui Wai) 9 stops: 天逸TinYat … 天水圍TinShuiWai",
+"SZ route 輕鐵751綫 Light Rail 751 (天逸 Tin Yat → 友愛 Yau Oi) 13 stops: 天逸TinYat … 泥圍NaiWai",
+"SZ route 輕鐵761P綫 Light Rail 761P (元朗 Yuen Long → 天逸 Tin Yat) 14 stops: 元朗YuenLong … 天逸TinYat"
+],
+"Not open (zh.wikipedia, page of Line 14).": [
+"SH also SH14 龙居路"
+],
+"Not open or not in use: listed under \"shut\" in line_status.json.": [
+"CD also CD30 分水",
+"CD also CD30 玉虹路",
+"CS also CS2 邵家湾",
+"CS also CS2 长沙火车西",
+"CS also CSY1 植物公园",
+"HF also HF6 市博物馆",
+"SUZ also SUZ7 白荡南",
+"SX also SX1 张墅",
+"SYA also SYAT1 建港路",
+"SYA also SYAT1 跃进街",
+"XA route 昆明池旅游观光智轨线 7 stops: 云汉 … 汉堤东"
+],
+"OSM’s route is older or not complete: the station is open (see line_status.json).": [
+"BJ only BJ18 上地软件园",
+"BJ only BJ18 东北旺",
+"BJ only BJ18 回龙观西大街",
+"BJ only BJ18 文华路",
+"BJ only BJ18 龙泽西",
+"CC only CC1 兴创路",
+"CC only CC1 兴博路",
+"CC only CC1 兴启路",
+"CC only CC1 红石",
+"CD only CD30 大同",
+"CD only CD30 府城桥",
+"CD only CD30 新园大道",
+"CD only CD30 益州大道",
+"CD only CD30 石羊东",
+"CD only CD30 金融城北",
+"FZ only FZ2 福州大学",
+"HF only HF6 唐大楼",
+"HF only HF7 一六八中学",
+"HF only HF7 南艳湖北",
+"HF only HF7 南艳湖南",
+"HF only HF7 合肥大学",
+"HF only HF7 明珠广场",
+"HF only HF7 滨湖医院",
+"HF only HF7 省文化和非遗馆",
+"HGH only HGH4 独城生态公园",
+"HGH only HGH9 五堡",
+"HGH only HGH9 六堡",
+"JH only JHYD 义乌高铁",
+"KM only KM1B 市级行政中心·清风",
+"LZ only LZ1 省政府",
+"NC only NC1 建业大道",
+"NC only NC2 北罗",
+"NC only NC2 南昌东",
+"NC only NC2 国展中心",
+"NC only NC2 李巷",
+"NC only NC2 枫下",
+"NC only NC2 楞上",
+"NC only NC2 沈桥",
+"NC only NC2 罗家集",
+"NC only NC2 观田",
+"NJ only NJHX 保双街",
+"NJ only NJHX 保双街东",
+"NJ only NJHX 博览中心东门",
+"NJ only NJHX 友谊街",
+"NJ only NJHX 天保街",
+"NJ only NJHX 富春江西街",
+"NJ only NJHX 江山大街",
+"NJ only NJHX 龙王大街",
+"NJ only NJQL 光华路",
+"NJ only NJQL 北湾营街",
+"NJ only NJQL 南湾营街",
+"NJ only NJQL 启迪大街",
+"NJ only NJQL 天兴路",
+"NJ only NJQL 天泉路",
+"NJ only NJQL 智汇路",
+"NJ only NJQL 水街坊",
+"NJ only NJQL 马高路",
+"NJ only NJQL 麒麟生态公园",
+"NJ only NJS9 团结圩",
+"NJ only NJS9 高淳",
+"SH only SH9 金吉路",
+"SUZ only SUZ7 中央公园",
+"SUZ only SUZ7 天鹅荡路",
+"SUZ only SUZ7 文溪路",
+"SUZ only SUZ7 木里",
+"SUZ only SUZ7 登云",
+"SUZ only SUZ7 石湖莫舍",
+"SUZ only SUZ7 群力",
+"SUZ only SUZ7 苏州湾北",
+"SUZ only SUZ7 蠡墅",
+"SUZ only SUZ7 越溪",
+"SUZ only SUZ7 黄天荡",
+"SY only SYT5 中金公元启城",
+"SY only SYT5 人民文化公园",
+"SY only SYT5 李巴彦",
+"SY only SYT5 李石寨",
+"SY only SYT5 汇置城",
+"SY only SYT5 规划馆",
+"TJ only TJ8 兰坪路",
+"TS only TST1 东二十里铺",
+"TS only TST1 伏羲庙",
+"TS only TST1 兰天广场",
+"TS only TST1 农发行",
+"TS only TST1 分路口",
+"TS only TST1 天水南",
+"TS only TST1 天水师大",
+"TS only TST1 天水机场",
+"TS only TST1 工业博物馆",
+"TS only TST1 景坤西郡三中",
+"TS only TST1 机电学院",
+"TS only TST1 白崖村",
+"TS only TST1 花牛",
+"TS only TST1 西十里",
+"TS only TST1 诸葛军垒",
+"TS only TST1 赤峪路",
+"TY only TY2 化章西街",
+"WX only WX4 交响音乐厅",
+"WX only WX4 华庄",
+"WX only WX4 新安",
+"WX only WX4 无锡新区",
+"WX only WX4 瑞景道",
+"WX only WX4 锡士路",
+"ZZ only ZZ4 金融岛北",
+"ZZ only ZZ9 郑州航空港",
+"ZZ only ZZZXX 长安路南"
+],
+"Open again since 16 May 2026.": [
+"BJ only BJ1 苹果园"
+],
+"Opens at 12:00 on 30 December 2026; the app switches by itself (see \"again\" in line_status.json).": [
+"GZ only GZ12 东湖",
+"GZ only GZ12 中医药大学",
+"GZ only GZ12 建设六马路",
+"GZ only GZ12 景泰",
+"GZ only GZ12 柯子岭",
+"GZ only GZ12 烈士陵园",
+"GZ only GZ12 麓湖",
+"GZ only GZ13 仓边路",
+"GZ only GZ13 冼村",
+"GZ only GZ13 凰岗",
+"GZ only GZ13 员村山顶",
+"GZ only GZ13 庆丰",
+"GZ only GZ13 建设六马路",
+"GZ only GZ13 彩虹桥",
+"GZ only GZ13 执信",
+"GZ only GZ13 暨大",
+"GZ only GZ13 松洲",
+"GZ only GZ13 梅东路",
+"GZ only GZ13 槎龙",
+"GZ only GZ13 石牌南",
+"GZ only GZ13 纪念堂",
+"GZ only GZ13 罗冲围",
+"GZ only GZ13 花城广场北",
+"GZ only GZ13 西场",
+"GZ only GZ13 西洲",
+"GZ only GZ13 鸦岗",
+"GZ order GZ12 广州体育馆–二沙岛"
+],
+"Opens on 26 December 2026 with Line 22 (see \"again\" in line_status.json).": [
+"BJ also BJ14 红庙"
+],
+"The names don’t match by rule (two languages, or no route in OSM): compared by hand with the line’s Wikipedia page through line_status.py.": [
+"CC nomatch CCT54 Tram 54",
+"CC nomatch CCT55 Tram 55",
+"CS nomatch CSCFJC Maglev Express",
+"HK nomatch HKAEL Airport Express",
+"HK nomatch HKDRL Disneyland Resort line",
+"HK nomatch HKEAL East Rail line",
+"HK nomatch HKEALB East Rail line (Lok Ma Chau)",
+"HK nomatch HKISL Island line",
+"HK nomatch HKKTL Kwun Tong line",
+"HK nomatch HKLR505 Light Rail 505",
+"HK nomatch HKLR507 Light Rail 507",
+"HK nomatch HKLR610 Light Rail 610",
+"HK nomatch HKLR614 Light Rail 614",
+"HK nomatch HKLR614P Light Rail 614P",
+"HK nomatch HKLR615 Light Rail 615",
+"HK nomatch HKLR615P Light Rail 615P",
+"HK nomatch HKLR705 Light Rail 705",
+"HK nomatch HKLR706 Light Rail 706",
+"HK nomatch HKLR751 Light Rail 751",
+"HK nomatch HKLR751P Light Rail 751P",
+"HK nomatch HKLR761P Light Rail 761P",
+"HK nomatch HKSIL South Island line",
+"HK nomatch HKTCL Tung Chung line",
+"HK nomatch HKTKL Tseung Kwan O line",
+"HK nomatch HKTKLB Tseung Kwan O line (LOHAS Park)",
+"HK nomatch HKTML Tuen Ma line",
+"HK nomatch HKTRAM Hong Kong Tram (Shau Kei Wan – Kennedy Town)",
+"HK nomatch HKTRAMHV Hong Kong Tram (Happy Valley – Kennedy Town)",
+"HK nomatch HKTWL Tsuen Wan line",
+"HK route Light Rail 615 (元朗 Yuen Long → 屯門碼頭 Tuen Mun Ferry Pier) 26 stops: 元朗YuenLong … 屯門碼頭TuenMunFerryPier",
+"HK route Light Rail 706 輕鐵706綫 (天水圍循環綫 Tin Shui Wai Circular) 16 stops: 天水圍TinShuiWai … 天水圍TinShuiWai",
+"HK route 南港島綫 South Island Line (金鐘 Admiralty → 海怡半島 South Horizons) 5 stops: 金鐘Admiralty … 海怡半島SouthHorizons",
+"HK route 東涌綫 Tung Chung Line 8 stops: 東涌TungChung … 香港HongKong",
+"HK route 機場快綫 Airport Express 5 stops: 博覽館AsiaWorld-Expo … 香港HongKong",
+"HK route 港鐵將軍澳綫 MTR Tseung Kwan O Line 7 stops: 北角NorthPoint … 寶琳PoLam",
+"HK route 港鐵屯馬綫 MTR Tuen Ma Line 27 stops: 屯門TuenMun … 烏溪沙WuKaiSha",
+"HK route 港鐵東鐵綫 MTR East Rail Line 14 stops: 落馬洲LokMaChau … 金鐘Admiralty",
+"HK route 港鐵港島綫 MTR Island Line 17 stops: 柴灣ChaiWan … 堅尼地城KennedyTown",
+"HK route 港鐵荃灣綫 MTR Tsuen Wan Line (南行 Southbound) 16 stops: 荃灣TsuenWan … 中環Central",
+"HK route 港鐵觀塘綫 MTR Kwun Tong Line 17 stops: 調景嶺TiuKengLeng … 黃埔Whampoa",
+"HK route 輕鐵505綫 Light Rail 505 (兆康 Siu Hong → 三聖 Sam Shing) 14 stops: 兆康SiuHong … 三聖SamShing",
+"HK route 輕鐵507綫 Light Rail 507 (屯門碼頭 Tuen Mun Ferry Pier → 田景 Tin King) 15 stops: 屯門碼頭TuenMunFerryPier … 田景TinKing",
+"HK route 輕鐵610綫 Light Rail 610 (屯門碼頭 Tuen Mun Ferry Pier → 元朗 Yuen Long) 25 stops: 屯門碼頭TuenMunFerryPier … 元朗YuenLong",
+"HK route 輕鐵614P綫 Light Rail 614P (兆康 Siu Hong → 屯門碼頭 Tuen Mun Ferry Pier) 12 stops: 兆康SiuHong … 兆禧SiuHei",
+"HK route 輕鐵614綫 Light Rail 614 (元朗 Yuen Long → 屯門碼頭 Tuen Mun Ferry Pier) 24 stops: 元朗YuenLong … 屯門碼頭TuenMunFerryPier",
+"HK route 輕鐵615P綫 Light Rail 615P (兆康 Siu Hong → 屯門碼頭 Tuen Mun Ferry Pier) 16 stops: 兆康SiuHong … 屯門碼頭TuenMunFerryPier",
+"HK route 輕鐵705綫 Light Rail 705 (天水圍循環綫 Tin Shui Wai Circular) 16 stops: 天水圍TinShuiWai … 天水圍TinShuiWai",
+"HK route 輕鐵751P綫 Light Rail 751P (天逸 Tin Yat → 天水圍 Tin Shui Wai) 9 stops: 天逸TinYat … 天水圍TinShuiWai",
+"HK route 輕鐵751綫 Light Rail 751 (天逸 Tin Yat → 友愛 Yau Oi) 22 stops: 天逸TinYat … 友愛YauOi",
+"HK route 輕鐵761P綫 Light Rail 761P (元朗 Yuen Long → 天逸 Tin Yat) 14 stops: 元朗YuenLong … 天逸TinYat",
+"HK route 香港電車北角至石塘咀 Hong Kont Tramways North Point to Shek Tong Tsui 33 stops: 北角總站NorthPointTerminus … 石塘咀總站‎ShekTongTsuiTerminus",
+"HK route 香港電車筲箕灣至上環 Hong Kong Tramways Shau Kei Wan to Sheung Wan 40 stops: 筲箕灣總站ShauKeiWanTerminus … 上環總站WesternMarketTerminus",
+"HK route 香港電車筲箕灣至堅尼地城 Hong Kong Tramways Shau Kei Wan to Kennedy Town 50 stops: 堅尼地城總站KennedyTownTerminus … 筲箕灣總站ShauKeiWanTerminus",
+"HK route 香港電車筲箕灣至跑馬地 Hong Kong Tramways Shau Kei Wan to Happy Valley 31 stops: 跑馬地總站HappyValleyTerminus … 筲箕灣總站ShauKeiWanTerminus",
+"HK route 香港電車跑馬地至堅尼地城 Hong Kong Tramways Happy Valley to Kennedy Town 29 stops: 堅尼地城總站KennedyTownTerminus … 樂活道BroadwoodRoad",
+"HK route 香港電車銅鑼灣至石塘咀 Hong Kong Tramways Causeway Bay to Shek Tong Tsui 26 stops: 銅鑼灣總站CausewayBayTerminus … 石塘咀總站‎ShekTongTsuiTerminus",
+"JH nomatch JHJYD Jinyi Line",
+"MO nomatch MOHQL Hengqin line",
+"MO nomatch MOSPV Seac Pai Van line",
+"MO nomatch MOTPL Taipa line",
+"MO route 氹仔線 Linha da Taipa（氹仔碼頭 Terminal Marítimo da Taipa → 媽閣 Barra） 13 stops: 氹仔碼頭TerminalMarítimodaTaipa … 媽閣Barra",
+"NJ nomatch NJNCX Ningchu line (Chuzhou)",
+"SH nomatch SHJCX Airport Link Line",
+"SUZ nomatch SUZT1 SND Tram Line 1",
+"SUZ nomatch SUZT2 SND Tram Line 2",
+"SUZ nomatch SUZT2B SND Tram Line 2 (Longkang Road – Wenchang Road)",
+"SY nomatch SY4 Line 4",
+"URC nomatch URC1 Line 1",
+"URC nomatch URC2 Line 2",
+"URC nomatch URCGJJ Airport shuttle",
+"WH nomatch WHCDT1 Chedu Tram T1",
+"WH nomatch WHKG Optics Valley Sky Train",
+"WYS nomatch WYST1 Wuyi Tram Line 1"
+],
+"The order is the official one: OSM lacks a station in between, or the tram has stops for one direction only.": [
+"CD order CD30 玉石–龙泉驿火车站南",
+"HF order HF7 要素大市场–天都路",
+"WH order WH2 天河机场–巨龙大道",
+"WH order WHL3 三园路–城铁汤逊湖",
+"WH order WHL3 创业街–雄楚大道",
+"WH order WHL3 华中大–步行街省中医院"
+],
+"The same station or line: OSM writes the name in another way (older name, traditional characters, no city or “station” in it).": [
+"BJ also BJSDJ 首都机场2号航站楼",
+"BJ also BJSDJ 首都机场3号航站楼",
+"BJ only BJSDJ 2号航站楼",
+"BJ only BJSDJ 3号航站楼",
+"CC also CC3 职业学院",
+"CC also CC4 职业学院",
+"CC only CC3 职业技术大学",
+"CC only CC4 职业技术大学",
+"CQ also CQBSY 1号",
+"CQ also CQBSY 成渝高铁",
+"CQ only CQBSY 璧山",
+"CS also CSY1 大王山",
+"CS only CSY1 欢乐海洋公园",
+"DL also DL3 大连",
+"DL also DL5 大连",
+"DL only DL3 大连火车",
+"DL only DL5 大连火车",
+"FZ also FZ6 万沙·滨海三中",
+"FZ also FZ6 金滨路",
+"FZ only FZ6 万沙·三中滨海",
+"FZ only FZ6 文武砂·国际学校",
+"HF also HF7 习友路",
+"HF also HF7 广西路",
+"HF also HF7 徽富路",
+"HF also HF7 清潭路",
+"HF also HF7 石门路",
+"HF also HF7 耕耘路",
+"HF also HF7 莲花路",
+"HF also HFS1 T2航站楼",
+"HF only HFS1 新桥2号航站楼",
+"HGH also HGH1 火车东站2",
+"HGH also HGH4 火车东站3",
+"HRB also HRB1 哈尔滨南",
+"HRB also HRB3 兆麟公园·市儿童医院",
+"HRB only HRB1 哈南",
+"HRB only HRB3 兆麟公园",
+"HS also HST1 桂林南路",
+"HS also HST1 理工学院",
+"HS also HST1 矿博馆",
+"HS only HST1 湖北理工学院",
+"JN also JNYB 春暄路",
+"JN only JNYB 春喧路",
+"LY also LY1 启明南路·河南省洛阳正骨医院",
+"LY only LY1 启明南路",
+"SUZ also SUZ7 东兴路西",
+"SY also SYT5 东湖学校",
+"SY also SYT5 浑南实验学校",
+"SY also SYT5 综合保税区",
+"SY also SYT5 通航大厦",
+"SY only SYT5 杨官",
+"SY only SYT5 浑南实验中学",
+"SY only SYT5 浑南实验小学",
+"SY only SYT5 浑南综合保税区",
+"WH also WH16 紗帽",
+"WH also WH16 通航機場",
+"WH also WH2 宋家崗",
+"WH also WH2 航空總部",
+"WH also WH3 惠濟二路",
+"WH also WH3 羅家莊",
+"WH also WH3 雲飛路",
+"WH also WH3 龍陽村",
+"WH only WH16 纱帽",
+"WH only WH16 通航机场",
+"WH only WH2 宋家岗",
+"WH only WH2 航空总部",
+"WH only WH3 云飞路",
+"WH only WH3 惠济二路",
+"WH only WH3 罗家庄",
+"WH only WH3 龙阳村",
+"WHU also WHU2 徽州路",
+"WHU only WHU2 方特·徽州路",
+"ZZ also ZZ9 后胡",
+"ZZ only ZZ9 双湖大道"
+]
+},
 "cities": {
 "GZ": [
 [
 "only",
-"GZ3N",
-"机场南"
+"GZ12",
+"景泰"
 ],
 [
 "only",
-"GZTHZ1",
-"会展西"
+"GZ12",
+"柯子岭"
+],
+[
+"only",
+"GZ12",
+"中医药大学"
+],
+[
+"only",
+"GZ12",
+"麓湖"
+],
+[
+"only",
+"GZ12",
+"建设六马路"
+],
+[
+"only",
+"GZ12",
+"烈士陵园"
+],
+[
+"only",
+"GZ12",
+"东湖"
+],
+[
+"order",
+"GZ12",
+"广州体育馆–二沙岛"
+],
+[
+"only",
+"GZ13",
+"鸦岗"
+],
+[
+"only",
+"GZ13",
+"庆丰"
+],
+[
+"only",
+"GZ13",
+"凰岗"
+],
+[
+"only",
+"GZ13",
+"西洲"
+],
+[
+"only",
+"GZ13",
+"槎龙"
+],
+[
+"only",
+"GZ13",
+"松洲"
+],
+[
+"only",
+"GZ13",
+"罗冲围"
+],
+[
+"only",
+"GZ13",
+"西场"
+],
+[
+"only",
+"GZ13",
+"彩虹桥"
+],
+[
+"only",
+"GZ13",
+"纪念堂"
+],
+[
+"only",
+"GZ13",
+"仓边路"
+],
+[
+"only",
+"GZ13",
+"建设六马路"
+],
+[
+"only",
+"GZ13",
+"执信"
+],
+[
+"only",
+"GZ13",
+"梅东路"
+],
+[
+"only",
+"GZ13",
+"花城广场北"
+],
+[
+"only",
+"GZ13",
+"冼村"
+],
+[
+"only",
+"GZ13",
+"石牌南"
+],
+[
+"only",
+"GZ13",
+"暨大"
+],
+[
+"only",
+"GZ13",
+"员村山顶"
 ]
 ],
 "SZ": [
-[
-"also",
-"SZ2",
-"鸿安围"
-],
-[
-"only",
-"SZ2",
-"洪安围"
-],
 [
 "route",
 "輕鐵751綫 Light Rail 751 (天逸 Tin Yat → 友愛 Yau Oi)",
@@ -50,11 +523,6 @@
 ]
 ],
 "FS": [
-[
-"nomatch",
-"FSTGM1",
-"Gaoming Tram"
-],
 [
 "route",
 "地铁 3号线：机场北 → 海傍",
@@ -434,11 +902,6 @@
 "罗家庄"
 ],
 [
-"only",
-"WH7",
-"余彭塆"
-],
-[
 "also",
 "WH16",
 "通航機場"
@@ -541,16 +1004,6 @@
 "西红门"
 ],
 [
-"only",
-"BJ13",
-"东北旺"
-],
-[
-"only",
-"BJ13",
-"回龙观西大街"
-],
-[
 "also",
 "BJ14",
 "红庙"
@@ -613,14 +1066,9 @@
 "龙居路"
 ],
 [
-"also",
-"SH18",
-"上海财经大学"
-],
-[
-"only",
-"SH18",
-"政立路"
+"nomatch",
+"SHJCX",
+"Airport Link Line"
 ]
 ],
 "CQ": [
@@ -675,23 +1123,13 @@
 "CD": [
 [
 "also",
-"CD2",
-"龙泉驿火车"
-],
-[
-"only",
-"CD10",
-"文翁石室"
+"CD30",
+"玉虹路"
 ],
 [
 "also",
-"CD18",
-"天府"
-],
-[
-"also",
-"CD19",
-"天府"
+"CD30",
+"分水"
 ],
 [
 "only",
@@ -722,6 +1160,11 @@
 "only",
 "CD30",
 "府城桥"
+],
+[
+"order",
+"CD30",
+"玉石–龙泉驿火车站南"
 ]
 ],
 "HGH": [
@@ -734,6 +1177,21 @@
 "also",
 "HGH4",
 "火车东站3"
+],
+[
+"only",
+"HGH4",
+"独城生态公园"
+],
+[
+"only",
+"HGH9",
+"五堡"
+],
+[
+"only",
+"HGH9",
+"六堡"
 ],
 [
 "route",
@@ -855,6 +1313,71 @@
 ],
 "SUZ": [
 [
+"also",
+"SUZ7",
+"东兴路西"
+],
+[
+"also",
+"SUZ7",
+"白荡南"
+],
+[
+"only",
+"SUZ7",
+"登云"
+],
+[
+"only",
+"SUZ7",
+"中央公园"
+],
+[
+"only",
+"SUZ7",
+"黄天荡"
+],
+[
+"only",
+"SUZ7",
+"群力"
+],
+[
+"only",
+"SUZ7",
+"蠡墅"
+],
+[
+"only",
+"SUZ7",
+"石湖莫舍"
+],
+[
+"only",
+"SUZ7",
+"越溪"
+],
+[
+"only",
+"SUZ7",
+"文溪路"
+],
+[
+"only",
+"SUZ7",
+"天鹅荡路"
+],
+[
+"only",
+"SUZ7",
+"苏州湾北"
+],
+[
+"only",
+"SUZ7",
+"木里"
+],
+[
 "nomatch",
 "SUZT1",
 "SND Tram Line 1"
@@ -870,21 +1393,103 @@
 "SND Tram Line 2 (Longkang Road – Wenchang Road)"
 ]
 ],
-"XA": [],
+"XA": [
+[
+"route",
+"昆明池旅游观光智轨线",
+"7 stops: 云汉 … 汉堤东"
+]
+],
 "CS": [
+[
+"also",
+"CSY1",
+"大王山"
+],
+[
+"also",
+"CSY1",
+"植物公园"
+],
+[
+"only",
+"CSY1",
+"欢乐海洋公园"
+],
+[
+"also",
+"CS2",
+"长沙火车西"
+],
+[
+"also",
+"CS2",
+"邵家湾"
+],
 [
 "nomatch",
 "CSCFJC",
 "Maglev Express"
 ]
 ],
-"ZZ": [],
+"ZZ": [
+[
+"only",
+"ZZ4",
+"金融岛北"
+],
+[
+"also",
+"ZZ9",
+"后胡"
+],
+[
+"only",
+"ZZ9",
+"双湖大道"
+],
+[
+"only",
+"ZZ9",
+"郑州航空港"
+],
+[
+"only",
+"ZZZXX",
+"长安路南"
+]
+],
 "QD": [],
 "WX": [
 [
 "only",
-"WXS1",
-"霞客湾科学城"
+"WX4",
+"锡士路"
+],
+[
+"only",
+"WX4",
+"无锡新区"
+],
+[
+"only",
+"WX4",
+"新安"
+],
+[
+"only",
+"WX4",
+"交响音乐厅"
+],
+[
+"only",
+"WX4",
+"华庄"
+],
+[
+"only",
+"WX4",
+"瑞景道"
 ]
 ],
 "NB": [],
@@ -898,28 +1503,103 @@
 "only",
 "HFS1",
 "新桥2号航站楼"
+],
+[
+"also",
+"HF6",
+"市博物馆"
+],
+[
+"only",
+"HF6",
+"唐大楼"
+],
+[
+"also",
+"HF7",
+"徽富路"
+],
+[
+"also",
+"HF7",
+"广西路"
+],
+[
+"also",
+"HF7",
+"习友路"
+],
+[
+"also",
+"HF7",
+"清潭路"
+],
+[
+"also",
+"HF7",
+"耕耘路"
+],
+[
+"also",
+"HF7",
+"石门路"
+],
+[
+"also",
+"HF7",
+"莲花路"
+],
+[
+"only",
+"HF7",
+"省文化和非遗馆"
+],
+[
+"only",
+"HF7",
+"滨湖医院"
+],
+[
+"only",
+"HF7",
+"南艳湖南"
+],
+[
+"only",
+"HF7",
+"合肥大学"
+],
+[
+"only",
+"HF7",
+"一六八中学"
+],
+[
+"only",
+"HF7",
+"南艳湖北"
+],
+[
+"only",
+"HF7",
+"明珠广场"
+],
+[
+"order",
+"HF7",
+"要素大市场–天都路"
 ]
 ],
 "JN": [
 [
 "also",
-"JN1",
-"大杨"
+"JNYB",
+"春暄路"
 ],
 [
 "only",
-"JN1",
-"大杨庄"
-],
-[
-"also",
-"JN4",
-"大杨"
-],
-[
-"only",
-"JN4",
-"大杨庄"
+"JNYB",
+"春喧路"
 ]
 ],
 "SY": [
@@ -1004,6 +1684,26 @@
 "only",
 "FZ2",
 "福州大学"
+],
+[
+"also",
+"FZ6",
+"金滨路"
+],
+[
+"also",
+"FZ6",
+"万沙·滨海三中"
+],
+[
+"only",
+"FZ6",
+"文武砂·国际学校"
+],
+[
+"only",
+"FZ6",
+"万沙·三中滨海"
 ]
 ],
 "XM": [],
@@ -1060,14 +1760,9 @@
 "WZ": [],
 "SX": [
 [
-"order",
+"also",
 "SX1",
-"奥体中心–黄酒小镇"
-],
-[
-"order",
-"SX1",
-"张墅–镜水路"
+"张墅"
 ]
 ],
 "JH": [
@@ -1122,6 +1817,26 @@
 ],
 "CC": [
 [
+"only",
+"CC1",
+"兴启路"
+],
+[
+"only",
+"CC1",
+"兴博路"
+],
+[
+"only",
+"CC1",
+"兴创路"
+],
+[
+"only",
+"CC1",
+"红石"
+],
+[
 "also",
 "CC3",
 "职业学院"
@@ -1166,6 +1881,11 @@
 ]
 ],
 "NC": [
+[
+"only",
+"NC1",
+"建业大道"
+],
 [
 "only",
 "NC2",
@@ -1213,7 +1933,13 @@
 ]
 ],
 "SJZ": [],
-"TY": [],
+"TY": [
+[
+"only",
+"TY2",
+"化章西街"
+]
+],
 "LZ": [
 [
 "only",
@@ -1238,29 +1964,18 @@
 "Airport shuttle"
 ]
 ],
-"HET": [
-[
-"also",
-"HET1",
-"内蒙古大剧院"
-],
-[
-"also",
-"HET1",
-"白塔"
-],
-[
-"only",
-"HET1",
-"内蒙古博物院"
-],
-[
-"only",
-"HET1",
-"坝堰"
-]
-],
+"HET": [],
 "HS": [
+[
+"also",
+"HST1",
+"理工学院"
+],
+[
+"also",
+"HST1",
+"桂林南路"
+],
 [
 "also",
 "HST1",
@@ -1269,11 +1984,133 @@
 [
 "also",
 "HST1",
-"老年大学"
+"理工学院"
+],
+[
+"only",
+"HST1",
+"湖北理工学院"
 ]
 ],
-"SYA": [],
-"TS": [],
+"SYA": [
+[
+"also",
+"SYAT1",
+"跃进街"
+],
+[
+"also",
+"SYAT1",
+"建港路"
+]
+],
+"TS": [
+[
+"also",
+"TST1",
+"天水火车"
+],
+[
+"also",
+"TST1",
+"麦积公交总"
+],
+[
+"also",
+"TST1",
+"成纪新家园"
+],
+[
+"also",
+"TST1",
+"市一中"
+],
+[
+"also",
+"TST1",
+"铺经九路"
+],
+[
+"only",
+"TST1",
+"分路口"
+],
+[
+"only",
+"TST1",
+"花牛"
+],
+[
+"only",
+"TST1",
+"天水机场"
+],
+[
+"only",
+"TST1",
+"天水南"
+],
+[
+"only",
+"TST1",
+"白崖村"
+],
+[
+"only",
+"TST1",
+"东二十里铺"
+],
+[
+"only",
+"TST1",
+"工业博物馆"
+],
+[
+"only",
+"TST1",
+"诸葛军垒"
+],
+[
+"only",
+"TST1",
+"农发行"
+],
+[
+"only",
+"TST1",
+"兰天广场"
+],
+[
+"only",
+"TST1",
+"伏羲庙"
+],
+[
+"only",
+"TST1",
+"天水师大"
+],
+[
+"only",
+"TST1",
+"赤峪路"
+],
+[
+"only",
+"TST1",
+"西十里"
+],
+[
+"only",
+"TST1",
+"机电学院"
+],
+[
+"only",
+"TST1",
+"景坤西郡三中"
+]
+],
 "WYS": [
 [
 "nomatch",
@@ -2934,7 +3771,5 @@
 "en": "Zhengzhou",
 "why": "Add newly opened Line 7 and Line 8"
 }
-},
-"checked": "2026-12-20",
-"osm": "osm-pds/2026/planet-261214.orc"
+}
 }

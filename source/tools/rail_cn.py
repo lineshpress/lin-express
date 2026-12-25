@@ -61,7 +61,7 @@ STATIONS = [
     ('鄂州', 'Ezhou', 'XEZ', False), ('黄石北', 'Huangshi North', 'HS', False),
     ('宿迁', 'Suqian', 'XSQN', False), ('淮安东', 'Huai’an East', 'HUA', False), ('盐城', 'Yancheng', 'XYCH', False),
     ('恩施', 'Enshi', 'XES', False), ('岳阳东', 'Yueyang East', 'YYE', False), ('长沙南', 'Changsha South', 'CS', True),
-    ('长沙西', 'Changsha West', 'CS', False), ('常德', 'Changde', 'XCDE', False), ('张家界西', 'Zhangjiajie West', 'XZJJ', False),
+    ('长沙', 'Changsha', 'CS', True), ('常德', 'Changde', 'XCDE', False), ('张家界西', 'Zhangjiajie West', 'XZJJ', False),
     ('衡阳东', 'Hengyang East', 'HYS', False), ('郴州西', 'Chenzhou West', 'CZW', False), ('怀化南', 'Huaihua South', 'XHH', False),
     # South-west
     ('凯里南', 'Kaili South', 'XKL', False), ('贵阳北', 'Guiyang North', 'GY', True), ('贵阳东', 'Guiyang East', 'GY', False),
@@ -85,7 +85,7 @@ STATIONS = [
     # Hainan (and the train ferry from Guangdong)
     ('徐闻', 'Xuwen (train ferry)', 'XXW', False), ('海口', 'Haikou', 'XHK', False), ('海口东', 'Haikou East', 'XHK', True),
     ('美兰', 'Meilan (Haikou Airport)', 'XHK', False), ('文昌', 'Wenchang', 'XWC', False), ('琼海', 'Qionghai', 'XQH', False),
-    ('博鳌', 'Bo’ao', 'XQH', False), ('万宁', 'Wanning', 'XWN', False), ('陵水', 'Lingshui', 'XLSH', False),
+    ('博鳌', 'Bo’ao', 'XQH', False), ('和乐', 'Hele', 'XWN', False), ('万宁', 'Wanning', 'XWN', False), ('神州', 'Shenzhou (Hainan)', 'XWN', False), ('陵水', 'Lingshui', 'XLSH', False),
     ('亚龙湾', 'Yalong Bay', 'SYA', False), ('三亚', 'Sanya', 'SYA', True),
     ('儋州', 'Danzhou', 'XDZH', False), ('东方', 'Dongfang', 'XDF', False), ('乐东', 'Ledong', 'XLD', False),
 ]
@@ -192,8 +192,9 @@ SERVICES = [
      'Leaves from Kunming station (not Kunming South). Dali about 2 hours, Lijiang about 3½.'),
     ('ZHENGWAN', 'Zhengzhou – Xiangyang – Chongqing high-speed rail', 'G', 120, 240, 0.45,
      ['郑州东', '南阳东', '襄阳东', '万州北', '重庆北'], C12306.strip()),
-    ('CHANGZHANG', 'Changsha – Zhangjiajie high-speed rail', 'G', 120, 210, 0.45, ['长沙西', '常德', '张家界西'],
-     'For Zhangjiajie National Forest Park (buses from Zhangjiajie West, about 1 hour). Leaves from Changsha West.'),
+    # Changsha West (长沙西) has been closed since 8 May 2020 and is being rebuilt, expected in 2027: these trains pass it and start at Changsha station
+    ('CHANGZHANG', 'Changsha – Zhangjiajie high-speed rail', 'G/C', 30, 210, 0.45, ['长沙', '常德', '张家界西'],
+     'For Zhangjiajie National Forest Park (buses from Zhangjiajie West, about 1 hour). Leaves from Changsha station (长沙站), not Changsha South: about 1¾ hours, some 40 trains a day.'),
     ('SHITAI', 'Shijiazhuang – Taiyuan high-speed rail', 'G/D', 60, 220, 0.45, ['石家庄', '阳泉北', '太原南'],
      'Many trains run through from Beijing West.' + C12306),
     ('JINGBAO', 'Beijing – Zhangjiakou – Hohhot high-speed rail', 'G', 60, 230, 0.45, ['北京北', '张家口', '乌兰察布', '呼和浩特东'],
@@ -204,7 +205,7 @@ SERVICES = [
     ('HADA', 'Dalian – Shenyang – Changchun – Harbin high-speed rail', 'G', 30, 260, 0.45,
      ['大连北', '营口东', '鞍山西', '沈阳北', '长春西', '哈尔滨西'], C12306.strip()),
     ('HAINANE', 'Hainan eastern ring high-speed rail', 'D', 30, 180, 0.33,
-     ['海口东', '美兰', '文昌', '琼海', '博鳌', '万宁', '陵水', '亚龙湾', '三亚'],
+     ['海口东', '美兰', '文昌', '琼海', '博鳌', '和乐', '万宁', '神州', '陵水', '亚龙湾', '三亚'],
      'Haikou East to Sanya along the east coast in about 1½ to 2 hours. Meilan is Haikou’s airport.' + C12306),
     ('HAINANW', 'Hainan western ring railway', 'D', 180, 150, 0.3, ['海口', '儋州', '东方', '乐东', '三亚'],
      'The quieter west coast: a few trains a day, Haikou to Sanya in about 3 hours.' + C12306),
@@ -231,5 +232,5 @@ POP = [['R:北京南', 'R:上海虹桥', 'Beijing → Shanghai'], ['R:北京西'
        ['R:深圳北', 'R:厦门北', 'Shenzhen → Xiamen'], ['R:西安北', 'R:成都东', 'Xi’an → Chengdu'],
        ['R:成都东', 'R:重庆北', 'Chengdu → Chongqing'], ['R:成都东', 'R:乐山', 'Chengdu → Leshan'],
        ['R:昆明', 'R:大理', 'Kunming → Dali'], ['R:昆明', 'R:丽江', 'Kunming → Lijiang'],
-       ['R:长沙西', 'R:张家界西', 'Changsha → Zhangjiajie'], ['R:北京朝阳', 'R:哈尔滨西', 'Beijing → Harbin'],
+       ['R:长沙', 'R:张家界西', 'Changsha → Zhangjiajie'], ['R:北京朝阳', 'R:哈尔滨西', 'Beijing → Harbin'],
        ['R:海口东', 'R:三亚', 'Haikou → Sanya'], ['R:广州南', 'R:海口', 'Guangzhou → Haikou'], ['R:西宁', 'R:拉萨', 'Xining → Lhasa']]
