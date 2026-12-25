@@ -330,12 +330,5 @@ in January. New-station positions come from OpenStreetMap via QLever (`coords_os
 ## For the January 2027 update (agreed with the owner on 25 December 2026; delete this part once it is live)
 
 - What opened or closed around New Year: the `again` dates in `source/line_status.json` and the report of the monthly check on 1 January. Look each one up first.
-- Already done on the branch `beta-1.1.3` (December 2026), waiting for that release: real times and fares for every railway, about 95 more services, this year's new lines, Beihai,
-  the changes between two stations of one city, one time only in the steps by car, room for eight numbers on a narrow phone.
 - Lines expected at the end of December that were not open on the 25th: 济滨, 南珠 (玉林北 – 岑溪东), 衡港, 银巴, 杭州 – 德清 (Line 10), Beijing 22, Shijiazhuang 1, Guangzhou 12 and 13.
   The whole 渝昆 line is expected in June 2027.
-- Draft of the What's new entry (first in `source/news.json` when it ships; add what opened, check every example once more against the app):
-
-```json
-{"v": "1.1.3", "date": "2027-01-??", "items": [["fixed", ["National trains now show real travel times and ticket prices, taken from the published timetables. Many were wrong: Guangzhou to Liuzhou takes about 3 h 20, not 4 h 40.", "全国列车的行程时间和票价现已按公布的时刻表更正。以前不少是错的，例如广州到柳州约3小时20分钟，不是4小时40分钟。"]], ["new", ["About 95 more direct trains, among them Guangzhou and Shenzhen to Meizhou, Shenzhen to Shantou, Shanghai to Hefei and Wuhan, and the lines that opened in 2026.", "新增约95条直达列车线路，例如广州、深圳到梅州，深圳到汕头，上海到合肥、武汉，以及2026年新开通的线路。"]], ["fixed", ["Trains that leave from another station than the app said: Guangzhou to Haikou leaves from Guangzhou Baiyun, Beijing to Taiyuan from Beijing Fengtai.", "更正了部分列车的出发站：广州去海口在广州白云站上车，北京去太原在北京丰台站上车。"]], ["better", ["Changing between two stations of one city, in Jinan, Harbin, Tianjin and others, now has its own step by metro.", "在济南、哈尔滨、天津等城市的两座火车站之间换乘时，现在会写明怎么坐地铁。"]], ["fixed", ["A trip with eight places on a small phone: the numbers no longer lie on top of each other.", "在小屏手机上，八个地点的行程，编号不再互相重叠。"]]]}
-```

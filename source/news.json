@@ -1,4 +1,11 @@
 [
+ {"v": "1.1.3", "date": "2026-12-25", "items": [
+   ["fixed", ["Trains between cities: travel times and ticket prices now come from the published timetables. Many were wrong before.", "城际及全国列车的行程时间和票价现已按公布的时刻表更正，以前有不少是错的。"]],
+   ["new", ["More than 100 more direct trains. Guangzhou to Meizhou is now one train, about 2 h 20, no changes. Also Shenzhen to Shantou, Guangzhou to Liuzhou, Shanghai to Hefei, Shangrao to Fuzhou, and the lines that opened in 2026.", "新增100多条直达列车线路。例如广州到梅州，一趟车约2小时20分钟，不用换乘。还有深圳到汕头、广州到柳州、上海到合肥、上饶到福州，以及2026年新开通的线路。"]],
+   ["fixed", ["Some trains leave from another station than the app said. Beijing to Taiyuan: Beijing Fengtai. Guangzhou to Haikou without a change: Guangzhou Baiyun.", "更正了部分列车的出发站：北京到太原在北京丰台站上车；广州到海口的直达列车在广州白云站上车。"]],
+   ["better", ["Changing between two stations of one city, in Jinan, Harbin, Tianjin and others, now has its own step.", "在济南、哈尔滨、天津等城市的两座火车站之间换乘，现在有单独的步骤说明。"]],
+   ["fixed", ["The time of a trip now counts about 10 minutes of waiting for your first booked train, no longer half the time to the next one.", "行程时间里，第一趟要提前买票的列车只算约10分钟候车，不再按发车间隔的一半计算。"]],
+   ["fixed", ["A trip with eight places on a small phone: the numbers no longer lie on top of each other.", "在小屏手机上，八个地点的行程，编号不再互相重叠。"]]]},
  {"v": "1.1.2", "date": "2026-12-25", "items": [
    ["new", ["Help has a new page, “New here?”: six things the app can do, with pictures.", "帮助里新增“第一次用？”页面，用图片介绍六个好用的功能。"]],
    ["better", ["People who are new to the app are offered that page, also when they arrive through a trip link you sent.", "第一次使用的朋友会看到这一页的入口，从你分享的行程链接打开时也一样。"]],
