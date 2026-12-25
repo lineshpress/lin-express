@@ -1,4 +1,9 @@
 [
+ {"v": "1.1.1", "date": "2026-12-25", "items": [
+   ["new", ["Two stations close together, but the train goes a long way round? A line under the trip says a DiDi is quicker. Tap it to see why.", "两站很近，但坐火车要绕远路时，行程下方会提示打车更快，点开可以看原因。"]],
+   ["better", ["Where a trip needs a car, copy the station’s name for DiDi, open it in Amap, or show it to a taxi driver.", "行程中需要打车时，可以复制站名粘贴到滴滴、在高德中打开，或给出租车司机看。"]],
+   ["better", ["Help, Signs & words: the question a DiDi driver may ask, 手机尾号？", "帮助里新增滴滴司机可能会问的一句话：手机尾号？"]],
+   ["fixed", ["In the guide, Copy now shows that it worked.", "在引导里点“复制”后，现在会显示复制成功。"]]]},
  {"v": "1.1", "date": "2026-12-24", "big": true, "title": ["Trips with stops, and links to share", "多站行程和可分享的链接"],
   "cards": [
    {"pic": "stops", "h": ["Add a stop on the way", "途中多去几个地方"], "p": ["Tap + next to From and To, or “Choose a place” at the end of a trip. The numbers on the line and on the map open each part of the day.", "点起点和终点旁边的“+”，或在行程末尾点“选择地点”。线路和地图上的数字对应每一段，点一下就能打开。"], "go": "route", "b": ["Plan a day", "规划一天"]},

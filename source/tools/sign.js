@@ -147,9 +147,9 @@ const KINDS=[
  ['bus',['T:香港口岸','HK:東涌'],['bus','arrive'],[/Take the bus to Tung Chung 東涌 \(about \d+ min\)/]],
  ['border',['HK:羅湖','SZ:罗湖'],['border','arrive'],[/Cross the border from Lo Wu 羅湖 to Luohu 罗湖/,/in Shenzhen/]],
  ['bridge bus, city',['MO:關閘','HK:東涌'],['city','rail','bus'],[/Take a bus or taxi to .+\(about \d+ min\)/,/bridge|Bridge/]],
- ['taxi',['FS:南庄','FS:阮埇'],['taxi','arrive'],[/Take a taxi \(or local bus\) to .+ \(about \d+ min\)/]],
+ ['taxi',['FS:南庄','FS:阮埇'],['taxi','arrive'],[/Take a DiDi, taxi or local bus to .+ \(about \d+ min\)/]],
  ['walk',['GZ:中大','GZ:中大南门'],['walk','arrive'],[/Walk to .+中大南门 \(about \d+ min\)/]],
- ['station change',['R:苏州','R:苏州北'],['xfer','arrive'],[/Change stations: Suzhou → Suzhou North railway station 苏州北站 by metro or taxi \(allow about 30 min\)/]],
+ ['station change',['R:苏州','R:苏州北'],['xfer','arrive'],[/Change stations: Suzhou → Suzhou North railway station 苏州北站 by metro or DiDi \(allow about 30 min\)/]],
  ['light rail',['HK:青松','DG:市民中心'],['ride','enter','rail','exit','change','arrive'],[/Hong Kong and mainland immigration/]]];
 P.t5=async t=>{
   const note=JSON.stringify({t:Date.now(),doc:{notices:[{id:'x',city:'GZ',lines:['GZ3'],from:'2020-01-01',to:'2099-01-01',en:'Test notice on Line 3.',zh:'测试'}]}});

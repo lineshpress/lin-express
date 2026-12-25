@@ -45,6 +45,7 @@ worker's version is a hash of the app files.
 | `tools/parse.py`, `tools/parse2.py`, `tools/parse_hk.py`, `tools/fetchraw.py`, `tools/coords_*.py` | Wikipedia download and parsing helpers (only needed to refresh data). |
 | `tools/test3.js`, `tools/mob.js`, `tools/feat.js` | Playwright checks against `source/build/lin-express.html`. Pass a folder for screenshots, e.g. `node source/tools/mob.js /tmp`. |
 | `tools/packs.js` | Region-pack checks (search → download → plan, remove, first-run setup, offline). Serve the repository root first: `python3 -m http.server 8765`. |
+| `tools/taxi.js` | Checks of the DiDi tip (when it comes up, its popup, the dashed line on the map) and of the card for going by car. |
 | `tools/guide.js` | Checks of the guide (`g1`, `g4`), the city list (`g2`) and the smooth route map (`g3`). |
 | `tools/themes.py` | The six themes: their colours, light and dark, and the drawings under the top bar. `build.py` puts them in the page. |
 | `tools/themes.js` | Checks of the themes: choosing (`t1`), contrast and line colours (`t2`), every screen (`t3`), the set-up (`t4`), the picture in the top bar (`t5`), reading over the picture (`t6`). `webkit.js`: the main paths in WebKit, Safari's engine. `samelook.js`: what looks different from the live version. |

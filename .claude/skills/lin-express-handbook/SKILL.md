@@ -146,6 +146,16 @@ One look, the owner's pick after an eye test and samples: a station sign. The de
 - **Shelved, do not delete:** layout C, a numbered map with a row of swipe cards (one per trip). The owner likes the cards but they add scrolling, so C may come
   back one day as an option. The working copy is the sample artifact "Stop layout samples"; leave it as it is.
 
+## By car: DiDi first
+
+- The owner: street taxis have become rare in China and people book a car, so **say "DiDi"** (Chinese: 打车, which covers both); in Hong Kong and Macau say "taxi" and leave the DiDi button out.
+  Someone who booked doesn't need to show the driver anything: the name is there to copy into DiDi, Amap opens with it searched, and "Taking a street taxi? Show the driver" is the small line below. One piece of code
+  makes that card everywhere: `carHTML(id, place)`, `carTo` (the name), `cabCard` (the full screen for a driver). City tips that only say how long a taxi takes stay as they are.
+- The tip under a trip (`taxiOf`, `taxHTML`, `openTax`): only when the quickest way by train still takes 45 minutes more than the car **and** twice as long, up to 45 km, on the same side of the border, and not over open water
+  (`WATER`: the mouth of the Pearl River, the strait before Hainan). Of nearby train stations about 1 pair in 5 gets it, of metro stations 1 in 60. The time by car is our own estimate (`taxiMin`), so always "about".
+- The popup says why, and the map moves closer with a dashed line (the owner's choice); it stands above the menu so that the map stays in view and movable. Not on the board; in Easy view on the first card only.
+- Tests: `node source/tools/taxi.js SHOTS [r p m s w e g b]`. Samples: "Taxi tip …" and "DiDi tip sample" artifacts; leave them as they are.
+
 ## Updates (What's new) and feedback
 
 - `source/news.json` is the list of releases, newest first, English and Chinese side by side; `source/tools/news.py` explains the format, checks it, and holds the
@@ -165,7 +175,7 @@ Use the lin-express-ship skill to build, test and release — it runs all of thi
 ```bash
 python3 source/tools/build_region.py && python3 source/tools/build.py
 python3 -m http.server 8765        # from the repo root, in the background; many tests need it
-node source/tools/exits.js /tmp/shots       # any suite: test3 mob feat packs dlui updbtn maps swfirst exits notices stretch opening stepfree sign lang guide themes news
+node source/tools/exits.js /tmp/shots       # any suite: taxi stops ends test3 mob feat packs dlui updbtn maps swfirst exits notices stretch opening stepfree sign lang guide themes news
 bash .claude/skills/lin-express-ship/scripts/suites.sh sign mob     # several side by side; no names = all of them, about 2 minutes
 python3 source/tools/test_exits_places.py   # and test_exits_zh.py, test_webp_maps.py, test_notices.py, test_news.py — print "ok"
 python3 source/tools/notices.py             # checks notices.json
@@ -277,5 +287,6 @@ in January. New-station positions come from OpenStreetMap via QLever (`coords_os
 - A `position:sticky` box traps the `z-index` of what is inside it. The full-screen map needs its column `static`.
 - The app can't know whether a mail was sent: never delete the person's words because a button was tapped.
 - Test at the owner's phone size too (412 x 891): the settings sheet is shorter than the screen there, and only there it moved.
+- A message (`.toast`) must lie above the full-screen pages: "Copied" was invisible in the guide for weeks (z-index 99 under 100).
 - A timer that outlives a page writes into nothing: check `isConnected` (closing the guide within 0.2 s crashed it).
 - "It failed before the change" counts only if the server was up: read the message of a failing test, not just the word FAIL.
