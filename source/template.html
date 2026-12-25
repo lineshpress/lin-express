@@ -398,8 +398,8 @@ const hav=(a,b)=>{const R=6371,t=Math.PI/180,dl=(b[0]-a[0])*t,dn=(b[1]-a[1])*t;c
 // at: minutes from the first stop, as the usual trains run, and yu: the 2nd class fare from there (rail_cn.py); a line without them goes by distance
 const hopT=(l,a,b)=>{if(l.mins)return l.mins;if(l.at)return Math.abs(l.at[l.st.indexOf(a)]-l.at[l.st.indexOf(b)]);const d=hav(ST[a].ll,ST[b].ll);if(isRail(l))return d*1.15/l.speed*60+1.5;const dd=Math.min(Math.max(d*1.05,0.6),30);return dd/(SPEED[l.id]||(l.kind==='tram'?20:45))*60+0.5};
 const WAIT=3.5,XFER=4.5,RAILX=12;
-// a wait between two trains in one station: half the time to the next one, 45 minutes at most. Coming from outside, the seat is booked and people
-// leave for their train: 10 minutes at most. rareOf: ways with a train that goes only a few times a day come a little later in the list; no part of the time shown
+// a wait between two trains: half the time to the next one, 45 minutes at most, also when the way from one to the other goes through the city (or going
+// out and in again would look quicker than staying inside). For the first train the seat is booked and people leave for it: 10 minutes at most. rareOf: with "Fewer changes", ways with a train that goes only a few times a day come a little later in the list; no part of the time shown
 const waitOf=l=>isRail(l)?Math.min(l.every/2,45):2.5,seatWait=l=>isRail(l)?Math.min(l.every/2,10):2.5,rareOf=l=>isRail(l)?Math.min(Math.max(l.every-60,0)/9,20):0;
 /* ---------- one graph for every line, train and walking link ---------- */
 const G={adj:{},at:{},ln:{}};
@@ -410,17 +410,18 @@ for(const l of D.lines){const n=l.st.length;
 for(const sid in G.at){const ks=G.at[sid];for(const a of ks)for(const b of ks){const la=G.ln[a],lb=G.ln[b];if(la===lb)continue;G.adj[a].push([b,isRail(lb)?RAILX+waitOf(lb):XFER,'x'])}}
 // a link joins two entrances, not two platforms: out|station is where you leave, in|station where you come in. Getting off, being early and the wait
 // lie between entrance and platform, so a trip that starts or ends on foot has none of them
-const door=(way,s)=>{const k=way+'|'+s;if(!G.adj[k]){G.adj[k]=[];G.ln[k]={};for(const a of G.at[s]||[]){const r=isRail(G.ln[a]);if(way==='out')G.adj[a].push([k,r?ST[s].alight:0,'d']);else G.adj[k].push([a,r?ST[s].board+seatWait(G.ln[a])+rareOf(G.ln[a]):2.5,'d'])}}return k};
+const door=(way,s)=>{const k=way+'|'+s;if(!G.adj[k]){G.adj[k]=[];G.ln[k]={};for(const a of G.at[s]||[]){const r=isRail(G.ln[a]);if(way==='out')G.adj[a].push([k,r?ST[s].alight:0,'d']);else G.adj[k].push([a,r?ST[s].board+seatWait(G.ln[a]):2.5,'d'])}}return k};
 D.links.forEach(([A,B,m],li)=>{for(const [X,Y] of [[A,B],[B,A]])G.adj[door('out',X)].push([door('in',Y),m,'l',li])});
 function dijkstra(src,xpen,ban){
-  const dist={},prev={},pe={},done=new Set();
+  const dist={},prev={},pe={},done=new Set(),had=new Set();   // had: reached with a train ride behind it
   const heap=[];const push=(k,d)=>{heap.push([d,k]);let i=heap.length-1;while(i>0){const p=(i-1)>>1;if(heap[p][0]<=heap[i][0])break;[heap[p],heap[i]]=[heap[i],heap[p]];i=p}};
   const pop=()=>{const top=heap[0],last=heap.pop();if(heap.length){heap[0]=last;let i=0;for(;;){const l=2*i+1,r=l+1;let m=i;if(l<heap.length&&heap[l][0]<heap[m][0])m=l;if(r<heap.length&&heap[r][0]<heap[m][0])m=r;if(m===i)break;[heap[m],heap[i]]=[heap[i],heap[m]];i=m}}return top};
-  for(const k of G.at[src]||[]){const l=G.ln[k];if(ban.has(l.id))continue;const d0=isRail(l)?ST[src].board+seatWait(l)+rareOf(l):WAIT;dist[k]=d0;push(k,d0)}
+  for(const k of G.at[src]||[]){const l=G.ln[k];if(ban.has(l.id))continue;const d0=isRail(l)?ST[src].board+seatWait(l)+(xpen?rareOf(l):0):WAIT;dist[k]=d0;push(k,d0)}
   if(G.adj['out|'+src]){dist['out|'+src]=0;push('out|'+src,0)}
   while(heap.length){const [d,k]=pop();if(done.has(k))continue;done.add(k);
     for(const e of G.adj[k]){const n=e[0];if(ban.has(G.ln[n].id)||(e[2]==='l'&&ban.has('L'+e[3])))continue;
-      const nd=d+e[1]+(e[2]==='x'||e[2]==='l'?xpen:0);if(dist[n]===undefined||nd<dist[n]-1e-9){dist[n]=nd;prev[n]=k;pe[n]=e;push(n,nd)}}}
+      const tr=had.has(k)||e[2]==='r'&&isRail(G.ln[k]),nd=d+e[1]+(e[2]==='x'||e[2]==='l'?xpen:0)+(e[2]==='d'&&k.startsWith('in|')?(tr?waitOf(G.ln[n])-seatWait(G.ln[n]):0)+(xpen?rareOf(G.ln[n]):0):0);
+      if(dist[n]===undefined||nd<dist[n]-1e-9){dist[n]=nd;prev[n]=k;pe[n]=e;if(tr)had.add(n);else had.delete(n);push(n,nd)}}}
   return {dist,prev,pe};
 }
 // airport lines with a high fare of their own: only for a trip that starts or ends at the airport, never as a quick way between two city stations
@@ -443,7 +444,7 @@ function trip(a,b,xpen,ban){
   const rides=out.filter(l=>l.line);
   // w: what the ways are compared by, with the 14 minutes that "Fewer changes" adds to every change; t: how long it takes
   const pen=xpen*path.filter(k=>R.pe[k]&&/[xl]/.test(R.pe[k][2])).length;
-  const rare=path.reduce((s,k)=>s+(!R.prev[k]||R.prev[k].startsWith('in|')?rareOf(G.ln[k]):0),0);
+  const rare=!xpen?0:path.reduce((s,k)=>s+(!R.prev[k]||R.prev[k].startsWith('in|')?rareOf(G.ln[k]):0),0);
   return {t:bt-pen-rare,w:bt,legs:out,xf:Math.max(rides.length-1,0)};
 }
 function dirOf(leg){
@@ -460,11 +461,16 @@ function trips(a,b,xpen){
   const best=trip(a,b,xpen);if(!best)return [];const out=[best];if(!sigOf(best))return out;
   const seen=new Set([sigOf(best)]);
   const alt=ban0=>{const ban=new Set(ban0);for(let n=0;n<5;n++){const t=trip(a,b,xpen,ban);if(!t)return null;const s=sigOf(t);if(!seen.has(s)){seen.add(s);out.push(t);return t}keysOf(t).forEach(k=>ban.add(k))}return null};
+  // "Fastest" is strict: the shortest time shown comes first, of two with the same time the one with fewer changes. The simplest way is always one of the others
+  const f=xpen?null:trip(a,b,14),sf=f&&sigOf(f);if(f&&f.xf<best.xf&&!seen.has(sf)){seen.add(sf);out.push(f)}
   for(const k of keysOf(best)){const t=alt([k]);if(t&&out.length<5)for(const k2 of keysOf(t)){if(out.length>=5)break;alt([k,k2])}}
-  out.sort((x,y)=>x.w-y.w);return out.slice(0,5);
+  const m=t=>Math.round(t.t);out.sort(xpen?(x,y)=>x.w-y.w:(x,y)=>m(x)-m(y)||x.xf-y.xf||x.t-y.t);
+  const v=out.map(viaText),l=out.filter((t,i)=>v.indexOf(v[i])===i),i=l.indexOf(f);if(i>4)l.splice(4,0,...l.splice(i,1));   // the same stations twice (by metro or by train between two of them): the first is enough
+  return l.slice(0,5);
 }
-const viaText=t=>{const r=railLegs(t);if(r.length){const L=LN[r[0].line],a=ST[L.st[r[0].idx[0]]],b0=r[r.length-1],L2=LN[b0.line],b=ST[L2.st[b0.idx[b0.idx.length-1]]];return T`via ${one(a)} → ${one(b)}`}
-  const bd=t.legs.find(l=>l.kind==='border');return bd?T`via ${one(ST[bd.from])} border crossing`:T`by metro`};
+// every station where a train starts, is changed or ends, and the border crossing: what tells two ways apart
+const viaText=t=>{const r=railLegs(t),bd=t.legs.find(l=>l.kind==='border');if(r.length){const n=r.flatMap(l=>{const s=LN[l.line].st;return [s[l.idx[0]],s[l.idx[l.idx.length-1]]]}).filter((x,i,a)=>x!==a[i-1]).map(x=>one(ST[x]));return T`via ${n.join(' → ')}`+(bd?T`, `+one(ST[bd.from]):'')}
+  return bd?T`via ${one(ST[bd.from])} border crossing`:T`by metro`};
 /* ---------- formatting, fares ---------- */
 const fmt=t=>{t=Math.round(t);const h=Math.floor(t/60),m=t%60;return t<60?T`${t} min`:ZH?(m?Tk('{0} h {1} min',h,m):T`${h} h`):T`${Math.floor(t/60)} h ${String(t%60).padStart(2,'0')} min`};
 const legKm=lg=>{const L=LN[lg.line];let d=0;for(let i=1;i<lg.idx.length;i++)d+=hav(ST[L.st[lg.idx[i-1]]].ll,ST[L.st[lg.idx[i]]].ll)*1.05;return d};
@@ -636,7 +642,7 @@ const clk=m=>{m=((Math.round(m)%1440)+1440)%1440;return `${String(Math.floor(m/6
 /* when each leg starts, spreading waits and station time over the trip estimate */
 function timeline(tr){const pre=[],post=[];let prevRide=false;
   tr.legs.forEach((l,i)=>{let p=0,q=0;
-    if(l.line){const L=LN[l.line];if(isRail(L)){const a=ST[L.st[l.idx[0]]];p=(a.board||20)+seatWait(L);q=ST[L.st[l.idx[l.idx.length-1]]].alight||5}else p=prevRide?4.5:2.5;prevRide=true}
+    if(l.line){const L=LN[l.line],b4=tr.legs[i-1];if(isRail(L)){const a=ST[L.st[l.idx[0]]],w=tr.legs.slice(0,i).some(x=>x.line&&isRail(LN[x.line]))?waitOf(L):seatWait(L),nx=tr.legs[i+1];p=b4&&b4.line?RAILX+w:(a.board||20)+w;q=nx&&nx.line?0:ST[L.st[l.idx[l.idx.length-1]]].alight||5}else p=prevRide?4.5:2.5;prevRide=true}
     else prevRide=false;pre.push(p);post.push(q)});
   const rides=tr.legs.reduce((s,l)=>s+l.t,0),extra=pre.reduce((a,b)=>a+b,0)+post.reduce((a,b)=>a+b,0),k=extra>0?Math.max(tr.t-rides,0)/extra:0;
   let t=0;return tr.legs.map((l,i)=>{t+=pre[i]*k;const at=t;t+=l.t;const end=t;t+=post[i]*k;return {leg:l,at,end}})}
@@ -652,7 +658,10 @@ const nowMin=()=>{const d=new Date();return d.getHours()*60+d.getMinutes()},minO
 function startMin(tr){if(tv.t0!=null)return tv.t0;if(tv.mode==='now')return nowMin();const t=minOf(whenT);return tv.mode==='dep'?t:t-tr.t-spare(tr)}
 function svcWarn(tr,t0){const out=[];
   for(const x of timeline(tr)){const l=x.leg,m=t0+x.at;
-    if(l.line){const L=LN[l.line],w=svcOf(L);if(!inWin(m,w)){const mm=((m%1440)+1440)%1440,late=mm>=w[0]*60||mm<4*60;
+    if(l.line){const L=LN[l.line],w=svcOf(L),e=t0+x.end;
+      // fast trains stop for the night: one that would still run half an hour after midnight does not exist (the sleeper trains to Hainan and Tibet do)
+      if(isRail(L)&&!L.mode&&!/^[ZTK]/.test(L.trains)&&dayOf(e-30)>dayOf(m)){out.push(T`No fast train runs through the night: the one from <b>${esc(one(ST[L.st[l.idx[0]]]))}</b> would arrive at about <b>${clk(e)}</b>. The last ones leave before about <b>${clk(Math.floor((1440-l.t)/30)*30)}</b>.`);continue}
+      if(!inWin(m,w)){const mm=((m%1440)+1440)%1440,late=mm>=w[0]*60||mm<4*60;
       const S=one(ST[L.st[l.idx[0]]]),nm=isRail(L)?T`${L.mode?MD(L).n:T`train`} from ${S}`:L.kind==='bus'?lnm(L):T`${lnm(L)} at ${S}`;
       out.push((isRail(L)?late?T`You would reach the <b>${esc(nm)}</b> at about <b>${clk(m)}</b>, after the last departure (${svcTxt(w)}).`:T`You would reach the <b>${esc(nm)}</b> at about <b>${clk(m)}</b>, before the first departure (${svcTxt(w)}).`
         :late?T`You would reach <b>${esc(nm)}</b> at about <b>${clk(m)}</b>, after the last departure (${svcTxt(w)}).`:T`You would reach <b>${esc(nm)}</b> at about <b>${clk(m)}</b>, before the first departure (${svcTxt(w)}).`))}}
@@ -714,6 +723,8 @@ for(const c in CM)Object.assign(TIPS,CM[c].tips||{});
 if(LG.on!=='en')for(const k in TIPS)TIPS[k]=Td(TIPS[k]);
 const tipHTML=id=>TIPS[id]?tp(T`Station tip:`,esc(TIPS[id])):'';
 /* ---------- steps (shared by detailed view, Easy view, guide, staff card) ---------- */
+// between two railway stations of a city: the note says whether a metro goes there
+const byWay=s=>/Metro|Subway|Loop Line|metro: |^By subway/.test(s.note)?T`by metro or DiDi`:T`by taxi or DiDi`;
 function stepsOf(tr,b){const out=[],L=tr.legs;
   L.forEach((lg,i)=>{const nx=L[i+1];
     if(lg.line){const l=LN[lg.line],ids=lg.idx.map(j=>l.st[j]);
@@ -739,7 +750,7 @@ function sayText(step){const o=id=>one(ST[id]),end=()=>o(step.ids[step.ids.lengt
   if(step.k==='city')return T`Take a bus or taxi to ${end()}, about ${min} minutes.`;
   if(step.k==='bus')return T`Take the bus to ${o(step.to)}, about ${min} minutes.`+(nt||' ');
   if(step.k==='taxi')return T`Take a DiDi, taxi or local bus to ${o(step.to)}, about ${min} minutes.`+(nt||' ');
-  if(step.k==='xfer')return T`Change stations: go to ${o(step.to)} railway station by metro or DiDi. Allow about ${min} minutes.`+(nt||' ');
+  if(step.k==='xfer')return T`Change stations: go to ${o(step.to)} railway station ${byWay(step)}. Allow about ${min} minutes.`+(nt||' ');
   if(step.k==='rail'&&LN[step.line].mode)return T`Check in and go through immigration. Take the ${MD(LN[step.line]).n} to ${end()}. The ride is about ${min} minutes.`;
   if(step.k==='rail')return (step.first?T`Go through the ticket and ID check and security.`+' ':'')+T`Take a train that stops at ${end()}. The ride is about ${min} minutes. Check the departures board for your train number and platform.`;
   if(step.k==='enter'&&ST[step.to].term)return T`Go to ${o(step.to)}. Be there ${ST[step.to].board} minutes early for tickets and immigration.`;
@@ -768,7 +779,7 @@ function cardHTML(step,i,n){
     h=`${head}<h3>${T`Take a bus or taxi to ${esc(one(e))}`}</h3><p>${T`About <b>${fmt(step.t)}</b>. Show the driver:`}</p><div class="big">${esc(e.zh)}</div><div class="note">${esc(Td(LN[step.line].note))}</div>`}
   else if(step.k==='bus'){const S=ST[step.to];h=`${head}<h3>${T`Take the bus to ${sname(S)}`}</h3><p>${T`About ${Math.round(step.t)} minutes.`}</p><div class="note">${esc(Td(step.note))}</div>`}
   else if(step.k==='taxi'){const S=ST[step.to];h=`${head}<h3>${T`Take a DiDi or taxi to ${sname(S)}`}</h3><p>${T`There is no rail link here. Allow about <b>${fmt(step.t)}</b>.`}</p><div class="car">${carHTML(step.to)}</div><div class="note">${esc(Td(step.note))}</div>`}
-  else if(step.k==='xfer'){const F=ST[step.from],S=ST[step.to];h=`${head}<h3>${T`Change stations: ${esc(one(F))} → ${esc(one(S))} railway station`}</h3><p>${T`This is a different station in the same city. Go by metro or DiDi and allow about <b>${fmt(step.t)}</b>.`}</p><div class="car">${carHTML(step.to)}</div><div class="note">${esc(Td(step.note))}</div>`}
+  else if(step.k==='xfer'){const F=ST[step.from],S=ST[step.to];h=`${head}<h3>${T`Change stations: ${esc(one(F))} → ${esc(one(S))} railway station`}</h3><p>${T`This is a different station in the same city. Go ${byWay(step)} and allow about <b>${fmt(step.t)}</b>.`}</p><div class="car">${carHTML(step.to)}</div><div class="note">${esc(Td(step.note))}</div>`}
   else if(step.k==='rail'){const L=LN[step.line],a=ST[step.ids[0]],e=ST[step.ids[step.ids.length-1]];
     h=`${head}<h3>${T`Take a train from ${sname(a)}`}</h3>${step.first?`<p>${T`Show your passport or ID at the ticket gate and go through security. Be there <b>30 minutes</b> before the train leaves.`}</p>`:''}
     <div class="look">${T`On the departures board, find a train that stops at:`}</div>${trainSign(step)}
@@ -923,7 +934,7 @@ function linkText(step){const F=step.from&&ST[step.from],S=step.to&&ST[step.to];
   if(step.k==='city'){const e=ST[step.ids[step.ids.length-1]];return T`Take a <b>bus or taxi</b> to ${B2(e)} (about ${min1(step.t)}).`+nt(LN[step.line].note)}
   if(step.k==='bus')return T`Take the bus to ${B2(S)} (about ${min1(step.t)}).`+nt(step.note);
   if(step.k==='taxi')return T`Take a <b>DiDi</b>, taxi or local bus to ${B2(S)} (about ${min1(step.t)}).`+nt(step.note);
-  if(step.k==='xfer')return T`<b>Change stations</b>: ${esc(one(F))} → <b>${esc(S.en)} railway station ${esc(S.zh)}站</b> by metro or DiDi (allow about ${min1(step.t)}).`+nt(step.note);
+  if(step.k==='xfer')return T`<b>Change stations</b>: ${esc(one(F))} → <b>${esc(S.en)} railway station ${esc(S.zh)}站</b> ${byWay(step)} (allow about ${min1(step.t)}).`+nt(step.note);
   if(step.k==='enter'&&S.term)return T`Go to ${B2(S)}.`+nt(step.note);
   if(step.k==='enter')return T`Follow the signs <b>国铁 / 火车站</b> (railway), then <b>出发</b> (departures), to <b>${esc(S.en)} railway station ${esc(S.zh)}站</b>.`+' '+(S.id==='R:香港西九龍'?T`Ticket and ID check, then security, then Hong Kong and mainland immigration (allow 45 minutes).`:T`Ticket and ID check, then security.`);
   if(step.k==='exit'&&F.term)return T`Through immigration at ${esc(one(F))}, then to ${B2(S)}.`+nt(step.note);
@@ -947,7 +958,7 @@ function easyHTML(){const st=tripSt.steps,n=st.length;eIdx=Math.min(eIdx,n-1);
   <div class="ecard">${cardHTML(st[eIdx],eIdx,n)}</div>
   <div class="enav"><button type="button" class="btn ghost" id="eb" ${eIdx===0?'disabled':''}>${T`← Back`}</button><button type="button" class="btn" id="en" ${eIdx===n-1?'disabled':''}>${T`Next step →`}</button></div>
   <div class="dots">${st.map((_,j)=>`<i class="${j===eIdx?'on':''}"></i>`).join('')}</div>${timesHTML(alts[altSel],tripSt.fare)}`}
-function altsHTML(){const best=alts.reduce((k,x,i)=>x.t<alts[k].t?i:k,0);return alts.length>1?`<div class="alt"><h3>${T`Other ways to go`}</h3>${alts.map((x,i)=>`<button type="button" data-alt="${i}" aria-pressed="${i===altSel}"><b>≈ ${fmt(x.t)}</b> · ${esc(viaText(x))}${i===best?' · '+T`fastest`:''}</button>`).join('')}</div>`:''}
+function altsHTML(){const best=alts.reduce((k,x,i)=>Math.round(x.t)<Math.round(alts[k].t)?i:k,0);return alts.length>1?`<div class="alt"><h3>${T`Other ways to go`}</h3>${alts.map((x,i)=>`<button type="button" data-alt="${i}" aria-pressed="${i===altSel}"><b>≈ ${fmt(x.t)}</b> · ${esc(viaText(x))}${i===best?' · '+T`fastest`:''}</button>`).join('')}</div>`:''}
 const toolsHTML=()=>`<div class="tools"><button type="button" class="btn go" data-guide>${T`Start guide`}</button><button type="button" class="btn ghost" data-staffdest="1">${T`Show to staff`}</button><button type="button" class="btn ghost" data-share="1" aria-label="${T`Share trip`}" title="${T`Share trip`}">${ic('share',22)}</button></div>`;
 function shareLine(step){const z=id=>`${ST[id].en} ${ST[id].zh}`;
   if(step.k==='ride'){const L=LN[step.line],d=step.dir,n=step.ids.length-1,l=ZH?lnm(L):`${L.name} (${zhName(L)})`,ride=T`Ride ${plu(n,'stop')}, get off at ${z(step.ids[n])}.`;
@@ -1010,7 +1021,7 @@ foldE.addEventListener('click',e=>{const t=q=>e.target.closest(q);let b;if(b=t('
 /* every trip on one departure board */
 function planBoard(){const ok=plan.filter(L=>L.tr),f=fareShort(ok.map(L=>fareText(L.tr,true)).join(' · ')),t=T`${fmt(ok.reduce((s,L)=>s+L.tr.t,0))} on the way`;
   return `<div class="brd"><div class="bh"><b>${plu(plan.length,'trip')}</b><span>${[t,ok.length===plan.length?f:''].filter(Boolean).join(T`, `)}</span></div>${plan.map((L,i)=>{const d=planDone.has(i);
-    return `<button type="button" class="bw${d?' ok':''}${i===planAt?' cu':''}" data-row="${i}"><span class="n">${d?`<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" role="img" aria-label="${T`Done`}"><path d="m4 12 6 6L20 6"/></svg>`:i+1}</span><span class="w"><b>${nmOf(L.b)}</b><small>${!L.tr?L.a.id===L.b.id?T`You are already there`:T`No route found`:[fmt(L.tr.t),L.loose?'':T`leave ${clkd(L.t0)}`].filter(Boolean).join(T`, `)}</small></span><span class="ls">${rides(L).map(l=>`<b class="lb" style="${lcss(LN[l.line].color)}">${lineIc(LN[l.line],18)||esc(short(LN[l.line]))}</b>`).join('')}</span></button>`}).join('')}</div>`}
+    return `<button type="button" class="bw${d?' ok':''}${i===planAt?' cu':''}" data-row="${i}"><span class="n">${d?`<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" role="img" aria-label="${T`Done`}"><path d="m4 12 6 6L20 6"/></svg>`:i+1}</span><span class="w"><b>${nmOf(L.b)}</b><small>${!L.tr?L.a.id===L.b.id?T`You are already there`:T`No route found`:[fmt(L.tr.t),L.loose?'':T`leave ${clkd(L.t0)}`].filter(Boolean).join(T`, `)}</small>${L.tr&&NOTES&&noticesFor(stepsOf(L.tr,L.b.id),NOTES.doc,new Date()).length?`<small class="sn">⚠ ${T`Service notice`}</small>`:''}</span><span class="ls">${rides(L).map(l=>`<b class="lb" style="${lcss(LN[l.line].color)}">${lineIc(LN[l.line],18)||esc(short(LN[l.line]))}</b>`).join('')}</span></button>`}).join('')}</div>`}
 /* at the end of a trip: the next one, or where to go from here. The way back never adds a place: a simple trip turns round; a plan
    asks: straight to the start as a new trip, or the same stops in reverse */
 const STAYS=[15,30,60,90,120,180,240],stayTxt=m=>m<60?T`${m} min`:m%60?Tk('{0} h {1} min',Math.floor(m/60),m%60):T`${m/60} h`;
@@ -1047,7 +1058,8 @@ document.getElementById('res').addEventListener('click',e=>{const t=q=>e.target.
   else if(t('[data-turn]'))turnBack();else if(t('[data-rev]'))turnBack(true);else if(t('[data-ask]')){if(askOpen())closeAsk(true);else openAsk()}else if(t('[data-tx]')){if(taxOpen())closeTax(true);else openTax()}else if(t('[data-tc]'))closeTax(true);});
 document.getElementById('res').addEventListener('change',e=>{if(!e.target.matches('[data-stay]'))return;selStay[FS[planAt+1]]=+e.target.value;store();keepView(()=>render(true));resE.querySelector('[data-stay]')?.focus({preventScroll:true})});
 let lastKey='';
-function render(keepMap){
+function render(keepMap){draw(keepMap);const h=cutHTML();if(h){const c=cut.c;resE.insertAdjacentHTML('afterbegin',h);resE.querySelector('[data-getcut]').onclick=()=>openGet(c==='CNR'?null:c,{})}}
+function draw(keepMap){
   const A=pts().filter(p=>p.id),box=document.getElementById('res');tripSt=null;
   if(A.length>2){usePlan(A);tv=viewOf(planAt);alts=plan[planAt].al;altSel=plan[planAt].k}
   else{if(plan){plan=null;planIds=[];planAt=0;planDone.clear();alts=[];lastKey='';altSel=0}boardOn=false;if(!edit)listOn=false;const [p,q]=FS.length>2?[A[0]||{},A[1]||{}]:pts();
@@ -1083,10 +1095,14 @@ const TS={};for(let i=0;i<(D.ts||'').length;i+=2)TS[D.ts[i]]=D.ts[i+1];
 const sz=z=>z.replace(/[\u4e00-\u9fff]/g,c=>TS[c]||c),zk=s=>s.z||(s.z=sz(s.zh));
 // "珠海站" and "珠海火车站" find 珠海 when nothing has that very name
 function search(q){const r=find(q),t=q.trim(),m=t.replace(/(火车|火車|高铁|高鐵|地铁|地鐵)?站$/,'');if(!m||m===t||r.some(x=>x.id))return r;const r2=find(m);return r2.some(x=>x.id)?r2:r}
+// the name of a city ("Xi'an", 北京), and a railway station without its North, South, East or West: Guilin is also Guilin West, Huangshan is Huangshan North
+const cityIs=(qt,n)=>[...new Set([...Object.keys(PKX.cities),...Object.keys(CITY)])].find(c=>norm(CITY[c]||PKX.cities[c].en)===n||sz(CZ[c]||(PKX.cities[c]||{}).zh||'')===qt);
+const railIs=(en,z,qt,n)=>norm(en.replace(/ railway station$/,'').replace(/ (North|South|East|West)$/,''))===n||[z,z.replace(/站$/,'')].some(z=>z===qt||z.length>2&&z.replace(/[东南西北]$/,'')===qt);
 function find(q){
   const n=norm(q);if(!n)return [];
-  const qt=sz(q.trim());const res=[];for(const s of D.stations){if(s.hide)continue;let sc=-1;
+  const qt=sz(q.trim()),here=cityIs(qt,n);const res=[];for(const s of D.stations){if(s.hide)continue;let sc=-1;
     const z=zk(s);if(z===qt||s.k.some(k=>k===n))sc=0;else if(z.startsWith(qt)||s.k.some(k=>k.startsWith(n)))sc=1;else if(z.includes(qt)||s.k.some(k=>k.includes(n)))sc=2;
+    if(sc>0&&s.kind==='rail'&&railIs(s.en,z,qt,n))sc=.3;else if(sc===1&&here&&s.city===here)sc=.6;
     if(sc>=0)res.push([sc,s.en.length,s])}
   const cp=cityPre(qt,n);if(cp){const [c,rz,rn]=cp,have=new Set(res.map(x=>x[2].id));for(const s of D.stations){if(s.hide||s.city!==c||have.has(s.id))continue;
     const sc=(rz?zk(s)===rz:s.k.some(k=>k===rn))?0.6:(rz?zk(s).startsWith(rz):s.k.some(k=>k.startsWith(rn)))?1.6:-1;if(sc>=0)res.push([sc,s.en.length,s])}}
@@ -1096,14 +1112,17 @@ function find(q){
     const z=zk(p);if(z===qt||p.k[0]===n)sc=0;else if(z.startsWith(qt)||p.k.some(k=>k.startsWith(n)))sc=1;else if(z.includes(qt)||p.k.some(k=>k.includes(n)))sc=2;
     if(sc>=0&&ST[p.id]&&!(st.some(x=>x.id===p.id)&&norm(ST[p.id].en)===p.k[0]))pl.push({sc:sc+0.5,s:ST[p.id],id:p.id,place:p})}
   pl.sort((x,y)=>x.sc-y.sc);
-  return [...[...st,...pl.slice(0,5)].sort((x,y)=>x.sc-y.sc).slice(0,Math.max(14,st.length)),...packHits(qt,n)];
+  const L=[...st,...pl.slice(0,5)].sort((x,y)=>x.sc-y.sc).slice(0,Math.max(14,st.length)),P=packHits(qt,n,here),has=(a,b)=>P.filter(x=>x.r>=a&&x.r<b);
+  return [...has(-3,-2),...L.filter(x=>x.sc<1),...has(-2,0),...L.filter(x=>x.sc>=1),...has(0,99)];   // the city itself, what has that very name, its railway station, the rest
 }
 let PKN=null;
-function packHits(qt,n){if(!PKN){PKN={};for(const c in PKX.names)PKN[c]=PKX.names[c].split('|').map(x=>{const [en,zh,w]=x.split('~');return {en,zh:zh||'',z:sz(zh||''),k:[norm(en),...String(w||'').split(/\s+/).filter(Boolean).map(norm)]}})}
+function packHits(qt,n,here){if(!PKN){PKN={};for(const c in PKX.names)PKN[c]=PKX.names[c].split('|').map(x=>{const [en,zh,w]=x.split('~');return {en,zh:zh||'',z:sz(zh||''),k:[norm(en),...String(w||'').split(/\s+/).filter(Boolean).map(norm)]}})}
   const out=[],cjk=isCJK(qt);if(!cjk&&n.length<3)return out;
-  const rank=e=>cjk?(e.z===qt?0:e.z.startsWith(qt)?1:e.z.includes(qt)?2:9):(e.k.some(k=>k===n)?0:e.k.some(k=>k.startsWith(n))?1:n.length>=5&&e.k.some(k=>k.includes(n))?2:9);
-  const cp=cityPre(qt,n);if(cp&&PKN[cp[0]]&&!HAVE[cp[0]]){const [c,rz,rn]=cp;const h=PKN[c].find(e=>rz?e.z.startsWith(rz):e.k.some(k=>k.startsWith(rn)));if(h)out.push({sc:9,r:-1,pack:c,hit:(h.en+' '+h.zh).trim()})}
-  for(const c in PKN){if(HAVE[c]||(cp&&out.length&&c===cp[0]))continue;let h=null,r=9;for(const e of PKN[c]){const x=rank(e);if(x<r){r=x;h=e;if(!r)break}}if(h)out.push({sc:9,r,pack:c,hit:(h.en+' '+h.zh).trim()})}
+  const rank=e=>cjk?(e.z===qt||e.z===qt+'站'?0:e.z.startsWith(qt)?1:e.z.includes(qt)?2:9):(e.k.some(k=>k===n||k===n+'railwaystation')?0:e.k.some(k=>k.startsWith(n))?1:n.length>=5&&e.k.some(k=>k.includes(n))?2:9);
+  const cp=cityPre(qt,n);if(cp&&PKN[cp[0]]&&!HAVE[cp[0]]){const [c,rz,rn]=cp;const h=PKN[c].find(e=>rz?e.z.startsWith(rz):e.k.some(k=>k.startsWith(rn)));if(h)out.push({sc:9,r:0,pack:c,hit:(h.en+' '+h.zh).trim()})}
+  for(const c in PKN){if(HAVE[c]||(cp&&out.length&&c===cp[0]))continue;let h=null,r=9;
+    if(c===here){out.push({sc:9,r:-3,pack:c,hit:PKX.cities[c].en+' '+PKX.cities[c].zh});continue}
+    for(const e of PKN[c]){const x=rank(e)-(PKX.rail[c]&&railIs(e.en,e.z,qt,n)?2:0);if(x<r){r=x;h=e}}if(h)out.push({sc:9,r,pack:c,hit:(h.en+' '+h.zh).trim()})}
   return out.sort((a,b)=>a.r-b.r).slice(0,6)}
 /* known gaps (pack_meta.GAPS): lines and services the app does not cover */
 const GAPS=PKX.gaps||{};
@@ -1144,10 +1163,10 @@ async function getPacks(ids,ctx,stEl,btns,src){ids=[...new Set(ids)].filter(id=>
   const total=ids.reduce((t,id)=>t+pkKB(id),0)*1024;let got=0,msg='',last=-1;
   const show=()=>{const pct=Math.min(99,Math.floor(got*100/total));if(pct===last)return;last=pct;if(src){src.textContent=T`Downloading… ${pct}%`;src.style.setProperty('--p',pct+'%')}dlBar(msg,pct);if(stEl)stEl.textContent=msg+' '+pct+'%'};
   packing=true;try{for(const [i,id] of ids.entries()){msg=ids.length>1?T`Downloading ${pkName(id)} (${i+1} of ${ids.length})…`:T`Downloading ${pkName(id)}…`;last=-1;show();
-      const before=got;await IDB.put(await fetchPack(id,n=>{got+=n;show()}));got=Math.max(got,before+pkKB(id)*1024*0.98);show()}
+      const before=got;const pk=await fetchPack(id,n=>{got+=n;show()});try{await IDB.put(pk)}catch(e){throw {store:1}}got=Math.max(got,before+pkKB(id)*1024*0.98);show()}
     try{sessionStorage.setItem('lin-nointro','1');sessionStorage.setItem('lin-after',JSON.stringify({...(ctx||{}),got:ids}))}catch(e){}
     msg=T`Downloaded. Opening…`;if(src){src.textContent='✓ '+T`Downloaded`;src.style.setProperty('--p','100%')}dlBar(msg,100);if(stEl)stEl.textContent=msg;location.reload();return true}
-  catch(e){packing=false;const m=navigator.onLine===false?T`You are offline. Connect to the internet and try again.`:T`The download did not work. Check your connection and try again.`;
+  catch(e){packing=false;const m=e&&e.store?T`This phone would not store the download. Free some space, or leave private browsing, and try again.`:navigator.onLine===false?T`You are offline. Connect to the internet and try again.`:T`The download did not work. Check your connection and try again.`;
     if(stEl)stEl.textContent=m;dlBar(m,null,true);(btns||[]).forEach(b=>b.disabled=false);if(src){src.textContent=lab;src.classList.remove('busy');src.style.removeProperty('--p');src.removeAttribute('aria-busy')}return false}}
 function provCities(pv){return Object.keys(PKX.cities).filter(k=>PKX.cities[k].prov===pv).sort((a,b)=>PKX.cities[a].en.localeCompare(PKX.cities[b].en))}
 function openGet(c,ctx){const o=document.getElementById('ovl'),m=c&&PKX.cities[c],R0=PKX.rail.CNR;
@@ -1275,7 +1294,8 @@ const away=e=>{if(edit&&e.target.closest&&!e.target.closest('.sug')&&!fEl(edit).
 // a tap closes it, a drag doesn't: scrolling the page must not lose what was typed
 let down=null;document.addEventListener('pointerdown',e=>{tapEnd();tapping=setTimeout(tapEnd,5000);down={x:e.clientX,y:e.clientY,target:e.target,edit}});
 document.addEventListener('click',tapEnd,true);document.addEventListener('pointercancel',tapEnd);
-document.addEventListener('pointerup',e=>{if(down&&down.edit&&down.edit===edit&&Math.hypot(e.clientX-down.x,e.clientY-down.y)<10)away(down);clearTimeout(tapping);tapping=setTimeout(tapEnd,350)});   // a tap without a clickdocument.addEventListener('focusin',away);
+document.addEventListener('pointerup',e=>{if(down&&down.edit&&down.edit===edit&&Math.hypot(e.clientX-down.x,e.clientY-down.y)<10)away(down);clearTimeout(tapping);tapping=setTimeout(tapEnd,350)});   // a tap without a click
+document.addEventListener('focusin',away);
 document.addEventListener('keydown',e=>{if(edit&&e.key==='Tab'&&e.shiftKey&&document.activeElement===sug()?.querySelector('button,a[href]')){e.preventDefault();fEl(edit).focus()}});
 /* the places of a trip: From, up to six stops, To. FS: their fields, in order. pts() and setPts() read and write all of them;
    sel (stations), selPlace (what was chosen there) and selStay (minutes) hold them by field */
@@ -1403,7 +1423,7 @@ let recent=[],lastR='',fresh=false;   // fresh: another trip is opened, not this
 const idsOf=r=>[r[0],...(r[2]||[]),r[1]],keyR=r=>r?idsOf(r).join('>'):'';
 const cleanR=r=>{if(!Array.isArray(r)||typeof r[0]!=='string'||typeof r[1]!=='string')return null;const v=(Array.isArray(r[2])?r[2]:[]).filter(x=>typeof x==='string').slice(0,MAXP-2);return v.length?[r[0],r[1],v]:r[0]!==r[1]?[r[0],r[1]]:null};
 // what is on the screen now, so that a restart brings it back. Older versions read from, to and the first two of each recent trip
-function store(){const A=pts().filter(p=>p.id),n=A.length-1,two=FS.length<3||n<1;
+function store(){const A=pts().filter(p=>p.id),n=A.length-1,two=FS.length<3||n<1;if(cut&&keyNow()===cut.k)return;cut=null;
   try{localStorage.setItem('gzsz-metro',JSON.stringify({from:two?sel.from:A[0].id,to:two?sel.to:A[n].id,mode,recent,...(n>1?{via:A.slice(1,-1).map(p=>p.id),stay:A.slice(1,-1).map(p=>p.stay),at:planAt,done:[...planDone]}:{})}))}catch(e){}}
 function save(){const A=pts().filter(p=>p.id).map(p=>p.id),n=A.length-1;
   if(n>1||n===1&&A[0]!==A[1]){const r=n>1?[A[0],A[n],A.slice(1,-1)]:[A[0],A[1]],k=keyR(r),part=o=>{let i=0;const q=idsOf(o);for(const x of A)if(q[i]===x)i++;return q[0]===A[0]&&i===q.length};
@@ -1417,8 +1437,11 @@ function showRecent(){const el=document.getElementById('recent'),cur=pts().filte
 // after a restart: the plan as it was. A stop whose city is gone is left out, and the plan starts again
 // (s.via: older versions have none)
 const leftOf=s=>{const v=Array.isArray(s.via)?s.via:[],a=v.length?[s.from,...v,s.to].filter(id=>typeof id==='string'&&ST[id]):[];return a.length>1&&(a.length>2||a[0]!==a[1])?a:null};
-function loadPlan(s,from,to){const L=leftOf(s);if(!L)return setPts([{id:from},{id:to}]);const v=(Array.isArray(s.via)?s.via:[]).map((id,i)=>({id,stay:STAYS.includes((s.stay||[])[i])?s.stay[i]:0})),ok=v.filter(p=>typeof p.id==='string'&&ST[p.id]).slice(0,MAXP-2);
-  if(L.length!==v.length+2)return setPts(L.slice(0,MAXP).map(id=>({id})));setPts([{id:from},...ok,{id:to}]);if(!ok.length||ok.length!==v.length)return;
+let cut=null;   // a plan with a stop whose city is not on this phone any more: {k: what is left of it, c: the city}. It stays saved as it was until the trip is changed
+const cutHTML=()=>cut&&keyNow()===cut.k?`<div class="empty cutm"><p>${T`This trip also went to <b>${esc(pkName(cut.c))}</b>, which isn't downloaded any more. Download it again to get the whole trip back.`}</p><button type="button" class="btn" data-getcut>${T`Download ${esc(pkName(cut.c))}`}</button></div>`:'';
+function loadPlan(s,from,to){const L=leftOf(s),gone=()=>{const c=Array.isArray(s.via)&&s.via.length?[s.from,...s.via,s.to].filter(id=>typeof id==='string'&&!ST[id]).map(id=>id.split(':')[0]).map(c=>c==='R'?'CNR':c).find(c=>(PKX.cities[c]||PKX.rail[c])&&!HAVE[c]):null;if(c)cut={k:keyNow(),c}};
+  if(!L){setPts([{id:from},{id:to}]);return gone()}const v=(Array.isArray(s.via)?s.via:[]).map((id,i)=>({id,stay:STAYS.includes((s.stay||[])[i])?s.stay[i]:0})),ok=v.filter(p=>typeof p.id==='string'&&ST[p.id]).slice(0,MAXP-2);
+  if(L.length!==v.length+2){setPts(L.slice(0,MAXP).map(id=>({id})));return gone()}setPts([{id:from},...ok,{id:to}]);if(!ok.length||ok.length!==v.length)return;
   planIds=pts().map(p=>p.id);const n=planIds.length-1;planAt=Number.isInteger(s.at)&&s.at>=0&&s.at<n?s.at:0;(Array.isArray(s.done)?s.done:[]).forEach(i=>{if(Number.isInteger(i)&&i>=0&&i<n)planDone.add(i)})}
 /* ---------- a trip as a link: #GZ.Tiyu-Xilu_GZ.Canton-Tower. The city's code, then the English name in letters only, so that every chat app keeps it whole ---------- */
 const SITE='https://lineshpress.github.io/lin-express/',nameL=en=>en.normalize('NFD').replace(/[^A-Za-z0-9 ]/g,'').trim().replace(/ +/g,'-'),isLink=h=>/^[A-Za-z]{1,6}\./.test(h);

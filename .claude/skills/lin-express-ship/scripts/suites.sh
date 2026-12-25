@@ -4,7 +4,7 @@
 set -uo pipefail
 cd "$(git rev-parse --show-toplevel)" || exit 1
 LOGS=${LOGS:-/tmp/lin-ship}; SHOTS=${SHOTS:-$LOGS/shots}; JOBS=${JOBS:-$(( $(nproc) > 4 ? 4 : $(nproc) ))}; mkdir -p "$LOGS" "$SHOTS"
-ALL='sign lang guide packs dlui maps exits notices stretch stepfree opening test3 mob feat themes news small stops ends long taxi swfirst updbtn'
+ALL='plan sign lang guide packs dlui maps exits notices stretch stepfree opening test3 mob feat themes news small stops ends long taxi swfirst updbtn'
 one() { t=$1; timeout 900 node source/tools/$t.js "$SHOTS" > "$LOGS/$t.log" 2>&1; rc=$?
   if [ $rc = 0 ] && grep -q 'ERR \[\]' "$LOGS/$t.log" && ! grep -q 'ERR \[.\+\]' "$LOGS/$t.log"; then echo "$t ok"
   else echo "$t FAILED (log: $LOGS/$t.log)"; tail -15 "$LOGS/$t.log"; return 1; fi; }

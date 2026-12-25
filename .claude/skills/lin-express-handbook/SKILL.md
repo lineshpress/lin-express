@@ -327,6 +327,11 @@ in January. New-station positions come from OpenStreetMap via QLever (`coords_os
 - A timer that outlives a page writes into nothing: check `isConnected` (closing the guide within 0.2 s crashed it).
 - "It failed before the change" counts only if the server was up: read the message of a failing test, not just the word FAIL.
 
+- Between two trains the wait is the same inside the station and by way of the city (`waitOf`); only the first booked train gets the short one (`seatWait`). With different waits the planner sent people out of the station and back in.
+- "Fastest" is strict (the owner, 25 December 2026): the shortest time shown comes first, also by a train that goes only a few times a day; of two with the same time the one with fewer changes. The simplest way is always one of "Other ways to go".
+- `source/tools/plan.js` tests the planner and what is around it (night trains, rows that read the same, removed cities, search for famous cities). `long.js` fails when 10 trains a day go somewhere directly and the app has no direct way.
+- A station that lost its trains goes out of the list in `rail_cn.py`; the build stops when a railway station has no train.
+
 ## For the January 2027 update (agreed with the owner on 25 December 2026; delete this part once it is live)
 
 - What opened or closed around New Year: the `again` dates in `source/line_status.json` and the report of the monthly check on 1 January. Look each one up first.

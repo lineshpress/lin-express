@@ -13,10 +13,10 @@ const W=[['广州南','桂林北',150],['深圳北','桂林北',200],['广州南
   for(const [k,q] of Object.entries(J)){const [a,z]=k.split('-');if(q[0]>=8&&q[4]&&!T.has(z+'-'+a))T.set(k,[a,z,q[2],q[4]])}
   for(const t of T.values()){const q=pub(t[0],t[1]);if(q&&q[0]>=4){t[2]=q[2];t[3]=q[4]}}
   const o=await p.evaluate(W=>W.map(([a,z,w,f])=>{const A='R:'+a,Z='R:'+z;if(!LX.ST[A]||!LX.ST[Z])return [a,z,w,'no such station'];const t=LX.trip(A,Z,0);if(!t)return [a,z,w,'no route'];
-    const l=t.legs.length===1&&t.legs[0].link!==undefined,S=LX.stepsOf(t).filter(s=>s.k==='rail');return [a,z,w,l?Math.round(t.t):Math.round(t.t-LX.ST[A].board-LX.ST[Z].alight),t.legs.map(l=>l.line||l.kind+l.t).join(' '),f,S.length===1&&/2nd/.test(S[0].fare)?+S[0].fare.match(/\d+/)[0]:0]}),[...T.values()]);
-  for(const [a,z,w,r,l,f,g] of o){const q=pub(a,z),few=!q||q[0]<20;if(typeof r!=='number'||r>w*(few?1.5:1.25)+(few?45:15)||r<w*.72-3&&!/ /.test(l)){console.log(`FAIL ${a} to ${z}: usually ${w} minutes, here ${r}  ${l||''}`);errs.push(a+' '+z)}
-    // 12 trains a day go straight there and the app only knows a way with a change that takes clearly longer: a service is missing (Guangzhou South to Liuzhou)
-    else if(q&&q[0]>=12&&q[4]&&/ /.test(l)&&r>w*1.15+25){console.log(`DIRECT ${a} to ${z}: ${q[0]} direct trains a day, usually ${w} minutes, here ${r} with a change  ${l}`);errs.push('direct '+a+' '+z)}
+    const l=t.legs.length===1&&t.legs[0].link!==undefined,S=LX.stepsOf(t).filter(s=>s.k==='rail');return [a,z,w,l?Math.round(t.t):Math.round(t.t-LX.ST[A].board-LX.ST[Z].alight),t.legs.map(l=>l.line||l.kind+l.t).join(' '),f,S.length===1&&/2nd/.test(S[0].fare)?+S[0].fare.match(/\d+/)[0]:0,LX.trips(A,Z,0).some(x=>x.legs.length===1)]}),[...T.values()]);
+  for(const [a,z,w,r,l,f,g,one] of o){const q=pub(a,z),few=!q||q[0]<20;if(typeof r!=='number'||r>w*(few?1.5:1.25)+(few?45:15)||r<w*.72-3&&!/ /.test(l)){console.log(`FAIL ${a} to ${z}: usually ${w} minutes, here ${r}  ${l||''}`);errs.push(a+' '+z)}
+    // 10 trains a day go straight there and no way in the app is one train, or takes about as long: a service is missing (Chengdu East to Guiyang North, 42 a day)
+    else if(q&&q[0]>=10&&q[4]&&/ /.test(l)&&!one&&r>w+20){console.log(`DIRECT ${a} to ${z}: ${q[0]} direct trains a day, usually ${w} minutes, here ${r} with a change  ${l}`);errs.push('direct '+a+' '+z)}
     // tickets: direct trips only, and not where trains by two railways share a price list (the new line along the Yangtze, Shanghai South by the old line, round Hainan)
     if(f&&g&&!/ /.test(l)&&!/^(汉口重庆北|上海南金华|美兰东方)$/.test(a+z)&&Math.abs(f-g)>Math.max(12,f*.28)){console.log(`FARE ${a} to ${z}: a ticket is ¥${f}, here ¥${g}  ${l}`);errs.push('fare '+a+' '+z)}}
   console.log(o.length+' trips');await b.close();console.log('ERR',errs);process.exit(errs.length?1:0)})();

@@ -235,6 +235,8 @@ CITIES = {'GZ': ['Guangzhou', '广州'], 'FS': ['Foshan', '佛山'], 'SZ': ['She
           **{k: list(v) for k, v in RL.RC.TOWNS.items()}}
 
 # ---------- checks ----------
+_on = {i for l in LINES for i in l['st']} | {x for l in LINKS for x in l[:2]}
+assert all(i in _on for i, x in ST.items() if x.get('kind') == 'rail'), ('a railway station without a train: it could be chosen, and no trip would reach it', [i for i, x in ST.items() if x.get('kind') == 'rail' and i not in _on])
 _ids = [l['id'] for l in LINES]
 assert len(set(_ids)) == len(_ids), ('two lines with one id: the app would only know the last or the first', sorted({i for i in _ids if _ids.count(i) > 1}))
 warn = []
