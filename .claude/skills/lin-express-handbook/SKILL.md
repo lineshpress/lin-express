@@ -310,3 +310,11 @@ in January. New-station positions come from OpenStreetMap via QLever (`coords_os
 - A message (`.toast`) must lie above the full-screen pages: "Copied" was invisible in the guide for weeks (z-index 99 under 100).
 - A timer that outlives a page writes into nothing: check `isConnected` (closing the guide within 0.2 s crashed it).
 - "It failed before the change" counts only if the server was up: read the message of a failing test, not just the word FAIL.
+
+## For the January 2027 update (agreed with the owner on 25 December 2026; delete this part once it is live)
+
+- What opened or closed around New Year: the `again` dates in `source/line_status.json` and the report of the monthly check on 1 January. Look each one up first.
+- This year's new high-speed lines are not in `packs/CNR.json` yet (`source/tools/rail_cn.py`).
+- Beihai station is missing.
+- Guangzhou South – Liuzhou shows about 280 minutes, should be about 200. The times of the national trains are estimates (one average speed for each service), so others can be off too.
+- Linchang – Chahe in Nanjing gives two times in one step: 22 minutes, and "about 20 minutes" in the note. The other links by taxi in `source/tools/region_lines.py` are written the same way.
