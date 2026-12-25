@@ -519,7 +519,7 @@ const appleURL=(q,ll)=>`https://maps.apple.com/?daddr=${encodeURIComponent(q)}&d
 function pickupLine(id,ex){const S=ST[id];if(!S)return '';
   const metro=!S.term&&S.kind!=='rail'&&S.lines.some(l=>LN[l]&&LN[l].kind==='metro');if(!metro)return S.term?S.zh:stZh(S);
   const x=String(ex||'').split('/')[0].trim();return '地铁'+stZh(S)+(x?(/^\d+$/.test(x)?x+'号口':x+'口'):'')}
-/* ---------- the taxi tip: two stations close together that the train only joins by a long way round ---------- */
+/* ---------- by car: a DiDi (a taxi in Hong Kong and Macau) when two stations are close but the train takes a long way round ---------- */
 // An estimate: roads are about 1.35 times the straight line; 8 minutes to get a car, 28 km/h for the first 10 km, then 50; to the nearest 5 minutes
 const taxiMin=km=>{const r=km*1.35;return Math.max(10,Math.round((8+Math.min(r,10)/28*60+Math.max(0,r-10)/50*60)/5)*5)};
 // open water, where a straight line says nothing about the road: the mouth of the Pearl River, and the strait before Hainan (ferry only)
@@ -534,16 +534,25 @@ function taxiOf(a,b,L){const A=ST[a],B=ST[b];if(!A||!B||!A.ll||!B.ll||zoneOf(A)!
 function detourOf(tr){const rs=tr.legs.filter(l=>l.line),A=ST[tv.from].ll,B=ST[tv.to].ll,k=rs.reduce((s,l)=>s+legKm(l),0),off=S=>hav(A,S.ll)+hav(S.ll,B);
   const ch=tr.legs.slice(0,-1).filter(l=>l.line).map(l=>ST[LN[l.line].st[l.idx[l.idx.length-1]]]).filter(S=>S.ll),ra=ch.filter(S=>S.kind==='rail');
   return {rs,km:k<20?Math.round(k):Math.round(k/5)*5,via:(ra.length?ra:ch).sort((x,y)=>off(y)-off(x))[0]}}
+// where to, for whoever drives: the name to paste into DiDi or Amap, and on a full screen for the driver of a street taxi
+const carTo=(id,place)=>{const S=ST[id];return {zh:place?place.zh||place.en:S.kind==='rail'&&!S.term?S.zh+'站':pickupLine(id),en:place?place.en||place.zh:rname(S),cz:CZ[S.city]||'',cab:zoneOf(S)!=='CN'}};
+function carHTML(id,place){const x=carTo(id,place),d=`data-id="${esc(id)}"${place?` data-pz="${esc(place.zh||'')}" data-pe="${esc(place.en||'')}"`:''}`,am=`<a class="btn ghost" href="${esc(amapURL(x.zh,x.cz))}" target="_blank" rel="noopener">${T`Open Amap 高德`}</a>`;
+  return `<div class="dr"><div><small>${T`Where to: ${esc(x.en)}`}</small><b lang="zh">${esc(x.zh)}</b></div><button type="button" class="btn" data-tcp="${esc(x.zh)}">${T`Copy`}</button></div><div class="db">${x.cab?`<button type="button" class="btn ghost" data-cab ${d}>${T`Show the driver`}</button>${am}`:`<a class="btn ghost" href="diditaxi://">${T`Open DiDi 滴滴`}</a>${am}`}</div>${x.cab?'':`<p class="cab">${T`Taking a street taxi?`} <button type="button" class="linkbtn" data-cab ${d}>${T`Show the driver`}</button></p>`}`}
+function cabCard(x,back){const o=document.getElementById('ovl');o.innerHTML=`<div class="ovl staff" role="dialog" aria-label="${T`Card to show the driver`}"><div class="bar"><span class="en">${T`Show this screen`}</span><button type="button" class="btn close" id="ox">${T`Close`}</button></div><div class="inner">
+   <div class="zh1" lang="zh">${x.cab?'請':'请'}到<br>${esc(x.zh)}</div>${ZH?'':`<div class="en">Please take me to ${esc(x.en)}.</div>`}<div class="zh2" lang="zh">${x.cab?'謝謝':'谢谢'}！</div>${ZH?'':'<div class="en">Thank you!</div>'}</div></div>`;ovlBack=back;const c=document.getElementById('ox');c.onclick=closeOvl;c.focus()}
+document.addEventListener('click',async e=>{let b=e.target.closest('[data-tcp]');if(b){try{await navigator.clipboard.writeText(b.dataset.tcp);toast(T`Copied — paste it as the destination`)}catch(e){toast(T`Copy didn’t work: press and hold the name to copy it`)}return}
+  b=e.target.closest('[data-cab]');if(!b)return;const g=b.closest('.guide'),at=gAt;if(g){clearInterval(gTick);gRO.disconnect()}
+  cabCard(carTo(b.dataset.id,b.dataset.pe!==undefined?{zh:b.dataset.pz,en:b.dataset.pe}:null),g?()=>openGuide(at):()=>{if(b.isConnected)b.focus({preventScroll:true})})});
 let tax=null;   // the tip under the trip in view: what taxiOf says, and the trip
 const nbKm=s=>s.replace(/(\d) (km|公里)/g,'$1\u00a0$2');
 function taxHTML(tr){tax=null;const x=taxiOf(tv.from,tv.to,alts);if(!x||!tr.legs.some(l=>l.line))return '';tax={...x,tr};
-  const d=detourOf(tr),S=ST[tv.to],P0=tv.pt,to=P0?P0.zh||P0.en:S.kind==='rail'&&!S.term?S.zh+'站':pickupLine(tv.to),round=x.direct||!d.via;
+  const d=detourOf(tr),cab=zoneOf(ST[tv.to])!=='CN',round=x.direct||!d.via;
   const why=round?T`The two stations are only ${x.km} km apart, but the train takes a long way round: about ${d.km} km.`:T`The two stations are only ${x.km} km apart, but no train runs straight between them. You would ride about ${d.km} km, round by ${esc(one(d.via))}.`;
-  return `<div class="tax"><button type="button" class="tb" data-tx aria-haspopup="dialog" aria-expanded="false">${ic('car',24)}<span><b>${T`A taxi is quicker: about ${fmt(x.m)}`}</b>${round?T`Only ${x.km} km away, but the train goes a long way round`:T`Only ${x.km} km away, but no direct train`}</span>${ic('next',20)}</button>
-  <div class="txp" role="dialog" aria-label="${T`Why a taxi?`}" tabindex="-1" hidden><div class="why"><h4>${T`Why a taxi?`}</h4><button type="button" class="x" data-tc aria-label="${T`Close`}">${ic('x',20)}</button><p>${nbKm(why)}</p>
-  <dl><div><dt><u></u>${T`Taxi`}</dt><dd><b>${T`about ${fmt(x.m)}`}</b></dd></div><div class="r"><dt><em>${d.rs.map(l=>`<i style="flex:${Math.max(1,legKm(l)).toFixed(1)};${lcss(LN[l.line].color)}"></i>`).join('')}</em>${d.rs.some(l=>isRail(LN[l.line]))?T`Train`:ZH?'地铁':'Metro'}</dt><dd><b>${fmt(tr.t)}</b>${tr.xf?T`, `+plu(tr.xf,'change').replace(' ','\u00a0'):''}</dd></div></dl></div>
-  <div class="dr"><small>${T`Show the driver: ${esc(P0?P0.en||P0.zh:rname(S))}`}</small><p lang="zh">${zoneOf(S)==='CN'?'请':'請'}到 <b>${esc(to)}</b></p></div><div class="db"><button type="button" class="btn ghost" data-tcp="${esc(to)}">${T`Copy`}</button><a class="btn ghost" href="diditaxi://">${T`Open DiDi 滴滴`}</a></div>
-  <p class="es">${T`The taxi time is an estimate. Traffic can add to it.`}</p></div></div>`}
+  return `<div class="tax"><button type="button" class="tb" data-tx aria-haspopup="dialog" aria-expanded="false">${ic('car',24)}<span><b>${cab?T`A taxi is quicker: about ${fmt(x.m)}`:T`A DiDi is quicker: about ${fmt(x.m)}`}</b>${round?T`Only ${x.km} km away, but the train goes a long way round`:T`Only ${x.km} km away, but no direct train`}</span>${ic('next',20)}</button>
+  <div class="txp" role="dialog" aria-label="${cab?T`Why a taxi?`:T`Why a DiDi?`}" tabindex="-1" hidden><div class="why"><h4>${cab?T`Why a taxi?`:T`Why a DiDi?`}</h4><button type="button" class="x" data-tc aria-label="${T`Close`}">${ic('x',20)}</button><p>${nbKm(why)}</p>
+  <dl><div><dt><u></u>${cab?T`Taxi`:T`DiDi`}</dt><dd><b>${T`about ${fmt(x.m)}`}</b></dd></div><div class="r"><dt><em>${d.rs.map(l=>`<i style="flex:${Math.max(1,legKm(l)).toFixed(1)};${lcss(LN[l.line].color)}"></i>`).join('')}</em>${d.rs.some(l=>isRail(LN[l.line]))?T`Train`:ZH?'地铁':'Metro'}</dt><dd><b>${fmt(tr.t)}</b>${tr.xf?T`, `+plu(tr.xf,'change').replace(' ','\u00a0'):''}</dd></div></dl></div>
+  ${carHTML(tv.to,tv.pt)}
+  <p class="es">${T`The time by car is an estimate. Traffic can add to it.`}</p></div></div>`}
 const stayGet=()=>{try{return (localStorage.getItem('lin-stay')||'').trim()}catch(e){return ''}};
 function staySet(v){v=String(v||'').trim();try{v?localStorage.setItem('lin-stay',v):localStorage.removeItem('lin-stay')}catch(e){}}
 function stretchHTML(id,place){const S=ST[id];if(!S)return '';const cz=CZ[S.city]||'',hit=placeExit(id,place),pk=pickupLine(id,hit&&hit[0]),stay=stayGet();
@@ -1015,18 +1024,18 @@ function placeTax(){const p=taxE(),mp=planE.dataset.mp,low=innerWidth<760&&mp!==
   p.classList.toggle('low',low);p.style.bottom=low?(innerHeight-nav)/z+'px':'';p.style.maxHeight=Math.max(130,nav-top-(low?mp==='off'||mp==='end'?0:130:0))/z+'px';
   if(!low)return go(Math.ceil(r().bottom-nav)>0?Math.ceil(r().bottom-nav):Math.min(0,Math.floor(r().top-top)));
   const y=mp==='behind'?resE.getBoundingClientRect().top:mp==='top'?wrapM.getBoundingClientRect().bottom:null;if(y!==null)go(Math.round(y-r().top))}
+const tipLegs=()=>[...(plan?planLegs():tax.tr.legs).map(l=>({...l,fade:1})),{kind:'taxi',tip:1,from:tv.from,to:tv.to,t:tax.m,q:planAt}];
 function openTax(again){const p=taxE();if(!p||!tax)return;const y=again&&taxY?taxY[0]:scrollY;p.hidden=false;resE.querySelector('[data-tx]').setAttribute('aria-expanded','true');placeTax();taxY=[y,scrollY];p.scrollTop=0;
-  highlight([...(plan?planLegs():tax.tr.legs).map(l=>({...l,fade:1})),{kind:'taxi',tip:1,from:tv.from,to:tv.to,t:tax.m,q:planAt}]);p.focus({preventScroll:true})}
+  highlight(tipLegs());p.focus({preventScroll:true})}
 const noStay=p=>({id:p.id,place:p.place});
 function turnBack(all){const A=pts().filter(p=>p.id),n=A.length-1;newTrip(all?A.reverse():[noStay(A[n]),noStay(A[0])]);scrollTo(0,0);if(!all&&n>1)toast(T`Your ${n} trips are saved under Recent`)}
-document.addEventListener('pointerdown',e=>{if(askOpen()&&!e.target.closest('.askp,[data-ask]'))closeAsk();if(taxOpen()&&!e.target.closest('.txp,[data-tx],#mapwrap,.pop'))closeTax()});
+document.addEventListener('pointerdown',e=>{if(askOpen()&&!e.target.closest('.askp,[data-ask]'))closeAsk();if(taxOpen()&&!e.target.closest('.txp,[data-tx],#mapwrap,.pop,.ovl'))closeTax()});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!e.defaultPrevented&&taxOpen()&&LAYERS.find(l=>l[0]())[0]===taxOpen){e.preventDefault();closeTax(true)}});
-window.addEventListener('resize',()=>{if(taxOpen()&&!isFull()){placeTax();taxY=null}});
+window.addEventListener('resize',()=>requestAnimationFrame(()=>{if(taxOpen()&&!isFull()){placeTax();taxY=null;highlight(tipLegs())}}));
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&askOpen()&&!e.defaultPrevented){e.preventDefault();closeAsk(true)}else if(e.key==='Escape'&&plan&&listOn&&curTab==='route'&&!e.defaultPrevented&&!LAYERS.slice(0,-1).some(l=>l[0]())){e.preventDefault();closeList()}});
 document.getElementById('res').addEventListener('click',e=>{const t=q=>e.target.closest(q);let b;
   if(b=t('[data-row]'))goTrip(+b.dataset.row,true);else if(t('[data-go-trip]'))goTrip(planAt+1,true);else if(t('[data-now]')){doneTo(planAt);store();render(true);foldE.querySelector('[aria-current]')?.focus({preventScroll:true})}else if(t('[data-more]'))addEnd();
-  else if(t('[data-turn]'))turnBack();else if(t('[data-rev]'))turnBack(true);else if(t('[data-ask]')){if(askOpen())closeAsk(true);else openAsk()}else if(t('[data-tx]')){if(taxOpen())closeTax(true);else openTax()}else if(t('[data-tc]'))closeTax(true);
-  else if(b=t('[data-tcp]')){const w=b.dataset.tcp;(async()=>{try{await navigator.clipboard.writeText(w);toast(T`Copied — paste it as the destination in DiDi`)}catch(e){toast(T`Copy didn’t work: press and hold the name to copy it`)}})()}});
+  else if(t('[data-turn]'))turnBack();else if(t('[data-rev]'))turnBack(true);else if(t('[data-ask]')){if(askOpen())closeAsk(true);else openAsk()}else if(t('[data-tx]')){if(taxOpen())closeTax(true);else openTax()}else if(t('[data-tc]'))closeTax(true);});
 document.getElementById('res').addEventListener('change',e=>{if(!e.target.matches('[data-stay]'))return;selStay[FS[planAt+1]]=+e.target.value;store();keepView(()=>render(true));resE.querySelector('[data-stay]')?.focus({preventScroll:true})});
 let lastKey='';
 function render(keepMap){
@@ -1507,7 +1516,7 @@ function placeMap(){place0();const w=wrapM.getBoundingClientRect();btnR=['#mapfu
 function place0(){const s=wideM.matches?'side':easy?(document.body.classList.contains('showmap')?'end':'off'):getSet('map'),mp=s==='behind'&&!alts.length&&!plan?'off':s;
   if(planE.dataset.mp!==mp)planE.dataset.mp=mp;
   if(isFull()){mapPad={top:Math.round(wrapM.querySelector('.maphd').getBoundingClientRect().bottom),bottom:10};return}
-  if(mp!=='behind'){mapCol.style.height='';mapPad={top:mp==='side'?50:0,bottom:0};return}
+  if(mp!=='behind'){mapCol.style.height='';mapPad={top:mp==='side'?50:mp==='top'&&taxOpen()?Math.max(0,Math.round(barEnd()-wrapM.getBoundingClientRect().top)):0,bottom:0};return}
   const p=planE.getBoundingClientRect().top-14,h=Math.round(resE.getBoundingClientRect().top-p)+24;
   mapCol.style.height=h+'px';mapPad={top:Math.round(box(formE).bottom-p),bottom:24};mapCol.style.setProperty('--cov',mapPad.top+'px')}
 function fitBox(r){const W=wrapM.clientWidth,H=wrapM.clientHeight;fitR=r;if(!W||!H){setVB([r[0],r[1],r[2]-r[0],r[3]-r[1]]);was=null;return}
@@ -1887,7 +1896,7 @@ if(navigator.onLine!==false){const old=Object.values(HAVE).filter(p=>{const x=PK
   document.getElementById('stayclear').onclick=()=>{staySet('');si.value='';toast(T`Cleared`);sv()}}
 setTimeout(loadNotices,0);window.addEventListener('online',loadNotices);
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&Date.now()-nLast>60000)loadNotices()});setInterval(loadNotices,30*60000);
-window.LX={taxiOf,places:ids=>{if(ids)newTrip(ids.map(id=>({id})));return pts().filter(p=>p.id).map(p=>p.id)},linkOf,readLink,getPacks,luggageAt,metroSign,stationPop:id=>openStationAction(ST[id]),nextNews:l=>openPage({k:'next',l}),exTxt,fareShort,lite,SETS,getSet,setSet,pick,stepExits,luggageHTML,amapURL,appleURL,pickupLine,stayGet,staySet,stretchHTML,liveNotices,routeTouch,noticesFor,stepNotices,noticeHTML,get NOTES(){return NOTES},search,trip,trips,ST,LN,G,stepsOf,fareText,viaText,D,PLACES,EXITS,placeExit,timeline,svcWarn,HAVE,PKX,IDB,OM};
+window.LX={taxiOf,taxiMin,places:ids=>{if(ids)newTrip(ids.map(id=>({id})));return pts().filter(p=>p.id).map(p=>p.id)},linkOf,readLink,getPacks,luggageAt,metroSign,stationPop:id=>openStationAction(ST[id]),nextNews:l=>openPage({k:'next',l}),exTxt,fareShort,lite,SETS,getSet,setSet,pick,stepExits,luggageHTML,amapURL,appleURL,pickupLine,stayGet,staySet,stretchHTML,liveNotices,routeTouch,noticesFor,stepNotices,noticeHTML,get NOTES(){return NOTES},search,trip,trips,ST,LN,G,stepsOf,fareText,viaText,D,PLACES,EXITS,placeExit,timeline,svcWarn,HAVE,PKX,IDB,OM};
 })();
 </script>
 <div class="updbar" id="updbar" hidden><span>A new version of Lin Express is ready.</span><button type="button" class="btn ln2" id="updnews" hidden>What’s new</button><button type="button" class="btn" id="updgo">Update</button></div>
