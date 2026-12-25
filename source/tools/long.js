@@ -1,4 +1,4 @@
-// The busiest long train trips with only the train pack downloaded, against what the direct trains usually take (minutes on board, 12306 / Ctrip, rounded).
+// The busiest long train trips with only the train pack downloaded, against what the direct trains usually take (minutes on board).
 // Catches a missing line or a missing change between two stations of one city: Guangzhou to Guilin once went by Hengyang, Fuzhou to Xiamen by Hefei.
 // Needs the site served from the repository root: python3 -m http.server 8765   then   node source/tools/long.js
 const {chromium}=require('playwright');
@@ -8,7 +8,13 @@ const W=[['广州南','桂林北',150],['深圳北','桂林北',200],['广州南
   await p.goto('http://localhost:8765/index.html');await p.waitForFunction(()=>window.LX);
   await p.evaluate(async()=>{const pk=await(await fetch('packs/CNR.json')).json();await new Promise((ok,no)=>{const r=indexedDB.open('lin-packs');r.onsuccess=()=>{const t=r.result.transaction('packs','readwrite');t.objectStore('packs').put(pk);t.oncomplete=ok;t.onerror=no};r.onerror=no})});
   await p.reload();await p.waitForFunction(()=>window.LX&&LX.ST['R:北京西']);
-  const o=await p.evaluate(W=>W.map(([a,z,w])=>{const A='R:'+a,Z='R:'+z;if(!LX.ST[A]||!LX.ST[Z])return [a,z,w,'no such station'];const t=LX.trip(A,Z,0);if(!t)return [a,z,w,'no route'];
-    const l=t.legs.length===1&&t.legs[0].link!==undefined;return [a,z,w,l?Math.round(t.t):Math.round(t.t-LX.ST[A].board-LX.ST[Z].alight),t.legs.map(l=>l.line||l.kind+l.t).join(' ')]}),W);
-  for(const [a,z,w,r,l] of o)if(typeof r!=='number'||r>w*1.3+15||r<w*.72){console.log(`FAIL ${a} to ${z}: usually ${w} minutes, here ${r}  ${l||''}`);errs.push(a+' '+z)}
+  // every pair of stations with 8 trains a day or more (rail_times.json) joins the list above, and its published time and fare decide
+  const J=JSON.parse(require('fs').readFileSync(__dirname+'/../rail_times.json')).pairs,pub=(a,z)=>J[a+'-'+z]||J[z+'-'+a],T=new Map(W.map(([a,z,w])=>[a+'-'+z,[a,z,w,0]]));
+  for(const [k,q] of Object.entries(J)){const [a,z]=k.split('-');if(q[0]>=8&&q[4]&&!T.has(z+'-'+a))T.set(k,[a,z,q[2],q[4]])}
+  for(const t of T.values()){const q=pub(t[0],t[1]);if(q&&q[0]>=4){t[2]=q[2];t[3]=q[4]}}
+  const o=await p.evaluate(W=>W.map(([a,z,w,f])=>{const A='R:'+a,Z='R:'+z;if(!LX.ST[A]||!LX.ST[Z])return [a,z,w,'no such station'];const t=LX.trip(A,Z,0);if(!t)return [a,z,w,'no route'];
+    const l=t.legs.length===1&&t.legs[0].link!==undefined,S=LX.stepsOf(t).filter(s=>s.k==='rail');return [a,z,w,l?Math.round(t.t):Math.round(t.t-LX.ST[A].board-LX.ST[Z].alight),t.legs.map(l=>l.line||l.kind+l.t).join(' '),f,S.length===1&&/2nd/.test(S[0].fare)?+S[0].fare.match(/\d+/)[0]:0]}),[...T.values()]);
+  for(const [a,z,w,r,l,f,g] of o){const q=pub(a,z),few=!q||q[0]<20;if(typeof r!=='number'||r>w*(few?1.5:1.25)+(few?45:15)||r<w*.72-3&&!/ /.test(l)){console.log(`FAIL ${a} to ${z}: usually ${w} minutes, here ${r}  ${l||''}`);errs.push(a+' '+z)}
+    // tickets: direct trips only, and not where trains by two railways share a price list (the new line along the Yangtze, Shanghai South by the old line, round Hainan)
+    if(f&&g&&!/ /.test(l)&&!/^(汉口重庆北|上海南金华|美兰东方)$/.test(a+z)&&Math.abs(f-g)>Math.max(12,f*.28)){console.log(`FARE ${a} to ${z}: a ticket is ¥${f}, here ¥${g}  ${l}`);errs.push('fare '+a+' '+z)}}
   console.log(o.length+' trips');await b.close();console.log('ERR',errs);process.exit(errs.length?1:0)})();

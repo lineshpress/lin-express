@@ -395,9 +395,12 @@ const SPEED={GZ3:58,GZ3N:60,GZ14:66,GZ14B:66,GZ21:66,GZ18:110,GZ22:105,SZ11:66,S
 for(const id in LN)if(/^HKLR/.test(id))SPEED[id]=20;
 for(const c in CM)Object.assign(SPEED,CM[c].speed||{});
 const hav=(a,b)=>{const R=6371,t=Math.PI/180,dl=(b[0]-a[0])*t,dn=(b[1]-a[1])*t;const h=Math.sin(dl/2)**2+Math.cos(a[0]*t)*Math.cos(b[0]*t)*Math.sin(dn/2)**2;return 2*R*Math.asin(Math.sqrt(h))};
-const hopT=(l,a,b)=>{if(l.mins)return l.mins;const d=hav(ST[a].ll,ST[b].ll);if(isRail(l))return d*1.15/l.speed*60+1.5;const dd=Math.min(Math.max(d*1.05,0.6),30);return dd/(SPEED[l.id]||(l.kind==='tram'?20:45))*60+0.5};
+// at: minutes from the first stop, as the usual trains run, and yu: the 2nd class fare from there (rail_cn.py); a line without them goes by distance
+const hopT=(l,a,b)=>{if(l.mins)return l.mins;if(l.at)return Math.abs(l.at[l.st.indexOf(a)]-l.at[l.st.indexOf(b)]);const d=hav(ST[a].ll,ST[b].ll);if(isRail(l))return d*1.15/l.speed*60+1.5;const dd=Math.min(Math.max(d*1.05,0.6),30);return dd/(SPEED[l.id]||(l.kind==='tram'?20:45))*60+0.5};
 const WAIT=3.5,XFER=4.5,RAILX=12;
-const waitOf=l=>isRail(l)?l.every/2:2.5;
+const waitOf=l=>isRail(l)?Math.min(l.every/2,45):2.5;
+// ways are compared with the whole wait, so frequent trains win; but a seat is booked, and people leave home for their train: of the wait for the first one, the time shown has 10 minutes at most
+const spareWait=l=>l&&isRail(l)?Math.max(0,waitOf(l)-10):0;
 /* ---------- one graph for every line, train and walking link ---------- */
 const G={adj:{},at:{},ln:{}};
 for(const l of D.lines){const n=l.st.length;
@@ -440,7 +443,7 @@ function trip(a,b,xpen,ban){
   const rides=out.filter(l=>l.line);
   // w: what the ways are compared by, with the 14 minutes that "Fewer changes" adds to every change; t: how long it takes
   const pen=xpen*path.filter(k=>R.pe[k]&&/[xl]/.test(R.pe[k][2])).length;
-  return {t:bt-pen,w:bt,legs:out,xf:Math.max(rides.length-1,0)};
+  return {t:bt-pen-spareWait(LN[(rides.find(l=>isRail(LN[l.line]))||{}).line]),w:bt,legs:out,xf:Math.max(rides.length-1,0)};
 }
 function dirOf(leg){
   const L=LN[leg.line],n=L.st.length,a=leg.idx[0],b=leg.idx[1];
@@ -466,7 +469,8 @@ const fmt=t=>{t=Math.round(t);const h=Math.floor(t/60),m=t%60;return t<60?T`${t}
 const legKm=lg=>{const L=LN[lg.line];let d=0;for(let i=1;i<lg.idx.length;i++)d+=hav(ST[L.st[lg.idx[i-1]]].ll,ST[L.st[lg.idx[i]]].ll)*1.05;return d};
 const mscale=km=>km<=4?2:km<=12?2+Math.ceil((km-4)/4):km<=24?4+Math.ceil((km-12)/6):6+Math.ceil((km-24)/8);
 const FSYS=l=>isRail(l)?(l.mode||'rail'):l.kind==='bus'?'mobus':l.kind==='tram'&&l.city==='HK'?(/^HKLR/.test(l.id)?'HKLR':'HKTR'):l.kind==='tram'?'tram':({GZ:'GZ',FS:'GZ',SZ:'SZ',DG:'DG',HK:'HK',MO:'MO'})[l.city]||l.city;
-const railFare=(lg,raw)=>{const L=LN[lg.line];if(L.fare)return L.fare;const hk=[L.st[lg.idx[0]],L.st[lg.idx[lg.idx.length-1]]].includes('R:香港西九龍');return '¥'+Math.max(10,Math.round(legKm(lg)*1.1*(hk?L.rate:Math.min(L.rate,0.7))/5)*5)+(/^[ZTK]/.test(L.trains)?raw?' (hard seat)':T` (hard seat)`:raw?' (2nd class)':T` (2nd class)`)};
+// tickets to Hong Kong cost more: ¥75 from Shenzhen North, ¥215 from Guangzhou South, ¥1,248 from Beijing West
+const railFare=(lg,raw)=>{const L=LN[lg.line];if(L.fare)return L.fare;const km=legKm(lg)*1.1,yu=L.yu&&Math.abs(L.yu[lg.idx[0]]-L.yu[lg.idx[lg.idx.length-1]]),hk=[L.st[lg.idx[0]],L.st[lg.idx[lg.idx.length-1]]].includes('R:香港西九龍');return '¥'+Math.max(10,Math.round((hk?km*.45+Math.min(km*1.35,150):yu||km*Math.min(L.rate,0.7))/5)*5)+(/^[ZTK]/.test(L.trains)?raw?' (hard seat)':T` (hard seat)`:raw?' (2nd class)':T` (2nd class)`)};
 const MODE={train:{n:T`train`,to:T`Train that stops at · 到`,zh:'火车'},ferry:{n:T`ferry`,to:T`Ferry to · 往`,zh:'船'},bus:{n:T`bridge shuttle bus`,to:T`Shuttle bus to · 往`,zh:'港珠澳大桥穿梭巴士'}};
 const MD=L=>MODE[L.mode||'train'];
 const tierFare=(f,km)=>{for(const [k,y] of f.tiers)if(km<=k)return y;const last=f.tiers.length?f.tiers[f.tiers.length-1][0]:0;return f.top+(f.step?Math.max(0,Math.ceil((km-last)/f.step[0])-1)*f.step[1]:0)};
@@ -631,7 +635,7 @@ const clk=m=>{m=((Math.round(m)%1440)+1440)%1440;return `${String(Math.floor(m/6
 /* when each leg starts, spreading waits and station time over the trip estimate */
 function timeline(tr){const pre=[],post=[];let prevRide=false;
   tr.legs.forEach((l,i)=>{let p=0,q=0;
-    if(l.line){const L=LN[l.line];if(isRail(L)){const a=ST[L.st[l.idx[0]]];p=(a.board||20)+L.every/2;q=ST[L.st[l.idx[l.idx.length-1]]].alight||5}else p=prevRide?4.5:2.5;prevRide=true}
+    if(l.line){const L=LN[l.line];if(isRail(L)){const a=ST[L.st[l.idx[0]]];p=(a.board||20)+waitOf(L);q=ST[L.st[l.idx[l.idx.length-1]]].alight||5}else p=prevRide?4.5:2.5;prevRide=true}
     else prevRide=false;pre.push(p);post.push(q)});
   const rides=tr.legs.reduce((s,l)=>s+l.t,0),extra=pre.reduce((a,b)=>a+b,0)+post.reduce((a,b)=>a+b,0),k=extra>0?Math.max(tr.t-rides,0)/extra:0;
   let t=0;return tr.legs.map((l,i)=>{t+=pre[i]*k;const at=t;t+=l.t;const end=t;t+=post[i]*k;return {leg:l,at,end}})}

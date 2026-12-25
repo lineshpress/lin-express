@@ -126,7 +126,7 @@ for z, r in RL.R.items():
     ST[sid] = dict(id=sid, en=r['en'], zh=z, ll=c, lines=[], city=r['city'], kind='rail', **({'est': True} if not c else {}),
                    **({'big': True} if r['big'] else {}))
 # rail stations whose article had no coordinates: same-name metro station, else approximate values
-RAIL_LL = {'湛江西': [21.205, 110.318], '湛江北': [21.335, 110.355], '茂名': [21.664, 110.918], '茂名南': [21.555, 110.95],
+RAIL_LL = {'五华': [24.0595, 115.6276], '兴宁南': [24.1051, 115.7876], '湛江西': [21.205, 110.318], '湛江北': [21.335, 110.355], '茂名': [21.664, 110.918], '茂名南': [21.555, 110.95],
            '马踏': [21.62, 111.25], '阳西': [21.75, 111.62], '阳江北': [21.98, 111.97], '阳春东': [22.2, 111.83],
            '新兴南': [22.66, 112.23], '佛肇': [22.93, 112.88], '阳江': [21.88, 111.92], '电白': [21.53, 111.02],
            '吴川': [21.45, 110.78], '开平南': [22.32, 112.69], '恩平': [22.18, 112.3], '江门': [22.555, 113.05],
@@ -149,7 +149,8 @@ for s in RL.RAIL:
     for i in ids: ST[i]['lines'].append(s['id'])
     fill_missing(ids)
     LINES.append(dict(id=s['id'], city='R', name=s['name'], color=RAILCOL.get(s['trains'], '#555'), st=ids, kind='rail',
-                      trains=s['trains'], every=s['every'], speed=s['speed'], rate=s['rate'], **({'note': s['note']} if s.get('note') else {})))
+                      trains=s['trains'], every=s['every'], speed=s['speed'], rate=s['rate'],
+                      **RL.RC.table(s, {z: ST['R:' + z]['ll'] for z in s['st']}), **({'note': s['note']} if s.get('note') else {})))
 # ---------- ferries, bridge buses, Macau peninsula bus/taxi ----------
 MODECOL = {'ferry': '#1d6fb8', 'bus': '#c99a00'}
 for sid, (en, zh, city, ll, bd, al) in RL.TERM.items():
@@ -183,6 +184,7 @@ MANUAL = [('R:深圳', 'SZ:罗湖', 4), ('R:深圳机场', 'SZ:机场', 8), ('R:
 for a, b, m in MANUAL:
     if a != b: link(a, b, m, 'rail')
 metro = [s for s in ST.values() if s.get('kind') != 'rail']
+def near(a, b): return a.get('ll') and b.get('ll') and abs(a['ll'][0] - b['ll'][0]) < .006 and abs(a['ll'][1] - b['ll'][1]) < .012      # 660 m or more apart otherwise: not worth measuring
 for r in [s for s in ST.values() if s.get('kind') == 'rail' and not s.get('term')]:
     z = r['zh']
     for s in metro:
@@ -190,13 +192,14 @@ for r in [s for s in ST.values() if s.get('kind') == 'rail' and not s.get('term'
         if s['zh'] in names and hav(r['ll'], s['ll']) < 3:
             link(r['id'], s['id'], 4, 'rail')
     for s in metro:
+        if not near(r, s): continue
         d = hav(r['ll'], s['ll'])
         if d < 0.5 and not (r.get('est') or s.get('est')):
             link(r['id'], s['id'], 3 + d * 1000 / 70, 'rail')
 # short walks between metro / tram stations of different ids (e.g. tram stop next to a metro station)
 for i, a in enumerate(metro):
     for b in metro[i + 1:]:
-        if a['id'] == b['id'] or set(a['lines']) & set(b['lines']) or a.get('est') or b.get('est'): continue
+        if not near(a, b) or a['id'] == b['id'] or set(a['lines']) & set(b['lines']) or a.get('est') or b.get('est'): continue
         d = hav(a['ll'], b['ll'])
         if d < 0.3: link(a['id'], b['id'], 3 + d * 1000 / 70, 'walk')
 

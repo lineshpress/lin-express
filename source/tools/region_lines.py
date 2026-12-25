@@ -109,7 +109,7 @@ for zh, en, c, t, big in [
     ('惠州北', 'Huizhou North', 'HZ', None, False), ('惠州南', 'Huizhou South', 'HZ', None, False),
     ('汕尾', 'Shanwei', 'SW', None, False), ('汕头', 'Shantou', 'ST', None, False), ('汕头南', 'Shantou South', 'ST', None, False),
     ('潮汕', 'Chaoshan', 'CZ', None, True), ('揭阳', 'Jieyang', 'JY', None, False), ('梅州西', 'Meizhou West', 'MZ', None, False),
-    ('河源东', 'Heyuan East', 'HY', None, False), ('阳江', 'Yangjiang', 'YJ', None, False), ('阳江北', 'Yangjiang North', 'YJ', 'Yangjiang North', False),
+    ('河源东', 'Heyuan East', 'HY', None, False), ('五华', 'Wuhua', 'MZ', None, False), ('兴宁南', 'Xingning South', 'MZ', None, False), ('阳江', 'Yangjiang', 'YJ', None, False), ('阳江北', 'Yangjiang North', 'YJ', 'Yangjiang North', False),
     ('茂名', 'Maoming', 'MM', None, False), ('茂名南', 'Maoming South', 'MM', None, False),
     ('湛江西', 'Zhanjiang West', 'ZJ', None, False), ('湛江北', 'Zhanjiang North', 'ZJ', None, False),
     ('云浮东', 'Yunfu East', 'YF', None, False),
@@ -131,26 +131,31 @@ def table(path, start=None, end=None, drop=()):
 svc('XRL', 'Guangzhou–Shenzhen high-speed rail', 'G/D', 6, 190, 0.73,
     ['广州南', '南沙北', '虎门', '光明城', '深圳北'],
     note='The busiest, fastest link: trains roughly every 5–10 minutes from early morning to late evening. Many continue to Futian or Hong Kong West Kowloon.')
-svc('XRLHK', 'High-speed rail to Futian and Hong Kong', 'G', 20, 170, 0.9,
+svc('XRLHK', 'High-speed rail to Futian and Hong Kong', 'G', 10, 170, 0.9,
     ['深圳北', '福田', '香港西九龍'],
     note='Cross-border trains: Hong Kong immigration and customs are both inside West Kowloon station (allow 30–45 minutes there). Passport or Home Return Permit needed.')
 svc('XRLGZHK', 'Guangzhou South – Hong Kong West Kowloon (direct)', 'G', 30, 195, 0.95,
     ['广州南', '虎门', '深圳北', '福田', '香港西九龍'],
-    note='Direct trains between Guangzhou South and Hong Kong (about 50 minutes). Immigration and customs are inside West Kowloon station.')
+    note='Direct trains between Guangzhou South and Hong Kong (about an hour). Immigration and customs are inside West Kowloon station.')
 svc('GSR', 'Guangzhou–Shenzhen railway', 'C/D', 20, 120, 0.54,
-    ['广州东', '东莞', '常平', '樟木头', '深圳'],
-    note='City-centre to city-centre: Guangzhou East to Shenzhen station at Luohu (next to the Luohu border crossing).')
+    ['广州白云', '广州', '广州东', '广州新塘', '东莞', '常平', '樟木头', '深圳'],
+    note='City-centre to city-centre: Guangzhou or Guangzhou East to Shenzhen station at Luohu (next to the Luohu border crossing).')
+svc('GDSB', 'Guangzhou East – Dongguan – Shenzhen North – Hong Kong', 'G/D', 30, 170, 0.6,
+    ['广州东', '广州新塘', '东莞', '东莞南', '深圳北', '福田', '香港西九龍'],
+    note='From Guangzhou East. About one train in three goes on to Hong Kong West Kowloon: passport or permit needed.')
+svc('WUGUANG2', 'Guangzhou – Shaoguan (from Guangzhou station)', 'G', 90, 230, 0.47,
+    ['广州', '广州白云', '广州北', '韶关'])
 svc('SUISHEN', 'Guangzhou–Shenzhen intercity railway (Suishen)', 'C', 30, 120, 0.5,
     [x['zh'] for x in parse2.rows(B + 'rail/Guangzhou–Shenzhen_intercity_railway.wiki', end='深圳机场')],   # 西乡, 宝安, 前海 (at the metro's 前海湾) are to open around the end of 2026, 皇岗口岸 later: add them then
     note='Runs from north-east Guangzhou through Dongguan to Shenzhen Airport (T3).')
-svc('GZZH', 'Guangzhou–Zhuhai intercity railway', 'C', 15, 150, 0.45,
+svc('GZZH', 'Guangzhou–Zhuhai intercity railway', 'C', 15, 150, 0.57,
     ['广州南', '北滘', '顺德', '顺德学院', '容桂', '南头', '小榄', '中山北', '中山', '南朗', '翠亨', '珠海北',   # 碧江 and 东升: no trains since 2020-21
      '唐家湾', '明珠', '前山', '珠海',
      '湾仔北', '十字门', '横琴', '珠海长隆', '三灶东', '珠海机场'],
     note='Many trains run on past Zhuhai station to Hengqin (for Macau) and Zhuhai Airport. Zhuhai station is next to the Gongbei border crossing to Macau.')
-svc('GZJM', 'Guangzhou–Zhuhai intercity railway (Jiangmen branch)', 'C', 30, 150, 0.45,
+svc('GZJM', 'Guangzhou–Zhuhai intercity railway (Jiangmen branch)', 'C', 40, 150, 0.57,
     ['广州南', '顺德', '顺德学院', '容桂', '小榄', '古镇', '江海', '江门东', '礼乐', '新会', '江门'])
-svc('JZR', 'Guangzhou – Jiangmen – Zhanjiang railway', 'D', 60, 170, 0.4,
+svc('JZR', 'Guangzhou – Jiangmen – Zhanjiang railway', 'D', 60, 170, 0.52,
     ['广州南', '顺德', '小榄', '江门', '台山', '开平南', '恩平', '阳江', '阳西', '马踏', '电白', '茂名', '吴川', '湛江西'],
     note='West coast line via Jiangmen, Yangjiang and Maoming.')
 svc('GZHZ', 'Zhaoqing – Foshan – Dongguan – Huizhou intercity railway', 'C', 30, 120, 0.45,
@@ -168,23 +173,29 @@ svc('GZPL', 'Pazhou – Lianhuashan intercity railway', 'C', 30, 120, 0.66, ['�
 svc('WUGUANG', 'Wuhan–Guangzhou high-speed railway (north)', 'G', 15, 230, 0.47,
     ['广州南', '广州北', '清远', '英德西', '韶关', '乐昌东'],
     note='Northbound trains to Shaoguan continue to Changsha, Wuhan and Beijing.')
-svc('GUIGUANG', 'Guiyang–Guangzhou high-speed railway (west)', 'G/D', 30, 200, 0.4,
+svc('GUIGUANG', 'Guiyang–Guangzhou high-speed railway (west)', 'G/D', 15, 200, 0.4,
     ['广州南', '佛山西', '三水南', '肇庆东', '广宁', '怀集'])
-svc('NANGUANG', 'Nanning–Guangzhou high-speed railway (west)', 'D', 30, 200, 0.4,
+svc('NANGUANG', 'Nanning–Guangzhou high-speed railway (west)', 'D', 20, 200, 0.39,
     ['广州南', '佛山西', '三水南', '肇庆东', '云浮东', '南江口', '郁南'])
-svc('GUANGZHAN', 'Guangzhou–Zhanjiang high-speed railway', 'G', 45, 250, 0.47,
-    ['广州', '佛山', '新兴南', '阳春东', '阳江北', '马踏', '茂名南', '吴川', '湛江北'],   # 佛肇 is being built; 阳西 has no trains on this line yet (JZR stops there)
+svc('GUANGZHAN', 'Guangzhou–Zhanjiang high-speed railway', 'G', 45, 250, 0.59,
+    ['广州新塘', '广州', '佛山', '新兴南', '阳春东', '阳江北', '马踏', '茂名南', '吴川', '湛江北'],   # 佛肇 is being built; 阳西 has no trains on this line yet (JZR stops there)
     note='Trains leave from Guangzhou railway station (not Guangzhou South).')
-svc('GUANGSHAN', 'Guangzhou – Shanwei – Shantou high-speed railway', 'G', 60, 230, 0.47,
+svc('GUANGSHAN', 'Guangzhou – Shanwei – Shantou high-speed railway', 'G', 40, 230, 0.58,
     ['广州东', '广州新塘', '增城', '罗浮山', '博罗', '惠州南', '惠东', '汕尾', '陆丰南', '陆丰东', '惠来', '潮南', '汕头南', '汕头'])
-svc('XIASHEN', 'Xiamen–Shenzhen railway (east coast)', 'G/D', 30, 210, 0.42,
+svc('XIASHEN', 'Xiamen–Shenzhen railway (east coast)', 'G/D', 15, 210, 0.42,
     ['深圳北', '深圳坪山', '惠州南', '汕尾', '陆丰', '普宁', '潮阳', '潮汕', '饶平'],
     note='East coast line to Shanwei and the Chaoshan region (Shantou, Chaozhou, Jieyang). Trains continue to Xiamen.')
-svc('GZCS', 'Guangzhou South – Chaoshan (via Shenzhen North)', 'G', 60, 210, 0.45,
+svc('GZCS', 'Guangzhou South – Chaoshan (via Shenzhen North)', 'G', 30, 210, 0.46,
     ['广州南', '虎门', '深圳北', '惠州南', '汕尾', '普宁', '潮汕'])
-svc('GANSHEN', 'Ganzhou–Shenzhen high-speed railway', 'G', 60, 250, 0.47,
+svc('GANSHEN', 'Ganzhou–Shenzhen high-speed railway', 'G', 40, 250, 0.55,
     ['深圳北', '东莞南', '惠州北', '博罗北', '河源东', '河源北', '龙川西'])
-svc('MEISHAN', 'Meizhou–Chaoshan high-speed railway', 'G/D', 90, 200, 0.42,
+svc('MEILONG', 'Shenzhen – Heyuan – Meizhou high-speed railway', 'G', 60, 220, 0.5,
+    ['深圳北', '惠州北', '河源东', '龙川西', '五华', '兴宁南', '梅州西'],
+    note='Shenzhen North to Meizhou West in about 2 hours. Some trains start at Futian or Shenzhen station instead.')
+svc('GZMZ', 'Guangzhou – Heyuan – Meizhou high-speed railway', 'G/D', 40, 220, 0.54,
+    ['广州', '广州东', '广州新塘', '增城', '罗浮山', '惠州北', '河源东', '龙川西', '五华', '兴宁南', '梅州西'],
+    note='Trains to Heyuan and Meizhou leave from Guangzhou station, Guangzhou East or Xintang: check your ticket.')
+svc('MEISHAN', 'Meizhou–Chaoshan high-speed railway', 'G/D', 60, 200, 0.47,
     ['潮汕', '揭阳机场', '揭阳', '丰顺东', '建桥', '畲江北', '梅州西'])
 
 # national high-speed rail between regions (packs/CNR.json): tools/rail_cn.py
@@ -245,11 +256,11 @@ LINKS = [
     ('WH:汉口火车站', 'WH:汉口站北广场', 8, 'walk', 'Line 2 is under the south square of Hankou station, Line 12 under the north square: walk through the station concourse.'),
     ('WH:武昌火车站', 'WH:武昌站东广场', 7, 'walk', 'Lines 4 and 7 are on the west side of Wuchang station, Lines 11 and 12 on the east side.'),
     # no rail link: a taxi (or local bus) to the nearest station, so these lines can still be reached
-    ('R:淮安东', 'HUA:古末口', 18, 'taxi', 'The tram does not reach Huai’an East station: a taxi to Gumokou (古末口) takes about 15 minutes.'),
-    ('TJ:东海路', 'TJ:北塘', 18, 'taxi', 'Line Z4 does not meet the other lines yet: a taxi between Donghai Road (Line 9) and Beitang (北塘) takes about 15 minutes.'),
-    ('NJ:林场', 'NJ:汊河', 22, 'taxi', 'The Ningchu line does not meet the Nanjing Metro: a taxi between Linchang (Line 3) and Chahe (汊河) takes about 20 minutes.'),
-    ('R:贵阳东', 'GY:北京路', 30, 'taxi', 'No metro reaches Guiyang East station: a taxi from Beijing Road (北京路, Lines 1 and 3) takes about 25 minutes.'),
-    ('R:昆山南', 'SUZ:玉山广场', 14, 'taxi', 'Line 11 does not stop at Kunshan South station: a taxi to Yushanguangchang (玉山广场) takes about 10 minutes.'),
+    ('R:淮安东', 'HUA:古末口', 18, 'taxi', 'The tram does not reach Huai’an East station.'),
+    ('TJ:东海路', 'TJ:北塘', 18, 'taxi', 'Line Z4 does not meet the other lines yet.'),
+    ('NJ:林场', 'NJ:汊河', 22, 'taxi', 'The Ningchu line does not meet the Nanjing Metro.'),
+    ('R:贵阳东', 'GY:北京路', 30, 'taxi', 'No metro reaches Guiyang East station.'),
+    ('R:昆山南', 'SUZ:玉山广场', 14, 'taxi', 'Line 11 does not stop at Kunshan South station.'),
     # changing between two big railway stations in one city (works without the city's metro download)
     ('R:长沙南', 'R:长沙', 35, 'xfer', 'Changsha Metro Line 2 runs between the two stations (长沙火车南站 – 长沙火车站), about 20 minutes.'),
     ('R:昆明', 'R:昆明南', 55, 'xfer', 'Kunming Metro Line 1 runs between Kunming station (昆明火车站) and Kunming South (昆明南火车站), about 45 minutes.'),
@@ -274,6 +285,38 @@ LINKS = [
     ('R:北京朝阳', 'R:北京西', 70, 'xfer', 'By subway with changes, or a taxi of about 55 minutes (much longer at rush hour).'),
     ('R:上海', 'R:上海虹桥', 55, 'xfer', 'Shanghai Metro: Line 1 to People’s Square (人民广场), then Line 2 to Hongqiao Railway Station (虹桥火车站), about 45 minutes.'),
     ('R:南京', 'R:南京南', 40, 'xfer', 'Nanjing Metro Line 1 runs between Nanjing station (南京站) and Nanjing South (南京南站), about 30 minutes.'),
+    ('R:天津', 'R:天津西', 30, 'xfer', 'Tianjin Metro: Line 2 to Xinanjiao (西南角), then Line 1, about 20 minutes.'),
+    ('R:天津南', 'R:天津西', 50, 'xfer', 'Tianjin Metro: Line 3 to Hongqi Nanlu (红旗南路), then Line 6, about 40 minutes.'),
+    ('R:北京', 'R:北京南', 30, 'xfer', 'Beijing Subway: Line 2 to Xuanwumen (宣武门), then Line 4, about 20 minutes.'),
+    ('R:北京', 'R:北京西', 38, 'xfer', 'Beijing Subway: Line 2 to Qianmen (前门), Line 8 to Zhushikou (珠市口), then Line 7, about 30 minutes.'),
+    ('R:北京', 'R:北京朝阳', 35, 'xfer', 'Beijing Subway: Line 2 to Dongsi Shitiao (东四十条), then Line 3, about 25 minutes.'),
+    ('R:哈尔滨', 'R:哈尔滨西', 42, 'xfer', 'Harbin Metro: Line 2 to Renmin Guangchang (人民广场), then Line 3, about 35 minutes.'),
+    ('R:成都东', 'R:成都南', 30, 'xfer', 'Chengdu Metro Line 7 runs between the two stations, about 15 minutes.'),
+    ('R:合肥', 'R:合肥南', 32, 'xfer', 'Hefei Metro Line 1 runs between the two stations, about 20 minutes.'),
+    ('R:合肥西', 'R:合肥南', 45, 'xfer', 'Hefei Metro: Line 3, Line 6, then Line 5, about 35 minutes; a taxi takes about 25.'),
+    ('R:济南', 'R:济南西', 35, 'xfer', 'No metro reaches Jinan station yet: a taxi takes about 25 minutes. Some trains stop at both.'),
+    ('R:济南', 'R:济南东', 45, 'xfer', 'No metro reaches Jinan station yet: a taxi takes about 35 minutes.'),
+    ('R:济南东', 'R:济南西', 65, 'xfer', 'Jinan Metro: Line 3 to Bajianpu (八涧堡), Line 2 to Lashan (腊山), then Line 4, about an hour.'),
+    ('R:兰州', 'R:兰州西', 37, 'xfer', 'Lanzhou Metro: Line 2 to Dongfanghong Square (东方红广场), then Line 1, about 25 minutes.'),
+    ('R:南宁', 'R:南宁东', 42, 'xfer', 'Nanning Metro Line 1 runs between the two stations, about 30 minutes.'),
+    ('R:南通', 'R:南通西', 54, 'xfer', 'Nantong Metro: Line 2 to Heping Bridge (和平桥), then Line 1, about 45 minutes.'),
+    ('R:郑州', 'R:郑州东', 34, 'xfer', 'Zhengzhou Metro Line 1 runs between the two stations, about 25 minutes.'),
+    ('R:长春', 'R:长春西', 38, 'xfer', 'Changchun Metro: Line 3 to Jiefang Bridge (解放桥), then Line 2, about 25 minutes.'),
+    ('R:重庆东', 'R:重庆北', 50, 'xfer', 'Chongqing Metro: Line 6 to Wulidian (五里店), then the Loop Line, about 40 minutes.'),
+    ('R:重庆东', 'R:重庆西', 66, 'xfer', 'Chongqing Metro: Line 6 to Shangxinjie (上新街), then the Loop Line, about 55 minutes.'),
+    ('R:西安东', 'R:西安北', 62, 'xfer', 'Xi’an Metro: Line 5 to Nanshaomen (南稍门), then Line 2, about 55 minutes. Some trains stop at both.'),
+    ('R:南昌东', 'R:南昌西', 66, 'xfer', 'Nanchang Metro Line 2 runs between the two stations, about an hour; a taxi takes about 40 minutes.'),
+    ('R:上海南', 'R:上海虹桥', 45, 'xfer', ''),
+    ('R:上海南', 'R:上海', 40, 'xfer', ''),
+    ('R:厦门', 'R:厦门北', 50, 'xfer', ''),
+    ('R:宜昌东', 'R:宜昌北', 30, 'xfer', 'No metro runs between the two stations: a taxi takes about 20 minutes.'),
+    ('R:潍坊', 'R:潍坊北', 35, 'xfer', 'No metro runs between the two stations: a taxi takes about 25 minutes.'),
+    ('R:赣州', 'R:赣州西', 32, 'xfer', 'No metro runs between the two stations: a taxi takes about 25 minutes.'),
+    ('R:湖州', 'R:湖州东', 35, 'xfer', 'No metro runs between the two stations: a taxi takes about 25 minutes.'),
+    ('R:扬州', 'R:扬州东', 38, 'xfer', 'No metro runs between the two stations: a taxi takes about 30 minutes.'),
+    ('R:台州', 'R:台州西', 30, 'xfer', 'No metro runs between the two stations: a taxi takes about 20 minutes.'),
+    ('R:桂林', 'R:桂林西', 30, 'xfer', 'No metro runs between the two stations: a taxi takes about 20 minutes.'),
+    ('R:苏州', 'R:苏州南', 60, 'xfer', 'A taxi between the two stations takes about 50 minutes.'),
     ('R:苏州', 'R:苏州北', 30, 'xfer', 'Suzhou Metro Line 2 runs between Suzhou station (苏州火车站) and Suzhou North (苏州北站), about 20 minutes.'),
     ('GZ:地铁香雪站', 'GZ:香雪', 6, 'walk', 'Huangpu trams: the Metro Xiangxue stop is beside Line 6’s Xiangxue station.'),
     # stations with another name that people change between on foot, too far apart for the 300 m rule in build_region.py
@@ -289,6 +332,7 @@ LINKS = [
     ('WH:武汉火车站', 'WH:武汉站西广场', 8, 'walk', 'Wuhan station: Line 4 is underneath the station, Line 19 under the west square.'),
     ('JN:济南西站', 'JN:济南西站西广场', 9, 'walk', 'Jinan West station: Line 1 is on the east side, Line 4 under the west square. Walk through the station.'),
     ('R:大石东', 'GZ:大石', 6, 'rail', ''),
+    ('R:济南', 'JN:济南站北', 14, 'rail', 'Line 2’s Jinanzhan Bei station (济南站北) is about 1 km from Jinan railway station, on its north side: about 12 minutes on foot, or a short taxi ride.'),
     ('R:番禺', 'GZ:广州南站', 10, 'rail', 'Panyu intercity station is beside Guangzhou South station: follow the signs.'),
     ('WH:光谷四路', 'WH:高新大道', 8, 'walk', 'Optics Valley Sky Train: Gaoxin Avenue station is a short walk from Line 11’s Guanggu 4th Road station.'),
     ('WH:武汉站西广场', 'WH:武汉站东广场', 10, 'walk', 'Wuhan station: Line 5 is under the east square, Line 19 under the west square, Line 4 underneath the station.'),
