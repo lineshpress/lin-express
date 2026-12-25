@@ -1,0 +1,11 @@
+{"for": "1.1",
+ "title": ["What Lin Express can do", "Lin Express 能做什么"],
+ "h": ["Six things worth knowing", "六个好用的功能"],
+ "p": ["Planning a trip works without internet.", "规划行程不需要上网。"],
+ "cards": [
+  {"pic": "guide", "h": ["Follow a trip step by step", "一步一步跟着走"], "p": ["Tap “Start guide” under a trip. Each card shows which train to take, where to get off, and how to tell you’re on the right one.", "在行程下方点“开始引导”。每张卡片都会告诉你坐哪趟车、在哪站下，以及怎么确认没坐错。"], "go": "guide", "b": ["Open the guide", "打开引导"]},
+  {"pic": "staff", "h": ["Ask for help in Chinese", "用中文问路"], "p": ["“Show to staff” fills the screen with your question in Chinese, so anyone at the station can point the way.", "点“给工作人员看”，整个屏幕会显示中文问题，车站里的人一看就能给你指路。"], "go": "staff", "b": ["Show the card", "显示卡片"]},
+  {"pic": "stops", "h": ["Visit several places in one day", "一天去几个地方"], "p": ["Tap + next to From and To to add a stop. At the end of the trip, the app can plan the way back too.", "点起点和终点旁边的“+”，就能加途经点。在行程末尾，还可以规划返程。"], "go": "plus", "b": ["Add a stop", "添加途经点"]},
+  {"pic": "didi", "h": ["See when a car is quicker", "什么时候打车更快"], "p": ["If the train goes a long way round, a line under the trip tells you. Tap it to copy the station’s name into DiDi.", "如果火车要绕很远，行程下方会有提示。点开就能复制站名，粘贴到滴滴里。"]},
+  {"pic": "link", "h": ["Send your trip to a friend", "把行程发给朋友"], "p": ["The share button under a trip sends a link that opens the same trip. The steps are written out too.", "点行程下方的分享按钮，对方打开链接就能看到同一个行程，步骤也会写成文字。"]},
+  {"pic": "sos", "h": ["Emergency numbers in Help", "帮助里有紧急电话"], "p": ["Police, ambulance and fire, one tap away. They work without internet.", "报警、急救和火警，点一下就能拨打，不需要上网。"], "go": "help", "b": ["See the numbers", "查看电话"]}]}

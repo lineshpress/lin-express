@@ -15,6 +15,13 @@ bad(lambda x: x[0]['title'].__setitem__(1, 'Six themes'), 'Chinese'); bad(lambda
 bad(lambda x: x[0]['cards'][0].update(go='nowhere'), 'go'); bad(lambda x: x[0]['cards'][0].update(pic='nothing'), 'picture')
 bad(lambda x: x[0]['items'].append(['odd', ['a', '甲']]), 'tag')
 assert news.key('1.10') > news.key('1.9.9') > news.key('1.9') > news.key('0')
+# the page for people who are new to the app (first.json) is looked at with every big update
+F = news.first(); B = next(r['v'] for r in news.load() if r.get('big')); assert news.check_first(F, B) == [], news.check_first(F, B)
+def badf(change, word):
+    x = copy.deepcopy(F); change(x); e = news.check_first(x, B); assert any(word in s for s in e), (word, e)
+badf(lambda x: x.update({'for': '0.9'}), 'first.json'); badf(lambda x: x['cards'][0]['p'].pop(), 'Chinese'); badf(lambda x: x['cards'][0].update(pic='nothing'), 'picture')
+badf(lambda x: x['cards'][0].update(go='nowhere'), 'go'); badf(lambda x: x.update(cards=x['cards'] * 2), 'cards')
+assert set(c['pic'] for c in F['cards']) <= set(news.bundle()['pics'])
 # ship: a changed app needs a new name (against the real list, whatever is on top)
 R = news.load()
 d = tempfile.mkdtemp(); live, sw, here = (os.path.join(d, n) for n in ('news.json', 'live-sw.js', 'sw.js'))

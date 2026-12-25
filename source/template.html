@@ -110,7 +110,7 @@ LXSCENE();q('meta[name=theme-color]').content=getComputedStyle(h).getPropertyVal
 </section>
 
 <section id="help" hidden>
-  <div id="hmenu"><h2>Help</h2><p class="lead">Tap a topic.</p><div class="sos"><h3>Emergency</h3><div class="r"><a href="tel:110">Police<b>110</b></a><a href="tel:120">Ambulance<b>120</b></a><a href="tel:119">Fire<b>119</b></a></div><p>Hong Kong and Macau: <a href="tel:999">999</a> for all three.</p></div><div class="hmenu"><button type="button" data-h="pay"><span class="ic" data-ic="pay"></span><b>Paying</b><span class="d">Ride codes, cards and train tickets for each city</span></button><button type="button" data-h="find"><span class="ic" data-ic="pin"></span><b>Finding a station</b><span class="d">Amap, Baidu and AI tips for any address</span></button><button type="button" data-h="ask"><span class="ic" data-ic="ask"></span><b>Ask for help</b><span class="d">A card in Chinese to show station staff</span></button><button type="button" data-h="signs"><span class="ic" aria-hidden="true"><b>出</b></span><b>Signs & words</b><span class="d">The Chinese you will see in stations</span></button><button type="button" data-h="dl"><span class="ic" data-ic="dl"></span><b>Downloads</b><span class="d">More cities and trains between regions</span></button><button type="button" data-h="offline"><span class="ic" data-ic="wifi"></span><b>Offline, install & updates</b><span class="d">Save the app to your phone, check for a new version</span></button><button type="button" data-np="all"><span class="ic" data-ic="news"></span><b>What’s new</b><span class="d">Every update, newest first</span></button><button type="button" data-np="fb"><span class="ic" data-ic="say"></span><b>Send feedback</b><span class="d">A problem or an idea, sent from your own chat app</span></button><button type="button" data-h="look"><span class="ic" data-ic="look"></span><b>Appearance</b><span class="d">Text size, themes, light or dark, corners, map, start-up animation</span></button><button type="button" data-h="gaps"><span class="ic" data-ic="miss"></span><b>What’s missing</b><span class="d">Lines and services not in the app yet</span></button><button type="button" data-h="stay"><span class="ic" data-ic="bed"></span><b>Where I'm staying</b><span class="d">A hotel, hostel, flat or friend's place for the last stretch</span></button><button type="button" data-h="notices"><span class="ic" data-ic="bell"></span><b>Service notices</b><span class="d">Closures, new stations and holiday hours</span></button><button type="button" data-h="about"><span class="ic" data-ic="info"></span><b>About & sources</b><span class="d">Data, maps and credits</span></button></div></div>
+  <div id="hmenu"><h2>Help</h2><p class="lead">Tap a topic.</p><div class="sos"><h3>Emergency</h3><div class="r"><a href="tel:110">Police<b>110</b></a><a href="tel:120">Ambulance<b>120</b></a><a href="tel:119">Fire<b>119</b></a></div><p>Hong Kong and Macau: <a href="tel:999">999</a> for all three.</p></div><div class="hmenu"><button type="button" data-np="first"><span class="ic" data-ic="star"></span><b>New here?</b><span class="d">Six things the app can do</span></button><button type="button" data-h="pay"><span class="ic" data-ic="pay"></span><b>Paying</b><span class="d">Ride codes, cards and train tickets for each city</span></button><button type="button" data-h="find"><span class="ic" data-ic="pin"></span><b>Finding a station</b><span class="d">Amap, Baidu and AI tips for any address</span></button><button type="button" data-h="ask"><span class="ic" data-ic="ask"></span><b>Ask for help</b><span class="d">A card in Chinese to show station staff</span></button><button type="button" data-h="signs"><span class="ic" aria-hidden="true"><b>出</b></span><b>Signs & words</b><span class="d">The Chinese you will see in stations</span></button><button type="button" data-h="dl"><span class="ic" data-ic="dl"></span><b>Downloads</b><span class="d">More cities and trains between regions</span></button><button type="button" data-h="offline"><span class="ic" data-ic="wifi"></span><b>Offline, install & updates</b><span class="d">Save the app to your phone, check for a new version</span></button><button type="button" data-np="all"><span class="ic" data-ic="news"></span><b>What’s new</b><span class="d">Every update, newest first</span></button><button type="button" data-np="fb"><span class="ic" data-ic="say"></span><b>Send feedback</b><span class="d">A problem or an idea, sent by email</span></button><button type="button" data-h="look"><span class="ic" data-ic="look"></span><b>Appearance</b><span class="d">Text size, themes, light or dark, corners, map, start-up animation</span></button><button type="button" data-h="gaps"><span class="ic" data-ic="miss"></span><b>What’s missing</b><span class="d">Lines and services not in the app yet</span></button><button type="button" data-h="stay"><span class="ic" data-ic="bed"></span><b>Where I'm staying</b><span class="d">A hotel, hostel, flat or friend's place for the last stretch</span></button><button type="button" data-h="notices"><span class="ic" data-ic="bell"></span><b>Service notices</b><span class="d">Closures, new stations and holiday hours</span></button><button type="button" data-h="about"><span class="ic" data-ic="info"></span><b>About & sources</b><span class="d">Data, maps and credits</span></button></div></div>
   <div class="hsec" id="h-pay" hidden><button type="button" class="hback">← Help</button>
   <h2>Paying for the metro, trains and ferries</h2>
   <p class="lead">Each city has its own system. Set up Alipay or WeChat Pay with your bank card before you travel: the mainland ride codes live inside them.</p>
@@ -1387,7 +1387,7 @@ function openSetup(){const h=document.documentElement,el=document.getElementById
   h.dataset.setup='1';el.scrollTop=0;
   el.querySelector('#sugo').onclick=async()=>{try{localStorage.setItem('lin-setup','1')}catch(e){}
     const ids=pickedRegions(el.querySelector('#suregions')),go=el.querySelector('#sugo');if(ids.length){go.disabled=true;go.textContent=T`Downloading…`;if(await getPacks(ids,{},el.querySelector('#sust')))return;go.disabled=false;go.textContent=T`Start using Lin Express`;toast(T`Download failed: add regions later in Help → Downloads`)}
-    if(!h.dataset.setup)return;closeSetup();window.scrollTo(0,0);
+    if(!h.dataset.setup)return;closeSetup();hiCard();window.scrollTo(0,0);
     const k=curIntro(),rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;if(k!=='none'&&!rm&&window.LXintro)window.LXintro(k)}}
 let suAgain=false;   // opened again from Help: Back closes it. The first time Back leaves the app
 function closeSetup(){suAgain=false;delete document.documentElement.dataset.setup;document.getElementById('setup').innerHTML=''}
@@ -1426,7 +1426,11 @@ function readLink(h){try{h=decodeURIComponent(h)}catch(e){}const q=(h.match(/^[\
     for(const p of c==='R'?['CNR',...Object.keys(PKX.cities)]:[c]){if(HAVE[p]||!PKX.cities[p]&&!PKX.rail[p])continue;
       for(const x of String((PKX.names||{})[p]||'').split('|')){const [en,zh]=x.split('~'),e=c==='R'?en.replace(/ railway station$/,''):en;if(e&&nameL(e)===n)return {miss:p,en,zh}}}
     return null});return out.every(Boolean)?out:null}
-const sharedE=document.getElementById('shared');let sharedK='';
+const sharedE=document.getElementById('shared');let sharedK='',sharedR='';   // sharedR: also under Recent
+// new to the app: the way to "New here?" is in this card, and gone once they have looked. The card itself comes after the set-up
+function drawShared(){if(!sharedK)return;const n=isNew(),hi=n&&hiNew();
+  sharedE.innerHTML=`<div><b>${T`A friend shared this trip`}</b>${n?`<p>${hi?T`New here? Lin Express shows you the way in the metro, even with no signal.`:T`Lin Express shows you the way in the metro, even with no signal.`}</p>`:sharedR}</div><button type="button" class="x" aria-label="${T`Close`}">${ic('x',20)}</button>${n?`<div class="r">${hi?`<button type="button" class="btn" data-first>${T`See what it can do`}</button>`:''}<button type="button" class="btn${hi?' ghost':''}" data-su>${T`Set up the app`}</button></div>`:''}`;
+  sharedE.hidden=false;sharedE.querySelector('.x').onclick=hideShared;const on=(q,f)=>{const b=sharedE.querySelector(q);if(b)b.onclick=f};on('[data-first]',()=>NGO.first());on('[data-su]',()=>{hideShared();suAgain=true;openSetup()})}
 function hideShared(){sharedE.hidden=true;sharedE.innerHTML='';sharedK=''}
 const isNew=()=>{try{return !localStorage.getItem('lin-setup')&&localStorage.getItem('lin-lang')!==null}catch(e){return false}};   // nothing can be kept on this phone: no set-up either
 function openLink(h){const q=readLink(h);ovlBack=null;history.replaceState(null,'',location.pathname+location.search);if(hE.dataset.setup)closeSetup();for(let i=0;i<12&&anyOpen();i++)LAYERS.find(l=>l[0]())[1]();
@@ -1434,8 +1438,7 @@ function openLink(h){const q=readLink(h);ovlBack=null;history.replaceState(null,
   if(q.some(x=>x.miss))return linkGet(q,h);
   const was=pts().filter(p=>p.id).map(p=>p.id).join('>'),now=q.map(x=>x.id).join('>');if(was===now){again();if(!isNew())return}   // the same link again: the day goes on where it was
   else newTrip(q.map(x=>({id:x.id})));sharedK=now;
-  sharedE.innerHTML=`<div><b>${T`A friend shared this trip`}</b>${isNew()?`<p>${T`Lin Express shows you the way in the metro, even with no signal.`}</p><button type="button" class="btn" data-su>${T`Set up the app`}</button>`:was!==now&&recent.some(r=>keyR(r)===was)?`<p>${T`Your own last trip is still under Recent.`}</p>`:''}</div><button type="button" class="x" aria-label="${T`Close`}">${ic('x',20)}</button>`;
-  sharedE.hidden=false;sharedE.querySelector('.x').onclick=hideShared;const s=sharedE.querySelector('[data-su]');if(s)s.onclick=()=>{hideShared();suAgain=true;openSetup()}}
+  sharedR=was!==now&&recent.some(r=>keyR(r)===was)?`<p>${T`Your own last trip is still under Recent.`}</p>`:'';drawShared()}
 // the trip is in a city that isn't downloaded: say so, name the trip, and open it after the download
 function linkGet(q,h){const o=document.getElementById('ovl'),R0=PKX.rail.CNR,need=[...new Set(q.map(x=>x.miss).filter(Boolean))],cs=[...new Set(q.map(x=>x.miss||ST[x.id].city))],m=PKX.cities[need[0]];
   if(R0&&!HAVE.CNR&&!need.includes('CNR')&&cs.length>1&&need.some(c=>(R0.cities||[]).includes(c)))need.push('CNR');
@@ -1771,7 +1774,7 @@ const NEWS=JSON.parse(document.getElementById('newsd').textContent),NL=NEWS.list
   NTAG={new:T`New`,better:T`Better`,fixed:T`Fixed`,maps:T`Maps`},
   nitems=a=>a&&a.length?`<ul class="fx">${a.map(([k,x])=>`<li><em>${NTAG[k]||NTAG.new}</em><span>${nx2(x)}</span></li>`).join('')}</ul>`:'',
   nhead=r=>`<div class="nsg"><span class="vb">${esc(r.v)}</span><div><small>${r.title?`Beta ${esc(r.v)} · `:''}${esc(nday(r.date))}</small><b>${r.title?nx2(r.title):'Beta '+esc(r.v)}</b></div></div>`,
-  npic=k=>(NEWS.pics[k]||'').replace(/\[\[(\w+)\]\]/g,(_,x)=>LXART(x)).replace(/\{\{(.*?)\|(.*?)\}\}/g,(_,a,b)=>ZH?b:a),
+  npic=k=>(NEWS.pics[k]||'').replace(/\[\[(\w+)\]\]/g,(_,x)=>LXART(x)).replace(/\(\((\w+)\)\)/g,(_,x)=>ic(x,22)).replace(/\{\{(.*?)\|(.*?)\}\}/g,(_,a,b)=>ZH?b:a),
   // plain: the list of a newer version, shown before updating: only its words, this version may not have the rest
   ncards=(r,plain)=>(r.cards||[]).map(c=>`<div class="cd">${plain?'':`<div class="pc" aria-hidden="true">${npic(c.pic)}</div>`}<div class="ct2"><h3>${nx2(c.h)}</h3><p>${nx2(c.p)}</p>${plain||!c.go?'':`<button type="button" class="btn go" data-go="${c.go}">${nx2(c.b)}</button>`}</div></div>`).join('')+(r.items&&r.items.length?(r.cards?`<h4>${T`Also in this update`}</h4>`:'')+nitems(r.items):'');
 let nst=[],nfrom=null;
@@ -1780,15 +1783,18 @@ const NVIEW={
   rel:v=>nbar(T`What’s new`)+`<div class="in">${nhead(v.r)}${ncards(v.r)}<div class="ft">${nst.some(x=>x.k==='all')?'':`<button type="button" class="btn ghost" data-go="all">${T`All updates`}</button>`}<button type="button" class="btn ghost" data-go="fb">${T`Send feedback`}</button></div></div>`,
   next:v=>nbar(T`What’s new`)+`<div class="in">${v.l.map(r=>nhead(r)+ncards(r,true)).join('')}<div class="ft"><button type="button" class="btn go" data-upd>${T`Update`}</button></div></div>`,
   all:()=>nbar(T`All updates`)+`<div class="in"><ol class="ln">${NL.map(r=>r.v?`<li class="${r.big?'':'s'}"><b>Beta ${esc(r.v)}</b><small>${esc(nday(r.date))}</small>${r.big?`<p>${nx2(r.title)}</p><button type="button" class="btn ghost" data-rel="${esc(r.v)}">${T`See what’s new`}</button>`:nitems(r.items)}</li>`:`<li><b>${nx2(r.title)}</b><small>${nx2(r.when)}</small><p>${nx2(r.p)}</p></li>`).join('')}</ol><div class="ft"><button type="button" class="btn ghost" data-go="fb">${T`Send feedback`}</button></div></div>`,
+  first:()=>{const F=NEWS.first;return nbar(nx2(F.title))+`<div class="in"><div class="nsg"><span class="bars" aria-hidden="true">${[1,2,3,4].map(i=>`<i style="background:var(--lg${i})"></i>`).join('')}</span><div><b>${nx2(F.h)}</b><small>${nx2(F.p)}</small></div></div>${ncards(F)}<p class="bye">${T`You can open this page again from Help.`}</p><div class="ft"><button type="button" class="btn go" data-go="route">${sharedK?T`Back to the trip`:T`Plan a trip`}</button></div></div>`},
   fb:()=>nbar(T`Send feedback`)+fbHTML()};
 function drawPage(){const v=nst[nst.length-1];npage.innerHTML=NVIEW[v.k](v);npage.hidden=false;npage.scrollTop=v.y||0;if(v.k==='fb')fbMsg();
   (v.f&&npage.querySelector(v.f)||npage).focus({preventScroll:true})}
 function openPage(v){if(!nst.length){nfrom=document.activeElement;hE.classList.add('lock')}else{const o=nst[nst.length-1],a=document.activeElement;o.y=npage.scrollTop;o.f=a.dataset&&a.dataset.rel?`[data-rel="${a.dataset.rel}"]`:a.dataset&&a.dataset.go?`[data-go="${a.dataset.go}"]`:''}
-  nst.push(v);if(v.k!=='next'&&v.k!=='fb')newsSeen();drawPage()}
+  nst.push(v);if(v.k==='first')hiSeen();else if(v.k!=='next'&&v.k!=='fb')newsSeen();drawPage()}
 function closePage(){nst=[];npage.hidden=true;npage.innerHTML='';hE.classList.remove('lock');const f=nfrom;(f&&f.isConnected&&f!==document.body&&f.offsetParent?f:document.getElementById('gear')).focus({preventScroll:true})}
 function backPage(){nst.pop();if(nst.length)drawPage();else closePage()}
 const NGO={all:()=>openPage({k:'all'}),fb:()=>openFb(),themes:()=>{closePage();openSettings();openThemes()},settings:()=>{closePage();openSettings()}};
 for(const t of tabs)NGO[t]=()=>{closePage();switchTab(t);scrollTo(0,0)};
+Object.assign(NGO,{first:()=>openPage({k:'first'}),plus:()=>{NGO.route();addStop()},guide:()=>{NGO.route();const b=document.querySelector('#res [data-guide]');if(b)b.click();else toast(T`Choose From and To first`)},
+  staff:()=>{const y=npage.scrollTop;if(!ST[tv.to]){NGO.route();toast(T`First choose a destination in the Route planner.`);return}closePage();staffCard(null);ovlBack=()=>openPage({k:'first',y})}});   // Back closes the card, then the page
 npage.addEventListener('click',e=>{const t=s=>e.target.closest(s);let x;if(t('[data-back]'))backPage();else if(t('[data-x]')){restGear();closePage()}else if(x=t('[data-go]'))NGO[x.dataset.go]&&NGO[x.dataset.go]();
   else if(x=t('[data-rel]')){const r=NL.find(r=>r.v===x.dataset.rel);if(r)openPage({k:'rel',r})}else if(t('[data-upd]')){closePage();document.getElementById('updgo').click()}});
 stay(npage,backPage);
@@ -1800,7 +1806,13 @@ function newsPop(l){nfrom=document.activeElement;nline.hidden=true;npop.innerHTM
 function closeNewsPop(){npop.hidden=true;npop.innerHTML='';closePage()}
 npop.addEventListener('click',e=>{if(e.target===npop||e.target.closest('[data-x]'))closeNewsPop();else if(e.target.closest('[data-all]')){closeNewsPop();NGO.all()}});stay(npop,closeNewsPop);
 // what this phone has seen: lin-news = the last version, 0 = used the app before versions had names, off = never tell (tests)
-function newsSeen(){ncard.hidden=true;try{if(localStorage.getItem('lin-news')!=='off')localStorage.setItem('lin-news',NL[0].v)}catch(e){}}
+function newsSeen(){if(!ncard.dataset.hi)ncard.hidden=true;try{if(localStorage.getItem('lin-news')!=='off')localStorage.setItem('lin-news',NL[0].v)}catch(e){}}
+// new to the app: the card "New here?". lin-hi: 1 = not looked at, 0 = opened or closed, nothing = used the app before there was one, or nothing can be kept
+const hiNew=()=>{try{return localStorage.getItem('lin-hi')==='1'}catch(e){return false}};
+function hiCard(){if(!hiNew()||isNew()||!ncard.hidden)return;ncard.innerHTML=`<button type="button" class="go"><b>${T`New here?`}</b><small>${T`See what Lin Express can do`}</small></button><button type="button" class="x" aria-label="${T`Close`}">${ic('x',20)}</button>`;
+  ncard.dataset.hi='1';ncard.hidden=false;ncard.querySelector('.go').onclick=NGO.first;ncard.querySelector('.x').onclick=()=>{hiSeen();document.getElementById('gear').focus({preventScroll:true})}}
+function hiSeen(){if(!hiNew())return;try{localStorage.setItem('lin-hi','0')}catch(e){}if(ncard.dataset.hi){delete ncard.dataset.hi;ncard.hidden=true}drawShared()}
+try{if(isNew()&&localStorage.getItem('lin-hi')===null)localStorage.setItem('lin-hi','1')}catch(e){}
 function newsStart(){let saw,go;try{saw=localStorage.getItem('lin-news');go=sessionStorage.getItem('lin-upgo')==='1';
     if(!localStorage.getItem('lin-setup')){newsSeen();return}                       // new to the app: nothing is new
     if(saw===null){go=go||!!window.LXSKIP;saw='0';localStorage.setItem('lin-news',saw);if(localStorage.getItem('lin-news')!==saw)return}
@@ -1888,7 +1900,7 @@ const h0=location.hash.slice(1);if(tabs.includes(h0))switchTab(h0);else if(isLin
      g=pv?document.querySelector(`.dlpv[data-g="${pv}"]`):id?document.querySelector(`[data-rm="${id}"],[data-dl="${id}"]`):null;
      if(g){if(g.matches('details'))g.open=true;g.scrollIntoView({block:'center'})}}}}
 delete document.documentElement.dataset.resume;
-newsStart();
+newsStart();hiCard();
 if(MIG)setTimeout(()=>toast(T`Wuhan is now a separate download: it was added for you`),600);
 for(const p of Object.values(HAVE))if(NOMAP&&(p.mapBlob||p.preBlob)){delete p.mapBlob;delete p.preBlob;IDB.put(p).catch(()=>{})}
 if(navigator.onLine!==false){const old=Object.values(HAVE).filter(p=>{const x=PKX.cities[p.id]||PKX.rail[p.id];return x&&(x.v!==p.v||(!NOMAP&&x.map&&(!p.mapBlob||(x.pre&&!p.preBlob))))});

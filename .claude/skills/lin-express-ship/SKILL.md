@@ -10,6 +10,7 @@ both show it. This skill does the whole release with one script and one artifact
 
 ## 0. Name it
 
+A big update (X.Y) also needs a look at `source/first.json`, the page for new people: the build stops until its `for` names that update.
 Every release that changes the app needs an entry on top of `source/news.json` (names and rules: the handbook's "Update names"; format: `source/tools/news.py`):
 something new to try = the next `X.Y` with `"big": true`, a title and cards; fixes, new data and small improvements = `X.Y.Z` with one line each
 (`new`, `better`, `fixed`, `maps`). English and Chinese, in words a friend understands, the date of the release. `ship.sh --push` refuses without it.

@@ -1,4 +1,8 @@
 [
+ {"v": "1.1.2", "date": "2026-12-25", "items": [
+   ["new", ["Help has a new page, “New here?”: six things the app can do, with pictures.", "帮助里新增“第一次用？”页面，用图片介绍六个好用的功能。"]],
+   ["better", ["People who are new to the app are offered that page, also when they arrive through a trip link you sent.", "第一次使用的朋友会看到这一页的入口，从你分享的行程链接打开时也一样。"]],
+   ["fixed", ["Help now says that feedback goes by email.", "帮助里现在写明，反馈通过电子邮件发送。"]]]},
  {"v": "1.1.1", "date": "2026-12-25", "items": [
    ["new", ["Two stations close together, but the train goes a long way round? A line under the trip says a DiDi is quicker. Tap it to see why.", "两站很近，但坐火车要绕远路时，行程下方会提示打车更快，点开可以看原因。"]],
    ["better", ["Where a trip needs a car, copy the station’s name for DiDi, open it in Amap, or show it to a taxi driver.", "行程中需要打车时，可以复制站名粘贴到滴滴、在高德中打开，或给出租车司机看。"]],

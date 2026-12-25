@@ -162,8 +162,11 @@ One look, the owner's pick after an eye test and samples: a station sign. The de
 - `source/news.json` is the list of releases, newest first, English and Chinese side by side; `source/tools/news.py` explains the format, checks it, and holds the
   pictures of the cards (`PICS`). `build.py` puts it in the page and writes `/news.json`, which the version *before* reads from the waiting version's cache to
   say "Beta 1.1 is ready · What's new". An old app shows only its words, so nothing new in `PICS` or the CSS can break it; don't rename the fields.
-- What a phone has seen: `lin-news` (last version; `0` = used the app before names; `off` = tests). `lin-upgo` (session) = tapped Update. New to the app: nothing shows.
-- The other suites set `lin-news` to `off` or go through the first-time set-up (where nothing shows), so a new entry never moves what they measure. `news.js` uses a list of its own, except for the text of Beta 1.0.
+- What a phone has seen: `lin-news` (last version; `0` = used the app before names; `off` = tests). `lin-upgo` (session) = tapped Update. New to the app: no news, but the card "New here?" (next point).
+- **"New here?"** (`source/first.json`): what the app can do, for people who are new to it: a card after the set-up, inside the card of a trip a friend sent when that is the first visit, and the first tile in Help. `lin-hi`: `1` = not looked at,
+  `0` = opened or closed, nothing = used the app before there was one. **Every big update (X.Y) needs a look at this page:** `news.py` stops the build until `for` names it. Swap a card rather than add one (4 to 7). Why it is like this: `docs/superpowers/specs/2026-12-25-new-here-design.md`.
+- Pressing Back in a test is `keyboard.press('Escape')` (it closes the top layer like Android's Back); `history.back()` leaves the page.
+- The other suites set `lin-news` to `off` or go through the first-time set-up (no news there), so a new entry never moves what they measure. `news.js` uses a list of its own, except for the text of Beta 1.0.
 - Feedback (`fb…` in template.html): a `mailto:` link to `FBTO`, put together in the code so that address collectors don't find it as text: never write the
   address out in the repository. What is shown is exactly what is sent; the address the person stays at is never in it; the draft stays on the phone (`lin-draft`).
   From under a trip that trip is added; from Help it is only offered (it may be the example trip).
