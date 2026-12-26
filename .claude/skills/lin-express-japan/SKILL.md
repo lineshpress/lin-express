@@ -26,7 +26,8 @@ From `lin-express-handbook` read "How the owner likes to work", "The look" and "
 - **"I want this to be something that can be used in place of Google Maps. A 'data' saver planner, if you will"**; live features may use a little data. (Earlier advice from Claude was "don't try to
   replace Google Maps"; the owner's wish came after it and counts.)
 - Later, 26 December 2026: "data saver" was **a figure of speech**. The real question is whether the app is **genuinely worth making**, as something they would use in place of Google Maps. Claude's
-  answer: not as a full replacement; perhaps as a small set of trip guides beside Google Maps. The owner has not decided.
+  answer: not as a full replacement; perhaps as a small set of trip guides beside Google Maps. **The owner agreed: no full Japan app** (Google Maps and others do it all already; the appeal was
+  the idea of several apps). They asked what a trip guide would look like; building any needs a new yes.
 - **An ecosystem between the Lin Express apps** is their idea, but they are not sure what it would look like. Don't ask again what they had in mind; show examples.
 - For: the owner, family and friends finding their own way too, some with little English, Android and iPhone.
 - Not known: which Japanese cities, and when. It has been asked twice. Don't ask again; let it come.
