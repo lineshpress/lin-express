@@ -157,6 +157,8 @@ One look, the owner's pick after an eye test and samples: a station sign. The de
 - The map: `#route` holds the lines (other trips at .28), `#pins` the numbers; it stays still between trips unless the one in view would be shorter than 40 px.
 - Trip links: `#GZ.Tiyu-Xilu_GZ.Canton-Tower` = city code + English name in letters and dashes, plus the line when two stations share a name. **Renaming a station in English breaks old links to it**, so don't do it without a reason.
   `readLink` also looks in the names of cities that aren't downloaded. A link skips the start-up animation and the first set-up.
+- Links with only a destination: `#_GZ.Canton-Tower`, a `_` in front and exactly one place. From stays empty (also after a restart), the card asks where they start, and the map shows below the form with that place marked (`lone()`: only one place chosen; in Easy view the map stays behind its button).
+  The "Plan how to get here" button of the owner's travel website uses them (since Beta 1.1.4): **the format must keep working**. One place without the `_` is a link that was cut off and stays refused. `LX.linkOf([id])` in the browser console gives the link of any station.
 - Tests: `node source/tools/stops.js SHOTS [c l b m e t r w k h v a x y]`.
 - **Shelved, do not delete:** layout C, a numbered map with a row of swipe cards (one per trip). The owner likes the cards but they add scrolling, so C may come
   back one day as an option. The working copy is the sample artifact "Stop layout samples"; leave it as it is.

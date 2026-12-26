@@ -4,6 +4,10 @@
 "Get off at {0}. Change to {1}. Follow the signs that say transfer, line {2}.",
 "Where to: {0}"
 ],
+"Going to {0}. Where are you starting from?": "去 {0}，你从哪里出发？",
+"This place is in {0}": "这个地方在{0}",
+"This place needs a download": "这个地方需要先下载数据",
+"Download it once to plan your way there. After that it works offline, like the rest of the app.": "下载一次就能查询怎么去，之后和应用的其他部分一样可以离线使用。",
 "Chengdu – Leshan – Yibin – Guiyang North": "成都—乐山—宜宾—贵阳北",
 "Chengdu – Chongqing – Guiyang – Kunming": "成都—重庆—贵阳—昆明",
 "Chengdu East – Emeishan – Xichang – Panzhihua": "成都东—峨眉—西昌—攀枝花",

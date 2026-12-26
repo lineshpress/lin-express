@@ -16,7 +16,7 @@ try{localStorage.setItem('lin-t','1');localStorage.removeItem('lin-t')}catch(e){
 var S={text:['s','m','l'],corners:['crisp','soft','round'],map:['behind','top','end'],line:['side','gap'],skin:['now','palace','market','porcelain','ink','cq','sz'],pic:['bar','tall','fold','banner','off']};for(var k in S){var v=g('lin-'+k,'');h.dataset[k]=S[k].indexOf(v)<0?S[k][0]:v}window.LXSETS=S;try{localStorage.removeItem('lin-look')}catch(e){}
 var lg=g('lin-lang','');window.LXLANGS=['en','zh'];if(window.LXLANGS.indexOf(lg)<0){lg=ok&&!g('lin-setup','')&&/^zh/i.test(navigator.language||'')?'zh':'en';if(ok&&!g('lin-setup',''))try{localStorage.setItem('lin-lang',lg)}catch(e){}}h.dataset.lang=lg;h.lang=lg==='zh'?'zh-Hans':lg;
 var t=g('lin-theme','auto');if(t==='light'||t==='dark')h.dataset.theme=t;
-var skip=false,link=/^#[A-Za-z]{1,6}\.[^_]+_/.test(location.hash);try{if(/"link":/.test(sessionStorage.getItem('lin-after')||''))link=true;skip=sessionStorage.getItem('lin-nointro')==='1';window.LXSKIP=skip&&!sessionStorage.getItem('lin-after');sessionStorage.removeItem('lin-nointro');if(/"dl":1/.test(sessionStorage.getItem('lin-after')||'')){h.dataset.resume='dl';setTimeout(function(){delete h.dataset.resume},4000)}}catch(e){}
+var skip=false,link=/^#(_[A-Za-z]{1,6}\.|[A-Za-z]{1,6}\.[^_]+_)/.test(location.hash);try{if(/"link":/.test(sessionStorage.getItem('lin-after')||''))link=true;skip=sessionStorage.getItem('lin-nointro')==='1';window.LXSKIP=skip&&!sessionStorage.getItem('lin-after');sessionStorage.removeItem('lin-nointro');if(/"dl":1/.test(sessionStorage.getItem('lin-after')||'')){h.dataset.resume='dl';setTimeout(function(){delete h.dataset.resume},4000)}}catch(e){}
 if(link){}else if(ok&&!g('lin-setup',''))h.dataset.setup='1';
 else{var ix=g('lin-intro','M'),rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;if(ok&&!skip&&!rm&&/^[ABCDM]$/.test(ix))h.dataset.intro=ix}})()</script>
 <style>
@@ -1098,13 +1098,15 @@ function search(q){const r=find(q),t=q.trim(),m=t.replace(/(火车|火車|高铁
 // the name of a city ("Xi'an", 北京), and a railway station without its North, South, East or West: Guilin is also Guilin West, Huangshan is Huangshan North
 const cityIs=(qt,n)=>[...new Set([...Object.keys(PKX.cities),...Object.keys(CITY)])].find(c=>norm(CITY[c]||PKX.cities[c].en)===n||sz(CZ[c]||(PKX.cities[c]||{}).zh||'')===qt);
 const railIs=(en,z,qt,n)=>norm(en.replace(/ railway station$/,'').replace(/ (North|South|East|West)$/,''))===n||[z,z.replace(/站$/,'')].some(z=>z===qt||z.length>2&&z.replace(/[东南西北]$/,'')===qt);
+// a railway station whose metro station stands for it in search, once the metro of that city is on the phone
+const hid=s=>s.hide&&(!PKX.cities[s.city]||!!HAVE[s.city]);
 function find(q){
   const n=norm(q);if(!n)return [];
-  const qt=sz(q.trim()),here=cityIs(qt,n);const res=[];for(const s of D.stations){if(s.hide)continue;let sc=-1;
+  const qt=sz(q.trim()),here=cityIs(qt,n);const res=[];for(const s of D.stations){if(hid(s))continue;let sc=-1;
     const z=zk(s);if(z===qt||s.k.some(k=>k===n))sc=0;else if(z.startsWith(qt)||s.k.some(k=>k.startsWith(n)))sc=1;else if(z.includes(qt)||s.k.some(k=>k.includes(n)))sc=2;
     if(sc>0&&s.kind==='rail'&&railIs(s.en,z,qt,n))sc=.3;else if(sc===1&&here&&s.city===here)sc=.6;
     if(sc>=0)res.push([sc,s.en.length,s])}
-  const cp=cityPre(qt,n);if(cp){const [c,rz,rn]=cp,have=new Set(res.map(x=>x[2].id));for(const s of D.stations){if(s.hide||s.city!==c||have.has(s.id))continue;
+  const cp=cityPre(qt,n);if(cp){const [c,rz,rn]=cp,have=new Set(res.map(x=>x[2].id));for(const s of D.stations){if(hid(s)||s.city!==c||have.has(s.id))continue;
     const sc=(rz?zk(s)===rz:s.k.some(k=>k===rn))?0.6:(rz?zk(s).startsWith(rz):s.k.some(k=>k.startsWith(rn)))?1.6:-1;if(sc>=0)res.push([sc,s.en.length,s])}}
   res.sort((x,y)=>x[0]-y[0]||(x[2].kind==='rail')-(y[2].kind==='rail')||x[1]-y[1]);
   const ex=res.filter(x=>x[0]===0).length,st=res.slice(0,Math.min(30,Math.max(12,ex))).map(x=>({sc:x[0],s:x[2],id:x[2].id}));   // every exact match (奥体中心 is in many cities)
@@ -1378,7 +1380,7 @@ function favAdd(){const opts=[['from',sel.from],['to',sel.to]].filter(x=>x[1]);
 function nearMe(){const w=wantAt(edit||'from'),m=document.getElementById('nearmsg');closeField();m.textContent=T`Finding your location…`;
   if(!navigator.geolocation){m.textContent=T`Location is not available on this device.`;return}
   try{navigator.geolocation.getCurrentPosition(pos=>{const me=[pos.coords.latitude,pos.coords.longitude];let best=null,bd=1e9;
-    for(const s of D.stations){if(s.est||s.hide||!s.ll)continue;const d=hav(me,s.ll);if(d<bd){bd=d;best=s}}
+    for(const s of D.stations){if(s.est||hid(s)||!s.ll)continue;const d=hav(me,s.ll);if(d<bd){bd=d;best=s}}
     if(!best||bd>60){m.textContent=T`You seem to be far from any station in this guide (Guangdong, Hong Kong, Macau and the cities you have downloaded). Add cities in Help → Downloads.`;return}
     putAt(w,best.id);m.textContent=T`Nearest station: ${rname(best)} ${rzh(best)} — about ${bd<1?T`${Math.round(bd*1000)} m`:T`${bd.toFixed(1)} km`} in a straight line.`},
    ()=>{m.textContent=T`Location was blocked or unavailable. Allow location for this page, or type your station.`},{enableHighAccuracy:true,timeout:15000,maximumAge:60000})}catch(e){m.textContent=T`Location is blocked in this viewer. It works when you open the saved file in a browser.`}}
@@ -1431,7 +1433,7 @@ function save(){const A=pts().filter(p=>p.id).map(p=>p.id),n=A.length-1;
     const l=recent[0],old=l&&!fresh&&(part(l)||listOn&&keyR(l)===lastR)?recent.slice(1):recent;recent=[r,...old.filter(o=>keyR(o)!==k)].slice(0,4);lastR=k}
   store();if(sel.from&&sel.from!==tripFrom){tripFrom=sel.from;tripCity(sel.from)}showRecent()}
 function showRecent(){const el=document.getElementById('recent'),cur=pts().filter(p=>p.id).map(p=>p.id).join('>'),rs=recent.filter(r=>idsOf(r).every(x=>ST[x])&&keyR(r)!==cur);
-  if(sharedK!==cur)hideShared();
+  if(sharedK!==(sel.from?'':'>')+cur)hideShared();
   el.innerHTML=rs.length?`<span>${T`Recent`}</span>`+rs.map((r,i)=>`<button type="button" data-r="${i}">${esc(one(ST[r[0]]))} → ${r[2]?stopsN(r[2].length)+' → ':''}${esc(one(ST[r[1]]))}</button>`).join(''):'';
   el.querySelectorAll('[data-r]').forEach(b=>b.onclick=()=>newTrip(idsOf(rs[+b.dataset.r]).map(id=>({id}))))}
 // after a restart: the plan as it was. A stop whose city is gone is left out, and the plan starts again
@@ -1443,36 +1445,37 @@ function loadPlan(s,from,to){const L=leftOf(s),gone=()=>{const c=Array.isArray(s
   if(!L){setPts([{id:from},{id:to}]);return gone()}const v=(Array.isArray(s.via)?s.via:[]).map((id,i)=>({id,stay:STAYS.includes((s.stay||[])[i])?s.stay[i]:0})),ok=v.filter(p=>typeof p.id==='string'&&ST[p.id]).slice(0,MAXP-2);
   if(L.length!==v.length+2){setPts(L.slice(0,MAXP).map(id=>({id})));return gone()}setPts([{id:from},...ok,{id:to}]);if(!ok.length||ok.length!==v.length)return;
   planIds=pts().map(p=>p.id);const n=planIds.length-1;planAt=Number.isInteger(s.at)&&s.at>=0&&s.at<n?s.at:0;(Array.isArray(s.done)?s.done:[]).forEach(i=>{if(Number.isInteger(i)&&i>=0&&i<n)planDone.add(i)})}
-/* ---------- a trip as a link: #GZ.Tiyu-Xilu_GZ.Canton-Tower. The city's code, then the English name in letters only, so that every chat app keeps it whole ---------- */
-const SITE='https://lineshpress.github.io/lin-express/',nameL=en=>en.normalize('NFD').replace(/[^A-Za-z0-9 ]/g,'').trim().replace(/ +/g,'-'),isLink=h=>/^[A-Za-z]{1,6}\./.test(h);
+/* ---------- a trip as a link: #GZ.Tiyu-Xilu_GZ.Canton-Tower. The city's code, then the English name in letters only, so that every chat app keeps it whole.
+   #_GZ.Canton-Tower, with a _ in front and one place: where to go, no start chosen (a button on a website). Without the _ one place is a link that was cut off ---------- */
+const SITE='https://lineshpress.github.io/lin-express/',nameL=en=>en.normalize('NFD').replace(/[^A-Za-z0-9 ]/g,'').trim().replace(/ +/g,'-'),isLink=h=>/^_?[A-Za-z]{1,6}\./.test(h);
 let LKS=null;const linkIds=()=>{if(!LKS){LKS={};for(const s of D.stations){const k=s.id.split(':')[0]+'.'+nameL(s.en);(LKS[k]=LKS[k]||[]).push(s.id)}}return LKS};
 // two stations with one name in a city (Xiaogang in Guangzhou): the line is added
-const linkOf=ids=>SITE+'#'+ids.map(id=>{const k=id.split(':')[0]+'.'+nameL(ST[id].en),same=linkIds()[k];return same.length>1?k+'.'+ST[id].lines[0]:k}).join('_');
-// the places of a link: {id}, or {miss: the download it is in, en, zh}. null: not a trip this app knows
-function readLink(h){try{h=decodeURIComponent(h)}catch(e){}const q=(h.match(/^[\w.-]*/)[0]).replace(/[^A-Za-z0-9]+$/,'').split('_');if(q.length<2||q.length>MAXP)return null;
+const linkOf=ids=>SITE+'#'+(ids.length===1?'_':'')+ids.map(id=>{const k=id.split(':')[0]+'.'+nameL(ST[id].en),same=linkIds()[k];return same.length>1?k+'.'+ST[id].lines[0]:k}).join('_');
+// the places of a link (one: only where to go): {id}, or {miss: the download it is in, en, zh}. null: not a trip this app knows
+function readLink(h){try{h=decodeURIComponent(h)}catch(e){}const to=h[0]==='_',q=(h.slice(to?1:0).match(/^[\w.-]*/)[0]).replace(/[^A-Za-z0-9]+$/,'').split('_');if(to?q.length>1:q.length<2||q.length>MAXP)return null;
   const out=q.map(k=>{const [c,n,l]=k.split('.');if(!c||!n)return null;const ids=linkIds()[c+'.'+n];if(ids)return {id:ids.find(id=>ST[id].lines.includes(l))||ids[0]};
     for(const p of c==='R'?['CNR',...Object.keys(PKX.cities)]:[c]){if(HAVE[p]||!PKX.cities[p]&&!PKX.rail[p])continue;
       for(const x of String((PKX.names||{})[p]||'').split('|')){const [en,zh]=x.split('~'),e=c==='R'?en.replace(/ railway station$/,''):en;if(e&&nameL(e)===n)return {miss:p,en,zh}}}
     return null});return out.every(Boolean)?out:null}
-const sharedE=document.getElementById('shared');let sharedK='',sharedR='';   // sharedR: also under Recent
+const sharedE=document.getElementById('shared');let sharedK='',sharedR='';   // sharedK: the trip the card is about, '>GZ:广州塔' when only the place to go is known. sharedR: also under Recent
 // new to the app: the way to "New here?" is in this card, and gone once they have looked. The card itself comes after the set-up
-function drawShared(){if(!sharedK)return;const n=isNew(),hi=n&&hiNew();
-  sharedE.innerHTML=`<div><b>${T`A friend shared this trip`}</b>${n?`<p>${hi?T`New here? Lin Express shows you the way in the metro, even with no signal.`:T`Lin Express shows you the way in the metro, even with no signal.`}</p>`:sharedR}</div><button type="button" class="x" aria-label="${T`Close`}">${ic('x',20)}</button>${n?`<div class="r">${hi?`<button type="button" class="btn" data-first>${T`See what it can do`}</button>`:''}<button type="button" class="btn${hi?' ghost':''}" data-su>${T`Set up the app`}</button></div>`:''}`;
+function drawShared(){if(!sharedK)return;const n=isNew(),hi=n&&hiNew(),g=sharedK[0]==='>'&&ST[sharedK.slice(1)];
+  sharedE.innerHTML=`<div><b>${g?T`Going to ${`${esc(rname(g))} <span class="zh">${esc(rzh(g))}</span>`}. Where are you starting from?`:T`A friend shared this trip`}</b>${n?`<p>${hi?T`New here? Lin Express shows you the way in the metro, even with no signal.`:T`Lin Express shows you the way in the metro, even with no signal.`}</p>`:sharedR}</div><button type="button" class="x" aria-label="${T`Close`}">${ic('x',20)}</button>${n?`<div class="r">${hi?`<button type="button" class="btn" data-first>${T`See what it can do`}</button>`:''}<button type="button" class="btn${hi?' ghost':''}" data-su>${T`Set up the app`}</button></div>`:''}`;
   sharedE.hidden=false;sharedE.querySelector('.x').onclick=hideShared;const on=(q,f)=>{const b=sharedE.querySelector(q);if(b)b.onclick=f};on('[data-first]',()=>NGO.first());on('[data-su]',()=>{hideShared();suAgain=true;openSetup()})}
 function hideShared(){sharedE.hidden=true;sharedE.innerHTML='';sharedK=''}
 const isNew=()=>{try{return !localStorage.getItem('lin-setup')&&localStorage.getItem('lin-lang')!==null}catch(e){return false}};   // nothing can be kept on this phone: no set-up either
 function openLink(h){const q=readLink(h);ovlBack=null;history.replaceState(null,'',location.pathname+location.search);if(hE.dataset.setup)closeSetup();for(let i=0;i<12&&anyOpen();i++)LAYERS.find(l=>l[0]())[1]();
   switchTab('route');scrollTo(0,0);if(!q){toast(T`This link doesn’t name a trip this app knows. Ask for it again, or update the app.`);if(isNew())openSetup();return}
   if(q.some(x=>x.miss))return linkGet(q,h);
-  const was=pts().filter(p=>p.id).map(p=>p.id).join('>'),now=q.map(x=>x.id).join('>');if(was===now){again();if(!isNew())return}   // the same link again: the day goes on where it was
-  else newTrip(q.map(x=>({id:x.id})));sharedK=now;
+  const to=q.length===1,was=pts().filter(p=>p.id).map(p=>p.id).join('>'),now=(to?'>':'')+q.map(x=>x.id).join('>');if(was===now){again();if(!isNew())return}   // the same link again: the day goes on where it was
+  else newTrip([...(to?[{}]:[]),...q.map(x=>({id:x.id}))]);if(to){tripFrom=null;tripCity(q[0].id);showCity(q[0].id)}sharedK=now;
   sharedR=was!==now&&recent.some(r=>keyR(r)===was)?`<p>${T`Your own last trip is still under Recent.`}</p>`:'';drawShared()}
 // the trip is in a city that isn't downloaded: say so, name the trip, and open it after the download
-function linkGet(q,h){const o=document.getElementById('ovl'),R0=PKX.rail.CNR,need=[...new Set(q.map(x=>x.miss).filter(Boolean))],cs=[...new Set(q.map(x=>x.miss||ST[x.id].city))],m=PKX.cities[need[0]];
+function linkGet(q,h){const to=q.length===1,o=document.getElementById('ovl'),R0=PKX.rail.CNR,need=[...new Set(q.map(x=>x.miss).filter(Boolean))],cs=[...new Set(q.map(x=>x.miss||ST[x.id].city))],m=PKX.cities[need[0]];
   if(R0&&!HAVE.CNR&&!need.includes('CNR')&&cs.length>1&&need.some(c=>(R0.cities||[]).includes(c)))need.push('CNR');
   const nm=x=>x.id?sname(ST[x.id]):`${esc(x.en)} <span class="zh">${esc(x.zh||'')}</span>`,kb=need.reduce((s,c)=>s+(PKX.cities[c]||PKX.rail[c]).kb,0);
   o.innerHTML=`<div class="ovl" role="dialog" aria-label="${T`Download`}"><div class="bar"><b>${T`Download`}</b><button type="button" class="btn ghost close" id="ox">${T`Close`}</button></div><div class="inner getbox">
-   <h2>${need.length===1&&m?T`This trip is in ${esc(ZH?m.zh:m.en+' '+m.zh)}`:T`This trip needs a download`}</h2><p class="lead"><b>${q.map(nm).join(' → ')}</b></p><p class="lead">${T`Download it once to see the trip. After that it works offline, like the rest of the app.`}</p>
+   <h2>${need.length===1&&m?(c=>to?T`This place is in ${c}`:T`This trip is in ${c}`)(esc(ZH?m.zh:m.en+' '+m.zh)):to?T`This place needs a download`:T`This trip needs a download`}</h2><p class="lead"><b>${q.map(nm).join(' → ')}</b></p><p class="lead">${to?T`Download it once to plan your way there. After that it works offline, like the rest of the app.`:T`Download it once to see the trip. After that it works offline, like the rest of the app.`}</p>
    <div class="getopts"><button type="button" class="btn" data-get>${T`Download ${esc(need.map(pkName).join(T`, `))}`} · ${fmtKB(kb)}</button></div>
    <p class="mute" id="getst">${T`Needs internet for the download. Manage downloads any time in Help → Downloads.`}</p></div></div>`;
   if(isNew())ovlBack=()=>openSetup();document.getElementById('ox').onclick=closeOvl;const b=o.querySelector('[data-get]');b.onclick=()=>getPacks(need,{link:h},o.querySelector('#getst'),[b],b);b.focus()}
@@ -1541,14 +1544,16 @@ function setVB(v){
     const f=o.major?fs*1.05:fs,b=box(o.x,o.y,o.n,f);if(hit(b)){show(o,false);continue}
     placed.push(b);show(o,true);size(o,'font-size',f,px*3)}
 }
-/* where the map sits. data-mp on .plan: behind | top | end (the Map setting), side (screens over 900px), off (Easy view, or no trip to show).
+/* where the map sits. data-mp on .plan: behind | top | end (the Map setting), side (screens over 900px), off (Easy view, or nothing to show).
    Behind: the map reaches from under the form to under the sheet, and mapPad says how much of it is covered, so a trip is fitted in the part you see. */
 const planE=document.querySelector('.plan'),formE=document.getElementById('f'),mapCol=document.getElementById('mapcol'),resE=document.getElementById('res'),hE=document.documentElement;
 const wideM=window.matchMedia?matchMedia('(min-width:901px),(min-width:700px) and (max-height:480px)'):{matches:false},bigM=window.matchMedia?matchMedia('(min-width:901px) and (min-height:481px)'):{matches:false};   // bigM: a computer or tablet, where the map beside the trip is the big one
 let mapPad={top:0,bottom:0},was=null,fitR=null,tripR=null;   // was: size and pads at the last draw; fitR: what is fitted now (null once the user moved it); tripR: the whole trip
 const isFull=()=>hE.classList.contains('mapfull');
 function placeMap(){place0();const w=wrapM.getBoundingClientRect();btnR=['#mapfull','.zoom'].map(q=>wrapM.querySelector(q).getBoundingClientRect()).filter(r=>r.width).map(r=>[r.left-w.left-4,r.top-w.top-4,r.right-w.left+4,r.bottom-w.top+4])}
-function place0(){const s=wideM.matches?'side':easy?(document.body.classList.contains('showmap')?'end':'off'):getSet('map'),mp=s==='behind'&&!alts.length&&!plan?'off':s;
+// the only place chosen so far (a link with just a destination): the map shows where it is, below the form
+const lone=()=>!plan&&!tv.from!==!tv.to?tv.from||tv.to:null;
+function place0(){const s=wideM.matches?'side':easy?(document.body.classList.contains('showmap')?'end':'off'):getSet('map'),mp=s==='behind'&&!alts.length&&!plan?lone()?'end':'off':s;
   if(planE.dataset.mp!==mp)planE.dataset.mp=mp;
   if(isFull()){mapPad={top:Math.round(wrapM.querySelector('.maphd').getBoundingClientRect().bottom),bottom:10};return}
   if(mp!=='behind'){mapCol.style.height='';mapPad={top:mp==='side'?50:mp==='top'&&taxOpen()?Math.max(0,Math.round(barEnd()-wrapM.getBoundingClientRect().top)):0,bottom:0};return}
@@ -1620,7 +1625,8 @@ function highlight(legs,keep){
   svg.classList.toggle('dim',!!(legs&&legs.length));
   if(!routeG)return;routeG.innerHTML=pinG.innerHTML='';tripR=null;placeMap();mapTitle();
   const alone=oneTrip(),faint=lg=>lg.fade||alone&&lg.q!==planAt,ids=plan?[]:[tv.from,tv.to].filter(Boolean);
-  if(!legs||!legs.length){drawPins();markEnds(ids);return}
+  const nameOn=(id,end)=>{const t=ST[id],[x,y]=P(t);return `<text class="lbl major" data-x="${x}" data-y="${y}" data-rt="1" data-n="${esc(t.zh)} ${esc(t.en)}" data-z="${esc(t.zh)}"${end?' data-end':''}>${esc(t.zh)} ${esc(t.en)}</text>`};
+  if(!legs||!legs.length){drawPins();if(lone())routeG.innerHTML=nameOn(lone(),true);markEnds(ids);return}
   const tip=legs.some(l=>l.tip);let h='';const xy=[],mine=[],used=[];   // tip: the dashed line of a taxi, over the faded trip
   if(alone)legs=[...legs].sort((a,b)=>faint(b)-faint(a));   // the trip in view on top
   const add=(lg,...p)=>{xy.push(...p);if(!faint(lg))mine.push(...p)};
@@ -1635,7 +1641,7 @@ function highlight(legs,keep){
     if(g)h+='</g>'}
   // names: every change on a simple trip; only the places themselves on a plan, where the numbers are
   const ends=new Set(plan?planIds:ids),big=alone?[tv.from,tv.to]:[...ends];if(!plan)legs.forEach(lg=>{if(lg.line===undefined){ends.add(lg.from);ends.add(lg.to)}else{const L=LN[lg.line];ends.add(L.st[lg.idx[0]]);ends.add(L.st[lg.idx[lg.idx.length-1]])}});
-  for(const id of ends){const t=ST[id],[x,y]=P(t);h+=`<text class="lbl major" data-x="${x}" data-y="${y}" data-rt="1" data-n="${esc(t.zh)} ${esc(t.en)}" data-z="${esc(t.zh)}"${big.includes(id)?' data-end':''}>${esc(t.zh)} ${esc(t.en)}</text>`}
+  for(const id of ends)h+=nameOn(id,big.includes(id));
   routeG.innerHTML=h;markEnds(ids,true);drawPins();
   const around=q=>{const xs=q.map(p=>p[0]),ys=q.map(p=>p[1]);return [Math.min(...xs),Math.min(...ys),Math.max(...xs),Math.max(...ys)]};tripR=around(tip?mine:xy);
   // the whole plan stays in view, so the map doesn't move between its trips, unless this one would be too small to follow
@@ -1703,6 +1709,8 @@ if(window.visualViewport)visualViewport.addEventListener('resize',fitCity);windo
 let mapCity='GZ',lineCity='GZ',linesOld=false,tripFrom=null;try{const c=JSON.parse(localStorage.getItem('lin-city')||'{}')||{};if(typeof c.m==='string')mapCity=c.m;if(typeof c.l==='string')lineCity=c.l}catch(e){}
 const keepCity=()=>keepL('lin-city',{m:mapCity,l:lineCity});
 function tripCity(id){const c=(ST[id]||{}).city;if(!c||!OMI[c]&&!CM[c])return;if(OMI[c])mapCity=c;if(LCITIES.some(x=>x[0]===c)&&c!==lineCity){lineCity=c;linesOld=true}keepCity();drawCities()}
+// the map on the city of a place; a railway station far from every metro: what is around it
+function showCity(id){const a=areaOf([id]),[x,y]=P(ST[id]),d=a==='ALL'?150:90;mapArea=a;pressArea();closePop();fitBox([x-d,y-d,x+d,y+d])}
 function setArea(a,quiet){mapArea=a;pressArea();closePop();fitBox(areaBox(a))}
 cityPick(document.querySelector('.citysel'),AREAS,()=>mapArea,setArea);
 document.getElementById('zin').onclick=()=>zoomMid(0.6);document.getElementById('zout').onclick=()=>zoomMid(1.6);
@@ -1913,8 +1921,9 @@ let saved={};try{saved=JSON.parse(localStorage.getItem('gzsz-metro')||'{}')||{}}
 recent=(Array.isArray(saved.recent)?saved.recent:[]).map(cleanR).filter(Boolean);
 if(saved.mode==='few'){mode='few';showWay()}
 renderLines();
-const L0=leftOf(saved),f0=L0?L0[0]:ST[saved.from]?saved.from:'GZ:体育西路',t0=L0?L0[L0.length-1]:ST[saved.to]?saved.to:'SZ:福田';
-build();setArea(areaOf([f0]));
+// only the place to go was chosen: From stays empty
+const L0=leftOf(saved),f0=L0?L0[0]:ST[saved.from]?saved.from:saved.from===null&&ST[saved.to]?null:'GZ:体育西路',t0=L0?L0[L0.length-1]:ST[saved.to]?saved.to:'SZ:福田';
+build();showCity(f0||t0);
 tripFrom=f0;loadPlan(saved,f0,t0);
 try{const f=JSON.parse(localStorage.getItem('lin-favs')||'[]');favs=Array.isArray(f)?f.filter(x=>x&&typeof x.id==='string'&&typeof x.label==='string'):[]}catch(e){}
 try{if(localStorage.getItem('lin-easy')==='1'){easy=true;document.body.classList.add('easy');const eb=document.getElementById('easybtn');eb.setAttribute('aria-pressed','true');eb.textContent=T`Easy view: On`;document.getElementById('mapbtn').hidden=false}}catch(e){}

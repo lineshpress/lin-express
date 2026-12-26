@@ -1,4 +1,7 @@
 [
+ {"v": "1.1.4", "date": "2026-12-26", "items": [
+   ["new", ["A link on a website can now open the app with the place you want to go already filled in. You only choose where you start.", "网站上的链接现在可以直接打开应用，并填好你要去的地方，你只需选择出发地。"]],
+   ["fixed", ["With only the trains downloaded, you can now choose the big railway stations too, such as Changsha South or Beijing West.", "只下载了全国列车时，现在也能选择长沙南、北京西等大型火车站。"]]]},
  {"v": "1.1.3", "date": "2026-12-25", "items": [
    ["fixed", ["Trains between cities: travel times and ticket prices now come from the published timetables. Many were wrong before.", "城际及全国列车的行程时间和票价现已按公布的时刻表更正，以前有不少是错的。"]],
    ["new", ["About 140 more direct trains. Guangzhou to Meizhou is now one train, about 2 h 20, no changes. Also Shenzhen to Shantou, Guangzhou to Liuzhou, Shanghai to Hefei, Shangrao to Fuzhou, and the lines that opened in 2026.", "新增约140条直达列车线路。例如广州到梅州，一趟车约2小时20分钟，不用换乘。还有深圳到汕头、广州到柳州、上海到合肥、上饶到福州，以及2026年新开通的线路。"]],
