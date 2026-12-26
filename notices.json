@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "notices": [
   {
    "id": "gz12-middle-2026-12",
@@ -31,35 +31,6 @@
    "en": "Line 13's west section, Yagang – Tianhe Park (19 stations), opens at 12:00 on 30 Dec. Lin Express adds it by itself after that time (reopen the app).",
    "zh": "12月30日12时起，十三号线二期西段（鸦岗至天河公园）开通，与既有十三号线贯通运营。开通后请重新打开 Lin Express，应用会自动显示新线路。",
    "src": "https://m.gmw.cn/2026-12/18/content_1304596353.htm"
-  },
-  {
-   "id": "sjz1-ends-2026-12",
-   "from": "2026-12-26",
-   "to": "",
-   "city": "SJZ",
-   "lines": [
-    "SJZ1"
-   ],
-   "stations": [],
-   "kind": "opening",
-   "en": "Line 1 grows at both ends on 26 Dec: Huai’an Xilu and Shangzhuang beyond Xiwang, Dongshangze and Dongyang beyond Fuze. The new stations are not in Lin Express yet.",
-   "zh": "12月26日，1号线两端延长：西王以西新增上庄、槐安西路，福泽以东新增东上泽、东洋。Lin Express 暂未收录这些新车站。",
-   "src": "https://www.thepaper.cn/newsDetail_forward_34779386"
-  },
-  {
-   "id": "bj22-2026-12",
-   "from": "2026-12-26",
-   "to": "",
-   "city": "BJ",
-   "lines": [
-    "BJ14",
-    "BJ6"
-   ],
-   "stations": [],
-   "kind": "opening",
-   "en": "Line 22 to Yanjiao and Pinggu opens on 26 Dec, together with Hongmiao station on Line 14. Tongzhou Beiguan on Line 6 is renamed 运河商务区. These are not in Lin Express yet.",
-   "zh": "12月26日，22号线（平谷线，经燕郊到平谷）和14号线红庙站开通，6号线通州北关站更名为运河商务区站。Lin Express 暂未收录这些变化。",
-   "src": "https://www.thepaper.cn/newsDetail_forward_34783303"
   },
   {
    "id": "hgh10-deqing-2026-12",

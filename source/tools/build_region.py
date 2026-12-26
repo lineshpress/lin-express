@@ -222,7 +222,8 @@ for sid, al in {'HK:機場': ['hong kong airport', 'hkia', 'chek lap kok'], 'MO:
                 'MO:新馬路': ['senado square', 'largo do senado', 'macau city centre', 'ruins of st pauls'], 'R:香港西九龍': ['west kowloon', 'hong kong high speed rail', 'xrl'],
                 'HK:羅湖': ['lo wu border', 'luohu border'], 'HK:落馬洲': ['lok ma chau border', 'futian border'],
                 'R:珠海': ['gongbei', 'gongbei border', 'zhuhai station'], 'MO:橫琴': ['hengqin port', 'hengqin border'],
-                'HK:迪士尼': ['disneyland'], 'HK:海洋公園': ['ocean park']}.items():
+                'HK:迪士尼': ['disneyland'], 'HK:海洋公園': ['ocean park'],
+                'BJ:运河商务区': ['tongzhou beiguan', '通州北关'], 'JN:遥墙机场南': ['jichangnan', '机场南']}.items():   # the last two: their old names
     if sid in ST: ST[sid]['al'] = ST[sid]['al'] + al
 
 CITIES = {'GZ': ['Guangzhou', '广州'], 'FS': ['Foshan', '佛山'], 'SZ': ['Shenzhen', '深圳'], 'DG': ['Dongguan', '东莞'],

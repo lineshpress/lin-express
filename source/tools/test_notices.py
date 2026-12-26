@@ -52,6 +52,12 @@ assert e == [] and any('expired' in x for x in w), (e, w)
 e, w = run(good(**{'from': '2026-10-01'}, to=''))   # open-ended: shown 30 days, then expired
 assert e == [] and any('expired' in x for x in w), (e, w)
 
+NOT_YET = 'Line 1 grows. The new stations are not in Lin Express yet.'
+e, w = run(good(**{'from': '2027-01-08'}, to='', en=NOT_YET))   # it has started: is the text still true?
+assert e == [] and any('still true' in x for x in w), (e, w)
+assert run(good(**{'from': '2027-01-09'}, to='', en=NOT_YET)) == ([], []), 'starts tomorrow'
+assert run(good(**{'from': '2027-01-08'})) == ([], []), 'started, but says nothing about the app'
+
 LIDS = ({'GZ:体育西路': 'GZ', 'GZ:公园前': 'GZ'}, {'GZ1': 'GZ', 'SZ1': 'SZ'}, {'GZ', 'SZ'})
 assert validate({'updated': '2026-12-21', 'notices': [good(lines=['SZ1'], stations=[])]}, *LIDS, TODAY)[0], 'line in another city'
 assert validate({'updated': '2026-12-21', 'notices': [good()]}, *LIDS, TODAY) == ([], []), 'same city line ok'

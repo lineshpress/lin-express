@@ -323,7 +323,7 @@ PLACES = [
     ('Baotu Spring and Daming Lake', '趵突泉', 'JN:济南站北', 'baotu spring daming lake quancheng square', '', 'no metro in the old centre yet: about 3 km, take a bus or taxi.'),
     ('Jinan West railway station', '济南西站', 'JN:济南西站', 'jinan west railway station high speed'),
     ('Jinan East railway station', '济南东站', 'JN:济南东站', 'jinan east railway station'),
-    ('Jinan Yaoqiang Airport', '济南遥墙国际机场', 'JN:机场南', 'jinan yaoqiang airport tna'),
+    ('Jinan Yaoqiang Airport', '济南遥墙国际机场', 'JN:遥墙机场南', 'jinan yaoqiang airport tna'),
     # Shenyang
     ('Shenyang Imperial Palace', '沈阳故宫', 'SY:中街', 'shenyang imperial palace mukden palace'),
     ('Zhongjie pedestrian street', '中街', 'SY:中街', 'zhongjie pedestrian street'),

@@ -267,7 +267,7 @@ The owner asked for this in December 2026, after the app turned out to send peop
   the app's own ids (empty both = city-wide, shown on every route in that city — use sparingly).
 - Every notice needs a real source (`src`, https) and English and Chinese text. **Never invent one; an empty list is
   fine.** The owner approves each notice before it ships (the checks on the 1st and 15th put them on their branch). Remove expired ones when
-  adding new ones (`notices.py` warns about them).
+  adding new ones (`notices.py` warns about them). When you add stations, remove the notice that says they are "not in Lin Express yet" in the same update.
 - `python3 source/tools/notices.py` checks ids, dates, languages and sources; the ship script runs it. The app fetches
   the file network-only after start and when back online, keeps the last copy (localStorage `lin-notices`), and filters
   by the phone's date, so old copies never show expired notices.
@@ -342,5 +342,6 @@ in January. New-station positions come from OpenStreetMap via QLever (`coords_os
 ## For the January 2027 update (agreed with the owner on 25 December 2026; delete this part once it is live)
 
 - What opened or closed around New Year: the `again` dates in `source/line_status.json` and the report of the check on 1 January. Look each one up first. Positions already collected: `references/openings-2027-01.md`.
-- Lines expected at the end of December that were not open on the 25th: 济滨, 南珠 (玉林北 – 岑溪东), 衡港, 银巴, 杭州 – 德清 (Line 10), Beijing 22, Shijiazhuang 1, Guangzhou 12 and 13.
+- Lines expected at the end of December that were not open on the 26th: 衡港, 银巴, 杭州 – 德清 (Line 10), Guangzhou 12 and 13, Jinan 6 west.
+- 济滨 and 南珠 (玉林北 – 岑溪东) opened on 26 December but are not in the train download: no timetable was out yet. Look again.
   The whole 渝昆 line is expected in June 2027.

@@ -1,7 +1,8 @@
 """Service notices: check notices.json before it ships.
   python3 source/tools/notices.py [path]     prints 'notices ok (N)', or each problem and exits 1.
 Every notice needs real ids from the app's data, valid dates, English and Chinese text and an https source.
-Expired notices are only warned about (remove them when the next notices are added)."""
+Expired notices are only warned about (remove them when the next notices are added), and so is one that has begun and
+says "not in Lin Express yet": it has to go in the update that adds the stations."""
 import glob, json, os, sys
 from datetime import date, timedelta
 
@@ -83,6 +84,8 @@ def validate(doc, stations, lines, cities, today):
         end = _day(b) if b else (a + timedelta(days=OPEN_DAYS) if a else None)
         if end and end < today:
             warn.append(f'{nid}: expired on {end.isoformat()} (remove it)')
+        elif a and a <= today and 'in Lin Express yet' in str(n.get('en')):
+            warn.append(f'{nid}: says "not in Lin Express yet" and began on {a.isoformat()}: still true? (remove it once the app has it)')
     return err, warn
 
 

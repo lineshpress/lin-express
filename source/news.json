@@ -1,6 +1,7 @@
 [
  {"v": "1.1.4", "date": "2026-12-26", "items": [
    ["new", ["A link on a website can now open the app with the place you want to go already filled in. You only choose where you start.", "网站上的链接现在可以直接打开应用，并填好你要去的地方，你只需选择出发地。"]],
+   ["new", ["New lines and stations that opened on 26 December: Beijing Line 22 to Yanjiao and Pinggu, eight stations on Qingdao Line 2, four on Shijiazhuang Line 1, Wulidun on Hefei Line S1 and Yaoqiang Airport on Jinan Line 3. If you have one of these cities, it updates by itself.", "12月26日开通的新线路和车站：北京地铁22号线（至燕郊、平谷）、青岛地铁2号线8座车站、石家庄地铁1号线4座车站、合肥S1线五里墩站、济南地铁3号线遥墙机场站。已下载的城市会自动更新。"]],
    ["fixed", ["With only the trains downloaded, you can now choose the big railway stations too, such as Changsha South or Beijing West.", "只下载了全国列车时，现在也能选择长沙南、北京西等大型火车站。"]]]},
  {"v": "1.1.3", "date": "2026-12-25", "items": [
    ["fixed", ["Trains between cities: travel times and ticket prices now come from the published timetables. Many were wrong before.", "城际及全国列车的行程时间和票价现已按公布的时刻表更正，以前有不少是错的。"]],

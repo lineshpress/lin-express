@@ -78,7 +78,7 @@ CITIES['BJ'] = dict(
     farenote={'BJSDJ': 'Capital Airport Express ¥25', 'BJDXJ': 'Daxing Airport Express ¥10–35'},
     hours=[5, 23],
     speed={'BJSDJ': 80, 'BJDXJ': 110, 'BJCP': 55, 'BJFS': 55, 'BJDX': 55, 'BJYZ': 55, 'BJ17': 65, 'BJ19': 70, 'BJ16': 50,
-           'BJS1': 40, 'BJT1': 20, 'BJXJ': 20, 'BJYF': 45, 'BJ18': 55},
+           'BJS1': 40, 'BJT1': 20, 'BJXJ': 20, 'BJYF': 45, 'BJ18': 55, 'BJ22': 67},   # Line 22: 37 minutes from Yanjiao to Hongmiao, about 74 for the whole line
     ab={'BJSDJ': 'CAE', 'BJDXJ': 'DAE', 'BJCP': 'CP', 'BJFS': 'FS', 'BJDX': 'DX', 'BJYZ': 'YZ', 'BJXJ': 'XJ', 'BJYF': 'YF'},
     zhn={'BJSDJ': '首都机场线', 'BJDXJ': '大兴机场线', 'BJCP': '昌平线', 'BJFS': '房山线', 'BJDX': '大兴线', 'BJYZ': '亦庄线',
          'BJXJ': '西郊线', 'BJYF': '燕房线', 'BJS1': 'S1线', 'BJT1': '亦庄T1线'},
@@ -89,7 +89,18 @@ CITIES['BJ'] = dict(
     fix={'BJDX': {'add': [['义和庄', {'zh': '生物医药基地', 'en': 'Biomedical Base', 'll': [39.685106, 116.315674]}]]},   # Wikidata lacks it (update check, Dec 2026)
          'BJ1': {'drop': ['53号']}, 'BJ17': {'add': [['红军营', '望京西']]}, 'BJBT': {'skip': True}, 'BJ3': {'drop': ['甘家口']},
          'BJ13': {'drop': ['东北旺', '回龙观西大街']},   # Line 18's, not Line 13's
-         'BJT1': {'kind': 'tram'}, 'BJXJ': {'kind': 'tram'}},
+         'BJT1': {'kind': 'tram'}, 'BJXJ': {'kind': 'tram'},
+         # since 26 December 2026: Line 22, its stop on Line 14, and the new name of 通州北关 on Line 6
+         'names': {'通州北关': ['运河商务区', 'Yunhe Shangwuqu']}, 'en': {'管庄': 'Guanzhuang'},
+         'BJ14': {'add': [['金台路', {'zh': '红庙', 'en': 'Hongmiao', 'll': [39.914571, 116.472061]}]]},
+         'BJ22': {'note': 'The five stations in Hebei (Yanjiao to Qixinzhuang) check who you are at the gate: link your passport to your ticket or ride code first, in the 亿通行 app, at a ticket machine or at the counter.'},
+         '+': {'BJ22': {'name': 'Line 22', 'from': 'BJ6', 'color': 'f4c1ca', 'seq': [
+             {'zh': '红庙', 'en': 'Hongmiao', 'll': [39.914571, 116.472061]}, {'zh': '慈云寺', 'en': 'Ciyunsi', 'll': [39.91426, 116.48381]}, {'zh': '甘露园', 'en': 'Ganluyuan', 'll': [39.91569, 116.51524]},
+             {'zh': '定福庄', 'en': 'Dingfuzhuang', 'll': [39.91491, 116.55805]}, '管庄', {'zh': '永顺', 'en': 'Yongshun', 'll': [39.91201, 116.6357]}, '通州北关', {'zh': '芙蓉西路', 'en': 'Furong Xilu', 'll': [39.910322, 116.679352]},
+             '北运河东', {'zh': '潞源', 'en': 'Luyuan', 'll': [39.908944, 116.715469]}, {'zh': '潞源东', 'en': 'Luyuan East', 'll': [39.909303, 116.732508]}, {'zh': '燕郊', 'en': 'Yanjiao', 'll': [39.931843, 116.810418]},
+             {'zh': '神威大街', 'en': 'Shenwei Dajie', 'll': [39.970904, 116.806523]}, {'zh': '潮白大街', 'en': 'Chaobai Dajie', 'll': [39.990858, 116.805167]}, {'zh': '高楼', 'en': 'Gaolou', 'll': [40.002042, 116.853997]},
+             {'zh': '齐心庄', 'en': 'Qixinzhuang', 'll': [39.993442, 116.940017]}, {'zh': '马坊物流港', 'en': 'Mafang Logistics Port', 'll': [40.05157, 116.99401]}, {'zh': '马昌营', 'en': 'Machangying', 'll': [40.1422, 117.0171]},
+             {'zh': '国农港', 'en': 'Agricultural Innovation Hub', 'll': [40.148851, 117.062241]}, {'zh': '平谷', 'en': 'Pinggu', 'll': [40.14861, 117.08909]}]}}},
     map=None,
 )
 
@@ -315,7 +326,11 @@ CITIES['QD'] = dict(
           'QD:青岛站': 'Qingdao station is in the old town: Zhanqiao Pier and the seafront are a 5-minute walk south.'},
     pop=[['QD:青岛站', 'QD:五四广场', 'Qingdao station → May Fourth Square'], ['QD:胶东机场', 'QD:青岛站', 'Airport → Qingdao station']],
     fix={'QDLGKX': {'name': 'Line 11 (Blue Valley)'}, 'QDXHAK': {'name': 'Line 13 (West Coast)'},
-         'QDTR1': {'name': 'Chengyang Tram'}, 'en': {'胶东机场': 'Jiaodong Airport'}},
+         'QDTR1': {'name': 'Chengyang Tram'}, 'en': {'胶东机场': 'Jiaodong Airport'},
+         # on to 世博园 (change to Line 11) since 26 December 2026
+         'QD2': {'add': [['李村公园', {'zh': '下王埠', 'en': 'Xiawangbu', 'll': [36.176477, 120.428642]}], ['下王埠', {'zh': '佛耳崖', 'en': "Fo'erya", 'll': [36.177267, 120.443283]}], ['佛耳崖', {'zh': '长涧', 'en': 'Changjian', 'll': [36.178745, 120.455856]}],
+                         ['长涧', {'zh': '上臧', 'en': 'Shangzang', 'll': [36.178572, 120.46521]}], ['上臧', {'zh': '李家上流', 'en': 'Lijia Shangliu', 'll': [36.17836, 120.4767]}], ['李家上流', {'zh': '南王家上流', 'en': 'Nanwangjia Shangliu', 'll': [36.185896, 120.484116]}],
+                         ['南王家上流', {'zh': '毕家上流', 'en': 'Bijia Shangliu', 'll': [36.189316, 120.494232]}], ['毕家上流', '世博园']]}},
     map=None,
 )
 
@@ -354,7 +369,8 @@ CITIES['HF'] = dict(
     tips={'HF:合肥南站': 'Hefei South (high-speed trains): Lines 1, 4 and 5.',
           'HF:新桥2号航站楼': 'Xinqiao Airport: Line S1 to Hefei West station (合肥西站) and the city.'},
     pop=[['HF:合肥南站', 'HF:包公园', 'Hefei South → Baogong Park'], ['HF:合肥火车站', 'HF:三孝口', 'Hefei station → Sanxiaokou']],
-    fix={'HF7': {'seq': [{'zh': '徽富路', 'en': 'Huifu Road', 'll': [31.742689, 117.318672]}, '嵩山路', '紫庐', {'zh': '广西路', 'en': 'Guangxi Road', 'll': [31.742691, 117.285866]}, '要素大市场', {'zh': '习友路', 'en': 'Xiyou Road', 'll': [31.757969, 117.264786]}, {'zh': '清潭路', 'en': 'Qingtan Road', 'll': [31.755411, 117.254227]}, {'zh': '耕耘路', 'en': 'Gengyun Road', 'll': [31.761831, 117.244736]}, {'zh': '石门路', 'en': 'Shimen Road', 'll': [31.772827, 117.244827]}, '天都路', {'zh': '莲花路', 'en': 'Lianhua Road', 'll': [31.77833, 117.225861]}, '徽园', '繁华大道', '翡翠公园']},   # Wikidata mixes in another alignment: the stations follow OSM's Line 7
+    fix={'HFS1': {'add': [['省中医院西区', '五里墩']]},   # since 26 December 2026
+         'HF7': {'seq': [{'zh': '徽富路', 'en': 'Huifu Road', 'll': [31.742689, 117.318672]}, '嵩山路', '紫庐', {'zh': '广西路', 'en': 'Guangxi Road', 'll': [31.742691, 117.285866]}, '要素大市场', {'zh': '习友路', 'en': 'Xiyou Road', 'll': [31.757969, 117.264786]}, {'zh': '清潭路', 'en': 'Qingtan Road', 'll': [31.755411, 117.254227]}, {'zh': '耕耘路', 'en': 'Gengyun Road', 'll': [31.761831, 117.244736]}, {'zh': '石门路', 'en': 'Shimen Road', 'll': [31.772827, 117.244827]}, '天都路', {'zh': '莲花路', 'en': 'Lianhua Road', 'll': [31.77833, 117.225861]}, '徽园', '繁华大道', '翡翠公园']},   # Wikidata mixes in another alignment: the stations follow OSM's Line 7
          'HF6': {'seq': ['青龙岗', '合肥七中', '量子科学中心', '科大先研院', '北雁湖', '开福寺', '梦城', '松荫桥', '洪岗', '陆军兵种大学', '南七里', '市第三医院', '卫岗', '朱岗', '尧渡河路', '唐大楼', '市儿童医院', '钢红', '大兴集', '伏龙', '龙塘']},   # 市博物馆 (after 市儿童医院) is built but not open (line_status.json)
          'HF8': {'drop': ['四牌楼', '望湖城西', '南站南广场', '清水冲', '九联圩']},   # future extension: no links on Line 8
          # HF7's names in OpenStreetMap and Wikidata are the ones from the building time; these are on the signs since it opened on 1 July 2026
@@ -369,10 +385,12 @@ CITIES['JN'] = dict(
     speed={'JNJY': 75, 'JN1': 55, 'JNYB': 28}, ab={'JNJY': 'JY', 'JNYB': 'YB'}, zhn={'JNJY': '济阳线', 'JNYB': '云巴线'},
     pay='In Alipay or WeChat search <b>济南地铁</b> for the Jinan ride code (乘车码). Ticket machines sell single tickets.',
     tips={'JN:济南西站': 'Jinan West (high-speed trains from Beijing and Shanghai): Line 1. Jinan’s old centre (Quancheng Square, Baotu Spring) has no metro yet: take a taxi or bus.',
-          'JN:济南东站': 'Jinan East (high-speed trains): Lines 3 and 6 and the Jiyang line.'},
-    pop=[['JN:济南西站', 'JN:千佛山', 'Jinan West → Thousand Buddha Mountain'], ['JN:机场南', 'JN:济南东站', 'Airport → Jinan East']],
+          'JN:济南东站': 'Jinan East (high-speed trains): Lines 3 and 6 and the Jiyang line.',
+          'JN:遥墙机场南': 'Jinan Airport: this is the station for Terminal 1. The last stop, Yaoqiang Airport (遥墙机场), is for the high-speed trains.'},
+    pop=[['JN:济南西站', 'JN:千佛山', 'Jinan West → Thousand Buddha Mountain'], ['JN:遥墙机场南', 'JN:济南东站', 'Airport → Jinan East']],
     fix={'JNYB': {'note': 'Jinan Sky Shuttle (云巴): a loop of small driverless cars through the Gaoxin and Tangye districts in the east.'},
-         'names': {'大杨庄': ['大杨', 'Dayang'], '春暄路': ['春喧路', 'Chunxuan Road'], '茂陵山': ['茂岭山', 'Maolingshan'], '凤凰路': ['凤凰北路', 'Fenghuang North Road'], '春风悦动公园': ['春风跃动公园', 'Chunfeng Yuedong Park']}},
+         'JN3': {'add': [[None, {'zh': '遥墙机场', 'en': 'Yaoqiang Airport', 'll': [36.855696, 117.20462]}]]},   # since 26 December 2026, with the new name of 机场南
+         'names': {'机场南': ['遥墙机场南', 'Yaoqiang Airport South'], '大杨庄': ['大杨', 'Dayang'], '春暄路': ['春喧路', 'Chunxuan Road'], '茂陵山': ['茂岭山', 'Maolingshan'], '凤凰路': ['凤凰北路', 'Fenghuang North Road'], '春风悦动公园': ['春风跃动公园', 'Chunfeng Yuedong Park']}},
     map=None,
 )
 
@@ -652,7 +670,10 @@ CITIES['SJZ'] = dict(
     pay='In Alipay or WeChat search <b>石家庄地铁</b> for the Shijiazhuang ride code (乘车码). Ticket machines sell single tickets.',
     tips={'SJZ:石家庄站': 'Shijiazhuang station (high-speed trains): Lines 2 and 3.'},
     pop=[['SJZ:石家庄站', 'SJZ:博物院', 'Shijiazhuang station → Hebei Museum']],
-    fix={'names': {'塔坛': ['塔谈', 'Tatan']}},
+    # Line 1 at both ends since 26 December 2026 (three of the four positions are within about 200 m)
+    fix={'names': {'塔坛': ['塔谈', 'Tatan']},
+         'SJZ1': {'add': [[None, {'zh': '上庄', 'en': 'Shangzhuang', 'll': [38.0353, 114.3775]}], [None, {'zh': '槐安西路', 'en': "Huai'an Road West", 'll': [38.021, 114.376]}],
+                          ['福泽', {'zh': '东上泽', 'en': 'Dongshangze', 'll': [38.165, 114.616]}], ['东上泽', {'zh': '东洋', 'en': 'Dongyang', 'll': [38.18, 114.6229]}]]}},
     source='wikidata', map=None,
 )
 

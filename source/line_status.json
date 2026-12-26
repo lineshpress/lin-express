@@ -381,8 +381,8 @@
 "zh.wikipedia: 北京地铁5号线"
 ],
 "BJ6": [
-"2026-12-25",
-"zh.wikipedia: 北京地铁6号线"
+"2026-12-26",
+"通州北关 is 运河商务区 since today: news.qq.com/rain/a/20261225A08I0200"
 ],
 "BJ7": [
 "2026-12-25",
@@ -413,8 +413,8 @@
 "zh.wikipedia: 北京地铁13号线"
 ],
 "BJ14": [
-"2026-12-25",
-"zh.wikipedia: 北京地铁14号线"
+"2026-12-26",
+"红庙 opened today: news.qq.com/rain/a/20261225A08I0200"
 ],
 "BJ15": [
 "2026-12-25",
@@ -773,8 +773,8 @@
 "zh.wikipedia: 合肥轨道交通1号线"
 ],
 "HFS1": [
-"2026-12-25",
-"zh.wikipedia: 合肥轨道交通S1线"
+"2026-12-26",
+"五里墩 opened today: finance.sina.com.cn/tech/digi/2026-12-25/doc-inkfkfyn0824729.shtml"
 ],
 "HF2": [
 "2026-12-25",
@@ -905,8 +905,8 @@
 "zh.wikipedia: 济南轨道交通2号线"
 ],
 "JN3": [
-"2026-12-25",
-"zh.wikipedia: 济南轨道交通3号线"
+"2026-12-26",
+"zh.wikipedia: 济南地铁3号线; 遥墙机场 opened today: thepaper.cn/newsDetail_forward_34785390"
 ],
 "JN4": [
 "2026-12-25",
@@ -1129,8 +1129,8 @@
 "zh.wikipedia: 青岛地铁1号线"
 ],
 "QD2": [
-"2026-12-25",
-"zh.wikipedia: 青岛地铁2号线"
+"2026-12-26",
+"eight new stations today: thepaper.cn/newsDetail_forward_34787672"
 ],
 "QD3": [
 "2026-12-25",
@@ -1265,8 +1265,8 @@
 "zh.wikipedia: 上海轨道交通11号线"
 ],
 "SJZ1": [
-"2026-12-25",
-"zh.wikipedia: 石家庄地铁1号线"
+"2026-12-26",
+"zh.wikipedia: 石家庄地铁1号线; four new stations today: finance.sina.com.cn/tech/digi/2026-12-25/doc-inkfkfyn0824729.shtml"
 ],
 "SJZ2": [
 "2026-12-25",
@@ -2531,6 +2531,10 @@
 "NANYING": [
 "2026-12-25",
 "zh.wikipedia: 合福高速铁路、沪昆高速铁路"
+],
+"BJ22": [
+"2026-12-26",
+"opened today: finance.sina.com.cn/tech/digi/2026-12-26/doc-inkfminp6098581.shtml (Xinhua), news.qq.com/rain/a/20261225A08I0200"
 ]
 },
 "signs": {
@@ -10762,6 +10766,30 @@
 [
 "第二座是嘉应观黄河铁路大桥，于1960年建成并启用{{cfn|郑州铁路局志(1893-1991)|y=1998|p=142}}，2014年停用"
 ]
+],
+"2026-12-26 北京地铁22号线通车。": [
+"In the app since 26 Dec 2026, looked up in the news that day (see lines).",
+[
+"2026-12-26 北京地铁22号线通车。"
+]
+],
+"2026-12-26 南珠高速铁路玉林北至岑溪东段通车。": [
+"Open (thepaper.cn/newsDetail_forward_34791431): 6 trains a day. Not in the app: a branch that ends at Cenxi, and no timetable was out on the day. Looked at again in January (see again).",
+[
+"2026-12-26 南珠高速铁路玉林北至岑溪东段通车。"
+]
+],
+"2026-12-26 济滨高速铁路通车。": [
+"Open (finance.sina.com.cn 2026-12-25 doc-inkfkfyn0824729). Not in the app: a branch that ends at Binzhou, and no timetable was out on the day. Looked at again in January (see again).",
+[
+"2026-12-26 济滨高速铁路通车。"
+]
+],
+"2026-12-26 石家庄地铁1号线福泽至东洋段、西王至槐安西路段通车。": [
+"In the app since 26 Dec 2026, looked up in the news that day (see lines).",
+[
+"2026-12-26 石家庄地铁1号线福泽至东洋段、西王至槐安西路段通车。"
+]
 ]
 },
 "shut": {
@@ -10803,17 +10831,16 @@
 },
 "again": {
 "the full Guangzhou Lines 12 and 13 run since 30 Dec 2026 (then take out GZ12W, GZ12E, GZ13S and their dates)": "2027-01-05",
-"Shijiazhuang Line 1: 上庄 and 槐安西路 beyond 西王, 东上泽 and 东洋 beyond 福泽 (26 Dec 2026)": "2027-01-05",
-"Beijing Line 22, 红庙 on Line 14, and 通州北关 on Line 6 renamed 运河商务区 (26 Dec 2026)": "2027-01-05",
 "Hangzhou Line 10 from 逸盛路 to Deqing (30 Dec 2026)": "2027-01-05",
 "Ningbo Line 10 (expected at the end of 2026)": "2027-01-05",
-"Jinan Line 3 to 遥墙机场, 机场南 renamed 遥墙机场南": "2027-01-05",
 "Guangzhou Haizhu Tram: is 会展西 open again? (tunnel work planned until Dec 2026)": "2027-01-05",
 "Suishen railway south of 深圳机场: 西乡, 宝安, 前海": "2027-01-05",
 "Changsha Sky Shuttle: running again after the ice? (paused on 16 Dec 2026)": "2027-01-05",
 "Changsha Line 2: 长沙火车西站 and 邵家湾": "2027-03-01",
 "Xiamen: Lines 3 and 4 to Xiang’an Airport, places and tips for the airport (moves on 21 Jan 2027)": "2027-01-22",
 "Beijing Line 1: 八角游乐园 (expected back in May 2027)": "2027-05-03",
-"Sanya tram: 跃进街 and 建港路": "2027-06-01"
+"Sanya tram: 跃进街 and 建港路": "2027-06-01",
+"Jinan Line 6 west: 第一医科大学西门 to 北坦, 12 stations (27 Dec 2026, thepaper.cn/newsDetail_forward_34785390)": "2027-01-05",
+"Railways 济滨 (济南东, 遥墙机场, 济阳, 商河, 惠民, 滨州) and 南珠 (玉林北, 容县南, 岑溪东): in the train download, now that timetables are out?": "2027-01-05"
 }
 }
