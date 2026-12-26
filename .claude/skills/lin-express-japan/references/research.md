@@ -50,3 +50,14 @@ Travel times: https://www.haneda-tokyo-access.com/en/ride/fares.html
 ## Tools and access
 
 The cloud environment "China travels" has full network access. Wikipedia and Wikidata work. Overpass and Geofabrik reset the connection on 26 December.
+
+## Plan online, save the guide offline (the owner's idea, 26 December 2026)
+
+- **Google can't be the source:** its Routes API supports transit partners "except ... those in Japan" ([FAQ](https://developers.google.com/maps/faq)), and its terms forbid storing results.
+- **[Transitous](https://transitous.org/api/)** (volunteers, free, no key, answers web pages from any site): `https://api.transitous.org/api/v1/plan?fromPlace=LAT,LON&toPlace=LAT,LON&time=2027-01-13T01:00:00Z`.
+  Tried once each: Haneda T3 to Kuramae, Shibuya to Asakusa, Umeda to Namba, Kyoto station to Shiyakusho-mae, Tokyo to Kyoto (Nozomi), Kansai Airport to Namba. All gave usable trips with times, platforms not looked at,
+  12 to 152 KB, under 1 s. The two direct Keikyu trains (10:09 and 10:33) match Keikyu's timetable. It also found a faster way than our sample: monorail to Hamamatsucho, walk to Daimon, Asakusa Line, 36 min.
+- Weak spots seen: outside Tokyo the line name is often a number and names are only in Japanese; no live delays in the Haneda answers.
+- Conditions: open source, not commercial, link to its sources page, contact details on the site, under 720 requests a day without asking. They can stop it at any time.
+- **Not checked:** where its Japanese rail times come from and whether an app may keep them on a phone; fares. Check before building.
+- It covers many countries, so one "plan and save" app need not be about Japan only.
