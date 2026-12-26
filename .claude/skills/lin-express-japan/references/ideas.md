@@ -1,6 +1,6 @@
 # Ideas, not decisions
 
-None of this has been shown to the owner except where it says so.
+The data saver and the ecosystem were explained to the owner with the sample; their answer is still open.
 
 ## A planner that saves data
 

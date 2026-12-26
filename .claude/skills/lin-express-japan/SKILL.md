@@ -6,11 +6,11 @@ description: Use when the work is about a Japan version or sister app of Lin Exp
 # Lin Express Japan
 
 A sister app for Japan, not part of the China app: calm, offline, step by step, for the owner, family and friends. It should be usable **in place of Google Maps with
-very little data**. State on 26 December 2026: ideas and research done, **nothing built**, no repository of its own, no sample yet.
+very little data**. State on 26 December 2026: ideas and research done, the Tokyo sample is built (`docs/japan/tokyo-sample.html`, also a private artifact), **no app**, no repository of its own.
 
 | Read | For |
 |---|---|
-| `references/sample-tokyo.md` | the next piece of work: one Tokyo trip as a tappable page, every fact checked |
+| `references/sample-tokyo.md` | the sample: one Tokyo trip as a tappable page, every fact checked |
 | `references/ideas.md` | how the data saver could work, the ecosystem, what is still open with the owner |
 | `references/research.md` | which data may be used, live sources, measured data use, competitors, links |
 | `scripts/toei.py` | Toei's open data: which trains stop where, station codes, alerts now |

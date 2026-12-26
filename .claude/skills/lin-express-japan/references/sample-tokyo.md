@@ -17,7 +17,14 @@ One self-contained page for a phone (412 px), private artifact, to put beside Go
 | English train names | Express, Limited Express, Airport Limited Express | Keikyu search |
 
 So a card can't say "train toward X" as in China. It says which **type** to take and which not: "Any train for the Asakusa Line, **not** the Airport Limited Express エアポート快特: it goes past Kuramae."
-Still to check: that no train from Terminal 3 toward Tokyo ends at Shinagawa in a way that confuses the card; the first stop after Terminal 3 (the "Right train?" check differs by type).
+**That card alone is not enough** (checked the same day: Keikyu's timetable for Terminal 3, matched by train number with Toei's timetable):
+
+- **Yokohama side.** Trains to Zushi-Hayama 逗子・葉山, Kanazawa-bunko 金沢文庫 and a few others leave Terminal 3 in the same direction: 77 of 190 on a weekday, 58 of 170 at the weekend. After Keikyu Kamata they go to Keikyu Kawasaki.
+- **The type changes on the way.** On weekdays only 7 of the 14 trains that go past Kuramae are called Airport Limited Express at Haneda. The other 7 leave as Express or Limited Express (such as 9:41, 10:23, 20:18)
+  and are Airport Limited Express in Toei's timetable. So the name must be looked at again at Sengakuji. At the weekend all 14 have the name from the start. What the screen on board shows at that moment is not checked.
+- **First stop after Terminal 3:** Tenkubashi 天空橋 (Express, Limited Express 特急), Keikyu Kamata (Limited Express 快特), Shinagawa (Airport Limited Express). It doesn't show the Yokohama side.
+- **Some end at Shinagawa or Sengakuji**, mostly early and late: change there to the next Asakusa Line train.
+- **Time by the two timetables**, 07:00 to 21:00: 35 to 69 min to Kuramae, middle 42 to 43; to Daimon middle 27 to 28.
 
 Station codes: KK16 Terminal 3, KK11 Keikyu Kamata, KK01 Shinagawa, A07 Sengakuji, A09 Daimon, A16 Asakusabashi, A17 Kuramae, E20 Daimon, E11 Kuramae. Colours: Asakusa `#FF535F`, Oedo `#CF3366`
 (Toei data), Keikyu blue (Wikipedia; look it up). All Asakusa and Oedo stations: `python3 .claude/skills/lin-express-japan/scripts/toei.py stations Asakusa`.
@@ -29,9 +36,11 @@ In English: because of a derailment on the Keisei line, the Asakusa Line is stop
 The other five Toei lines ran normally. Keikyu said the same day that far fewer trains ran through to the Toei line.
 
 **The way round, worked out offline:** Asakusa Line to Daimon 大門 (A09), change to the Oedo Line 大江戸線 (E20), toward Ryogoku and Ueno-okachimachi, to Kuramae (E11): 9 stops, 19 to 23 min, about 10 trains an hour. A few Oedo trains end
-early at Kiyosumi-shirakawa (28 on a weekday, from 8 to 11 in the morning and after 19:00): wait for the next. If the airport train ends at Shinagawa or Sengakuji, take the next Asakusa Line train there (reasoning, not from a source).
+early at Kiyosumi-shirakawa (28 on a weekday, from 8 to 11 in the morning and after 19:00): wait for the next. If the airport train ends at Shinagawa or Sengakuji, take the next Asakusa Line train there (Keikyu's notice of that day says so: trains end at Shinagawa or Sengakuji and connect there).
 
 The page can't fetch from other sites, so the alert is a **stored copy**; say so in one small line, with the credit: Toei data, CC BY 4.0.
+
+Later that day (16:56) the whole Asakusa Line ran again, every 10 minutes. The fare by the way round is the same (Toei: 220).
 
 ## What the page shows
 
