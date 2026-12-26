@@ -20,6 +20,8 @@ From `lin-express-handbook` read "How the owner likes to work", "The look" and "
 
 ## What the owner has decided
 
+- **ON HOLD (the owner, 26 December 2026): the Japan idea is dropped for now.** Build and propose nothing until they bring it up themselves. If they do, start with "Plan online, save the guide offline" in
+  `references/research.md`, and check first whether the Japanese times may be stored.
 - **A sister app**, so that China stays safe. Not a section inside the China app.
 - **Sample first.** They said yes to "a private sample page, not an app: one Tokyo trip showing the guide, the 'take this train, not that one' step, the live button and an
   alert". That yes covers the sample only. Building the app needs a new yes.
